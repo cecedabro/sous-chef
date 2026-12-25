@@ -17,6 +17,7 @@ library of checked rules, code that guards amounts and safety, and a person who 
 | [Use case](docs/use-case.md) | **Start here.** What it must do, in the owner's words |
 | [Decisions](docs/decisions.md) | What is decided and why, what is open, where we are |
 | [Build plan](docs/05-build-plan.md) | One evening worked out from groceries to dinner, the foundation, lineage, order of work |
+| [Mock-up](mockup/README.md) | Clickable drawing of the salmon evening |
 | [Ingredient list](data/ingredients.txt) | 726 ingredients in English and Dutch, how they relate, draft allergens |
 | [Sources](docs/sources.md) | Every source, and how thoroughly it was read |
 | [Thinking log](docs/thinking-log.md) | What changed my mind, rejected options, doubts, open questions |

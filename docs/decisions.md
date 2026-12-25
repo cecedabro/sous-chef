@@ -34,6 +34,6 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 
 | Step | State |
 |---|---|
-| 0. Mock-up | Started 26 December |
+| 0. Mock-up | First version in [mockup/](../mockup/README.md), waiting for Cédric's opinion on look and flow |
 | 1. Foundation | Ingredient list: first version, 86% of lines matched with confidence, goal 95%. The rest not started |
 | 2 to 7 | Not started |
