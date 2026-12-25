@@ -22,8 +22,20 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 15 | 2026-12-26 | Never show an AI picture as if it were the dish | It would be a made-up fact | Proposed |
 | 16 | 2026-12-26 | App in English, ingredient names in English and Dutch | Most sources are English | Proposed |
 | 17 | 2026-12-26 | Laptop first. Homelab and phone access only after Cédric's separate yes | House rule | Agreed (standing rule) |
+| 18 | 2026-12-26 | The recipe page keeps one big picture as its focus | He liked that page a lot | Agreed |
+| 19 | 2026-12-26 | The pantry is a drawn fridge, cupboard and freezer. The items sit inside and can be clicked. A switch shows a plain list | The first version was cluttered, with too many small items | Agreed (his idea); drawing v2 not judged yet |
+| 20 | 2026-12-26 | Warm off-white background, and another font than the first version | His taste | Agreed; the font now used (Plus Jakarta Sans) is Proposed |
+| 21 | 2026-12-26 | Works equally well on phone and laptop. Phone shows one place at a time | He uses both | Agreed; the phone form is Proposed |
+| 22 | 2026-12-26 | No "Why?" button. A small arrow opens the explanation, and it leads to a real source | "Why?" was too aggressive | Agreed |
+| 23 | 2026-12-26 | Anything from the AI gets a small label "AI" | Clear, but quiet | Agreed |
+| 24 | 2026-12-26 | One art style everywhere: flat drawn shapes, soft shadow, light from the left, no outlines | Fits the recipe pictures he liked, and one style can be repeated for hundreds of items | Proposed |
+| 25 | 2026-12-26 | The drawing shows the rough amount: fuller jar, more onions | Less text needed | Proposed |
+| 26 | 2026-12-26 | Later, maybe: AI makes the picture for AI recipes, in our art style and with the "AI" label. Refines 15 | His idea, "later" | Idea, not planned |
 
 ## Still open
+
+- How to show a very full fridge: group similar items, or let a shelf scroll.
+- Pictures for all 726 ingredients: a few base shapes (jar, can, bottle, bag, tray, tub) with other colours cover the packed items; fruit and vegetables need their own.
 
 - Ten dishes he loves, as links or names (for step 3).
 - Which cookbooks, and in what form (for step 6).
@@ -34,6 +46,6 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 
 | Step | State |
 |---|---|
-| 0. Mock-up | First version in [mockup/](../mockup/README.md), waiting for Cédric's opinion on look and flow |
+| 0. Mock-up | Version 2 in [mockup/](../mockup/README.md) after his first feedback; waiting for his opinion |
 | 1. Foundation | Ingredient list: first version, 86% of lines matched with confidence, goal 95%. The rest not started |
 | 2 to 7 | Not started |

@@ -79,9 +79,9 @@ A source that says something is not proof that it is *right*. So a chef's book, 
 ## 5. The pages
 
 1. **Home:** use this first, tonight's ideas, this week's goals.
-2. **Pantry:** by place, with rough amount and date. Add bar always on top.
+2. **Kitchen:** a drawn fridge, cupboard and freezer with your items inside, and a switch to a plain list.
 3. **Find:** "I want to use my salmon", in normal words, plus filters. Works without AI by searching for the ingredient.
-4. **Recipe:** story and origin on top, ingredients with pantry colours, steps, "why?" per step.
+4. **Recipe:** story and origin on top, ingredients with pantry colours, steps, a small arrow per step that opens its source, a small "AI" label where needed.
 5. **Cook:** one step per screen, big text, timers.
 6. **Recipe builder:** by yourself, or with help. The checker looks along. Each save is a version.
 7. **Library:** your recipes, imports, the catalogue.
