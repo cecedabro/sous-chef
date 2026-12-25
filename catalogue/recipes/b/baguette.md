@@ -19,11 +19,11 @@ The **baguette** is a variety of French bread distinguishable by its much greate
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Active dry Cookbook:Yeast/yeast (95–110°F / 35–43°C) |  | 1¼ Cookbook:Teaspoon/teaspoons | 5 Cookbook:Gram/g | 1% |
-| Very warm water (105–115°F) |  | ¼ Cookbook:Cup/cup | 2 Cookbook:Ounce/ounces (59.25 g) | 11.85% |
-| Unbleached Cookbook:All-purpose flour/all-purpose flour |  | 4 cups | 18 ounces (500 g) | 100% |
+| Active dry yeast (95–110°F / 35–43°C) |  | 1¼ teaspoons | 5 g | 1% |
+| Very warm water (105–115°F) |  | ¼ cup | 2 ounces (59.25 g) | 11.85% |
+| Unbleached all-purpose flour |  | 4 cups | 18 ounces (500 g) | 100% |
 | Salt |  | 2 ¼ teaspoons | 13.5 g | 2.7% |
 | Cool water (75°F) |  | 1¼ cups | 10.5 ounces (296.25 g) | 59.25% |
 | **Total** |  |  | **874 g** | **174.8%** |

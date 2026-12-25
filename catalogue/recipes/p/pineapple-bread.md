@@ -19,16 +19,16 @@ A basic and quickly-prepared recipe for **pineapple bread** with coconut flakes.
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| Cookbook:Sugar/White sugar |  | ⅔ Cookbook:Cup/cup | 150 Cookbook:Gram/g |
-| Unsalted Cookbook:Butter/butter, softened |  | ½ cup | 115 g |
-| Ripe Cookbook:Banana/banana | 1 small |  | 75 g |
-| Fresh Cookbook:Pineapple/pineapple slices | 2 slices, each 2 cm thick |  | 300 g |
-| Cookbook:Egg/Eggs | 2 Cookbook:Each/ea. |  | 100 g |
-| Cookbook:Flour/All-purpose flour |  | 2 cups | 250 g |
-| Cookbook:Milk/Milk (3.8% fat) |  | ⅓ cup | 80 g |
-| Cookbook:Baking Powder/Baking powder |  | ½ Cookbook:Teaspoon/tsp | 2.5 g |
-| Cookbook:Salt/Salt |  | ½ tsp | 3 g |
-| Cookbook:Coconut/Coconut flakes |  | 1½ tsp | 11.25 g |
+| White sugar |  | ⅔ cup | 150 g |
+| Unsalted butter, softened |  | ½ cup | 115 g |
+| Ripe banana | 1 small |  | 75 g |
+| Fresh pineapple slices | 2 slices, each 2 cm thick |  | 300 g |
+| Eggs | 2 ea. |  | 100 g |
+| All-purpose flour |  | 2 cups | 250 g |
+| Milk (3.8% fat) |  | ⅓ cup | 80 g |
+| Baking powder |  | ½ tsp | 2.5 g |
+| Salt |  | ½ tsp | 3 g |
+| Coconut flakes |  | 1½ tsp | 11.25 g |
 | **Total** | **n/a** | **n/a** | **1086.75 g** |
 
 ## Procedure

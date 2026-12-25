@@ -14,11 +14,11 @@ quality: "A"
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| Chinese Cookbook:Cabbage/cabbage |  |  | 400 g |
-| Cookbook:Parsley/Parsley, finely Cookbook:Chopping/chopped |  |  | 150 g |
-| Cookbook:Sesame Seed/Sesame seeds |  |  | 150 g |
-| Cookbook:Salt/Salt, to taste |  |  |  |
-| Cookbook:Tomato Sauce/Tomato sauce, to taste |  |  |  |
+| Chinese cabbage |  |  | 400 g |
+| Parsley, finely chopped |  |  | 150 g |
+| Sesame seeds |  |  | 150 g |
+| Salt, to taste |  |  |  |
+| Tomato sauce, to taste |  |  |  |
 
 ## Procedure
 

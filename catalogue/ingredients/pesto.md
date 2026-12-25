@@ -19,4 +19,4 @@ In its most traditional formulation, pesto is made from basil, garlic, parmesan 
 - Pesto II
 - Nettle Pesto
 - Sting'in Nettle Pesto
-- Cookbook:Spinach Pesto Linguine
+- Spinach Pesto Linguine

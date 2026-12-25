@@ -16,15 +16,15 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Yeast/Active dry yeast | 2 packages |  | 14.4 Cookbook:Gram/g | 1.59% |
-| Warm Cookbook:Water/water (about 110°F) |  | ½ Cookbook:Cup/cup | 118.5 g | 13.08% |
-| Cookbook:Salt/Salt |  | 1 Cookbook:Tablespoon/tablespoon | 18 g | 1.99% |
+| Active dry yeast | 2 packages |  | 14.4 g | 1.59% |
+| Warm water (about 110°F) |  | ½ cup | 118.5 g | 13.08% |
+| Salt |  | 1 tablespoon | 18 g | 1.99% |
 | Lukewarm water |  | 2 cups | 474 g | 52.30% |
-| Cookbook:Flour/Flour |  | 7–7½ cups | 937.5 | 100% |
-| Cookbook:Egg White/Egg white | 1 Cookbook:Each/ea. |  | 33 g | 3.64% |
-| Cookbook:Cornmeal/Corn meal |  |  |  |  |
+| Flour |  | 7–7½ cups | 937.5 | 100% |
+| Egg white | 1 ea. |  | 33 g | 3.64% |
+| Corn meal |  |  |  |  |
 | **Total** | **n/a** | **n/a** | **1595.4 g** | **170.18%** |
 
 ## Procedure

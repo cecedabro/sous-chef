@@ -15,24 +15,24 @@ This recipe yields fried, **yeasted donuts**.
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % (optional) |
+| Ingredient | Count | Volume | Weight | Baker's % (optional) |
 |---|---|---|---|---|
 | **Dough** |  |  |  |  |
-| Cookbook:Yeast/Active dry yeast | 2 envelopes |  | 14.4 Cookbook:Gram/g | 2.3% |
-| Warm water (105–115 °F) |  | ¼ Cookbook:Cup/cup | 59.25 g | 9.5% |
-| Lukewarm Cookbook:Milk/milk |  | 1 ½ cups | 366 g | 59% |
-| White Cookbook:Sugar/sugar |  | ½ cup | 100 g | 16% |
-| Salt |  | 1 Cookbook:Teaspoon/teaspoon | 6 g | 0.96% |
-| Cookbook:Egg/Eggs | 2 Cookbook:Each/ea. |  | 100 g | 16% |
-| Cookbook:Shortening/Shortening |  | ⅓ cup | 68.33 g | 11% |
-| All-purpose Cookbook:Flour/flour |  | 5 cups | 625 g | 100% |
+| Active dry yeast | 2 envelopes |  | 14.4 g | 2.3% |
+| Warm water (105–115 °F) |  | ¼ cup | 59.25 g | 9.5% |
+| Lukewarm milk |  | 1 ½ cups | 366 g | 59% |
+| White sugar |  | ½ cup | 100 g | 16% |
+| Salt |  | 1 teaspoon | 6 g | 0.96% |
+| Eggs | 2 ea. |  | 100 g | 16% |
+| Shortening |  | ⅓ cup | 68.33 g | 11% |
+| All-purpose flour |  | 5 cups | 625 g | 100% |
 | **Total** | **n/a** | **n/a** | **1339 g** | **214%** |
 | **Frying** |  |  |  |  |
-| Cookbook:Vegetable oil/Vegetable oil for frying |  | 1 quart | 872 g |  |
+| Vegetable oil for frying |  | 1 quart | 872 g |  |
 | **Glaze** |  |  |  |  |
-| Cookbook:Butter/Butter |  | ⅓ cup | 75.66 g | 31.52% |
-| Cookbook:Powdered Sugar/Confectioner's sugar |  | 2 cups | 240 g | 100% |
-| Cookbook:Vanilla/Vanilla |  | 1 ½ teaspoons | 6.3 g | 2.63% |
+| Butter |  | ⅓ cup | 75.66 g | 31.52% |
+| Confectioner's sugar |  | 2 cups | 240 g | 100% |
+| Vanilla |  | 1 ½ teaspoons | 6.3 g | 2.63% |
 | Hot water |  | 4 tablespoons | 14.81 g | 6.17% |
 | **Total** | **n/a** | **n/a** | **336.77** | **140.32%** |
 

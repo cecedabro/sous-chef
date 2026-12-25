@@ -15,17 +15,17 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Bread Cookbook:Flour/flour |  | 9 Cookbook:Cup/cups | 1233 Cookbook:Gram/g | 100% |
-| White granulated Cookbook:Sugar/sugar |  | ½ cup plus 1 Cookbook:Tablespoon/tbsp (9 tbsp) | 112.6 g | 9.13% |
-| Warm Cookbook:water/water |  | 1 ½ cups plus 1 cup | 593 g | 48.05% |
-| Active dry Cookbook:Yeast/yeast |  | 6 ¾ Cookbook:Teaspoon/teaspoons | 27 g | 2.19% |
-| Cookbook:Salt/Salt |  | 1 Cookbook:tbsp/tbsp | 18 g | 1.46% |
-| Cookbook:Egg/Eggs | 4 Cookbook:Each/ea. |  | 200 g | 16.22% |
-| Cookbook:Vegetable oil/Vegetable oil |  | ½ cup | 109 g | 8.84% |
-| Cookbook:Egg Wash/Egg wash |  |  |  |  |
-| Cookbook:Sesame Seed/Sesame seeds |  |  |  |  |
+| Bread flour |  | 9 cups | 1233 g | 100% |
+| White granulated sugar |  | ½ cup plus 1 tbsp (9 tbsp) | 112.6 g | 9.13% |
+| Warm water |  | 1 ½ cups plus 1 cup | 593 g | 48.05% |
+| Active dry yeast |  | 6 ¾ teaspoons | 27 g | 2.19% |
+| Salt |  | 1 tbsp | 18 g | 1.46% |
+| Eggs | 4 ea. |  | 200 g | 16.22% |
+| Vegetable oil |  | ½ cup | 109 g | 8.84% |
+| Egg wash |  |  |  |  |
+| Sesame seeds |  |  |  |  |
 | **Total** | **n/a** | **n/a** | **2292 g** | **186%** |
 
 ## Procedure

@@ -72,8 +72,8 @@ Scotch egg was invented by a department store in London. It has never been a Sco
 
 ### Traditional Scottish Recipes
 
-1. Cookbook:Abernethy Biscuits
-1. Cookbook:Apple Butterscotch Pie
+1. Abernethy Biscuits
+1. Apple Butterscotch Pie
 
 ## Recipes in this catalogue (11)
 

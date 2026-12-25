@@ -16,17 +16,17 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Buttermilk Cookbook:Pancake Mix/pancake mix |  | 2½ Cookbook:Cup/cups | 325 Cookbook:Gram/g | 100% |
-| Semi-sweet Cookbook:Chocolate Chips/chocolate chips |  | ½ cup | 91 g | 28% |
-| White granulated Cookbook:Sugar/sugar |  | ⅓ cup | 66.67 g | 20.51% |
-| Cookbook:Sour Cream/Sour cream |  | ½ cup | 115 g | 35.38% |
-| Cookbook:Vanilla Extract/Vanilla extract |  | ½ Cookbook:Teaspoon/teaspoon | 2.1 g | 0.65% |
-| Cookbook:Water/Water |  | ½ cup | 118.5 g | 36.46% |
+| Buttermilk pancake mix |  | 2½ cups | 325 g | 100% |
+| Semi-sweet chocolate chips |  | ½ cup | 91 g | 28% |
+| White granulated sugar |  | ⅓ cup | 66.67 g | 20.51% |
+| Sour cream |  | ½ cup | 115 g | 35.38% |
+| Vanilla extract |  | ½ teaspoon | 2.1 g | 0.65% |
+| Water |  | ½ cup | 118.5 g | 36.46% |
 | Sugar |  | ¼ cup | 50 g | 15.38% |
-| Cookbook:Cinnamon/Cinnamon |  | ¼ teaspoon | 0.65 g | 0.2% |
-| Cookbook:Chop/Finely-chopped Cookbook:Nut/nuts |  | ½ cup | 58.5 g | 18% |
+| Cinnamon |  | ¼ teaspoon | 0.65 g | 0.2% |
+| Finely-chopped nuts |  | ½ cup | 58.5 g | 18% |
 | **Total** |  | **n/a** | **827 g** | **255%** |
 
 ## Procedure

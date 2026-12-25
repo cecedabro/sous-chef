@@ -13,18 +13,18 @@ As many recipes have been crudely converted from one system to another, a simila
 
 | Milliliters | alternative | US customary measure |
 |---|---|---|
-| 5 |  | 1 Cookbook:Teaspoon/t |
-| 15 |  | 1 Cookbook:Tablespoon/T |
-| 18 |  | 1 British Cookbook:Tablespoon/tablespoon |
-| 20 |  | 1 Cookbook:Tablespoon/T and 1 Cookbook:Teaspoon/t |
-|  | 4 Cookbook:Teaspoon/t |  |
-|  | 1 Australian (metric) Cookbook:Tablespoon/tablespoon |  |
-| 30 |  | 1 Cookbook:Fluid Ounce/fluid ounce |
-| 60 |  | ¼ Cookbook:Cup/cup |
-| 80 |  | 1/3 Cookbook:Cup/cup |
-| 120 | 125 | ½ Cookbook:Cup/cup |
-| 160 |  | 2/3 Cookbook:Cup/cup |
-| 240 | 250 | 1 Cookbook:Cup/cup |
-| 300 |  | 1¼ Cookbook:Cup/cup |
-| 480 | 500 | 1 Cookbook:Pint/pint |
-| 960 | 1000 | 1 Cookbook:Quart/quart |
+| 5 |  | 1 t |
+| 15 |  | 1 T |
+| 18 |  | 1 British tablespoon |
+| 20 |  | 1 T and 1 t |
+|  | 4 t |  |
+|  | 1 Australian (metric) tablespoon |  |
+| 30 |  | 1 fluid ounce |
+| 60 |  | ¼ cup |
+| 80 |  | 1/3 cup |
+| 120 | 125 | ½ cup |
+| 160 |  | 2/3 cup |
+| 240 | 250 | 1 cup |
+| 300 |  | 1¼ cup |
+| 480 | 500 | 1 pint |
+| 960 | 1000 | 1 quart |

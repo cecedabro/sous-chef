@@ -16,17 +16,17 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % (optional) |
+| Ingredient | Count | Volume | Weight | Baker's % (optional) |
 |---|---|---|---|---|
-| Cookbook:All-purpose flour/All-purpose flour |  | 4 ½ Cookbook:Cup/cups | 562.5 Cookbook:Gram/g | 100% |
-| Cookbook:White Sugar/White sugar |  | 1 Cookbook:Teaspoon/teaspoon | 4.2 g | 0.75% |
-| Cookbook:Salt/Salt |  | 1 teaspoon | 6 g | 1.07% |
-| Active dry Cookbook:Yeast/yeast |  | 1 Cookbook:Tablespoon/tablespoon | 12 g | 2.13% |
+| All-purpose flour |  | 4 ½ cups | 562.5 g | 100% |
+| White sugar |  | 1 teaspoon | 4.2 g | 0.75% |
+| Salt |  | 1 teaspoon | 6 g | 1.07% |
+| Active dry yeast |  | 1 tablespoon | 12 g | 2.13% |
 | Water |  | 1 cup | 237 g | 42.13% |
-| Cookbook:Vegetable oil/Vegetable oil |  | 2 tablespoons | 27.2 g | 4.84% |
-| Cookbook:Egg/Egg | 1 Cookbook:Each/ea. |  | 50 g | 8.89% |
-| Cookbook:Olive Oil/Olive oil |  | 3 tablespoons | 40.5 g | 7.2% |
-| Dried Cookbook:Rosemary/rosemary, crushed |  | 1 teaspoon | 1.2 g | 0.21% |
+| Vegetable oil |  | 2 tablespoons | 27.2 g | 4.84% |
+| Egg | 1 ea. |  | 50 g | 8.89% |
+| Olive oil |  | 3 tablespoons | 40.5 g | 7.2% |
+| Dried rosemary, crushed |  | 1 teaspoon | 1.2 g | 0.21% |
 | **Total** |  | **n/a** | **940.6 g** | **167.22%** |
 
 ## Procedure

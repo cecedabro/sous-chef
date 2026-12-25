@@ -24,26 +24,26 @@ This recipe makes a biscuit-tin's worth.  It can be doubled to fill a 9x13 (quar
 
 | Ingredient | Volume | Weight |
 |---|---|---|
-| All-purpose Cookbook:Flour/flour | 1 Cookbook:Cup/cup | 120 Cookbook:Gram/g |
-| Cookbook:Butter/Butter, cold | ½ cup | 115 g |
+| All-purpose flour | 1 cup | 120 g |
+| Butter, cold | ½ cup | 115 g |
 | Water | 4 teaspoons (20 mL) | 20 g |
 
 ### Choux pastry layer
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| Water |  | 1 cup (8 oz) | 250 Cookbook:Gram/g |
+| Water |  | 1 cup (8 oz) | 250 g |
 | Butter |  | ½ cup | 115 g |
-| Cookbook:Sugar/White sugar |  | 1 teaspoon | 4 g |
+| White sugar |  | 1 teaspoon | 4 g |
 | All-purpose flour |  | 1 cup | 120 g |
 | Almond extract |  | 1 teaspoon | 5 g |
-| Cookbook:Eggs/Eggs, large | 3 |  | 150 g |
+| Eggs, large | 3 |  | 150 g |
 
 ### Icing
 
 | Ingredient | Volume | Weight |
 |---|---|---|
-| Cookbook:Sugar/Powdered sugar | 2 Cookbook:Cup/cups | Cookbook:Gram/g |
+| Powdered sugar | 2 cups | g |
 | Salt | 1/8 teaspoon | 0.7 g |
 | Butter, softened | 3 Tablespoons | 40 g |
 | Milk | 2 Tablespoons | 30 g |

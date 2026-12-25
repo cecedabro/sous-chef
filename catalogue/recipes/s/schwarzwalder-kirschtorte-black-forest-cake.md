@@ -20,36 +20,36 @@ quality: "A"
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
 | **Shortcrust base** |  |  |  |
-| Cookbook:All-purpose flour/All-purpose flour |  | ¾ Cookbook:Cup/cup | 125 Cookbook:Gram/g |
-| Cookbook:Cocoa Powder/Cocoa powder |  | 1 Cookbook:Tsp/tsp | 10 g |
-| Cookbook:Baking Powder/Baking powder |  | ½ tsp | 3 g |
-| Cookbook:Sugar/Sugar |  | ¼ cup | 50 g |
-| Cookbook:Vanilla Sugar/Vanilla sugar | 1 packet | 2 tsp | 8 g |
-| Cookbook:Egg White/Egg white | 1 Cookbook:Each/ea. |  |  |
-| Cookbook:Butter/Butter, cut into pieces |  | ¼ cup | 50 g |
+| All-purpose flour |  | ¾ cup | 125 g |
+| Cocoa powder |  | 1 tsp | 10 g |
+| Baking powder |  | ½ tsp | 3 g |
+| Sugar |  | ¼ cup | 50 g |
+| Vanilla sugar | 1 packet | 2 tsp | 8 g |
+| Egg white | 1 ea. |  |  |
+| Butter, cut into pieces |  | ¼ cup | 50 g |
 | **Cake** |  |  |  |
-| Cookbook:Egg/Eggs | 3 Cookbook:Each/ea. |  |  |
-| Cookbook:Egg Yolk/Egg yolk | 1 ea. |  |  |
-| Warm water |  | 2 Cookbook:Tablespoon/tbsp |  |
-| Cookbook:Sugar/Sugar |  | ½ cup | 100 g |
-| Cookbook:Vanilla Sugar/Vanilla sugar | 1 packet | 2 tsp | 8 g |
-| Cookbook:Almond Oil/Bitter almond oil | 3 drops |  |  |
-| Ground Cookbook:Cinnamon/cinnamon |  | ⅛ tsp |  |
-| Cookbook:All-purpose flour/All-purpose flour |  | ½ cup | 75 g |
-| Cookbook:Cocoa Powder/Cocoa powder |  | 1 tbsp | 10 g |
-| Cookbook:Cornstarch/Cornstarch |  | 3 tbsp | 25 g |
-| Cookbook:Baking Powder/Baking powder |  | ½ tsp | 1½ g |
+| Eggs | 3 ea. |  |  |
+| Egg yolk | 1 ea. |  |  |
+| Warm water |  | 2 tbsp |  |
+| Sugar |  | ½ cup | 100 g |
+| Vanilla sugar | 1 packet | 2 tsp | 8 g |
+| Bitter almond oil | 3 drops |  |  |
+| Ground cinnamon |  | ⅛ tsp |  |
+| All-purpose flour |  | ½ cup | 75 g |
+| Cocoa powder |  | 1 tbsp | 10 g |
+| Cornstarch |  | 3 tbsp | 25 g |
+| Baking powder |  | ½ tsp | 1½ g |
 | **Filling** |  |  |  |
-| Cookbook:Cherry/Sour cherries, stoned | 1 can |  | 24 Cookbook:Ounce/oz (750 g) |
-| Cookbook:Sugar/Sugar |  | 6 tbsp | 80 g |
-| Cookbook:Cornstarch/Cornstarch |  | 5 tbsp | 40 g |
-| Cookbook:Kirsch/Kirschwasser |  | 2 tbsp |  |
-| Powdered Cookbook:Gelatine/gelatine |  | 2 tsp |  |
+| Sour cherries, stoned | 1 can |  | 24 oz (750 g) |
+| Sugar |  | 6 tbsp | 80 g |
+| Cornstarch |  | 5 tbsp | 40 g |
+| Kirschwasser |  | 2 tbsp |  |
+| Powdered gelatine |  | 2 tsp |  |
 | Cold water |  | 3 tbsp |  |
-| Cookbook:Heavy Cream/Heavy cream |  | 2 cups (500 Cookbook:Milliliter/ml) |  |
+| Heavy cream |  | 2 cups (500 ml) |  |
 | Vanilla sugar | 1 packet | 2 tsp | 8 g |
 | Sugar |  | 1 tbsp |  |
-| Shaved Cookbook:Chocolate/chocolate for garnish |  |  | 40 g (2 oz) |
+| Shaved chocolate for garnish |  |  | 40 g (2 oz) |
 | Glacé or maraschino cherries for decoration | 1 jar |  |  |
 
 ## Procedure

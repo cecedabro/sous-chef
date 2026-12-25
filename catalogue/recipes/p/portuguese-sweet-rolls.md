@@ -21,16 +21,16 @@ It doesn't matter whether you use instant, active dry, or fresh (cake) yeast; ju
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| Cookbook:All-purpose flour/All-purpose flour |  | 3 Cookbook:Cup/cups | 360 Cookbook:Gram/g |
-| Salt |  | 1 Cookbook:Teaspoon/teaspoon | 6 g |
-| Cookbook:Sugar/White sugar |  | ⅓ cup | 60 g |
-| Cookbook:Potato Flour/Potato flour (see notes) |  | ¼ cup | 45 g |
-| Cookbook:Yeast/Yeast (weight given for active dry yeast) | 1 packet | 1 scant tablespoon | 7 g |
-| Cookbook:Butter/Butter, room temperature | ¾ stick | 6 Cookbook:Tablespoon/tablespoons | 85 g |
-| Cookbook:Milk/Milk |  | ½ cup | 115 g |
-| Cookbook:Egg/Eggs | 2 Cookbook:Each/ea. |  | 100 g |
-| Cookbook:Vanilla/Vanilla extract (see notes) |  | 2 teaspoons | 10 g |
-| Cookbook:Lemon/Lemon oil (see notes) |  | ⅛–¼ teaspoon | 1–2 g |
+| All-purpose flour |  | 3 cups | 360 g |
+| Salt |  | 1 teaspoon | 6 g |
+| White sugar |  | ⅓ cup | 60 g |
+| Potato flour (see notes) |  | ¼ cup | 45 g |
+| Yeast (weight given for active dry yeast) | 1 packet | 1 scant tablespoon | 7 g |
+| Butter, room temperature | ¾ stick | 6 tablespoons | 85 g |
+| Milk |  | ½ cup | 115 g |
+| Eggs | 2 ea. |  | 100 g |
+| Vanilla extract (see notes) |  | 2 teaspoons | 10 g |
+| Lemon oil (see notes) |  | ⅛–¼ teaspoon | 1–2 g |
 | Warm water (see notes) |  | ¼ cup (2 fl oz) | 55 g |
 
 ## Equipment

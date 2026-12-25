@@ -14,7 +14,7 @@ quality: "A"
 
 **Potstickers** (锅贴 鍋貼 guōtiē; literally "pot stick") are a Northern Chinese-style dumpling popular as a street food, appetizer, or side order in Japanese and Chinese cuisine. This dish is often served on a dim sum menu, but may be offered independently. The filling for this dish usually contains pork (or chicken), cabbage, scallions, ginger, and sesame seed oil. The mixed filling is sealed into a dumpling wrapper, steamed in a wok, and then fried to crispness on one side in a shallow frying pan. The effect of the one crisp side of the dumpling is where it gets its English name of potsticker as it appears to have been stuck to the pot in which it was cooked. The potsticker is similar to the Japanese gyoza dumpling.
 
-Also see recipes for Cookbook:Gyoza and Cookbook:Pot Stickers (which has a nice pictorial).
+Also see recipes for Gyoza and Pot Stickers (which has a nice pictorial).
 
 ## Ingredients
 

@@ -22,17 +22,17 @@ This "wet-bottom" version is adapted from a recipe found in an old recipe scrapb
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
 | Pie crust |  |  |  |
-| Bottom Cookbook:Pie Crust/pie crust | 1 ea. | – | – |
+| Bottom pie crust | 1 ea. | – | – |
 | Streusel filling |  |  |  |
-| Cookbook:Butter/Butter, cold and cubed | 1 stick | ½ Cookbook:Cup/cup | 115 Cookbook:Gram/g |
-| Cookbook:All-purpose flour/All-purpose flour |  | 1½ cups | 180 Cookbook:Gram/g |
-| Cookbook:Sugar/Brown sugar, preferably dark |  | ½ cup | 100 g |
-| Ground Cookbook:Cinnamon/cinnamon |  | 1 Cookbook:Teaspoon/teaspoon | 3 g |
-| Ground Cookbook:Nutmeg/nutmeg |  | ½ teaspoon | 1 g |
+| Butter, cold and cubed | 1 stick | ½ cup | 115 g |
+| All-purpose flour |  | 1½ cups | 180 g |
+| Brown sugar, preferably dark |  | ½ cup | 100 g |
+| Ground cinnamon |  | 1 teaspoon | 3 g |
+| Ground nutmeg |  | ½ teaspoon | 1 g |
 | Molasses filling |  |  |  |
 | Boiling water |  | ¾ cup (6 fl oz) | 170 g |
-| Light unsulphured Cookbook:Molasses/molasses |  | ¾ cup | 250 g |
-| Cookbook:Baking Soda/Baking soda |  | ½ teaspoon | 3 g |
+| Light unsulphured molasses |  | ¾ cup | 250 g |
+| Baking soda |  | ½ teaspoon | 3 g |
 
 ## Equipment
 

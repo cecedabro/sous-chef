@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 
 | Basic foodstuffs | Dairy
 
-*This page is about the dairy ingredient. For the mixing technique, see Cookbook:Creaming*
+*This page is about the dairy ingredient. For the mixing technique, see Creaming*
 
 **Cream** is a high-fat liquid dairy product derived from milk before homogenization. The terms **cream** or **creme** are also used to refer to a variety of substances of thick high-fat products, such as chocolate cream, coconut cream, or whipped cream.
 

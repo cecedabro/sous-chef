@@ -23,12 +23,12 @@ This recipe is a variation on a recipe from King Arthur Flour.
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| Cookbook:All-purpose flour/All-purpose flour |  | 3½ Cookbook:Cup/cups | 425 Cookbook:Gram/g |
-| Salt |  | 1 Cookbook:Teaspoon/teaspoon | 6 g |
-| Cookbook:Sugar/White sugar |  | 1 Cookbook:Tablespoon/tablespoon | 13 g |
-| Cookbook:Butter/Butter, room temperature | ¼ stick | 2 tablespoons | 30 g |
-| Cookbook:Egg/Egg | 1 Cookbook:Each/ea. |  |  |
-| Cookbook:Yeast/Yeast (weight given for active dry yeast) | 1 packet | 1 scant tablespoon | 7 g |
+| All-purpose flour |  | 3½ cups | 425 g |
+| Salt |  | 1 teaspoon | 6 g |
+| White sugar |  | 1 tablespoon | 13 g |
+| Butter, room temperature | ¼ stick | 2 tablespoons | 30 g |
+| Egg | 1 ea. |  |  |
+| Yeast (weight given for active dry yeast) | 1 packet | 1 scant tablespoon | 7 g |
 | Warm water (see notes) |  | ¾–1 cup (6–8 fl oz) | 170–225 g |
 
 The recipe is easy to remember if you think of needing one of each of the seven ingredients:

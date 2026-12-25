@@ -11,7 +11,7 @@ The **kilogram** or **kilogramme** (old BE), or **kilo**, abbreviated **kg**, is
 
 | Kilograms | US customary measure |  |
 |---|---|---|
-| Cookbook:Pound/Pounds (lb) | Cookbook:Ounce/Ounces (oz) |  |
+| Pounds (lb) | Ounces (oz) |  |
 | .025 |  | ~1 |
 | .028409 |  | 1 |
 | .03 |  | ~1 |

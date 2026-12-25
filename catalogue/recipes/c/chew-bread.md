@@ -18,14 +18,14 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Butter/Butter | 1½ sticks | 12 Cookbook:Tablespoon/tablespoons | 170 Cookbook:Gram/g (⅜ Cookbook:Pound/lb) | 68% |
-| Cookbook:Egg/Eggs | 3 Cookbook:Each/ea. |  | 150 g | 60% |
-| Cookbook:Vanilla Extract/Vanilla extract |  | 1 Cookbook:Teaspoon/teaspoon | 4.2 g | 1.68% |
-| Cookbook:Brown Sugar/Light brown sugar | 1 box |  | 450 g (1 lb) | 180% |
-| Cookbook:Flour/Self-rising flour |  | 2 Cookbook:Cup/cups | 250 g | 100% |
-| Cookbook:Nut/Nuts |  | 1½ cups | 149–219 g | 59.4-87.6% |
+| Butter | 1½ sticks | 12 tablespoons | 170 g (⅜ lb) | 68% |
+| Eggs | 3 ea. |  | 150 g | 60% |
+| Vanilla extract |  | 1 teaspoon | 4.2 g | 1.68% |
+| Light brown sugar | 1 box |  | 450 g (1 lb) | 180% |
+| Self-rising flour |  | 2 cups | 250 g | 100% |
+| Nuts |  | 1½ cups | 149–219 g | 59.4-87.6% |
 | **Total** | **n/a** | **n/a** | **1173-1243 g** | **469-497%** |
 
 ## Procedure

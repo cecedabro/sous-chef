@@ -33,5 +33,5 @@ quality: "C"
 1. Reduce the heat to low, and stir in the sugar until it dissolves. Cook for about 2–5 minutes, then remove from the heat.
 1. Cool the soy milk, and remove any thin coating that may rise to the surface.
 
-Cookbook:Soy recipes
-Cookbook:Beverage recipes
+Soy recipes
+Beverage recipes

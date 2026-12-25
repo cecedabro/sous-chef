@@ -17,14 +17,14 @@ check: ["alcohol"]
 
 ## Ingredients
 
-| Ingredient | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Volume | Weight | Baker's % |
 |---|---|---|---|
-| Cookbook:Flour/Flour | 3 Cookbook:Cup/cups | 375 Cookbook:Gram/g | 100% |
-| Cookbook:Salt/Salt | 2 Cookbook:Teaspoon/teaspoons | 12 g | 3.2% |
-| Cookbook:Beer/Beer (warm is better) |  | 340.19 g (12 Cookbook:Ounce/ounces) | 90.72% |
-| Cookbook:Baking Powder/Baking powder | 3¾ teaspoons | 17.25 g | 4.6% |
-| Cookbook:Honey/Honey | 1–4 Cookbook:Tablespoon/tbsp | 21-84 g | 5.6–22.4% |
-| Cookbook:Oil and Fat/Oil for greasing |  |  |  |
+| Flour | 3 cups | 375 g | 100% |
+| Salt | 2 teaspoons | 12 g | 3.2% |
+| Beer (warm is better) |  | 340.19 g (12 ounces) | 90.72% |
+| Baking powder | 3¾ teaspoons | 17.25 g | 4.6% |
+| Honey | 1–4 tbsp | 21-84 g | 5.6–22.4% |
+| Oil for greasing |  |  |  |
 | **Total** |  | **765–828 g** | **204–221%** |
 
 ## Procedure

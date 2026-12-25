@@ -20,23 +20,23 @@ check: ["alcohol"]
 
 | Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Seedless cookbook: raisin/raisins |  |  | 2 Cookbook:Ounce/oz (57 Cookbook:Gram/g) | 12.6% |
-| cookbook: currant/Currants |  |  | 2 oz (57 g) | 12.6% |
-| Candied cookbook: citrus/citrus peel |  |  | 2 oz (57 g) | 12.6% |
-| Halved cookbook: cherry/maraschino cherries |  |  | 2 oz (57 g) | 12.6% |
-| Dark cookbook:rum/rum or Cookbook:Brandy/brandy |  | 4 Cookbook:Tablespoon/tbsp | 60 g | 13.2% |
-| cookbook: yeast/Yeast |  |  | ¾ oz (21 g) | 4.6% |
-| White granulated cookbook: sugar/sugar |  |  | 3 oz (85 g) | 18.7% |
+| Seedless raisins |  |  | 2 oz (57 g) | 12.6% |
+| Currants |  |  | 2 oz (57 g) | 12.6% |
+| Candied citrus peel |  |  | 2 oz (57 g) | 12.6% |
+| Halved maraschino cherries |  |  | 2 oz (57 g) | 12.6% |
+| Dark rum or brandy |  | 4 tbsp | 60 g | 13.2% |
+| Yeast |  |  | ¾ oz (21 g) | 4.6% |
+| White granulated sugar |  |  | 3 oz (85 g) | 18.7% |
 | Warm water |  | 1½ tbsp | 23 g | 5.1% |
-| cookbook: flour/Plain flour (or Cookbook:All-purpose flour/all-purpose flour) |  |  | 1 pound (454 g) | 100% |
-| Chopped cookbook: almond/almonds |  |  | 1½ oz (43 g) | 9.5% |
-| cookbook: milk/milk |  | 5 Cookbook:Fluid Ounce/fluid ounces | 148 g | 32.6% |
-| Grated cookbook: lemon/lemon zest |  | ½ | 10 g | 2.2% |
-| cookbook: salt/Salt |  | ¼ Cookbook:Teaspoon/tsp | 1 g | 0.2% |
-| Cookbook:Egg/Egg, well beaten | 1 ea. |  | 60 g | 13.2% |
-| cookbook: butter/Butter, diced and softened |  |  | 3 oz (85 g) |  |
+| Plain flour (or all-purpose flour) |  |  | 1 pound (454 g) | 100% |
+| Chopped almonds |  |  | 1½ oz (43 g) | 9.5% |
+| milk |  | 5 fluid ounces | 148 g | 32.6% |
+| Grated lemon zest |  | ½ | 10 g | 2.2% |
+| Salt |  | ¼ tsp | 1 g | 0.2% |
+| Egg, well beaten | 1 ea. |  | 60 g | 13.2% |
+| Butter, diced and softened |  |  | 3 oz (85 g) |  |
 | Butter, melted |  |  | 2 oz (57 g) |  |
-| cookbook: icing sugar/Icing sugar |  |  | ½ oz (14 g) | 3.1% |
+| Icing sugar |  |  | ½ oz (14 g) | 3.1% |
 | **Total** | n/a | n/a | **1289 g** | **283.9%** |
 
 ## Procedure

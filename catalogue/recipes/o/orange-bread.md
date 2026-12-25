@@ -17,18 +17,18 @@ This recipe for **orange bread**, originally called "Grandma-Ag's orange bread" 
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
 | **Component 1** |  |  |  |  |
-| Cookbook:Orange/Orange peel | 6 Cookbook:Each/ea. | 1 Cookbook:Cup/cup | 125 Cookbook:Gram/g | 35.7% |
-| Cookbook:White sugar/White sugar |  | ½ cup | 110 g | 31.4% |
-| Beaten Cookbook:Egg/egg | 1 ea. |  | 60 g | 17.1% |
-| Cookbook:White sugar/White sugar |  | 1 cup | 225 g | 64.3% |
-| Melted Cookbook:Butter/butter or Cookbook:Margarine/margarine |  | 3 Cookbook:Tablespoon/tablespoons | 45 g | 12.9% |
-| Cookbook:Baking Powder/Baking powder |  | 3½ Cookbook:Teaspoon/teaspoons | 14 g | 4.0% |
-| White Cookbook:Flour/all-purpose flour |  | 2½ cups | 350 g | 100% |
-| Cookbook:Milk/Milk |  | 1¼ cups | 310 g | 88.6% |
-| Cookbook:Salt/Salt |  | ½ teaspoon | 3 g | 0.9% |
+| Orange peel | 6 ea. | 1 cup | 125 g | 35.7% |
+| White sugar |  | ½ cup | 110 g | 31.4% |
+| Beaten egg | 1 ea. |  | 60 g | 17.1% |
+| White sugar |  | 1 cup | 225 g | 64.3% |
+| Melted butter or margarine |  | 3 tablespoons | 45 g | 12.9% |
+| Baking powder |  | 3½ teaspoons | 14 g | 4.0% |
+| White all-purpose flour |  | 2½ cups | 350 g | 100% |
+| Milk |  | 1¼ cups | 310 g | 88.6% |
+| Salt |  | ½ teaspoon | 3 g | 0.9% |
 | **Total** | **n/a** | **n/a** | **1242 g** | **354.9%** |
 
 ## Procedure

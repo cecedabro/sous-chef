@@ -1,6 +1,7 @@
 # The plan: one kitchen app, with the AI inside it
 
-25 December 2026. **Proposal, nothing here is built.** It builds on [what makes a great cook](01-what-makes-a-great-cook.md) and
+25 December 2026, updated 26 December. **Agreed: an own app, simple stock tracking, web app first. The fridge screen is parked.** A first ingredient
+list exists; the app does not. What we learned from others, and the data model: [what others built](04-what-others-built.md). It builds on [what makes a great cook](01-what-makes-a-great-cook.md) and
 [building it into a local model](02-building-it-into-a-local-model.md).
 
 ## In short
@@ -211,7 +212,7 @@ Each step is usable on its own, so you can stop anywhere.
 | **3. AI test** | The 40 tasks from document 2, plain model against chef prompt. Can run next to steps 1 and 2 | We know how good "just ask" is |
 | **4. AI builder** | Tools, workflows and checker; "New dish" and "Use it up" | Zero safety errors, and it beats the plain prompt in your blind choices |
 | **5. Weekly check and cuisine map** | Food groups, then nutrients | The numbers match a week worked out by hand |
-| **6. Fridge screen** | Large-button page on the Pi | It shows the same data as your phone |
+| **6. Fridge screen** | *Parked on 26 December* | |
 
 Step 2 is the real test. If the pantry is not kept up without AI, the AI will not save it, and we should make input easier first.
 

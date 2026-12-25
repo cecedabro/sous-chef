@@ -36,17 +36,17 @@ If you have too much starter on hand and want to use it up instead of giving it 
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| Sourdough starter |  | 1–2 Cookbook:Cup/cups |  |
-| Cookbook:Vegetable Oil/Vegetable oil or another neutral-flavored oil |  | ⅔ cup | 130 g |
-| Cookbook:White Sugar/White sugar |  | 1 cup | 200 g |
-| Cookbook:Egg/Eggs | 3 ea. |  | 150 g |
-| Cookbook:All-purpose flour/All-purpose flour |  | 2 cups | 240 g |
-| Cookbook:Baking Soda/Baking soda |  | ½ Cookbook:Teaspoon/teaspoon | 3 g |
-| Cookbook:Baking Powder/Baking powder |  | 1¼ teaspoons | 5 g |
-| Cookbook:Salt/Salt |  | ¼ teaspoon |  |
-| Ground Cookbook:Cinnamon/cinnamon |  | 1½ teaspoons | 8 g |
-| Cookbook:Raisin/Raisins (optional; any color) |  | ½ cup | 75 g |
-| Chopped Cookbook:Nuts and Seeds/nuts, such as Cookbook:Walnuts/walnuts or Cookbook:Pecan/pecans (optional) |  | ½ cup | 60 g |
+| Sourdough starter |  | 1–2 cups |  |
+| Vegetable oil or another neutral-flavored oil |  | ⅔ cup | 130 g |
+| White sugar |  | 1 cup | 200 g |
+| Eggs | 3 ea. |  | 150 g |
+| All-purpose flour |  | 2 cups | 240 g |
+| Baking soda |  | ½ teaspoon | 3 g |
+| Baking powder |  | 1¼ teaspoons | 5 g |
+| Salt |  | ¼ teaspoon |  |
+| Ground cinnamon |  | 1½ teaspoons | 8 g |
+| Raisins (optional; any color) |  | ½ cup | 75 g |
+| Chopped nuts, such as walnuts or pecans (optional) |  | ½ cup | 60 g |
 
 ## Procedure
 

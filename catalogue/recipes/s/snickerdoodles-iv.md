@@ -46,8 +46,8 @@ quality: "A"
 
 ## Alternate recipes
 
-- Cookbook:Snickerdoodles (Boston Globe)
-- Cookbook:Snickerdoodles (Idaho Daily Statesman)
-- Cookbook:Snickerdoodles (Alternate 1)
-- Cookbook:Snickerdoodles (Alternate 2)
-- Cookbook:Snickerdoodles (Alternate 3)
+- Snickerdoodles (Boston Globe)
+- Snickerdoodles (Idaho Daily Statesman)
+- Snickerdoodles (Alternate 1)
+- Snickerdoodles (Alternate 2)
+- Snickerdoodles (Alternate 3)

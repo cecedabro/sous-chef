@@ -14,17 +14,17 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Frozen, chopped Cookbook:Broccoli/broccoli | 1 package | 10 Cookbook:Ounce/ounces | 283.5 Cookbook:Gram/g | 154.28% |
-| Cookbook:Flour/All-purpose flour |  | ¾ Cookbook:Cup/cup | 93.75 g | 51% |
-| Cookbook:Whole Wheat Flour/Whole wheat flour |  | ¾ cup | 90 g | 49% |
-| Cookbook:Baking Powder/Baking powder |  | 1 Cookbook:Tablespoon/tbsp | 13.8 g | 7.51% |
-| Cookbook:Garlic Powder/Garlic powder |  | ½ Cookbook:Teaspoon/tsp | 1.55 g | 0.84% |
-| Cookbook:Salt/Salt |  | ¼ tsp | 1.5 g | 0.82% |
-| Cookbook:Margarine/Margarine |  | 3 tbsp | 42 g | 22.86% |
-| Skim Cookbook:Milk/milk |  | 115 Cookbook:Milliliter/ml | 119 g | 64.76% |
-| Shredded low fat Cookbook:Cheddar Cheese/cheddar cheese |  |  | 3 ounces (90 g) | 49% |
+| Frozen, chopped broccoli | 1 package | 10 ounces | 283.5 g | 154.28% |
+| All-purpose flour |  | ¾ cup | 93.75 g | 51% |
+| Whole wheat flour |  | ¾ cup | 90 g | 49% |
+| Baking powder |  | 1 tbsp | 13.8 g | 7.51% |
+| Garlic powder |  | ½ tsp | 1.55 g | 0.84% |
+| Salt |  | ¼ tsp | 1.5 g | 0.82% |
+| Margarine |  | 3 tbsp | 42 g | 22.86% |
+| Skim milk |  | 115 ml | 119 g | 64.76% |
+| Shredded low fat cheddar cheese |  |  | 3 ounces (90 g) | 49% |
 | **Total** |  | **n/a** | **735.09 g** | **400%** |
 
 ## Procedure

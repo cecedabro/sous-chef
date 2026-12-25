@@ -271,7 +271,8 @@ def table(m):
     rows = [r for r in rows if any(r)]
     if not rows: return ''
     w = max(map(len, rows)); rows = [r + [''] * (w - len(r)) for r in rows]
-    f = lambda r: '| ' + ' | '.join(c.replace('|', '/') for c in r) + ' |'
+    link = lambda c: re.sub(r'\[\[(?:[^\]|]*\|)?([^\]]*)\]\]', r'\1', c)      # links first: their | is not a cell border
+    f = lambda r: '| ' + ' | '.join(link(c).replace('|', '/') for c in r) + ' |'
     return '\n\n' + '\n'.join([f(rows[0]), '|' + '---|' * w] + [f(r) for r in rows[1:]]) + '\n\n'
 
 def wiki(x):
@@ -289,6 +290,7 @@ def wiki(x):
         y = re.sub(r'\{\{((?:[^{}]|\{(?!\{)|\}(?!\}))*)\}\}', lambda m: tpl(m[1], meta), x)
         if y == x: break
         x = y
+    x = re.sub(r'\[\[Cookbook:([^\]|]+)\]\]', r'[[Cookbook:\1|\1]]', x)
     x = re.sub(r'(?ms)^[:*#\s]*\{\|.*?^\s*\|\}', table, x)
     x = re.sub(r'\[\[(?:[^\]|]*\|)?([^\]]*)\]\]', r'\1', x); x = re.sub(r'\[(?:https?:)?//\S+ ([^\]]+)\]', r'\1', x); x = re.sub(r'\[https?://\S+\]', '', x)
     x = re.sub(r'<br ?/?>', ' ', x, flags=re.I); x = re.sub(r'<li>', '\n* ', x); x = re.sub(r'</?[a-zA-Z][^>]*>', '', x); x = html.unescape(x)

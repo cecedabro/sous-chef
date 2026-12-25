@@ -11,7 +11,7 @@ The **gram** or **gramme** (old BE), abbreviated **g**, is a unit of weight. It 
 
 | Grams | US customary measure |
 |---|---|
-| 25 | ~1 Cookbook:Ounce/oz |
+| 25 | ~1 oz |
 | 28.409 | 1 oz |
 | 30 | ~1 oz |
 | 50 | ~2 oz |
@@ -20,7 +20,7 @@ The **gram** or **gramme** (old BE), abbreviated **g**, is a unit of weight. It 
 | 75 | ~3 oz |
 | 85.227 | 3 oz |
 | 90 | ~3 oz |
-| 100 | ~4 oz = ~¼ Cookbook:Pound/lb |
+| 100 | ~4 oz = ~¼ lb |
 | 113.63 | 4 oz = ¼ lb |
 | 120 | ~4 oz = ~¼ lb |
 | 125 | ~4 oz = ~¼ lb |

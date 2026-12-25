@@ -132,7 +132,7 @@ Source: [Cuisine of Puerto Rico](https://en.wikibooks.org/wiki/Cookbook:Cuisine_
 
 - Frijoles negros (black bean soup)
 - Asopao (chicken soup)
-- Cookbook:Sopón de pescado (fish soup)
+- Sopón de pescado (fish soup)
 
 ### Main Courses
 

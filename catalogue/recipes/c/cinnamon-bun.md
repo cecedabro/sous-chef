@@ -20,22 +20,22 @@ A **cinnamon bun** (or a **cinnamon roll**) is a type of pastry made with cinnam
 | Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
 | **Pastry** |  |  |  |  |
-| Cookbook:Flour/All-purpose flour |  | 2 Cookbook:Cup/cups | 250 Cookbook:Gram/g | 100% |
-| Cookbook:Baking Powder/Baking powder |  | 4 Cookbook:Teaspoon/teaspoons | 18.4 g | 7.36% |
-| Cookbook:Salt/Salt |  | 1 Cookbook:Teaspoon/teaspoon | 6 g | 2.4% |
-| Cookbook:Shortening/Shortening |  | ½ Cookbook:Cup/cup | 102.5 g | 41% |
-| Cookbook:Milk/Milk |  | ¾ Cookbook:Cup/cup | 183 g | 73.2% |
+| All-purpose flour |  | 2 cups | 250 g | 100% |
+| Baking powder |  | 4 teaspoons | 18.4 g | 7.36% |
+| Salt |  | 1 teaspoon | 6 g | 2.4% |
+| Shortening |  | ½ cup | 102.5 g | 41% |
+| Milk |  | ¾ cup | 183 g | 73.2% |
 | **Total** |  | **n/a** | **560 g** | **224%** |
 | **Filling** |  |  |  |  |
-| Cookbook:Brown Sugar/Brown sugar |  | ¾ Cookbook:Cup/cup | 165 g | 76.74% |
-| Cookbook:White Sugar/White sugar |  | ¼ Cookbook:Cup/cup | 50 g | 23.26% |
-| Cookbook:Cinnamon/Cinnamon |  | 2 Cookbook:Teaspoon/teaspoons | 5.2 g | 2.42% |
-| Cookbook:Salt/Salt | 1 Cookbook:Pinch/pinch |  | 0.375 g | 0.17% |
-| Cookbook:Butter/Butter, melted |  | 1 Cookbook:Tablespoon/tablespoon | 14.2 g | 6.6% |
+| Brown sugar |  | ¾ cup | 165 g | 76.74% |
+| White sugar |  | ¼ cup | 50 g | 23.26% |
+| Cinnamon |  | 2 teaspoons | 5.2 g | 2.42% |
+| Salt | 1 pinch |  | 0.375 g | 0.17% |
+| Butter, melted |  | 1 tablespoon | 14.2 g | 6.6% |
 | **Total** | **n/a** | **n/a** | **235 g** | **109%** |
 | **Topping** |  |  |  |  |
-| Cookbook:Icing Sugar/Icing sugar |  | 1 Cookbook:Cup/cup | 120 g | 100% |
-| Cookbook:Cream/Cream, Cookbook:Milk/milk, or water |  | 1 Cookbook:Tablespoon/tablespoon | 15 g | 12.5% |
+| Icing sugar |  | 1 cup | 120 g | 100% |
+| Cream, milk, or water |  | 1 tablespoon | 15 g | 12.5% |
 | **Total** | **n/a** | **n/a** | **135 g** | **113%** |
 
 ## Procedure

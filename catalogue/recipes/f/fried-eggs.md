@@ -38,7 +38,7 @@ quality: "B"
 ## Notes, tips, and variations
 
 - It often considered a cardinal sin to allow the yolk of an egg to break (although some prefer fried eggs with broken yolks). If the cook ensures that the eggs are fresh the yolks will be more 'pert', and less liable to break.
-- For sunny side-up eggs, do not flip the eggs -- see Cookbook:Fried Eggs (Olive Oil-basted). Use a slightly lower heat, and cover the pan with a lid for some of the cooking period. An ideal sunny side-up has a runny yolk, but the white should be cooked.
+- For sunny side-up eggs, do not flip the eggs -- see Fried Eggs (Olive Oil-basted). Use a slightly lower heat, and cover the pan with a lid for some of the cooking period. An ideal sunny side-up has a runny yolk, but the white should be cooked.
 - Uncooked egg white (often called jelly) is normally unwanted and less-preferred than a partially cooked yolk, so err on the side of overcooking rather than undercooking the eggs.
 - For a richer taste, try sprinkling the egg with grated Parmesan or freshly-chopped basil and chives.
 - When frying eggs for sandwiches, rolls or wraps, it is often a good idea to break the yolks. This increases the coverage of yolk so that every bite gets some yolk, and it prevents uncooked yolk dripping out.

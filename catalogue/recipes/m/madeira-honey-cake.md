@@ -18,23 +18,23 @@ This is the recipe for the traditional **Madeira Honey Cake**, usually made on C
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Dough/Bread dough from the baker's shop |  |  | 9 Cookbook:Ounce/ounces (250 Cookbook:Gram/g) | 10% |
-| Cookbook:Baking Soda/Baking soda, dissolved in the wine |  | 5 Cookbook:Tablespoon/tablespoons | 69 g | 2.76% |
-| Cookbook:Madeira/Madeira wine |  | 1 Cookbook:Cup/cup | 240 g | 9.58% |
-| Cookbook:Molasses/Molasses |  | 1.8 Cookbook:Liter/L | 92 ounces (2560 g) | 102% |
-| Cookbook:Pork/Pork fat |  |  | 27 ounces (750 g) | 30% |
-| Cookbook:Butter/Butter |  |  | 18 ounces (500 g) | 20% |
-| Cookbook:Flour/Flour |  |  | 90 ounces (2500 g) | 100% |
-| White granulated Cookbook:Sugar/sugar |  |  | 36 ounces (1000 g) | 40% |
-| Candied Cookbook:Lemon/lemon peel, cut into cubes |  |  | 1.8 ounces (50 g) | 2% |
-| *Erva-doce* (Cookbook:Anise/anise, ground and sifted) |  |  | 0.9 ounce (25 g) | 1% |
-| Cookbook:Cinnamon/Cinnamon |  |  | 1.8 ounces (50 g) | 2% |
-| Ground Cookbook:Clove/cloves |  |  | 0.9 ounce (25 g) | 1% |
-| Cookbook:Walnut/Walnuts, cut into halves |  |  | 18 ounces (500 g) | 20% |
-| Ground Cookbook:Almond/almonds |  |  | 9 ounces (250 g) | 10% |
-| Cookbook:Orange/Oranges, juiced and Cookbook:Zest/zested | 4 Cookbook:Each/ea. |  | 392 g | 15.68% |
+| Bread dough from the baker's shop |  |  | 9 ounces (250 g) | 10% |
+| Baking soda, dissolved in the wine |  | 5 tablespoons | 69 g | 2.76% |
+| Madeira wine |  | 1 cup | 240 g | 9.58% |
+| Molasses |  | 1.8 L | 92 ounces (2560 g) | 102% |
+| Pork fat |  |  | 27 ounces (750 g) | 30% |
+| Butter |  |  | 18 ounces (500 g) | 20% |
+| Flour |  |  | 90 ounces (2500 g) | 100% |
+| White granulated sugar |  |  | 36 ounces (1000 g) | 40% |
+| Candied lemon peel, cut into cubes |  |  | 1.8 ounces (50 g) | 2% |
+| *Erva-doce* (anise, ground and sifted) |  |  | 0.9 ounce (25 g) | 1% |
+| Cinnamon |  |  | 1.8 ounces (50 g) | 2% |
+| Ground cloves |  |  | 0.9 ounce (25 g) | 1% |
+| Walnuts, cut into halves |  |  | 18 ounces (500 g) | 20% |
+| Ground almonds |  |  | 9 ounces (250 g) | 10% |
+| Oranges, juiced and zested | 4 ea. |  | 392 g | 15.68% |
 | **Total** | **n/a** | **n/a** | **9160 g** | **366%** |
 
 ## Procedure

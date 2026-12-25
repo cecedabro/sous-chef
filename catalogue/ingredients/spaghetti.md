@@ -15,24 +15,24 @@ Spaghetti are very long and thin, with a circular cross-section. It is typically
 
 ## Recipes
 
-- Cookbook:Spaghetti alla Puttanesca
-- Cookbook:Spaghetti with Clams in White Wine Sauce
-- Cookbook:Black-Peppered Chicken Spaghetti
-- Cookbook:Salmon Spaghetti
-- Cookbook:Spaghetti alle Vongole
-- Cookbook:Spaghetti and Meatballs
-- Cookbook:Spaghetti Bake
-- Cookbook:Spaghetti alla Carbonara
-- Cookbook:Simple Spaghetti
-- Cookbook:Spaghetti and Beans
-- Cookbook:Stirfry Jollof Spaghetti
-- Cookbook:Spaghetti with Meat Sauce (Naporitan)
-- Cookbook:Spaghetti Aglio e Olio
-- Cookbook:Prawn and Vegetable Spaghetti
-- Cookbook:Native Jollof Spaghetti
-- Cookbook:Spaghetti with Bolognese Meat Sauce
-- Cookbook:Stir-Fry Chicken Spaghetti
-- Cookbook:Spaghetti a la Monegasque
-- Cookbook:Simple Italian Sausage Spaghetti Dinner
-- Cookbook:Pasta with Vegetables
-- Cookbook:Pasta with Sausage
+- Spaghetti alla Puttanesca
+- Spaghetti with Clams in White Wine Sauce
+- Black-Peppered Chicken Spaghetti
+- Salmon Spaghetti
+- Spaghetti alle Vongole
+- Spaghetti and Meatballs
+- Spaghetti Bake
+- Spaghetti alla Carbonara
+- Simple Spaghetti
+- Spaghetti and Beans
+- Stirfry Jollof Spaghetti
+- Spaghetti with Meat Sauce (Naporitan)
+- Spaghetti Aglio e Olio
+- Prawn and Vegetable Spaghetti
+- Native Jollof Spaghetti
+- Spaghetti with Bolognese Meat Sauce
+- Stir-Fry Chicken Spaghetti
+- Spaghetti a la Monegasque
+- Simple Italian Sausage Spaghetti Dinner
+- Pasta with Vegetables
+- Pasta with Sausage

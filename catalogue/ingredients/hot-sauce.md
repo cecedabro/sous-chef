@@ -20,7 +20,7 @@ Fresh chiles are very common, but reconstituted dried chiles may also be used in
 | Louisiana-style | Tabasco, cayenne | Bright red, thin, and vinegary; often fermented; may feature other flavors and aromatics, such as garlic. | Tabasco, Texas Pete, Frank's RedHot, Crystal |
 | New Mexican-style | New Mexico chiles (Anaheim, Rio Grande, Pueblo, Hatch) | Green or red; vinegar is atypical; often thickened with flour; may contain meaty broth or stock. |  |
 | Picante/Mexican-style |  | Less acidic; similar texture to Louisiana-style, if a little thicker; often includes tomatoes and aromatics; chiles may be smoked. | Cholula, Valentina, Tapatio |
-| Caribbean | Scotch bonnet, habanero | Very hot and sometimes vinegary; may include other aromatics; some, like those from the Virgin Islands, include Cookbook:Mustard/mustard. |  |
+| Caribbean | Scotch bonnet, habanero | Very hot and sometimes vinegary; may include other aromatics; some, like those from the Virgin Islands, include mustard. |  |
 | Ají | Ají, jalapeño, serrano | Thin texture; acidity from lime or vinegar; usually green, with aromatic herbs; similar to chimichurri. |  |
 
 ## Selection and storage

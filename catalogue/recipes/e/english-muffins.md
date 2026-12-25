@@ -17,16 +17,16 @@ These are a favourite for breakfast, with butter or jelly on top.
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Warm Cookbook:Milk/milk (105–115 °F / 41–46 °C) |  | 1 Cookbook:Cup/cup | 250 Cookbook:Gram/g | 31.3% |
-| Cookbook:Sugar/Sugar |  | 2 Cookbook:Tablespoon/tablespoons | 26 g | 3.3% |
-| Cookbook:Salt/Salt |  | 1 Cookbook:Teaspoon/teaspoon | 6 g | 0.8% |
-| Cookbook:Margarine/margarine |  | 3 Cookbook:Tablespoon/tablespoons | 45 g | 5.6% |
-| Warm Cookbook:Water/water (105–115 °F / 41–46 °C) |  | 1 Cookbook:Cup/cup | 250 g | 31.3% |
-| Cookbook:Yeast/Active dry yeast | 1 package |  | 14 g | 1.8% |
-| Cookbook:Flour/Flour |  | *c.* 6 cups | 800 g | 100% |
-| Cookbook:Cornmeal/cornmeal |  | 2 tablespoons | 20 g | 2.5% |
+| Warm milk (105–115 °F / 41–46 °C) |  | 1 cup | 250 g | 31.3% |
+| Sugar |  | 2 tablespoons | 26 g | 3.3% |
+| Salt |  | 1 teaspoon | 6 g | 0.8% |
+| margarine |  | 3 tablespoons | 45 g | 5.6% |
+| Warm water (105–115 °F / 41–46 °C) |  | 1 cup | 250 g | 31.3% |
+| Active dry yeast | 1 package |  | 14 g | 1.8% |
+| Flour |  | *c.* 6 cups | 800 g | 100% |
+| cornmeal |  | 2 tablespoons | 20 g | 2.5% |
 | **Total** | **n/a** | **n/a** | **1411 g** | **176.4%** |
 
 ## Procedure

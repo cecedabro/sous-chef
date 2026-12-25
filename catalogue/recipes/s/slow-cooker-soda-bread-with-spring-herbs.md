@@ -16,18 +16,18 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Flour/Self-rising flour |  | 1¾ Cookbook:Cup/cups | 250 Cookbook:Gram/g | 50% |
-| Cookbook:Whole Wheat Flour/Whole wheat flour |  | 1¾ cups | 250 g | 50% |
-| Cold Cookbook:butter/butter, Cookbook:Dice/diced |  | 1 Cookbook:Tablespoon/tablespoon | 15 g | 3% |
-| Cookbook:Salt/Salt |  | ¾ Cookbook:Teaspoon/teaspoon | 5 g | 1% |
-| White granulated Cookbook:Sugar/sugar |  | 1 teaspoon | 4 g | 0.8% |
-| Cookbook:Baking soda/Baking soda |  | 1½ teaspoons | 6 g | 1.2% |
-| Cookbook:Chives/Chives, finely snipped |  | ¼ cup | 20 g | 4% |
-| Finely Cookbook:Chopping/chopped Cookbook:Parsley/parsley or Cookbook:Dill/dill |  | ¼ cup | 20 g | 4% |
-| Cookbook:Buttermilk/Buttermilk |  | 1 cup plus 2 tablespoons | 280 g | 56% |
-| Cookbook:Milk/Milk |  | ½ cup | 125 g | 25% |
+| Self-rising flour |  | 1¾ cups | 250 g | 50% |
+| Whole wheat flour |  | 1¾ cups | 250 g | 50% |
+| Cold butter, diced |  | 1 tablespoon | 15 g | 3% |
+| Salt |  | ¾ teaspoon | 5 g | 1% |
+| White granulated sugar |  | 1 teaspoon | 4 g | 0.8% |
+| Baking soda |  | 1½ teaspoons | 6 g | 1.2% |
+| Chives, finely snipped |  | ¼ cup | 20 g | 4% |
+| Finely chopped parsley or dill |  | ¼ cup | 20 g | 4% |
+| Buttermilk |  | 1 cup plus 2 tablespoons | 280 g | 56% |
+| Milk |  | ½ cup | 125 g | 25% |
 | **Total** |  | **n/a** | **975 g** | **195%** |
 
 ## Procedure

@@ -26,19 +26,19 @@ This cake has three layers that are prepared separately. Three ingredients (butt
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
 | **Streusel** |  |  |  |
-| Cookbook:Butter/Butter, cold |  | ¾ Cookbook:Cup/cup | 175 Cookbook:Gram/g |
-| White granulated Cookbook:Sugar/sugar |  | ½ cup | 125 g |
-| Cookbook:Cinnamon/Cinnamon |  | 1 Cookbook:Teaspoon/tsp (5 Cookbook:Milliliter/ml) | 2.5 g |
-| All-purpose Cookbook:Flour/flour |  | 2 cups | 250 g |
+| Butter, cold |  | ¾ cup | 175 g |
+| White granulated sugar |  | ½ cup | 125 g |
+| Cinnamon |  | 1 tsp (5 ml) | 2.5 g |
+| All-purpose flour |  | 2 cups | 250 g |
 | **Filling** |  |  |  |
-| Large Cookbook:Apple/apples | 3–4 Cookbook:Each/ea. |  |  |
+| Large apples | 3–4 ea. |  |  |
 | **Cake** |  |  |  |
-| Cookbook:Butter/Butter, slightly softened |  | 1¼ cups | 300 g |
-| White granulated Cookbook:Sugar/sugar |  | 1¼ cups | 300 g |
-| Vanilla extract |  | 1 Cookbook:Tablespoon/Tbsp (15 ml) |  |
-| Cookbook:Egg/Eggs, at room temperature | 6 ea. |  |  |
-| Cookbook:Baking Powder/Baking powder |  | 1 tsp (5 ml) |  |
-| All-purpose Cookbook:Flour/flour |  | 4¼ cups | 500 g |
+| Butter, slightly softened |  | 1¼ cups | 300 g |
+| White granulated sugar |  | 1¼ cups | 300 g |
+| Vanilla extract |  | 1 Tbsp (15 ml) |  |
+| Eggs, at room temperature | 6 ea. |  |  |
+| Baking powder |  | 1 tsp (5 ml) |  |
+| All-purpose flour |  | 4¼ cups | 500 g |
 
 ## Special equipment
 

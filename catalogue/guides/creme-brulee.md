@@ -37,6 +37,6 @@ After the custard has been baked, it must be cooled. During this period, it can 
 
 ## Recipes
 
-- Cookbook:Crème Brûlée I
-- Cookbook:Crème Brûlée II
-- Cookbook:Crème Brûlée III
+- Crème Brûlée I
+- Crème Brûlée II
+- Crème Brûlée III

@@ -35,13 +35,13 @@ Yogurt can also be used as a garnish for savoury food, particularly in the Middl
 
 ### List of Indian recipes using curd:
 
-- Cookbook:Grape Lassi
-- Cookbook:Raita
-- Cookbook:Hyderabadi Marag
-- Cookbook:Sev Puri
-- Cookbook:Biryani
-- Cookbook:Yogurt Curry Soup (Kadhi)
-- Cookbook:Dahi Baingana
+- Grape Lassi
+- Raita
+- Hyderabadi Marag
+- Sev Puri
+- Biryani
+- Yogurt Curry Soup (Kadhi)
+- Dahi Baingana
 
 ## Sources
 

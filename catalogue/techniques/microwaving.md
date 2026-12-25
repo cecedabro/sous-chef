@@ -80,18 +80,18 @@ The figures given in the table are approximations for small changes, and should 
 
 ## Microwave Recipes for Basic Foods
 
-- Cookbook:Microwave 1 2 3 cake
-- Cookbook:Microwave Chocolate Cake
-- Cookbook:Microwave Chocolate Pudding
-- Cookbook:Mirliton casserole
-- Cookbook:Microwave Peanut Brittle
-- Cookbook:Microwave Quesdilla
+- Microwave 1 2 3 cake
+- Microwave Chocolate Cake
+- Microwave Chocolate Pudding
+- Mirliton casserole
+- Microwave Peanut Brittle
+- Microwave Quesdilla
 - Rice: Bismati
 - Rice: Rissotto
 
 ## See Also
 
-- Cookbook:Microwave Oven
+- Microwave Oven
 - :Category:Microwave recipes
 
 ## External Links

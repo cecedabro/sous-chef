@@ -34,34 +34,34 @@ The following table lists some common components of gluten-free flour blends and
 | **Component** | **Function** | **Best for...** | **Substitute with...** | **Considerations** |
 |---|---|---|---|---|
 | Grain flours |  |  |  |  |
-| Cookbook:Rice Flour/Rice flour | Neutral flavor; adds bulk; sweet rice flour is high in starch and a good binder |  |  | Can lead to sandy, gritty texture; sweet/glutinous rice flour is stretchier and stickier than regular; brown rice flour has more fiber and protein |
-| Cookbook:Oat Flour/Oat flour | Nice balance of starch, fat, and protein; adds viscosity; neutral flavor |  | Sorghum flour | Needs higher hydration; not tolerated by everyone with Celiac disease |
-| Cookbook:Millet/Millet flour | Neutral flavor; adds starch and protein |  |  | Excess leads to starchy flavor and mealy texture; good in crispy products |
-| Cookbook:Sorghum/Sorghum flour | Mild flavor; good amount of protein |  | Oat flour | >30–50% causes brittleness |
-| Cookbook:Buckwheat/Buckwheat flour | Fiber adds viscosity |  |  | Strong flavor |
-| Cookbook:Pulses/Pulse flour | High in protein |  |  | Strong flavor |
-| Cookbook:Teff/Teff flour | Adds protein |  |  | Strong flavor, "heavy" |
+| Rice flour | Neutral flavor; adds bulk; sweet rice flour is high in starch and a good binder |  |  | Can lead to sandy, gritty texture; sweet/glutinous rice flour is stretchier and stickier than regular; brown rice flour has more fiber and protein |
+| Oat flour | Nice balance of starch, fat, and protein; adds viscosity; neutral flavor |  | Sorghum flour | Needs higher hydration; not tolerated by everyone with Celiac disease |
+| Millet flour | Neutral flavor; adds starch and protein |  |  | Excess leads to starchy flavor and mealy texture; good in crispy products |
+| Sorghum flour | Mild flavor; good amount of protein |  | Oat flour | >30–50% causes brittleness |
+| Buckwheat flour | Fiber adds viscosity |  |  | Strong flavor |
+| Pulse flour | High in protein |  |  | Strong flavor |
+| Teff flour | Adds protein |  |  | Strong flavor, "heavy" |
 | Starches |  |  |  |  |
-| Cookbook:Cornstarch/Cornstarch | Binds water and thickens; adds crispness and flakiness to pie crust |  | Arrowroot starch | Absorbs less liquid than other starches; can be dry and powdery |
-| Cookbook:Potato Starch/Potato starch | Adds tenderness and moisture; binds |  |  | Excess causes heaviness; best in high-moisture applications like muffins |
-| Cookbook:Tapioca Starch/Tapioca starch | Adds elasticity and structure |  |  | Excess causes high level of chewiness |
-| Cookbook:Arrowroot/Arrowroot starch |  |  |  |  |
+| Cornstarch | Binds water and thickens; adds crispness and flakiness to pie crust |  | Arrowroot starch | Absorbs less liquid than other starches; can be dry and powdery |
+| Potato starch | Adds tenderness and moisture; binds |  |  | Excess causes heaviness; best in high-moisture applications like muffins |
+| Tapioca starch | Adds elasticity and structure |  |  | Excess causes high level of chewiness |
+| Arrowroot starch |  |  |  |  |
 | Modified tapioca starch (e.g. Expandex) |  |  |  | Good for yeasted breads, improves dough handling |
 | Nut flours |  |  |  |  |
-| Cookbook:Almond Flour/Almond flour | Mild flavor; high in protein and fat; contributes moisture, structure, and tenderness |  |  | In excess densifies crumb |
-| Cookbook:Chestnut/Chestnut flour |  |  |  | High in starch for a nut flour |
-| Cookbook:Coconut/Coconut flour | High in fiber and fat; dry and absorbent |  |  |  |
+| Almond flour | Mild flavor; high in protein and fat; contributes moisture, structure, and tenderness |  |  | In excess densifies crumb |
+| Chestnut flour |  |  |  | High in starch for a nut flour |
+| Coconut flour | High in fiber and fat; dry and absorbent |  |  |  |
 | Binders |  |  |  |  |
-| Cookbook:Xanthan Gum/Xanthan gum | Binds water; reinforces protein network; thickens |  |  |  |
-| Cookbook:Guar Gum/Guar gum | Binds water; reinforces protein network; thickens |  |  |  |
-| Powdered Cookbook:Psyllium/psyllium husk | Binds water; reinforces protein network; creates open crumb; improves rise; adds chew and elasticity | Yeasted doughs and pasta |  |  |
+| Xanthan gum | Binds water; reinforces protein network; thickens |  |  |  |
+| Guar gum | Binds water; reinforces protein network; thickens |  |  |  |
+| Powdered psyllium husk | Binds water; reinforces protein network; creates open crumb; improves rise; adds chew and elasticity | Yeasted doughs and pasta |  |  |
 | Flaxseed | Absorbs water and binds |  |  |  |
-| Cookbook:Chia Seed/Chia seed | Absorbs water and binds; adds stretchiness |  |  |  |
-| Cookbook:Gelatin/Gelatin | Adds protein; binds water |  |  |  |
-| Cookbook:Pectin/Pectin | Binds water |  |  |  |
+| Chia seed | Absorbs water and binds; adds stretchiness |  |  |  |
+| Gelatin | Adds protein; binds water |  |  |  |
+| Pectin | Binds water |  |  |  |
 | Other |  |  |  |  |
-| Cookbook:Milk/Milk powder | Adds protein and sugar; contributes tenderness; helps browning and structure; reduces starchiness |  |  |  |
-| Cookbook:Egg White/Egg white powder | Adds protein and structure |  |  |  |
+| Milk powder | Adds protein and sugar; contributes tenderness; helps browning and structure; reduces starchiness |  |  |  |
+| Egg white powder | Adds protein and structure |  |  |  |
 
 ### Measuring
 

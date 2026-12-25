@@ -17,11 +17,11 @@ This recipe for crème brûlée should provide a crackly crust over a cold custa
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| Cookbook:Granulated Sugar/Granulated white sugar |  | ¾ Cookbook:Cup/cup (178 Cookbook:Milliliter/ml) |  |
-| Cookbook:Salt/Salt |  | ¾ Cookbook:Teaspoon/tsp (3.5 ml) |  |
-| Cookbook:Vanilla Extract/Vanilla extract |  | 1½ tsp (8 ml) |  |
-| Cookbook:Egg yolk/Egg yolks | 12 Cookbook:Each/ea. |  |  |
-| Cookbook:Cream/Heavy cream |  | 3 Cookbook:Pint/pints (1.4 liters) | 1.4 Cookbook:Kilogram/kg |
+| Granulated white sugar |  | ¾ cup (178 ml) |  |
+| Salt |  | ¾ tsp (3.5 ml) |  |
+| Vanilla extract |  | 1½ tsp (8 ml) |  |
+| Egg yolks | 12 ea. |  |  |
+| Heavy cream |  | 3 pints (1.4 liters) | 1.4 kg |
 
 ## Procedure
 

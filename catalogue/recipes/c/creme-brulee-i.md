@@ -17,11 +17,11 @@ This recipe for **crème brûlée** should provide a crackly crust over a cold c
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| Cookbook:Heavy Cream/Heavy cream, cold |  | 1.4 Cookbook:Liter/L (2 ½ Cookbook:Pint/pints / 6 Cookbook:Cup/cups) | 1.4 Cookbook:Kilogram/kg |
-| Granulated Cookbook:Sugar/sugar |  | 240 Cookbook:Milliliter/ml (1 cup) | 9 Cookbook:Ounce/oz |
-| Cookbook:Vanilla/Vanilla pods | 2 Cookbook:Each/ea. |  |  |
-| Cookbook:Egg yolk/Egg yolks | 18 ea. |  |  |
-| Demerara, Cookbook:Turbinado Sugar/turbinado, or granulated sugar |  | 60 ml (12 Cookbook:Teaspoon/tsp) |  |
+| Heavy cream, cold |  | 1.4 L (2 ½ pints / 6 cups) | 1.4 kg |
+| Granulated sugar |  | 240 ml (1 cup) | 9 oz |
+| Vanilla pods | 2 ea. |  |  |
+| Egg yolks | 18 ea. |  |  |
+| Demerara, turbinado, or granulated sugar |  | 60 ml (12 tsp) |  |
 
 ## Procedure
 

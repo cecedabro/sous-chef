@@ -18,11 +18,11 @@ quality: "A"
 
 | Ingredient | Volume | Weight |
 |---|---|---|
-| Cookbook:Butter/Butter, softened | 1 Cookbook:Cup/cup | 230 Cookbook:Gram/g |
-| All-purpose Cookbook:Flour/flour | 2 cups | 240 Cookbook:Gram/g |
-| Cookbook:Whipping Cream/Whipping cream (30–40% butterfat) | ⅓ cup | 75 g |
-| Cookbook:Sugar/White sugar | ½ cup | 100 g |
-| Cookbook:Buttercream/Buttercream icing, such as the Cookbook:Simple Buttercream/Simple Buttercream recipe, Cookbook:Food Coloring/colored pastel if desired | ~1 cup (250 mL) |  |
+| Butter, softened | 1 cup | 230 g |
+| All-purpose flour | 2 cups | 240 g |
+| Whipping cream (30–40% butterfat) | ⅓ cup | 75 g |
+| White sugar | ½ cup | 100 g |
+| Buttercream icing, such as the Simple Buttercream recipe, colored pastel if desired | ~1 cup (250 mL) |  |
 
 ## Equipment
 

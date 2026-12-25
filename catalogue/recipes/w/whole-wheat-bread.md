@@ -12,15 +12,15 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Brown Sugar/Brown sugar |  | ½ Cookbook:Cup/cup plus 1 Cookbook:Tablespoon/tablespoon | 105 Cookbook:Gram/g | 13.1% |
-| Cookbook:Yeast/Yeast | 2 packages |  | 28 g | 3.5% |
-| Warm water |  | 1 Cookbook:Cup/cup | 250 g | 31.3% |
-| Warm Cookbook:Milk/milk |  | 1 cup | 250 g | 31.3% |
-| Cookbook:Whole Wheat Flour/Whole wheat flour |  | about 6 cups | 800 g | 100% |
-| Cookbook:Salt/Salt |  | 2 Cookbook:Teaspoon/teaspoons | 12 g | 1.5% |
-| Cookbook:Oil/Oil |  | ⅓ cup | 75 | 9.4% |
+| Brown sugar |  | ½ cup plus 1 tablespoon | 105 g | 13.1% |
+| Yeast | 2 packages |  | 28 g | 3.5% |
+| Warm water |  | 1 cup | 250 g | 31.3% |
+| Warm milk |  | 1 cup | 250 g | 31.3% |
+| Whole wheat flour |  | about 6 cups | 800 g | 100% |
+| Salt |  | 2 teaspoons | 12 g | 1.5% |
+| Oil |  | ⅓ cup | 75 | 9.4% |
 | **Total** | **n/a** | **n/a** | **1520 g** | **190%** |
 
 ## Procedure

@@ -16,16 +16,16 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Warm Cookbook:water/water |  | 1¼ Cookbook:cup/cups | 352.73 Cookbook:Gram/g | 80.62% |
-| Dry Cookbook:Yeast/yeast | 2 packages |  | 14.4 g | 3.291% |
-| White granulated Cookbook:Sugar/sugar |  | 1 Cookbook:Tablespoon/tablespoon | 12.6 g | 2.88% |
-| Melted Cookbook:Butter/butter |  | 1 tablespoon | 14.2 g | 3.25% |
-| Cookbook:Salt/Salt |  | 1½ Cookbook:teaspoon/teaspoon | 9 g | 2.06% |
-| All-purpose Cookbook:Flour/flour |  | 3½ cups | 437.5 g | 100% |
-| Slivered Cookbook:Pepperoni/pepperoni |  |  | 226.8 g (½ Cookbook:Pound/pound) | 51.84% |
-| Shredded Cookbook:Cheese/cheese |  | ½ cup | 56.5 g | 12.91% |
+| Warm water |  | 1¼ cups | 352.73 g | 80.62% |
+| Dry yeast | 2 packages |  | 14.4 g | 3.291% |
+| White granulated sugar |  | 1 tablespoon | 12.6 g | 2.88% |
+| Melted butter |  | 1 tablespoon | 14.2 g | 3.25% |
+| Salt |  | 1½ teaspoon | 9 g | 2.06% |
+| All-purpose flour |  | 3½ cups | 437.5 g | 100% |
+| Slivered pepperoni |  |  | 226.8 g (½ pound) | 51.84% |
+| Shredded cheese |  | ½ cup | 56.5 g | 12.91% |
 | **Total** | **n/a** | **n/a** | **1124 g** | **257%** |
 
 ## Procedure

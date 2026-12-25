@@ -15,16 +15,16 @@ A **batter bread** is a type of bread made with a relatively high liquid to flou
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Lukewarm water |  | ⅓ Cookbook:cup/cup | 79 Cookbook:Gram/g | 15.8% |
-| Cookbook:sugar/Sugar |  | ½ Cookbook:teaspoon/teaspoon | 2.1 g | 0.42% |
-| Active dry Cookbook:yeast/yeast | 2 packets |  | 14.4 g | 2.88% |
-| Cookbook:butter/Butter |  | 3 Cookbook:tablespoon/tablespoons | 42.6 g | 8.52% |
-| Light Cookbook:Brown Sugar/brown sugar |  | 4 tablespoons | 55 g | 11% |
-| Cookbook:salt/Salt |  | 1 teaspoon | 6 g | 1.2% |
-| Hot water or Cookbook:buttermilk/buttermilk |  | 1 cup | 237 g | 47.4% |
-| White Cookbook:flour/flour |  | 4 cups | 500 g | 100% |
+| Lukewarm water |  | ⅓ cup | 79 g | 15.8% |
+| Sugar |  | ½ teaspoon | 2.1 g | 0.42% |
+| Active dry yeast | 2 packets |  | 14.4 g | 2.88% |
+| Butter |  | 3 tablespoons | 42.6 g | 8.52% |
+| Light brown sugar |  | 4 tablespoons | 55 g | 11% |
+| Salt |  | 1 teaspoon | 6 g | 1.2% |
+| Hot water or buttermilk |  | 1 cup | 237 g | 47.4% |
+| White flour |  | 4 cups | 500 g | 100% |
 | **Total** | **n/a** | **n/a** | **895 g** | **178.97%** |
 
 ## Procedure

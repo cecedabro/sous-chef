@@ -16,16 +16,16 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Yeast/Active dry yeast | 1 package |  | 7 Cookbook:Gram/g | 1.4% |
-| Warm Cookbook:Water/water (110°F) |  | 1½ Cookbook:Cup/cups | 375 g | 75% |
-| Cookbook:Vegetable oil/Vegetable oil |  | 1 Cookbook:Tablespoon/tablespoon | 14 g | 2.8% |
-| Cookbook:Salt/Salt |  | 1 Cookbook:Teaspoon/teaspoon | 6 g | 1.2% |
-| White granulated Cookbook:Sugar/sugar |  | 1 tablespoon | 14 g g | 2.8% |
-| Cookbook:Flour/Flour |  | 3½–4 Cookbook:Cup/cups | 500 g g | 100% |
-| Cookbook:Wheat Germ/Wheat germ (optional) |  | ½ cup | 70 g | 14% |
-| Cookbook:Cornstarch/Cornstarch |  | 1 teaspoon |  | n/a |
+| Active dry yeast | 1 package |  | 7 g | 1.4% |
+| Warm water (110°F) |  | 1½ cups | 375 g | 75% |
+| Vegetable oil |  | 1 tablespoon | 14 g | 2.8% |
+| Salt |  | 1 teaspoon | 6 g | 1.2% |
+| White granulated sugar |  | 1 tablespoon | 14 g g | 2.8% |
+| Flour |  | 3½–4 cups | 500 g g | 100% |
+| Wheat germ (optional) |  | ½ cup | 70 g | 14% |
+| Cornstarch |  | 1 teaspoon |  | n/a |
 | Cool water |  | ½ cup | 118 g | n/a |
 
 ## Procedure

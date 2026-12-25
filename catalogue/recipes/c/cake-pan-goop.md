@@ -16,9 +16,9 @@ quality: "A"
 
 | Ingredient | Volume | Weight |
 |---|---|---|
-| Cookbook:Vegetable Oil/Vegetable oil or another neutral-flavored oil | ½ Cookbook:Cup/cup | 100 Cookbook:Gram/g |
-| Cookbook:Shortening/Vegetable shortening | ½ cup | 90 g |
-| Cookbook:All-purpose flour/All-purpose flour | ½ cup | 60 g |
+| Vegetable oil or another neutral-flavored oil | ½ cup | 100 g |
+| Vegetable shortening | ½ cup | 90 g |
+| All-purpose flour | ½ cup | 60 g |
 
 ## Procedure
 

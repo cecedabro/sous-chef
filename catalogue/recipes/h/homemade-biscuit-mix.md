@@ -16,13 +16,13 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Volume | Weight | Baker's % |
 |---|---|---|---|
-| All-purpose Cookbook:Flour/flour | 2 Cookbook:Cup/cups | 250 Cookbook:Gram/g | 100% |
-| Cookbook:Baking Powder/Baking powder | 2½ Cookbook:Teaspoon/teaspoon | 11.5 g | 4.6% |
-| Cookbook:Salt/Salt | ½ teaspoon | 3 g | 1.2% |
-| Cookbook:Shortening/Shortening | ⅓ cup | 68 g | 27% |
-| Powdered Cookbook:Milk/milk | ¼ cup | 30 g | 12% |
+| All-purpose flour | 2 cups | 250 g | 100% |
+| Baking powder | 2½ teaspoon | 11.5 g | 4.6% |
+| Salt | ½ teaspoon | 3 g | 1.2% |
+| Shortening | ⅓ cup | 68 g | 27% |
+| Powdered milk | ¼ cup | 30 g | 12% |
 | **Total** |  | **441–481 g** | **177–193%** |
 
 ## Procedure

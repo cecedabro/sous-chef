@@ -8,7 +8,7 @@ category: "Bengali recipes"
 servings: "3–4"
 time: "30 minutes"
 allergens_found: ["fish", "mustard"]
-quality: "B"
+quality: "A"
 check: ["home-curing-or-fermenting"]
 ---
 
@@ -20,12 +20,12 @@ check: ["home-curing-or-fermenting"]
 
 | Name | Count | Volume | Weight |
 |---|---|---|---|
-| Chepa shutki (Bengali dried fermented fish) | 6–8 Cookbook:Each/ea. |  | About 100 Cookbook:Gram/grams |
-| Cookbook:Chopping/Chopped Cookbook:Onion/onion |  | 1 Cookbook:Cup/cup |  |
-| Cookbook:Garlic/Garlic cloves | 4–5 ea. |  |  |
-| Green Cookbook:Chiles/chiles | 6–8 ea. |  |  |
-| Cookbook:Salt/Salt, to taste |  |  |  |
-| Cookbook:Cilantro/Coriander leaves, chopped |  | 2 Cookbook:Tablespoon/tablespoons |  |
+| Chepa shutki (Bengali dried fermented fish) | 6–8 ea. |  | About 100 grams |
+| Chopped onion |  | 1 cup |  |
+| Garlic cloves | 4–5 ea. |  |  |
+| Green chiles | 6–8 ea. |  |  |
+| Salt, to taste |  |  |  |
+| Coriander leaves, chopped |  | 2 tablespoons |  |
 | Mustard oil |  | 3 tablespoons |  |
 
 ## Procedure

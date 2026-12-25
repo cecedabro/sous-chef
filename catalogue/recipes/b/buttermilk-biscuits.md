@@ -17,16 +17,16 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Flour/Self-raising flour (preferably low-protein biscuit flour), sifted |  | 2 Cookbook:Cup/cups | 250 Cookbook:Gram/g | 80% |
-| Cookbook:Baking Soda/Baking soda |  | ¼ Cookbook:Teaspoon/tsp | 1.15 g | 0.37% |
-| Cookbook:salt/Salt |  | ¼ tsp | 1.5 g | 0.48% |
-| Cookbook:sugar/Sugar (optional) |  | 1 Cookbook:Tablespoon/Tbsp | 12.6 g | 4.03% |
-| Cookbook:shortening/Shortening |  | ⅓ cup | 68.33 g | 21.87% |
-| Cultured Cookbook:buttermilk/buttermilk |  | 1 cup plus 2 Tbsp | 275.62 g | 88.2% |
-| Cookbook:Flour/All-purpose flour |  | ½ cup | 62.5 g | 20.00% |
-| Cookbook:Butter/Butter, melted (optional) |  | ¼ cup | 56.75 g | 18.16% |
+| Self-raising flour (preferably low-protein biscuit flour), sifted |  | 2 cups | 250 g | 80% |
+| Baking soda |  | ¼ tsp | 1.15 g | 0.37% |
+| Salt |  | ¼ tsp | 1.5 g | 0.48% |
+| Sugar (optional) |  | 1 Tbsp | 12.6 g | 4.03% |
+| Shortening |  | ⅓ cup | 68.33 g | 21.87% |
+| Cultured buttermilk |  | 1 cup plus 2 Tbsp | 275.62 g | 88.2% |
+| All-purpose flour |  | ½ cup | 62.5 g | 20.00% |
+| Butter, melted (optional) |  | ¼ cup | 56.75 g | 18.16% |
 | **Total** |  | **n/a** | **728.46 g** | **233.11%** |
 
 ## Procedure

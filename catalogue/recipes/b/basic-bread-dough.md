@@ -15,14 +15,14 @@ This recipe makes a little more dough than enough for a 1-pound loaf of bread. I
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % (optional) |
+| Ingredient | Count | Volume | Weight | Baker's % (optional) |
 |---|---|---|---|---|
-| Warm cookbook:water/water (heated for about 40 seconds in the Cookbook:Microwave/microwave) |  | 1 cup | 237 g | 86.5% |
-| cookbook:sugar/Sugar |  | 2 teaspoons (10 mL) | 8.4 g | 3.07% |
-| cookbook:salt/Salt |  | 1 teaspoon (5 mL) | 6 g | 2.19% |
-| Cookbook:Flour/High-gluten (strong/bread) flour |  | 2 cups | 274 g | 100% |
-| Cookbook:Yeast/Active dry yeast |  | 1-4 teaspoon (5-20 mL) | 4-16 g | 1.46-5.84% |
-| Cookbook:Honey/Honey |  | 1 tablespoon | 7-21 g | 2.55-7.66% |
+| Warm water (heated for about 40 seconds in the microwave) |  | 1 cup | 237 g | 86.5% |
+| Sugar |  | 2 teaspoons (10 mL) | 8.4 g | 3.07% |
+| Salt |  | 1 teaspoon (5 mL) | 6 g | 2.19% |
+| High-gluten (strong/bread) flour |  | 2 cups | 274 g | 100% |
+| Active dry yeast |  | 1-4 teaspoon (5-20 mL) | 4-16 g | 1.46-5.84% |
+| Honey |  | 1 tablespoon | 7-21 g | 2.55-7.66% |
 | **Total** |  |  | 536–562 g | 196–205% |
 
 ## Procedure

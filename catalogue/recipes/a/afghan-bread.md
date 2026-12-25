@@ -22,21 +22,21 @@ Afghans serve bread with most meals; it is used as an equivalent to a fork to en
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % (optional) |
+| Ingredient | Count | Volume | Weight | Baker's % (optional) |
 |---|---|---|---|---|
 | **Dough** |  |  |  |  |
-| Water |  | 1½ Cookbook:Cup/cups | 375 Cookbook:Gram/g | 68.2% |
-| Dry Cookbook:yeast/yeast | 1 sachet |  | 7 g | 1.3% |
-| Cookbook:Sugar/Sugar |  | 1 Cookbook:Tablespoon/tablespoon | 14 g | 2.5% |
-| Cookbook:Flour/All-purpose flour |  | 4 cups | 550 g | 100% |
-| Cookbook:Salt/Salt |  | 1 tablespoon | 18 g | 3.3% |
-| Cookbook:Baking Soda/Baking soda |  | 1¾ Cookbook:Teaspoon/teaspoons | 7 g | 1.6% |
-| Cookbook:Corn Oil/Corn oil |  | ¼ cup | 55 g | 10% |
+| Water |  | 1½ cups | 375 g | 68.2% |
+| Dry yeast | 1 sachet |  | 7 g | 1.3% |
+| Sugar |  | 1 tablespoon | 14 g | 2.5% |
+| All-purpose flour |  | 4 cups | 550 g | 100% |
+| Salt |  | 1 tablespoon | 18 g | 3.3% |
+| Baking soda |  | 1¾ teaspoons | 7 g | 1.6% |
+| Corn oil |  | ¼ cup | 55 g | 10% |
 | **Egg wash** |  |  |  |  |
 | Water |  | 1 tablespoon | 15 g | 2.7% |
-| Cookbook:Egg yolk/Egg yolk | 1 ea. |  | 24 g | 4.4% |
+| Egg yolk | 1 ea. |  | 24 g | 4.4% |
 | **Topping** |  |  |  |  |
-| Black Cookbook:Cumin/cumin seeds |  | 2 tablespoons | 30 g | 5.5% |
+| Black cumin seeds |  | 2 tablespoons | 30 g | 5.5% |
 
 ## Procedure
 

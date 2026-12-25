@@ -19,21 +19,21 @@ The joy for cooking and baking should be in the foreground in today’s hectic s
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
 | **Dough** |  |  |  |  |
-| Cookbook:Flour/Flour |  | 4 Cookbook:Cup/cups | 500 Cookbook:Gram/g | 100% |
-| Cookbook:Yeast/Yeast | 1 ⅛ cakes |  | 20 g | 4% |
-| White granulated Cookbook:Sugar/sugar |  | 3 Cookbook:Tablespoon/Tbsp + 3/16 Cookbook:teaspoon/tsp | 40 g | 8% |
-| Cookbook:Butter/Butter |  | ½ Cookbook:Cup/cup | 120 g | 24% |
-| Cookbook:Eggs/Eggs | 2 Cookbook:Each/ea. |  | 100 g | 20% |
-| Cookbook:Salt/Salt | 1 Cookbook:Pinch/pinch | 1/16 Cookbook:teaspoon/tsp | 0.375 g | 0.07% |
-| Cookbook:Lemon/Lemon (lemon Cookbook:Zest/peel) |  | 2 Cookbook:teaspoon/tsp | 4 g | 0.8% |
-| Cookbook:Milk/Milk (as required) |  |  |  |  |
+| Flour |  | 4 cups | 500 g | 100% |
+| Yeast | 1 ⅛ cakes |  | 20 g | 4% |
+| White granulated sugar |  | 3 Tbsp + 3/16 tsp | 40 g | 8% |
+| Butter |  | ½ cup | 120 g | 24% |
+| Eggs | 2 ea. |  | 100 g | 20% |
+| Salt | 1 pinch | 1/16 tsp | 0.375 g | 0.07% |
+| Lemon (lemon peel) |  | 2 tsp | 4 g | 0.8% |
+| Milk (as required) |  |  |  |  |
 | **Filling** |  |  |  |  |
-| Cookbook:Jam/Jam (optional) |  |  |  |  |
+| Jam (optional) |  |  |  |  |
 | **Pans** |  |  |  |  |
-| Cooking Cookbook:Oil/oil or butter |  |  |  |  |
+| Cooking oil or butter |  |  |  |  |
 
 ## Procedure
 

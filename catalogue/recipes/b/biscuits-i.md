@@ -17,16 +17,16 @@ For the more tender Southern-style (eggless) version, try rich biscuits. If you 
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | w:Baker_percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Flour/Flour |  | 3 Cookbook:Cup/cups | 375 Cookbook:Gram/g | 100% |
-| Cookbook:Baking Powder/Baking powder |  | 4 ½ Cookbook:Teaspoon/tsp | 21 g | 5.52% |
-| Cookbook:Cream of Tartar/Cream of tartar |  | ¾ tsp | 2 g | 0.6% |
-| White granulated Cookbook:Sugar/sugar |  | 2 ½ Cookbook:Tablespoon/tbsp | 30 g | 8.4% |
-| Cookbook:Salt/Salt |  | ¾ tsp | 5 g | 1.2% |
-| Cookbook:Shortening/Shortening or Cookbook:Butter/butter |  | ¾ cup | 150 g | 41% |
-| Cookbook:Egg/Egg, beaten | 1 Cookbook:Each/ea. |  | 50 g | 13.33% |
-| Cookbook:Milk/Milk |  | 1 cup | 245 g | 65.07% |
+| Flour |  | 3 cups | 375 g | 100% |
+| Baking powder |  | 4 ½ tsp | 21 g | 5.52% |
+| Cream of tartar |  | ¾ tsp | 2 g | 0.6% |
+| White granulated sugar |  | 2 ½ tbsp | 30 g | 8.4% |
+| Salt |  | ¾ tsp | 5 g | 1.2% |
+| Shortening or butter |  | ¾ cup | 150 g | 41% |
+| Egg, beaten | 1 ea. |  | 50 g | 13.33% |
+| Milk |  | 1 cup | 245 g | 65.07% |
 | **Total** |  |  | 882 g | 235.12% |
 
 ## Procedure

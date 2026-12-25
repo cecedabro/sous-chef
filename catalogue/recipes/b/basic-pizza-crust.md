@@ -14,14 +14,14 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Warm Cookbook:Water/water (95–110°F / 35–43°C) |  | 1 Cookbook:Cup/cup | 237 Cookbook:Gram/g | 54.2% |
-| Active dry Cookbook:Yeast/yeast |  | 2 Cookbook:Tablespoon/tablespoons | 24 g | 5.5% |
-| Cookbook:Honey/Honey |  | 2 tablespoons | 42 g | 9.6% |
-| Cookbook:Salt/Salt |  | 1 Cookbook:Teaspoon/teaspoon | 6 g | 1.37% |
-| Wheat Cookbook:Flour/flour |  | 3 ½ cups | 438 g | 100% |
-| Cookbook:Olive Oil/Olive oil |  | ¼ cup | 54 g | 12.34% |
+| Warm water (95–110°F / 35–43°C) |  | 1 cup | 237 g | 54.2% |
+| Active dry yeast |  | 2 tablespoons | 24 g | 5.5% |
+| Honey |  | 2 tablespoons | 42 g | 9.6% |
+| Salt |  | 1 teaspoon | 6 g | 1.37% |
+| Wheat flour |  | 3 ½ cups | 438 g | 100% |
+| Olive oil |  | ¼ cup | 54 g | 12.34% |
 | **Total** |  | **n/a** | **800.5 g** | **182.97%** |
 
 ## Procedure

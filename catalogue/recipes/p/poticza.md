@@ -24,22 +24,22 @@ The bread and the filling are prepared separately.  Three ingredients (sugar, fl
 | Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
 | **Dough** |  |  |  |  |
-| Cookbook:Milk/Milk |  | ¾ Cookbook:Cup/cup (180 Cookbook:Milliliter/ml) | 180 g (6 Cookbook:Fluid Ounce/oz) | 50% |
-| Cookbook:Butter/Butter |  | ¼ cup (4 Cookbook:Tablespoon/tbsp) | 60 Cookbook:Gram/g | 15% |
-| Granulated Cookbook:Sugar/sugar |  | ¼ cup | 50 g | 13% |
-| Cookbook:Salt/Salt |  | 1 Cookbook:Teaspoon/tsp | 5 g | 1.5% |
-| All-purpose Cookbook:Flour/flour |  | 3 cups | 365 g | 100% |
-| Cookbook:Potato Flour/Potato flour (optional) |  | ¼ cup | 45 g | 12% |
-| Cookbook:Yeast/Yeast, dry/instant type | 1 packet | 2¼ tsp | 7 g |  |
-| Cookbook:Egg/Eggs | 2 Cookbook:Each/ea. |  |  |  |
-| Cookbook:Vanilla/Vanilla extract |  | 1 tbsp (15 ml) |  |  |
+| Milk |  | ¾ cup (180 ml) | 180 g (6 oz) | 50% |
+| Butter |  | ¼ cup (4 tbsp) | 60 g | 15% |
+| Granulated sugar |  | ¼ cup | 50 g | 13% |
+| Salt |  | 1 tsp | 5 g | 1.5% |
+| All-purpose flour |  | 3 cups | 365 g | 100% |
+| Potato flour (optional) |  | ¼ cup | 45 g | 12% |
+| Yeast, dry/instant type | 1 packet | 2¼ tsp | 7 g |  |
+| Eggs | 2 ea. |  |  |  |
+| Vanilla extract |  | 1 tbsp (15 ml) |  |  |
 | **Filling** |  |  |  |  |
-| Chopped Cookbook:Nuts and Seeds/nuts, toasted |  | 2 cups | 250 g |  |
-| Cookbook:Almond Meal/Nut meal |  | 3 cups | 375 g |  |
+| Chopped nuts, toasted |  | 2 cups | 250 g |  |
+| Nut meal |  | 3 cups | 375 g |  |
 | Sugar |  | 1 cup | 250 g (7 oz) |  |
 | All-purpose flour |  | ⅓ cup | 45 g |  |
-| Salt | 1 Cookbook:Pinch/pinch |  |  |  |
-| Cookbook:Cinnamon/Cinnamon |  | 1 tsp (5 ml) |  |  |
+| Salt | 1 pinch |  |  |  |
+| Cinnamon |  | 1 tsp (5 ml) |  |  |
 | Eggs | 3 ea. |  |  |  |
 
 ## Special equipment

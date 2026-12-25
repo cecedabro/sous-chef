@@ -15,7 +15,7 @@ quality: "A"
 
 Any good pastry dough can be used for Cornish pasties, but it should be neither too rich nor too flaky. This works very well. Adjust amounts as required.
 
-See also Cookbook:Pasties.
+See also Pasties.
 
 ## Ingredients
 

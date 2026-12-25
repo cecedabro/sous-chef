@@ -1,0 +1,70 @@
+-- knowledge.db: everything the app KNOWS. Rebuilt by tools/build_knowledge.py, read-only in the app.
+-- Nothing personal goes in here. Stock, own recipes, ratings and allergies live in kitchen.db (see docs/04).
+PRAGMA foreign_keys = ON;
+
+CREATE TABLE source (
+  id TEXT PRIMARY KEY, name TEXT NOT NULL, url TEXT, licence TEXT NOT NULL, note TEXT);
+
+CREATE TABLE ingredient (
+  id TEXT PRIMARY KEY,                      -- 'spring-onion'; never reused for something else
+  name_en TEXT NOT NULL, name_nl TEXT NOT NULL,
+  grp TEXT NOT NULL,                        -- vegetable, spice, dairy and egg, ...
+  storage TEXT NOT NULL CHECK (storage IN ('staple','fresh','fridge','freezer','drink')),
+  status TEXT NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','checked')));
+
+-- SAME THING, other name. One name, one language, one ingredient.
+CREATE TABLE alias (
+  name TEXT NOT NULL,                       -- normalised: lower case, singular
+  lang TEXT NOT NULL CHECK (lang IN ('en','nl')),
+  ingredient_id TEXT NOT NULL REFERENCES ingredient(id),
+  PRIMARY KEY (name, lang));
+
+-- How two ingredients relate. The direction matters.
+--   kind_of    : cheddar -> cheese. Cheddar satisfies "cheese"; "cheese" does not satisfy "cheddar".
+--   made_from  : lemon juice -> lemon. A hint to show ("you have lemons"), never an automatic match.
+CREATE TABLE relation (
+  from_id TEXT NOT NULL REFERENCES ingredient(id),
+  to_id   TEXT NOT NULL REFERENCES ingredient(id),
+  type    TEXT NOT NULL CHECK (type IN ('kind_of','made_from')),
+  PRIMARY KEY (from_id, to_id, type), CHECK (from_id <> to_id));
+
+-- A swap is not a match: it changes the dish, so it says how.
+CREATE TABLE substitute (
+  from_id TEXT NOT NULL REFERENCES ingredient(id),
+  to_id   TEXT NOT NULL REFERENCES ingredient(id),
+  ratio REAL, effect TEXT NOT NULL, source_id TEXT NOT NULL REFERENCES source(id),
+  PRIMARY KEY (from_id, to_id));
+
+-- No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "no row" mean "no".
+CREATE TABLE allergen (
+  ingredient_id TEXT NOT NULL REFERENCES ingredient(id),
+  allergen TEXT NOT NULL CHECK (allergen IN ('gluten','crustacean','egg','fish','peanut','soy','milk','nut',
+    'celery','mustard','sesame','sulphite','lupin','mollusc')),
+  level TEXT NOT NULL CHECK (level IN ('contains','may_contain')),
+  PRIMARY KEY (ingredient_id, allergen));
+
+CREATE TABLE recipe (
+  id TEXT PRIMARY KEY, title TEXT NOT NULL, file TEXT NOT NULL, category TEXT, servings TEXT, time TEXT,
+  quality TEXT, source_id TEXT NOT NULL REFERENCES source(id), source_url TEXT NOT NULL);
+CREATE TABLE recipe_cuisine (
+  recipe_id TEXT NOT NULL REFERENCES recipe(id), cuisine TEXT NOT NULL, PRIMARY KEY (recipe_id, cuisine));
+
+CREATE TABLE recipe_line (
+  recipe_id TEXT NOT NULL REFERENCES recipe(id), pos INTEGER NOT NULL,
+  text TEXT NOT NULL,                       -- the original words, always kept
+  match TEXT NOT NULL CHECK (match IN ('sure','unsure','unknown')),
+  PRIMARY KEY (recipe_id, pos));
+-- More than one row for a line means "or": butter OR margarine.
+CREATE TABLE recipe_line_ingredient (
+  recipe_id TEXT NOT NULL, pos INTEGER NOT NULL, ingredient_id TEXT NOT NULL REFERENCES ingredient(id),
+  PRIMARY KEY (recipe_id, pos, ingredient_id),
+  FOREIGN KEY (recipe_id, pos) REFERENCES recipe_line(recipe_id, pos));
+CREATE INDEX rli_ingredient ON recipe_line_ingredient(ingredient_id);
+
+-- What goes together, with the evidence kept apart per source.
+CREATE TABLE pairing (
+  a_id TEXT NOT NULL REFERENCES ingredient(id), b_id TEXT NOT NULL REFERENCES ingredient(id),
+  source_id TEXT NOT NULL REFERENCES source(id),
+  score REAL NOT NULL,                      -- only comparable within one source
+  recipes INTEGER,                          -- how many recipes have both, where known
+  PRIMARY KEY (a_id, b_id, source_id), CHECK (a_id < b_id));

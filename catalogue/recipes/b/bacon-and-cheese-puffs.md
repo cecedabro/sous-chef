@@ -13,15 +13,15 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Milk/Milk |  | ½ Cookbook:Cup/cup | 122 Cookbook:Gram/g | 97.6% |
-| Cookbook:Egg/Egg, lightly beaten | 1 Cookbook:Each/ea. |  | 50 g | 40% |
-| Coarsely-grated Cookbook:Cheddar Cheese/cheddar cheese |  | 2 cups | 226 g | 180.8% |
-| Cookbook:Bacon/Bacon rashers, Cookbook:Chopping/chopped | 6–8 ea. |  | 82.8–110.4 g | 66.24–88.32% |
-| Small Cookbook:Onion/onions, finely chopped | 2 ea. |  | 140 g | 112% |
-| Cookbook:Self-rising Flour/Self-raising flour |  | 1 cup | 125 g | 100% |
-| Cookbook:Dijon Mustard/Dijon mustard |  | 1 Cookbook:Teaspoon/tsp | 5 g | 4% |
+| Milk |  | ½ cup | 122 g | 97.6% |
+| Egg, lightly beaten | 1 ea. |  | 50 g | 40% |
+| Coarsely-grated cheddar cheese |  | 2 cups | 226 g | 180.8% |
+| Bacon rashers, chopped | 6–8 ea. |  | 82.8–110.4 g | 66.24–88.32% |
+| Small onions, finely chopped | 2 ea. |  | 140 g | 112% |
+| Self-raising flour |  | 1 cup | 125 g | 100% |
+| Dijon mustard |  | 1 tsp | 5 g | 4% |
 | **Total** |  |  | **750.8–778.4 g** | **600.64–622.72%** |
 
 ## Procedure

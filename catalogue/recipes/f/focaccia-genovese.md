@@ -16,13 +16,13 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Unbleached Cookbook:Bread/bread Cookbook:Flour/flour |  | 5¾ Cookbook:Cup/cups | 787.75 g | 100% |
-| Table Cookbook:Salt/salt or kosher salt |  | 2 Cookbook:Teaspoon/teaspoons (table) or 4 teaspoons (kosher) | 12 g | 1.52% |
-| Cookbook:Yeast/Instant yeast |  | 2 teaspoons | 8 g | 1.02% |
-| Cold Cookbook:Water/water |  | 2⅛ cups | 503.62 g | 63.93% |
-| Cookbook:Olive oil/Olive oil |  | ¼ cup plus 2 Cookbook:Tablespoon/tablespoons, divided | 18 g | 2.28% |
+| Unbleached bread flour |  | 5¾ cups | 787.75 g | 100% |
+| Table salt or kosher salt |  | 2 teaspoons (table) or 4 teaspoons (kosher) | 12 g | 1.52% |
+| Instant yeast |  | 2 teaspoons | 8 g | 1.02% |
+| Cold water |  | 2⅛ cups | 503.62 g | 63.93% |
+| Olive oil |  | ¼ cup plus 2 tablespoons, divided | 18 g | 2.28% |
 | **Total** |  | **n/a** | **1329 g** | **169%** |
 
 ## Procedure

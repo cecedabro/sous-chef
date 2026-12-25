@@ -17,13 +17,13 @@ quality: "A"
 
 | Ingredient | Volume | Weight |
 |---|---|---|
-| All-purpose Cookbook:Flour/flour | 2 Cookbook:Cup/cups | 250 Cookbook:Gram/g |
-| Cookbook:Baking Powder/Baking powder | 4 Cookbook:Teaspoon/tsp (20 Cookbook:Milliliter/ml) |  |
-| Cookbook:Cream of Tartar/Cream of tartar (optional) | ¼ tsp (1.25 ml) |  |
-| White granulated Cookbook:Sugar/sugar | 2 tsp (10 ml) |  |
-| Cookbook:Salt/Salt | ½ tsp (2.5 ml) |  |
-| Cookbook:Butter/Butter | ½ cup | 115 g |
-| Cookbook:Milk/Milk | ⅔ cup (160 ml) |  |
+| All-purpose flour | 2 cups | 250 g |
+| Baking powder | 4 tsp (20 ml) |  |
+| Cream of tartar (optional) | ¼ tsp (1.25 ml) |  |
+| White granulated sugar | 2 tsp (10 ml) |  |
+| Salt | ½ tsp (2.5 ml) |  |
+| Butter | ½ cup | 115 g |
+| Milk | ⅔ cup (160 ml) |  |
 
 ## Procedure
 

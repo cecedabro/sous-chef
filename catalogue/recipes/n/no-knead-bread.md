@@ -22,12 +22,12 @@ It should result in a round, rustic loaf, with a chewy crust and an interior wit
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| All-purpose or bread Cookbook:Flour/flour |  | 3 Cookbook:Cup/cups | 411 g | 100% |
-| Cookbook:Yeast/Yeast |  | ¼ Cookbook:Teaspoon/teaspoons | 1.5 g | 0.365% |
-| Cookbook:Salt/Salt |  | 2 teaspoons | 12 g | 2.92% |
-| Warm tap Cookbook:Water/water |  | 1⅝ cups | 384 g | 93.42% |
+| All-purpose or bread flour |  | 3 cups | 411 g | 100% |
+| Yeast |  | ¼ teaspoons | 1.5 g | 0.365% |
+| Salt |  | 2 teaspoons | 12 g | 2.92% |
+| Warm tap water |  | 1⅝ cups | 384 g | 93.42% |
 | **Total** |  | **n/a** | **808.5 g** | **196.709%** |
 
 ## Procedure

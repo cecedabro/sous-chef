@@ -18,14 +18,14 @@ This recipe for **sugar cookies** was typical of home economic classes in the US
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| Cookbook:Butter/Butter | – | ¾ cup | 170 g (6 oz) |
-| Cookbook:White sugar/White sugar | – | 1 cup | 200 g |
-| Cookbook:Egg/Eggs | 2 | – | 100 g |
-| Cookbook:Vanilla/Vanilla extract (see notes) | – | ½ Cookbook:Teaspoon/teaspoon | 3 g |
-| Cookbook:Baking Powder/Baking powder | – | 1 teaspoon | 4 g |
-| Cookbook:Salt/Salt | – | 1 teaspoon | 5 g |
-| Cookbook:All-purpose flour/All-purpose flour | – | 2.5 Cookbook:Cup/cups | 300 g |
-| Cookbook:Sprinkles/Sprinkles, colored sugar, and other decorations (optional) | – | – | – |
+| Butter | – | ¾ cup | 170 g (6 oz) |
+| White sugar | – | 1 cup | 200 g |
+| Eggs | 2 | – | 100 g |
+| Vanilla extract (see notes) | – | ½ teaspoon | 3 g |
+| Baking powder | – | 1 teaspoon | 4 g |
+| Salt | – | 1 teaspoon | 5 g |
+| All-purpose flour | – | 2.5 cups | 300 g |
+| Sprinkles, colored sugar, and other decorations (optional) | – | – | – |
 
 ## Equipment
 

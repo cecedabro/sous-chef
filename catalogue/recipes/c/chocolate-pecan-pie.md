@@ -21,16 +21,16 @@ This version is adapted from a recipe in *The New Best Recipe* by Cook's Illustr
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
 | Pie crust |  |  |  |
-| Bottom Cookbook:Pie Crust/pie crust | 1 ea. | – | – |
+| Bottom pie crust | 1 ea. | – | – |
 | Filling |  |  |  |
-| Cookbook:Butter/Butter |  | 3 Cookbook:Tablespoon/tablespoons | 45 Cookbook:Gram/g |
-| Cookbook:Brown Sugar/Brown sugar (preferably dark) |  | ¾ Cookbook:Cup/cup | 160 g |
-| Cookbook:Salt/Salt |  | ½ Cookbook:Teaspoon/teaspoon | 3 g |
-| Cookbook:Egg/Eggs | 2 ea. |  | 100 g |
-| Light Cookbook:Corn Syrup/corn syrup |  | ½ cup (4 fl oz) | 156 g |
-| Cookbook:Vanilla/Vanilla extract |  | 1 teaspoon | 5 g |
-| Cookbook:Pecan/Pecans (see notes) |  | 1 cup | 110 g |
-| Cookbook:Chopping/Chopped Cookbook:Chocolate/chocolate (see notes) |  | 1 cup | 170 g (6 oz) |
+| Butter |  | 3 tablespoons | 45 g |
+| Brown sugar (preferably dark) |  | ¾ cup | 160 g |
+| Salt |  | ½ teaspoon | 3 g |
+| Eggs | 2 ea. |  | 100 g |
+| Light corn syrup |  | ½ cup (4 fl oz) | 156 g |
+| Vanilla extract |  | 1 teaspoon | 5 g |
+| Pecans (see notes) |  | 1 cup | 110 g |
+| Chopped chocolate (see notes) |  | 1 cup | 170 g (6 oz) |
 
 ## Equipment
 

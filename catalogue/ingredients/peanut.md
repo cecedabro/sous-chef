@@ -7,7 +7,7 @@ license: "CC BY-SA 4.0"
 
 # Peanut
 
-| Cookbook:Vegetables | Legume
+| Vegetables | Legume
 
 The **peanut**, also known as the **groundnut fruit**, is a type of legume that is often used as if it were a nut.
 

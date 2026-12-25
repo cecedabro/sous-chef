@@ -18,16 +18,16 @@ quality: "A"
 
 | Ingredient | Volume | Weight |
 |---|---|---|
-| Cookbook:Butter/Butter, slightly softened | 1½ Cookbook:Cup/cup (3 sticks) | 340 Cookbook:Gram/g |
-| White granulated Cookbook:Sugar/sugar | 2 cups | 400 g |
-| Unsweetened Cookbook:Cocoa/cocoa | 4 Cookbook:Teaspoon/tsp (20 Cookbook:Milliliter/ml) | 7 g |
-| Cookbook:Salt/Salt | ¼ tsp (2.5 ml) |  |
-| Ground Cookbook:Clove/cloves | ¼ tsp (1.25 ml) |  |
-| Ground Cookbook:Cinnamon/cinnamon | 2 tsp (10 ml) |  |
-| Whole Cookbook:Egg/eggs | 3 |  |
-| Cookbook:Hazelnut/Hazelnut flour (ground whole hazelnuts/filberts) | 3 cups | 250 g |
-| Cookbook:All-purpose flour/All-purpose flour | 2½ cups | 300 g |
-| Cookbook:Fruit Preserves/Fruit preserves, preferably raspberry or apricot | 1 cup | 300 g |
+| Butter, slightly softened | 1½ cup (3 sticks) | 340 g |
+| White granulated sugar | 2 cups | 400 g |
+| Unsweetened cocoa | 4 tsp (20 ml) | 7 g |
+| Salt | ¼ tsp (2.5 ml) |  |
+| Ground cloves | ¼ tsp (1.25 ml) |  |
+| Ground cinnamon | 2 tsp (10 ml) |  |
+| Whole eggs | 3 |  |
+| Hazelnut flour (ground whole hazelnuts/filberts) | 3 cups | 250 g |
+| All-purpose flour | 2½ cups | 300 g |
+| Fruit preserves, preferably raspberry or apricot | 1 cup | 300 g |
 
 ## Equipment
 

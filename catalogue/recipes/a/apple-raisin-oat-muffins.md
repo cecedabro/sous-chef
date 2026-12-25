@@ -17,24 +17,24 @@ Muffins are one of many traditional breakfast quickbreads; unlike biscuits, muff
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % (optional) |
+| Ingredient | Count | Volume | Weight | Baker's % (optional) |
 |---|---|---|---|---|
 | **Component 1** |  |  |  |  |
-| Cookbook:Whole Wheat/Whole wheat Cookbook:Flour/flour |  | 1½ Cookbook:Cup/cup (360 Cookbook:mL/mL) | 180 g | 100% |
-| Cookbook:Rolled oats/Rolled oats |  | 1½ Cookbook:Cup/cup (360 Cookbook:mL/mL) | 121.5 g | 67.5% |
-| Cookbook:Baking Powder/Baking powder |  | 1 Cookbook:Tablespoon/Tbsp (15 mL) | 13.8 g | 7.67% |
-| Cookbook:Baking Soda/Baking soda |  | ½ Cookbook:Teaspoon/tsp (2.5 mL) | 2.3 g | 1.28% |
-| Cookbook:White Sugar/Granulated sugar |  | ¼ Cookbook:Cup/cup (60 Cookbook:mL/mL) | 50 g | 27.78% |
-| Cookbook:Brown Sugar/Brown sugar |  | ¼ Cookbook:Cup/cup (60 Cookbook:mL/mL) | 55 g | 30.56% |
-| Cookbook:Eggs/Whole egg | 1 Cookbook:Each/ea. |  | 50 g | 27.78% |
-| Cookbook:Milk/Milk, whole or 2% |  | 1 Cookbook:Cup/cup (240 Cookbook:mL/mL) | 244 g | 135.56% |
-| Cookbook:Canola Oil/Vegetable oil (your favorite is fine) |  | ⅓ Cookbook:Cup/cup (80 Cookbook:mL/mL) | 71.94 g | 39.97% |
-| Grated Cookbook:Apple/apple (Granny Smith is an excellent choice) |  | 2 Cookbook:Cup/cup (480 Cookbook:mL/mL) | 372 g | 206.67% |
-| Cookbook:Cinnamon/Cinnamon |  | 2 Cookbook:Teaspoon/tsp (10 mL) | 5.2 g | 2.89% |
-| Cookbook:Nutmeg/Nutmeg |  | ½ Cookbook:Teaspoon/tsp (2.5 mL) | 1.1 g | 0.61% |
-| Cookbook:Salt/Salt |  | ½ Cookbook:Teaspoon/tsp (2.5 mL) | 3 g | 1.67% |
-| Cookbook:Vanilla Extract/Vanilla extract |  | 1 Cookbook:Teaspoon/tsp (5 mL) | 4.2 g | 2.33% |
-| Cookbook:Raisin/Raisins |  | ¼ Cookbook:Cup/cup (60 Cookbook:mL/mL) | 36.25 g | 20.14% |
+| Whole wheat flour |  | 1½ cup (360 mL) | 180 g | 100% |
+| Rolled oats |  | 1½ cup (360 mL) | 121.5 g | 67.5% |
+| Baking powder |  | 1 Tbsp (15 mL) | 13.8 g | 7.67% |
+| Baking soda |  | ½ tsp (2.5 mL) | 2.3 g | 1.28% |
+| Granulated sugar |  | ¼ cup (60 mL) | 50 g | 27.78% |
+| Brown sugar |  | ¼ cup (60 mL) | 55 g | 30.56% |
+| Whole egg | 1 ea. |  | 50 g | 27.78% |
+| Milk, whole or 2% |  | 1 cup (240 mL) | 244 g | 135.56% |
+| Vegetable oil (your favorite is fine) |  | ⅓ cup (80 mL) | 71.94 g | 39.97% |
+| Grated apple (Granny Smith is an excellent choice) |  | 2 cup (480 mL) | 372 g | 206.67% |
+| Cinnamon |  | 2 tsp (10 mL) | 5.2 g | 2.89% |
+| Nutmeg |  | ½ tsp (2.5 mL) | 1.1 g | 0.61% |
+| Salt |  | ½ tsp (2.5 mL) | 3 g | 1.67% |
+| Vanilla extract |  | 1 tsp (5 mL) | 4.2 g | 2.33% |
+| Raisins |  | ¼ cup (60 mL) | 36.25 g | 20.14% |
 | **Total (optional)** |  | **1210.29 g** |  | **672.38%** |
 
 ## Equipment

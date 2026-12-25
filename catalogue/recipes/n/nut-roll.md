@@ -16,26 +16,26 @@ This recipe is for an Eastern European dessert that goes by many various names, 
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % (optional) |
+| Ingredient | Count | Volume | Weight | Baker's % (optional) |
 |---|---|---|---|---|
 | **Dough** |  |  |  |  |
-| Cookbook:Yeast/Dry yeast | 3 envelopes |  | 21 Cookbook:Gram/g | 1.9% |
-| Cookbook:Milk/Lukewarm milk |  | 1 Cookbook:Cup/cup | 250 g | 22.7% |
-| Cookbook:Baking sugar/Sugar |  | 1 cup | 225 g | 20.5% |
-| Cookbook:Shortening/Shortening |  |  | 227 g (½ Cookbook:Pound/pound) | 20.6% |
-| Cookbook:Salt/Salt |  | 1 Cookbook:Tablespoon/tablespoon | 18 g | 1.6% |
-| Cookbook:Egg/Egg yolks | 4 Cookbook:Each/ea. |  | 100 g | 9.1% |
-| Cookbook:Flour/Flour |  | 8 cups | 1100 g | 100% |
+| Dry yeast | 3 envelopes |  | 21 g | 1.9% |
+| Lukewarm milk |  | 1 cup | 250 g | 22.7% |
+| Sugar |  | 1 cup | 225 g | 20.5% |
+| Shortening |  |  | 227 g (½ pound) | 20.6% |
+| Salt |  | 1 tablespoon | 18 g | 1.6% |
+| Egg yolks | 4 ea. |  | 100 g | 9.1% |
+| Flour |  | 8 cups | 1100 g | 100% |
 | **Filling** |  |  |  |  |
-| Ground Cookbook:Walnut/walnuts |  | 4 cups | 600 g | n/a |
-| Cookbook:Graham Cracker/Graham cracker crumbs |  | 1 cup | 150 g | n/a |
-| Cookbook:White sugar/White sugar |  | ½ cup | 110 g | n/a |
-| Packed Cookbook:Brown Sugar/brown sugar |  | ½ cup | 90 g | n/a |
-| Cookbook:Salt/Salt |  | ½ Cookbook:Teaspoon/teaspoon | 3 g | n/a |
+| Ground walnuts |  | 4 cups | 600 g | n/a |
+| Graham cracker crumbs |  | 1 cup | 150 g | n/a |
+| White sugar |  | ½ cup | 110 g | n/a |
+| Packed brown sugar |  | ½ cup | 90 g | n/a |
+| Salt |  | ½ teaspoon | 3 g | n/a |
 | **Assembly** |  |  |  |  |
-| Cookbook:Egg/Eggs | 2 ea. |  | 120 g | n/a |
-| Cookbook:Condensed Milk/Evaporated milk |  | 1 tablespoon | 15 g | n/a |
-| Melted Cookbook:Butter/butter |  | 1 tablespoon | 15 g | n/a |
+| Eggs | 2 ea. |  | 120 g | n/a |
+| Evaporated milk |  | 1 tablespoon | 15 g | n/a |
+| Melted butter |  | 1 tablespoon | 15 g | n/a |
 
 ## Procedure
 

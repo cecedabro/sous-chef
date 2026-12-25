@@ -15,18 +15,18 @@ This **raisin bread** takes about three hours to make and about ½ hour of hands
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Lukewarm cookbook:water/water |  | ⅓ Cookbook:Cup/cup | 79 Cookbook:Gram/g | 15.8% |
-| White cookbook:sugar/sugar |  | ½ Cookbook:Teaspoon/teaspoon | 3 g | 0.6% |
-| Cookbook:Yeast/Active dry yeast | 2 packets | 4 ½ teaspoons | 14.4 g | 2.88% |
-| cookbook:butter/Butter |  | 3 Cookbook:Tablespoon/tablespoons | 42.6 | 8.52% |
-| Cookbook:Brown Sugar/Light brown sugar |  | 4 tablespoons | 55 g | 11% |
-| cookbook:salt/Salt |  | 2 teaspoons | 12 g | 2.4% |
-| Hot water or cookbook:buttermilk/buttermilk |  | 2 cups | 474 g | 94.8% |
-| Cookbook:Flour/White flour |  | 4 cups | 500 g | 100% |
-| cookbook:cinnamon/Cinnamon |  | 2 teaspoons | 5.2 g | 1.04% |
-| Cookbook:Raisin/Raisins |  | 1½ cups | 217.5 g | 43.5% |
+| Lukewarm water |  | ⅓ cup | 79 g | 15.8% |
+| White sugar |  | ½ teaspoon | 3 g | 0.6% |
+| Active dry yeast | 2 packets | 4 ½ teaspoons | 14.4 g | 2.88% |
+| Butter |  | 3 tablespoons | 42.6 | 8.52% |
+| Light brown sugar |  | 4 tablespoons | 55 g | 11% |
+| Salt |  | 2 teaspoons | 12 g | 2.4% |
+| Hot water or buttermilk |  | 2 cups | 474 g | 94.8% |
+| White flour |  | 4 cups | 500 g | 100% |
+| Cinnamon |  | 2 teaspoons | 5.2 g | 1.04% |
+| Raisins |  | 1½ cups | 217.5 g | 43.5% |
 | **Total** | **n/a** | **n/a** | **1403 g** | **280.54%** |
 
 ## Procedure

@@ -16,18 +16,18 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % (optional) |
+| Ingredient | Count | Volume | Weight | Baker's % (optional) |
 |---|---|---|---|---|
-| Cookbook:Eggs/Eggs | 6 Cookbook:Each/ea. |  | 300 Cookbook:Gram/g | 43.64% |
-| White granulated Cookbook:Sugar/sugar |  | 1 Cookbook:Cup/cup | 200 g | 29.09% |
-| Cookbook:Butter/Butter, melted |  | ½ Cookbook:Cup/cup | 120 g | 17.45% |
-| Cookbook:Yeast/Yeast cakes | 1.5 ea. |  | 25.5 g | 3.71% |
-| Warm water |  | ¼ Cookbook:Cup/cup | 58.72 g | 8.54% |
-| Cookbook:Lemon/Lemons, Cookbook:Zest/zested and juiced | 2 ea. |  | 100 g | 14.55% |
-| Cookbook:Anise/Anise extract |  | 1 Cookbook:Fluid Ounce/fl oz | 26 g | 3.78% |
-| Anise seed |  | 6 Cookbook:Tablespoon/tbsp | 40.2 g | 5.85% |
-| Cookbook:Salt/Salt |  | 1 Cookbook:Teaspoon/tsp | 6 g | 0.87% |
-| Cookbook:Flour/Flour |  | 5–6 Cookbook:Cup/cups Cookbook:Flour/flour | 687.5 g | 100% |
+| Eggs | 6 ea. |  | 300 g | 43.64% |
+| White granulated sugar |  | 1 cup | 200 g | 29.09% |
+| Butter, melted |  | ½ cup | 120 g | 17.45% |
+| Yeast cakes | 1.5 ea. |  | 25.5 g | 3.71% |
+| Warm water |  | ¼ cup | 58.72 g | 8.54% |
+| Lemons, zested and juiced | 2 ea. |  | 100 g | 14.55% |
+| Anise extract |  | 1 fl oz | 26 g | 3.78% |
+| Anise seed |  | 6 tbsp | 40.2 g | 5.85% |
+| Salt |  | 1 tsp | 6 g | 0.87% |
+| Flour |  | 5–6 cups flour | 687.5 g | 100% |
 | **Total** | **n/a** | **n/a** | **1576.92** | **229.37%** |
 
 ## Procedure

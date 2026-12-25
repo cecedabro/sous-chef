@@ -24,20 +24,20 @@ Generally, it can be said that for the Austrian apple strudel it is important to
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
 | **Dough** |  |  |  |
-| Wheat Cookbook:Flour/flour |  |  | 200 Cookbook:Gram/g |
+| Wheat flour |  |  | 200 g |
 | Lukewarm water (near "hot" is better than near "cold") |  |  | 63 g |
-| Cookbook:Oil and Fat/Oil |  |  | 20 g |
-| Cookbook:Salt/Salt | 1 Cookbook:Pinch/pinch |  |  |
+| Oil |  |  | 20 g |
+| Salt | 1 pinch |  |  |
 | **Filling** |  |  |  |
-| Cookbook:Apple/Apples, peeled and sliced |  |  | 1.5 kg |
-| Cookbook:Butter/Butter |  |  | 40 g |
-| Cookbook:Bread Crumb/Breadcrumbs, toasted |  |  | 80 g |
-| Cookbook:Sugar/Sugar |  |  | 100 g |
-| Cookbook:Cinnamon/Cinnamon |  |  |  |
-| Cookbook:Raisin/Raisins |  |  | 60 g |
-| Cookbook:Nuts and Seeds/Nuts (optional) |  |  | 60 g |
+| Apples, peeled and sliced |  |  | 1.5 kg |
+| Butter |  |  | 40 g |
+| Breadcrumbs, toasted |  |  | 80 g |
+| Sugar |  |  | 100 g |
+| Cinnamon |  |  |  |
+| Raisins |  |  | 60 g |
+| Nuts (optional) |  |  | 60 g |
 | Butter, melted |  |  | 80 g |
-| Cookbook:Powdered Sugar/Powdered sugar |  |  |  |
+| Powdered sugar |  |  |  |
 
 ## Procedure
 

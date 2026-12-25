@@ -16,7 +16,7 @@ quality: "B"
 
 **Puliyodarai**, is a speciality of the South Indian coastal state of Tamil Nadu.
 
-*Also see Cookbook:Pulihora.*
+*Also see Pulihora.*
 
 ## Ingredients
 

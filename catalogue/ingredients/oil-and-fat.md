@@ -48,27 +48,27 @@ Olive oil is particularly variable; higher quality cold-pressed grades have lowe
 | Type of oil | Smoke Point |  |
 |---|---|---|
 | °C | °F |  |
-| Cookbook:Avocado Oil/Avocado oil | 265 | 510 |
-| Cookbook:Safflower Oil/Safflower oil | 237 | 460 |
-| Cookbook:Palm Oil/Palm oil | 235 | 455 |
-| Cookbook:Soybean Oil/Soybean oil | 232 | 450 |
-| Cookbook:Peanut Oil/Groundnut/peanut oil | 226 | 440 |
-| Cookbook:Rapeseed Oil/Canola oil | 226 | 440 |
-| Cookbook:Sunflower Oil/Sunflower oil | 226 | 440 |
-| Cookbook:Corn Oil/Corn oil | 215 | 420 |
-| Cookbook:Cottonseed Oil/Cottonseed oil | 215 | 420 |
-| Cookbook:Grapeseed Oil/Grapeseed oil | 215 | 420 |
-| Cookbook:Safflower Oil/Safflower oil | 210 | 410 |
-| Cookbook:Sesame Oil/Sesame oil | 198 | 390 |
-| Cookbook:Lard/Lard | 193 | 380 |
-| Cookbook:Shortening/Shortening | 183 | 363 |
-| Cookbook:Butter/Butter | 176 | 350 |
-| Cookbook:Coconut oil/Coconut oil | 176 | 350 |
-| Hemp seed oil | 170 | 330 |
-| Cookbook:Flaxseed Oil/Flaxseed oil | 107 | 225 |
-| Cookbook:Olive Oil/Olive oil | 93–207 | 200–406 |
-| Cookbook:Cocoa Butter/Cocoa butter | 230 | 450 |
-| Cookbook:Margarine/Margarine | 210-221 | 410-430 |
+| Avocado oil | 265 | 510 |
+| Safflower oil | 237 | 460 |
 | Palm oil | 235 | 455 |
-| Cookbook:Schmaltz/Schmaltz | 190 | 375 |
-| Cookbook:Suet/Suet | 200 | 392 |
+| Soybean oil | 232 | 450 |
+| Groundnut/peanut oil | 226 | 440 |
+| Canola oil | 226 | 440 |
+| Sunflower oil | 226 | 440 |
+| Corn oil | 215 | 420 |
+| Cottonseed oil | 215 | 420 |
+| Grapeseed oil | 215 | 420 |
+| Safflower oil | 210 | 410 |
+| Sesame oil | 198 | 390 |
+| Lard | 193 | 380 |
+| Shortening | 183 | 363 |
+| Butter | 176 | 350 |
+| Coconut oil | 176 | 350 |
+| Hemp seed oil | 170 | 330 |
+| Flaxseed oil | 107 | 225 |
+| Olive oil | 93–207 | 200–406 |
+| Cocoa butter | 230 | 450 |
+| Margarine | 210-221 | 410-430 |
+| Palm oil | 235 | 455 |
+| Schmaltz | 190 | 375 |
+| Suet | 200 | 392 |

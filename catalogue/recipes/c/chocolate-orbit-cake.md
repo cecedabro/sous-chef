@@ -18,10 +18,10 @@ quality: "A"
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| Unsalted Cookbook:Butter/butter | almost 2 sticks | 14 Cookbook:Tablespoon/Tbsp | 200 Cookbook:Gram/g (7 Cookbook:Ounce/oz) |
-| Chopped semi-sweet or bittersweet Cookbook:Chocolate/chocolate (60% to 70%) | – | 1 ⅔Cookbook:Cup/ cup | 280 g (10 oz) |
-| White granulated Cookbook:Sugar/sugar | – | 1 cup | 200 g |
-| Whole Cookbook:Egg/eggs | 5 ea. | – | – |
+| Unsalted butter | almost 2 sticks | 14 Tbsp | 200 g (7 oz) |
+| Chopped semi-sweet or bittersweet chocolate (60% to 70%) | – | 1 ⅔ cup | 280 g (10 oz) |
+| White granulated sugar | – | 1 cup | 200 g |
+| Whole eggs | 5 ea. | – | – |
 
 ## Equipment
 

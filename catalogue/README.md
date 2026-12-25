@@ -5,7 +5,7 @@ converted by a script, not written by an AI. Only the README pages, [safety.md](
 
 | Part | How many |
 |---|---|
-| Recipes | 3,699: 1,499 quality A, 1,737 B, 463 C |
+| Recipes | 3,699: 1,500 quality A, 1,736 B, 463 C |
 | Dishes | 5,138 described, 2,207 of them with a longer text |
 | Cuisines | 135, 128 with background text |
 | Ingredients | 661 pages |

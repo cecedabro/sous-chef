@@ -13,18 +13,18 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
 | **Potato bread disks** |  |  |  |  |
-| Cookbook:Potato/Potatoes | about 2 Cookbook:Each/ea. |  | 400 Cookbook:Gram/g | 100% |
-| Cookbook:Butter/Butter |  | ¼ Cookbook:Cup/cup | 56.75 g | 14.19% |
-| Plain Cookbook:Flour/flour |  | ¾ cup | 93.75 g | 23.44% |
-| Cookbook:Salt/Salt | 1 Cookbook:Pinch/pinch |  | 0.38 g | 0.09% |
+| Potatoes | about 2 ea. |  | 400 g | 100% |
+| Butter |  | ¼ cup | 56.75 g | 14.19% |
+| Plain flour |  | ¾ cup | 93.75 g | 23.44% |
+| Salt | 1 pinch |  | 0.38 g | 0.09% |
 | **Apple filling** |  |  |  |  |
-| Cookbook:Apple/Apples, peeled and Cookbook:Slicing/sliced | 3 medium/small or 2 large |  | 396–432 g | 99-108% |
-| White granulated Cookbook:Sugar/sugar |  | 2 Cookbook:Tablespoon/Tbsp | 25.2 g | 6.30% |
-| Ground Cookbook:Cinnamon/cinnamon |  | 1½ Cookbook:Tsp/tsp | 3.9 g | 0.98% |
-| Ground Cookbook:Clove/cloves |  | 1½ tsp | 3.15 g | 0.79% |
+| Apples, peeled and sliced | 3 medium/small or 2 large |  | 396–432 g | 99-108% |
+| White granulated sugar |  | 2 Tbsp | 25.2 g | 6.30% |
+| Ground cinnamon |  | 1½ tsp | 3.9 g | 0.98% |
+| Ground cloves |  | 1½ tsp | 3.15 g | 0.79% |
 
 ## Procedure
 

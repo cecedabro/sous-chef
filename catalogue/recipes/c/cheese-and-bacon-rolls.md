@@ -13,17 +13,17 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
 | **Dough** |  |  |  |  |
-| Dried cookbook:yeast/yeast |  | 3 Cookbook:Teaspoon/tsp | 12 Cookbook:Gram/g | 2.92% |
-| Caster cookbook:sugar/sugar |  | 3 tsp | 12.6 g | 3.07% |
+| Dried yeast |  | 3 tsp | 12 g | 2.92% |
+| Caster sugar |  | 3 tsp | 12.6 g | 3.07% |
 | Warm water |  |  |  |  |
-| Bakers' cookbook:flour/flour |  | 3 Cookbook:Cup/cup | 411 g | 100% |
+| Bakers' flour |  | 3 cup | 411 g | 100% |
 | Bread improver |  | 3 tsp |  |  |
-| cookbook:salt/Salt |  | 1 ½ tsp | 9 g | 2.19% |
+| Salt |  | 1 ½ tsp | 9 g | 2.19% |
 | **Topping** |  |  |  |  |
-| Grated cookbook:cheese/cheese |  | ½ cup | 56.5 g | 13.75% |
+| Grated cheese |  | ½ cup | 56.5 g | 13.75% |
 | Bacon pieces |  | ¼ cup | 28 g | 6.81% |
 
 ## Procedure

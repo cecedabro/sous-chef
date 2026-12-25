@@ -16,19 +16,19 @@ This heavier bread is slightly sweet and is delicious for sandwiches, toast, etc
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Boiling/Boiling cookbook:water/water |  | 2 Cookbook:Cup/cups | 454 Cookbook:Gram/g | 72.68% |
-| Cookbook:Bulgur/Bulgur |  | 1 cup | 140 g | 22.4% |
+| Boiling water |  | 2 cups | 454 g | 72.68% |
+| Bulgur |  | 1 cup | 140 g | 22.4% |
 | Lukewarm water |  | ½ cup | 118 g | 18.81% |
-| cookbook:yeast/Yeast | 1 envelope/sachet | 1 scant Cookbook:Tablespoon/Tbsp | 7.2 g | 1.15% |
-| cookbook:sugar/Sugar |  | 1 Cookbook:Teaspoon/tsp | 4.2 g | 0.67% |
-| cookbook:molasses/Molasses |  | ½ cup | 169 g | 27% |
-| Cookbook:Margarine/Margarine |  | 1 Tbsp | 14 g | 2.24% |
-| cookbook:oil/Oil |  | 1 Tbsp | 13.6 g | 2.18% |
-| cookbook:flour/Flour |  | 2 cups | 250 g | 40% |
-| cookbook:salt/Salt |  | 1½ tsp | 9 g | 1.44% |
-| Cookbook:Flour/Flour |  | 3 cups | 375 g | 60% |
+| Yeast | 1 envelope/sachet | 1 scant Tbsp | 7.2 g | 1.15% |
+| Sugar |  | 1 tsp | 4.2 g | 0.67% |
+| Molasses |  | ½ cup | 169 g | 27% |
+| Margarine |  | 1 Tbsp | 14 g | 2.24% |
+| Oil |  | 1 Tbsp | 13.6 g | 2.18% |
+| Flour |  | 2 cups | 250 g | 40% |
+| Salt |  | 1½ tsp | 9 g | 1.44% |
+| Flour |  | 3 cups | 375 g | 60% |
 | **Total** |  | **n/a** | **1553 g** | **248.53%** |
 
 ## Procedure

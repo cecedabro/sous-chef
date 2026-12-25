@@ -19,14 +19,14 @@ quality: "A"
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| All-purpose Cookbook:Flour/flour | – | 4¼ Cookbook:Cup/cups | 500 Cookbook:Gram/g |
-| Cookbook:Sugar/White sugar | – | ¾ cup | 150 g |
-| Cookbook:Baking Powder/Baking powder | – | 2 Cookbook:Teaspoon/tsp (10 Cookbook:Milliliter/ml) |  |
-| Cookbook:Salt/Salt | – | ½ tsp (2.5 ml) |  |
-| Cookbook:Lemon zest/Lemon zest | from 1 lemon | 1 tsp (5 ml) |  |
-| Cookbook:Butter/Butter, cold | – | ½ cup | 115 g |
-| Cookbook:Egg/Eggs (standard) | 3 Cookbook:Each/ea. | – | 150 g out of shell |
-| Cookbook:Milk/Milk | – | as needed, perhaps ¼ cup (60 ml) |  |
+| All-purpose flour | – | 4¼ cups | 500 g |
+| White sugar | – | ¾ cup | 150 g |
+| Baking powder | – | 2 tsp (10 ml) |  |
+| Salt | – | ½ tsp (2.5 ml) |  |
+| Lemon zest | from 1 lemon | 1 tsp (5 ml) |  |
+| Butter, cold | – | ½ cup | 115 g |
+| Eggs (standard) | 3 ea. | – | 150 g out of shell |
+| Milk | – | as needed, perhaps ¼ cup (60 ml) |  |
 | Mostarda Bolognese (jam) | – | about 1 cup | 200–350 g |
 | Large-crystal sugar | – | 1 tbsp (15 ml) | – |
 

@@ -24,37 +24,37 @@ This is a celebration cake for events that benefits from being made the night be
 
 | Ingredient | Volume | Weight |
 |---|---|---|
-| Cookbook:Cherry/Cherries (fresh or frozen, preferably sour cherries) |  | 250 Cookbook:Gram/g (8 Cookbook:Ounce/oz) |
-| Cookbook:Sugar/White sugar | 1 Cookbook:Cup/cup | 200 g |
-| Cookbook:Lemon/Lemon juice | 1 Cookbook:Tablespoon/tablespoon (15 Cookbook:Milliliter/ml) | 15 g |
-| Cookbook:Amaretto/Amaretto (almond-flavored liqueur) | 1 oz (30 ml) | 30 g |
+| Cherries (fresh or frozen, preferably sour cherries) |  | 250 g (8 oz) |
+| White sugar | 1 cup | 200 g |
+| Lemon juice | 1 tablespoon (15 ml) | 15 g |
+| Amaretto (almond-flavored liqueur) | 1 oz (30 ml) | 30 g |
 
 ### Kirschwasser cherries
 
 | Ingredient | Volume | Weight |
 |---|---|---|
-| Cherries (fresh or frozen, preferably sour/pie cherries) | 8 oz | 250 Cookbook:Gram/g |
-| Cookbook:Sugar/White sugar | ¼ cup | 50 g |
-| Cookbook:Kirsch/Kirschwasser (cherry-flavored liqueur) | 1 oz (30 ml) | 30 g |
+| Cherries (fresh or frozen, preferably sour/pie cherries) | 8 oz | 250 g |
+| White sugar | ¼ cup | 50 g |
+| Kirschwasser (cherry-flavored liqueur) | 1 oz (30 ml) | 30 g |
 
 ### Cake
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| Cookbook:Eggs/Eggs, separated | 8 Cookbook:Each/ea. |  |  |
-| Cookbook:Sugar/White sugar |  | 1 Cookbook:Cup/cup | 200 Cookbook:Gram/g |
-| All-purpose Cookbook:Flour/flour |  | 1½ cups | 180 Cookbook:Gram/g |
-| Unsweetened Cookbook:Cocoa/cocoa powder |  | ⅓ cup | 30 g |
+| Eggs, separated | 8 ea. |  |  |
+| White sugar |  | 1 cup | 200 g |
+| All-purpose flour |  | 1½ cups | 180 g |
+| Unsweetened cocoa powder |  | ⅓ cup | 30 g |
 
 ### Whipped cream
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| Unflavored Cookbook:Gelatine/gelatin powder | 2 packets (¼ oz each) | 4 Cookbook:Teaspoon/teaspoons | 14 Cookbook:Gram/g |
+| Unflavored gelatin powder | 2 packets (¼ oz each) | 4 teaspoons | 14 g |
 | Water, cool |  | 1 ounce (30 ml) | 30 g |
-| Cookbook:Kirsch/Kirschwasser |  | 1 ounce (30 ml) | 30 g |
-| Cookbook:Whipping Cream/Whipping cream (30–40% butterfat) |  | 3 cups | 675 g |
-| Cookbook:Sugar/Powdered sugar (icing sugar) |  | ½ cup | 115 g |
+| Kirschwasser |  | 1 ounce (30 ml) | 30 g |
+| Whipping cream (30–40% butterfat) |  | 3 cups | 675 g |
+| Powdered sugar (icing sugar) |  | ½ cup | 115 g |
 | Chocolate shavings (optional) |  | ½ cup or more | 60 g or more |
 
 ## Procedure

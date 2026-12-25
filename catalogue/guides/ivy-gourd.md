@@ -7,7 +7,7 @@ license: "CC BY-SA 4.0"
 
 # Ivy gourd
 
-***Cookbook:Kundru**, **Cookbook:Tindora**, and **Cookbook:Scarlet gourd** redirect here.*
+***Kundru**, **Tindora**, and **Scarlet gourd** redirect here.*
 
 **Ivy gourd** (*Coccinia grandis*), also called **kundru**, **tindora**, or **scarlet gourd**, is a tropical climbing vine grown for its tender green fruits, young shoots, and leaves. It is widely used in South and Southeast Asian home cooking, especially in curries, stir-fries, pickles, and vegetable dishes. Ivy gourd is also a fast-growing perennial vine in the gourd family, *Cucurbitaceae*. It is commonly cultivated in home gardens and also grows wild in tropical regions, where its fruits and young leaves are gathered for food.
 

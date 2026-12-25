@@ -43,5 +43,5 @@ Also called sweetened condensed milk buttercream, this is made by beating sweete
 
 ## Recipes
 
-- Cookbook:Simple Buttercream
-- Cookbook:Mocha Buttercream
+- Simple Buttercream
+- Mocha Buttercream

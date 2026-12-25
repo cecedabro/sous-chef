@@ -20,15 +20,15 @@ This recipe is just for the dough. Links to commonly made baozi fillings are giv
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Warm water (around body temperature–100°F or 38°C) |  | 200–250 Cookbook:Milliliter/ml (1 Cookbook:Cup/cup) | 200–250 Cookbook:Gram/g | 44–55% |
-| Active dry Cookbook:Yeast/yeast | 1 packet | 3 Cookbook:Teaspoon/tsp | 7.2–12 g |  |
-| Granulated white Cookbook:Sugar/sugar |  | 2 Cookbook:Tablespoon/tbsp | 25.2 g | 5.60% |
-| White bread Cookbook:Flour/flour, plus extra for flouring hands, surfaces, etc. |  | 3 ½ cups | 450 g | 100% |
-| Double-acting Cookbook:Baking Powder/baking powder |  | 1 tsp | 4.6 g | 1.02% |
-| Cookbook:Salt/Salt (optional) |  | ½ tsp | 3 g | 0.67% |
-| Cookbook:Sesame Oil/Sesame oil |  |  |  |  |
+| Warm water (around body temperature–100°F or 38°C) |  | 200–250 ml (1 cup) | 200–250 g | 44–55% |
+| Active dry yeast | 1 packet | 3 tsp | 7.2–12 g |  |
+| Granulated white sugar |  | 2 tbsp | 25.2 g | 5.60% |
+| White bread flour, plus extra for flouring hands, surfaces, etc. |  | 3 ½ cups | 450 g | 100% |
+| Double-acting baking powder |  | 1 tsp | 4.6 g | 1.02% |
+| Salt (optional) |  | ½ tsp | 3 g | 0.67% |
+| Sesame oil |  |  |  |  |
 | Filling, as desired (see notes) |  |  |  |  |
 | **Total** |  |  | **688–743 g** | **153–165%** |
 

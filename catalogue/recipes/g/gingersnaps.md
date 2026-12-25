@@ -18,15 +18,15 @@ This recipe makes a soft gingersnap cookie.  These are gingersnaps for people wh
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| Cookbook:Butter/Butter | 1½ sticks | ¾ Cookbook:Cup/cup | 175 grams (6 oz) |
-| Cookbook:White Sugar/White sugar |  | ⅔ cup | 130 Cookbook:Gram/g |
-| Cookbook:Eggs/Eggs | 1 Cookbook:Each/ea. |  |  |
-| Cookbook:Molasses/Molasses |  | ¼ cup | 85 g |
-| Ground Cookbook:Cinnamon/cinnamon |  | 1 Cookbook:Teaspoon/teaspoon | 5 g |
-| Ground Cookbook:Ginger/ginger |  | 1 teaspoon | 5 g |
-| Cookbook:Salt/Salt |  | ¼ teaspoon | 1 g |
-| Cookbook:Baking Soda/Baking soda |  | 2 teaspoons | 10 g |
-| Cookbook:All-purpose flour/All-purpose flour |  | 2 cups | 240 Cookbook:Gram/g |
+| Butter | 1½ sticks | ¾ cup | 175 grams (6 oz) |
+| White sugar |  | ⅔ cup | 130 g |
+| Eggs | 1 ea. |  |  |
+| Molasses |  | ¼ cup | 85 g |
+| Ground cinnamon |  | 1 teaspoon | 5 g |
+| Ground ginger |  | 1 teaspoon | 5 g |
+| Salt |  | ¼ teaspoon | 1 g |
+| Baking soda |  | 2 teaspoons | 10 g |
+| All-purpose flour |  | 2 cups | 240 g |
 
 ## Procedure
 

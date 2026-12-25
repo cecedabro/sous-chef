@@ -18,7 +18,7 @@ Most high quality knives are manufactured from high-gauge (18/10) steel, the bla
 | **A.** | **Point** | The very end of the knife, which is used for piercing |
 |---|---|---|
 | **B.** | **Tip** | The first third of the blade (approximately), which is used for small or delicate work. Also known as **belly** or **curve** when curved, as on a chef's knife. |
-| **C.** | **Edge** | The entire cutting surface of the knife, which extends from the point to the heel.  The edge may be Bevel/beveled or symmetric. |
+| **C.** | **Edge** | The entire cutting surface of the knife, which extends from the point to the heel.  The edge may be beveled or symmetric. |
 | **D.** | **Heel** | The rear part of the blade, used for cutting activities that require more force |
 | **E.** | **Spine** | The top, thicker portion of the blade, which adds weight and strength |
 | **F.** | **Bolster** | The thick metal portion joining the handle and the blade, which adds weight and balance |

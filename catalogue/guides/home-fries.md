@@ -48,5 +48,5 @@ Note: A full recipe with nutrition facts can be found at mcd-breakfast-menu.com/
 
 ### Related Recipes
 
-- Cookbook:Hash Browns
-- Cookbook:Fried Potatoes
+- Hash Browns
+- Fried Potatoes

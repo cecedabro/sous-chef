@@ -16,15 +16,15 @@ This recipe is from northern New Mexico.
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| Cookbook:Butter/Butter, softened |  | ½ Cookbook:Cup/cup | 125 Cookbook:Gram/g |
-| Cookbook:Granulated Sugar/Granulated sugar |  | ½ cup | 125 g |
-| Cookbook:Egg Yolk/Egg yolk | 1 ea. |  |  |
-| Cookbook:Milk/Milk |  | 1 Cookbook:Tablespoon/tablespoon (15 Cookbook:Milliliter/ml) |  |
-| Cookbook:All-purpose flour/All-purpose flour |  | 1 ½ cups | 180 g |
-| Cookbook:Baking Powder/Baking powder |  | 1 Cookbook:Teaspoon/teaspoon (5 ml) |  |
-| Cookbook:Anise/Anise seed |  | ½ teaspoon (2.5 ml) |  |
-| Ground Cookbook:Cinnamon/cinnamon |  | ¼ teaspoon (1.25 ml) |  |
-| Cookbook:Cinnamon Sugar/Cinnamon sugar for topping |  |  |  |
+| Butter, softened |  | ½ cup | 125 g |
+| Granulated sugar |  | ½ cup | 125 g |
+| Egg yolk | 1 ea. |  |  |
+| Milk |  | 1 tablespoon (15 ml) |  |
+| All-purpose flour |  | 1 ½ cups | 180 g |
+| Baking powder |  | 1 teaspoon (5 ml) |  |
+| Anise seed |  | ½ teaspoon (2.5 ml) |  |
+| Ground cinnamon |  | ¼ teaspoon (1.25 ml) |  |
+| Cinnamon sugar for topping |  |  |  |
 
 ## Procedure
 

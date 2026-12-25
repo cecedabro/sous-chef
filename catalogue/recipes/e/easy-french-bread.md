@@ -15,14 +15,14 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Warm Cookbook:Milk/milk |  | 2 Cookbook:Cup/cups | 488 Cookbook:Gram/g | 50.37% |
-| Cookbook:Butter/Butter or Cookbook:Margarine/margarine |  | 2 Cookbook:Tablespoon/tablespoons | 28.4 g | 2.93% |
-| Cookbook:Yeast/Active dry yeast | 2 packages |  | 14.4 g | 1.49% |
-| Warm Cookbook:Water/water (about 110°F) |  | ¼ Cookbook:Cup/cup | 59 g | 6.12% |
-| Cookbook:Salt/Salt |  | 1 Cookbook:Teaspoon/teaspoon | 6 g | 0.62% |
-| Cookbook:Flour/Flour |  | 7½–8 cups | 969 g | 100% |
+| Warm milk |  | 2 cups | 488 g | 50.37% |
+| Butter or margarine |  | 2 tablespoons | 28.4 g | 2.93% |
+| Active dry yeast | 2 packages |  | 14.4 g | 1.49% |
+| Warm water (about 110°F) |  | ¼ cup | 59 g | 6.12% |
+| Salt |  | 1 teaspoon | 6 g | 0.62% |
+| Flour |  | 7½–8 cups | 969 g | 100% |
 | **Total** | **n/a** | **n/a** | **1565 g** | **162%** |
 
 ## Procedure

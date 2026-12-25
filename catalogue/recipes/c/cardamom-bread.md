@@ -17,21 +17,21 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Flour/Flour |  | 4 ½ Cookbook:Cup/cups | 562.5 Cookbook:Gram/g | 100% |
-| Cookbook:Salt/Salt |  | ½ Cookbook:Teaspoon/tsp | 3 g | 0.53% |
-| Cookbook:Orange/Orange, Cookbook:Zest/zested | 1 Cookbook:Each/ea. |  |  |  |
-| Ground Cookbook:Cardamom/cardamom | about 20 green pods | 1 tsp | 2 g | 0.36% |
-| Cookbook:Yeast/Yeast | 1 pkg | around 2 ½ Cookbook:Teaspoon/tsp | 7.2 g | 1.28% |
-| Warm Cookbook:water/water |  | ¼ cup | 59.25 g | 10.5% |
-| White granulated Cookbook:Sugar/sugar |  | ½ cup | 100 g | 17.8% |
-| Warm Cookbook:Milk/milk |  | ¾ cup | 183 g | 32.5% |
-| Cookbook:Butter/Butter |  | ½ cup | 113.5 g | 20.2% |
-| Cookbook:Eggs/Eggs | 2 ea. |  | 100 g | 17.8% |
-| Cookbook:Eggs/Eggs, for wash | 1 ea. |  | 50 g | n/a |
-| Cookbook:Pearl Sugar/Pearl sugar |  |  |  | n/a |
-| Cookbook:Slicing/Sliced Cookbook:Almond/almonds |  |  |  | n/a |
+| Flour |  | 4 ½ cups | 562.5 g | 100% |
+| Salt |  | ½ tsp | 3 g | 0.53% |
+| Orange, zested | 1 ea. |  |  |  |
+| Ground cardamom | about 20 green pods | 1 tsp | 2 g | 0.36% |
+| Yeast | 1 pkg | around 2 ½ tsp | 7.2 g | 1.28% |
+| Warm water |  | ¼ cup | 59.25 g | 10.5% |
+| White granulated sugar |  | ½ cup | 100 g | 17.8% |
+| Warm milk |  | ¾ cup | 183 g | 32.5% |
+| Butter |  | ½ cup | 113.5 g | 20.2% |
+| Eggs | 2 ea. |  | 100 g | 17.8% |
+| Eggs, for wash | 1 ea. |  | 50 g | n/a |
+| Pearl sugar |  |  |  | n/a |
+| Sliced almonds |  |  |  | n/a |
 | **Total** | **n/a** | **n/a** | **1148 g** | **204%** |
 
 ## Procedure

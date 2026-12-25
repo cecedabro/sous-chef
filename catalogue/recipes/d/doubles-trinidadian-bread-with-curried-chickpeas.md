@@ -15,31 +15,31 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
 | **Dough** |  |  |  |  |
-| cookbook:flour/Flour |  | 2 Cookbook:Cup/cups | 250 Cookbook:Gram/g | 100% |
-| cookbook:salt/Salt |  | ½ Cookbook:Teaspoon/tsp | 3 g | 1.2% |
-| cookbook:turmeric/Turmeric powder |  | 1 tsp | 3 g | 1.2% |
-| Ground cookbook:cumin/cumin |  | ½ tsp | 1.1 g | 0.44% |
-| cookbook:sugar/Sugar |  | ½ tsp | 2.1 g | 0.84% |
-| Cookbook:Yeast/Instant yeast |  | 1 tsp | 4 g | 1.6% |
+| Flour |  | 2 cups | 250 g | 100% |
+| Salt |  | ½ tsp | 3 g | 1.2% |
+| Turmeric powder |  | 1 tsp | 3 g | 1.2% |
+| Ground cumin |  | ½ tsp | 1.1 g | 0.44% |
+| Sugar |  | ½ tsp | 2.1 g | 0.84% |
+| Instant yeast |  | 1 tsp | 4 g | 1.6% |
 | Water |  |  | 175 g | 70% |
 | **Total** |  |  | **438 g** | **175%** |
 | **Chickpeas** |  |  |  |  |
-| Cookbook:Chickpea/Chickpeas (channa), soaked 8 hours |  |  | 226.8 g (½ Cookbook:Pound/lb) | n/a |
-| cookbook:vegetable oil/Vegetable oil |  | 1 Cookbook:Tablespoon/tbsp | 13.6 g | n/a |
-| Cookbook:Mince/Minced cookbook:garlic/garlic | 3 cloves |  | 9 g | n/a |
-| cookbook:onion/Onion, Cookbook:Slicing/sliced | 1 Cookbook:Each/ea. |  | 110 g | n/a |
-| Cookbook:Curry Powder/Curry powder |  | 2 tbsp | 12.6 g | n/a |
-| cookbook:water/Water |  | 1 ¼ cups | 296.25 g | n/a |
-| Cookbook:Cumin/Cumin powder | 1 Cookbook:Pinch/pinch |  | 0.14 g | n/a |
-| cookbook:salt/Salt |  | 1 tsp | 6 g | n/a |
-| cookbook:Pepper/Pepper |  |  |  |  |
+| Chickpeas (channa), soaked 8 hours |  |  | 226.8 g (½ lb) | n/a |
+| Vegetable oil |  | 1 tbsp | 13.6 g | n/a |
+| Minced garlic | 3 cloves |  | 9 g | n/a |
+| Onion, sliced | 1 ea. |  | 110 g | n/a |
+| Curry powder |  | 2 tbsp | 12.6 g | n/a |
+| Water |  | 1 ¼ cups | 296.25 g | n/a |
+| Cumin powder | 1 pinch |  | 0.14 g | n/a |
+| Salt |  | 1 tsp | 6 g | n/a |
+| Pepper |  |  |  |  |
 | **Other** |  |  |  |  |
-| cookbook:oil/Oil for cookbook:frying/frying |  | 1 cup | 218 g | n/a |
-| Cookbook:Chili Pepper/Hot pepper to taste |  |  |  |  |
-| Cookbook:Mango Chutney/Mango chutney to taste |  |  |  |  |
+| Oil for frying |  | 1 cup | 218 g | n/a |
+| Hot pepper to taste |  |  |  |  |
+| Mango chutney to taste |  |  |  |  |
 
 ## Procedure
 

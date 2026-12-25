@@ -11,12 +11,12 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Volume | Weight | Baker's % |
 |---|---|---|---|
-| Cookbook:Flour/Flour | 12 Cookbook:Cup/cups | 1500 Cookbook:Gram/g | 100% |
-| Cookbook:Salt/Salt | 2 Cookbook:Tablespoon/tablespoons | 36 g | 2.4% |
-| Cookbook:Baking Powder/Baking powder | ¼ cup | 55 g | 3.7% |
-| Cookbook:Shortening/Shortening |  | 1 Cookbook:Pound/pound (454 g) | 30% |
+| Flour | 12 cups | 1500 g | 100% |
+| Salt | 2 tablespoons | 36 g | 2.4% |
+| Baking powder | ¼ cup | 55 g | 3.7% |
+| Shortening |  | 1 pound (454 g) | 30% |
 | **Total** |  | 2045 g | 136% |
 
 ## Procedure

@@ -12,7 +12,7 @@ quality: "C"
 
 Commercially produced **grits** are coarsely ground hominy (corn, treated with lye). Corn masa is similar, but more finely ground. Traditional grits are stone-ground maize (corn) that has been sifted to isolate the middle-sized granules, coarser than the product used in baking as corn meal.
 
-Grits are a common breakfast food in the southern USA. They are often served much like oatmeal or as a side dish with fried or scrambled eggs. Unlike oatmeal, grits are often topped with cheese. Another recipe can be found at Cookbook:Hominy Grits.
+Grits are a common breakfast food in the southern USA. They are often served much like oatmeal or as a side dish with fried or scrambled eggs. Unlike oatmeal, grits are often topped with cheese. Another recipe can be found at Hominy Grits.
 
 ## Ingredients
 

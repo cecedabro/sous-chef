@@ -16,16 +16,16 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Boil/Boiling Cookbook:water/water |  | 2 Cookbook:Cup/cups | 1 Cookbook:Pound/pound (500 Cookbook:Gram/g) | 54.95% |
-| Rolled Cookbook:Oats/oats |  | 1 cup | 4 Cookbook:Ounce/ounces (110 g) | 12.09% |
-| Vegetable Cookbook:Shortening/shortening or butter | ¼ stick |  | 1 ounce (30 g) | 3.3% |
-| Light Cookbook:Molasses/molasses or Cookbook:Honey/honey |  | ½ cup | 6 ounces (170 g) | 18.68% |
-| Cookbook:Salt/Salt |  | 1 Cookbook:Tablespoon/tablespoon | 18 g | 1.98% |
-| Active dry Cookbook:Yeast/yeast | 2 packages |  | 14 g | 1.54% |
-| Cookbook:Egg/Eggs, lightly Cookbook:Beat/beaten | 2 Cookbook:Each/ea. |  | 4¼ ounces (120 g) | 13.19% |
-| Cookbook:Whole Wheat/Whole wheat Cookbook:Flour/flour |  | 6½ cups | 2 pounds 910 g | 100% |
+| Boiling water |  | 2 cups | 1 pound (500 g) | 54.95% |
+| Rolled oats |  | 1 cup | 4 ounces (110 g) | 12.09% |
+| Vegetable shortening or butter | ¼ stick |  | 1 ounce (30 g) | 3.3% |
+| Light molasses or honey |  | ½ cup | 6 ounces (170 g) | 18.68% |
+| Salt |  | 1 tablespoon | 18 g | 1.98% |
+| Active dry yeast | 2 packages |  | 14 g | 1.54% |
+| Eggs, lightly beaten | 2 ea. |  | 4¼ ounces (120 g) | 13.19% |
+| Whole wheat flour |  | 6½ cups | 2 pounds 910 g | 100% |
 | **Total** | **n/a** | **n/a** | **1872 g** | **205.71%** |
 
 ## Procedure

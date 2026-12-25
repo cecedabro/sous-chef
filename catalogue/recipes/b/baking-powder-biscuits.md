@@ -18,14 +18,14 @@ Biscuits come in two forms, cut and dropped. Cut biscuits use a fairly normal do
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % (optional) |
+| Ingredient | Count | Volume | Weight | Baker's % (optional) |
 |---|---|---|---|---|
 | **Component 1** |  |  |  |  |
-| Cookbook:Flour/Flour |  | 2 Cookbook:Cup/cups (240 Cookbook:mL/ml) | 250 g | 100% |
-| Cookbook:Baking Powder/Baking powder |  | 1 Cookbook:Tablespoon/Tbsp (15 ml) | 13.8 g | 5.52% |
-| Cookbook:Salt/Salt |  | ⅓ Cookbook:Teaspoon/tsp (2 ml) | 2 g | 0.8% |
-| Cookbook:Lard/Lard or Cookbook:Shortening/shortening |  | ⅓ cup (80 ml) | 68 g | 27.33% |
-| Cookbook:Milk/Milk |  | 1 cup (240 ml) for drop biscuits or ¾ cup (180 ml) for cut biscuits | 183–244 g | 73.2–97.6% |
+| Flour |  | 2 cups (240 ml) | 250 g | 100% |
+| Baking powder |  | 1 Tbsp (15 ml) | 13.8 g | 5.52% |
+| Salt |  | ⅓ tsp (2 ml) | 2 g | 0.8% |
+| Lard or shortening |  | ⅓ cup (80 ml) | 68 g | 27.33% |
+| Milk |  | 1 cup (240 ml) for drop biscuits or ¾ cup (180 ml) for cut biscuits | 183–244 g | 73.2–97.6% |
 | **Total** |  |  | **517–578 g** | **206.85–231.25%** |
 
 ## Procedure

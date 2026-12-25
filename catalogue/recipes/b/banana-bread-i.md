@@ -16,17 +16,17 @@ This is a basic, reliable **banana bread** recipe. The perfect thing to do with 
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % (optional) |
+| Ingredient | Count | Volume | Weight | Baker's % (optional) |
 |---|---|---|---|---|
-| Cookbook:Sugar/White sugar |  | 1 Cookbook:Cup/cup | 200 Cookbook:Gram/g | 80% |
-| Cookbook:Butter/Butter, softened |  | ½ cup | 113 g | 45.4% |
-| Cookbook:Banana/Bananas (the riper the better), mashed | 3 Cookbook:Each/ea. |  | 243–456 g | 97.2-182.4% |
-| Cookbook:Egg/Eggs | 2 ea. |  | 100 g | 40% |
-| All-purpose Cookbook:Flour/flour |  | 2 cups | 250 g | 100% |
-| Cookbook:Baking Soda/Baking soda |  | ½ Cookbook:Teaspoon/tsp | 2.3 g | 0.92% |
-| Sour milk or Cookbook:Buttermilk/buttermilk |  | ⅓ cup | 81 g | 32.67% |
-| Cookbook:Salt/Salt |  | ¼ tsp | 1.5 g | 0.6% |
-| Cookbook:Vanilla/Vanilla extract |  | 1 tsp | 4.2 g | 1.68% |
+| White sugar |  | 1 cup | 200 g | 80% |
+| Butter, softened |  | ½ cup | 113 g | 45.4% |
+| Bananas (the riper the better), mashed | 3 ea. |  | 243–456 g | 97.2-182.4% |
+| Eggs | 2 ea. |  | 100 g | 40% |
+| All-purpose flour |  | 2 cups | 250 g | 100% |
+| Baking soda |  | ½ tsp | 2.3 g | 0.92% |
+| Sour milk or buttermilk |  | ⅓ cup | 81 g | 32.67% |
+| Salt |  | ¼ tsp | 1.5 g | 0.6% |
+| Vanilla extract |  | 1 tsp | 4.2 g | 1.68% |
 | **Total** |  |  | **996–1209 g** | **398.47-483.67%** |
 
 ## Procedure

@@ -14,18 +14,18 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Volume | Weight | Cookbook:Baker's Percentage/Baker's % (optional) |
+| Ingredient | Volume | Weight | Baker's % (optional) |
 |---|---|---|---|
-| Cookbook:All-purpose flour/All-purpose flour | ¾ Cookbook:Cup/cup | 94 Cookbook:Gram/g | 51% |
-| Cookbook:Whole Wheat Flour/Whole wheat flour | ¾ cup | 90 g | 49% |
-| Cookbook:Baking Powder/Baking powder | 1 Cookbook:Tablespoon/tablespoon | 13.8 g | 7.51% |
-| Cookbook:Salt/Salt | ¼ Cookbook:Teaspoon/teaspoon | 1.5 g | 0.82% |
-| Dried Cookbook:Marjoram/marjoram | ½ teaspoon | 0.3 g | 0.16% |
-| Cookbook:Dill/Dill weed | ½ teaspoon | 0.5 g | 0.27% |
-| Dried Cookbook:Thyme/thyme | ¼ teaspoon | 0.35 g | 0.19% |
-| Cookbook:Garlic Powder/Garlic powder | ⅛ teaspoon | 0.39 g | 0.21% |
-| Cookbook:Margarine/Margarine | 3 tablespoons | 42 g | 22.86% |
-| Skim Cookbook:Milk/milk | ½ cup plus 2 tablespoons | 153 g | 83.33% |
+| All-purpose flour | ¾ cup | 94 g | 51% |
+| Whole wheat flour | ¾ cup | 90 g | 49% |
+| Baking powder | 1 tablespoon | 13.8 g | 7.51% |
+| Salt | ¼ teaspoon | 1.5 g | 0.82% |
+| Dried marjoram | ½ teaspoon | 0.3 g | 0.16% |
+| Dill weed | ½ teaspoon | 0.5 g | 0.27% |
+| Dried thyme | ¼ teaspoon | 0.35 g | 0.19% |
+| Garlic powder | ⅛ teaspoon | 0.39 g | 0.21% |
+| Margarine | 3 tablespoons | 42 g | 22.86% |
+| Skim milk | ½ cup plus 2 tablespoons | 153 g | 83.33% |
 | **Total** | **-** | **396 g** | **215.35%** |
 
 ## Procedure

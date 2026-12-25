@@ -50,7 +50,7 @@ As a rule, the finer you chop or especially crush fresh garlic, the stronger the
 |  | Least pungent |  | Most pungent |  |  |  |
 |---|---|---|---|---|---|---|
 | **Form** | Whole | Sliced, rough chopped | Fine chopped | Grated, pressed | Smashed and minced, mashed | Puréed, smooth paste |
-| **Tool** | n/a | Knife | Knife | Cookbook:Microplane/Microplane, Cookbook:Garlic Press/garlic press | Knife, Cookbook:Mortar and Pestle/mortar and pestle, salt | Knife, Cookbook:Blender/blender |
+| **Tool** | n/a | Knife | Knife | Microplane, garlic press | Knife, mortar and pestle, salt | Knife, blender |
 | **Use** | Mild flavor | Even coloration, mellow flavor | Even coloration and distribution | Even distribution | Even distribution, pungency | Even distribution, pungency |
 
 If you want less pungency in a more crushed form, try heating the whole garlic clove: before peeling, toast the clove(s) in a dry skillet over medium-high heat until the skins are golden brown all over. This can inactivate the enzymes that produce allicin and prevent its production when breaking down the garlic.

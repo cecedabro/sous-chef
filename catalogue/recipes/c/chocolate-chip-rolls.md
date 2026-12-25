@@ -15,15 +15,15 @@ This is a recipe grown out of an experiment on a traditional biscuit recipe; the
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| cookbook:Flour/Whole-wheat flour |  | 2 Cookbook:Cup/cups | 240 g | 49% |
-| cookbook:Flour/White unbleached flour |  | 2 cups | 250 g | 51% |
-| cookbook:Salt/Salt |  | 1 Cookbook:Teaspoon/tsp | 6 g | 1.2% |
-| cookbook:Baking Powder/Baking powder |  | 3 tsp | 13.8 g | 2.8% |
-| cookbook:Milk/Milk or cookbook:Soy Milk/soy milk |  | 1 ½ cup (360 Cookbook:Milliliter/ml) | 366 g | 75% |
-| cookbook:Vegetable Oil/Vegetable oil |  | ½ cup (120 ml) | 109 g | 22% |
-| cookbook:Chocolate Chips/Chocolate chips (or small chocolate pieces) |  |  |  |  |
+| Whole-wheat flour |  | 2 cups | 240 g | 49% |
+| White unbleached flour |  | 2 cups | 250 g | 51% |
+| Salt |  | 1 tsp | 6 g | 1.2% |
+| Baking powder |  | 3 tsp | 13.8 g | 2.8% |
+| Milk or soy milk |  | 1 ½ cup (360 ml) | 366 g | 75% |
+| Vegetable oil |  | ½ cup (120 ml) | 109 g | 22% |
+| Chocolate chips (or small chocolate pieces) |  |  |  |  |
 | **Total** |  |  | **985 g** | **201%** |
 
 ## Procedure

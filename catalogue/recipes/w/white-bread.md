@@ -15,11 +15,11 @@ check: ["temperature-mismatch"]
 
 | Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Warm water |  | 2 Cookbook:Cup/cups | 600 Cookbook:Gram/g | 66.2% |
-| Cookbook:Yeast/Dry yeast |  | 2¼ Cookbook:Teaspoon/teaspoons | 9 g | 1.0% |
-| Cookbook:Sugar/Sugar or Cookbook:Honey/honey |  |  | 1 Cookbook:Ounce/ounce (28 g) | 3.1% |
-| Cookbook:Flour/All-purpose flour |  |  | 2 Cookbook:Pound/pounds (907 g) | 100% |
-| Cookbook:Salt/Salt | 1 pinch |  | 1 g | 0.1% |
+| Warm water |  | 2 cups | 600 g | 66.2% |
+| Dry yeast |  | 2¼ teaspoons | 9 g | 1.0% |
+| Sugar or honey |  |  | 1 ounce (28 g) | 3.1% |
+| All-purpose flour |  |  | 2 pounds (907 g) | 100% |
+| Salt | 1 pinch |  | 1 g | 0.1% |
 | **Total** | **n/a** | **n/a** | **1545 g** | **170.3%** |
 
 ## Procedure

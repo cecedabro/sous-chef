@@ -22,13 +22,13 @@ The name 'calentita' has a most interesting history. When Gibraltarian evacuees 
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Chickpea Flour/Chickpea flour |  |  | 250 Cookbook:Gram/g | 100% |
-| Cookbook:Salt/Salt | 1 Cookbook:Pinch/pinch |  |  |  |
-| Cookbook:Pepper/Pepper | 1 pinch |  |  |  |
-| Cookbook:Water/Water |  | 1 L | 1000 g | 400% |
-| Cookbook:Olive Oil/Olive oil |  |  |  |  |
+| Chickpea flour |  |  | 250 g | 100% |
+| Salt | 1 pinch |  |  |  |
+| Pepper | 1 pinch |  |  |  |
+| Water |  | 1 L | 1000 g | 400% |
+| Olive oil |  |  |  |  |
 | **Total** |  |  | **1250 g** | **500%** |
 
 ## Procedure

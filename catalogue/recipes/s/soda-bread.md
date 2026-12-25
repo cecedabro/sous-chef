@@ -16,12 +16,12 @@ quality: "A"
 
 | Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Flour/All-purpose flour |  | 2 Cookbook:Cup/cups | 275 g | 61.1% |
-| Cookbook:Whole Wheat Flour/Whole wheat flour |  | 1¼ cups | 175 g | 38.9% |
-| Cookbook:Baking Soda/Baking soda |  | 1¾ Cookbook:Teaspoon/tsp | 7 g | 1.6% |
-| Cookbook:Wheat Germ/Wheat germ |  | 2 Cookbook:Tablespoon/tbsp | 20 g | 4.4% |
-| Cookbook:Salt/Salt |  | 1 tsp | 6 g | 1.3% |
-| Cookbook:Buttermilk/Buttermilk |  | 1¾ cups | 440 g | 97.8% |
+| All-purpose flour |  | 2 cups | 275 g | 61.1% |
+| Whole wheat flour |  | 1¼ cups | 175 g | 38.9% |
+| Baking soda |  | 1¾ tsp | 7 g | 1.6% |
+| Wheat germ |  | 2 tbsp | 20 g | 4.4% |
+| Salt |  | 1 tsp | 6 g | 1.3% |
+| Buttermilk |  | 1¾ cups | 440 g | 97.8% |
 | **Total** |  | **n/a** | **923 g** | **205.1%** |
 
 ## Procedure

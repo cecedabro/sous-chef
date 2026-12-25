@@ -17,13 +17,13 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Active dry cookbook:Yeast/yeast (non-instant) |  | 2 Cookbook:Teaspoon/teaspoons | 8 Cookbook:Gram/g | 1.6% |
-| Warm water (approx. 110°F / 43°C) |  | 1 ½ Cookbook:Cup/cups | 355.5 g | 71.1% |
-| Unbleached Cookbook:All-purpose flour/all-purpose flour |  | 4 cups | 500 g | 100% |
-| Extra-virgin Cookbook:Olive Oil/olive oil |  | 5 Cookbook:Tablespoon/tablespoons | 67.5 g | 13.5% |
-| Sea Cookbook:Salt/salt |  | 3 teaspoons | 18 g | 3.6% |
+| Active dry yeast (non-instant) |  | 2 teaspoons | 8 g | 1.6% |
+| Warm water (approx. 110°F / 43°C) |  | 1 ½ cups | 355.5 g | 71.1% |
+| Unbleached all-purpose flour |  | 4 cups | 500 g | 100% |
+| Extra-virgin olive oil |  | 5 tablespoons | 67.5 g | 13.5% |
+| Sea salt |  | 3 teaspoons | 18 g | 3.6% |
 | **Total** |  | **n/a** | **949 g** | **190%** |
 
 ## Procedure

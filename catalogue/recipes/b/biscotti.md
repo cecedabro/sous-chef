@@ -17,17 +17,17 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Butter/Butter or Cookbook:Margarine/margarine, softened |  | ½ Cookbook:Cup/cup | 113.5 g | 45.4% |
-| Granulated Cookbook:Sugar/sugar |  | 1¼ cups | 250 g | 100% |
-| Cookbook:Egg/Eggs | 3 Cookbook:Each/ea. |  | 150 g | 60% |
-| Cookbook:Vanilla/Vanilla extract |  | 1 Cookbook:Teaspoon/teaspoon | 5 g | 2% |
-| Cookbook:All-purpose flour/All-purpose flour |  | 2 cups | 250 g | 100% |
-| Cookbook:Baking Powder/Baking powder |  | 2 teaspoons | 10 g | 4% |
-| Cookbook:Salt/Salt |  | ½ teaspoon | 2.5 g | 1% |
-| Cookbook:Chopping/Chopped Cookbook:Almond/almonds |  | ½ cup | 71.5 g | 28.6% |
-| Cookbook:Milk/Milk |  | 2 teaspoons | 10 g | 4% |
+| Butter or margarine, softened |  | ½ cup | 113.5 g | 45.4% |
+| Granulated sugar |  | 1¼ cups | 250 g | 100% |
+| Eggs | 3 ea. |  | 150 g | 60% |
+| Vanilla extract |  | 1 teaspoon | 5 g | 2% |
+| All-purpose flour |  | 2 cups | 250 g | 100% |
+| Baking powder |  | 2 teaspoons | 10 g | 4% |
+| Salt |  | ½ teaspoon | 2.5 g | 1% |
+| Chopped almonds |  | ½ cup | 71.5 g | 28.6% |
+| Milk |  | 2 teaspoons | 10 g | 4% |
 | **Total** | **n/a** | **n/a** | **863 g** | **345%** |
 
 ## Procedure

@@ -18,12 +18,12 @@ quality: "A"
 
 | Ingredient | Volume | Weight |
 |---|---|---|
-| Cookbook:Corn Syrup/Corn syrup | 1 Cookbook:Cup/cup | 300 Cookbook:Gram/g |
-| Cookbook:Sugar/White sugar | 1 cup | 200 g |
-| Cookbook:Peanut Butter/Peanut butter | 1 cup | 275 g |
-| Puffed rice Cookbook:Breakfast Cereal/cereal, such as Kellogg's Rice Krispies | 6 cups | 175 g |
-| Cookbook:Chocolate chips/Chocolate chips | 1 cup | 175 g |
-| Cookbook:Butterscotch/Butterscotch-flavored chips | 1 cup | 175 g |
+| Corn syrup | 1 cup | 300 g |
+| White sugar | 1 cup | 200 g |
+| Peanut butter | 1 cup | 275 g |
+| Puffed rice cereal, such as Kellogg's Rice Krispies | 6 cups | 175 g |
+| Chocolate chips | 1 cup | 175 g |
+| Butterscotch-flavored chips | 1 cup | 175 g |
 
 ## Equipment
 

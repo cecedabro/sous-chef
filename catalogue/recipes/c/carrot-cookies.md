@@ -20,23 +20,23 @@ This recipe is adapted from the "Golden Carrot Cookies" recipe in Betty Crocker'
 
 | Ingredient | Count | Volume | Weight |
 |---|---|---|---|
-| Cookbook:Butter/Butter, slightly softened (can substitute vegetable shortening for half the butter) | 2 sticks | 1 Cookbook:Cup/cup |  |
-| White granulated Cookbook:Sugar/sugar | – | ¾ cup | 150 g |
-| Whole Cookbook:Egg/eggs | 2 large | – | 100 g |
-| Cookbook:Vanilla/Vanilla extract | – | ½ Cookbook:Teaspoon/teaspoon (3 Cookbook:Milliliter/ml) | 3 g |
+| Butter, slightly softened (can substitute vegetable shortening for half the butter) | 2 sticks | 1 cup |  |
+| White granulated sugar | – | ¾ cup | 150 g |
+| Whole eggs | 2 large | – | 100 g |
+| Vanilla extract | – | ½ teaspoon (3 ml) | 3 g |
 | Orange extract (optional) | – | ½ teaspoon | 3 g |
-| Cookbook:Carrot/Carrots, cooked until very soft and then mashed or pureed | – | 1 cup | 250 g |
-| Cookbook:All-purpose flour/All-purpose flour | – | 2½ cups | 300 g |
-| Cookbook:Salt/Salt | – | ½ tsp | 3 g |
-| Cookbook:Baking Powder/Baking powder | – | 2 teaspoons | 8 g |
-| Sweetened shredded dried Cookbook:Coconut/coconut | – | ¾ cup | 65 g |
+| Carrots, cooked until very soft and then mashed or pureed | – | 1 cup | 250 g |
+| All-purpose flour | – | 2½ cups | 300 g |
+| Salt | – | ½ tsp | 3 g |
+| Baking powder | – | 2 teaspoons | 8 g |
+| Sweetened shredded dried coconut | – | ¾ cup | 65 g |
 
 | Ingredient | Volume | Weight |
 |---|---|---|
 | Butter, softened | 4 Tablespoons | 55 g |
-| Cookbook:Powdered sugar/Powdered sugar, sifted | 2¼ cups | 250 g |
+| Powdered sugar, sifted | 2¼ cups | 250 g |
 | Orange juice (or frozen orange juice concentrate) | 3 Tablespoons | 45 g |
-| Orange Cookbook:Zest/zest (optional; fresh is best) | 2 teaspoons | 5 g |
+| Orange zest (optional; fresh is best) | 2 teaspoons | 5 g |
 | Orange extract (optional) | ½ teaspoon | 3 g |
 
 ## Equipment

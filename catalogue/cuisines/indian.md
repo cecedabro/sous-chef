@@ -1047,77 +1047,77 @@ As in most cuisines, most vegetable and meat dishes are called by thousands of d
 
 ### Ingredients and their Cookbook names
 
-| Cookbook | w:Hindi-Urdu/Hindi-Urdu | w:Punjabi language/Punjabi | w:Bhojpuri language/Bhojpuri | w:Gujarati language/Gujarati | w:Tamil language/Tamil | w:Malayalam language/Malayalam | w:Telugu language/Telugu | w:Marathi/Marathi | w:Kannada language/Kannada | w:Odia language/Odia | w:Bengali language/Bengali |
+| Cookbook | Hindi-Urdu | Punjabi | Bhojpuri | Gujarati | Tamil | Malayalam | Telugu | Marathi | Kannada | Odia | Bengali |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Cookbook:Asafoetida/asafoetida | *hing* | *hing* | *hing* | *hing* | *perungayam* | *kaayam* | *Inguva* | *hinga* | *Ingu* | *Hengu* | *Hing* |
-| Cookbook:Cardamom/cardamom | *elaichi* | *elaichi* | *elaichi* | *Elchi* | *elakkai*, *yelakkai* | *elakka* | *Yalakulu* | *veldoDe* | *Elakki* | *Gujurati* | *elach* |
-| Cookbook:Chili Pepper/chili | *mirchi* | *marchan* | *marcha* | *Marchu* | *milagai* | *mulaku* | *mirapakaaya* | *mirchi* | *menasu / meNasinakaayi* | *Lanka* | *lanka* |
-| Cookbook:Cinnamon/cinnamon | *dalchini* | *dalchini* | *darchini* | *Taj* | *lavangapattai*, *patthai* | *karuvapatta* | *dalchina chekka* | *dalchini* | *dalchini / chakke* | *dalchini* | *darchini* |
-| Cookbook:Clove/clove | *lauang* | *lauang* | *lauang* | *Laving* | *kirambu* | *gramboo * | *Lavangam* | *lavang* | *lavanga* | *labanga* | *labanga* |
-| Cookbook:Cilantro/coriander leaf (cilantro) | *Kothmir*, *hara dhaniya* | *Kothmir*, *hara dhaniya* | *hara dhaniya* | *Dhana* | *kothamalli ilai* | *Malli ela * | *Kothimeera* | *kothimbir* | *kottambari soppu* | *Dhania*, *dhaniya patra* | *Dhone*, *dhone pata* |
-| Cookbook:Coriander/coriander seed | *dhaniya* | *dhaniya* | *sabut dhaniya* | *Dhana* | *dhaniya*, *kothamalli vithai*, *varakothamalli* | *Malli* | *Dhaniya* | *dhaNe* | *kottambari beeja*, *onagida dhaniya* | *gota dhaniya* | *Gota dhone* |
-| Cookbook:Cumin/cumin | *jeera* | *jeera* | *jeera* | *Jeeru* | *jerragham* | *Jeerakam* | *jeelakarra* | *jeera* | *jeerige* | *jeera* | *jeera* |
-| Cookbook:Curry Leaf/curry leaves | *kari patta* | *kari patta* | *no name (not used)* | *Limdo* | *karivepillai* | *karivepilla* | *karivepaaku* | *kadhipatta* | *karibevina soppu* | *bhrusunga patra* | *kari pata* |
-| Cookbook:Fenugreek/fenugreek seed | *methi* | *methi* | *methi* | *Methi* | *vendhayam* | *uluva * | *Menthi* | *methi* | *menthye* | *Methi* | *Methi* |
-| Cookbook:Fennel/fennel | *saunf* | *saunf* | *saunf* | *Varialli* | *soombu*, *peerunjeeragam* | *perumjeerakam* | *sompu* | *baDishop* | *somp* | *pana mahuri* | *Mouri* |
-| Cookbook:Garlic/garlic | *lahsun* | *Lasan* | *lehsun* | *Lasan* | *ullipundu*, *vellai poondu* | *veluthulli* | *Velluli* | *lasuN* | *beLLuLLi* | *rasuna* | *rasun* |
-| Cookbook:Ginger/ginger | *adrak* | *adrak* | *aadi* | *Aadu* | *inji* | *inji* | *Allam* | *ala* | *hasi shunThi* | *ada* | *ada* |
-| Cookbook:Mint/mint | *pudina* | *pudina* | *pudina* | *Fudino* | *pothina* | *pudhina ela* | *Pudina* | *podhina* | *Pudina* | *Podina* | *pudina pata* |
-| Cookbook:Nigella/nigella | *kalonji* | *kalonji* | *mangrail* | *Kalonji* | *kalonji* | *Karim Jeerakam * | *kalonji* | *kalonji* | * oum kaaLu/ouma * | *kala jeera* | *kalo jeere* |
-| Cookbook:Mustard Seed/mustard seed | *sarson* | *saron* | *sarson* | *Rai* | *kadugu* | *kadugu * | *Aavalu* | *mohari* | *saasive* | *gota sorisa* | *gota sorsa* |
-| Cookbook:Saffron/saffron | *Zafran*, *Kesar* | *Zafran*, *Kesar* | *jaffran/kesar* | *Kesar* | *kesar*,*kunguma poo* | *kumkuma poovu * | *Kunkuma puvvu* | *keshar* | *Kesari* | *Kesari* | *Zafran*, *Kesar* |
-| Cookbook:Sesame Seed/sesame seeds | *til* | *til* | *til* | *Tal* | *ellu* | *ellu* | *Nuvvulu* | *teeL* | *eLLu* | *til* | *til* |
-| Cookbook:Tamarind/tamarind | *imli* | *imli* | *imli* | *Amli* | *puli* | *puli* | *Chinthakaya* | *chincha* | *huNase huli* | *tentuli* | *tentul* |
-| Cookbook:Turmeric/turmeric | *haldi* | *haldi* | *hardi* | *Haldar* | *manjal* | *manjal* | *Pasupu* | *haLad* | *arishiNa* | *haladi* | *halud* |
+| asafoetida | *hing* | *hing* | *hing* | *hing* | *perungayam* | *kaayam* | *Inguva* | *hinga* | *Ingu* | *Hengu* | *Hing* |
+| cardamom | *elaichi* | *elaichi* | *elaichi* | *Elchi* | *elakkai*, *yelakkai* | *elakka* | *Yalakulu* | *veldoDe* | *Elakki* | *Gujurati* | *elach* |
+| chili | *mirchi* | *marchan* | *marcha* | *Marchu* | *milagai* | *mulaku* | *mirapakaaya* | *mirchi* | *menasu / meNasinakaayi* | *Lanka* | *lanka* |
+| cinnamon | *dalchini* | *dalchini* | *darchini* | *Taj* | *lavangapattai*, *patthai* | *karuvapatta* | *dalchina chekka* | *dalchini* | *dalchini / chakke* | *dalchini* | *darchini* |
+| clove | *lauang* | *lauang* | *lauang* | *Laving* | *kirambu* | *gramboo * | *Lavangam* | *lavang* | *lavanga* | *labanga* | *labanga* |
+| coriander leaf (cilantro) | *Kothmir*, *hara dhaniya* | *Kothmir*, *hara dhaniya* | *hara dhaniya* | *Dhana* | *kothamalli ilai* | *Malli ela * | *Kothimeera* | *kothimbir* | *kottambari soppu* | *Dhania*, *dhaniya patra* | *Dhone*, *dhone pata* |
+| coriander seed | *dhaniya* | *dhaniya* | *sabut dhaniya* | *Dhana* | *dhaniya*, *kothamalli vithai*, *varakothamalli* | *Malli* | *Dhaniya* | *dhaNe* | *kottambari beeja*, *onagida dhaniya* | *gota dhaniya* | *Gota dhone* |
+| cumin | *jeera* | *jeera* | *jeera* | *Jeeru* | *jerragham* | *Jeerakam* | *jeelakarra* | *jeera* | *jeerige* | *jeera* | *jeera* |
+| curry leaves | *kari patta* | *kari patta* | *no name (not used)* | *Limdo* | *karivepillai* | *karivepilla* | *karivepaaku* | *kadhipatta* | *karibevina soppu* | *bhrusunga patra* | *kari pata* |
+| fenugreek seed | *methi* | *methi* | *methi* | *Methi* | *vendhayam* | *uluva * | *Menthi* | *methi* | *menthye* | *Methi* | *Methi* |
+| fennel | *saunf* | *saunf* | *saunf* | *Varialli* | *soombu*, *peerunjeeragam* | *perumjeerakam* | *sompu* | *baDishop* | *somp* | *pana mahuri* | *Mouri* |
+| garlic | *lahsun* | *Lasan* | *lehsun* | *Lasan* | *ullipundu*, *vellai poondu* | *veluthulli* | *Velluli* | *lasuN* | *beLLuLLi* | *rasuna* | *rasun* |
+| ginger | *adrak* | *adrak* | *aadi* | *Aadu* | *inji* | *inji* | *Allam* | *ala* | *hasi shunThi* | *ada* | *ada* |
+| mint | *pudina* | *pudina* | *pudina* | *Fudino* | *pothina* | *pudhina ela* | *Pudina* | *podhina* | *Pudina* | *Podina* | *pudina pata* |
+| nigella | *kalonji* | *kalonji* | *mangrail* | *Kalonji* | *kalonji* | *Karim Jeerakam * | *kalonji* | *kalonji* | * oum kaaLu/ouma * | *kala jeera* | *kalo jeere* |
+| mustard seed | *sarson* | *saron* | *sarson* | *Rai* | *kadugu* | *kadugu * | *Aavalu* | *mohari* | *saasive* | *gota sorisa* | *gota sorsa* |
+| saffron | *Zafran*, *Kesar* | *Zafran*, *Kesar* | *jaffran/kesar* | *Kesar* | *kesar*,*kunguma poo* | *kumkuma poovu * | *Kunkuma puvvu* | *keshar* | *Kesari* | *Kesari* | *Zafran*, *Kesar* |
+| sesame seeds | *til* | *til* | *til* | *Tal* | *ellu* | *ellu* | *Nuvvulu* | *teeL* | *eLLu* | *til* | *til* |
+| tamarind | *imli* | *imli* | *imli* | *Amli* | *puli* | *puli* | *Chinthakaya* | *chincha* | *huNase huli* | *tentuli* | *tentul* |
+| turmeric | *haldi* | *haldi* | *hardi* | *Haldar* | *manjal* | *manjal* | *Pasupu* | *haLad* | *arishiNa* | *haladi* | *halud* |
 
-| Cookbook | w:Hindi-Urdu/Hindi-Urdu | w:Punjabi language/Punjabi | w:Bhojpuri language/Bhojpuri | w:Gujarati language/Gujarati | w:Tamil language/Tamil | w:Malayalam language/Malayalam | w:Telugu language/Telugu | w:Marathi language/Marathi | w:Kannada language/Kannada | w:Odia language/Odia | w:Bengali language/Bengali |
+| Cookbook | Hindi-Urdu | Punjabi | Bhojpuri | Gujarati | Tamil | Malayalam | Telugu | Marathi | Kannada | Odia | Bengali |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Cookbook:Barley/barley | *Jau* | *Jau* | *Jau* | *jau* | *barli arisi* | *barli* | *jaava* | *jau* | *jau* |  | *jab* |
-| Cookbook:Buckwheat/buckwheat | *kootu* | *kootu* | *not used* |  | *kollu* | *Mudira* |  |  | *Niru Kanigalu* |  |  |
-| Finger Millet | *mundal*, *makra* | *Cookbook:Ragi/ragi* | *keazhvaragu* | *ragi* | *ragi* | *naachani* | *naachani*, *raagulu* | naachani | *raagi* | *raagi* |  |
-| Cookbook:Maize/maize | *makkai*, *bhutla* | *makkai* | *makkai* | *makai* | *makka cholam* | *cholam* | *mokka jonna* | *makka* | *mekke joLa*, *musukina joLa*, *mekke tene* | *makka* | *Bhutta* |
-| Cookbook:Millet/millet | *bajra* | *bajra* | *bajra* | *bajri* | *kambu* |  | *saddalu* | *baajri* | *jola* | *bajra* | *bajra* |
-| Cookbook:Rice/rice | *chawal* | *chaul* | *chaur* | *chokha* | *arisi* | *ari* | *biyyam* | *bhaat* | *akki* | *chaula (uncooked rice)*, *bhata (cooked rice)* | *chal* |
+| barley | *Jau* | *Jau* | *Jau* | *jau* | *barli arisi* | *barli* | *jaava* | *jau* | *jau* |  | *jab* |
+| buckwheat | *kootu* | *kootu* | *not used* |  | *kollu* | *Mudira* |  |  | *Niru Kanigalu* |  |  |
+| Finger Millet | *mundal*, *makra* | *ragi* | *keazhvaragu* | *ragi* | *ragi* | *naachani* | *naachani*, *raagulu* | naachani | *raagi* | *raagi* |  |
+| maize | *makkai*, *bhutla* | *makkai* | *makkai* | *makai* | *makka cholam* | *cholam* | *mokka jonna* | *makka* | *mekke joLa*, *musukina joLa*, *mekke tene* | *makka* | *Bhutta* |
+| millet | *bajra* | *bajra* | *bajra* | *bajri* | *kambu* |  | *saddalu* | *baajri* | *jola* | *bajra* | *bajra* |
+| rice | *chawal* | *chaul* | *chaur* | *chokha* | *arisi* | *ari* | *biyyam* | *bhaat* | *akki* | *chaula (uncooked rice)*, *bhata (cooked rice)* | *chal* |
 | rice - raw | *arwa chawal* | *Jhona* | *arwa chaur* | *chokha*, *chawal* | *pachaarisi* | *pachari* | *pachi biyyam* | *tanduL* | *hasi akki* | *arua chaula* | *Atop chal* |
 | rice - parboiled | *usna chawal* |  | *usna chaur* | *ukra chawal* | *puzhungal arisi* | *puzhungalari* | *dampudu biyyam* | *shijlela bhaat* | *kusupalakki* | *usuna chaula* | *siddha chal* |
-| Cookbook:Semolina/semolina | *sooji* | *sooji* | *sooji* |  | *rava*, *rawa* | *rava* | *rawa* | *rawaa* | *rave* | *simei* | *suji* |
-| Cookbook:Sorghum/sorghum | *juar* | *juar* | *juar* | *juwar*, *jowar* | *cholam* | *zavaar* | *jonna* | *jwaree* | *joLa* | *jowar* | *jowar* |
-| Cookbook:Wheat/wheat | *gehun* | *Kanak* | *gehum* | *ghau* | *godumai* | *gothambu* | *godhuma* | *gahu* | *godhi* | *gahama* | *gom* |
+| semolina | *sooji* | *sooji* | *sooji* |  | *rava*, *rawa* | *rava* | *rawa* | *rawaa* | *rave* | *simei* | *suji* |
+| sorghum | *juar* | *juar* | *juar* | *juwar*, *jowar* | *cholam* | *zavaar* | *jonna* | *jwaree* | *joLa* | *jowar* | *jowar* |
+| wheat | *gehun* | *Kanak* | *gehum* | *ghau* | *godumai* | *gothambu* | *godhuma* | *gahu* | *godhi* | *gahama* | *gom* |
 | Little Millet |  |  |  |  | Samai |  |  |  | Saame |  |  |
 | Kodo Millet |  |  |  |  | Varagu |  |  |  | ಹರಕ (harka) |  |  |
 | Proso Millet |  |  |  |  | பனிவரகு |  |  |  | ಬರಗು (baragu) |  |  |
 
-| Cookbook | w:Hindi-Urdu/Hindi-Urdu | w:Punjabi language/Punjabii | w:Bhojpuri language/Bhojpuri | w:Gujarati language/Gujarati | w:Tamil language/Tamil | w:Telugu language/Telugu | w:Marathi language/Marathi | w:Kannada language/Kannada | w:Odia language/Odia | w:Bengali language/Bengali | w:Malayalam language/Malayalam |
+| Cookbook | Hindi-Urdu | Punjabii | Bhojpuri | Gujarati | Tamil | Telugu | Marathi | Kannada | Odia | Bengali | Malayalam |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | split peas / lentils | *dal* | *dal* | *dal* | *dal* | *paruppu* | *pappu* | *Daal* | *thogari beLe* | *dali* | *dal* | *parippu* |
-| Cookbook:Black-Eyed Pea/black-eyed peas | *lobia* | *lobia* | *lobia* | *chora* | *karamani* | *pesarlu* | *chavali* | *alasande kaaLu* | *kala chana* |  | *karamanipparippu* |
-| Cookbook:Chickpea/Chickpea - Bengal gram | *Cookbook:Channa dhal/chana* | *chana* | *chana* | *chana* | *kondai kadalai* | *sanagapappu* | *chaNyachi DaaL* | *kadle kaaLu*, *Kabul kaDale kaaLu* | *chana dali* | *cholar dal* | *kadalapparippu* |
-| Cookbook:Moth bean/Vigna aconitifolia |  |  |  |  |  |  |  |  |  |  |  |
-| Cookbook:Mung Bean/mung bean | *mung*, *moong* | *mung* | *mung* | *mug* | *pachipayar*, *payatham* | *pesarapappu* | *mugachi DaaL* | *hasiru beLe*, *hesarubeLe* | *muga dali* | *mug dal* | *cherupayaruparippu* |
-| Cookbook:Lentil/red lentil | *masoor* | *masar* | *masoori* | *masur* | *mysur paruppu* | *masur* | *masurichi DaaL* | *masoori thogari beLe* | *masura dali* | *musur dal* | *masoor* |
-| Cookbook:Pigeon Pea/pigeon pea / red gram | *arhar*, *tuvar* | *arhar*, *toor* | *arhar* | *tuvar* | *tuvarai*, *tuavaram* | *kandipappu* | *turichi DaaL* | *kempu togari-beLe* | * arhar dali* | *arhar dal* | *thuvarapparippu* |
-| Cookbook:Urad Bean/urad bean | *urad* | *urad* | *urad* | *alad* | *uzhundhu* | *uddipappu* | *udaDachi DaaL* | *uddina-beLe* | *biri dali* | *biulir dal* | *uzhunnu* |
+| black-eyed peas | *lobia* | *lobia* | *lobia* | *chora* | *karamani* | *pesarlu* | *chavali* | *alasande kaaLu* | *kala chana* |  | *karamanipparippu* |
+| Chickpea - Bengal gram | *chana* | *chana* | *chana* | *chana* | *kondai kadalai* | *sanagapappu* | *chaNyachi DaaL* | *kadle kaaLu*, *Kabul kaDale kaaLu* | *chana dali* | *cholar dal* | *kadalapparippu* |
+| Vigna aconitifolia |  |  |  |  |  |  |  |  |  |  |  |
+| mung bean | *mung*, *moong* | *mung* | *mung* | *mug* | *pachipayar*, *payatham* | *pesarapappu* | *mugachi DaaL* | *hasiru beLe*, *hesarubeLe* | *muga dali* | *mug dal* | *cherupayaruparippu* |
+| red lentil | *masoor* | *masar* | *masoori* | *masur* | *mysur paruppu* | *masur* | *masurichi DaaL* | *masoori thogari beLe* | *masura dali* | *musur dal* | *masoor* |
+| pigeon pea / red gram | *arhar*, *tuvar* | *arhar*, *toor* | *arhar* | *tuvar* | *tuvarai*, *tuavaram* | *kandipappu* | *turichi DaaL* | *kempu togari-beLe* | * arhar dali* | *arhar dal* | *thuvarapparippu* |
+| urad bean | *urad* | *urad* | *urad* | *alad* | *uzhundhu* | *uddipappu* | *udaDachi DaaL* | *uddina-beLe* | *biri dali* | *biulir dal* | *uzhunnu* |
 
-| Cookbook | w:Hindi-Urdu/Hindi-Urdu | w:Punjabi language/Punjabi | w:Bhojpuri language/Bhojpuri | w:Gujarati language/Gujarati | w:Tamil language/Tamil | w:Malayalam language/Malayalam | w:Telugu language/Telugu | w:Marathi/Marathi | w:Kannada language/Kannada | w:Odia language/Odia | w:Bengali language/Bengali |
+| Cookbook | Hindi-Urdu | Punjabi | Bhojpuri | Gujarati | Tamil | Malayalam | Telugu | Marathi | Kannada | Odia | Bengali |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Cookbook:Bell Pepper/bell peppers | *shimla mirch*, *badi mirch* | *shimla mirch* | *shimla mirch* | *motamircha* | *kodaimilagai* | *Kuda Mulaku* | *bangalore mirchi* | *simla mirchi*,*bhopli mirchi* | *dappa menasinakayi/doDDa menasinakayi* | *simla mirichi* | *capsicum* |
-| Cookbook:Brussels Sprout/Brussels sprouts | *chote bund gobhi* | *choti bund gobhi* | *not used* | *nhanu kobi* | *kalakose* | *Banglore Cabbage* |  | * * |  |  |  |
-| Cookbook:Cabbage/cabbage | *bund gobhi* | *bund gobhi* | *bund gobhi* | *kobi* | *muttaikosu* | *mottakkuse*,*cabbage* | *cabbage* | *paan kobi* | *yele kosu / cabbage* | *bandha kobi* | *bandha kopi* |
-| Cookbook:Cauliflower/cauliflower | *phool gobhi* | *phul gobhi* | *phul gobhi* | *pangoli*, *kobi phul* | *kovippu* | *cauliflower* | *gobi puvvu* | *phul kobi* | *hoo kosu / cauliflower* | *phula kobi* | *phul kopi* |
-| Cookbook:Cucumber/cucumber | *kakri*, *khira* | *khira* | *kakri*, *khira* | *tansal*, *kakdi* | *vellari*, *kirakai* | *vellarikka* | *dosakaya*,*keerakaya* | *kaakaDi* | *soutekaayi* | *kakudi* | *shosha* |
-| Cookbook:Drumstick/drumsticks | *sajjan ki phalli* | *phallian* | *sahejan* | *sargvani sing* | *murangaikai* | *muringaa kaya* | *munaga kaaya* | *shevgyachi sheng* | *nugge kaayi* | *sajana chhuin* | *sojne danta* |
-| Cookbook:Eggplant/eggplant | *baingan* | *baingan*, *bataaun* | *baingan* | *ringana*, *vaingan* | *kathirikai* | *vazhuthananga* | *vankaya* | *waanga* | *badanae kaayi* | *baigana* | *begun* |
-| Cookbook:Fava Bean/fava beans | *kalisiam-ki-phalli*, *chastny* | *kalisiam-di-phallian* | *not used* | *fafda papdi* | *karpu avaraikai* |  |  | *papdichi sheng* | *chapparadavarekayi* |  |  |
-| Cookbook:Fenugreek/fenugreek leaves | *methi* | *methi* | *methi* | *methi* | *vendhaya kerai* | *uluva* | *menthi aaku* | *methi pala* | *menthye soppu* | *methi* | *methi* |
-| Cookbook:Green Bean/green beans | *badi baquala*, *binnis* | *beans* | *faras been* | *fansa* | *kulaka* | *beans* | *Chikkudikaya* | *shenga* | *huraLi kaayi* | *beans* | *beans* |
-| Cookbook:Kohlrabi/kohlrabi | *gath gobhi* | *gandh gobhi* | *not used* | *nolkol* | *knolkol* |  |  | * * | *navilu kosu* | *ul kobi* | *ol kopi*, *ol* |
-| Cookbook:Lettuce/lettuce | *kahu*, *kasmi saag* | *kasmi saag* | *not used* | *salat* | *aver kerai* | *lettuce* |  |  | *masura* | *patra* | *lettuce* |
-| Cookbook:Okra/okra | *bhendi* | *bhindi* | *bhindi* | *bhinda* | *vendaikai* | *vendakka* | *bendakaaya* | *bhenDi* | *bhendekaayi* | *bhendi* | *dhenros* |
-| Cookbook:Onion/onion | *piyaz* | *piyaz* | *piyaj* | *dungli*, *kanda* | *vengayam* | *savala* | *ullipaaya* | *kaandaa* | *eeruLLi* | *piyaja* | *penyaz* |
-| Cookbook:Pea/peas | *badla*, *mattar* | *mattar* | *mattar-chhemi* | *vatana* | *pattani* | *payar* | *battaani* | "waTaaNe",*maTaar* | *baTaaNi* | *matar* | *matar* |
-| Cookbook:Potato/potato | *aloo* | *aloo* | *aloo* | *bateta* | *urulaikkizhangu* | *urulakkizhangu* | *aalu*,*allugadda*, *Bangaladumpa* | *baTaTa* | *aalugadde* | *aloo* | *aloo* |
-| Cookbook:Pumpkin/pumpkin | *kumra*, *lal kaddu* | *lal kaddu* | *kohra* | *lal phupala* | *Poosani* | *mathanga* | *Gummadi Kaaya* | *laal bhopLa* | *kumbalakaayi* | *kakharu* | *kumro* |
-| Cookbook:Spinach/spinach | *palak* | *palak* | *palak* | *palak bhaji* | *passale kerai* | *cheera* | *paala kura* | *paalak* | *paalak soppu* | *palanga saga* | *palang sak* |
+| bell peppers | *shimla mirch*, *badi mirch* | *shimla mirch* | *shimla mirch* | *motamircha* | *kodaimilagai* | *Kuda Mulaku* | *bangalore mirchi* | *simla mirchi*,*bhopli mirchi* | *dappa menasinakayi/doDDa menasinakayi* | *simla mirichi* | *capsicum* |
+| Brussels sprouts | *chote bund gobhi* | *choti bund gobhi* | *not used* | *nhanu kobi* | *kalakose* | *Banglore Cabbage* |  | * * |  |  |  |
+| cabbage | *bund gobhi* | *bund gobhi* | *bund gobhi* | *kobi* | *muttaikosu* | *mottakkuse*,*cabbage* | *cabbage* | *paan kobi* | *yele kosu / cabbage* | *bandha kobi* | *bandha kopi* |
+| cauliflower | *phool gobhi* | *phul gobhi* | *phul gobhi* | *pangoli*, *kobi phul* | *kovippu* | *cauliflower* | *gobi puvvu* | *phul kobi* | *hoo kosu / cauliflower* | *phula kobi* | *phul kopi* |
+| cucumber | *kakri*, *khira* | *khira* | *kakri*, *khira* | *tansal*, *kakdi* | *vellari*, *kirakai* | *vellarikka* | *dosakaya*,*keerakaya* | *kaakaDi* | *soutekaayi* | *kakudi* | *shosha* |
+| drumsticks | *sajjan ki phalli* | *phallian* | *sahejan* | *sargvani sing* | *murangaikai* | *muringaa kaya* | *munaga kaaya* | *shevgyachi sheng* | *nugge kaayi* | *sajana chhuin* | *sojne danta* |
+| eggplant | *baingan* | *baingan*, *bataaun* | *baingan* | *ringana*, *vaingan* | *kathirikai* | *vazhuthananga* | *vankaya* | *waanga* | *badanae kaayi* | *baigana* | *begun* |
+| fava beans | *kalisiam-ki-phalli*, *chastny* | *kalisiam-di-phallian* | *not used* | *fafda papdi* | *karpu avaraikai* |  |  | *papdichi sheng* | *chapparadavarekayi* |  |  |
+| fenugreek leaves | *methi* | *methi* | *methi* | *methi* | *vendhaya kerai* | *uluva* | *menthi aaku* | *methi pala* | *menthye soppu* | *methi* | *methi* |
+| green beans | *badi baquala*, *binnis* | *beans* | *faras been* | *fansa* | *kulaka* | *beans* | *Chikkudikaya* | *shenga* | *huraLi kaayi* | *beans* | *beans* |
+| kohlrabi | *gath gobhi* | *gandh gobhi* | *not used* | *nolkol* | *knolkol* |  |  | * * | *navilu kosu* | *ul kobi* | *ol kopi*, *ol* |
+| lettuce | *kahu*, *kasmi saag* | *kasmi saag* | *not used* | *salat* | *aver kerai* | *lettuce* |  |  | *masura* | *patra* | *lettuce* |
+| okra | *bhendi* | *bhindi* | *bhindi* | *bhinda* | *vendaikai* | *vendakka* | *bendakaaya* | *bhenDi* | *bhendekaayi* | *bhendi* | *dhenros* |
+| onion | *piyaz* | *piyaz* | *piyaj* | *dungli*, *kanda* | *vengayam* | *savala* | *ullipaaya* | *kaandaa* | *eeruLLi* | *piyaja* | *penyaz* |
+| peas | *badla*, *mattar* | *mattar* | *mattar-chhemi* | *vatana* | *pattani* | *payar* | *battaani* | "waTaaNe",*maTaar* | *baTaaNi* | *matar* | *matar* |
+| potato | *aloo* | *aloo* | *aloo* | *bateta* | *urulaikkizhangu* | *urulakkizhangu* | *aalu*,*allugadda*, *Bangaladumpa* | *baTaTa* | *aalugadde* | *aloo* | *aloo* |
+| pumpkin | *kumra*, *lal kaddu* | *lal kaddu* | *kohra* | *lal phupala* | *Poosani* | *mathanga* | *Gummadi Kaaya* | *laal bhopLa* | *kumbalakaayi* | *kakharu* | *kumro* |
+| spinach | *palak* | *palak* | *palak* | *palak bhaji* | *passale kerai* | *cheera* | *paala kura* | *paalak* | *paalak soppu* | *palanga saga* | *palang sak* |
 
 ## Sindhi Cuisine (Wikibooks)
 
@@ -1153,7 +1153,7 @@ Source: [Sindhi Cuisine](https://en.wikibooks.org/wiki/Cookbook:Sindhi_Cuisine),
 - [Chola and Roti](../recipes/c/chola-and-roti.md) (A)
 - [Cholley (Chickpea Curry)](../recipes/c/cholley-chickpea-curry.md) (A)
 - [Churri (Indian Yogurt Herb Sauce)](../recipes/c/churri-indian-yogurt-herb-sauce.md) (A)
-- [Chyapa Shutki Bharta](../recipes/c/chyapa-shutki-bharta.md) (B)
+- [Chyapa Shutki Bharta](../recipes/c/chyapa-shutki-bharta.md) (A)
 - [Coconut Barfi](../recipes/c/coconut-barfi.md) (C)
 - [Coconut Chutney (North Indian)](../recipes/c/coconut-chutney-north-indian.md) (B)
 - [Coconut Chutney (South Indian)](../recipes/c/coconut-chutney-south-indian.md) (B)

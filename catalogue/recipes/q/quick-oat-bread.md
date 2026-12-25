@@ -16,19 +16,19 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % |
+| Ingredient | Count | Volume | Weight | Baker's % |
 |---|---|---|---|---|
-| Cookbook:Flour/White whole wheat flour |  | 1⅓ Cookbook:Cup/cups | 185 Cookbook:Gram/g (6½ Cookbook:Ounce/oz) | 56.92% |
-| Cookbook:Flour/All-purpose flour |  | 1 cup | 140 g (2 oz) | 43.08% |
-| Cookbook:Baking Powder/Baking powder |  | 2¼ Cookbook:Teaspoon/tsp | 8 g | 2.46% |
-| Cookbook:Salt/Salt |  | 1¼ tsp | 7 g | 2.15% |
-| Cookbook:Baking Soda/Baking soda |  | ¼ tsp | 1 g | 0.31% |
-| Cookbook:Oats/Quick-cooking (not instant) oats |  | 1 cup | 110 g (4 oz) | 33.85% |
-| Plain Cookbook:Yogurt/low-fat yogurt |  | 1 cup minus 2 Cookbook:Tablespoon/tbsp | 270 g (9½ oz) | 83.08% |
-| Cookbook:Egg/Egg, Cookbook:Beat/beaten | 1 Cookbook:Each/ea. |  | 60 g (2 oz) | 18.46% |
-| Cookbook:Canola Oil/Canola oil |  | ¼ cup | 55 g (2 oz) | 16.92% |
-| Cookbook:Honey/Honey |  | ¼ cup | 85 g (3 oz) | 26.15% |
-| Cookbook:Milk/Low-fat milk |  | ¾ cup | 185 g (6½ oz) | 56.92% |
+| White whole wheat flour |  | 1⅓ cups | 185 g (6½ oz) | 56.92% |
+| All-purpose flour |  | 1 cup | 140 g (2 oz) | 43.08% |
+| Baking powder |  | 2¼ tsp | 8 g | 2.46% |
+| Salt |  | 1¼ tsp | 7 g | 2.15% |
+| Baking soda |  | ¼ tsp | 1 g | 0.31% |
+| Quick-cooking (not instant) oats |  | 1 cup | 110 g (4 oz) | 33.85% |
+| Plain low-fat yogurt |  | 1 cup minus 2 tbsp | 270 g (9½ oz) | 83.08% |
+| Egg, beaten | 1 ea. |  | 60 g (2 oz) | 18.46% |
+| Canola oil |  | ¼ cup | 55 g (2 oz) | 16.92% |
+| Honey |  | ¼ cup | 85 g (3 oz) | 26.15% |
+| Low-fat milk |  | ¾ cup | 185 g (6½ oz) | 56.92% |
 
 ## Procedure
 

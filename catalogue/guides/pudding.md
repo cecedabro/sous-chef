@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 
 **Puddings** are a broad class of soft foods, either sweet or savory. The term probably comes from the French *boudin*, originally from the Latin *botellus*, meaning "small sausage," referring to encased meats used in Medieval European puddings. However, the meaning has since expanded to encompass a wide range of foods.
 
-For the Commonwealth meaning signifying a sweet dish, see Cookbook:Dessert.
+For the Commonwealth meaning signifying a sweet dish, see Dessert.
 
 ## Types
 

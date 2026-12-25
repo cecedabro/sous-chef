@@ -14,18 +14,18 @@ quality: "A"
 
 ## Ingredients
 
-| Ingredient | Count | Volume | Weight | Cookbook:Baker's Percentage/Baker's % (optional) |
+| Ingredient | Count | Volume | Weight | Baker's % (optional) |
 |---|---|---|---|---|
 | **Dough** |  |  |  |  |
-| Cookbook:All-purpose flour/All-purpose flour |  | 4 ¼ Cookbook:cup/cups | 530 Cookbook:Gram/g | 100% |
-| Active dry Cookbook:yeast/yeast |  | 1 Cookbook:Tablespoon/Tbsp + ½ Cookbook:Teaspoon/tsp | 14 g | 2.64% |
-| Warm Cookbook:water/water 45 °C (113 °F) |  | 1 ½ Cookbook:cup/cups | 351.53 g | 66.33% |
-| White Cookbook:sugar/sugar |  | 3 Cookbook:Tablespoon/Tbsp | 40 g | 7.55% |
-| Cookbook:salt/Salt |  | 1 Cookbook:Tablespoon/Tbsp + ¼ Cookbook:Teaspoon/tsp | 20 g | 3.77% |
+| All-purpose flour |  | 4 ¼ cups | 530 g | 100% |
+| Active dry yeast |  | 1 Tbsp + ½ tsp | 14 g | 2.64% |
+| Warm water 45 °C (113 °F) |  | 1 ½ cups | 351.53 g | 66.33% |
+| White sugar |  | 3 Tbsp | 40 g | 7.55% |
+| Salt |  | 1 Tbsp + ¼ tsp | 20 g | 3.77% |
 | **Total** |  | **n/a** | **955.53 g** | **180.29%** |
 | **Boiling** |  |  |  |  |
-| Water |  | 1 Cookbook:Gallon/gallon | 3780 g | 100% |
-| White Cookbook:sugar/sugar |  | 1 Cookbook:Tablespoon/Tbsp | 10 g | 0.26% |
+| Water |  | 1 gallon | 3780 g | 100% |
+| White sugar |  | 1 Tbsp | 10 g | 0.26% |
 | **Total** |  | **n/a** | **3790 g** | **100.26%** |
 
 ## Procedure

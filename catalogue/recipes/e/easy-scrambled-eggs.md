@@ -47,5 +47,5 @@ This is a simple recipe for **scrambled eggs**.
 
 ## Notes, tips, and variations
 
-- Southwestern Scramble, Scrambled Eggs with Herbs, Cookbook:Stir-fried tomato and scrambled eggs, Cookbook:Creamy Cornstarch Scrambled Eggs, Cookbook:Latino Scramble, and the various Omelet Recipes are variations of scrambled eggs.
+- Southwestern Scramble, Scrambled Eggs with Herbs, Stir-fried tomato and scrambled eggs, Creamy Cornstarch Scrambled Eggs, Latino Scramble, and the various Omelet Recipes are variations of scrambled eggs.
 - The additional ingredient possibilities are virtually limitless. It is common to add a small amount of cream, milk or water (about ½ teaspoon per egg) to the egg mixture before cooking (will make eggs fluffier). Cheese is also popular, and should be added near the end of cooking. Other ingredients to try include: ham, mushrooms, onions, peppers, sausage, tomatoes, olives, bacon, shaved truffles, smoked turkey, spinach, broccoli, tarragon, chives, parsley and asparagus. Dijon mustard is also good mixed into the egg mixture prior to cooking.

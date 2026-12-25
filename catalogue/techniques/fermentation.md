@@ -43,7 +43,7 @@ Here are some common ferments, and typical fermenting temperatures.
 |---|---|---|
 | Lager | 9-13°C | diacetyl rest 18-22°C, lagering 0-1°C |
 | Kefir | 18-22°C |  |
-| Cookbook:Sauerkraut/Sauerkraut | 18-22°C | 8-10°C |
+| Sauerkraut | 18-22°C | 8-10°C |
 | Tempeh | 30-35°C | 25°C |
 | Yoghurt | 45°C |  |
 

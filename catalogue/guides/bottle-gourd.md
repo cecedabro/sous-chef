@@ -7,7 +7,7 @@ license: "CC BY-SA 4.0"
 
 # Bottle gourd
 
-***Cookbook:Calabash, Cookbook:Lauki** and **Cookbook:Opo squash** redirect here**.***
+***Calabash, Lauki** and **Opo squash** redirect here**.***
 
 **Bottle gourd** (*Lagenaria siceraria*), also called **calabash**, **lauki**, or **opo squash**, is a mild-tasting vegetable commonly cooked while it is young and tender. It belongs to the gourd family, i.e. Cucurbitaceae, and is widely grown in warm regions around the world. The plant is a climbing or trailing vine with large leaves, tendrils, and pale flowers. It is cultivated both for its young edible fruit and for its mature, hard-shelled fruit, which can be dried and used in many practical and cultural ways.
 

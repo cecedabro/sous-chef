@@ -13,9 +13,19 @@ library of checked rules, code that guards amounts and safety, and a person who 
 | [What makes a great cook](docs/01-what-makes-a-great-cook.md) | Research report: how chefs think, how flavours combine, a graded rulebook, myths |
 | [Building it into a local model](docs/02-building-it-into-a-local-model.md) | Twelve approaches compared, the recommended design, models, data, test plan |
 | [The plan: one kitchen app](docs/03-plan-kitchen-app.md) | Features, AI tools, data foundation, nutrition check, order of work |
+| [What others built](docs/04-what-others-built.md) | Similar apps and studies, what we learn from them, and the data model |
+| [Ingredient list](data/ingredients.txt) | 726 ingredients in English and Dutch, how they relate, draft allergens |
 | [Sources](docs/sources.md) | Every source, and how thoroughly it was read |
 | [Thinking log](docs/thinking-log.md) | What changed my mind, rejected options, doubts, open questions |
 
-Next step: phase 0, a fixed set of 40 cooking tasks to measure how good the plain model already is.
+Next step: finish the ingredient list, then the app without AI.
+
+Build the knowledge database (no extra packages; the [FlavorGraph](https://github.com/lamypark/FlavorGraph) folder is optional and adds flavour pairs):
+
+```bash
+python3 tools/test_matcher.py && python3 tools/build_knowledge.py path/to/flavorgraph
+```
+
+The allergens in the ingredient list are an unchecked draft. Do not rely on them.
 
 Not food safety advice. Texts in `catalogue/` keep their own open licences, see the [catalogue page](catalogue/README.md#sources-and-licences).
