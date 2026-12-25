@@ -19,7 +19,7 @@ ingredient is meant.**
 | [what-to-eat-agent](https://github.com/iate-o/what-to-eat-agent) (code) | AI makes 3 recipes, code checks, one retry, then ranking | Almost our design, very small. Its test has only 12 fixed cases and nobody cooked the food |
 | [Mealie](https://github.com/mealie-recipes/mealie) (issues) | The big recipe manager | A [pantry request](https://github.com/mealie-recipes/mealie/discussions/2448) has 37 votes. The answer was an "on hand" tick. [Users then report](https://github.com/mealie-recipes/mealie/discussions/8951) that nothing updates it after shopping or cooking |
 
-The first five are young, with 0 or 1 stars where I looked. They are ideas, not proof that people keep using them.
+The first five are young and little known: Pantry Raider has 20 stars on GitHub, the others none. They are ideas, not proof that people keep using them.
 
 ## The big names
 
