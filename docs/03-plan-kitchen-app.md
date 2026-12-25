@@ -203,6 +203,8 @@ Real recipes and AI ideas stand side by side, clearly labelled.
 
 ## 8. Order of work
 
+**Replaced on 26 December by the [build plan](05-build-plan.md).**
+
 Each step is usable on its own, so you can stop anywhere.
 
 | Step | What | Finished when |
