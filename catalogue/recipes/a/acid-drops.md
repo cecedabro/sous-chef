@@ -1,0 +1,31 @@
+---
+title: "Acid Drops"
+source: "https://en.wikibooks.org/wiki/Cookbook:Acid_Drops"
+revision: 4523664
+license: "CC BY-SA 4.0"
+cuisines: ["british"]
+category: "Confection recipes"
+time: "45 minutes"
+quality: "A"
+---
+
+# Acid Drops
+
+**Acid drops** are a hard candy or confection made very sour through the addition of acid. Citric acid and tartaric acid are commonly used.
+
+## Ingredients
+
+- 2 cups (480 mL) white granulated sugar
+- 1 cup (240 mL) water
+- ½ tsp (2.5 mL) cream of tartar
+- 1 Tbsp (15 mL) citric acid
+- Powdered sugar
+
+## Procedure
+
+1. Bring the sugar, water and cream of tartar to boil over medium-low heat. Stir gently until syrup reaches 310°F (155°C/hard crack stage) or is pale brown. Syrup should harden completely when dropped on to a cold plate and snap between the teeth when cold.
+1. Pour the mixture onto an oiled heatproof work surface, and sprinkle with the citric acid.
+1. Use a greased spatula to fold in the sides and thoroughly work the acid in.
+1. When the candy is cool enough to touch but still pliable, roll it into sticks and snip off drop-sized bits.
+1. Sift powdered sugar onto the candies, and shake to coat.
+1. Allow to cool and harden completely. Store in an air-tight container.

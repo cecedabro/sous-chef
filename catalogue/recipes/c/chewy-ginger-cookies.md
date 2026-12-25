@@ -1,0 +1,46 @@
+---
+title: "Chewy Ginger Cookies"
+source: "https://en.wikibooks.org/wiki/Cookbook:Chewy_Ginger_Cookies"
+revision: 4683838
+license: "CC BY-SA 4.0"
+category: "Cookie recipes"
+servings: "50 cookies"
+allergens_found: ["gluten", "milk", "egg"]
+quality: "A"
+---
+
+# Chewy Ginger Cookies
+
+These **chewy ginger cookies** are soft and delicately flavored.
+
+## Ingredients
+
+- 180 g (¾ cup) butter, softened
+- 500 g (2 cups) brown sugar
+- 1 egg
+- 60 ml (¼ cup) molasses
+- 10 g (2 tsp) baking soda
+- 600 g (2½ cups) flour
+- 2.5 g (½ tsp) ground cinnamon
+- 5 g (1 tsp) ground ginger
+- 5 g (1 tsp) ground cloves
+- 2.5 g (½ tsp) salt
+- Extra sugar for coating
+
+## Equipment
+
+- Cookie sheet, greased with butter or oil
+- Oven
+- Mixer, with bowl if necessary
+
+## Procedure
+
+1. Preheat oven to 175°C (350°F or Gas Mark 4).
+1. Cream the butter and the sugar in a stand mixer or with an electric whisk.
+1. Beat in the egg, and stir in the molasses.
+1. Combine the baking soda, flour, spices, and salt in a separate bowl.
+1. Gently mix the dry mixture into the wet mixture to make a dough.
+1. Shape into small (2.5 cm/1 inch diameter) balls and roll in granulated sugar.
+1. Place on greased cookie sheet. Do not flatten balls. They will spread out a little bit during baking, so space them about 1.5–2 inches apart.
+1. Bake for about 11 minutes.  One way to tell they are done is when the cookies are cracked but the dough inside the cracks doesn't look quite finished. Beyond that they will be too done.
+1. Remove pan from the oven and cool to room temperature.

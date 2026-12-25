@@ -168,12 +168,12 @@ the wait. Coding-agent jobs share the same GPU and can delay it.
 | Need | Choice | Why |
 |---|---|---|
 | Rules | Own cards, written from the report | Small, checked, yours |
-| Base recipes | Start with 50 to 100 dishes you actually like, entered by hand or from a link | Better than two million unchecked ones |
+| Base recipes | Start with 50 to 100 dishes you actually like, entered by hand or from a link. Everything else: the [catalogue](../catalogue/README.md), quality A and B first | Your own dishes are the checked core; the catalogue gives breadth |
 | Normal amounts per ingredient | RecipeNLG, for statistics only | Non-commercial research and education only [G3]; whether private home use counts needs a look |
 | Nutrition | NEVO (RIVM) | Dutch foods, free with the source stated [G5] |
 | Allergens and substitutes | Own small table with the EU's 14 allergens | Safety-critical, so checked by hand |
 
-**Keep out of the repository:** recipe texts from books and sites, your food profile and allergies. The text of a recipe
+**Keep out of the repository:** recipe texts from books and sites without an open licence, your food profile and allergies. The text of a recipe
 can be protected even when the ingredient list is not [G6], and I did not check Dutch law.
 
 ## 7. How we find out whether it works

@@ -32,8 +32,12 @@ What I believed, what changed, and what I am still unsure about. Newest day firs
 - "About ten rules per step", "60 cards" and "one in five" are judgement calls, not findings.
 - Many craft rules have grade C because I did not find a test, not because they are wrong.
 - Several sources were only read as a search summary or abstract. `sources.md` marks which.
-- The official US temperature chart did not open and no Dutch chicken temperature was found. Do not code any core
-  temperature before that is checked.
+- Core temperatures: solved on 25 December 2026 with two public US sources that agree, see `catalogue/safety.md`. A Dutch
+  table is still missing.
+- The catalogue holds real texts from open sources, not texts written by a model. That avoids invented recipes, but volunteers
+  make mistakes too: the build script found dozens of places where °F and °C do not match. Hence the flags and the safety sheet.
+- More text is not automatically better for a small model. Look up a few good pages per question, prefer quality A and B, and
+  measure it as version V2 in the test plan.
 
 ### Open questions for Cédric
 

@@ -1,0 +1,39 @@
+---
+title: "Bigos (Polish Cabbage Meat Stew)"
+source: "https://en.wikibooks.org/wiki/Cookbook:Bigos_(Polish_Cabbage_Meat_Stew)"
+revision: 4506523
+license: "CC BY-SA 4.0"
+cuisines: ["polish"]
+category: "Stew recipes"
+quality: "A"
+check: ["home-curing-or-fermenting"]
+---
+
+# Bigos (Polish Cabbage Meat Stew)
+
+**Bigos** is considered the Polish national dish by many. For more information see Wikipedia's article on Bigos.
+
+## Ingredients
+
+- 2.5 kg fresh cabbage
+- 2 kg fermented cabbage (sauerkraut)
+- 500 g pork or venison
+- 250 g sausage
+- 250 g bacon
+- Fresh or dried mushrooms
+- Whole black pepper
+- Salt
+- Bay leaf
+
+## Procedure
+
+1. Chop the cabbage, add pepper and salt, a part of the mushrooms and bay leaf, and cook until soft (about 2–3 hours).
+1. Chop the bacon and let it melt in a frying pan.
+1. Fry the chopped meat and sausage in the bacon grease.
+1. If necessary, drain excess water from the stewed cabbage and add the fried meat, bacon, and sausage along with the grease out of the pan. Stew everything as long as possible—the longer, the better (sometimes it is done for 3 hours a day in 3 following days, or even longer).
+1. When ready, the dish should be a thick mash that does not "leak" water on the plate; it should be mildly sour and have a strong flavour of smoked bacon.
+
+## Notes, tips, and variations
+
+- There are countless variations of this basic recipe. According to some, the amount of meat should be equal to the amount of cabbage; others prefer to use only fermented cabbage as in German sauerkraut.
+- A very particular feature of this dish is that it can be safely stored even for a few days without refrigerating. This is why bigos used to be a common soldiers' dish.

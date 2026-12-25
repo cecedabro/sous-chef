@@ -49,10 +49,13 @@ Collected 2026-12-25. The **Read** column says how far I got, because it matters
 |---|---|---|---|
 | D1 | Voedingscentrum, [5x veilig eten](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20boodshappen/Veilig%20eten/5%20x%20veilig%20eten%20algemeen.pdf) | Full | 4 °C, 2 hours, 2 days, steaming hot |
 | D2 | Voedingscentrum, [Bacillus cereus](https://www.voedingscentrum.nl/encyclopedie/bacillus-cereus.aspx) | Search + part | Rice cooled too slowly |
-| D3 | USDA/FSIS [safe temperature chart](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart) | **Could not open** | Core temperatures; must be checked before they go into code |
+| D3 | USDA/FSIS [safe temperature chart](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart) | **Could not open** | Replaced by D7 and D8 |
 | D4 | Penn State, [Safely infused oils](https://extension.psu.edu/how-to-safely-make-infused-oils) | Search | Garlic in oil and botulism |
 | D5 | [Pak'nSave meal bot](https://www.theregister.com/2023/08/11/supermarket_reins_in_ai_recipebot) (2023) | Search | A recipe bot that suggested chlorine gas |
 | D6 | [FoodGuardBench](https://arxiv.org/abs/2604.01444) (2026) | Full (partly) | Food safety failures across twelve models |
+| D7 | University of Nebraska-Lincoln, [Safe cooking temperatures](https://food.unl.edu/safe-cooking-temperatures/), quoting the USDA | Full | Core temperatures |
+| D8 | Minnesota Department of Health, [Proper cooking temperatures](https://www.health.state.mn.us/people/foodsafety/cook/cooktemp.html) | Full | Core temperatures, second source |
+| D9 | [Kansas State](https://www.k-state.edu/news/you-asked-it/articles/2017/10/cooking-dry-beans-safely.html) and [Illinois](https://extension.illinois.edu/blogs/live-well-eat-well/2024-02-29-kidney-beans-and-slow-cookers) universities on dried kidney beans | Full | Soaking and boiling, quoting the FDA |
 
 ## E. AI and cooking
 
@@ -106,6 +109,8 @@ Collected 2026-12-25. The **Read** column says how far I got, because it matters
 | G7 | `cecedabro/local-ai-agent`: `docs/CLEAR-SOURCE.md`, `docs/DECISIONS.md` | Full (partly) | Hardware limits, and a working "the app enforces it" design |
 
 Sources not cited in the reports (E3, E6, E9, E12, E13, E15, F12, F13, F14, G2, G4) were background reading.
+
+The texts in the catalogue have their own source list in [catalogue/README.md](../catalogue/README.md).
 
 ## Looked for and not found
 

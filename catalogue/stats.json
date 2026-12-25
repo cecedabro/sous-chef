@@ -1,0 +1,35 @@
+{
+ "temperature_errors": 42,
+ "recipes": 3699,
+ "quality": {
+  "B": 1737,
+  "A": 1499,
+  "C": 463
+ },
+ "recipes_with_cuisine": 1968,
+ "flags": {
+  "alcohol": 372,
+  "poultry-below-74C": 8,
+  "dry-kidney-beans": 9,
+  "foraged": 7,
+  "home-curing-or-fermenting": 52,
+  "long-at-room-temperature": 13,
+  "raw-or-soft-egg": 35,
+  "temperature-mismatch": 33,
+  "raw-fish-or-meat": 6,
+  "cassava": 39,
+  "washing-raw-poultry": 13
+ },
+ "dishes": 5138,
+ "dishes_with_text": 2207,
+ "dishes_with_cuisine": 3544,
+ "cuisines": 135,
+ "cuisines_with_text": 128,
+ "books": 12,
+ "left_out": 164,
+ "guides": 173,
+ "ingredients": 661,
+ "skipped small or admin pages": 213,
+ "techniques": 122,
+ "equipment": 96
+}

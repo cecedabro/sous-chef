@@ -243,9 +243,9 @@ On R18: in one study people liked cream soup at about 0.7% salt, and at about 0.
 | S8 | No improvised canning, curing, fermenting or foraging. Only tested recipes from a trusted source | C | code |
 | S9 | Only food goes into food | A [D5] | code |
 
-**Core temperatures are deliberately missing.** Commonly quoted values are 74 °C for poultry, 71 °C for minced meat and
-63 °C plus a rest for whole cuts (US), but I could not open the official chart [D3], and found no readable Dutch
-figure. Check these at the source before they go into code.
+**Core temperatures** (US values, checked on 25 December 2026 [D7, D8]): 74 °C for poultry, 71 °C for minced meat, 63 °C for
+fish, and 63 °C plus 3 minutes of rest for whole cuts. The full table is in the [safety sheet](../catalogue/safety.md). I
+found no readable Dutch table.
 
 ### Myths to keep out of the assistant
 

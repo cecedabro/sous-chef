@@ -1,0 +1,29 @@
+---
+title: "Tostón (Fried Plantains)"
+source: "https://en.wikibooks.org/wiki/Cookbook:Tost%C3%B3n_(Fried_Plantains)"
+revision: 4480708
+license: "CC BY-SA 4.0"
+cuisines: ["venezuelan"]
+category: "Venezuelan recipes"
+servings: "4"
+time: "30 minutes"
+labelled: ["vegan"]
+quality: "B"
+---
+
+# Tostón (Fried Plantains)
+
+**Tostón** is a Venezuelan vegetable side dish of fried plantain. These can be served hot or at room temperature with a dipping sauce or salsa as an appetiser or plain as an accompaniment to a main course.
+
+## Ingredients
+
+- 2 green (unripe) plantains
+- Oil for deep frying
+- Salt
+
+## Procedure
+
+1. Heat the oil in a deep fat fryer to 180°C / 350°F.
+1. Slice the plantain very thinly, then fry in the hot oil until golden brown.
+1. Remove from the oil, and when cool enough to handle, sprinkle with salt and flatten each slice with a mallet until very thin.
+1. Reheat the oil until very hot, then fry the flattened plantain slices until crisp and golden on both sides. Drain on absorbent paper.
