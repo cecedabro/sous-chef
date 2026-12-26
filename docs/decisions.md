@@ -23,14 +23,16 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 16 | 2026-12-26 | App in English, ingredient names in English and Dutch | Most sources are English | Proposed |
 | 17 | 2026-12-26 | Laptop first. Homelab and phone access only after Cédric's separate yes | House rule | Agreed (standing rule) |
 | 18 | 2026-12-26 | The recipe page keeps one big picture as its focus | He liked that page a lot | Agreed |
-| 19 | 2026-12-26 | The pantry is a drawn fridge, cupboard and freezer. The items sit inside and can be clicked. A switch shows a plain list | The first version was cluttered, with too many small items | Agreed (his idea); drawing v2 not judged yet |
+| 19 | 2026-12-26 | The pantry is a drawn fridge, cupboard and freezer. The items sit inside and can be clicked. A switch shows a plain list | The first version was cluttered, with too many small items | Agreed: his idea, and he found the drawn version "way better" |
 | 20 | 2026-12-26 | Warm off-white background, and another font than the first version | His taste | Agreed; the font now used (Plus Jakarta Sans) is Proposed |
 | 21 | 2026-12-26 | Works equally well on phone and laptop. Phone shows one place at a time | He uses both | Agreed; the phone form is Proposed |
 | 22 | 2026-12-26 | No "Why?" button. A small arrow opens the explanation, and it leads to a real source | "Why?" was too aggressive | Agreed |
 | 23 | 2026-12-26 | Anything from the AI gets a small label "AI" | Clear, but quiet | Agreed |
-| 24 | 2026-12-26 | One art style everywhere: flat drawn shapes, soft shadow, light from the left, no outlines | Fits the recipe pictures he liked, and one style can be repeated for hundreds of items | Proposed |
+| 24 | 2026-12-26 | One art style everywhere: flat drawn shapes, soft shadow, light from the left, no outlines | Fits the recipe pictures he liked, and one style can be repeated for hundreds of items | One style everywhere: Proposed. Which style: open, see 27 |
 | 25 | 2026-12-26 | The drawing shows the rough amount: fuller jar, more onions | Less text needed | Proposed |
 | 26 | 2026-12-26 | Later, maybe: AI makes the picture for AI recipes, in our art style and with the "AI" label. Refines 15 | His idea, "later" | Idea, not planned |
+| 27 | 2026-12-26 | Choose from five art styles before drawing the full item list: flat, storybook, clay, paper, retro print | He asked to compare first. Recommendation: storybook | Open, his choice |
+| 28 | 2026-12-26 | Keep the drawing of an item apart from its style: one set of drawings, the style adds colours, lines and texture | A later change of style does not mean drawing everything again | Proposed; works in the mock-up for all sample items |
 
 ## Still open
 
@@ -46,6 +48,6 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 
 | Step | State |
 |---|---|
-| 0. Mock-up | Version 2 in [mockup/](../mockup/README.md) after his first feedback; waiting for his opinion |
+| 0. Mock-up | Version 3 in [mockup/](../mockup/README.md): the drawn kitchen in five art styles; waiting for his choice |
 | 1. Foundation | Ingredient list: first version, 86% of lines matched with confidence, goal 95%. The rest not started |
 | 2 to 7 | Not started |
