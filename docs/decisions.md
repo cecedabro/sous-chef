@@ -59,7 +59,7 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 52 | 2026-12-26 | A big ingredient list, linked to real sources: nutrition, weight, what it is, allergens | His wish | Agreed, built: 1,726 ingredients |
 | 53 | 2026-12-26 | Nutrition comes from the French table, else the Norwegian, else the British. One profile = one table, never mixed | Tables count some nutrients in different ways; mixed numbers would look exact and be wrong | Proposed |
 | 54 | 2026-12-26 | Volunteers (Open Food Facts, Wikidata) may add a warning, never take one away or call something free from | A label or a person decides, not a wiki | Proposed |
-| 55 | 2026-12-26 | Food item pictures are made with his own image generation, which is ready. Old master style first | He named this style; it was on his shortlist | Noted, not started |
+| 55 | 2026-12-26 | Food item pictures are made with his own image generation, which is ready. Old master style first | He named this style; it was on his shortlist | Prompts ready in [art/](../art/food-pictures.md), pictures not made yet |
 | 56 | 2026-12-26 | Build a first version of all five points: test pictures, encyclopedia pages, stock, AI helper, bread with nudges and nutrients | "You can do all five points" | Agreed |
 | 57 | 2026-12-26 | The app opens on one computer only and refuses other websites. Phone or hosting is a separate decision | It holds personal data and has no login | Proposed |
 | 58 | 2026-12-26 | The week in nutrients uses the EU label amounts, counts only logged meals, and advises from five meals | One official number for everybody; with fewer meals it is a guess | Proposed |
