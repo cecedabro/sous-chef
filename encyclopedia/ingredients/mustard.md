@@ -2,6 +2,18 @@
 
 *mosterd*, sauce and condiment. 
 
+## What it is
+
+Condiment made from various varieties of mustard seeds. [Wikipedia](https://en.wikipedia.org/wiki/Mustard_%28condiment%29) · [Nederlands](https://nl.wikipedia.org/wiki/Mosterd) · [Wikidata Q131748](https://www.wikidata.org/wiki/Q131748)
+
+## What it weighs
+
+tablespoon: about 16 g, decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Mustard".
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains mustard
@@ -18,21 +30,26 @@
 
 - **[ketchup](../ingredients/ketchup.md)**: 6 of our 34 recipes with mustard have it, 13.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[lettuce](../ingredients/lettuce.md)**: 4 of our 34 recipes with mustard have it, 13.1 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 3 of our 34 recipes with mustard have it, 12.5 times as often as by chance
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 5 of our 34 recipes with mustard have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[ham](../ingredients/ham.md)**: 3 of our 34 recipes with mustard have it, 10.8 times as often as by chance
-- **[bread](../ingredients/bread.md)**: 4 of our 34 recipes with mustard have it, 10.3 times as often as by chance
+- **[bread](../ingredients/bread.md)**: 4 of our 34 recipes with mustard have it, 10.8 times as often as by chance
 - **[molasses](../ingredients/molasses.md)**: 3 of our 34 recipes with mustard have it, 8.3 times as often as by chance
 - **[vinegar](../ingredients/vinegar.md)**: 6 of our 34 recipes with mustard have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 4 of our 34 recipes with mustard have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[cheddar](../ingredients/cheddar.md)**: 3 of our 34 recipes with mustard have it, 5.6 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 4 of our 34 recipes with mustard have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 34 recipes with mustard have it, 4.9 times as often as by chance
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 34 recipes with mustard have it, 4.6 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 34 recipes with mustard have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[bread roll](../ingredients/bread-roll.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[hot dog](../ingredients/hot-dog.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[white bean](../ingredients/white-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[pickle juice](../ingredients/pickle-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[barbecue rub](../ingredients/barbecue-rub.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[frankfurter](../ingredients/frankfurter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[water chestnut](../ingredients/water-chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## In threes
 
@@ -41,11 +58,11 @@
 
 ## In spice mixes and flavour bases
 
-[Curry powder](../mixes/w-curry-powder.md), [Masala dabba](../mixes/w-masala-dabba.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Spice mix](../mixes/w-spice-mix.md)
+[Curry powder](../mixes/w-curry-powder.md), [Masala dabba](../mixes/w-masala-dabba.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md)
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 7 of 491 recipes
+- [american](../cuisines/american.md): in 7 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -75,18 +92,18 @@ Mustard (as-sold; same food).
 | Folate (B9) | 13 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11013. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11013. A nutrient that is not listed is not known.
 
 ## Recipes (34)
 
 - [Christmas Ham](../../catalogue/recipes/c/christmas-ham.md)
-- [Pork Gyoza](../../catalogue/recipes/p/pork-gyoza.md)
 - [Brown Sauce (Hartshorne)](../../catalogue/recipes/b/brown-sauce-hartshorne.md)
 - [Rabbit with Abbey Beer (Konijn met Paterbier)](../../catalogue/recipes/r/rabbit-with-abbey-beer-konijn-met-paterbier.md)
 - [Shashlik (Russian Skewered Meat)](../../catalogue/recipes/s/shashlik-russian-skewered-meat.md)
 - [Tartar Sauce](../../catalogue/recipes/t/tartar-sauce.md)
 - [Grilled Ribeye Steak](../../catalogue/recipes/g/grilled-ribeye-steak.md)
 - [Sydney Smith's Salad Dressing](../../catalogue/recipes/s/sydney-smith-s-salad-dressing.md)
+- [Deviled Eggs](../../catalogue/recipes/d/deviled-eggs.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

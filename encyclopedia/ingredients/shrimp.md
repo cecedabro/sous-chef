@@ -2,6 +2,14 @@
 
 *garnaal*, fish. 
 
+## What it is
+
+Decapod crustaceans. [Wikipedia](https://en.wikipedia.org/wiki/Shrimp) · [Wikidata Q1517781](https://www.wikidata.org/wiki/Q1517781)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
@@ -18,34 +26,34 @@
 
 ## Goes with
 
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 48 recipes with shrimp have it, 15.3 times as often as by chance
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 48 recipes with shrimp have it, 13.5 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 3 of our 48 recipes with shrimp have it, 12.7 times as often as by chance
-- **[habanero](../ingredients/habanero.md)**: 4 of our 48 recipes with shrimp have it, 9.9 times as often as by chance
-- **[pork](../ingredients/pork.md)**: 4 of our 48 recipes with shrimp have it, 9.3 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 4 of our 48 recipes with shrimp have it, 8.3 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 48 recipes with shrimp have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[peanut oil](../ingredients/peanut-oil.md)**: 3 of our 48 recipes with shrimp have it, 6.5 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 4 of our 48 recipes with shrimp have it, 6.5 times as often as by chance
-- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 48 recipes with shrimp have it, 6.4 times as often as by chance
-- **[pea](../ingredients/pea.md)**: 4 of our 48 recipes with shrimp have it, 6.4 times as often as by chance
-- **[fish](../ingredients/fish.md)**: 3 of our 48 recipes with shrimp have it, 6.2 times as often as by chance
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 46 recipes with shrimp have it, 16.0 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 46 recipes with shrimp have it, 14.1 times as often as by chance
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 46 recipes with shrimp have it, 14.1 times as often as by chance
+- **[habanero](../ingredients/habanero.md)**: 4 of our 46 recipes with shrimp have it, 10.3 times as often as by chance
+- **[pork](../ingredients/pork.md)**: 4 of our 46 recipes with shrimp have it, 9.7 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 46 recipes with shrimp have it, 7.3 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 46 recipes with shrimp have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[crayfish](../ingredients/crayfish.md)**: 4 of our 46 recipes with shrimp have it, 6.8 times as often as by chance
+- **[pea](../ingredients/pea.md)**: 4 of our 46 recipes with shrimp have it, 6.7 times as often as by chance
+- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 46 recipes with shrimp have it, 6.7 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 11 of our 46 recipes with shrimp have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[cucumber](../ingredients/cucumber.md)**: 4 of our 46 recipes with shrimp have it, 6.0 times as often as by chance
+- **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
-- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[cocktail sauce](../ingredients/cocktail-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[chili pepper](../ingredients/chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
-- **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[old bay seasoning](../ingredients/old-bay-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 28 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 29 recipes
 - [japanese](../cuisines/japanese.md): in 3 of 38 recipes
 
 ## Nutrition per 100 g
@@ -78,9 +86,9 @@ Shrimp or prawn, raw (raw; same food).
 | Folate (B9) | 19 µg |
 | Vitamin B12 | 1 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 10021. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10021. A nutrient that is not listed is not known.
 
-## Recipes (48)
+## Recipes (46)
 
 - [Gambas al Ajillo (Garlic Shrimp)](../../catalogue/recipes/g/gambas-al-ajillo-garlic-shrimp.md)
 - [Pineapple Curry](../../catalogue/recipes/p/pineapple-curry.md)

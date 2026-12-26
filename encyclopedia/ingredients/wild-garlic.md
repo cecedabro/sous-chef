@@ -2,6 +2,14 @@
 
 *daslook*, wild plant. 
 
+## What it is
+
+Species of plant, herb. Latin: *Allium ursinum*. [Wikipedia](https://en.wikipedia.org/wiki/Allium_ursinum) · [Nederlands](https://nl.wikipedia.org/wiki/Daslook) · [Wikidata Q130882](https://www.wikidata.org/wiki/Q130882)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## In the wild
 
 [Allium ursinum](../../catalogue/wild/allium-ursinum.md). Usually eaten: leaves, flowers. *(draft)*
@@ -14,7 +22,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (1)
 

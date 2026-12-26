@@ -2,8 +2,17 @@
 
 *ajowan*, spice. 
 
+## What it is
+
+Species of plant. Latin: *Trachyspermum ammi*. [Wikipedia](https://en.wikipedia.org/wiki/Ajwain) · [Nederlands](https://nl.wikipedia.org/wiki/Ajowan) · [Wikidata Q413254](https://www.wikidata.org/wiki/Q413254)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
+- **[black salt](../ingredients/black-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); not in our own recipes
 - **[chickpea flour](../ingredients/chickpea-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); not in our own recipes
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
@@ -15,7 +24,6 @@
 - **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[cumin](../ingredients/cumin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
-- **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -23,7 +31,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (1)
 

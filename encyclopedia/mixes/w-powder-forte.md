@@ -6,11 +6,11 @@ Source: [Powder-forte](../../catalogue/mixes/powder-forte.md). A script picked t
 
 ## Looks like
 
-- [Mole (sauce)](../mixes/w-mole-sauce.md): shares black pepper, cinnamon
 - [Qâlat daqqa](../mixes/w-qalat-daqqa.md): shares black pepper, cinnamon
 - [Dhana jiru](../mixes/w-dhana-jiru.md): shares black pepper, cinnamon
-- [Powder-douce](../mixes/w-powder-douce.md): shares black pepper, cinnamon
+- [Mole (sauce)](../mixes/w-mole-sauce.md): shares black pepper, cinnamon
 - [Recado rojo](../mixes/w-recado-rojo.md): shares black pepper, vinegar, cinnamon
+- [Chili Mix](../mixes/c-chili-mix.md): shares black pepper, cinnamon
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

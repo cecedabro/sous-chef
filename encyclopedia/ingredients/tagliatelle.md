@@ -1,0 +1,52 @@
+# tagliatelle
+
+*tagliatelle*, grain, pasta and bread. Family: tagliatelle → pasta.
+
+## What it is
+
+Type of pasta. [Wikipedia](https://en.wikipedia.org/wiki/Tagliatelle) · [Nederlands](https://nl.wikipedia.org/wiki/Tagliatelle) · [Wikidata Q20044](https://www.wikidata.org/wiki/Q20044)
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- allergen: contains gluten
+- allergen: may contain egg
+
+## Nutrition per 100 g
+
+Pasta, egg, white, tagliatelle, fresh, boiled in unsalted water (cooked; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 5.8 g |
+| Fat | 1.6 g |
+| Saturated fat | 0.38 g |
+| Carbohydrate | 30.6 g |
+| Sugars | trace |
+| Fibre | 2 g |
+| Sodium | 9 mg |
+| Calcium | 29 mg |
+| Iron | 0.6 mg |
+| Magnesium | 16 mg |
+| Potassium | 40 mg |
+| Zinc | 0.5 mg |
+| Iodine | 8 µg |
+| Selenium | 5 µg |
+| Vitamin A | 8 µg |
+| Vitamin D | 0.1 µg |
+| Vitamin E | 0.26 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.08 mg |
+| Vitamin B2 | 0.04 mg |
+| Vitamin B3 | 0.7 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (B9) | 6 µg |
+| Vitamin B12 | trace |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-727. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

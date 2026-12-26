@@ -2,9 +2,17 @@
 
 *zwarte komijn*, spice. 
 
+## What it is
+
+Species of annual flowering plant in the family Ranunculaceae. Latin: *Nigella sativa*. [Wikipedia](https://en.wikipedia.org/wiki/Nigella_sativa) · [Nederlands](https://nl.wikipedia.org/wiki/Zwarte_komijn) · [Wikidata Q160575](https://www.wikidata.org/wiki/Q160575)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[yeast](../ingredients/yeast.md)**: 3 of our 4 recipes with black cumin have it, 65.5 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 3 of our 4 recipes with black cumin have it, 72.5 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 3 of our 4 recipes with black cumin have it, 3.8 times as often as by chance
 
 ## In spice mixes and flavour bases
@@ -13,7 +21,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (4)
 

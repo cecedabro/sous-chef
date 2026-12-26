@@ -2,32 +2,36 @@
 
 *knoflookpasta*, vegetable. 
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[ginger paste](../ingredients/ginger-paste.md)**: 11 of our 15 recipes with garlic paste have it, 168.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.85)
-- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 15 recipes with garlic paste have it, 53.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 11 of our 15 recipes with garlic paste have it, 168.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.85)
+- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 15 recipes with garlic paste have it, 53.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[chile powder](../ingredients/chile-powder.md)**: 8 of our 15 recipes with garlic paste have it, 25.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 15 recipes with garlic paste have it, 23.3 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 11 of our 15 recipes with garlic paste have it, 19.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[ghee](../ingredients/ghee.md)**: 4 of our 15 recipes with garlic paste have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[turmeric](../ingredients/turmeric.md)**: 11 of our 15 recipes with garlic paste have it, 19.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[ghee](../ingredients/ghee.md)**: 4 of our 15 recipes with garlic paste have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[cardamom](../ingredients/cardamom.md)**: 4 of our 15 recipes with garlic paste have it, 13.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 15 recipes with garlic paste have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[cumin](../ingredients/cumin.md)**: 10 of our 15 recipes with garlic paste have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[cumin](../ingredients/cumin.md)**: 10 of our 15 recipes with garlic paste have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 15 recipes with garlic paste have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[cilantro](../ingredients/cilantro.md)**: 8 of our 15 recipes with garlic paste have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[chicken](../ingredients/chicken.md)**: 4 of our 15 recipes with garlic paste have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[chicken](../ingredients/chicken.md)**: 4 of our 15 recipes with garlic paste have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
+- **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
-- **[cream](../ingredients/cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[cream](../ingredients/cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[lamb](../ingredients/lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[urad dal](../ingredients/urad-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
-- **[bell pepper](../ingredients/bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## In threes
 
@@ -48,7 +52,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (15)
 

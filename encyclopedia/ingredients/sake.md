@@ -2,23 +2,31 @@
 
 *sake*, drink and liquid. 
 
+## What it is
+
+Alcoholic beverage of Japanese origin. [Wikipedia](https://en.wikipedia.org/wiki/Sake) · [Nederlands](https://nl.wikipedia.org/wiki/Sake) · [Wikidata Q170219](https://www.wikidata.org/wiki/Q170219)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[mirin](../ingredients/mirin.md)**: 3 of our 7 recipes with sake have it, 157.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 5 of our 7 recipes with sake have it, 20.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[mirin](../ingredients/mirin.md)**: 3 of our 7 recipes with sake have it, 157.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 5 of our 7 recipes with sake have it, 20.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 7 recipes with sake have it, 11.5 times as often as by chance
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); in 1 of our own recipes
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[miso](../ingredients/miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
+- **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
+- **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[daikon](../ingredients/daikon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[pork belly](../ingredients/pork-belly.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[shimeji](../ingredients/shimeji.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[kombu](../ingredients/kombu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
-- **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
-- **[salmon](../ingredients/salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 
 ## Cuisines that use it most
 
@@ -26,7 +34,35 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Sake or rice wine (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.005 g |
+| Calcium | 5 mg |
+| Iron | 0.1 mg |
+| Magnesium | 6 mg |
+| Potassium | 25 mg |
+| Zinc | 0.02 mg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1026. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

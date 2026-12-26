@@ -8,9 +8,9 @@ Source: [Lunumiris](../../catalogue/mixes/lunumiris.md). A script picked the nam
 
 - [Nam phrik](../mixes/w-nam-phrik.md): shares salt, chili pepper, shallot, lime juice
 - [Mexican Tequila Marinade](../mixes/m-mexican-tequila-marinade.md): shares salt, black pepper, lime juice
-- [Sambal](../mixes/w-sambal.md): shares salt, chili pepper, shallot, black pepper, lime juice
 - [Pork Marinade](../mixes/p-pork-marinade.md): shares salt, black pepper, lime juice
 - [Doubanjiang](../mixes/w-doubanjiang.md): shares salt, chili pepper
+- [Tajín seasoning](../mixes/w-tajin-seasoning.md): shares salt, chili pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

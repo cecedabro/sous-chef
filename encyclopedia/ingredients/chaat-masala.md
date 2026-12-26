@@ -2,13 +2,17 @@
 
 *chaat masala*, spice. 
 
+## What it is
+
+Spice mix, used in Pakistani and Indian Cuisine. [Wikipedia](https://en.wikipedia.org/wiki/Chaat_masala) · [Wikidata Q1068141](https://www.wikidata.org/wiki/Q1068141)
+
 ## Goes with
 
 - **[potato](../ingredients/potato.md)**: 3 of our 3 recipes with chaat masala have it, 16.1 times as often as by chance
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (3)
 

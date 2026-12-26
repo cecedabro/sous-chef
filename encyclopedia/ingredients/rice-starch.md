@@ -1,0 +1,25 @@
+# rice starch
+
+*rijstzetmeel*, grain, pasta and bread. 
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Nutrition per 100 g
+
+Rice starch (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.6 g |
+| Fat | 0 g |
+| Carbohydrate | 85 g |
+| Fibre | trace |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 96781. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

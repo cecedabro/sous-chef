@@ -1,0 +1,44 @@
+# rice bran oil
+
+*rijstolie*, oil and fat. Family: rice bran oil → vegetable oil.
+
+## What it is
+
+Oil extracted from the hard outer brown layer of rice. [Wikipedia](https://en.wikipedia.org/wiki/Rice_bran_oil) · [Nederlands](https://nl.wikipedia.org/wiki/Rijstolie) · [Wikidata Q175933](https://www.wikidata.org/wiki/Q175933)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Nutrition per 100 g
+
+Rice bran oil (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0 g |
+| Fat | 100 g |
+| Saturated fat | 19.7 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0 g |
+| Calcium | 0 mg |
+| Iron | 0.07 mg |
+| Magnesium | 0 mg |
+| Potassium | 0 mg |
+| Zinc | 0 mg |
+| Vitamin A | 0 µg |
+| Vitamin E | 32.3 mg |
+| Vitamin K1 | 24.7 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17390. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

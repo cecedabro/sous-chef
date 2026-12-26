@@ -2,11 +2,23 @@
 
 *slak*, fish. 
 
+## What it weighs
+
+decilitre: about 70 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Snails, canned".
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains mollusc
 - cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+
+## Goes with
+
+- **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -39,7 +51,7 @@ Snail, raw (raw; same food).
 | Folate (B9) | 8.5 µg |
 | Vitamin B12 | 0.92 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 10008. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10008. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

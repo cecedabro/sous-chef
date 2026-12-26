@@ -2,32 +2,36 @@
 
 *saffraan*, spice. 
 
+## What it is
+
+Spice derived from the flower of Crocus sativus. [Wikipedia](https://en.wikipedia.org/wiki/Saffron) · [Nederlands](https://nl.wikipedia.org/wiki/Saffraan) · [Wikidata Q25434](https://www.wikidata.org/wiki/Q25434)
+
 ## Goes with
 
-- **[cashew](../ingredients/cashew.md)**: 4 of our 26 recipes with saffron have it, 23.5 times as often as by chance
-- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 26 recipes with saffron have it, 23.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[cashew](../ingredients/cashew.md)**: 4 of our 26 recipes with saffron have it, 23.6 times as often as by chance
+- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 26 recipes with saffron have it, 23.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[cardamom](../ingredients/cardamom.md)**: 7 of our 26 recipes with saffron have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[ghee](../ingredients/ghee.md)**: 6 of our 26 recipes with saffron have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[almond](../ingredients/almond.md)**: 5 of our 26 recipes with saffron have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[cloves](../ingredients/cloves.md)**: 6 of our 26 recipes with saffron have it, 7.8 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 6 of our 26 recipes with saffron have it, 7.9 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 3 of our 26 recipes with saffron have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 4 of our 26 recipes with saffron have it, 7.0 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 4 of our 26 recipes with saffron have it, 6.3 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 7 of our 26 recipes with saffron have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[yogurt](../ingredients/yogurt.md)**: 3 of our 26 recipes with saffron have it, 5.5 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 4 of our 26 recipes with saffron have it, 6.6 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 6 of our 26 recipes with saffron have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[chicken](../ingredients/chicken.md)**: 5 of our 26 recipes with saffron have it, 5.6 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: 3 of our 26 recipes with saffron have it, 5.5 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 5 of our 26 recipes with saffron have it, 5.4 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 3 of our 26 recipes with saffron have it, 5.4 times as often as by chance
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
+- **[khoya](../ingredients/khoya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[preserved lemon](../ingredients/preserved-lemon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[risotto rice](../ingredients/risotto-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[lime](../ingredients/lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[rosewater](../ingredients/rosewater.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[chorizo](../ingredients/chorizo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[couscous](../ingredients/couscous.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[white wine](../ingredients/white-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[fennel](../ingredients/fennel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[dried lime](../ingredients/dried-lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[cockle](../ingredients/cockle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[monkfish](../ingredients/monkfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[short grain rice](../ingredients/short-grain-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[lamb shoulder](../ingredients/lamb-shoulder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 
 ## In threes
 
@@ -74,7 +78,7 @@ Saffron (as-sold; same food).
 | Vitamin B6 | 1.01 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11039. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11039. A nutrient that is not listed is not known.
 
 ## Recipes (26)
 
@@ -82,9 +86,9 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11039.
 - [Steamed Basmati Rice](../../catalogue/recipes/s/steamed-basmati-rice.md)
 - [Seviyan Ji Khirni (Sindhi Vermicelli Pudding)](../../catalogue/recipes/s/seviyan-ji-khirni-sindhi-vermicelli-pudding.md)
 - [Sweet Rice II](../../catalogue/recipes/s/sweet-rice-ii.md)
-- [Zereshk Palau (Iranian Rice with Barberries) II](../../catalogue/recipes/z/zereshk-palau-iranian-rice-with-barberries-ii.md)
 - [Kabab Barg (Persian Grilled Meat)](../../catalogue/recipes/k/kabab-barg-persian-grilled-meat.md)
 - [Saffron Sweet Rice](../../catalogue/recipes/s/saffron-sweet-rice.md)
+- [Garlic Mayonnaise made with Bread and Fish Stock (Rouille)](../../catalogue/recipes/g/garlic-mayonnaise-made-with-bread-and-fish-stock-rouille.md)
 - [Zereshk Palau (Iranian Rice with Barberries) I](../../catalogue/recipes/z/zereshk-palau-iranian-rice-with-barberries-i.md)
 
 ---

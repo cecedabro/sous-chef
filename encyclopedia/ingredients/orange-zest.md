@@ -2,26 +2,31 @@
 
 *sinaasappelrasp*, fruit. 
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[allspice](../ingredients/allspice.md)**: 5 of our 25 recipes with orange zest have it, 16.3 times as often as by chance
 - **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 25 recipes with orange zest have it, 13.8 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 8 of our 25 recipes with orange zest have it, 8.6 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 6 of our 25 recipes with orange zest have it, 8.1 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 6 of our 25 recipes with orange zest have it, 8.2 times as often as by chance
 - **[shortening](../ingredients/shortening.md)**: 3 of our 25 recipes with orange zest have it, 7.2 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 25 recipes with orange zest have it, 6.2 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 25 recipes with orange zest have it, 6.2 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 25 recipes with orange zest have it, 5.1 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 25 recipes with orange zest have it, 4.8 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 7 of our 25 recipes with orange zest have it, 4.6 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 3 of our 25 recipes with orange zest have it, 3.2 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 25 recipes with orange zest have it, 2.7 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 25 recipes with orange zest have it, 2.8 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 11 of our 25 recipes with orange zest have it, 2.3 times as often as by chance
 - **[lemon zest](../ingredients/lemon-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[orange extract](../ingredients/orange-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[cranberry](../ingredients/cranberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[lime zest](../ingredients/lime-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
@@ -34,15 +39,43 @@
 
 ## In spice mixes and flavour bases
 
-[Basic Mulling Spice](../mixes/b-basic-mulling-spice.md), [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md), [Mulling Spice with Anise](../mixes/m-mulling-spice-with-anise.md), [Mulling spices](../mixes/w-mulling-spices.md), [Spice mix](../mixes/w-spice-mix.md)
+[Basic Mulling Spice](../mixes/b-basic-mulling-spice.md), [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md), [Mulling Spice with Anise](../mixes/m-mulling-spice-with-anise.md), [Mulling spices](../mixes/w-mulling-spices.md)
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 8 of 491 recipes
+- [american](../cuisines/american.md): in 8 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Orange peel, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.5 g |
+| Fat | 0.2 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 14.4 g |
+| Sugars | 14.4 g |
+| Fibre | 11 g |
+| Salt | 0 g |
+| Calcium | 161 mg |
+| Iron | 0.8 mg |
+| Magnesium | 22 mg |
+| Potassium | 212 mg |
+| Zinc | 0.3 mg |
+| Selenium | 1 µg |
+| Vitamin A | 42 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.3 mg |
+| Vitamin C | 136 mg |
+| Vitamin B1 | 0.12 mg |
+| Vitamin B2 | 0.09 mg |
+| Vitamin B3 | 0.9 mg |
+| Vitamin B6 | 0.18 mg |
+| Folate (B9) | 30 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.628. A nutrient that is not listed is not known.
 
 ## Recipes (25)
 

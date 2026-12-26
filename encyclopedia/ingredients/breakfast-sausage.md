@@ -1,0 +1,64 @@
+# breakfast sausage
+
+*ontbijtworst*, meat. Family: breakfast sausage → sausage.
+
+## What it is
+
+Pork sausage usually served at breakfast in the United States. [Wikipedia](https://en.wikipedia.org/wiki/Breakfast_sausage) · [Wikidata Q3250421](https://www.wikidata.org/wiki/Q3250421)
+
+## What it weighs
+
+piece: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sausage, meat, lean".
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+- allergen: may contain celery
+- allergen: may contain gluten
+- allergen: may contain milk
+- allergen: may contain mustard
+
+## Goes with
+
+- **[ground beef](../ingredients/ground-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[hash browns](../ingredients/hash-browns.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[chestnut](../ingredients/chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[cornbread](../ingredients/cornbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+
+## Nutrition per 100 g
+
+Sausage meat, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 14.7 g |
+| Fat | 29.1 g |
+| Carbohydrate | 0.6 g |
+| Fibre | 0 g |
+| Salt | 1.39 g |
+| Calcium | 14.1 mg |
+| Iron | 1.2 mg |
+| Magnesium | 17.1 mg |
+| Potassium | 293 mg |
+| Zinc | 2.3 mg |
+| Iodine | 6 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30050. A nutrient that is not listed is not known.
+
+## Recipes (5)
+
+- [Breakfast Burrito](../../catalogue/recipes/b/breakfast-burrito.md)
+- [Sausage and Egg Breakfast Roll](../../catalogue/recipes/s/sausage-and-egg-breakfast-roll.md)
+- [Biscuits and Gravy](../../catalogue/recipes/b/biscuits-and-gravy.md)
+- [Tomato Basil Sausage Pasta](../../catalogue/recipes/t/tomato-basil-sausage-pasta.md)
+- [Sausagemeat Pie](../../catalogue/recipes/s/sausagemeat-pie.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

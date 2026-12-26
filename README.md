@@ -22,7 +22,7 @@ library of checked rules, code that guards amounts and safety, and a person who 
 | [The sandbox](docs/07-sandbox.md) | Encyclopedia, recipe analysis, crazy ideas and nudges: what is built and what is next |
 | [Data](data/README.md) | The datasets, their limits, and how to add one |
 | [Mock-up](mockup/README.md) | Clickable drawing of the salmon evening |
-| [Ingredient list](data/ingredients.txt) | 776 ingredients in English and Dutch, how they relate, draft allergens |
+| [Ingredient list](data/ingredients.txt) | 1,726 ingredients in English and Dutch, how they relate, draft allergens. Linked to [real sources](data/README.md) |
 | [Sources](docs/sources.md) | Every source, and how thoroughly it was read |
 | [Thinking log](docs/thinking-log.md) | What changed my mind, rejected options, doubts, open questions |
 

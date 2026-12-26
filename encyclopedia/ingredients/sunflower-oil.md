@@ -2,6 +2,18 @@
 
 *zonnebloemolie*, oil and fat. Family: sunflower oil → vegetable oil.
 
+## What it is
+
+Oil pressed from the seed of Helianthus annuus. [Wikipedia](https://en.wikipedia.org/wiki/Sunflower_oil) · [Nederlands](https://nl.wikipedia.org/wiki/Zonnebloemolie) · [Wikidata Q94787](https://www.wikidata.org/wiki/Q94787)
+
+## What it weighs
+
+tablespoon: about 10 g, decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Oil, sunflower".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,16 +24,17 @@
 
 ## Goes with
 
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 15 recipes with sunflower oil have it, 15.9 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 3 of our 15 recipes with sunflower oil have it, 9.5 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 15 recipes with sunflower oil have it, 4.5 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 15 recipes with sunflower oil have it, 16.0 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 3 of our 15 recipes with sunflower oil have it, 9.3 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 15 recipes with sunflower oil have it, 5.0 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 4 of our 15 recipes with sunflower oil have it, 4.3 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 5 of our 15 recipes with sunflower oil have it, 4.0 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 3 of our 15 recipes with sunflower oil have it, 3.5 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 4 of our 15 recipes with sunflower oil have it, 3.2 times as often as by chance
 - **[honey](../ingredients/honey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[mushroom](../ingredients/mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[baking soda](../ingredients/baking-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
@@ -55,18 +68,18 @@ Sunflower oil (as-sold; same food).
 | Vitamin B6 | 0 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 17440. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17440. A nutrient that is not listed is not known.
 
 ## Recipes (15)
 
-- [Rustic Beer Bread](../../catalogue/recipes/r/rustic-beer-bread.md)
 - [Cucumber and Tomato Salad](../../catalogue/recipes/c/cucumber-and-tomato-salad.md)
 - [Kesra (Algerian Semolina Flatbread)](../../catalogue/recipes/k/kesra-algerian-semolina-flatbread.md)
 - [Romanian Roasted Eggplant Spread II](../../catalogue/recipes/r/romanian-roasted-eggplant-spread-ii.md)
+- [Rustic Beer Bread](../../catalogue/recipes/r/rustic-beer-bread.md)
 - [Red Bell Peppers Stuffed with Cheese and Egg (Chushki Byurek)](../../catalogue/recipes/r/red-bell-peppers-stuffed-with-cheese-and-egg-chushki-byurek.md)
-- [Mohingha (Burmese Fish Noodle Soup)](../../catalogue/recipes/m/mohingha-burmese-fish-noodle-soup.md)
 - [Potatoes with Green Sauce](../../catalogue/recipes/p/potatoes-with-green-sauce.md)
 - [Kyopulo (Eggplant with Peppers and Tomatoes)](../../catalogue/recipes/k/kyopulo-eggplant-with-peppers-and-tomatoes.md)
+- [Mohingha (Burmese Fish Noodle Soup)](../../catalogue/recipes/m/mohingha-burmese-fish-noodle-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

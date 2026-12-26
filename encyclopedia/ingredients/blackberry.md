@@ -2,9 +2,21 @@
 
 *braam*, fruit. 
 
+## What it is
+
+Species of plant. Latin: *Rubus fruticosus*. [Wikipedia](https://en.wikipedia.org/wiki/Rubus_fruticosus) · [Wikidata Q13541716](https://www.wikidata.org/wiki/Q13541716)
+
+## What it weighs
+
+piece: about 6 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Blackberries, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## In the wild
 
-*Rubus fruticosus*, a common garden weed. Usually eaten: berries. *(draft)*
+[Rubus fruticosus](../../catalogue/wild/rubus-fruticosus.md), a common garden weed. Usually eaten: berries. *(draft)*
 
 **Only eat it when you are completely sure which plant it is.** See [picking wild plants](../wild/README.md).
 
@@ -15,8 +27,9 @@
 - **[red currant](../ingredients/red-currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[nectarine](../ingredients/nectarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[crème de cassis](../ingredients/creme-de-cassis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[blackcurrant](../ingredients/blackcurrant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[whipped cream](../ingredients/whipped-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -49,14 +62,14 @@ Blackberry, raw (raw; same food).
 | Vitamin B6 | 0.015 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13029. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13029. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 
 - [Blackberry Mush](../../catalogue/recipes/b/blackberry-mush.md)
 - [Bumbleberry Souffle](../../catalogue/recipes/b/bumbleberry-souffle.md)
-- [Cherry-Berry Jumble Fruit Pie](../../catalogue/recipes/c/cherry-berry-jumble-fruit-pie.md)
 - [Blackberry Oat Bars (Gluten-Free)](../../catalogue/recipes/b/blackberry-oat-bars-gluten-free.md)
+- [Cherry-Berry Jumble Fruit Pie](../../catalogue/recipes/c/cherry-berry-jumble-fruit-pie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

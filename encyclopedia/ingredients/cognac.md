@@ -2,14 +2,30 @@
 
 *cognac*, drink and liquid. Family: cognac → brandy.
 
+## What it is
+
+Alcoholic beverage; variety of brandy. [Wikipedia](https://en.wikipedia.org/wiki/Cognac) · [Nederlands](https://nl.wikipedia.org/wiki/Cognac_%28drank%29) · [Wikidata Q284](https://www.wikidata.org/wiki/Q284)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[beef steak](../ingredients/beef-steak.md)**: 3 of our 8 recipes with cognac have it, 50.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[rosemary](../ingredients/rosemary.md)**: 4 of our 8 recipes with cognac have it, 18.9 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 4 of our 8 recipes with cognac have it, 12.2 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 8 recipes with cognac have it, 4.8 times as often as by chance
 - **[chicken liver](../ingredients/chicken-liver.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[benedictine](../ingredients/benedictine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[pork back fat](../ingredients/pork-back-fat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[duck confit](../ingredients/duck-confit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[green peppercorn](../ingredients/green-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[foie gras](../ingredients/foie-gras.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[absinthe](../ingredients/absinthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -17,7 +33,7 @@
 
 ## Nutrition per 100 g
 
-Brandy, Armagnac or Cognac type (as-sold; borrowed from brandy).
+Brandy, Armagnac or Cognac type (as-sold; same food).
 
 | What | Amount |
 |---|---|
@@ -44,7 +60,7 @@ Brandy, Armagnac or Cognac type (as-sold; borrowed from brandy).
 | Folate (B9) | 0 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 1023. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1023. A nutrient that is not listed is not known.
 
 ## Recipes (8)
 

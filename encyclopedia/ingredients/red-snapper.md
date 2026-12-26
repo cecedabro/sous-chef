@@ -2,6 +2,14 @@
 
 *snapper*, fish. Family: red snapper → fish.
 
+## What it is
+
+Index of animals with the same common name. [Wikipedia](https://en.wikipedia.org/wiki/Red_snapper) · [Wikidata Q2168429](https://www.wikidata.org/wiki/Q2168429)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -17,6 +25,7 @@
 - **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[olive oil](../ingredients/olive-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -48,7 +57,7 @@ Snapper, raw (raw; same food).
 | Folate (B9) | 5 µg |
 | Vitamin B12 | 3 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 26146. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26146. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

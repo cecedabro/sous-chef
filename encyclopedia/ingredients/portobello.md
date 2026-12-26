@@ -2,6 +2,10 @@
 
 *portobello*, vegetable. Family: portobello → mushroom.
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heated; natural toxins partly break down ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
@@ -43,7 +47,7 @@ Mushroom, all types, raw (raw; borrowed from mushroom).
 | Vitamin B6 | 0.1 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20010. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20010. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

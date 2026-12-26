@@ -2,6 +2,18 @@
 
 *aardappel*, vegetable. 
 
+## What it is
+
+Species of plant (for the food, use Q16587531). Latin: *Solanum tuberosum*. [Wikipedia](https://en.wikipedia.org/wiki/Potato) · [Nederlands](https://nl.wikipedia.org/wiki/Aardappel) · [Wikidata Q10998](https://www.wikidata.org/wiki/Q10998)
+
+## What it weighs
+
+piece: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Potatoes, canned, drained".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -15,15 +27,16 @@
 - **[chaat masala](../ingredients/chaat-masala.md)**: 3 of our 228 recipes with potato have it, 16.1 times as often as by chance
 - **[clam](../ingredients/clam.md)**: 5 of our 228 recipes with potato have it, 11.5 times as often as by chance
 - **[salt pork](../ingredients/salt-pork.md)**: 3 of our 228 recipes with potato have it, 9.7 times as often as by chance
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 228 recipes with potato have it, 8.0 times as often as by chance
-- **[beetroot](../ingredients/beetroot.md)**: 4 of our 228 recipes with potato have it, 8.0 times as often as by chance
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 228 recipes with potato have it, 8.1 times as often as by chance
+- **[beetroot](../ingredients/beetroot.md)**: 4 of our 228 recipes with potato have it, 8.1 times as often as by chance
 - **[cauliflower](../ingredients/cauliflower.md)**: 7 of our 228 recipes with potato have it, 7.5 times as often as by chance
 - **[caraway](../ingredients/caraway.md)**: 6 of our 228 recipes with potato have it, 6.4 times as often as by chance
 - **[marjoram](../ingredients/marjoram.md)**: 8 of our 228 recipes with potato have it, 6.1 times as often as by chance
 - **[corned beef](../ingredients/corned-beef.md)**: 3 of our 228 recipes with potato have it, 6.0 times as often as by chance
 - **[chana dal](../ingredients/chana-dal.md)**: 3 of our 228 recipes with potato have it, 6.0 times as often as by chance
-- **[turnip](../ingredients/turnip.md)**: 5 of our 228 recipes with potato have it, 5.7 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 16 of our 228 recipes with potato have it, 5.6 times as often as by chance
+- **[turnip](../ingredients/turnip.md)**: 5 of our 228 recipes with potato have it, 5.8 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 6 of our 228 recipes with potato have it, 5.7 times as often as by chance
+- **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 3 of our own recipes
 - **[sorrel](../ingredients/sorrel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
@@ -80,7 +93,7 @@ Potato, peeled, raw (raw; same food).
 | Vitamin B6 | 0.3 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 4008. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 4008. A nutrient that is not listed is not known.
 
 ## Recipes (228)
 

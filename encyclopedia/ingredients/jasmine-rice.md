@@ -2,6 +2,14 @@
 
 *jasmijnrijst*, grain, pasta and bread. Family: jasmine rice → rice.
 
+## What it is
+
+Rice variety. [Wikipedia](https://en.wikipedia.org/wiki/Jasmine_rice) · [Wikidata Q2733021](https://www.wikidata.org/wiki/Q2733021)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
@@ -17,7 +25,7 @@
 
 ## Nutrition per 100 g
 
-Rice, white, raw (raw; borrowed from rice).
+Rice, white, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|
@@ -46,7 +54,7 @@ Rice, white, raw (raw; borrowed from rice).
 | Vitamin B6 | 0.16 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9100. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9100. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

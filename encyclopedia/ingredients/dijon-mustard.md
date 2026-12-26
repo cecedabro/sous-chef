@@ -2,6 +2,10 @@
 
 *dijonmosterd*, sauce and condiment. Family: dijon mustard → mustard.
 
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains mustard
@@ -9,17 +13,19 @@
 ## Goes with
 
 - **[pork loin](../ingredients/pork-loin.md)**: 5 of our 48 recipes with dijon mustard have it, 22.5 times as often as by chance
-- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 3 of our 48 recipes with dijon mustard have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: 3 of our 48 recipes with dijon mustard have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 3 of our 48 recipes with dijon mustard have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 48 recipes with dijon mustard have it, 12.1 times as often as by chance
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 6 of our 48 recipes with dijon mustard have it, 9.4 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 48 recipes with dijon mustard have it, 6.6 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 6 of our 48 recipes with dijon mustard have it, 5.8 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 48 recipes with dijon mustard have it, 7.3 times as often as by chance
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 5 of our 48 recipes with dijon mustard have it, 5.8 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 6 of our 48 recipes with dijon mustard have it, 5.7 times as often as by chance
 - **[ice](../ingredients/ice.md)**: 3 of our 48 recipes with dijon mustard have it, 5.6 times as often as by chance
 - **[cheddar](../ingredients/cheddar.md)**: 4 of our 48 recipes with dijon mustard have it, 5.3 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 48 recipes with dijon mustard have it, 5.0 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 7 of our 48 recipes with dijon mustard have it, 3.9 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 4 of our 48 recipes with dijon mustard have it, 3.2 times as often as by chance
+- **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
@@ -56,7 +62,7 @@ Mustard (as-sold; borrowed from mustard).
 | Folate (B9) | 13 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11013. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11013. A nutrient that is not listed is not known.
 
 ## Recipes (48)
 

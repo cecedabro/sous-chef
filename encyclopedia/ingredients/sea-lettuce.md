@@ -2,6 +2,14 @@
 
 *zeesla*, wild plant. 
 
+## What it is
+
+Genus of algae. Latin: *Ulva*. [Wikipedia](https://en.wikipedia.org/wiki/Sea_lettuce) · [Nederlands](https://nl.wikipedia.org/wiki/Ulva_%28geslacht%29) · [Wikidata Q1109330](https://www.wikidata.org/wiki/Q1109330)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Nutrition per 100 g
 
 Sea lettuce (Ulva sp.), dried or dehydrated (dried; same food).
@@ -33,7 +41,7 @@ Sea lettuce (Ulva sp.), dried or dehydrated (dried; same food).
 | Vitamin B6 | 0.28 mg |
 | Folate (B9) | 102 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20985. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20985. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

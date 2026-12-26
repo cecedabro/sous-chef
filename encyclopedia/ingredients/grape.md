@@ -2,6 +2,18 @@
 
 *druif*, fruit. 
 
+## What it is
+
+Edible berry of a flowering plant in the family Vitaceae. [Wikipedia](https://en.wikipedia.org/wiki/Grape) · [Nederlands](https://nl.wikipedia.org/wiki/Druif) · [Wikidata Q10978](https://www.wikidata.org/wiki/Q10978)
+
+## What it weighs
+
+decilitre: about 70 g, piece: about 5 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Grapes, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,18 +24,18 @@
 
 ## Goes with
 
-- **[turkey](../ingredients/turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[turkey breast](../ingredients/turkey-breast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[cantaloupe](../ingredients/cantaloupe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[melon](../ingredients/melon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[honeydew](../ingredients/honeydew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[banana](../ingredients/banana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[nectarine](../ingredients/nectarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[apple](../ingredients/apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[pear](../ingredients/pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
-- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -56,7 +68,7 @@ Grape, raw (average) (raw; same food).
 | Vitamin B6 | 0.05 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13395. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13395. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

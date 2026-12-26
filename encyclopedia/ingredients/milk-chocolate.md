@@ -2,6 +2,14 @@
 
 *melkchocolade*, baking and sweet. Family: milk chocolate → chocolate.
 
+## What it is
+
+Type of chocolate. [Wikipedia](https://en.wikipedia.org/wiki/Milk_chocolate) · [Wikidata Q2164820](https://www.wikidata.org/wiki/Q2164820)
+
+## Diet
+
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
@@ -17,9 +25,11 @@
 
 ## Goes with
 
-- **[graham cracker](../ingredients/graham-cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[cocoa butter](../ingredients/cocoa-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[cream cheese](../ingredients/cream-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[cocoa nibs](../ingredients/cocoa-nibs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -53,7 +63,7 @@ Milk chocolate, bar (as-sold; same food).
 | Folate (B9) | 18.7 µg |
 | Vitamin B12 | 0.54 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 31004. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31004. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

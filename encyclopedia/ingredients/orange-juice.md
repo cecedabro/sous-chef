@@ -2,6 +2,14 @@
 
 *sinaasappelsap*, fruit. 
 
+## What it is
+
+Juice made from oranges. [Wikipedia](https://en.wikipedia.org/wiki/Orange_juice) · [Nederlands](https://nl.wikipedia.org/wiki/Sinaasappelsap) · [Wikidata Q219059](https://www.wikidata.org/wiki/Q219059)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,28 +20,28 @@
 
 ## Goes with
 
-- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 24 recipes with orange juice have it, 14.3 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 4 of our 24 recipes with orange juice have it, 8.6 times as often as by chance
+- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 24 recipes with orange juice have it, 14.4 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 24 recipes with orange juice have it, 7.7 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 24 recipes with orange juice have it, 3.8 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 24 recipes with orange juice have it, 3.0 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 24 recipes with orange juice have it, 2.8 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 24 recipes with orange juice have it, 2.9 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 4 of our 24 recipes with orange juice have it, 2.8 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 24 recipes with orange juice have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.80); not in our own recipes
 - **[ginger ale](../ingredients/ginger-ale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[pineapple juice](../ingredients/pineapple-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[apricot nectar](../ingredients/apricot-nectar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[lemon lime soda](../ingredients/lemon-lime-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[peach schnapps](../ingredients/peach-schnapps.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[grapefruit juice](../ingredients/grapefruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[campari](../ingredients/campari.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
 - [cinnamon](../ingredients/cinnamon.md) + [orange juice](../ingredients/orange-juice.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
-
-## In spice mixes and flavour bases
-
-[Recado rojo](../mixes/w-recado-rojo.md)
 
 ## Nutrition per 100 g
 
@@ -67,18 +75,18 @@ Orange juice, fresh (raw; same food).
 | Folate (B9) | 30 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 2013. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 2013. A nutrient that is not listed is not known.
 
 ## Recipes (24)
 
 - [Orange Lemon-Lime Soda Float](../../catalogue/recipes/o/orange-lemon-lime-soda-float.md)
 - [Microwave Applesauce](../../catalogue/recipes/m/microwave-applesauce.md)
 - [Sour Mix (Vegan)](../../catalogue/recipes/s/sour-mix-vegan.md)
-- [Wassel](../../catalogue/recipes/w/wassel.md)
 - [Corom Chatni (Mango Chutney with Hot Chillies)](../../catalogue/recipes/c/corom-chatni-mango-chutney-with-hot-chillies.md)
 - [Fruit Salad with Orange Juice](../../catalogue/recipes/f/fruit-salad-with-orange-juice.md)
-- [Island Ceviche](../../catalogue/recipes/i/island-ceviche.md)
 - [Mashed Sweet Potatoes](../../catalogue/recipes/m/mashed-sweet-potatoes.md)
+- [Wassel](../../catalogue/recipes/w/wassel.md)
+- [Easy Orange Smoothie](../../catalogue/recipes/e/easy-orange-smoothie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

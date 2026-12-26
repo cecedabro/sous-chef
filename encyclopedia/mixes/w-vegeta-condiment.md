@@ -9,8 +9,8 @@ Source: [Vegeta (condiment)](../../catalogue/mixes/vegeta-condiment.md). A scrip
 - [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md): shares carrot, onion, celery, parsley
 - [Bouquet garni](../mixes/w-bouquet-garni.md): shares carrot, onion, celery, parsley
 - [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md): shares salt, onion
-- [Mirepoix](../mixes/w-mirepoix.md): shares carrot, onion, celery, parsley
 - [Seasoned Pepper](../mixes/s-seasoned-pepper.md): shares salt, onion
+- [Seasoned Salt I](../mixes/s-seasoned-salt-i.md): shares salt, parsley
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

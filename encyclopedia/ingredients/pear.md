@@ -2,6 +2,18 @@
 
 *peer*, fruit. 
 
+## What it is
+
+Genus of plants. Latin: *Pyrus*. [Wikipedia](https://en.wikipedia.org/wiki/Pear) · [Nederlands](https://nl.wikipedia.org/wiki/Peer_%28geslacht%29) · [Wikidata Q434](https://www.wikidata.org/wiki/Q434)
+
+## What it weighs
+
+piece (large): about 205 g, piece (small): about 145 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pear, imported, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,24 +24,17 @@
 
 ## Goes with
 
-- **[apple](../ingredients/apple.md)**: 3 of our 8 recipes with pear have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[margarine](../ingredients/margarine.md)**: 3 of our 8 recipes with pear have it, 10.3 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 8 recipes with pear have it, 23.0 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 3 of our 8 recipes with pear have it, 10.2 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 8 recipes with pear have it, 6.8 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 5 of our 8 recipes with pear have it, 3.2 times as often as by chance
-- **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); in 2 of our own recipes
 - **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
-- **[dried fig](../ingredients/dried-fig.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
-- **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[raisin](../ingredients/raisin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[cinnamon](../ingredients/cinnamon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
-- **[date](../ingredients/date.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[hazelnut](../ingredients/hazelnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
-- **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
+- **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In spice mixes and flavour bases
 
-[Cinnamon sugar](../mixes/w-cinnamon-sugar.md), [Garum](../mixes/w-garum.md)
+[Cinnamon sugar](../mixes/w-cinnamon-sugar.md)
 
 ## Nutrition per 100 g
 
@@ -62,16 +67,16 @@ Pear, flesh and skin, raw (raw; same food).
 | Vitamin B6 | 0.029 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13037. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13037. A nutrient that is not listed is not known.
 
 ## Recipes (8)
 
 - [Fruit Ice Pops](../../catalogue/recipes/f/fruit-ice-pops.md)
 - [Nigerian Fruit Skewer](../../catalogue/recipes/n/nigerian-fruit-skewer.md)
 - [Chocolate Pear Bake](../../catalogue/recipes/c/chocolate-pear-bake.md)
-- [Banana and Pear Cake (Vegan)](../../catalogue/recipes/b/banana-and-pear-cake-vegan.md)
 - [Pear-Cranberry Crisp](../../catalogue/recipes/p/pear-cranberry-crisp.md)
 - [Apple-Pear Crumble](../../catalogue/recipes/a/apple-pear-crumble.md)
+- [Banana and Pear Cake (Vegan)](../../catalogue/recipes/b/banana-and-pear-cake-vegan.md)
 - [Chiles en Nogada (Stuffed Chile Peppers with Almonds)](../../catalogue/recipes/c/chiles-en-nogada-stuffed-chile-peppers-with-almonds.md)
 - [Eel Chowder](../../catalogue/recipes/e/eel-chowder.md)
 

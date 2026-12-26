@@ -2,6 +2,14 @@
 
 *spareribs*, meat. Family: pork ribs → pork.
 
+## What it is
+
+Pieces of meat from the ribcage of a pig. [Wikipedia](https://en.wikipedia.org/wiki/Pork_ribs) · [Wikidata Q1526944](https://www.wikidata.org/wiki/Q1526944)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -17,17 +25,18 @@
 
 ## Goes with
 
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 6 of our 11 recipes with pork ribs have it, 43.5 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 11 recipes with pork ribs have it, 30.3 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 7 of our 11 recipes with pork ribs have it, 29.5 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 3 of our 11 recipes with pork ribs have it, 25.6 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 11 recipes with pork ribs have it, 15.6 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 5 of our 11 recipes with pork ribs have it, 12.2 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 6 of our 11 recipes with pork ribs have it, 47.7 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 11 recipes with pork ribs have it, 30.4 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 7 of our 11 recipes with pork ribs have it, 29.2 times as often as by chance
+- **[molasses](../ingredients/molasses.md)**: 3 of our 11 recipes with pork ribs have it, 25.7 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 11 recipes with pork ribs have it, 15.5 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 5 of our 11 recipes with pork ribs have it, 12.1 times as often as by chance
 - **[barbecue sauce](../ingredients/barbecue-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[plum sauce](../ingredients/plum-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Nutrition per 100 g
@@ -62,7 +71,7 @@ Pork, spare-ribs, raw (raw; same food).
 | Folate (B9) | 0 µg |
 | Vitamin B12 | 0.38 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 28400. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28400. A nutrient that is not listed is not known.
 
 ## Recipes (11)
 

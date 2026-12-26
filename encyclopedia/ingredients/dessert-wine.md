@@ -1,0 +1,53 @@
+# dessert wine
+
+*dessertwijn*, drink and liquid. Family: dessert wine → wine.
+
+## What it is
+
+Sweet wine typically served with or after dessert, characterised by high residual sugar content. [Wikipedia](https://en.wikipedia.org/wiki/Dessert_wine) · [Nederlands](https://nl.wikipedia.org/wiki/Dessertwijn) · [Wikidata Q1200945](https://www.wikidata.org/wiki/Q1200945)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- allergen: may contain sulphite
+- allergen: contains sulphite
+
+## Nutrition per 100 g
+
+Wine, sweet (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.2 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 9.96 g |
+| Sugars | 7.78 g |
+| Fibre | 0 g |
+| Salt | 0.023 g |
+| Calcium | 8 mg |
+| Iron | 0.24 mg |
+| Magnesium | 9 mg |
+| Potassium | 92 mg |
+| Zinc | 0.07 mg |
+| Iodine | 1 µg |
+| Selenium | 0.035 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.018 mg |
+| Vitamin B2 | 0.018 mg |
+| Vitamin B3 | 0.21 mg |
+| Vitamin B6 | 0 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1006. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

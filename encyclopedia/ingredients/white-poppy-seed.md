@@ -1,0 +1,38 @@
+# white poppy seed
+
+*wit maanzaad*, spice. Family: white poppy seed → poppy seed.
+
+## Nutrition per 100 g
+
+Poppy seeds (as-sold; borrowed from poppy seed).
+
+| What | Amount |
+|---|---|
+| Protein | 18 g |
+| Fat | 41.6 g |
+| Saturated fat | 4.5 g |
+| Carbohydrate | 3 g |
+| Sugars | 3 g |
+| Fibre | 20 g |
+| Salt | 0.1 g |
+| Calcium | 1438 mg |
+| Iron | 9.8 mg |
+| Magnesium | 347 mg |
+| Potassium | 719 mg |
+| Zinc | 7.9 mg |
+| Selenium | 14 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.8 mg |
+| Vitamin C | 1 mg |
+| Vitamin B1 | 0.85 mg |
+| Vitamin B2 | 0.1 mg |
+| Vitamin B3 | 0.9 mg |
+| Vitamin B6 | 0.25 mg |
+| Folate (B9) | 82 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.173. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

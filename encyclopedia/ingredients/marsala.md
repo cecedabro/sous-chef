@@ -2,16 +2,26 @@
 
 *marsala*, drink and liquid. 
 
+## What it is
+
+Italian controlled designation of origin wine from Sicily. [Wikipedia](https://en.wikipedia.org/wiki/Marsala_wine) · [Nederlands](https://nl.wikipedia.org/wiki/Marsala_%28wijn%29) · [Wikidata Q842052](https://www.wikidata.org/wiki/Q842052)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains sulphite
 
 ## Goes with
 
+- **[veal escalope](../ingredients/veal-escalope.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[ladyfinger](../ingredients/ladyfinger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[mascarpone](../ingredients/mascarpone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[mushroom](../ingredients/mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[prosciutto](../ingredients/prosciutto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
@@ -41,7 +51,7 @@ Marsala wine (as-sold; same food).
 | Vitamin B6 | 0.01 mg |
 | Folate (B9) | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 1015. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1015. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

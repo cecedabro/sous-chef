@@ -2,6 +2,14 @@
 
 *ketjap manis*, sauce and condiment. 
 
+## What it weighs
+
+decilitre: about 100 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Soy sauce, sweet".
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
@@ -34,7 +42,36 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Soy sauce, sweet (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 4.3 g |
+| Fat | 2.1 g |
+| Saturated fat | 0.7 g |
+| Carbohydrate | 38.5 g |
+| Sugars | 34.5 g |
+| Fibre | 0 g |
+| Salt | 7 g |
+| Calcium | 111 mg |
+| Iron | 4.5 mg |
+| Magnesium | 141 mg |
+| Potassium | 412 mg |
+| Zinc | 0.4 mg |
+| Iodine | 7 µg |
+| Selenium | 8 µg |
+| Vitamin A | 5 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.1 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.01 mg |
+| Vitamin B2 | 0.08 mg |
+| Vitamin B3 | 1.5 mg |
+| Vitamin B6 | 0.35 mg |
+| Folate (B9) | 31 µg |
+| Vitamin B12 | 0.1 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.217. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

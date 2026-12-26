@@ -2,36 +2,44 @@
 
 *vissaus*, sauce and condiment. 
 
+## What it is
+
+An amber-coloured liquid extracted from the fermentation of fish with sea salt. [Wikipedia](https://en.wikipedia.org/wiki/Fish_sauce) · [Nederlands](https://nl.wikipedia.org/wiki/Vissaus) · [Wikidata Q545985](https://www.wikidata.org/wiki/Q545985)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains fish
 
 ## Goes with
 
+- **[tamarind](../ingredients/tamarind.md)**: 3 of our 30 recipes with fish sauce have it, 33.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[bean sprout](../ingredients/bean-sprout.md)**: 6 of our 30 recipes with fish sauce have it, 31.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[palm sugar](../ingredients/palm-sugar.md)**: 3 of our 30 recipes with fish sauce have it, 30.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[lemongrass](../ingredients/lemongrass.md)**: 4 of our 30 recipes with fish sauce have it, 30.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 30 recipes with fish sauce have it, 24.4 times as often as by chance
-- **[tamarind](../ingredients/tamarind.md)**: 3 of our 30 recipes with fish sauce have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[palm sugar](../ingredients/palm-sugar.md)**: 3 of our 30 recipes with fish sauce have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 30 recipes with fish sauce have it, 24.5 times as often as by chance
 - **[green bean](../ingredients/green-bean.md)**: 3 of our 30 recipes with fish sauce have it, 14.7 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 5 of our 30 recipes with fish sauce have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[lime](../ingredients/lime.md)**: 4 of our 30 recipes with fish sauce have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[lime](../ingredients/lime.md)**: 4 of our 30 recipes with fish sauce have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[spring onion](../ingredients/spring-onion.md)**: 11 of our 30 recipes with fish sauce have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[shallot](../ingredients/shallot.md)**: 4 of our 30 recipes with fish sauce have it, 8.0 times as often as by chance
-- **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 30 recipes with fish sauce have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[chicken](../ingredients/chicken.md)**: 6 of our 30 recipes with fish sauce have it, 5.6 times as often as by chance
+- **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 30 recipes with fish sauce have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 30 recipes with fish sauce have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 2 of our own recipes
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
 - **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[green curry paste](../ingredients/green-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
+- **[rice vermicelli](../ingredients/rice-vermicelli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[dried shrimp](../ingredients/dried-shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[thai chili](../ingredients/thai-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[peanut](../ingredients/peanut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
-- **[jasmine rice](../ingredients/jasmine-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
-- **[bean](../ingredients/bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 
 ## In threes
 
@@ -52,7 +60,19 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Nuoc mam sauce or fish sauce, prepacked (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 9.3 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 10.9 g |
+| Sugars | 8.34 g |
+| Fibre | 0.2 g |
+| Salt | 22.2 g |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11194. A nutrient that is not listed is not known.
 
 ## Recipes (30)
 
@@ -63,7 +83,7 @@ Not known: no clear match in our nutrition table.
 - [Pineapple Curry](../../catalogue/recipes/p/pineapple-curry.md)
 - [Sweet Pork Condiment](../../catalogue/recipes/s/sweet-pork-condiment.md)
 - [Canh Chua (Vietnamese Hot and Sour Soup)](../../catalogue/recipes/c/canh-chua-vietnamese-hot-and-sour-soup.md)
-- [Goong Ten (Raw Shrimp Salad)](../../catalogue/recipes/g/goong-ten-raw-shrimp-salad.md)
+- [Pad Kra Pao Gai (Thai Basil Chicken Stir Fry)](../../catalogue/recipes/p/pad-kra-pao-gai-thai-basil-chicken-stir-fry.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,27 +2,35 @@
 
 *maïstortilla*, grain, pasta and bread. 
 
+## What it is
+
+Unleavened flatbread made from ground corn (maize). [Wikipedia](https://en.wikipedia.org/wiki/Corn_tortilla) · [Wikidata Q15660894](https://www.wikidata.org/wiki/Q15660894)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[cilantro](../ingredients/cilantro.md)**: 3 of our 12 recipes with corn tortilla have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 12 recipes with corn tortilla have it, 3.5 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 12 recipes with corn tortilla have it, 3.7 times as often as by chance
 - **[enchilada sauce](../ingredients/enchilada-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
+- **[queso fresco](../ingredients/queso-fresco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[monterey jack](../ingredients/monterey-jack.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
+- **[cotija](../ingredients/cotija.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[salsa verde](../ingredients/salsa-verde.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[pasilla chile](../ingredients/pasilla-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[salsa](../ingredients/salsa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
+- **[guajillo chile](../ingredients/guajillo-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[guacamole](../ingredients/guacamole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[avocado](../ingredients/avocado.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 6 of 52 recipes
-- [american](../cuisines/american.md): in 6 of 491 recipes
+- [american](../cuisines/american.md): in 6 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -53,7 +61,7 @@ Maize/corn tortilla wrap, to be filled (as-sold; same food).
 | Vitamin B6 | 0.042 mg |
 | Folate (B9) | 24.5 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 7813. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7813. A nutrient that is not listed is not known.
 
 ## Recipes (12)
 

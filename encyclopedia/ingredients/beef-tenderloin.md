@@ -2,6 +2,10 @@
 
 *ossenhaas*, meat. Family: beef tenderloin → beef.
 
+## What it is
+
+Cut from the loin of beef. [Wikipedia](https://en.wikipedia.org/wiki/Beef_tenderloin) · [Nederlands](https://nl.wikipedia.org/wiki/Ossenhaas) · [Wikidata Q1639520](https://www.wikidata.org/wiki/Q1639520)
+
 ## Safety
 
 - heat it to 55 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
@@ -25,7 +29,7 @@ Beef, tenderloin, raw (raw; same food).
 | Selenium | 8.83 µg |
 | Vitamin B12 | 1.73 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 6116. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6116. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

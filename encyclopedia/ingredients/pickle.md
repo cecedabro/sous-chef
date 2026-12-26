@@ -2,6 +2,18 @@
 
 *augurk*, vegetable. 
 
+## What it is
+
+Cucumber preserved in vinegar or by lactic acid fermentation. [Wikipedia](https://en.wikipedia.org/wiki/Pickled_cucumber) · [Nederlands](https://nl.wikipedia.org/wiki/Augurk) · [Wikidata Q1365891](https://www.wikidata.org/wiki/Q1365891)
+
+## What it weighs
+
+slice: about 5 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cucumber, pickled".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain mustard
@@ -17,29 +29,30 @@
 
 ## Goes with
 
-- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 3 of our 18 recipes with pickle have it, 203.7 times as often as by chance
-- **[fried egg](../ingredients/fried-egg.md)**: 3 of our 18 recipes with pickle have it, 152.8 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 18 recipes with pickle have it, 61.1 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 6 of our 18 recipes with pickle have it, 23.1 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 18 recipes with pickle have it, 17.7 times as often as by chance
-- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 18 recipes with pickle have it, 17.0 times as often as by chance
-- **[dill](../ingredients/dill.md)**: 3 of our 18 recipes with pickle have it, 15.7 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 18 recipes with pickle have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[ketchup](../ingredients/ketchup.md)**: 3 of our 18 recipes with pickle have it, 13.0 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 18 recipes with pickle have it, 12.7 times as often as by chance
-- **[pea](../ingredients/pea.md)**: 3 of our 18 recipes with pickle have it, 12.7 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 8 of our 18 recipes with pickle have it, 10.0 times as often as by chance
+- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 3 of our 17 recipes with pickle have it, 216.1 times as often as by chance
+- **[fried egg](../ingredients/fried-egg.md)**: 3 of our 17 recipes with pickle have it, 162.1 times as often as by chance
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 17 recipes with pickle have it, 64.8 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 6 of our 17 recipes with pickle have it, 24.5 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 17 recipes with pickle have it, 18.8 times as often as by chance
+- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 17 recipes with pickle have it, 18.0 times as often as by chance
+- **[dill](../ingredients/dill.md)**: 3 of our 17 recipes with pickle have it, 16.6 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 3 of our 17 recipes with pickle have it, 14.1 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 3 of our 17 recipes with pickle have it, 13.8 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 8 of our 17 recipes with pickle have it, 11.8 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 6 of our 17 recipes with pickle have it, 10.3 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 17 recipes with pickle have it, 8.1 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
-- **[beetroot](../ingredients/beetroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[capers](../ingredients/capers.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[bread roll](../ingredients/bread-roll.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[american cheese](../ingredients/american-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[cooked ham](../ingredients/cooked-ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[pastrami](../ingredients/pastrami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[ground beef](../ingredients/ground-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[salad dressing](../ingredients/salad-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[herring](../ingredients/herring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[iceberg lettuce](../ingredients/iceberg-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[emmental](../ingredients/emmental.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## In threes
 
@@ -56,48 +69,47 @@
 
 ## Nutrition per 100 g
 
-Gherkin, pickled in vinegar (tinned; same food).
+Cucumber, pickled (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.06 g |
-| Fat | below 0.6 g |
-| Saturated fat | below 0.01 g |
-| Carbohydrate | 0.78 g |
-| Sugars | 0.6 g |
-| Fibre | 1.5 g |
-| Salt | 1.72 g |
-| Calcium | 65 mg |
-| Iron | 0.25 mg |
-| Magnesium | 23 mg |
-| Potassium | 120 mg |
-| Zinc | 0.13 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
-| Vitamin A | 30.8 µg |
+| Protein | 0.7 g |
+| Fat | 0.7 g |
+| Saturated fat | 0.2 g |
+| Carbohydrate | 6.1 g |
+| Sugars | 6.1 g |
+| Fibre | 2 g |
+| Salt | 2.1 g |
+| Calcium | 17 mg |
+| Iron | 0.2 mg |
+| Magnesium | 11 mg |
+| Potassium | 129 mg |
+| Zinc | 0.2 mg |
+| Iodine | 0.2 µg |
+| Selenium | 0 µg |
+| Vitamin A | 30 µg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.48 mg |
-| Vitamin K1 | 42.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B2 | below 0.01 mg |
+| Vitamin E | 0.2 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.04 mg |
+| Vitamin B2 | 0.09 mg |
 | Vitamin B3 | 0.2 mg |
-| Vitamin B6 | below 0.01 mg |
-| Folate (B9) | 11.5 µg |
+| Vitamin B6 | 0.04 mg |
+| Folate (B9) | 8 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11004. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.076. A nutrient that is not listed is not known.
 
-## Recipes (18)
+## Recipes (17)
 
 - [Cuban Sandwich II](../../catalogue/recipes/c/cuban-sandwich-ii.md)
 - [Nonpareil Sauce (Hartshorne)](../../catalogue/recipes/n/nonpareil-sauce-hartshorne.md)
 - [Parson's Sauce (Hartshorne)](../../catalogue/recipes/p/parson-s-sauce-hartshorne.md)
 - [Wow-Wow Sauce](../../catalogue/recipes/w/wow-wow-sauce.md)
-- [Rassolnik (Russian Barley and Kidney Soup)](../../catalogue/recipes/r/rassolnik-russian-barley-and-kidney-soup.md)
 - [Vegetarian Rassolnik](../../catalogue/recipes/v/vegetarian-rassolnik.md)
 - [Fried Pickle](../../catalogue/recipes/f/fried-pickle.md)
 - [Crispy Fish Sandwich](../../catalogue/recipes/c/crispy-fish-sandwich.md)
+- [Rassolnik (Russian Barley and Kidney Soup)](../../catalogue/recipes/r/rassolnik-russian-barley-and-kidney-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,19 +2,31 @@
 
 *appelazijn*, sauce and condiment. Family: apple cider vinegar → vinegar.
 
+## What it is
+
+Vinegar made from cider or apple must. [Wikipedia](https://en.wikipedia.org/wiki/Apple_cider_vinegar) · [Wikidata Q618322](https://www.wikidata.org/wiki/Q618322)
+
+## What it weighs
+
+teaspoon: about 5 g, decilitre: about 100 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, apple cider".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[pork ribs](../ingredients/pork-ribs.md)**: 7 of our 77 recipes with apple cider vinegar have it, 30.3 times as often as by chance
+- **[pork ribs](../ingredients/pork-ribs.md)**: 7 of our 77 recipes with apple cider vinegar have it, 30.4 times as often as by chance
 - **[apple cider](../ingredients/apple-cider.md)**: 6 of our 77 recipes with apple cider vinegar have it, 28.6 times as often as by chance
-- **[pork loin](../ingredients/pork-loin.md)**: 9 of our 77 recipes with apple cider vinegar have it, 25.2 times as often as by chance
-- **[pork chop](../ingredients/pork-chop.md)**: 4 of our 77 recipes with apple cider vinegar have it, 23.8 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 16 of our 77 recipes with apple cider vinegar have it, 16.6 times as often as by chance
+- **[pork loin](../ingredients/pork-loin.md)**: 9 of our 77 recipes with apple cider vinegar have it, 25.3 times as often as by chance
+- **[pork chop](../ingredients/pork-chop.md)**: 4 of our 77 recipes with apple cider vinegar have it, 23.9 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 16 of our 77 recipes with apple cider vinegar have it, 18.2 times as often as by chance
 - **[molasses](../ingredients/molasses.md)**: 12 of our 77 recipes with apple cider vinegar have it, 14.7 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 23 of our 77 recipes with apple cider vinegar have it, 13.9 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 23 of our 77 recipes with apple cider vinegar have it, 13.7 times as often as by chance
 - **[ice](../ingredients/ice.md)**: 10 of our 77 recipes with apple cider vinegar have it, 11.6 times as often as by chance
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 11 of our 77 recipes with apple cider vinegar have it, 10.7 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 26 of our 77 recipes with apple cider vinegar have it, 9.0 times as often as by chance
-- **[maple syrup](../ingredients/maple-syrup.md)**: 5 of our 77 recipes with apple cider vinegar have it, 8.8 times as often as by chance
+- **[maple syrup](../ingredients/maple-syrup.md)**: 5 of our 77 recipes with apple cider vinegar have it, 8.5 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 7 of our 77 recipes with apple cider vinegar have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -63,7 +75,7 @@ Vinegar, cider (as-sold; same food).
 | Folate (B9) | 0 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11090. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11090. A nutrient that is not listed is not known.
 
 ## Recipes (77)
 

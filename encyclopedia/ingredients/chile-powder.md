@@ -2,32 +2,36 @@
 
 *chilipoeder*, spice. 
 
+## What it is
+
+Dried, pulverized fruit of one or more varieties of chili pepper. [Wikipedia](https://en.wikipedia.org/wiki/Chili_powder) · [Nederlands](https://nl.wikipedia.org/wiki/Chilipoeder) · [Wikidata Q1072946](https://www.wikidata.org/wiki/Q1072946)
+
 ## Goes with
 
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 4 of our 77 recipes with chile powder have it, 31.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 9 of our 77 recipes with chile powder have it, 30.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 4 of our 77 recipes with chile powder have it, 31.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 9 of our 77 recipes with chile powder have it, 30.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
 - **[garlic paste](../ingredients/garlic-paste.md)**: 8 of our 77 recipes with chile powder have it, 25.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[garam masala](../ingredients/garam-masala.md)**: 15 of our 77 recipes with chile powder have it, 22.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 7 of our 77 recipes with chile powder have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[garam masala](../ingredients/garam-masala.md)**: 15 of our 77 recipes with chile powder have it, 22.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 7 of our 77 recipes with chile powder have it, 20.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[fenugreek](../ingredients/fenugreek.md)**: 6 of our 77 recipes with chile powder have it, 20.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 13 of our 77 recipes with chile powder have it, 19.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 13 of our 77 recipes with chile powder have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[toor dal](../ingredients/toor-dal.md)**: 3 of our 77 recipes with chile powder have it, 17.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[asafoetida](../ingredients/asafoetida.md)**: 9 of our 77 recipes with chile powder have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[tamarind](../ingredients/tamarind.md)**: 5 of our 77 recipes with chile powder have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[turmeric](../ingredients/turmeric.md)**: 40 of our 77 recipes with chile powder have it, 13.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
-- **[basmati rice](../ingredients/basmati-rice.md)**: 5 of our 77 recipes with chile powder have it, 13.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[turmeric](../ingredients/turmeric.md)**: 40 of our 77 recipes with chile powder have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
+- **[basmati rice](../ingredients/basmati-rice.md)**: 5 of our 77 recipes with chile powder have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[tamarind](../ingredients/tamarind.md)**: 3 of our 77 recipes with chile powder have it, 13.0 times as often as by chance
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
 - **[ajwain](../ingredients/ajwain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
+- **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
+- **[black salt](../ingredients/black-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
+- **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[moong dal](../ingredients/moong-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[urad dal](../ingredients/urad-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
-- **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[jaggery](../ingredients/jaggery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[bitter melon](../ingredients/bitter-melon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[nigella](../ingredients/nigella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[paprika](../ingredients/paprika.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 6 of our own recipes
-- **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
 
@@ -48,7 +52,33 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Chilli powder (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 13.5 g |
+| Fat | 14.3 g |
+| Saturated fat | 2.46 g |
+| Sugars | 7.2 g |
+| Fibre | 34.8 g |
+| Sodium | 4000 mg |
+| Calcium | 330 mg |
+| Iron | 17.3 mg |
+| Magnesium | 149 mg |
+| Potassium | 1950 mg |
+| Zinc | 4.3 mg |
+| Vitamin A | 2965 µg |
+| Vitamin D | 0 µg |
+| Vitamin K1 | 105.7 µg |
+| Vitamin C | 1 mg |
+| Vitamin B1 | 0.25 mg |
+| Vitamin B2 | 0.94 mg |
+| Vitamin B3 | 11.6 mg |
+| Vitamin B6 | 2.1 mg |
+| Folate (B9) | 28 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-873. A nutrient that is not listed is not known.
 
 ## Recipes (77)
 

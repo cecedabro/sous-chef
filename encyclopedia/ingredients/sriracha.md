@@ -2,9 +2,13 @@
 
 *sriracha*, sauce and condiment. 
 
+## What it is
+
+Hot sauce. [Wikipedia](https://en.wikipedia.org/wiki/Sriracha) · [Nederlands](https://nl.wikipedia.org/wiki/Sriracha) · [Wikidata Q1392674](https://www.wikidata.org/wiki/Q1392674)
+
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (1)
 

@@ -2,6 +2,14 @@
 
 *sardine*, fish. Family: sardine → fish.
 
+## What it is
+
+Common names used to refer to various small, oily forage fish within the herring family of Clupeidae. [Wikipedia](https://en.wikipedia.org/wiki/Sardine) · [Nederlands](https://nl.wikipedia.org/wiki/Sardine) · [Wikidata Q5141254](https://www.wikidata.org/wiki/Q5141254)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -11,12 +19,14 @@
 
 ## Goes with
 
-- **[fennel](../ingredients/fennel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[umeboshi](../ingredients/umeboshi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
+- **[fennel frond](../ingredients/fennel-frond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[anchovy](../ingredients/anchovy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[fennel](../ingredients/fennel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[pine nut](../ingredients/pine-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[daikon](../ingredients/daikon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -53,7 +63,7 @@ European pilchard or sardine, raw (raw; same food).
 | Folate (B9) | 3.18 µg |
 | Vitamin B12 | 8.6 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 26065. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26065. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

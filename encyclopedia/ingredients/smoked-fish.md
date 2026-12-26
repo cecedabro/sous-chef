@@ -2,6 +2,10 @@
 
 *gerookte vis*, fish. 
 
+## What it is
+
+Fish preserved by smoking. [Wikipedia](https://en.wikipedia.org/wiki/Smoked_fish) · [Wikidata Q70608](https://www.wikidata.org/wiki/Q70608)
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
@@ -9,10 +13,10 @@
 
 ## Goes with
 
-- **[periwinkle](../ingredients/periwinkle.md)**: 3 of our 9 recipes with smoked fish have it, 305.6 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 9 recipes with smoked fish have it, 52.2 times as often as by chance
+- **[periwinkle](../ingredients/periwinkle.md)**: 3 of our 9 recipes with smoked fish have it, 306.2 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 9 recipes with smoked fish have it, 52.3 times as often as by chance
 - **[crayfish](../ingredients/crayfish.md)**: 4 of our 9 recipes with smoked fish have it, 34.7 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 6 of our 9 recipes with smoked fish have it, 34.4 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 6 of our 9 recipes with smoked fish have it, 34.5 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 5 of our 9 recipes with smoked fish have it, 24.3 times as often as by chance
 
 ## Cuisines that use it most
@@ -21,7 +25,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (9)
 

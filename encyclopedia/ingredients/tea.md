@@ -2,6 +2,18 @@
 
 *thee*, drink and liquid. 
 
+## What it is
+
+Brewed drink made from tea leaves. [Wikipedia](https://en.wikipedia.org/wiki/Tea) · [Nederlands](https://nl.wikipedia.org/wiki/Thee_%28drank%29) · [Wikidata Q6097](https://www.wikidata.org/wiki/Q6097)
+
+## What it weighs
+
+decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tea, black, infusion".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,9 +24,10 @@
 
 ## Goes with
 
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 7 recipes with tea have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 7 recipes with tea have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[cloves](../ingredients/cloves.md)**: 3 of our 7 recipes with tea have it, 14.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 7 recipes with tea have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[orange juice](../ingredients/orange-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -25,15 +38,44 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Tea, black, infusion (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.1 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0 g |
+| Calcium | 0 mg |
+| Iron | 0 mg |
+| Magnesium | 2 mg |
+| Potassium | 27 mg |
+| Zinc | 0 mg |
+| Iodine | 0.7 µg |
+| Selenium | 0 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0.02 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (B9) | 3 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 13.010. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 
 - [Iced Tea](../../catalogue/recipes/i/iced-tea.md)
 - [Indian Chai](../../catalogue/recipes/i/indian-chai.md)
-- [Supercharger Tea](../../catalogue/recipes/s/supercharger-tea.md)
 - [Basic Chai](../../catalogue/recipes/b/basic-chai.md)
 - [Russian Tea](../../catalogue/recipes/r/russian-tea.md)
+- [Supercharger Tea](../../catalogue/recipes/s/supercharger-tea.md)
 - [Yogi Tea](../../catalogue/recipes/y/yogi-tea.md)
 - [Masala Chai II](../../catalogue/recipes/m/masala-chai-ii.md)
 

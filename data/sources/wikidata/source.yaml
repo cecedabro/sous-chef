@@ -1,0 +1,13 @@
+id: wikidata
+name: Wikidata
+makers: Wikidata contributors
+url: https://www.wikidata.org
+licence: CC0 1.0
+retrieved: 2026-12-26
+kind: written
+gives: What an ingredient is, its Latin name, its Dutch name, and a number that links it to Wikipedia and hundreds of other databases
+limits: >
+  Made by volunteers. A plant and the food from it are often one item, or two that are mixed up. Not a source for safety, allergens or nutrition.
+  The file is an extract, made by tools/find_wikidata.py: only the items that are an ingredient of ours, only the English and Dutch names.
+files:
+  items.json: 59cbd63e2ce2aedf39d0181864af6093f7c33da56ca1b51eb9d33294a7c7aac2

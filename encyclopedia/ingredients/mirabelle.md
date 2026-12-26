@@ -1,0 +1,44 @@
+# mirabelle
+
+*mirabel*, fruit. Family: mirabelle → plum.
+
+## What it is
+
+Subspecies of plant. Latin: *Prunus domestica subsp. syriaca*. [Wikipedia](https://en.wikipedia.org/wiki/Mirabelle_plum) · [Nederlands](https://nl.wikipedia.org/wiki/Mirabel_%28pruim%29) · [Wikidata Q149741](https://www.wikidata.org/wiki/Q149741)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Nutrition per 100 g
+
+Mirabelle plum, pitted, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.63 g |
+| Fat | below 0.5 g |
+| Saturated fat | below 0.01 g |
+| Carbohydrate | 18 g |
+| Sugars | 13.3 g |
+| Fibre | 2.2 g |
+| Salt | below 0.013 g |
+| Calcium | 11 mg |
+| Iron | 0.13 mg |
+| Magnesium | 8.2 mg |
+| Potassium | 240 mg |
+| Zinc | 0.11 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 28.8 µg |
+| Vitamin E | 1.52 mg |
+| Vitamin K1 | 1.82 µg |
+| Vitamin C | 5.29 mg |
+| Vitamin B2 | 0.015 mg |
+| Vitamin B3 | below 0.1 mg |
+| Vitamin B6 | 0.074 mg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13027. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -1,0 +1,59 @@
+# strawberry jam
+
+*aardbeienjam*, baking and sweet. Family: strawberry jam → jam.
+
+## What it is
+
+Jam made from strawberries. [Wikipedia](https://en.wikipedia.org/wiki/Strawberry_jam) · [Wikidata Q1348968](https://www.wikidata.org/wiki/Q1348968)
+
+## What it weighs
+
+tablespoon: about 16 g, decilitre: about 115 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Strawberry jam".
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Goes with
+
+- **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[custard](../ingredients/custard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## Nutrition per 100 g
+
+Jam, strawberry (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.25 g |
+| Fat | 0.5 g |
+| Saturated fat | 0.11 g |
+| Carbohydrate | 60.5 g |
+| Sugars | 60.1 g |
+| Fibre | 0.7 g |
+| Salt | 0.018 g |
+| Calcium | 9 mg |
+| Iron | 0.17 mg |
+| Magnesium | 5.7 mg |
+| Potassium | 77 mg |
+| Zinc | below 0.05 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 0.21 µg |
+| Vitamin E | 0.28 mg |
+| Vitamin K1 | below 0.8 µg |
+| Vitamin C | 11.4 mg |
+| Vitamin B1 | below 0.015 mg |
+| Vitamin B2 | below 0.01 mg |
+| Vitamin B3 | below 0.1 mg |
+| Vitamin B6 | below 0.01 mg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31024. A nutrient that is not listed is not known.
+
+## Recipes (2)
+
+- [Princess Cake](../../catalogue/recipes/p/princess-cake.md)
+- [Cherry-Berry Jumble Fruit Pie](../../catalogue/recipes/c/cherry-berry-jumble-fruit-pie.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

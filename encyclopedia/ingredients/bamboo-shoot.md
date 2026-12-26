@@ -2,29 +2,40 @@
 
 *bamboescheut*, vegetable. 
 
+## What it is
+
+Edible shoots of many bamboo species. [Wikipedia](https://en.wikipedia.org/wiki/Bamboo_shoot) · [Nederlands](https://nl.wikipedia.org/wiki/Bamboescheut) · [Wikidata Q2157176](https://www.wikidata.org/wiki/Q2157176)
+
+## What it weighs
+
+decilitre: about 60 g, piece: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Bamboo shoots, canned".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 5 recipes with bamboo shoot have it, 59.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 5 recipes with bamboo shoot have it, 26.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 5 recipes with bamboo shoot have it, 22.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 5 recipes with bamboo shoot have it, 21.9 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 5 recipes with bamboo shoot have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 5 recipes with bamboo shoot have it, 21.6 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 5 recipes with bamboo shoot have it, 16.1 times as often as by chance
 - **[water chestnut](../ingredients/water-chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
+- **[ginkgo nut](../ingredients/ginkgo-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
+- **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
+- **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[yellow bean sauce](../ingredients/yellow-bean-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[wheat starch](../ingredients/wheat-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[black vinegar](../ingredients/black-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[egg noodle](../ingredients/egg-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[green curry paste](../ingredients/green-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
-- **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
-- **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
-- **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 4 of 28 recipes
+- [chinese](../cuisines/chinese.md): in 4 of 29 recipes
 
 ## Nutrition per 100 g
 
@@ -55,7 +66,7 @@ Bamboo shoots, raw (raw; same food).
 | Vitamin B6 | 0.24 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20198. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20198. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

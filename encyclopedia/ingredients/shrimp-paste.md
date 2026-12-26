@@ -2,30 +2,38 @@
 
 *garnalenpasta*, sauce and condiment. 
 
+## What it is
+
+Fermented condiment. [Wikipedia](https://en.wikipedia.org/wiki/Shrimp_paste) · [Nederlands](https://nl.wikipedia.org/wiki/Garnalenpasta) · [Wikidata Q1127705](https://www.wikidata.org/wiki/Q1127705)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains crustacean
 
 ## Goes with
 
-- **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 11 recipes with shrimp paste have it, 125.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
+- **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 11 recipes with shrimp paste have it, 125.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
 - **[shallot](../ingredients/shallot.md)**: 4 of our 11 recipes with shrimp paste have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 11 recipes with shrimp paste have it, 21.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[ginger](../ingredients/ginger.md)**: 4 of our 11 recipes with shrimp paste have it, 8.2 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 11 recipes with shrimp paste have it, 21.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[ginger](../ingredients/ginger.md)**: 4 of our 11 recipes with shrimp paste have it, 8.1 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 3 of our 11 recipes with shrimp paste have it, 4.5 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 11 recipes with shrimp paste have it, 3.8 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 11 recipes with shrimp paste have it, 4.1 times as often as by chance
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.72); in 2 of our own recipes
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.68); not in our own recipes
-- **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 2 of our own recipes
+- **[fresh turmeric](../ingredients/fresh-turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 1 of our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[tamarind](../ingredients/tamarind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
-- **[bean](../ingredients/bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[yardlong bean](../ingredients/yardlong-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[dried shrimp](../ingredients/dried-shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 
 ## In threes
 
@@ -42,7 +50,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (11)
 
@@ -53,7 +61,7 @@ Not known: no clear match in our nutrition table.
 - [Sayur Asem (Indonesian Tamarind Vegetable Soup)](../../catalogue/recipes/s/sayur-asem-indonesian-tamarind-vegetable-soup.md)
 - [Thai Green Curry Paste](../../catalogue/recipes/t/thai-green-curry-paste.md)
 - [Yellow Curry Paste](../../catalogue/recipes/y/yellow-curry-paste.md)
-- [Kari Ayam (Indonesian Chicken Curry)](../../catalogue/recipes/k/kari-ayam-indonesian-chicken-curry.md)
+- [Pinakbet](../../catalogue/recipes/p/pinakbet.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

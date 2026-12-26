@@ -2,6 +2,14 @@
 
 *kip*, meat. 
 
+## What it is
+
+Domesticated bird kept by humans primarily as a food source. Latin: *Gallus gallus domesticus*. [Wikipedia](https://en.wikipedia.org/wiki/Chicken) · [Nederlands](https://nl.wikipedia.org/wiki/Kip_%28vogel%29) · [Wikidata Q780](https://www.wikidata.org/wiki/Q780)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -9,35 +17,29 @@
 
 ## Goes with
 
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 4 of our 131 recipes with chicken have it, 11.2 times as often as by chance
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 131 recipes with chicken have it, 10.5 times as often as by chance
-- **[turkey](../ingredients/turkey.md)**: 4 of our 131 recipes with chicken have it, 9.3 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 6 of our 131 recipes with chicken have it, 9.3 times as often as by chance
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 131 recipes with chicken have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 131 recipes with chicken have it, 7.6 times as often as by chance
-- **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 131 recipes with chicken have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 6 of our 131 recipes with chicken have it, 7.3 times as often as by chance
-- **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 131 recipes with chicken have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[pork](../ingredients/pork.md)**: 8 of our 131 recipes with chicken have it, 6.8 times as often as by chance
-- **[coconut oil](../ingredients/coconut-oil.md)**: 3 of our 131 recipes with chicken have it, 6.5 times as often as by chance
-- **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 131 recipes with chicken have it, 6.5 times as often as by chance
-- **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 126 recipes with chicken have it, 10.9 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 6 of our 126 recipes with chicken have it, 10.3 times as often as by chance
+- **[turkey](../ingredients/turkey.md)**: 3 of our 126 recipes with chicken have it, 9.7 times as often as by chance
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 126 recipes with chicken have it, 8.7 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 126 recipes with chicken have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 126 recipes with chicken have it, 8.0 times as often as by chance
+- **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 126 recipes with chicken have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 6 of our 126 recipes with chicken have it, 7.6 times as often as by chance
+- **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 126 recipes with chicken have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[coconut oil](../ingredients/coconut-oil.md)**: 3 of our 126 recipes with chicken have it, 6.7 times as often as by chance
+- **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 126 recipes with chicken have it, 6.7 times as often as by chance
+- **[basmati rice](../ingredients/basmati-rice.md)**: 4 of our 126 recipes with chicken have it, 6.5 times as often as by chance
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[miso](../ingredients/miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[broccoli](../ingredients/broccoli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[salad dressing](../ingredients/salad-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
+- **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 - **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 6 of 28 recipes
 - [indonesian](../cuisines/indonesian.md): in 5 of 26 recipes
-- [thai](../cuisines/thai.md): in 6 of 36 recipes
+- [chinese](../cuisines/chinese.md): in 5 of 29 recipes
+- [thai](../cuisines/thai.md): in 5 of 36 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 3 of 36 recipes
 - [indian](../cuisines/indian.md): in 10 of 179 recipes
 
@@ -73,9 +75,9 @@ Chicken, meat and skin, raw (raw; same food).
 | Folate (B9) | 6 µg |
 | Vitamin B12 | 2.21 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 36016. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36016. A nutrient that is not listed is not known.
 
-## Recipes (131)
+## Recipes (126)
 
 - [Slow-Cooked Chicken in Cream Sauce](../../catalogue/recipes/s/slow-cooked-chicken-in-cream-sauce.md)
 - [Beer-can Chicken](../../catalogue/recipes/b/beer-can-chicken.md)

@@ -2,6 +2,14 @@
 
 *snijboon*, vegetable. 
 
+## What it is
+
+Variety of legume. [Wikipedia](https://en.wikipedia.org/wiki/Flat_bean) · [Nederlands](https://nl.wikipedia.org/wiki/Snijboon) · [Wikidata Q1828227](https://www.wikidata.org/wiki/Q1828227)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Nutrition per 100 g
 
 Flat bean, raw (raw; same food).
@@ -19,7 +27,7 @@ Flat bean, raw (raw; same food).
 | Iron | 0.8 mg |
 | Vitamin C | 16 mg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20269. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20269. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

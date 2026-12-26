@@ -2,9 +2,17 @@
 
 *yam*, vegetable. 
 
+## What it is
+
+Edible tuber. [Wikipedia](https://en.wikipedia.org/wiki/Yam_%28vegetable%29) · [Nederlands](https://nl.wikipedia.org/wiki/Yam) · [Wikidata Q8047551](https://www.wikidata.org/wiki/Q8047551)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 13 recipes with yam have it, 26.4 times as often as by chance
+- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 13 recipes with yam have it, 26.5 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 5 of our 13 recipes with yam have it, 19.9 times as often as by chance
 - **[crayfish](../ingredients/crayfish.md)**: 3 of our 13 recipes with yam have it, 18.0 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 3 of our 13 recipes with yam have it, 10.1 times as often as by chance
@@ -39,7 +47,7 @@ Yam, raw (raw; same food).
 | Vitamin B6 | 0.29 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 53672. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 53672. A nutrient that is not listed is not known.
 
 ## Recipes (13)
 

@@ -2,14 +2,24 @@
 
 *tequila*, drink and liquid. 
 
+## What it is
+
+Alcoholic beverage originating from Mexico. [Wikipedia](https://en.wikipedia.org/wiki/Tequila) · [Nederlands](https://nl.wikipedia.org/wiki/Tequila_%28drank%29) · [Wikidata Q122195](https://www.wikidata.org/wiki/Q122195)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[habanero](../ingredients/habanero.md)**: 4 of our 9 recipes with tequila have it, 52.6 times as often as by chance
+- **[habanero](../ingredients/habanero.md)**: 4 of our 9 recipes with tequila have it, 52.7 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 4 of our 9 recipes with tequila have it, 24.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 1 of our own recipes
 - **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[lime](../ingredients/lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[mezcal](../ingredients/mezcal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[prickly pear](../ingredients/prickly-pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[cola](../ingredients/cola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[lime zest](../ingredients/lime-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -23,11 +33,11 @@
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 4 of 52 recipes
-- [american](../cuisines/american.md): in 3 of 491 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (9)
 

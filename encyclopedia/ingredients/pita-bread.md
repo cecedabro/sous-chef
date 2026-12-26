@@ -2,6 +2,18 @@
 
 *pitabrood*, grain, pasta and bread. Family: pita bread → bread.
 
+## What it is
+
+Soft, slightly leavened flatbread baked from wheat flour. [Wikipedia](https://en.wikipedia.org/wiki/Pita) · [Nederlands](https://nl.wikipedia.org/wiki/Pitabroodje) · [Wikidata Q211340](https://www.wikidata.org/wiki/Q211340)
+
+## What it weighs
+
+piece: about 75 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pita bread, white, industrially made".
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
@@ -17,9 +29,12 @@
 ## Goes with
 
 - **[olive oil](../ingredients/olive-oil.md)**: 3 of our 7 recipes with pita bread have it, 2.7 times as often as by chance
+- **[tzatziki](../ingredients/tzatziki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[hummus](../ingredients/hummus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[sumac](../ingredients/sumac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[tahini](../ingredients/tahini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[alfalfa](../ingredients/alfalfa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -53,7 +68,7 @@ Bread, pita (as-sold; same food).
 | Vitamin B6 | 0.05 mg |
 | Folate (B9) | 21 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 7180. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7180. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

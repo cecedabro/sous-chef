@@ -2,13 +2,27 @@
 
 *limaboon*, plant protein and pulse. 
 
+## What it is
+
+Species of plant. Latin: *Phaseolus lunatus*. [Wikipedia](https://en.wikipedia.org/wiki/Lima_bean) · [Nederlands](https://nl.wikipedia.org/wiki/Limaboon) · [Wikidata Q1166136](https://www.wikidata.org/wiki/Q1166136)
+
+## What it weighs
+
+decilitre: about 65 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Lima beans, uncooked".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - dried: soak 6 hours, new water, boil 30 minutes ([EFSA](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa))
 
 ## Goes with
 
-- **[celery](../ingredients/celery.md)**: 3 of our 5 recipes with lima bean have it, 18.0 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 5 recipes with lima bean have it, 18.1 times as often as by chance
+- **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
+- **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[okra](../ingredients/okra.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -17,10 +31,8 @@
 - **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[white bean](../ingredients/white-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -51,7 +63,7 @@ Lima bean, raw (raw; same food).
 | Vitamin B6 | 0.2 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20529. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20529. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

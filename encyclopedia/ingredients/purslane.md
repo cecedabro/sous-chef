@@ -2,6 +2,14 @@
 
 *postelein*, wild plant. 
 
+## What it is
+
+Species of flowering plant. Latin: *Portulaca oleracea*. [Wikipedia](https://en.wikipedia.org/wiki/Portulaca_oleracea) · [Nederlands](https://nl.wikipedia.org/wiki/Postelein) · [Wikidata Q158015](https://www.wikidata.org/wiki/Q158015)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## In the wild
 
 [Portulaca oleracea](../../catalogue/wild/portulaca-oleracea.md), a common garden weed. Usually eaten: leaves and stems. *(draft)*
@@ -35,7 +43,7 @@ Purslane, leaf, raw (raw; same food).
 | Vitamin B6 | 0.073 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20127. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20127. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

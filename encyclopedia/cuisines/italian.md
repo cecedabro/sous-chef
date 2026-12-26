@@ -17,17 +17,17 @@ Counted in our own 136 open recipes, so this shows what those cooks do, not a wh
 ## Other ingredients that stand out
 
 - [risotto rice](../ingredients/risotto-rice.md): in 8 recipes, 21.6 times as often as in all recipes
+- [penne](../ingredients/penne.md): in 3 recipes, 13.5 times as often as in all recipes
+- [italian sausage](../ingredients/italian-sausage.md): in 4 recipes, 13.5 times as often as in all recipes
+- [marinara sauce](../ingredients/marinara-sauce.md): in 6 recipes, 12.5 times as often as in all recipes
 - [pecorino](../ingredients/pecorino.md): in 4 recipes, 12.0 times as often as in all recipes
-- [mozzarella](../ingredients/mozzarella.md): in 21 recipes, 10.5 times as often as in all recipes
-- [anchovy](../ingredients/anchovy.md): in 4 recipes, 9.8 times as often as in all recipes
+- [mozzarella](../ingredients/mozzarella.md): in 20 recipes, 10.6 times as often as in all recipes
 - [ricotta](../ingredients/ricotta.md): in 10 recipes, 9.6 times as often as in all recipes
+- [anchovy](../ingredients/anchovy.md): in 4 recipes, 9.0 times as often as in all recipes
 - [plum tomato](../ingredients/plum-tomato.md): in 7 recipes, 9.0 times as often as in all recipes
-- [white bean](../ingredients/white-bean.md): in 5 recipes, 8.4 times as often as in all recipes
 - [pine nut](../ingredients/pine-nut.md): in 4 recipes, 8.3 times as often as in all recipes
 - [parmesan](../ingredients/parmesan.md): in 31 recipes, 8.3 times as often as in all recipes
-- [cottage cheese](../ingredients/cottage-cheese.md): in 4 recipes, 7.2 times as often as in all recipes
-- [spaghetti](../ingredients/spaghetti.md): in 6 recipes, 6.5 times as often as in all recipes
-- [tomato sauce](../ingredients/tomato-sauce.md): in 13 recipes, 5.9 times as often as in all recipes
+- [single cream](../ingredients/single-cream.md): in 3 recipes, 7.4 times as often as in all recipes
 
 ## Flavours that return in threes
 

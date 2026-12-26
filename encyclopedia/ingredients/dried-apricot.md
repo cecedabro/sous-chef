@@ -2,25 +2,36 @@
 
 *gedroogde abrikoos*, fruit. 
 
+## What it is
+
+Dehydrated fruit. [Wikipedia](https://en.wikipedia.org/wiki/Dried_apricot) · [Wikidata Q4247694](https://www.wikidata.org/wiki/Q4247694)
+
+## What it weighs
+
+piece: about 7 g, decilitre: about 50 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Apricots, dried".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain sulphite
 
 ## Goes with
 
-- **[raisin](../ingredients/raisin.md)**: 3 of our 6 recipes with dried apricot have it, 20.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[honey](../ingredients/honey.md)**: 3 of our 6 recipes with dried apricot have it, 13.4 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 6 recipes with dried apricot have it, 13.3 times as often as by chance
 - **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
-- **[pear](../ingredients/pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[dried pear](../ingredients/dried-pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[dried fig](../ingredients/dried-fig.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[apple](../ingredients/apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
+- **[dried apple](../ingredients/dried-apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[date](../ingredients/date.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[dried cherry](../ingredients/dried-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[dried cranberry](../ingredients/dried-cranberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[couscous](../ingredients/couscous.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[jam](../ingredients/jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -53,14 +64,14 @@ Apricot, pitted, dried (dried; same food).
 | Vitamin B6 | 0.48 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13001. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13001. A nutrient that is not listed is not known.
 
 ## Recipes (6)
 
 - [Candied Apricots](../../catalogue/recipes/c/candied-apricots.md)
 - [Apricot Chicken Salad](../../catalogue/recipes/a/apricot-chicken-salad.md)
-- [Apricot Wine](../../catalogue/recipes/a/apricot-wine.md)
 - [Charoset (Maghrebi)](../../catalogue/recipes/c/charoset-maghrebi.md)
+- [Apricot Wine](../../catalogue/recipes/a/apricot-wine.md)
 - [Müsli](../../catalogue/recipes/m/musli.md)
 - [Colonial Goose](../../catalogue/recipes/c/colonial-goose.md)
 

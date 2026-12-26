@@ -2,6 +2,14 @@
 
 *zuring*, herb. 
 
+## What it is
+
+Species of plant. Latin: *Rumex acetosa*. [Wikipedia](https://en.wikipedia.org/wiki/Sorrel) · [Nederlands](https://nl.wikipedia.org/wiki/Veldzuring) · [Wikidata Q26297](https://www.wikidata.org/wiki/Q26297)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## In the wild
 
 [Rumex acetosa](../../catalogue/wild/sorrel.md). Usually eaten: leaves. *(draft)*
@@ -45,12 +53,12 @@ Sorrel, raw (raw; same food).
 | Vitamin B6 | 0.12 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20111. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20111. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 
-- [Rassolnik (Russian Barley and Kidney Soup)](../../catalogue/recipes/r/rassolnik-russian-barley-and-kidney-soup.md)
 - [Lettuce Soup](../../catalogue/recipes/l/lettuce-soup.md)
+- [Rassolnik (Russian Barley and Kidney Soup)](../../catalogue/recipes/r/rassolnik-russian-barley-and-kidney-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

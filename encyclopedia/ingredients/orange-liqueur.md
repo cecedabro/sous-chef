@@ -2,6 +2,14 @@
 
 *sinaasappellikeur*, drink and liquid. 
 
+## What it is
+
+Variety of orange liqueur. [Wikipedia](https://en.wikipedia.org/wiki/Triple_sec) · [Nederlands](https://nl.wikipedia.org/wiki/Triple_sec) · [Wikidata Q3539556](https://www.wikidata.org/wiki/Q3539556)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[tequila](../ingredients/tequila.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 1 of our own recipes
@@ -14,12 +22,12 @@
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[lime](../ingredients/lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[peach schnapps](../ingredients/peach-schnapps.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[cola](../ingredients/cola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
-- **[sparkling wine](../ingredients/sparkling-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (2)
 

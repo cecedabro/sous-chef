@@ -2,8 +2,8 @@ title: Italian Poached Salmon
 source: i/italian-poached-salmon
 steps:
   - {id: wine-mix, method: mix, from: 1, uses: [{item: red-wine, amount: ¾ cup}, {item: tomato-paste, amount: ¼ cup}, {item: capers, amount: 1 tbsp}]}
-  - {id: garlic-oil, method: fry, from: 2, goal: brown, uses: [{item: garlic, amount: 1 tbsp}, {item: olive-oil, amount: 1 tbsp}], done_when: golden}
-  - {id: broth, method: simmer, from: 3, uses: [{item: garlic-oil}, {item: wine-mix}], heat_c: 63, done_when: 63 °C (145 °F)}
+  - {id: infused-oil, method: fry, from: 2, goal: brown, uses: [{item: garlic, amount: 1 tbsp}, {item: olive-oil, amount: 1 tbsp}], done_when: golden}
+  - {id: broth, method: simmer, from: 3, uses: [{item: infused-oil}, {item: wine-mix}], heat_c: 63, done_when: 63 °C (145 °F)}
   - id: floured
     method: coat
     from: 4

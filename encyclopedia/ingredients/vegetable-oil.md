@@ -2,6 +2,14 @@
 
 *plantaardige olie*, oil and fat. 
 
+## What it is
+
+Oil extracted from seeds, or less often, from other parts of fruits. [Wikipedia](https://en.wikipedia.org/wiki/Vegetable_oil) · [Nederlands](https://nl.wikipedia.org/wiki/Plantaardige_olie) · [Wikidata Q4739805](https://www.wikidata.org/wiki/Q4739805)
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,36 +20,35 @@
 
 ## Goes with
 
-- **[chana dal](../ingredients/chana-dal.md)**: 8 of our 707 recipes with vegetable oil have it, 5.2 times as often as by chance
-- **[curry leaf](../ingredients/curry-leaf.md)**: 27 of our 707 recipes with vegetable oil have it, 4.4 times as often as by chance
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 11 of our 707 recipes with vegetable oil have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[teriyaki sauce](../ingredients/teriyaki-sauce.md)**: 3 of our 707 recipes with vegetable oil have it, 3.9 times as often as by chance
-- **[black cardamom](../ingredients/black-cardamom.md)**: 3 of our 707 recipes with vegetable oil have it, 3.9 times as often as by chance
-- **[shrimp paste](../ingredients/shrimp-paste.md)**: 8 of our 707 recipes with vegetable oil have it, 3.8 times as often as by chance
-- **[rice wine](../ingredients/rice-wine.md)**: 5 of our 707 recipes with vegetable oil have it, 3.7 times as often as by chance
-- **[mung bean](../ingredients/mung-bean.md)**: 5 of our 707 recipes with vegetable oil have it, 3.7 times as often as by chance
-- **[asafoetida](../ingredients/asafoetida.md)**: 19 of our 707 recipes with vegetable oil have it, 3.6 times as often as by chance
-- **[urad dal](../ingredients/urad-dal.md)**: 6 of our 707 recipes with vegetable oil have it, 3.5 times as often as by chance
-- **[poppy seed](../ingredients/poppy-seed.md)**: 6 of our 707 recipes with vegetable oil have it, 3.5 times as often as by chance
-- **[corn tortilla](../ingredients/corn-tortilla.md)**: 8 of our 707 recipes with vegetable oil have it, 3.5 times as often as by chance
+- **[chana dal](../ingredients/chana-dal.md)**: 8 of our 658 recipes with vegetable oil have it, 5.6 times as often as by chance
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 6 of our 658 recipes with vegetable oil have it, 4.8 times as often as by chance
+- **[curry leaf](../ingredients/curry-leaf.md)**: 27 of our 658 recipes with vegetable oil have it, 4.7 times as often as by chance
+- **[mung bean](../ingredients/mung-bean.md)**: 4 of our 658 recipes with vegetable oil have it, 4.5 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 11 of our 658 recipes with vegetable oil have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[teriyaki sauce](../ingredients/teriyaki-sauce.md)**: 3 of our 658 recipes with vegetable oil have it, 4.2 times as often as by chance
+- **[ground chicken](../ingredients/ground-chicken.md)**: 3 of our 658 recipes with vegetable oil have it, 4.2 times as often as by chance
+- **[fresh turmeric](../ingredients/fresh-turmeric.md)**: 3 of our 658 recipes with vegetable oil have it, 4.2 times as often as by chance
+- **[black cardamom](../ingredients/black-cardamom.md)**: 3 of our 658 recipes with vegetable oil have it, 4.2 times as often as by chance
+- **[shrimp paste](../ingredients/shrimp-paste.md)**: 8 of our 658 recipes with vegetable oil have it, 4.1 times as often as by chance
+- **[asafoetida](../ingredients/asafoetida.md)**: 19 of our 658 recipes with vegetable oil have it, 3.9 times as often as by chance
+- **[urad dal](../ingredients/urad-dal.md)**: 6 of our 658 recipes with vegetable oil have it, 3.7 times as often as by chance
 - **[spelt flour](../ingredients/spelt-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
-- **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[black lentil](../ingredients/black-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 3 of our own recipes
-- **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 20 of our own recipes
-- **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 19 of our own recipes
+- **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In spice mixes and flavour bases
 
-[Aromat](../mixes/w-aromat.md), [Buknu](../mixes/w-buknu.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Chermoula](../mixes/w-chermoula.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md), [Garum](../mixes/w-garum.md), [Harissa](../mixes/w-harissa.md), [Lemon pepper](../mixes/w-lemon-pepper.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Persillade](../mixes/w-persillade.md), [Sofrito](../mixes/w-sofrito.md), [Spice rub](../mixes/w-spice-rub.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tempering (spices)](../mixes/w-tempering-spices.md), [Vadouvan](../mixes/w-vadouvan.md)
+[Aromat](../mixes/w-aromat.md), [Buknu](../mixes/w-buknu.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Chermoula](../mixes/w-chermoula.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md), [Harissa](../mixes/w-harissa.md), [Lemon pepper](../mixes/w-lemon-pepper.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Persillade](../mixes/w-persillade.md), [Sofrito](../mixes/w-sofrito.md), [Spice rub](../mixes/w-spice-rub.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tempering (spices)](../mixes/w-tempering-spices.md), [Vadouvan](../mixes/w-vadouvan.md)
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 14 of 28 recipes
-- [indian](../cuisines/indian.md): in 78 of 179 recipes
+- [chinese](../cuisines/chinese.md): in 13 of 29 recipes
+- [indian](../cuisines/indian.md): in 76 of 179 recipes
 - [thai](../cuisines/thai.md): in 14 of 36 recipes
-- [indonesian](../cuisines/indonesian.md): in 9 of 26 recipes
+- [indonesian](../cuisines/indonesian.md): in 8 of 26 recipes
 
 ## Nutrition per 100 g
 
@@ -74,18 +81,18 @@ Vegetable oil (average) (as-sold; same food).
 | Vitamin B6 | 0 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 17001. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17001. A nutrient that is not listed is not known.
 
-## Recipes (707)
+## Recipes (658)
 
-- [Deep Fried Pretzels](../../catalogue/recipes/d/deep-fried-pretzels.md)
 - [Fried Onion Blooms](../../catalogue/recipes/f/fried-onion-blooms.md)
 - [Toad in the Hole](../../catalogue/recipes/t/toad-in-the-hole.md)
-- [Barbecue Prime Rib](../../catalogue/recipes/b/barbecue-prime-rib.md)
-- [Cream Cheese Wontons](../../catalogue/recipes/c/cream-cheese-wontons.md)
-- [Dry-Aged Prime Rib](../../catalogue/recipes/d/dry-aged-prime-rib.md)
 - [Ifinkubala (Zambian Fried Caterpillars)](../../catalogue/recipes/i/ifinkubala-zambian-fried-caterpillars.md)
 - [Inswa (Zambian Fried Flying Ants)](../../catalogue/recipes/i/inswa-zambian-fried-flying-ants.md)
+- [Nigerian Fried Cheese Curds (Wara)](../../catalogue/recipes/n/nigerian-fried-cheese-curds-wara.md)
+- [Poutine](../../catalogue/recipes/p/poutine.md)
+- [Rosti (Swiss Potato Patties)](../../catalogue/recipes/r/rosti-swiss-potato-patties.md)
+- [Sylheti Handesh](../../catalogue/recipes/s/sylheti-handesh.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

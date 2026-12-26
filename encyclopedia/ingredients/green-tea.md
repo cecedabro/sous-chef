@@ -2,18 +2,54 @@
 
 *groene thee*, drink and liquid. 
 
+## What it is
+
+Type of tea made from the leaves and buds of the Camellia sinensis that have not undergone the withering and oxidation process. [Wikipedia](https://en.wikipedia.org/wiki/Green_tea) · [Nederlands](https://nl.wikipedia.org/wiki/Groene_thee) · [Wikidata Q484083](https://www.wikidata.org/wiki/Q484083)
+
+## What it weighs
+
+decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tea, green, infusion".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[mint](../ingredients/mint.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Green tea, brewed, no added sugars (as-sold; same food).
 
-## Recipes (2)
+| What | Amount |
+|---|---|
+| Protein | 0 g |
+| Fat | 0 g |
+| Carbohydrate | 1.09 g |
+| Fibre | 0 g |
+| Salt | 0.011 g |
+| Calcium | 3.78 mg |
+| Iron | 0.06 mg |
+| Magnesium | 3.49 mg |
+| Potassium | 53.8 mg |
+| Zinc | below 0.05 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 0.21 µg |
+| Vitamin K1 | below 0.8 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin B1 | below 0.015 mg |
+| Vitamin B2 | below 0.01 mg |
+| Vitamin B3 | 0.21 mg |
+| Vitamin B6 | below 0.01 mg |
+| Folate (B9) | 6.99 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18155. A nutrient that is not listed is not known.
+
+## Recipes (1)
 
 - [Algerian Mint Tea](../../catalogue/recipes/a/algerian-mint-tea.md)
-- [Almond-Cowitch Matcha Smoothie](../../catalogue/recipes/a/almond-cowitch-matcha-smoothie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

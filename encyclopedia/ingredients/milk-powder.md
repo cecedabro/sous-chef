@@ -2,24 +2,33 @@
 
 *melkpoeder*, dairy and egg. 
 
+## What it is
+
+Dehydrated milk. [Wikipedia](https://en.wikipedia.org/wiki/Powdered_milk) · [Nederlands](https://nl.wikipedia.org/wiki/Melkpoeder) · [Wikidata Q496696](https://www.wikidata.org/wiki/Q496696)
+
+## Diet
+
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
 
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 7 recipes with milk powder have it, 2.2 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 7 recipes with milk powder have it, 2.4 times as often as by chance
+- **[coffee creamer](../ingredients/coffee-creamer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[yeast](../ingredients/yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[glucose syrup](../ingredients/glucose-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[dry yeast](../ingredients/dry-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[soy flour](../ingredients/soy-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[potato flakes](../ingredients/potato-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[wheat bran](../ingredients/wheat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Cuisines that use it most
 
@@ -56,7 +65,7 @@ Milk powder, whole (as-sold; same food).
 | Folate (B9) | 44.1 µg |
 | Vitamin B12 | 3.12 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 19021. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19021. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

@@ -2,46 +2,86 @@
 
 *tofu*, plant protein and pulse. 
 
+## What it is
+
+Soy-based food used as a protein source. [Wikipedia](https://en.wikipedia.org/wiki/Tofu) · [Nederlands](https://nl.wikipedia.org/wiki/Tofoe) · [Wikidata Q177378](https://www.wikidata.org/wiki/Q177378)
+
+## What it weighs
+
+decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tofu".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains soy
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 11 of our 24 recipes with tofu have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[spring onion](../ingredients/spring-onion.md)**: 7 of our 24 recipes with tofu have it, 7.8 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 24 recipes with tofu have it, 6.4 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 24 recipes with tofu have it, 5.2 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 3 of our 24 recipes with tofu have it, 3.4 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 10 of our 24 recipes with tofu have it, 2.2 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 24 recipes with tofu have it, 2.1 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
-- **[soy milk](../ingredients/soy-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
+- **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 18 recipes with tofu have it, 14.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 18 recipes with tofu have it, 7.4 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 3 of our 18 recipes with tofu have it, 4.5 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 18 recipes with tofu have it, 2.8 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 7 of our 18 recipes with tofu have it, 2.2 times as often as by chance
+- **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
+- **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[miso](../ingredients/miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[nutritional yeast](../ingredients/nutritional-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[tamari](../ingredients/tamari.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
-- **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[spelt flour](../ingredients/spelt-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[red miso](../ingredients/red-miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Tofu, plain, prepacked (as-sold; same food).
 
-## Recipes (24)
+| What | Amount |
+|---|---|
+| Protein | 13.4 g |
+| Fat | 8.5 g |
+| Saturated fat | 1.35 g |
+| Carbohydrate | 2.87 g |
+| Sugars | 0.57 g |
+| Fibre | below 0.5 g |
+| Salt | 0.025 g |
+| Calcium | 100 mg |
+| Iron | 2.4 mg |
+| Magnesium | 100 mg |
+| Potassium | 140 mg |
+| Zinc | 1.3 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 0.21 µg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | 0.71 mg |
+| Vitamin K1 | 12.7 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin B1 | 0.024 mg |
+| Vitamin B2 | below 0.01 mg |
+| Vitamin B3 | 0.13 mg |
+| Vitamin B6 | 0.028 mg |
+| Folate (B9) | 25.1 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20904. A nutrient that is not listed is not known.
+
+## Recipes (18)
 
 - [Mayonnaise (Vegan)](../../catalogue/recipes/m/mayonnaise-vegan.md)
-- [Tofu Chocolate Mousse](../../catalogue/recipes/t/tofu-chocolate-mousse.md)
-- [Ground Tofu](../../catalogue/recipes/g/ground-tofu.md)
 - [Seitan Bratwurst](../../catalogue/recipes/s/seitan-bratwurst.md)
 - [Simmering Tofu Stir-fry](../../catalogue/recipes/s/simmering-tofu-stir-fry.md)
-- [Tofu Scramble II](../../catalogue/recipes/t/tofu-scramble-ii.md)
+- [Ground Tofu](../../catalogue/recipes/g/ground-tofu.md)
 - [Tofu and Couscous](../../catalogue/recipes/t/tofu-and-couscous.md)
 - [Tofu Bacon (Vegan)](../../catalogue/recipes/t/tofu-bacon-vegan.md)
+- [Tofu Scramble II](../../catalogue/recipes/t/tofu-scramble-ii.md)
+- [Pasta Soup for Kids](../../catalogue/recipes/p/pasta-soup-for-kids.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,24 +2,32 @@
 
 *kervel*, herb. 
 
+## What it is
+
+Species of plant, chervil. Latin: *Anthriscus cerefolium*. [Wikipedia](https://en.wikipedia.org/wiki/Chervil) · [Nederlands](https://nl.wikipedia.org/wiki/Echte_kervel) · [Wikidata Q218462](https://www.wikidata.org/wiki/Q218462)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[salsify](../ingredients/salsify.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
+- **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[corn salad](../ingredients/corn-salad.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[truffle](../ingredients/truffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[chives](../ingredients/chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[sorrel](../ingredients/sorrel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[trout](../ingredients/trout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[salad dressing](../ingredients/salad-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[truffle oil](../ingredients/truffle-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## In spice mixes and flavour bases
 
-[Bouquet garni](../mixes/w-bouquet-garni.md), [Fines herbes](../mixes/w-fines-herbes.md), [Homemade Fines Herbes](../mixes/h-homemade-fines-herbes.md), [Spice mix](../mixes/w-spice-mix.md)
+[Bouquet garni](../mixes/w-bouquet-garni.md), [Fines herbes](../mixes/w-fines-herbes.md), [Homemade Fines Herbes](../mixes/h-homemade-fines-herbes.md)
 
 ## Nutrition per 100 g
 
@@ -51,7 +59,7 @@ Chervil, raw (raw; same food).
 | Vitamin B6 | 0.013 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11002. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11002. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

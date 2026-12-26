@@ -2,32 +2,36 @@
 
 *kerrieblad*, herb. 
 
+## What it is
+
+Subtropical tree with leaves used culinarily. Latin: *Murraya koenigii*. [Wikipedia](https://en.wikipedia.org/wiki/Curry_tree) · [Nederlands](https://nl.wikipedia.org/wiki/Kerrieboom) · [Wikidata Q244731](https://www.wikidata.org/wiki/Q244731)
+
 ## Goes with
 
-- **[mustard seed](../ingredients/mustard-seed.md)**: 23 of our 32 recipes with curry leaf have it, 62.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[chana dal](../ingredients/chana-dal.md)**: 4 of our 32 recipes with curry leaf have it, 57.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[asafoetida](../ingredients/asafoetida.md)**: 12 of our 32 recipes with curry leaf have it, 50.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
-- **[mung bean](../ingredients/mung-bean.md)**: 3 of our 32 recipes with curry leaf have it, 49.1 times as often as by chance
-- **[toor dal](../ingredients/toor-dal.md)**: 3 of our 32 recipes with curry leaf have it, 43.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[urad dal](../ingredients/urad-dal.md)**: 3 of our 32 recipes with curry leaf have it, 38.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
-- **[tamarind](../ingredients/tamarind.md)**: 5 of our 32 recipes with curry leaf have it, 33.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 32 recipes with curry leaf have it, 65.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 23 of our 32 recipes with curry leaf have it, 62.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[chana dal](../ingredients/chana-dal.md)**: 4 of our 32 recipes with curry leaf have it, 57.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[asafoetida](../ingredients/asafoetida.md)**: 12 of our 32 recipes with curry leaf have it, 51.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
+- **[toor dal](../ingredients/toor-dal.md)**: 3 of our 32 recipes with curry leaf have it, 43.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[urad dal](../ingredients/urad-dal.md)**: 3 of our 32 recipes with curry leaf have it, 38.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
 - **[fenugreek](../ingredients/fenugreek.md)**: 3 of our 32 recipes with curry leaf have it, 24.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
 - **[chickpea flour](../ingredients/chickpea-flour.md)**: 5 of our 32 recipes with curry leaf have it, 23.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[chile powder](../ingredients/chile-powder.md)**: 13 of our 32 recipes with curry leaf have it, 19.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[chile powder](../ingredients/chile-powder.md)**: 13 of our 32 recipes with curry leaf have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[cashew](../ingredients/cashew.md)**: 4 of our 32 recipes with curry leaf have it, 19.1 times as often as by chance
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 13 of our 32 recipes with curry leaf have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 7 of our 32 recipes with curry leaf have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 2 of our own recipes
+- **[black lentil](../ingredients/black-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 2 of our own recipes
-- **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
+- **[jaggery](../ingredients/jaggery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
+- **[tamarind](../ingredients/tamarind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
 - **[eggplant](../ingredients/eggplant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[moong dal](../ingredients/moong-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
+- **[white poppy seed](../ingredients/white-poppy-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
-- **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
-- **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## In threes
 
@@ -48,18 +52,37 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Curry leaves, fresh (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 7.9 g |
+| Fat | 1.3 g |
+| Carbohydrate | 13.3 g |
+| Calcium | 820 mg |
+| Iron | 5.1 mg |
+| Magnesium | 220 mg |
+| Vitamin A | 1130 µg |
+| Vitamin D | 0 µg |
+| Vitamin C | 8 mg |
+| Vitamin B1 | 0.08 mg |
+| Vitamin B2 | 0.21 mg |
+| Vitamin B3 | 2.3 mg |
+| Folate (B9) | 94 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-821. A nutrient that is not listed is not known.
 
 ## Recipes (32)
 
 - [Dahi Baingana (Fried Eggplant in Yogurt)](../../catalogue/recipes/d/dahi-baingana-fried-eggplant-in-yogurt.md)
 - [Mustard and Curry Leaf Lassi](../../catalogue/recipes/m/mustard-and-curry-leaf-lassi.md)
 - [Medu Vada (South Indian Savory Lentil Donut)](../../catalogue/recipes/m/medu-vada-south-indian-savory-lentil-donut.md)
-- [Coconut Rice (Indian)](../../catalogue/recipes/c/coconut-rice-indian.md)
 - [Potato Curry (Aloo Masala)](../../catalogue/recipes/p/potato-curry-aloo-masala.md)
+- [Coconut Rice (Indian)](../../catalogue/recipes/c/coconut-rice-indian.md)
 - [Indian Moong Dal](../../catalogue/recipes/i/indian-moong-dal.md)
-- [Mango Atchar](../../catalogue/recipes/m/mango-atchar.md)
 - [Coconut Chutney (South Indian)](../../catalogue/recipes/c/coconut-chutney-south-indian.md)
+- [Keralan Prawns](../../catalogue/recipes/k/keralan-prawns.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

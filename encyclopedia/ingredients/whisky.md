@@ -2,6 +2,14 @@
 
 *whisky*, drink and liquid. 
 
+## What it is
+
+Type of distilled alcoholic beverage made from fermented grain mash. [Wikipedia](https://en.wikipedia.org/wiki/Whisky) · [Nederlands](https://nl.wikipedia.org/wiki/Whisky) · [Wikidata Q281](https://www.wikidata.org/wiki/Q281)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -9,18 +17,6 @@
 | drink | 22 | 13 | 25 | 1 | 2 | 4 |
 
 0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
-
-## Goes with
-
-- **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[corn syrup](../ingredients/corn-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[baguette](../ingredients/baguette.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[pecan](../ingredients/pecan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
-
-## In spice mixes and flavour bases
-
-[Honey Bourbon Marinade](../mixes/h-honey-bourbon-marinade.md)
 
 ## Nutrition per 100 g
 
@@ -53,17 +49,13 @@ Whisky (as-sold; same food).
 | Folate (B9) | 0 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 1005. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1005. A nutrient that is not listed is not known.
 
-## Recipes (7)
+## Recipes (3)
 
 - [Boilo (Hot Spiced Citrus Whiskey)](../../catalogue/recipes/b/boilo-hot-spiced-citrus-whiskey.md)
-- [Chocolate Bourbon Pecan Pie](../../catalogue/recipes/c/chocolate-bourbon-pecan-pie.md)
-- [Honey Bourbon Marinade](../../catalogue/recipes/h/honey-bourbon-marinade.md)
 - [Rosemary and Citrus Cordial](../../catalogue/recipes/r/rosemary-and-citrus-cordial.md)
 - [Whiskey Barbecue Sauce](../../catalogue/recipes/w/whiskey-barbecue-sauce.md)
-- [Bourbon Apples](../../catalogue/recipes/b/bourbon-apples.md)
-- [Yam Casserole](../../catalogue/recipes/y/yam-casserole.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

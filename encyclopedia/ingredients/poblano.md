@@ -2,20 +2,24 @@
 
 *poblano*, vegetable. Family: poblano → chili pepper.
 
+## What it is
+
+Mexican variety of chili pepper. Latin: *Capsicum annuum ‘Poblano’*. [Wikipedia](https://en.wikipedia.org/wiki/Poblano) · [Wikidata Q897746](https://www.wikidata.org/wiki/Q897746)
+
 ## Goes with
 
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[salsa verde](../ingredients/salsa-verde.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[oaxaca cheese](../ingredients/oaxaca-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[queso fresco](../ingredients/queso-fresco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[masa harina](../ingredients/masa-harina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[cotija](../ingredients/cotija.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[hominy](../ingredients/hominy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[manchego](../ingredients/manchego.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[monterey jack](../ingredients/monterey-jack.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[white onion](../ingredients/white-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[chorizo](../ingredients/chorizo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[chayote](../ingredients/chayote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[adobo sauce](../ingredients/adobo-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -46,7 +50,7 @@ Chili pepper, raw (raw; borrowed from chili pepper).
 | Vitamin B6 | 0.51 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

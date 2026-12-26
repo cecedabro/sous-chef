@@ -1,0 +1,63 @@
+# pretzel
+
+*pretzel*, grain, pasta and bread. 
+
+## What it is
+
+German baked pastry shaped into a knot. [Wikipedia](https://en.wikipedia.org/wiki/Pretzel) · [Nederlands](https://nl.wikipedia.org/wiki/Pretzel) · [Wikidata Q160525](https://www.wikidata.org/wiki/Q160525)
+
+## Safety
+
+- allergen: contains gluten
+
+## Goes with
+
+- **[popcorn](../ingredients/popcorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
+- **[potato](../ingredients/potato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
+- **[peanut](../ingredients/peanut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[liquorice root](../ingredients/liquorice-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[candy](../ingredients/candy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[marshmallow](../ingredients/marshmallow.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## Nutrition per 100 g
+
+Salty snacks, crackers, mini pretzels or sticks (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 11.2 g |
+| Fat | 3.13 g |
+| Saturated fat | 1.4 g |
+| Carbohydrate | 73.7 g |
+| Sugars | 2 g |
+| Fibre | 4.32 g |
+| Salt | 4.43 g |
+| Calcium | 21 mg |
+| Iron | 1.3 mg |
+| Magnesium | 28 mg |
+| Potassium | 160 mg |
+| Zinc | 0.77 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin E | 1.09 mg |
+| Vitamin K1 | 0.88 µg |
+| Vitamin B1 | 0.18 mg |
+| Vitamin B2 | 0.013 mg |
+| Vitamin B3 | 1.03 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (B9) | 44 µg |
+| Vitamin B12 | 0.038 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 38107. A nutrient that is not listed is not known.
+
+## Recipes (2)
+
+- [Deep Fried Pretzels](../../catalogue/recipes/d/deep-fried-pretzels.md)
+- [Party Mix](../../catalogue/recipes/p/party-mix.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,6 +2,14 @@
 
 *selderijzout*, spice. 
 
+## What it is
+
+Mixture of table salt and ground celery seeds. [Wikipedia](https://en.wikipedia.org/wiki/Celery_salt) · [Wikidata Q5057832](https://www.wikidata.org/wiki/Q5057832)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains celery
@@ -18,11 +26,22 @@
 
 ## In spice mixes and flavour bases
 
-[Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Spice mix](../mixes/w-spice-mix.md)
+[Old Bay Seasoning](../mixes/w-old-bay-seasoning.md)
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Salt, with celery (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.81 g |
+| Fat | 2.53 g |
+| Carbohydrate | 4.14 g |
+| Sugars | 0 g |
+| Fibre | 1.19 g |
+| Salt | 87.5 g |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11044. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

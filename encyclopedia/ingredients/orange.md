@@ -2,6 +2,18 @@
 
 *sinaasappel*, fruit. 
 
+## What it is
+
+Citrus fruit of the orange tree. [Wikipedia](https://en.wikipedia.org/wiki/Orange_%28fruit%29) · [Nederlands](https://nl.wikipedia.org/wiki/Sinaasappel) · [Wikidata Q13191](https://www.wikidata.org/wiki/Q13191)
+
+## What it weighs
+
+piece: about 195 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Orange, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -13,18 +25,19 @@
 ## Goes with
 
 - **[sparkling water](../ingredients/sparkling-water.md)**: 5 of our 35 recipes with orange have it, 21.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[pineapple](../ingredients/pineapple.md)**: 3 of our 35 recipes with orange have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[peach](../ingredients/peach.md)**: 3 of our 35 recipes with orange have it, 15.7 times as often as by chance
-- **[pineapple](../ingredients/pineapple.md)**: 3 of our 35 recipes with orange have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[lemon](../ingredients/lemon.md)**: 18 of our 35 recipes with orange have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
 - **[strawberry](../ingredients/strawberry.md)**: 3 of our 35 recipes with orange have it, 12.6 times as often as by chance
-- **[lime](../ingredients/lime.md)**: 3 of our 35 recipes with orange have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[banana](../ingredients/banana.md)**: 4 of our 35 recipes with orange have it, 7.2 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 6 of our 35 recipes with orange have it, 7.1 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 4 of our 35 recipes with orange have it, 6.1 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 4 of our 35 recipes with orange have it, 5.9 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 3 of our 35 recipes with orange have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[raisin](../ingredients/raisin.md)**: 6 of our 35 recipes with orange have it, 7.4 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 4 of our 35 recipes with orange have it, 7.1 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 3 of our 35 recipes with orange have it, 5.7 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 35 recipes with orange have it, 5.2 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 4 of our 35 recipes with orange have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[honey](../ingredients/honey.md)**: 5 of our 35 recipes with orange have it, 3.8 times as often as by chance
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[campari](../ingredients/campari.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[grapefruit](../ingredients/grapefruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -33,18 +46,17 @@
 - **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[cranberry juice](../ingredients/cranberry-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[ginger ale](../ingredients/ginger-ale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[coconut rum](../ingredients/coconut-rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## In threes
 
 - [cinnamon](../ingredients/cinnamon.md) + [lemon](../ingredients/lemon.md) + [orange](../ingredients/orange.md): 5 recipes
 - [lemon](../ingredients/lemon.md) + [orange](../ingredients/orange.md) + [raisin](../ingredients/raisin.md): 5 recipes
-- [apple](../ingredients/apple.md) + [lemon](../ingredients/lemon.md) + [orange](../ingredients/orange.md): 3 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [orange](../ingredients/orange.md): 3 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md) + [orange](../ingredients/orange.md): 3 recipes
 - [cloves](../ingredients/cloves.md) + [lemon](../ingredients/lemon.md) + [orange](../ingredients/orange.md): 3 recipes
+- [lemon](../ingredients/lemon.md) + [nutmeg](../ingredients/nutmeg.md) + [orange](../ingredients/orange.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -81,7 +93,7 @@ Orange, flesh without skin, without seeds, raw (raw; same food).
 | Vitamin B6 | below 0.01 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13034. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13034. A nutrient that is not listed is not known.
 
 ## Recipes (35)
 
@@ -91,8 +103,8 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13034.
 - [Fruity White Sangria](../../catalogue/recipes/f/fruity-white-sangria.md)
 - [Herbal Iced Tea](../../catalogue/recipes/h/herbal-iced-tea.md)
 - [Long Island Roast Duckling with Citrus](../../catalogue/recipes/l/long-island-roast-duckling-with-citrus.md)
-- [Wassel](../../catalogue/recipes/w/wassel.md)
 - [Boilo (Hot Spiced Citrus Whiskey)](../../catalogue/recipes/b/boilo-hot-spiced-citrus-whiskey.md)
+- [Citrus Energy Drink](../../catalogue/recipes/c/citrus-energy-drink.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

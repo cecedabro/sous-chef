@@ -2,12 +2,21 @@
 
 *dillezaad*, spice. 
 
+## What it is
+
+Seeds of Anethum graveolens. [Wikidata Q139678670](https://www.wikidata.org/wiki/Q139678670)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[ground ginger](../ingredients/ground-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[chili pepper](../ingredients/chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
@@ -17,7 +26,29 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Dill seeds (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 16 g |
+| Fat | 14.5 g |
+| Saturated fat | 0.7 g |
+| Sodium | 20 mg |
+| Calcium | 1520 mg |
+| Iron | 16.3 mg |
+| Magnesium | 260 mg |
+| Potassium | 1190 mg |
+| Zinc | 4.5 mg |
+| Vitamin A | 5 µg |
+| Vitamin D | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.42 mg |
+| Vitamin B2 | 0.28 mg |
+| Vitamin B3 | 2.8 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-826. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

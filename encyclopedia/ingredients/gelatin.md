@@ -2,55 +2,72 @@
 
 *gelatine*, baking and sweet. 
 
+## What it is
+
+Mixture of peptides and proteins derived from connective tissues of animals. [Wikipedia](https://en.wikipedia.org/wiki/Gelatin) · [Nederlands](https://nl.wikipedia.org/wiki/Gelatine) · [Wikidata Q179254](https://www.wikidata.org/wiki/Q179254)
+
+## What it weighs
+
+piece: about 2 g, tablespoon: about 8 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Gelatin".
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[egg white](../ingredients/egg-white.md)**: 3 of our 9 recipes with gelatin have it, 17.5 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 9 recipes with gelatin have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 9 recipes with gelatin have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 9 recipes with gelatin have it, 4.5 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 3 of our 9 recipes with gelatin have it, 2.7 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 9 recipes with gelatin have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 9 recipes with gelatin have it, 4.6 times as often as by chance
+- **[glucose syrup](../ingredients/glucose-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
 - **[cream cheese](../ingredients/cream-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[ladyfinger](../ingredients/ladyfinger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[cake mix](../ingredients/cake-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[mango juice](../ingredients/mango-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
-Gelatin, dried (dried; same food).
+Gelatin (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 86.9 g |
+| Protein | 85.6 g |
 | Fat | 0.1 g |
-| Saturated fat | 0.036 g |
+| Saturated fat | 0.1 g |
 | Carbohydrate | 0 g |
-| Sugars | trace |
+| Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.75 g |
-| Calcium | 280 mg |
-| Iron | 1.2 mg |
+| Salt | 0.5 g |
+| Calcium | 55 mg |
+| Iron | 1.1 mg |
 | Magnesium | 22 mg |
-| Potassium | 14 mg |
+| Potassium | 16 mg |
+| Zinc | 0.1 mg |
 | Iodine | 5 µg |
+| Selenium | 1 µg |
+| Vitamin A | 0 µg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0.07 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0.006 mg |
-| Folate (B9) | 0 µg |
+| Vitamin B1 | 0.03 mg |
+| Vitamin B2 | 0.23 mg |
+| Vitamin B3 | 0.09 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (B9) | 30 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11007. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 12.110. A nutrient that is not listed is not known.
 
 ## Recipes (9)
 
 - [Banana Cream I](../../catalogue/recipes/b/banana-cream-i.md)
-- [Strawberry Fromage Frais](../../catalogue/recipes/s/strawberry-fromage-frais.md)
 - [Apple Jelly](../../catalogue/recipes/a/apple-jelly.md)
 - [Hazelnut and Black Raspberry Panna Cotta](../../catalogue/recipes/h/hazelnut-and-black-raspberry-panna-cotta.md)
+- [Strawberry Fromage Frais](../../catalogue/recipes/s/strawberry-fromage-frais.md)
 - [Panna Cotta (Basic)](../../catalogue/recipes/p/panna-cotta-basic.md)
 - [Panna Cotta with Red Fruit Sauce](../../catalogue/recipes/p/panna-cotta-with-red-fruit-sauce.md)
 - [Vegetable Party Sandwiches](../../catalogue/recipes/v/vegetable-party-sandwiches.md)

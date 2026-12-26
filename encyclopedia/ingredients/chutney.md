@@ -2,11 +2,13 @@
 
 *chutney*, sauce and condiment. 
 
+## What it is
+
+Condiments associated with South Asian cuisine. [Wikipedia](https://en.wikipedia.org/wiki/Chutney) · [Nederlands](https://nl.wikipedia.org/wiki/Chutney_%28smaakmaker%29) · [Wikidata Q275650](https://www.wikidata.org/wiki/Q275650)
+
 ## Goes with
 
-- **[curry paste](../ingredients/curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
-- **[curry powder](../ingredients/curry-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
-- **[cashew](../ingredients/cashew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[curry powder](../ingredients/curry-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -14,13 +16,33 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Chutney, mango, sweet (as-sold; the closest food in the table).
 
-## Recipes (3)
+| What | Amount |
+|---|---|
+| Protein | 0.7 g |
+| Fat | 0.1 g |
+| Saturated fat | trace |
+| Carbohydrate | 48.3 g |
+| Sugars | 45.7 g |
+| Sodium | 1300 mg |
+| Calcium | 9 mg |
+| Iron | 1.1 mg |
+| Magnesium | 19 mg |
+| Potassium | 42 mg |
+| Zinc | trace |
+| Vitamin D | 0 µg |
+| Vitamin C | trace |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0.01 mg |
+| Vitamin B3 | 0.2 mg |
+| Vitamin B12 | 0 µg |
 
-- [Sweet Southern Chicken Salad](../../catalogue/recipes/s/sweet-southern-chicken-salad.md)
-- [Beef Curry](../../catalogue/recipes/b/beef-curry.md)
-- [Doubles (Trinidadian Bread with Curried Chickpeas)](../../catalogue/recipes/d/doubles-trinidadian-bread-with-curried-chickpeas.md)
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-343. A nutrient that is not listed is not known.
+
+## Recipes (1)
+
+- [Hot and Spicy Dip](../../catalogue/recipes/h/hot-and-spicy-dip.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

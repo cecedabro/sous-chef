@@ -2,28 +2,33 @@
 
 *spliterwt*, plant protein and pulse. 
 
+## What it is
+
+The dried and split seed of Pisum sativum. [Wikipedia](https://en.wikipedia.org/wiki/Split_pea) · [Wikidata Q2265406](https://www.wikidata.org/wiki/Q2265406)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[turmeric](../ingredients/turmeric.md)**: 6 of our 12 recipes with split pea have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[celery](../ingredients/celery.md)**: 3 of our 12 recipes with split pea have it, 7.5 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 12 recipes with split pea have it, 5.6 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 12 recipes with split pea have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 5 recipes with split pea have it, 21.5 times as often as by chance
+- **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[lentil](../ingredients/lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[black eyed pea](../ingredients/black-eyed-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[white bean](../ingredients/white-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[barley](../ingredients/barley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
-- **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
+- **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[pearl barley](../ingredients/pearl-barley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 4 of 179 recipes
+- [indian](../cuisines/indian.md): in 3 of 179 recipes
 
 ## Nutrition per 100 g
 
@@ -56,18 +61,15 @@ Split pea, dried (dried; same food).
 | Vitamin B6 | 0.17 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20515. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20515. A nutrient that is not listed is not known.
 
-## Recipes (12)
+## Recipes (5)
 
-- [Boiled Yellow Split Peas](../../catalogue/recipes/b/boiled-yellow-split-peas.md)
-- [Pease Pudding](../../catalogue/recipes/p/pease-pudding.md)
 - [Split Peas (Cooked)](../../catalogue/recipes/s/split-peas-cooked.md)
-- [Erwtensoep (Split Pea Soup)](../../catalogue/recipes/e/erwtensoep-split-pea-soup.md)
 - [Phulourie (Split Pea Fritters)](../../catalogue/recipes/p/phulourie-split-pea-fritters.md)
-- [Yellow Split Pea Soup](../../catalogue/recipes/y/yellow-split-pea-soup.md)
-- [Kik Alicha (Yellow Split Pea Stew)](../../catalogue/recipes/k/kik-alicha-yellow-split-pea-stew.md)
 - [Lemon Rice](../../catalogue/recipes/l/lemon-rice.md)
+- [Puliyodarai (South Indian Tamarind Rice)](../../catalogue/recipes/p/puliyodarai-south-indian-tamarind-rice.md)
+- [Purée Mongole](../../catalogue/recipes/p/puree-mongole.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

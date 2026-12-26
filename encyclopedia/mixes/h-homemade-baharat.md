@@ -17,11 +17,11 @@ Source: [Homemade Baharat](../../catalogue/recipes/h/homemade-baharat.md).
 
 ## Looks like
 
-- [Mixed spice](../mixes/w-mixed-spice.md): shares allspice, black pepper, cinnamon, coriander seed, nutmeg, cloves, cardamom
 - [Xawaash](../mixes/w-xawaash.md): shares black pepper, cinnamon, coriander seed, cumin, cloves, cardamom
+- [Mixed spice](../mixes/w-mixed-spice.md): shares allspice, black pepper, cinnamon, coriander seed, nutmeg, cloves, cardamom
+- [Meat Masala](../mixes/m-meat-masala.md): shares black pepper, cinnamon, coriander seed, cumin, cloves, cardamom
 - [Thuna paha](../mixes/w-thuna-paha.md): shares black pepper, cinnamon, coriander seed, cumin, cloves, cardamom
 - [Advieh](../mixes/w-advieh.md): shares black pepper, cinnamon, coriander seed, cumin, nutmeg, cloves, cardamom
-- [Meat Masala](../mixes/m-meat-masala.md): shares black pepper, cinnamon, coriander seed, cumin, cloves, cardamom
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

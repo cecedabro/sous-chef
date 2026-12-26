@@ -2,24 +2,32 @@
 
 *laos*, vegetable. 
 
+## What it is
+
+Rhizome of several plants from the ginger family (Zingiberaceae). [Wikipedia](https://en.wikipedia.org/wiki/Galangal) · [Wikidata Q734727](https://www.wikidata.org/wiki/Q734727)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 4 recipes with galangal have it, 171.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
-- **[shallot](../ingredients/shallot.md)**: 4 of our 4 recipes with galangal have it, 60.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 4 recipes with galangal have it, 59.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 4 recipes with galangal have it, 19.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
+- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 4 recipes with galangal have it, 172.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[shallot](../ingredients/shallot.md)**: 4 of our 4 recipes with galangal have it, 60.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 4 recipes with galangal have it, 59.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 4 recipes with galangal have it, 20.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.72); in 2 of our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.69); in 2 of our own recipes
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.67); in 2 of our own recipes
+- **[fresh turmeric](../ingredients/fresh-turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); not in our own recipes
+- **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[tamarind](../ingredients/tamarind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[chili pepper](../ingredients/chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[thai chili](../ingredients/thai-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[banana leaf](../ingredients/banana-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 
 ## In threes
 
@@ -38,7 +46,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (4)
 

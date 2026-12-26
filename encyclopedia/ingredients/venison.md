@@ -2,6 +2,10 @@
 
 *hertenvlees*, meat. 
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -12,6 +16,7 @@
 - **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[ground pork](../ingredients/ground-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
@@ -43,11 +48,12 @@ Venison, hart, raw (raw; same food).
 | Folate (B9) | 4 µg |
 | Vitamin B12 | 6.31 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 14006. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 14006. A nutrient that is not listed is not known.
 
-## Recipes (2)
+## Recipes (3)
 
 - [Bigos (Polish Cabbage Meat Stew)](../../catalogue/recipes/b/bigos-polish-cabbage-meat-stew.md)
+- [Hartshorne Cream Sauce for a Hare](../../catalogue/recipes/h/hartshorne-cream-sauce-for-a-hare.md)
 - [Venison Pie](../../catalogue/recipes/v/venison-pie.md)
 
 ---

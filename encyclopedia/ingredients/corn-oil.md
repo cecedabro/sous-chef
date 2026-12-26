@@ -1,0 +1,67 @@
+# corn oil
+
+*maïsolie*, oil and fat. Family: corn oil → vegetable oil.
+
+## What it is
+
+Oil extracted from the germ of corn (maize). [Wikipedia](https://en.wikipedia.org/wiki/Corn_oil) · [Wikidata Q856775](https://www.wikidata.org/wiki/Q856775)
+
+## What it weighs
+
+tablespoon: about 10 g, decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Oil, corn".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Goes with
+
+- **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
+## In spice mixes and flavour bases
+
+[Sofrito](../mixes/w-sofrito.md)
+
+## Nutrition per 100 g
+
+Oil, corn (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.2 g |
+| Fat | 99 g |
+| Saturated fat | 12.2 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0 g |
+| Calcium | 0 mg |
+| Iron | 0 mg |
+| Magnesium | 0 mg |
+| Potassium | 0 mg |
+| Zinc | 0 mg |
+| Iodine | 0.4 µg |
+| Selenium | 0 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 23.7 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 08.006. A nutrient that is not listed is not known.
+
+## Recipes (5)
+
+- [Afghan Bread](../../catalogue/recipes/a/afghan-bread.md)
+- [Yeung Chow Fried Rice](../../catalogue/recipes/y/yeung-chow-fried-rice.md)
+- [Fried Rice (Vegetarian)](../../catalogue/recipes/f/fried-rice-vegetarian.md)
+- [Rice Tamale (Pastel de Arroz)](../../catalogue/recipes/r/rice-tamale-pastel-de-arroz.md)
+- [Mixed Pickled Vegetables (Acar Campur)](../../catalogue/recipes/m/mixed-pickled-vegetables-acar-campur.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

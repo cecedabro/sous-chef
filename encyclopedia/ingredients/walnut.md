@@ -2,6 +2,18 @@
 
 *walnoot*, nut and seed. 
 
+## What it is
+
+Edible seed. [Wikipedia](https://en.wikipedia.org/wiki/Walnut) · [Nederlands](https://nl.wikipedia.org/wiki/Walnoot_%28vrucht%29) · [Wikidata Q208021](https://www.wikidata.org/wiki/Q208021)
+
+## What it weighs
+
+decilitre: about 45 g, piece: about 2 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Walnuts".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains nut
@@ -16,18 +28,18 @@
 
 ## Goes with
 
-- **[cane sugar](../ingredients/cane-sugar.md)**: 3 of our 54 recipes with walnut have it, 34.0 times as often as by chance
-- **[cornbread](../ingredients/cornbread.md)**: 4 of our 54 recipes with walnut have it, 27.2 times as often as by chance
-- **[pistachio](../ingredients/pistachio.md)**: 3 of our 54 recipes with walnut have it, 11.3 times as often as by chance
-- **[date](../ingredients/date.md)**: 3 of our 54 recipes with walnut have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[apple](../ingredients/apple.md)**: 9 of our 54 recipes with walnut have it, 8.6 times as often as by chance
-- **[jam](../ingredients/jam.md)**: 4 of our 54 recipes with walnut have it, 7.8 times as often as by chance
-- **[evaporated milk](../ingredients/evaporated-milk.md)**: 3 of our 54 recipes with walnut have it, 6.8 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 54 recipes with walnut have it, 6.8 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 7 of our 54 recipes with walnut have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 54 recipes with walnut have it, 5.2 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 4 of our 54 recipes with walnut have it, 4.5 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 19 of our 54 recipes with walnut have it, 4.2 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 4 of our 55 recipes with walnut have it, 26.7 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 4 of our 55 recipes with walnut have it, 26.7 times as often as by chance
+- **[pistachio](../ingredients/pistachio.md)**: 3 of our 55 recipes with walnut have it, 11.1 times as often as by chance
+- **[date](../ingredients/date.md)**: 3 of our 55 recipes with walnut have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[jam](../ingredients/jam.md)**: 3 of our 55 recipes with walnut have it, 8.3 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 7 of our 55 recipes with walnut have it, 7.8 times as often as by chance
+- **[evaporated milk](../ingredients/evaporated-milk.md)**: 3 of our 55 recipes with walnut have it, 6.7 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 55 recipes with walnut have it, 6.7 times as often as by chance
+- **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 55 recipes with walnut have it, 5.6 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 7 of our 55 recipes with walnut have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[almond](../ingredients/almond.md)**: 4 of our 55 recipes with walnut have it, 4.9 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 4 of our 55 recipes with walnut have it, 4.4 times as often as by chance
 - **[walnut oil](../ingredients/walnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[brazil nut](../ingredients/brazil-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
@@ -46,38 +58,38 @@
 
 ## Nutrition per 100 g
 
-Walnut, kernel, dried (dried; same food).
+Walnuts (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 13.3 g |
-| Fat | 67.3 g |
-| Saturated fat | 6.45 g |
-| Carbohydrate | 6.88 g |
-| Sugars | 3 g |
-| Fibre | 6.7 g |
-| Salt | below 0.13 g |
-| Calcium | 75 mg |
-| Iron | 2.2 mg |
-| Magnesium | 140 mg |
-| Potassium | 430 mg |
+| Protein | 14.1 g |
+| Fat | 66.5 g |
+| Saturated fat | 4.7 g |
+| Carbohydrate | 2.8 g |
+| Sugars | 2.6 g |
+| Fibre | 7 g |
+| Salt | 0 g |
+| Calcium | 84 mg |
+| Iron | 2.9 mg |
+| Magnesium | 130 mg |
+| Potassium | 380 mg |
 | Zinc | 2.7 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
-| Vitamin A | 1.73 µg |
-| Vitamin D | below 0.25 µg |
-| Vitamin E | 1.67 mg |
-| Vitamin K1 | 2.4 µg |
-| Vitamin C | 0.77 mg |
-| Vitamin B1 | 0.3 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 0.4 mg |
+| Iodine | 0 µg |
+| Selenium | 1 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.9 mg |
+| Vitamin C | 1 mg |
+| Vitamin B1 | 0.25 mg |
+| Vitamin B2 | 0.18 mg |
+| Vitamin B3 | 0.6 mg |
 | Vitamin B6 | 0.19 mg |
-| Vitamin B12 | below 0.08 µg |
+| Folate (B9) | 123 µg |
+| Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 15005. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.560. A nutrient that is not listed is not known.
 
-## Recipes (54)
+## Recipes (55)
 
 - [Focaccia with Onion Marmalade, Blue Cheese, and Walnuts](../../catalogue/recipes/f/focaccia-with-onion-marmalade-blue-cheese-and-walnuts.md)
 - [Candied Apricots](../../catalogue/recipes/c/candied-apricots.md)

@@ -2,20 +2,32 @@
 
 *knoflookpoeder*, spice. 
 
+## What it is
+
+Type of spice. [Wikipedia](https://en.wikipedia.org/wiki/Garlic_powder) · [Wikidata Q10716334](https://www.wikidata.org/wiki/Q10716334)
+
+## What it weighs
+
+teaspoon: about 4 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Garlic powder".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[onion powder](../ingredients/onion-powder.md)**: 19 of our 112 recipes with garlic powder have it, 24.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.74)
 - **[hickory smoke powder](../ingredients/hickory-smoke-powder.md)**: 3 of our 112 recipes with garlic powder have it, 16.4 times as often as by chance
 - **[chipotle powder](../ingredients/chipotle-powder.md)**: 6 of our 112 recipes with garlic powder have it, 16.4 times as often as by chance
 - **[lemon pepper](../ingredients/lemon-pepper.md)**: 7 of our 112 recipes with garlic powder have it, 13.5 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 112 recipes with garlic powder have it, 12.0 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 112 recipes with garlic powder have it, 12.1 times as often as by chance
 - **[savory](../ingredients/savory.md)**: 3 of our 112 recipes with garlic powder have it, 10.9 times as often as by chance
 - **[celery seed](../ingredients/celery-seed.md)**: 3 of our 112 recipes with garlic powder have it, 8.9 times as often as by chance
 - **[italian seasoning](../ingredients/italian-seasoning.md)**: 4 of our 112 recipes with garlic powder have it, 8.2 times as often as by chance
 - **[chili powder](../ingredients/chili-powder.md)**: 10 of our 112 recipes with garlic powder have it, 6.8 times as often as by chance
 - **[chile flakes](../ingredients/chile-flakes.md)**: 11 of our 112 recipes with garlic powder have it, 6.3 times as often as by chance
 - **[marjoram](../ingredients/marjoram.md)**: 4 of our 112 recipes with garlic powder have it, 6.2 times as often as by chance
-- **[sage](../ingredients/sage.md)**: 3 of our 112 recipes with garlic powder have it, 6.1 times as often as by chance
+- **[sage](../ingredients/sage.md)**: 3 of our 112 recipes with garlic powder have it, 6.2 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[pork shoulder](../ingredients/pork-shoulder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
@@ -35,7 +47,7 @@
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 30 of 491 recipes
+- [american](../cuisines/american.md): in 30 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -66,7 +78,7 @@ Garlic, dried, powder (dried; same food).
 | Vitamin B6 | 1.65 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11023. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11023. A nutrient that is not listed is not known.
 
 ## Recipes (112)
 

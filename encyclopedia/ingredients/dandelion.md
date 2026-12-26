@@ -2,6 +2,14 @@
 
 *paardenbloem*, wild plant. 
 
+## What it is
+
+Plant species. Latin: *Taraxacum officinale*. [Wikipedia](https://en.wikipedia.org/wiki/Taraxacum_officinale) · [Nederlands](https://nl.wikipedia.org/wiki/Paardenbloem) · [Wikidata Q131219](https://www.wikidata.org/wiki/Q131219)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## In the wild
 
 [Taraxacum officinale](../../catalogue/wild/taraxacum-officinale.md), a common garden weed. Usually eaten: young leaves, flowers, roasted root. *(draft)*
@@ -39,7 +47,7 @@ Dandelion, raw (raw; same food).
 | Vitamin B6 | 0.25 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20038. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20038. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

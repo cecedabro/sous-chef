@@ -2,6 +2,10 @@
 
 *donkere sojasaus*, sauce and condiment. Family: dark soy sauce → soy sauce.
 
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
@@ -9,22 +13,22 @@
 
 ## Goes with
 
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 10 recipes with dark soy sauce have it, 73.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 10 recipes with dark soy sauce have it, 73.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[ginger](../ingredients/ginger.md)**: 5 of our 10 recipes with dark soy sauce have it, 11.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[spring onion](../ingredients/spring-onion.md)**: 4 of our 10 recipes with dark soy sauce have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[egg](../ingredients/egg.md)**: 3 of our 10 recipes with dark soy sauce have it, 1.5 times as often as by chance
-- **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 2 of our own recipes
+- **[doubanjiang](../ingredients/doubanjiang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
+- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
+- **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
+- **[fermented black bean](../ingredients/fermented-black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[egg noodle](../ingredients/egg-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[black vinegar](../ingredients/black-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
+- **[rock sugar](../ingredients/rock-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[peanut oil](../ingredients/peanut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
-- **[pork tenderloin](../ingredients/pork-tenderloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
-- **[wine](../ingredients/wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[honey](../ingredients/honey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 
 ## In threes
 
@@ -32,18 +36,43 @@
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 4 of 28 recipes
+- [chinese](../cuisines/chinese.md): in 4 of 29 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Soy sauce, light and dark varieties (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 3 g |
+| Fat | trace |
+| Saturated fat | 0 g |
+| Carbohydrate | 17.9 g |
+| Sugars | 16.4 g |
+| Fibre | trace |
+| Sodium | 5500 mg |
+| Calcium | 17 mg |
+| Iron | 2.4 mg |
+| Magnesium | 37 mg |
+| Potassium | 180 mg |
+| Zinc | 0.2 mg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.05 mg |
+| Vitamin B2 | 0.13 mg |
+| Vitamin B3 | 3.4 mg |
+| Folate (B9) | 11 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-721. A nutrient that is not listed is not known.
 
 ## Recipes (10)
 
 - [Pan-Fried Shanghai Noodles](../../catalogue/recipes/p/pan-fried-shanghai-noodles.md)
 - [Tea Eggs](../../catalogue/recipes/t/tea-eggs.md)
-- [Cantonese Roast Duck](../../catalogue/recipes/c/cantonese-roast-duck.md)
 - [Char Siu (Chinese BBQ pork)](../../catalogue/recipes/c/char-siu-chinese-bbq-pork.md)
+- [Cantonese Roast Duck](../../catalogue/recipes/c/cantonese-roast-duck.md)
 - [Chicken Wings Asian Style](../../catalogue/recipes/c/chicken-wings-asian-style.md)
 - [Hongshao Rou (Red Braised Pork Belly)](../../catalogue/recipes/h/hongshao-rou-red-braised-pork-belly.md)
 - [Pork Spare Rib Soup (Bah Kut Teh)](../../catalogue/recipes/p/pork-spare-rib-soup-bah-kut-teh.md)

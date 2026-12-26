@@ -1,0 +1,18 @@
+# cachaça
+
+*cachaça*, drink and liquid. 
+
+## What it is
+
+Distilled alcoholic beverage. [Wikipedia](https://en.wikipedia.org/wiki/Cachaça) · [Nederlands](https://nl.wikipedia.org/wiki/Cachaça) · [Wikidata Q744729](https://www.wikidata.org/wiki/Q744729)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition tables.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

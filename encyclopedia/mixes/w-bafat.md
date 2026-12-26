@@ -9,7 +9,7 @@ Source: [Bafat](../../catalogue/mixes/bafat.md). A script picked the names from 
 - [Meat Masala](../mixes/m-meat-masala.md): shares chili pepper, coriander seed, cumin, mustard seed, black pepper, turmeric, cinnamon, cloves
 - [Xawaash](../mixes/w-xawaash.md): shares coriander seed, cumin, black pepper, turmeric, cinnamon, cloves
 - [Kala masala](../mixes/w-kala-masala.md): shares chili pepper, coriander seed, cumin, cinnamon, cloves
-- [Mole (sauce)](../mixes/w-mole-sauce.md): shares chili pepper, cumin, black pepper, cinnamon
+- [Homemade Baharat](../mixes/h-homemade-baharat.md): shares coriander seed, cumin, black pepper, cinnamon, cloves
 - [Curry powder](../mixes/w-curry-powder.md): shares chili pepper, coriander seed, cumin, mustard seed, black pepper, turmeric, cinnamon
 
 ---

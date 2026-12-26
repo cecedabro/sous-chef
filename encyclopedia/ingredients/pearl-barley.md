@@ -1,0 +1,61 @@
+# pearl barley
+
+*parelgerst*, grain, pasta and bread. Family: pearl barley → barley.
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- allergen: contains gluten
+
+## Goes with
+
+- **[lamb neck](../ingredients/lamb-neck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[dried mushroom](../ingredients/dried-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[beef shank](../ingredients/beef-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[wheat berry](../ingredients/wheat-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[lentil](../ingredients/lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## Nutrition per 100 g
+
+Barley, pearl, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 7.9 g |
+| Fat | 1.7 g |
+| Carbohydrate | 83.6 g |
+| Sugars | trace |
+| Sodium | 3 mg |
+| Calcium | 20 mg |
+| Iron | 3 mg |
+| Magnesium | 65 mg |
+| Potassium | 270 mg |
+| Zinc | 2.1 mg |
+| Selenium | 1 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.4 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.12 mg |
+| Vitamin B2 | 0.05 mg |
+| Vitamin B3 | 2.5 mg |
+| Vitamin B6 | 0.22 mg |
+| Folate (B9) | 20 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-002. A nutrient that is not listed is not known.
+
+## Recipes (2)
+
+- [Boiled Chicken with Broth](../../catalogue/recipes/b/boiled-chicken-with-broth.md)
+- [Turkey & Barley Cabbage Rolls with Fresh Dill](../../catalogue/recipes/t/turkey-barley-cabbage-rolls-with-fresh-dill.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

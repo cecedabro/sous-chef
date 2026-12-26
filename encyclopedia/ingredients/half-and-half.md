@@ -1,6 +1,14 @@
 # half and half
 
-*koffieroom*, dairy and egg. 
+*half-and-half*, dairy and egg. 
+
+## What it is
+
+Name of various beverages and foods made of an equal-parts mixture of two substances, including dairy products, alcoholic beverages, and soft drinks. [Wikipedia](https://en.wikipedia.org/wiki/Half_and_half) · [Wikidata Q5641788](https://www.wikidata.org/wiki/Q5641788)
+
+## Diet
+
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
 ## Safety
 
@@ -17,7 +25,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (9)
 

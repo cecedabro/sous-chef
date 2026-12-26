@@ -9,13 +9,18 @@ core_temperature:           # measured in the middle of the thickest part, not a
   # One whole piece of beef or pork may be rosé. Cooked through is the safest choice, and the only one for vulnerable people.
   - {applies_to: [beef-steak, flank-steak, beef-tenderloin, pork-tenderloin], min_c: 55, exception: true, vulnerable_min_c: 75, sources: [vc-core-temperature, vc-heating]}
 
-follow_the_label: [ham, prosciutto, salami, pepperoni, corned-beef, smoked-sausage, hot-dog, chorizo, smoked-salmon, smoked-fish, smoked-haddock]   # cured, smoked or already cooked: the table above is not about these
+follow_the_label: [ham, prosciutto, salami, pepperoni, corned-beef, smoked-sausage, hot-dog, chorizo, smoked-salmon, smoked-fish, smoked-haddock,
+  beef-jerky, bresaola, pastrami, roast-beef, smoked-ham, cooked-ham, serrano-ham, coppa, speck, mortadella, nduja, kielbasa, frankfurter, liver-pate, canned-luncheon-meat, rotisserie-chicken, smoked-turkey, duck-confit, goose-fat, aspic,
+  canned-tuna, canned-salmon, canned-sardine, soused-herring, pickled-herring, anchovy, anchovy-paste, stockfish, dried-fish, bonito-flakes, dried-shrimp, smoked-eel, smoked-mackerel, smoked-trout, kipper, smoked-oyster,
+  salmon-roe, caviar, tobiko, bottarga, cod-liver, fish-sticks, surimi, fish-ball, squid-ink]   # cured, smoked or already cooked: the table above is not about these
+
+no_rule_yet: [raw-milk, sea-urchin, sea-cucumber, jellyfish, cod-roe]      # we know there is a risk, but have no official rule in here yet: the app says so
 
 cook_through:               # no official number found: heat it, and look at the sign
   - {applies_to: [mussel], sign: "the shell opens; throw closed ones away", sources: [vc-heating]}
   - {applies_to: [clam], sign: "the shell opens; throw closed ones away", sources: [vc-heating]}
-  - {applies_to: [oyster, shrimp, crayfish, crab, lobster, scallop, squid, octopus, snail, periwinkle], sign: "cooked through", sources: [vc-heating, vc-fish]}
-  - {applies_to: [egg], sign: "white and yolk are no longer runny; most important for vulnerable people", sources: [vc-eggs, vc-heating]}
+  - {applies_to: [oyster, shrimp, crayfish, crab, lobster, scallop, squid, octopus, snail, periwinkle, barnacle], sign: "cooked through", sources: [vc-heating, vc-fish]}
+  - {applies_to: [egg, quail-egg, duck-egg, goose-egg], sign: "white and yolk are no longer runny; most important for vulnerable people", sources: [vc-eggs, vc-heating]}
   - {applies_to: [egg-yolk], sign: "no longer runny", sources: [vc-eggs, vc-heating]}
   - {applies_to: [egg-white], sign: "set", sources: [vc-eggs, vc-heating]}
   - {applies_to: [bean-sprout], sign: "dipped in boiling water or stir-fried well", sources: [vc-heating]}
@@ -31,7 +36,7 @@ raw_fish:
 vulnerable:                 # pregnant, young children, older people, people with low resistance
   - {applies_to: ["group:meat"], avoid: raw or rosé, sources: [vc-heating]}
   - {applies_to: ["group:fish"], avoid: "raw, or smoked and not heated through", sources: [vc-fish]}
-  - {applies_to: [egg], avoid: runny or raw, sources: [vc-eggs]}
+  - {applies_to: [egg, quail-egg, duck-egg, goose-egg], avoid: runny or raw, sources: [vc-eggs]}
 
 storage:                    # shown with every recipe
   - {text: "In the fridge within 2 hours, at 4 °C", sources: [vc-grains, efsa-handling]}

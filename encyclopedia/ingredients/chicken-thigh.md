@@ -2,6 +2,10 @@
 
 *kippendij*, meat. Family: chicken thigh → chicken.
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -10,7 +14,7 @@
 ## Goes with
 
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 10 recipes with chicken thigh have it, 22.5 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 10 recipes with chicken thigh have it, 8.2 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 10 recipes with chicken thigh have it, 8.1 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with chicken thigh have it, 8.0 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 10 recipes with chicken thigh have it, 5.0 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 10 recipes with chicken thigh have it, 4.0 times as often as by chance
@@ -56,7 +60,7 @@ Chicken high leg, meat, raw (raw; the closest food in the table).
 | Folate (B9) | 4 µg |
 | Vitamin B12 | 0.61 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 36019. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36019. A nutrient that is not listed is not known.
 
 ## Recipes (10)
 

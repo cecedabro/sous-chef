@@ -1,0 +1,51 @@
+# freshwater bream
+
+*brasem*, fish. Family: freshwater bream → fish.
+
+## What it is
+
+Species of fish. Latin: *Abramis brama*. [Wikipedia](https://en.wikipedia.org/wiki/Common_bream) · [Nederlands](https://nl.wikipedia.org/wiki/Brasem) · [Wikidata Q144534](https://www.wikidata.org/wiki/Q144534)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- allergen: contains fish
+- eaten raw: frozen first, 24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish ([European Union](https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx))
+
+## Nutrition per 100 g
+
+Freshwater bream, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 16.9 g |
+| Fat | 4 g |
+| Saturated fat | 0.78 g |
+| Carbohydrate | 1.03 g |
+| Sugars | trace |
+| Fibre | 0 g |
+| Salt | 0.11 g |
+| Calcium | 63 mg |
+| Iron | 0.44 mg |
+| Magnesium | 26 mg |
+| Potassium | 350 mg |
+| Zinc | 0.42 mg |
+| Iodine | 7 µg |
+| Selenium | 24 µg |
+| Vitamin D | 5.5 µg |
+| Vitamin E | 1.3 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.07 mg |
+| Vitamin B2 | 0.07 mg |
+| Vitamin B3 | 4 mg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26170. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

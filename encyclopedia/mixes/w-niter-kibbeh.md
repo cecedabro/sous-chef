@@ -7,10 +7,10 @@ Source: [Niter kibbeh](../../catalogue/mixes/niter-kibbeh.md). A script picked t
 ## Looks like
 
 - [Xawaash](../mixes/w-xawaash.md): shares cumin, coriander seed, turmeric, cardamom, cinnamon
-- [Curry powder](../mixes/w-curry-powder.md): shares fenugreek, cumin, coriander seed, turmeric, cardamom, cinnamon, vegetable oil
-- [Advieh](../mixes/w-advieh.md): shares cumin, coriander seed, turmeric, cardamom, cinnamon, nutmeg
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cumin, coriander seed, cardamom, cinnamon, nutmeg
+- [Curry powder](../mixes/w-curry-powder.md): shares fenugreek, cumin, coriander seed, turmeric, cardamom, cinnamon, vegetable oil
 - [Hawaij](../mixes/w-hawaij.md): shares fenugreek, cumin, coriander seed, turmeric, cardamom, cinnamon, nutmeg
+- [Advieh](../mixes/w-advieh.md): shares cumin, coriander seed, turmeric, cardamom, cinnamon, nutmeg
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

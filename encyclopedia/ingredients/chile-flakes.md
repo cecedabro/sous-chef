@@ -4,14 +4,14 @@
 
 ## Goes with
 
-- **[pecorino](../ingredients/pecorino.md)**: 3 of our 57 recipes with chile flakes have it, 21.4 times as often as by chance
-- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 57 recipes with chile flakes have it, 14.8 times as often as by chance
+- **[pecorino](../ingredients/pecorino.md)**: 3 of our 57 recipes with chile flakes have it, 21.5 times as often as by chance
+- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 57 recipes with chile flakes have it, 14.9 times as often as by chance
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 4 of our 57 recipes with chile flakes have it, 10.7 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 4 of our 57 recipes with chile flakes have it, 7.8 times as often as by chance
 - **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 57 recipes with chile flakes have it, 7.7 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 10 of our 57 recipes with chile flakes have it, 7.1 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 4 of our 57 recipes with chile flakes have it, 7.0 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 10 of our 57 recipes with chile flakes have it, 7.2 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 11 of our 57 recipes with chile flakes have it, 6.3 times as often as by chance
-- **[lime](../ingredients/lime.md)**: 4 of our 57 recipes with chile flakes have it, 6.1 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 4 of our 57 recipes with chile flakes have it, 6.3 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 8 of our 57 recipes with chile flakes have it, 5.3 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 8 of our 57 recipes with chile flakes have it, 5.1 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 6 of our 57 recipes with chile flakes have it, 4.7 times as often as by chance
@@ -20,6 +20,7 @@
 - **[sherry](../ingredients/sherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[broccoli rabe](../ingredients/broccoli-rabe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[angel hair pasta](../ingredients/angel-hair-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[ginger](../ingredients/ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 3 of our own recipes
 - **[bell pepper](../ingredients/bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[linguine](../ingredients/linguine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
@@ -35,17 +36,17 @@
 
 ## In spice mixes and flavour bases
 
-[Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md), [Spice mix](../mixes/w-spice-mix.md)
+[Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md)
 
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 3 of 52 recipes
 - [italian](../cuisines/italian.md): in 5 of 136 recipes
-- [american](../cuisines/american.md): in 14 of 491 recipes
+- [american](../cuisines/american.md): in 14 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (57)
 
@@ -53,8 +54,8 @@ Not known: no clear match in our nutrition table.
 - [Chili Oil](../../catalogue/recipes/c/chili-oil.md)
 - [Quick Guacamole II](../../catalogue/recipes/q/quick-guacamole-ii.md)
 - [Spicy Grilled Duck Breasts](../../catalogue/recipes/s/spicy-grilled-duck-breasts.md)
-- [Eastern North Carolina Barbecue Sauce](../../catalogue/recipes/e/eastern-north-carolina-barbecue-sauce.md)
 - [White Bean Soup with Basil, Rosemary, and Garlic Croutons](../../catalogue/recipes/w/white-bean-soup-with-basil-rosemary-and-garlic-croutons.md)
+- [Eastern North Carolina Barbecue Sauce](../../catalogue/recipes/e/eastern-north-carolina-barbecue-sauce.md)
 - [Chicken Fajitas](../../catalogue/recipes/c/chicken-fajitas.md)
 - [Fry Seasoning for Chicken](../../catalogue/recipes/f/fry-seasoning-for-chicken.md)
 

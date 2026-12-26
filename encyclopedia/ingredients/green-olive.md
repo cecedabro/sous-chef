@@ -2,47 +2,57 @@
 
 *groene olijf*, vegetable. Family: green olive → olive.
 
+## What it weighs
+
+piece (small): about 3 g, decilitre: about 50 g, piece (large): about 7 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Olives, green, pickled".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[cumin](../ingredients/cumin.md)**: 3 of our 7 recipes with green olive have it, 6.1 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 7 recipes with green olive have it, 5.2 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 7 recipes with green olive have it, 5.1 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 4 of our 7 recipes with green olive have it, 3.7 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 4 of our 7 recipes with green olive have it, 2.9 times as often as by chance
+- **[preserved lemon](../ingredients/preserved-lemon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[capers](../ingredients/capers.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## Nutrition per 100 g
 
-Olive (average) (as-sold; borrowed from olive).
+Olive, green, in brine (tinned; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.29 g |
+| Protein | 1.13 g |
 | Fat | 16.6 g |
-| Saturated fat | 2.29 g |
-| Carbohydrate | 0.65 g |
-| Sugars | 0.029 g |
-| Fibre | 3.83 g |
-| Salt | 2.83 g |
-| Calcium | 76.7 mg |
-| Iron | 1.16 mg |
-| Magnesium | 14.4 mg |
-| Potassium | 28.8 mg |
-| Zinc | 0.22 mg |
-| Iodine | 5.84 µg |
-| Selenium | below 7.64 µg |
-| Vitamin A | 3.75 µg |
-| Vitamin D | below 0.26 µg |
-| Vitamin E | 3.63 mg |
-| Vitamin K1 | 20.9 µg |
-| Vitamin C | 7.07 mg |
-| Vitamin B1 | 0.012 mg |
-| Vitamin B2 | 0.011 mg |
-| Vitamin B3 | 0.096 mg |
-| Vitamin B6 | 0.021 mg |
-| Vitamin B12 | 0.011 µg |
+| Saturated fat | 2.25 g |
+| Carbohydrate | 0.61 g |
+| Sugars | trace |
+| Fibre | 3.6 g |
+| Salt | 2.94 g |
+| Calcium | 77.8 mg |
+| Iron | 0.3 mg |
+| Magnesium | 14.6 mg |
+| Potassium | 27.3 mg |
+| Zinc | below 0.5 mg |
+| Iodine | below 2.5 µg |
+| Selenium | below 2 µg |
+| Vitamin A | 1.25 µg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | 3.3 mg |
+| Vitamin K1 | 23.6 µg |
+| Vitamin C | 2.29 mg |
+| Vitamin B1 | below 0.02 mg |
+| Vitamin B2 | below 0.02 mg |
+| Vitamin B3 | below 0.2 mg |
+| Vitamin B6 | below 0.04 mg |
+| Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13184. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13033. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

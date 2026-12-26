@@ -2,6 +2,18 @@
 
 *kerriepoeder*, spice. 
 
+## What it is
+
+Spice mix. [Wikipedia](https://en.wikipedia.org/wiki/Curry_powder) · [Nederlands](https://nl.wikipedia.org/wiki/Kerrie) · [Wikidata Q1144935](https://www.wikidata.org/wiki/Q1144935)
+
+## What it weighs
+
+teaspoon: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Curry powder".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain celery
@@ -9,19 +21,20 @@
 
 ## Goes with
 
-- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 47 recipes with curry powder have it, 14.6 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 47 recipes with curry powder have it, 13.0 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 47 recipes with curry powder have it, 14.7 times as often as by chance
 - **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 47 recipes with curry powder have it, 13.0 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 47 recipes with curry powder have it, 13.0 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: 8 of our 47 recipes with curry powder have it, 8.1 times as often as by chance
 - **[chickpea](../ingredients/chickpea.md)**: 3 of our 47 recipes with curry powder have it, 7.6 times as often as by chance
 - **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 47 recipes with curry powder have it, 7.3 times as often as by chance
 - **[garam masala](../ingredients/garam-masala.md)**: 3 of our 47 recipes with curry powder have it, 7.3 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 5 of our 47 recipes with curry powder have it, 7.0 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 11 of our 47 recipes with curry powder have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[coconut milk](../ingredients/coconut-milk.md)**: 4 of our 47 recipes with curry powder have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 6 of our 47 recipes with curry powder have it, 5.6 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 11 of our 47 recipes with curry powder have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 6 of our 47 recipes with curry powder have it, 5.7 times as often as by chance
+- **[coconut milk](../ingredients/coconut-milk.md)**: 4 of our 47 recipes with curry powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 8 of our 47 recipes with curry powder have it, 5.6 times as often as by chance
-- **[chutney](../ingredients/chutney.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
+- **[mango chutney](../ingredients/mango-chutney.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
+- **[chutney](../ingredients/chutney.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[goat](../ingredients/goat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
@@ -73,14 +86,14 @@ Curry, powder (as-sold; same food).
 | Vitamin B6 | 0.11 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11005. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11005. A nutrient that is not listed is not known.
 
 ## Recipes (47)
 
 - [Bachelor Fish Stew](../../catalogue/recipes/b/bachelor-fish-stew.md)
 - [Chicken and Broccoli Casserole](../../catalogue/recipes/c/chicken-and-broccoli-casserole.md)
-- [Peach Curry Chutney](../../catalogue/recipes/p/peach-curry-chutney.md)
 - [Curried Rice](../../catalogue/recipes/c/curried-rice.md)
+- [Peach Curry Chutney](../../catalogue/recipes/p/peach-curry-chutney.md)
 - [Potato-Chickpea Curry](../../catalogue/recipes/p/potato-chickpea-curry.md)
 - [Shrimp Curry](../../catalogue/recipes/s/shrimp-curry.md)
 - [Posho and Beans](../../catalogue/recipes/p/posho-and-beans.md)

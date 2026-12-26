@@ -2,6 +2,14 @@
 
 *stokbrood*, grain, pasta and bread. Family: baguette → bread.
 
+## What it is
+
+Long French white bread. [Wikipedia](https://en.wikipedia.org/wiki/Baguette) · [Nederlands](https://nl.wikipedia.org/wiki/Stokbrood) · [Wikidata Q208172](https://www.wikidata.org/wiki/Q208172)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
@@ -16,8 +24,10 @@
 
 ## Goes with
 
+- **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[fig jam](../ingredients/fig-jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[brie](../ingredients/brie.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[whisky](../ingredients/whisky.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[bourbon](../ingredients/bourbon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[gruyère](../ingredients/gruyere.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[goat cheese](../ingredients/goat-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
@@ -51,7 +61,7 @@ Bread, French bread, baguette (as-sold; same food).
 | Vitamin B3 | 2.88 mg |
 | Vitamin B6 | below 0.01 mg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 7001. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7001. A nutrient that is not listed is not known.
 
 ## Recipes (10)
 
@@ -60,8 +70,8 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 7001. 
 - [Cinnamon Croutons](../../catalogue/recipes/c/cinnamon-croutons.md)
 - [Garlic Croutons I](../../catalogue/recipes/g/garlic-croutons-i.md)
 - [Seafood Bruschetta](../../catalogue/recipes/s/seafood-bruschetta.md)
-- [Fondue Neuchateloise](../../catalogue/recipes/f/fondue-neuchateloise.md)
 - [Cheese Spread on French Bread](../../catalogue/recipes/c/cheese-spread-on-french-bread.md)
+- [Fondue Neuchateloise](../../catalogue/recipes/f/fondue-neuchateloise.md)
 - [Beef Skewers with Baguette Slices](../../catalogue/recipes/b/beef-skewers-with-baguette-slices.md)
 
 ---

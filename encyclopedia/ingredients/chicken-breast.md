@@ -2,6 +2,10 @@
 
 *kipfilet*, meat. Family: chicken breast → chicken.
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -19,16 +23,16 @@
 
 - **[croutons](../ingredients/croutons.md)**: 3 of our 76 recipes with chicken breast have it, 14.5 times as often as by chance
 - **[lemon pepper](../ingredients/lemon-pepper.md)**: 3 of our 76 recipes with chicken breast have it, 8.5 times as often as by chance
-- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 76 recipes with chicken breast have it, 6.9 times as often as by chance
+- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 76 recipes with chicken breast have it, 8.1 times as often as by chance
+- **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 6 of our 76 recipes with chicken breast have it, 6.2 times as often as by chance
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 76 recipes with chicken breast have it, 6.0 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 76 recipes with chicken breast have it, 4.6 times as often as by chance
 - **[garam masala](../ingredients/garam-masala.md)**: 3 of our 76 recipes with chicken breast have it, 4.5 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 76 recipes with chicken breast have it, 4.3 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 12 of our 76 recipes with chicken breast have it, 4.3 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 76 recipes with chicken breast have it, 4.2 times as often as by chance
+- **[tomato sauce](../ingredients/tomato-sauce.md)**: 3 of our 76 recipes with chicken breast have it, 3.5 times as often as by chance
 - **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 76 recipes with chicken breast have it, 3.4 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 7 of our 76 recipes with chicken breast have it, 3.3 times as often as by chance
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: 4 of our 76 recipes with chicken breast have it, 3.3 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 9 of our 76 recipes with chicken breast have it, 3.2 times as often as by chance
-- **[dijon mustard](../ingredients/dijon-mustard.md)**: 3 of our 76 recipes with chicken breast have it, 3.0 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 7 of our 76 recipes with chicken breast have it, 3.4 times as often as by chance
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -37,7 +41,7 @@
 ## Cuisines that use it most
 
 - [italian](../cuisines/italian.md): in 7 of 136 recipes
-- [american](../cuisines/american.md): in 19 of 491 recipes
+- [american](../cuisines/american.md): in 19 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -71,18 +75,18 @@ Chicken, breast, without skin, raw (raw; same food).
 | Folate (B9) | 14.6 µg |
 | Vitamin B12 | 0.17 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 36017. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36017. A nutrient that is not listed is not known.
 
 ## Recipes (76)
 
 - [Cola BBQ Chicken](../../catalogue/recipes/c/cola-bbq-chicken.md)
-- [Easy Onion Chicken](../../catalogue/recipes/e/easy-onion-chicken.md)
 - [Stuffed Grilled Chicken Breasts](../../catalogue/recipes/s/stuffed-grilled-chicken-breasts.md)
 - [Crunchy Baked Chicken](../../catalogue/recipes/c/crunchy-baked-chicken.md)
-- [French Onioned Chicken](../../catalogue/recipes/f/french-onioned-chicken.md)
+- [Easy Onion Chicken](../../catalogue/recipes/e/easy-onion-chicken.md)
 - [Kid-Friendly Pizza](../../catalogue/recipes/k/kid-friendly-pizza.md)
-- [Chicken Alfredo Pizza](../../catalogue/recipes/c/chicken-alfredo-pizza.md)
 - [Chicken with Paprika and Cream](../../catalogue/recipes/c/chicken-with-paprika-and-cream.md)
+- [French Onioned Chicken](../../catalogue/recipes/f/french-onioned-chicken.md)
+- [Honey Garlic Chicken](../../catalogue/recipes/h/honey-garlic-chicken.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

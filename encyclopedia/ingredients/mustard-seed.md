@@ -2,36 +2,48 @@
 
 *mosterdzaad*, spice. 
 
+## What it is
+
+Small round seeds of various mustard plants. [Wikipedia](https://en.wikipedia.org/wiki/Mustard_seed) · [Wikidata Q1937700](https://www.wikidata.org/wiki/Q1937700)
+
+## What it weighs
+
+teaspoon: about 5 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Mustard seeds".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains mustard
 
 ## Goes with
 
-- **[curry leaf](../ingredients/curry-leaf.md)**: 23 of our 42 recipes with mustard seed have it, 62.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[asafoetida](../ingredients/asafoetida.md)**: 15 of our 42 recipes with mustard seed have it, 48.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 23 of our 42 recipes with mustard seed have it, 62.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[mung bean](../ingredients/mung-bean.md)**: 3 of our 42 recipes with mustard seed have it, 52.5 times as often as by chance
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 42 recipes with mustard seed have it, 50.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[asafoetida](../ingredients/asafoetida.md)**: 15 of our 42 recipes with mustard seed have it, 48.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[toor dal](../ingredients/toor-dal.md)**: 4 of our 42 recipes with mustard seed have it, 43.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 42 recipes with mustard seed have it, 43.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[chana dal](../ingredients/chana-dal.md)**: 4 of our 42 recipes with mustard seed have it, 43.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[mung bean](../ingredients/mung-bean.md)**: 3 of our 42 recipes with mustard seed have it, 37.4 times as often as by chance
-- **[fenugreek](../ingredients/fenugreek.md)**: 4 of our 42 recipes with mustard seed have it, 24.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 42 recipes with mustard seed have it, 43.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[fenugreek](../ingredients/fenugreek.md)**: 4 of our 42 recipes with mustard seed have it, 25.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 42 recipes with mustard seed have it, 23.3 times as often as by chance
-- **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 42 recipes with mustard seed have it, 21.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[tamarind](../ingredients/tamarind.md)**: 4 of our 42 recipes with mustard seed have it, 20.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 42 recipes with mustard seed have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[garam masala](../ingredients/garam-masala.md)**: 6 of our 42 recipes with mustard seed have it, 16.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[turmeric](../ingredients/turmeric.md)**: 23 of our 42 recipes with mustard seed have it, 14.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[turmeric](../ingredients/turmeric.md)**: 23 of our 42 recipes with mustard seed have it, 14.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[urad dal](../ingredients/urad-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
+- **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[nigella](../ingredients/nigella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[dill seed](../ingredients/dill-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
+- **[moong dal](../ingredients/moong-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[black lentil](../ingredients/black-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[curing salt](../ingredients/curing-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[jaggery](../ingredients/jaggery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[yellow split pea](../ingredients/yellow-split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
-- **[green tomato](../ingredients/green-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[serrano chili](../ingredients/serrano-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[ajwain](../ingredients/ajwain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## In threes
 
@@ -52,7 +64,35 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Mustard seeds (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 26.1 g |
+| Fat | 36.2 g |
+| Saturated fat | 2 g |
+| Carbohydrate | 15.9 g |
+| Sugars | 6.8 g |
+| Fibre | 12 g |
+| Salt | 0 g |
+| Calcium | 266 mg |
+| Iron | 9.2 mg |
+| Magnesium | 370 mg |
+| Potassium | 738 mg |
+| Zinc | 6.1 mg |
+| Selenium | 208 µg |
+| Vitamin A | 3 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 5.1 mg |
+| Vitamin C | 7 mg |
+| Vitamin B1 | 0.81 mg |
+| Vitamin B2 | 0.26 mg |
+| Vitamin B3 | 4.7 mg |
+| Vitamin B6 | 0.4 mg |
+| Folate (B9) | 162 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.170. A nutrient that is not listed is not known.
 
 ## Recipes (42)
 
@@ -60,10 +100,10 @@ Not known: no clear match in our nutrition table.
 - [Boiled Cucumber and Grated Coconut (Pachadi)](../../catalogue/recipes/b/boiled-cucumber-and-grated-coconut-pachadi.md)
 - [Lemon Pickle I](../../catalogue/recipes/l/lemon-pickle-i.md)
 - [White Sauce](../../catalogue/recipes/w/white-sauce.md)
-- [Coconut Rice (Indian)](../../catalogue/recipes/c/coconut-rice-indian.md)
 - [Lemon Pickle II](../../catalogue/recipes/l/lemon-pickle-ii.md)
 - [Potato Curry (Aloo Masala)](../../catalogue/recipes/p/potato-curry-aloo-masala.md)
-- [Wiejska (Polish Pork and Veal Sausage)](../../catalogue/recipes/w/wiejska-polish-pork-and-veal-sausage.md)
+- [Choucroute (Sauerkraut with Meat and Potatoes)](../../catalogue/recipes/c/choucroute-sauerkraut-with-meat-and-potatoes.md)
+- [Coconut Rice (Indian)](../../catalogue/recipes/c/coconut-rice-indian.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,6 +2,10 @@
 
 *kroepoek*, grain, pasta and bread. 
 
+## What it is
+
+Prawn-flavored cracker. [Wikipedia](https://en.wikipedia.org/wiki/Prawn_cracker) · [Wikidata Q16305809](https://www.wikidata.org/wiki/Q16305809)
+
 ## Safety
 
 - allergen: contains crustacean
@@ -16,8 +20,8 @@
 
 ## Goes with
 
-- **[pickle](../ingredients/pickle.md)**: 3 of our 3 recipes with shrimp cracker have it, 203.7 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 3 recipes with shrimp cracker have it, 22.5 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 3 recipes with shrimp cracker have it, 216.1 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 3 recipes with shrimp cracker have it, 25.2 times as often as by chance
 
 ## Nutrition per 100 g
 
@@ -49,7 +53,7 @@ Prawn crackers (as-sold; same food).
 | Folate (B9) | 5.1 µg |
 | Vitamin B12 | 0.22 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 38104. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 38104. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

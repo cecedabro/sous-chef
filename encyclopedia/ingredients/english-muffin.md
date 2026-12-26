@@ -2,17 +2,53 @@
 
 *english muffin*, grain, pasta and bread. 
 
+## What it is
+
+Small, round, flat yeast-leavened bread. [Wikipedia](https://en.wikipedia.org/wiki/English_muffin) · [Wikidata Q429483](https://www.wikidata.org/wiki/Q429483)
+
 ## Safety
 
 - allergen: contains gluten
 
 ## Goes with
 
+- **[canadian bacon](../ingredients/canadian-bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
+- **[hollandaise](../ingredients/hollandaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+English muffin, prepacked (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 9.06 g |
+| Fat | 1.1 g |
+| Saturated fat | 0.43 g |
+| Carbohydrate | 42.5 g |
+| Sugars | 6.17 g |
+| Fibre | 3.8 g |
+| Salt | 0.9 g |
+| Calcium | 162 mg |
+| Iron | 1.6 mg |
+| Magnesium | 20.5 mg |
+| Potassium | 131 mg |
+| Zinc | 0.85 mg |
+| Iodine | below 2.5 µg |
+| Selenium | 3 µg |
+| Vitamin A | 9.25 µg |
+| Vitamin D | trace |
+| Vitamin E | below 0.1 mg |
+| Vitamin K1 | 0.22 µg |
+| Vitamin C | below 2 mg |
+| Vitamin B1 | 0.29 mg |
+| Vitamin B2 | below 0.1 mg |
+| Vitamin B3 | 1.2 mg |
+| Vitamin B6 | 0.03 mg |
+| Folate (B9) | 7.3 µg |
+| Vitamin B12 | below 0.1 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7257. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

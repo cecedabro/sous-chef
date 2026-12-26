@@ -2,6 +2,14 @@
 
 *ham*, meat. Family: ham → pork.
 
+## What it is
+
+Processed pork leg foodstuff. [Wikipedia](https://en.wikipedia.org/wiki/Ham) · [Nederlands](https://nl.wikipedia.org/wiki/Ham_%28vlees%29) · [Wikidata Q170486](https://www.wikidata.org/wiki/Q170486)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
@@ -17,24 +25,23 @@
 
 ## Goes with
 
-- **[veal](../ingredients/veal.md)**: 3 of our 30 recipes with ham have it, 36.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[stock](../ingredients/stock.md)**: 6 of our 30 recipes with ham have it, 14.4 times as often as by chance
-- **[mustard](../ingredients/mustard.md)**: 3 of our 30 recipes with ham have it, 10.8 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 4 of our 30 recipes with ham have it, 10.4 times as often as by chance
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: 3 of our 30 recipes with ham have it, 6.2 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 30 recipes with ham have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 30 recipes with ham have it, 5.1 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 4 of our 30 recipes with ham have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 30 recipes with ham have it, 3.6 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 30 recipes with ham have it, 3.3 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 3 of our 30 recipes with ham have it, 3.0 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 30 recipes with ham have it, 2.7 times as often as by chance
-- **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[stock](../ingredients/stock.md)**: 5 of our 26 recipes with ham have it, 13.9 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 3 of our 26 recipes with ham have it, 12.5 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 4 of our 26 recipes with ham have it, 12.0 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 26 recipes with ham have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 26 recipes with ham have it, 5.9 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 4 of our 26 recipes with ham have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[parmesan](../ingredients/parmesan.md)**: 3 of our 26 recipes with ham have it, 4.2 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 26 recipes with ham have it, 2.8 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 4 of our 26 recipes with ham have it, 2.6 times as often as by chance
 - **[emmental](../ingredients/emmental.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[tomato soup](../ingredients/tomato-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[mustard powder](../ingredients/mustard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
-- **[provolone](../ingredients/provolone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[apricot jam](../ingredients/apricot-jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Cuisines that use it most
 
@@ -72,15 +79,15 @@ Cooked ham, superior quality (as-sold; same food).
 | Folate (B9) | 16 µg |
 | Vitamin B12 | 0.31 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 28900. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28900. A nutrient that is not listed is not known.
 
-## Recipes (30)
+## Recipes (26)
 
 - [Christmas Ham](../../catalogue/recipes/c/christmas-ham.md)
 - [Ham Sauce (Historic)](../../catalogue/recipes/h/ham-sauce-historic.md)
 - [Hutspot (Dutch Mashed Vegetables)](../../catalogue/recipes/h/hutspot-dutch-mashed-vegetables.md)
-- [Muffuletta Sandwich](../../catalogue/recipes/m/muffuletta-sandwich.md)
 - [Habas con Jamon (Broad Beans with Ham)](../../catalogue/recipes/h/habas-con-jamon-broad-beans-with-ham.md)
+- [Muffuletta Sandwich](../../catalogue/recipes/m/muffuletta-sandwich.md)
 - [Rice and Cabbage Minestrone](../../catalogue/recipes/r/rice-and-cabbage-minestrone.md)
 - [Ham Sauce (Modern)](../../catalogue/recipes/h/ham-sauce-modern.md)
 - [Instant Pot Beans](../../catalogue/recipes/i/instant-pot-beans.md)

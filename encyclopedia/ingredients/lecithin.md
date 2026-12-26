@@ -1,0 +1,49 @@
+# lecithin
+
+*lecithine*, baking and sweet. 
+
+## What it is
+
+Generic term for amphiphilic substances of plant and animal origin. [Wikipedia](https://en.wikipedia.org/wiki/Lecithin) · [Nederlands](https://nl.wikipedia.org/wiki/Lecithine) · [Wikidata Q241595](https://www.wikidata.org/wiki/Q241595)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- allergen: may contain soy
+
+## Nutrition per 100 g
+
+Soy lecithin (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0 g |
+| Fat | 83 g |
+| Saturated fat | 12.6 g |
+| Carbohydrate | 8 g |
+| Sugars | 3.3 g |
+| Fibre | trace |
+| Salt | 0.038 g |
+| Calcium | 125 mg |
+| Iron | 2.5 mg |
+| Magnesium | 115 mg |
+| Potassium | 875 mg |
+| Zinc | 0 mg |
+| Iodine | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 32.5 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 42200. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

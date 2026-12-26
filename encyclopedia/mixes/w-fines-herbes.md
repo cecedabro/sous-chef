@@ -8,7 +8,6 @@ Source: [Fines herbes](../../catalogue/mixes/fines-herbes.md). A script picked t
 
 - [Homemade Fines Herbes](../mixes/h-homemade-fines-herbes.md): shares parsley, chives, tarragon, chervil
 - [Bouquet garni](../mixes/w-bouquet-garni.md): shares parsley, tarragon, chervil
-- [Spice mix](../mixes/w-spice-mix.md): shares parsley, chives, tarragon, chervil
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

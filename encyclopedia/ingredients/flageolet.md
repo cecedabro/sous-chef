@@ -1,0 +1,34 @@
+# flageolet
+
+*flageolet*, plant protein and pulse. Family: flageolet → bean.
+
+## What it is
+
+French variety of the common bean. [Wikipedia](https://en.wikipedia.org/wiki/Flageolet_bean) · [Nederlands](https://nl.wikipedia.org/wiki/Flageolet_%28peulvrucht%29) · [Wikidata Q581040](https://www.wikidata.org/wiki/Q581040)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- dried: soak 6 hours, new water, boil 30 minutes ([EFSA](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa))
+
+## Nutrition per 100 g
+
+flageolet bean, fresh, frozen, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 9.32 g |
+| Fat | 0.52 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 25.6 g |
+| Sugars | 0.4 g |
+| Fibre | 4.4 g |
+| Salt | 0.78 g |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20537. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

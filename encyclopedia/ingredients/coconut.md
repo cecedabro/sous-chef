@@ -2,18 +2,30 @@
 
 *kokosnoot*, fruit. 
 
+## What it is
+
+Fruit of the coconut palm used as food and raw material. [Wikipedia](https://en.wikipedia.org/wiki/Coconut) · [Nederlands](https://nl.wikipedia.org/wiki/Kokosnoot) · [Wikidata Q3342808](https://www.wikidata.org/wiki/Q3342808)
+
+## What it weighs
+
+piece: about 270 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Coconut, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 3 of our 35 recipes with coconut have it, 45.0 times as often as by chance
+- **[jaggery](../ingredients/jaggery.md)**: 3 of our 35 recipes with coconut have it, 31.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[rice flour](../ingredients/rice-flour.md)**: 5 of our 35 recipes with coconut have it, 22.8 times as often as by chance
-- **[palm sugar](../ingredients/palm-sugar.md)**: 5 of our 35 recipes with coconut have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 35 recipes with coconut have it, 19.6 times as often as by chance
-- **[tamarind](../ingredients/tamarind.md)**: 3 of our 35 recipes with coconut have it, 18.5 times as often as by chance
+- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 35 recipes with coconut have it, 19.7 times as often as by chance
 - **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 35 recipes with coconut have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 35 recipes with coconut have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[ghee](../ingredients/ghee.md)**: 3 of our 35 recipes with coconut have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 35 recipes with coconut have it, 4.4 times as often as by chance
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 35 recipes with coconut have it, 3.9 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 35 recipes with coconut have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 35 recipes with coconut have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 35 recipes with coconut have it, 2.7 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 35 recipes with coconut have it, 2.4 times as often as by chance
 - **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
@@ -72,18 +84,18 @@ Coconut, pulp, fresh (raw; same food).
 | Vitamin B3 | 0.52 mg |
 | Vitamin B6 | 0.052 mg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 15006. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15006. A nutrient that is not listed is not known.
 
 ## Recipes (35)
 
 - [Homemade Coconut Milk](../../catalogue/recipes/h/homemade-coconut-milk.md)
 - [Abacha Mmiri (Soaked Cassava Flakes)](../../catalogue/recipes/a/abacha-mmiri-soaked-cassava-flakes.md)
-- [Coconut Pudding I](../../catalogue/recipes/c/coconut-pudding-i.md)
 - [Gurudi (Nigerian Coconut Biscuit)](../../catalogue/recipes/g/gurudi-nigerian-coconut-biscuit.md)
 - [Misro (Indonesian Palm Sugar Cassava Fritters)](../../catalogue/recipes/m/misro-indonesian-palm-sugar-cassava-fritters.md)
 - [Nigerian Caramelized Coconut](../../catalogue/recipes/n/nigerian-caramelized-coconut.md)
 - [Puttu (Steamed Rice Flour and Coconut)](../../catalogue/recipes/p/puttu-steamed-rice-flour-and-coconut.md)
 - [Toasted Coconut Flakes](../../catalogue/recipes/t/toasted-coconut-flakes.md)
+- [Coconut Cream and Pound Cake with Moscatel (Bienmesabe)](../../catalogue/recipes/c/coconut-cream-and-pound-cake-with-moscatel-bienmesabe.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

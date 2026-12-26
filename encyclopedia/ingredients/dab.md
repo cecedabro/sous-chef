@@ -1,0 +1,46 @@
+# dab
+
+*schar*, fish. Family: dab → fish.
+
+## What it is
+
+Species of fish. Latin: *Limanda limanda*. [Wikipedia](https://en.wikipedia.org/wiki/Common_dab) · [Nederlands](https://nl.wikipedia.org/wiki/Schar) · [Wikidata Q1135526](https://www.wikidata.org/wiki/Q1135526)
+
+## Safety
+
+- heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- allergen: contains fish
+- eaten raw: frozen first, 24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish ([European Union](https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx))
+
+## Nutrition per 100 g
+
+Dab, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 15.7 g |
+| Fat | 1.2 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Sodium | 77 mg |
+| Calcium | 24 mg |
+| Iron | 0.3 mg |
+| Magnesium | 24 mg |
+| Potassium | 350 mg |
+| Zinc | 0.5 mg |
+| Iodine | 30 µg |
+| Selenium | 70 µg |
+| Vitamin E | 0.4 mg |
+| Vitamin C | trace |
+| Vitamin B1 | 0.1 mg |
+| Vitamin B2 | 0.08 mg |
+| Vitamin B3 | 2.3 mg |
+| Vitamin B6 | 0.19 mg |
+| Folate (B9) | 5 µg |
+| Vitamin B12 | 2 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-038. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

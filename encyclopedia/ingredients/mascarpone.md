@@ -2,26 +2,38 @@
 
 *mascarpone*, dairy and egg. 
 
+## What it is
+
+Soft Italian dairy product made by acid-heat coagulation of cream. [Wikipedia](https://en.wikipedia.org/wiki/Mascarpone) · [Nederlands](https://nl.wikipedia.org/wiki/Mascarpone) · [Wikidata Q209889](https://www.wikidata.org/wiki/Q209889)
+
+## Diet
+
+vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
 
 ## Goes with
 
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 7 of our 17 recipes with mascarpone have it, 27.0 times as often as by chance
-- **[cream cheese](../ingredients/cream-cheese.md)**: 4 of our 17 recipes with mascarpone have it, 15.1 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 7 of our 17 recipes with mascarpone have it, 14.9 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 9 of our 17 recipes with mascarpone have it, 13.8 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 7 of our 17 recipes with mascarpone have it, 26.5 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 9 of our 17 recipes with mascarpone have it, 16.1 times as often as by chance
+- **[cream cheese](../ingredients/cream-cheese.md)**: 4 of our 17 recipes with mascarpone have it, 15.2 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 7 of our 17 recipes with mascarpone have it, 15.0 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 17 recipes with mascarpone have it, 3.2 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 17 recipes with mascarpone have it, 2.4 times as often as by chance
 - **[ladyfinger](../ingredients/ladyfinger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
-- **[coffee](../ingredients/coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
+- **[espresso](../ingredients/espresso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
+- **[vin santo](../ingredients/vin-santo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[amaretti](../ingredients/amaretti.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[marsala](../ingredients/marsala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[limoncello](../ingredients/limoncello.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[instant coffee](../ingredients/instant-coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[pasta](../ingredients/pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
-- **[fig](../ingredients/fig.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[fresh pasta](../ingredients/fresh-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[lemon curd](../ingredients/lemon-curd.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -55,17 +67,17 @@ Mascarpone cheese, from cow's milk (as-sold; same food).
 | Folate (B9) | below 5 µg |
 | Vitamin B12 | 0.48 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 19584. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19584. A nutrient that is not listed is not known.
 
 ## Recipes (17)
 
-- [Tiramisu Paninis](../../catalogue/recipes/t/tiramisu-paninis.md)
 - [Mascarpone Chocolate Sauce](../../catalogue/recipes/m/mascarpone-chocolate-sauce.md)
+- [Tiramisu Paninis](../../catalogue/recipes/t/tiramisu-paninis.md)
 - [Cheese Tart](../../catalogue/recipes/c/cheese-tart.md)
 - [Lime and Mascarpone Cheesecake](../../catalogue/recipes/l/lime-and-mascarpone-cheesecake.md)
-- [Pasta Romanov](../../catalogue/recipes/p/pasta-romanov.md)
 - [Tiramisù](../../catalogue/recipes/t/tiramisu.md)
 - [Tiramisu (Non-Alcoholic)](../../catalogue/recipes/t/tiramisu-non-alcoholic.md)
+- [Pasta Romanov](../../catalogue/recipes/p/pasta-romanov.md)
 - [Tiramisu Mousse](../../catalogue/recipes/t/tiramisu-mousse.md)
 
 ---

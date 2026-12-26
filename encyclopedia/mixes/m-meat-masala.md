@@ -9,8 +9,8 @@ Source: [Meat Masala](../../catalogue/recipes/m/meat-masala.md).
 - [Bafat](../mixes/w-bafat.md): shares chili pepper, coriander seed, black pepper, cumin, mustard seed, turmeric, cloves, cinnamon
 - [Xawaash](../mixes/w-xawaash.md): shares coriander seed, black pepper, cumin, turmeric, cloves, cardamom, cinnamon
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares coriander seed, black pepper, cumin, cloves, cardamom, cinnamon
-- [Thuna paha](../mixes/w-thuna-paha.md): shares coriander seed, black pepper, cumin, cloves, cardamom, cinnamon
 - [Advieh](../mixes/w-advieh.md): shares coriander seed, black pepper, cumin, turmeric, cloves, cardamom, cinnamon
+- [Curry powder](../mixes/w-curry-powder.md): shares chili pepper, coriander seed, black pepper, cumin, mustard seed, turmeric, cardamom, cinnamon
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

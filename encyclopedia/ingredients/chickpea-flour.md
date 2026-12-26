@@ -2,21 +2,30 @@
 
 *kikkererwtenmeel*, grain, pasta and bread. 
 
+## What it is
+
+Pulse flour made from ground chickpeas. [Wikipedia](https://en.wikipedia.org/wiki/Gram_flour) · [Wikidata Q651829](https://www.wikidata.org/wiki/Q651829)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[curry leaf](../ingredients/curry-leaf.md)**: 5 of our 24 recipes with chickpea flour have it, 23.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[asafoetida](../ingredients/asafoetida.md)**: 4 of our 24 recipes with chickpea flour have it, 22.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[asafoetida](../ingredients/asafoetida.md)**: 4 of our 24 recipes with chickpea flour have it, 22.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 24 recipes with chickpea flour have it, 14.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[chile powder](../ingredients/chile-powder.md)**: 5 of our 24 recipes with chickpea flour have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[ghee](../ingredients/ghee.md)**: 4 of our 24 recipes with chickpea flour have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[turmeric](../ingredients/turmeric.md)**: 8 of our 24 recipes with chickpea flour have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 4 of our 24 recipes with chickpea flour have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 4 of our 24 recipes with chickpea flour have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[cilantro](../ingredients/cilantro.md)**: 7 of our 24 recipes with chickpea flour have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[cumin](../ingredients/cumin.md)**: 6 of our 24 recipes with chickpea flour have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[ginger](../ingredients/ginger.md)**: 3 of our 24 recipes with chickpea flour have it, 2.8 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 24 recipes with chickpea flour have it, 2.4 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 24 recipes with chickpea flour have it, 2.6 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 3 of our 24 recipes with chickpea flour have it, 2.2 times as often as by chance
 - **[ajwain](../ingredients/ajwain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); not in our own recipes
+- **[guar gum](../ingredients/guar-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[rice flour](../ingredients/rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -61,7 +70,7 @@ Chick pea flour (as-sold; same food).
 | Vitamin B6 | 0.49 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9580. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9580. A nutrient that is not listed is not known.
 
 ## Recipes (24)
 

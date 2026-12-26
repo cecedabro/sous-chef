@@ -2,15 +2,25 @@
 
 *moutazijn*, sauce and condiment. Family: malt vinegar → vinegar.
 
+## What it is
+
+Type of vinegar. [Wikipedia](https://en.wikipedia.org/wiki/Malt_vinegar) · [Nederlands](https://nl.wikipedia.org/wiki/Moutazijn) · [Wikidata Q134933112](https://www.wikidata.org/wiki/Q134933112)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
 
 ## Goes with
 
-- **[adobo sauce](../ingredients/adobo-sauce.md)**: 3 of our 10 recipes with malt vinegar have it, 122.2 times as often as by chance
+- **[adobo sauce](../ingredients/adobo-sauce.md)**: 3 of our 10 recipes with malt vinegar have it, 122.5 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 10 recipes with malt vinegar have it, 8.1 times as often as by chance
+- **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -48,7 +58,7 @@ Vinegar (as-sold; borrowed from vinegar).
 | Folate (B9) | 0 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11018. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11018. A nutrient that is not listed is not known.
 
 ## Recipes (10)
 
@@ -58,8 +68,8 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11018.
 - [Tomato Ketchup](../../catalogue/recipes/t/tomato-ketchup.md)
 - [Vinegar-Pickled Eggs and Onions](../../catalogue/recipes/v/vinegar-pickled-eggs-and-onions.md)
 - [Smoky Chipotle Marinade](../../catalogue/recipes/s/smoky-chipotle-marinade.md)
-- [Fish and Chips](../../catalogue/recipes/f/fish-and-chips.md)
 - [Marinated Mackerel](../../catalogue/recipes/m/marinated-mackerel.md)
+- [Chipotle Fish n' Chips](../../catalogue/recipes/c/chipotle-fish-n-chips.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,21 +2,26 @@
 
 *gerookt paprikapoeder*, spice. Family: smoked paprika → paprika.
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 49 recipes with smoked paprika have it, 22.5 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 5 of our 49 recipes with smoked paprika have it, 22.0 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 5 of our 49 recipes with smoked paprika have it, 22.1 times as often as by chance
 - **[bacon fat](../ingredients/bacon-fat.md)**: 3 of our 49 recipes with smoked paprika have it, 18.7 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 18 of our 49 recipes with smoked paprika have it, 13.9 times as often as by chance
 - **[pork loin](../ingredients/pork-loin.md)**: 3 of our 49 recipes with smoked paprika have it, 13.2 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 18 of our 49 recipes with smoked paprika have it, 12.0 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 18 of our 49 recipes with smoked paprika have it, 12.1 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 33 of our 49 recipes with smoked paprika have it, 11.1 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 11 of our 49 recipes with smoked paprika have it, 10.7 times as often as by chance
 - **[dijon mustard](../ingredients/dijon-mustard.md)**: 6 of our 49 recipes with smoked paprika have it, 9.4 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 8 of our 49 recipes with smoked paprika have it, 7.6 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 8 of our 49 recipes with smoked paprika have it, 7.5 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 12 of our 49 recipes with smoked paprika have it, 6.0 times as often as by chance
 - **[cornmeal](../ingredients/cornmeal.md)**: 4 of our 49 recipes with smoked paprika have it, 5.8 times as often as by chance
 - **[chipotle powder](../ingredients/chipotle-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[manchego](../ingredients/manchego.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## In threes
@@ -34,7 +39,7 @@
 
 ## Nutrition per 100 g
 
-Paprika, powder (dried; borrowed from paprika).
+Paprika, powder (dried; the closest food in the table).
 
 | What | Amount |
 |---|---|
@@ -60,7 +65,7 @@ Paprika, powder (dried; borrowed from paprika).
 | Vitamin B6 | 2.14 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11049. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11049. A nutrient that is not listed is not known.
 
 ## Recipes (49)
 
@@ -69,9 +74,9 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11049.
 - [Honey Apple Marinade](../../catalogue/recipes/h/honey-apple-marinade.md)
 - [Pepper Crusted Flank Steak](../../catalogue/recipes/p/pepper-crusted-flank-steak.md)
 - [Steak Rub](../../catalogue/recipes/s/steak-rub.md)
-- [Crown Roast of Lamb](../../catalogue/recipes/c/crown-roast-of-lamb.md)
 - [Fish Sticks](../../catalogue/recipes/f/fish-sticks.md)
 - [Fry Seasoning for Chicken](../../catalogue/recipes/f/fry-seasoning-for-chicken.md)
+- [Char-Grilled Strip Steak](../../catalogue/recipes/c/char-grilled-strip-steak.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

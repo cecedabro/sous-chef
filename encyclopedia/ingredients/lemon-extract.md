@@ -2,6 +2,10 @@
 
 *citroenextract*, baking and sweet. 
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[egg](../ingredients/egg.md)**: 4 of our 4 recipes with lemon extract have it, 5.1 times as often as by chance
@@ -9,7 +13,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (4)
 

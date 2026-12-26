@@ -2,9 +2,40 @@
 
 *cantharel*, vegetable. 
 
+## What it is
+
+Common name of several species of fungi. [Wikipedia](https://en.wikipedia.org/wiki/Chanterelle) · [Wikidata Q3942018](https://www.wikidata.org/wiki/Q3942018)
+
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Chanterelle or girolle mushroom, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.49 g |
+| Fat | 0.53 g |
+| Saturated fat | 0.5 g |
+| Carbohydrate | 1.77 g |
+| Sugars | 1.16 g |
+| Fibre | 3.8 g |
+| Salt | 0.023 g |
+| Calcium | 15 mg |
+| Iron | 3.47 mg |
+| Magnesium | 13 mg |
+| Potassium | 506 mg |
+| Zinc | 0.71 mg |
+| Iodine | 2.15 µg |
+| Selenium | 0.65 µg |
+| Vitamin D | 5.3 µg |
+| Vitamin E | 0.06 mg |
+| Vitamin C | 5.67 mg |
+| Vitamin B1 | 0.015 mg |
+| Vitamin B2 | 0.22 mg |
+| Vitamin B3 | 4.09 mg |
+| Vitamin B6 | 0.044 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20103. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

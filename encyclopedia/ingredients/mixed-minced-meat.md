@@ -18,7 +18,7 @@
 ## Goes with
 
 - **[cumin](../ingredients/cumin.md)**: 3 of our 12 recipes with mixed minced meat have it, 3.5 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 7 of our 12 recipes with mixed minced meat have it, 3.0 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 7 of our 12 recipes with mixed minced meat have it, 3.3 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 3 of our 12 recipes with mixed minced meat have it, 3.0 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 6 of our 12 recipes with mixed minced meat have it, 2.6 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 4 of our 12 recipes with mixed minced meat have it, 1.7 times as often as by chance
@@ -28,7 +28,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (12)
 

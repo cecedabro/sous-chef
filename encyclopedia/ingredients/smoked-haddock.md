@@ -9,7 +9,7 @@
 
 ## Goes with
 
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 3 recipes with smoked haddock have it, 24.1 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 3 recipes with smoked haddock have it, 24.2 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
@@ -17,7 +17,36 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Haddock, flesh only, smoked, raw (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 19.7 g |
+| Fat | 0.5 g |
+| Saturated fat | 0.08 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Sodium | 420 mg |
+| Calcium | 22 mg |
+| Iron | 0.15 mg |
+| Magnesium | 23 mg |
+| Potassium | 240 mg |
+| Zinc | 0.4 mg |
+| Iodine | 196 µg |
+| Selenium | 38 µg |
+| Vitamin A | trace |
+| Vitamin D | trace |
+| Vitamin E | 0.7 mg |
+| Vitamin C | trace |
+| Vitamin B1 | 0.1 mg |
+| Vitamin B2 | 0.13 mg |
+| Vitamin B3 | 5.7 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (B9) | 7 µg |
+| Vitamin B12 | 2.1 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-492. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

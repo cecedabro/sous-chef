@@ -2,53 +2,65 @@
 
 *gedroogde pruim*, fruit. 
 
+## What it is
+
+Fruit. [Wikipedia](https://en.wikipedia.org/wiki/Prune) · [Wikidata Q6766526](https://www.wikidata.org/wiki/Q6766526)
+
+## What it weighs
+
+decilitre: about 75 g, piece: about 8 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Prunes".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
+- **[armagnac](../ingredients/armagnac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[dried fig](../ingredients/dried-fig.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[goose](../ingredients/goose.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[apple](../ingredients/apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[dried apple](../ingredients/dried-apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[lamb shoulder](../ingredients/lamb-shoulder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[port](../ingredients/port.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[date](../ingredients/date.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[chestnut](../ingredients/chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
-Prune, pitted (dried; same food).
+Prunes (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.63 g |
-| Fat | 0.4 g |
-| Saturated fat | 0.16 g |
-| Carbohydrate | 55.4 g |
-| Sugars | 38.1 g |
-| Fibre | 5.1 g |
-| Salt | below 0.013 g |
-| Calcium | 50 mg |
-| Iron | 0.38 mg |
-| Magnesium | 30 mg |
-| Potassium | 610 mg |
-| Zinc | 0.28 mg |
-| Iodine | 1.1 µg |
-| Selenium | below 20 µg |
-| Vitamin A | 32.8 µg |
-| Vitamin D | below 0.25 µg |
-| Vitamin E | 0.41 mg |
-| Vitamin K1 | 12.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.029 mg |
-| Vitamin B2 | 0.034 mg |
-| Vitamin B3 | 0.43 mg |
-| Vitamin B6 | 0.25 mg |
+| Protein | 2.3 g |
+| Fat | 0.3 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 36.5 g |
+| Sugars | 36.5 g |
+| Fibre | 5 g |
+| Salt | 0 g |
+| Calcium | 64 mg |
+| Iron | 1.4 mg |
+| Magnesium | 36 mg |
+| Potassium | 734 mg |
+| Zinc | 0.4 mg |
+| Iodine | 2 µg |
+| Selenium | 0 µg |
+| Vitamin A | 32 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.1 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.03 mg |
+| Vitamin B2 | 0.03 mg |
+| Vitamin B3 | 2.7 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (B9) | 1 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13042. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.552. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

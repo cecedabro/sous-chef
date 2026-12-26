@@ -2,6 +2,18 @@
 
 *sla*, vegetable. 
 
+## What it is
+
+Species of plant in the family Asteraceae. Latin: *Lactuca sativa*. [Wikipedia](https://en.wikipedia.org/wiki/Lettuce) · [Nederlands](https://nl.wikipedia.org/wiki/Sla) · [Wikidata Q83193](https://www.wikidata.org/wiki/Q83193)
+
+## What it weighs
+
+decilitre: about 25 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Lettuce leaves, Norwegian, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,30 +24,30 @@
 
 ## Goes with
 
-- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 33 recipes with lettuce have it, 66.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 33 recipes with lettuce have it, 66.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[black olive](../ingredients/black-olive.md)**: 5 of our 33 recipes with lettuce have it, 21.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 11 of our 33 recipes with lettuce have it, 18.5 times as often as by chance
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 33 recipes with lettuce have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 11 of our 33 recipes with lettuce have it, 18.6 times as often as by chance
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 33 recipes with lettuce have it, 17.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[cucumber](../ingredients/cucumber.md)**: 8 of our 33 recipes with lettuce have it, 16.8 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: 4 of our 33 recipes with lettuce have it, 13.1 times as often as by chance
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 4 of our 33 recipes with lettuce have it, 10.1 times as often as by chance
 - **[cabbage](../ingredients/cabbage.md)**: 4 of our 33 recipes with lettuce have it, 9.7 times as often as by chance
-- **[bread](../ingredients/bread.md)**: 3 of our 33 recipes with lettuce have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[bread](../ingredients/bread.md)**: 3 of our 33 recipes with lettuce have it, 8.3 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 4 of our 33 recipes with lettuce have it, 6.2 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 16 of our 33 recipes with lettuce have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cheddar](../ingredients/cheddar.md)**: 3 of our 33 recipes with lettuce have it, 5.7 times as often as by chance
+- **[cheddar](../ingredients/cheddar.md)**: 3 of our 33 recipes with lettuce have it, 5.8 times as often as by chance
 - **[taco shell](../ingredients/taco-shell.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[guacamole](../ingredients/guacamole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[tortilla chips](../ingredients/tortilla-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[salsa](../ingredients/salsa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
-- **[turkey](../ingredients/turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[turkey breast](../ingredients/turkey-breast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[rice vermicelli](../ingredients/rice-vermicelli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[croissant](../ingredients/croissant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[veggie burger](../ingredients/veggie-burger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[flour tortilla](../ingredients/flour-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[hamburger patty](../ingredients/hamburger-patty.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
@@ -49,7 +61,7 @@
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 3 of 52 recipes
-- [american](../cuisines/american.md): in 8 of 491 recipes
+- [american](../cuisines/american.md): in 8 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -82,7 +94,7 @@ Lettuce, raw (raw; same food).
 | Vitamin B6 | 0.091 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20031. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20031. A nutrient that is not listed is not known.
 
 ## Recipes (33)
 
@@ -90,9 +102,9 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20031.
 - [BLT Sandwich](../../catalogue/recipes/b/blt-sandwich.md)
 - [Turkey and Bacon Salad](../../catalogue/recipes/t/turkey-and-bacon-salad.md)
 - [Simple Chicken Salad](../../catalogue/recipes/s/simple-chicken-salad.md)
-- [Zucchini Salad](../../catalogue/recipes/z/zucchini-salad.md)
 - [Chalupa](../../catalogue/recipes/c/chalupa.md)
 - [Ploughman's Sandwich](../../catalogue/recipes/p/ploughman-s-sandwich.md)
+- [Zucchini Salad](../../catalogue/recipes/z/zucchini-salad.md)
 - [Mozzarella Tuna Melts](../../catalogue/recipes/m/mozzarella-tuna-melts.md)
 
 ---

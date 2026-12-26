@@ -2,21 +2,30 @@
 
 *tomatenpuree*, sauce and condiment. 
 
+## What it is
+
+Paste made from tomatoes. [Wikipedia](https://en.wikipedia.org/wiki/Tomato_paste) · [Nederlands](https://nl.wikipedia.org/wiki/Tomatenpuree) · [Wikidata Q1499073](https://www.wikidata.org/wiki/Q1499073)
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
+- **[brown lentil](../ingredients/brown-lentil.md)**: 3 of our 136 recipes with tomato paste have it, 20.3 times as often as by chance
+- **[italian sausage](../ingredients/italian-sausage.md)**: 4 of our 136 recipes with tomato paste have it, 13.5 times as often as by chance
 - **[squash](../ingredients/squash.md)**: 3 of our 136 recipes with tomato paste have it, 11.6 times as often as by chance
-- **[lentil](../ingredients/lentil.md)**: 4 of our 136 recipes with tomato paste have it, 10.8 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 6 of our 136 recipes with tomato paste have it, 10.1 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 6 of our 136 recipes with tomato paste have it, 9.5 times as often as by chance
 - **[malt vinegar](../ingredients/malt-vinegar.md)**: 3 of our 136 recipes with tomato paste have it, 8.1 times as often as by chance
+- **[stewing beef](../ingredients/stewing-beef.md)**: 3 of our 136 recipes with tomato paste have it, 7.4 times as often as by chance
 - **[red wine](../ingredients/red-wine.md)**: 12 of our 136 recipes with tomato paste have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[okra](../ingredients/okra.md)**: 7 of our 136 recipes with tomato paste have it, 7.0 times as often as by chance
-- **[stewing beef](../ingredients/stewing-beef.md)**: 4 of our 136 recipes with tomato paste have it, 6.3 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: 12 of our 136 recipes with tomato paste have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[beef stock](../ingredients/beef-stock.md)**: 12 of our 136 recipes with tomato paste have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[ricotta](../ingredients/ricotta.md)**: 6 of our 136 recipes with tomato paste have it, 5.8 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 13 of our 136 recipes with tomato paste have it, 5.2 times as often as by chance
+- **[long grain rice](../ingredients/long-grain-rice.md)**: 4 of our 136 recipes with tomato paste have it, 5.7 times as often as by chance
 - **[chickpea](../ingredients/chickpea.md)**: 6 of our 136 recipes with tomato paste have it, 5.2 times as often as by chance
-- **[zucchini](../ingredients/zucchini.md)**: 4 of our 136 recipes with tomato paste have it, 5.1 times as often as by chance
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
@@ -69,18 +78,18 @@ Tomato paste, concentrated, canned (tinned; same food).
 | Folate (B9) | 58 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20068. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20068. A nutrient that is not listed is not known.
 
 ## Recipes (136)
 
 - [Espagnole Sauce (Escoffier)](../../catalogue/recipes/e/espagnole-sauce-escoffier.md)
 - [Smoky Chipotle Hot Sauce](../../catalogue/recipes/s/smoky-chipotle-hot-sauce.md)
 - [Eärgon Salsa](../../catalogue/recipes/e/eargon-salsa.md)
-- [Penne with Hearty Meat Sauce](../../catalogue/recipes/p/penne-with-hearty-meat-sauce.md)
 - [Tomato Juice](../../catalogue/recipes/t/tomato-juice.md)
 - [Turkey Wrap](../../catalogue/recipes/t/turkey-wrap.md)
 - [Barbecue Ribs](../../catalogue/recipes/b/barbecue-ribs.md)
 - [Mexican Habanero Hot Sauce](../../catalogue/recipes/m/mexican-habanero-hot-sauce.md)
+- [Penne with Hearty Meat Sauce](../../catalogue/recipes/p/penne-with-hearty-meat-sauce.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

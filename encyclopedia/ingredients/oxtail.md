@@ -2,6 +2,10 @@
 
 *ossenstaart*, meat. Family: oxtail → beef.
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -36,7 +40,7 @@ Beef, oxtail, raw (raw; same food).
 | Selenium | 5.45 µg |
 | Vitamin B12 | 1.47 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 6311. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6311. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

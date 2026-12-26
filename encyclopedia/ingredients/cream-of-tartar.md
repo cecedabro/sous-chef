@@ -2,14 +2,18 @@
 
 *wijnsteenpoeder*, baking and sweet. 
 
+## What it is
+
+Potassium acid salt of tartaric acid. [Wikipedia](https://en.wikipedia.org/wiki/Potassium_bitartrate) · [Nederlands](https://nl.wikipedia.org/wiki/Kaliumwaterstoftartraat) · [Wikidata Q18745](https://www.wikidata.org/wiki/Q18745)
+
 ## Goes with
 
 - **[egg white](../ingredients/egg-white.md)**: 7 of our 27 recipes with cream of tartar have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[shortening](../ingredients/shortening.md)**: 6 of our 27 recipes with cream of tartar have it, 13.4 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: 10 of our 27 recipes with cream of tartar have it, 10.4 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 27 recipes with cream of tartar have it, 4.9 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 27 recipes with cream of tartar have it, 3.6 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 8 of our 27 recipes with cream of tartar have it, 3.6 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 27 recipes with cream of tartar have it, 3.5 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 27 recipes with cream of tartar have it, 3.5 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 5 of our 27 recipes with cream of tartar have it, 3.1 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 16 of our 27 recipes with cream of tartar have it, 3.0 times as often as by chance
@@ -21,15 +25,43 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Cream of tartar (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Sodium | 0 mg |
+| Calcium | 0 mg |
+| Iron | 0 mg |
+| Magnesium | 0 mg |
+| Potassium | 20780 mg |
+| Zinc | 0 mg |
+| Iodine | 0 µg |
+| Selenium | 0 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-358. A nutrient that is not listed is not known.
 
 ## Recipes (27)
 
 - [Royal Icing](../../catalogue/recipes/r/royal-icing.md)
 - [Acid Drops](../../catalogue/recipes/a/acid-drops.md)
-- [Meringues with Roasted Raspberries and Hazelnut Creme Anglaise](../../catalogue/recipes/m/meringues-with-roasted-raspberries-and-hazelnut-creme-anglaise.md)
 - [French Meringue](../../catalogue/recipes/f/french-meringue.md)
 - [Meringue Cookies with Chocolate Chips](../../catalogue/recipes/m/meringue-cookies-with-chocolate-chips.md)
+- [Meringues with Roasted Raspberries and Hazelnut Creme Anglaise](../../catalogue/recipes/m/meringues-with-roasted-raspberries-and-hazelnut-creme-anglaise.md)
 - [Molasses Taffy](../../catalogue/recipes/m/molasses-taffy.md)
 - [Sunshine Cake](../../catalogue/recipes/s/sunshine-cake.md)
 - [Fruit Whip](../../catalogue/recipes/f/fruit-whip.md)

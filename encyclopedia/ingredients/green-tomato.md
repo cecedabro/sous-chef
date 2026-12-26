@@ -2,8 +2,14 @@
 
 *groene tomaat*, vegetable. Family: green tomato → tomato.
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
+- **[remoulade](../ingredients/remoulade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[cornmeal](../ingredients/cornmeal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
@@ -37,7 +43,7 @@ Tomato, green, raw (raw; same food).
 | Vitamin B6 | 0.081 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20119. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20119. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

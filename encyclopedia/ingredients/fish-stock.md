@@ -2,6 +2,10 @@
 
 *visbouillon*, stock and soup. Family: fish stock → stock.
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain celery
@@ -9,44 +13,51 @@
 
 ## Goes with
 
-- **[celery](../ingredients/celery.md)**: 3 of our 10 recipes with fish stock have it, 9.0 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 3 of our 10 recipes with fish stock have it, 7.3 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 10 recipes with fish stock have it, 5.0 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 10 recipes with fish stock have it, 5.0 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 4 of our 10 recipes with fish stock have it, 4.8 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 10 recipes with fish stock have it, 1.9 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 10 recipes with fish stock have it, 1.6 times as often as by chance
-- **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
+- **[carrot](../ingredients/carrot.md)**: 3 of our 9 recipes with fish stock have it, 5.6 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 3 of our 9 recipes with fish stock have it, 4.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 9 recipes with fish stock have it, 2.1 times as often as by chance
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
-- **[fish](../ingredients/fish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
+- **[monkfish](../ingredients/monkfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[cockle](../ingredients/cockle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[red snapper](../ingredients/red-snapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
+- **[fish](../ingredients/fish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[sea bass](../ingredients/sea-bass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[smoked haddock](../ingredients/smoked-haddock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[cod](../ingredients/cod.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[shrimp](../ingredients/shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[grouper](../ingredients/grouper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 491 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Fish stock, ready to eat, prepacked (as-sold; same food).
 
-## Recipes (10)
+| What | Amount |
+|---|---|
+| Protein | 5.1 g |
+| Fat | 2 g |
+| Saturated fat | 1.2 g |
+| Carbohydrate | 3.8 g |
+| Sugars | 1.8 g |
+| Salt | 2.36 g |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11303. A nutrient that is not listed is not known.
+
+## Recipes (9)
 
 - [Baked Lemon Thyme Halibut](../../catalogue/recipes/b/baked-lemon-thyme-halibut.md)
 - [Poached Salmon with wild Huckleberries](../../catalogue/recipes/p/poached-salmon-with-wild-huckleberries.md)
 - [Garlic Mayonnaise made with Bread and Fish Stock (Rouille)](../../catalogue/recipes/g/garlic-mayonnaise-made-with-bread-and-fish-stock-rouille.md)
 - [Halibut Cheek Stir-Fry](../../catalogue/recipes/h/halibut-cheek-stir-fry.md)
-- [Smoked Salmon Chowder](../../catalogue/recipes/s/smoked-salmon-chowder.md)
 - [Waterzooi](../../catalogue/recipes/w/waterzooi.md)
-- [Seafood Risotto](../../catalogue/recipes/s/seafood-risotto.md)
+- [Smoked Salmon Chowder](../../catalogue/recipes/s/smoked-salmon-chowder.md)
 - [Zambian Fish Stew](../../catalogue/recipes/z/zambian-fish-stew.md)
+- [Seafood Risotto](../../catalogue/recipes/s/seafood-risotto.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

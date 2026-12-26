@@ -2,13 +2,22 @@
 
 *fenegriekblad*, herb. 
 
+## What it is
+
+Herb from Trigonella foenum-graecum. [Wikidata Q104054829](https://www.wikidata.org/wiki/Q104054829)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 6 recipes with fenugreek leaf have it, 43.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[chile powder](../ingredients/chile-powder.md)**: 4 of our 6 recipes with fenugreek leaf have it, 31.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 6 recipes with fenugreek leaf have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[potato](../ingredients/potato.md)**: 3 of our 6 recipes with fenugreek leaf have it, 8.0 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 4 of our 6 recipes with fenugreek leaf have it, 31.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 6 recipes with fenugreek leaf have it, 17.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[potato](../ingredients/potato.md)**: 3 of our 6 recipes with fenugreek leaf have it, 8.1 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 3 of our 6 recipes with fenugreek leaf have it, 6.1 times as often as by chance
+- **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 2 of our own recipes
 - **[ajwain](../ingredients/ajwain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
@@ -16,11 +25,10 @@
 - **[cream](../ingredients/cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
+- **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[cumin](../ingredients/cumin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
-- **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
-- **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 
 ## In threes
 
@@ -40,7 +48,27 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Fenugreek leaves, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 4.6 g |
+| Fat | 0.2 g |
+| Carbohydrate | 4.8 g |
+| Sodium | 76 mg |
+| Calcium | 140 mg |
+| Iron | 8.8 mg |
+| Magnesium | 59 mg |
+| Potassium | 31 mg |
+| Vitamin A | 893 µg |
+| Vitamin D | 0 µg |
+| Vitamin C | 91 mg |
+| Vitamin B1 | 0.12 mg |
+| Vitamin B2 | 0.28 mg |
+| Vitamin B3 | 1.4 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-243. A nutrient that is not listed is not known.
 
 ## Recipes (6)
 

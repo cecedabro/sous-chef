@@ -2,6 +2,18 @@
 
 *melk*, dairy and egg. 
 
+## What it is
+
+White liquid produced by the mammary glands of mammals. [Wikipedia](https://en.wikipedia.org/wiki/Milk) · [Nederlands](https://nl.wikipedia.org/wiki/Melk_%28drank%29) · [Wikidata Q8495](https://www.wikidata.org/wiki/Q8495)
+
+## What it weighs
+
+decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Milk, unspecified".
+
+## Diet
+
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
@@ -16,26 +28,29 @@
 
 ## Goes with
 
-- **[whipped topping](../ingredients/whipped-topping.md)**: 4 of our 445 recipes with milk have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[almond extract](../ingredients/almond-extract.md)**: 6 of our 445 recipes with milk have it, 4.5 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 4 of our 445 recipes with milk have it, 4.1 times as often as by chance
-- **[pistachio](../ingredients/pistachio.md)**: 9 of our 445 recipes with milk have it, 4.1 times as often as by chance
-- **[macaroni](../ingredients/macaroni.md)**: 5 of our 445 recipes with milk have it, 4.1 times as often as by chance
-- **[instant coffee](../ingredients/instant-coffee.md)**: 6 of our 445 recipes with milk have it, 4.1 times as often as by chance
-- **[chocolate sprinkles](../ingredients/chocolate-sprinkles.md)**: 3 of our 445 recipes with milk have it, 4.1 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 96 of our 445 recipes with milk have it, 3.6 times as often as by chance
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 10 of our 445 recipes with milk have it, 3.4 times as often as by chance
-- **[yeast](../ingredients/yeast.md)**: 17 of our 445 recipes with milk have it, 3.3 times as often as by chance
-- **[buttermilk](../ingredients/buttermilk.md)**: 17 of our 445 recipes with milk have it, 3.3 times as often as by chance
-- **[orange blossom water](../ingredients/orange-blossom-water.md)**: 4 of our 445 recipes with milk have it, 3.3 times as often as by chance
-- **[cream cheese](../ingredients/cream-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 5 of our own recipes
+- **[whipped topping](../ingredients/whipped-topping.md)**: 4 of our 410 recipes with milk have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[instant coffee](../ingredients/instant-coffee.md)**: 6 of our 410 recipes with milk have it, 6.0 times as often as by chance
+- **[quick oats](../ingredients/quick-oats.md)**: 3 of our 410 recipes with milk have it, 5.4 times as often as by chance
+- **[almond extract](../ingredients/almond-extract.md)**: 6 of our 410 recipes with milk have it, 4.9 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 4 of our 410 recipes with milk have it, 4.5 times as often as by chance
+- **[pistachio](../ingredients/pistachio.md)**: 9 of our 410 recipes with milk have it, 4.5 times as often as by chance
+- **[macaroni](../ingredients/macaroni.md)**: 5 of our 410 recipes with milk have it, 4.5 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 92 of our 410 recipes with milk have it, 3.7 times as often as by chance
+- **[raspberry jam](../ingredients/raspberry-jam.md)**: 3 of our 410 recipes with milk have it, 3.4 times as often as by chance
+- **[cashew](../ingredients/cashew.md)**: 9 of our 410 recipes with milk have it, 3.4 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 14 of our 410 recipes with milk have it, 3.3 times as often as by chance
+- **[lard](../ingredients/lard.md)**: 7 of our 410 recipes with milk have it, 3.3 times as often as by chance
+- **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
+- **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[wafer](../ingredients/wafer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[shortbread](../ingredients/shortbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[cream cheese](../ingredients/cream-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 4 of our own recipes
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
-- **[emmental](../ingredients/emmental.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 13 of our own recipes
+- **[whole wheat bread](../ingredients/whole-wheat-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[half and half](../ingredients/half-and-half.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[cherry pie filling](../ingredients/cherry-pie-filling.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[peanut butter](../ingredients/peanut-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 5 of our own recipes
+- **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## Cuisines that use it most
 
@@ -73,18 +88,18 @@ Milk, semi-skimmed (average) (as-sold; same food).
 | Vitamin B6 | 0.031 mg |
 | Vitamin B12 | 0.18 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 19033. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19033. A nutrient that is not listed is not known.
 
-## Recipes (445)
+## Recipes (410)
 
 - [Café au Lait](../../catalogue/recipes/c/cafe-au-lait.md)
 - [Cookies and Milk](../../catalogue/recipes/c/cookies-and-milk.md)
 - [Dud Patti (Milk Tea)](../../catalogue/recipes/d/dud-patti-milk-tea.md)
 - [Plain Kefir](../../catalogue/recipes/p/plain-kefir.md)
-- [Super Foamy Milkshake](../../catalogue/recipes/s/super-foamy-milkshake.md)
 - [Traditional British Brewed Tea](../../catalogue/recipes/t/traditional-british-brewed-tea.md)
-- [Dirt Pudding](../../catalogue/recipes/d/dirt-pudding.md)
 - [Egg Wash](../../catalogue/recipes/e/egg-wash.md)
+- [Figgie 'obbin (Cornish Raisin Pastry)](../../catalogue/recipes/f/figgie-obbin-cornish-raisin-pastry.md)
+- [Nigerian Coco Pops](../../catalogue/recipes/n/nigerian-coco-pops.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

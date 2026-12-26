@@ -1,6 +1,10 @@
 # chicken drumstick
 
-*kippenpoot*, meat. Family: chicken drumstick → chicken.
+*drumstick*, meat. Family: chicken drumstick → chicken.
+
+## What it weighs
+
+piece: about 70 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Chicken, drumstick, with skin, raw".
 
 ## Safety
 
@@ -37,15 +41,12 @@ Chicken, drumstick, raw (raw; same food).
 | Folate (B9) | 3 µg |
 | Vitamin B12 | 0.53 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 36022. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36022. A nutrient that is not listed is not known.
 
-## Recipes (5)
+## Recipes (2)
 
 - [Cola BBQ Chicken](../../catalogue/recipes/c/cola-bbq-chicken.md)
-- [Sweet Maple Barbecue Chicken](../../catalogue/recipes/s/sweet-maple-barbecue-chicken.md)
 - [Roasted Spiced Chicken Drumsticks](../../catalogue/recipes/r/roasted-spiced-chicken-drumsticks.md)
-- [Coconut Chicken](../../catalogue/recipes/c/coconut-chicken.md)
-- [Smoked Garlic Chicken](../../catalogue/recipes/s/smoked-garlic-chicken.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

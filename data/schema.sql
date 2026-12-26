@@ -42,6 +42,7 @@ CREATE TABLE allergen (
   allergen TEXT NOT NULL CHECK (allergen IN ('gluten','crustacean','egg','fish','peanut','soy','milk','nut',
     'celery','mustard','sesame','sulphite','lupin','mollusc')),
   level TEXT NOT NULL CHECK (level IN ('contains','may_contain')),
+  source_id TEXT REFERENCES source(id),     -- NULL: only our own draft. Else: this source says so too
   PRIMARY KEY (ingredient_id, allergen));
 
 CREATE TABLE recipe (
@@ -97,7 +98,21 @@ CREATE TABLE nutrition_value (
   PRIMARY KEY (code, nutrient));
 CREATE TABLE nutrition_link (
   ingredient_id TEXT NOT NULL REFERENCES ingredient(id), state TEXT NOT NULL, code TEXT NOT NULL REFERENCES nutrition_food(code),
-  match TEXT NOT NULL CHECK (match IN ('same','close')), PRIMARY KEY (ingredient_id, state));
+  match TEXT NOT NULL CHECK (match IN ('same','close')), PRIMARY KEY (ingredient_id, state, code));
+-- What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
+CREATE TABLE portion (
+  ingredient_id TEXT NOT NULL REFERENCES ingredient(id), unit TEXT NOT NULL, grams REAL NOT NULL CHECK (grams > 0), code TEXT NOT NULL REFERENCES nutrition_food(code),
+  PRIMARY KEY (ingredient_id, unit));
+
+-- What it is, outside our own list. The number links to Wikidata, which links to everything else.
+CREATE TABLE identity (
+  ingredient_id TEXT PRIMARY KEY REFERENCES ingredient(id), wikidata TEXT NOT NULL, label TEXT, description TEXT, latin TEXT, article_en TEXT, article_nl TEXT,
+  dutch_name TEXT CHECK (dutch_name IN ('confirmed','differs')), source_id TEXT NOT NULL REFERENCES source(id));
+
+-- Vegan or vegetarian, by the source. No row = unknown.
+CREATE TABLE diet (
+  ingredient_id TEXT NOT NULL REFERENCES ingredient(id), diet TEXT NOT NULL CHECK (diet IN ('vegan','vegetarian')), answer TEXT NOT NULL CHECK (answer IN ('yes','no','maybe')),
+  source_id TEXT NOT NULL REFERENCES source(id), PRIMARY KEY (ingredient_id, diet));
 
 -- Spice mixtures, marinades and flavour bases. A share only when the source gives amounts we can compare; otherwise the source only names the ingredient.
 CREATE TABLE mix (id TEXT PRIMARY KEY, title TEXT NOT NULL, kind TEXT NOT NULL CHECK (kind IN ('recipe','article')), file TEXT NOT NULL, source_id TEXT NOT NULL REFERENCES source(id));

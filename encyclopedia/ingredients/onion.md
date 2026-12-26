@@ -2,6 +2,18 @@
 
 *ui*, vegetable. 
 
+## What it is
+
+Species of plant. Latin: *Allium cepa*. [Wikipedia](https://en.wikipedia.org/wiki/Onion) · [Nederlands](https://nl.wikipedia.org/wiki/Ui_%28plant%29) · [Wikidata Q23485](https://www.wikidata.org/wiki/Q23485)
+
+## What it weighs
+
+piece: about 160 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Onion, Norwegian, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -14,28 +26,32 @@
 ## Goes with
 
 - **[watercress](../ingredients/watercress.md)**: 3 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[lentil](../ingredients/lentil.md)**: 6 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[chicken carcass](../ingredients/chicken-carcass.md)**: 3 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[catfish](../ingredients/catfish.md)**: 3 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[african eggplant](../ingredients/african-eggplant.md)**: 3 of our 886 recipes with onion have it, 4.1 times as often as by chance
 - **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 886 recipes with onion have it, 4.1 times as often as by chance
 - **[scent leaf](../ingredients/scent-leaf.md)**: 5 of our 886 recipes with onion have it, 4.1 times as often as by chance
 - **[salt pork](../ingredients/salt-pork.md)**: 5 of our 886 recipes with onion have it, 4.1 times as often as by chance
 - **[lima bean](../ingredients/lima-bean.md)**: 5 of our 886 recipes with onion have it, 4.1 times as often as by chance
-- **[lentil](../ingredients/lentil.md)**: 10 of our 886 recipes with onion have it, 4.1 times as often as by chance
 - **[goat](../ingredients/goat.md)**: 7 of our 886 recipes with onion have it, 4.1 times as often as by chance
 - **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 886 recipes with onion have it, 4.1 times as often as by chance
 - **[culantro](../ingredients/culantro.md)**: 4 of our 886 recipes with onion have it, 4.1 times as often as by chance
-- **[chicken carcass](../ingredients/chicken-carcass.md)**: 3 of our 886 recipes with onion have it, 4.1 times as often as by chance
-- **[catfish](../ingredients/catfish.md)**: 3 of our 886 recipes with onion have it, 4.1 times as often as by chance
-- **[black cardamom](../ingredients/black-cardamom.md)**: 4 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
+- **[speck](../ingredients/speck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 20 of our own recipes
-- **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
+- **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[dill seed](../ingredients/dill-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 104 of our own recipes
+- **[dried mushroom](../ingredients/dried-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
 ## In spice mixes and flavour bases
 
-[Awaze](../mixes/w-awaze.md), [Bouquet garni](../mixes/w-bouquet-garni.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Epis](../mixes/w-epis.md), [Hawaij](../mixes/w-hawaij.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mirepoix](../mixes/w-mirepoix.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Seasoned Pepper](../mixes/s-seasoned-pepper.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Sofrito](../mixes/w-sofrito.md), [Spice mix](../mixes/w-spice-mix.md), [Tandoori masala](../mixes/w-tandoori-masala.md), [Vadouvan](../mixes/w-vadouvan.md), [Vegeta (condiment)](../mixes/w-vegeta-condiment.md)
+[Awaze](../mixes/w-awaze.md), [Bouquet garni](../mixes/w-bouquet-garni.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Epis](../mixes/w-epis.md), [Hawaij](../mixes/w-hawaij.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mirepoix](../mixes/w-mirepoix.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Seasoned Pepper](../mixes/s-seasoned-pepper.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Sofrito](../mixes/w-sofrito.md), [Tandoori masala](../mixes/w-tandoori-masala.md), [Vadouvan](../mixes/w-vadouvan.md), [Vegeta (condiment)](../mixes/w-vegeta-condiment.md)
 
 ## Cuisines that use it most
 
@@ -76,7 +92,7 @@ Onion, raw (raw; same food).
 | Vitamin B6 | 0.1 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20034. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20034. A nutrient that is not listed is not known.
 
 ## Recipes (886)
 

@@ -2,6 +2,10 @@
 
 *rode currypasta*, sauce and condiment. Family: red curry paste → curry paste.
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain crustacean
@@ -9,7 +13,6 @@
 
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 5 recipes with red curry paste have it, 3.1 times as often as by chance
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
@@ -17,11 +20,11 @@
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[jasmine rice](../ingredients/jasmine-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[basmati rice](../ingredients/basmati-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[basil](../ingredients/basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -29,7 +32,31 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Curry paste (as-sold; borrowed from curry paste).
+
+| What | Amount |
+|---|---|
+| Protein | 4.7 g |
+| Fat | 21.3 g |
+| Saturated fat | 2 g |
+| Carbohydrate | 11.3 g |
+| Sugars | 7 g |
+| Fibre | 7 g |
+| Salt | 3.8 g |
+| Calcium | 150 mg |
+| Iron | 12.8 mg |
+| Magnesium | 75 mg |
+| Potassium | 520 mg |
+| Zinc | 0.8 mg |
+| Iodine | 0.5 µg |
+| Vitamin D | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.09 mg |
+| Vitamin B2 | 0.13 mg |
+| Vitamin B3 | 1.8 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.131. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

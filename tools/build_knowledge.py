@@ -3,7 +3,7 @@
 
 Every dataset has a card in data/sources/<id>/source.yaml. Its files are checked first and never changed.
 """
-import collections, csv, hashlib, json, math, re, sqlite3, sys
+import collections, csv, gzip, hashlib, json, math, re, sqlite3, sys
 from pathlib import Path
 import yaml
 
@@ -63,8 +63,109 @@ def add_nutrition(db):
             if v in ('-', ''): continue
             note = 'trace' if v == 'traces' else 'below' if v.startswith('<') else None
             db.execute('INSERT INTO nutrition_value VALUES (?,?,?,?)', (str(r[6]), i, 0 if note == 'trace' else float(v.lstrip('< ')), note))
-    links = csv.DictReader(l for l in (ROOT/'data/links/ciqual.csv').open(encoding='utf-8') if not l.startswith('#'))
-    db.executemany('INSERT INTO nutrition_link VALUES (?,?,?,?)', [(r['ingredient'], r['state'], r['food_code'], r['match']) for r in links])
+    add_nutrition_links(db, 'ciqual')
+
+def add_nutrition_links(db, src, prefix=''):
+    rows = csv.DictReader(l for l in (ROOT/f'data/links/{src}.csv').open(encoding='utf-8') if not l.startswith('#'))
+    db.executemany('INSERT INTO nutrition_link VALUES (?,?,?,?)', [(r['ingredient'], r['state'], prefix + r['food_code'], r['match']) for r in rows])
+
+# The other tables use other names for the same nutrient. Left: theirs, right: ours (from CIQUAL). A nutrient that is counted in another way is left out.
+NORWAY = {'Vann': 'water', 'Fett': 'fat', 'Mettet': 'fa-saturated', 'Enumet': 'fa-mono', 'Flerum': 'fa-poly', 'Kolest': 'cholesterol', 'Karbo': 'carbohydrate', 'Stivel': 'starch', 'Mono+Di': 'sugars', 'Fiber': 'fibres', 'Protein': 'protein',
+          'NaCl': 'salt', 'Alko': 'alcohol', 'Vit A RE': 'vitamin-a-activity-retinol-equivalent', 'Retinol': 'retinol', 'B-karo': 'beta-carotene', 'Vit D': 'vitamin-d', 'Vit E': 'vitamin-e', 'Vit B1': 'vitamin-b1-or-thiamin',
+          'Vit B2': 'vitamin-b2-or-riboflavin', 'Niacin': 'vitamin-b3-or-niacin', 'Vit B6': 'vitamin-b6', 'Folat': 'vitamin-b9-or-total-folates', 'Vit B12': 'vitamin-b12', 'Vit C': 'vitamin-c', 'Ca': 'calcium', 'Fe': 'iron', 'Na': 'sodium',
+          'K': 'potassium', 'Mg': 'magnesium', 'Zn': 'zinc', 'Se': 'selenium', 'Cu': 'copper', 'P': 'phosphorus', 'I': 'iodine'}
+COFID = {'WATER': 'water', 'PROT': 'protein', 'FAT': 'fat', 'CHO': 'carbohydrate', 'KCALS': 'energy-regulation-eu-no-1169-2011-kcal', 'KJ': 'energy-regulation-eu-no-1169-2011-kj', 'STAR': 'starch', 'TOTSUG': 'sugars', 'ALCO': 'alcohol',
+         'AOACFIB': 'fibres', 'SATFOD': 'fa-saturated', 'MONOFOD': 'fa-mono', 'POLYFOD': 'fa-poly', 'CHOL': 'cholesterol', 'NA': 'sodium', 'K': 'potassium', 'CA': 'calcium', 'MG': 'magnesium', 'P': 'phosphorus', 'FE': 'iron', 'CU': 'copper',
+         'ZN': 'zinc', 'CL': 'chloride', 'MN': 'manganese', 'SE': 'selenium', 'I': 'iodine', 'RET': 'retinol', 'RETEQU': 'vitamin-a-activity-retinol-equivalent', 'VITD': 'vitamin-d', 'VITE': 'vitamin-e', 'VITK1': 'vitamin-k1',
+         'THIA': 'vitamin-b1-or-thiamin', 'RIBO': 'vitamin-b2-or-riboflavin', 'NIAC': 'vitamin-b3-or-niacin', 'VITB6': 'vitamin-b6', 'VITB12': 'vitamin-b12', 'FOLT': 'vitamin-b9-or-total-folates', 'PANTO': 'vitamin-b5-or-pantothenic-acid', 'VITC': 'vitamin-c'}
+THING = re.compile(r'(?:pcs|clove|slice|tablespoon|teaspoon|decilitre|fillet|floret|stalk|leaf|ring|cube)\b')
+
+def add_norway(db):
+    """Norwegian table: foods, nutrients, and what a piece or a spoon weighs."""
+    src = 'norwegian-food-table'; foods = json.loads(gzip.decompress((SOURCES/src/'foods.json.gz').read_bytes()))['foods']; by = {'no:' + f['foodId']: f for f in foods}
+    for code, f in by.items():
+        db.execute('INSERT INTO nutrition_food VALUES (?,?,?,?)', (code, f['foodName'].strip(), None, src))
+        for c, n in ((f['calories'], 'energy-regulation-eu-no-1169-2011-kcal'), (f['energy'], 'energy-regulation-eu-no-1169-2011-kj'), *((c, NORWAY.get(c['nutrientId'])) for c in f['constituents'])):
+            if n and c.get('quantity') is not None: db.execute('INSERT INTO nutrition_value VALUES (?,?,?,NULL)', (code, n, c['quantity']))
+    add_nutrition_links(db, src, 'no:')
+    for i, code in db.execute("SELECT ingredient_id, code FROM nutrition_link WHERE code LIKE 'no:%' AND match = 'same' ORDER BY ingredient_id, state = 'raw' DESC, state = 'as-sold' DESC, state").fetchall():
+        for p in by[code]['portions']:
+            if p['unit'] == 'g' and p['quantity'] > 0 and THING.match(p['portionName']): db.execute('INSERT OR IGNORE INTO portion VALUES (?,?,?,?)', (i, p['portionName'].replace('pcs', 'piece'), p['quantity'], code))
+
+def add_cofid(db):
+    """British table: three sheets. N = there is some but nobody knows how much: left out."""
+    import openpyxl
+    book = openpyxl.load_workbook(SOURCES/'cofid/cofid-2021.xlsx', read_only=True); seen = set()
+    for sheet in ('1.3 Proximates', '1.4 Inorganics', '1.5 Vitamins'):
+        rows = list(book[sheet].iter_rows(values_only=True)); cols = {n: COFID[c] for n, c in enumerate(rows[1]) if c in COFID}
+        here = set()
+        for r in rows[3:]:
+            if not r[0]: continue
+            code = 'uk:' + r[0]
+            if code in here: code += '-2'          # 13-669 is used for two foods
+            here.add(code)
+            if code not in seen: seen.add(code); db.execute('INSERT INTO nutrition_food VALUES (?,?,?,?)', (code, r[1].strip(), r[3], 'cofid'))
+            for n, nutrient in cols.items():
+                v = str(r[n] if r[n] is not None else 'N').strip()
+                if v in ('N', ''): continue
+                db.execute('INSERT INTO nutrition_value VALUES (?,?,?,?)', (code, nutrient, 0 if v == 'Tr' else max(0, float(v)), 'trace' if v == 'Tr' else None))
+    add_nutrition_links(db, 'cofid', 'uk:')
+
+ALLERGEN = {'gluten': 'gluten', 'crustaceans': 'crustacean', 'eggs': 'egg', 'fish': 'fish', 'peanuts': 'peanut', 'soybeans': 'soy', 'milk': 'milk', 'nuts': 'nut', 'celery': 'celery', 'mustard': 'mustard', 'sesame-seeds': 'sesame',
+            'sulphur-dioxide-and-sulphites': 'sulphite', 'lupin': 'lupin', 'molluscs': 'mollusc'}
+def read_taxonomy():
+    """Open Food Facts: one block per ingredient, "< en: parent" above its names, "name:en: value" below. Properties go down to the children."""
+    entry, by_name = {}, {}
+    for block in re.split(r'\n\s*\n', gzip.decompress((SOURCES/'open-food-facts/ingredients.txt.gz').read_bytes()).decode('utf-8')):
+        e = {'parents': []}
+        for line in block.split('\n'):
+            if line.startswith('<'): e['parents'].append(line[1:].split(':', 1)[1].strip())
+            elif m := re.match(r'([a-z_0-9]+(?::[a-z]+)?): *(.*)', line): e.setdefault(m[1], m[2].strip())
+        if 'en' not in e: continue
+        e['names'] = [x.strip() for x in e['en'].split(',')]; entry[e['names'][0]] = e
+        for x in e['names']: by_name.setdefault(x.lower(), e)
+    def up(e, what, seen=()):
+        """The value of this ingredient, or else of its nearest parent."""
+        if e.get(what): return e[what]
+        for p in e['parents']:
+            q = by_name.get(p.lower())
+            if q and p not in seen and (v := up(q, what, (*seen, p))): return v
+    return entry, up
+
+def add_open_food_facts(db, alias):
+    """A second opinion on our draft: the allergen, and vegan or vegetarian. Never used to call something free from."""
+    entry, up = read_taxonomy(); src = 'open-food-facts'; ours = {}
+    for e in entry.values():
+        for x in e['names'][:3]:
+            i = alias.get((key(x), 'en'))
+            if i: ours.setdefault(i, e); break
+    draft = {(i, a) for i, a in db.execute('SELECT ingredient_id, allergen FROM allergen')}; parents = collections.defaultdict(list); new = []
+    for a, b in db.execute("SELECT from_id, to_id FROM relation WHERE type = 'kind_of'"): parents[a].append(b)
+    def has(i, a): return (i, a) in draft or any(has(p, a) for p in parents[i])
+    for i, e in ours.items():
+        for a in re.findall(r'en:([a-z-]+)', up(e, 'allergens:en') or ''):
+            a = ALLERGEN.get(a)
+            if not a: continue
+            if (i, a) in draft: db.execute('UPDATE allergen SET source_id = ? WHERE ingredient_id = ? AND allergen = ?', (src, i, a))
+            else:
+                known = has(i, a)
+                if not known: new.append(f'{i}: {a}')
+                db.execute('INSERT INTO allergen VALUES (?,?,?,?)', (i, a, 'contains' if known else 'may_contain', src))       # only they say so: read the label
+        for d in ('vegan', 'vegetarian'):
+            v = up(e, d + ':en')
+            if v in ('yes', 'no', 'maybe'): db.execute('INSERT INTO diet VALUES (?,?,?,?)', (i, d, v, src))
+    print(f'Open Food Facts knows {len(ours)} of our ingredients; allergens that only they name (now "read the label"): {", ".join(new) or "none"}')
+
+def add_identity(db):
+    """Wikidata: what it is, its Latin name, and whether our Dutch name is right."""
+    items = json.loads((SOURCES/'wikidata/items.json').read_text(encoding='utf-8'))
+    dutch = collections.defaultdict(set)
+    for n, i in db.execute("SELECT name, ingredient_id FROM alias WHERE lang = 'nl'"): dutch[i].add(n)
+    for r in csv.DictReader(l for l in (ROOT/'data/links/wikidata.csv').open(encoding='utf-8') if not l.startswith('#')):
+        if not r['item']: continue
+        x = items[r['item']]; nl = [n for n in (x['nl'], x['article_nl'], *x['also_nl']) if n]
+        same = None if not nl else 'confirmed' if {key(re.sub(r' \(.*', '', n)) for n in nl} & dutch[r['ingredient']] else 'differs'
+        db.execute('INSERT INTO identity VALUES (?,?,?,?,?,?,?,?,?)', (r['ingredient'], r['item'], x['en'], x['description'], x['latin'] if (x['latin'] or 'a')[0].isupper() else None, x['article_en'], x['article_nl'], same, 'wikidata'))
 
 def add_mixes(db, alias):
     """From our recipes (with amounts) and from the Wikipedia articles in catalogue/mixes (names only)."""
@@ -91,7 +192,7 @@ def main():
     db.executemany('INSERT INTO ingredient(id,name_en,name_nl,grp,storage) VALUES (?,?,?,?,?)', ing)
     db.executemany('INSERT INTO alias VALUES (?,?,?)', [(n, l, i) for (n, l), i in alias.items()])
     db.executemany('INSERT INTO relation VALUES (?,?,?)', rel)
-    db.executemany('INSERT INTO allergen VALUES (?,?,?)', allerg)
+    db.executemany('INSERT INTO allergen(ingredient_id, allergen, level) VALUES (?,?,?)', allerg)
     M = Matcher(alias); stat = collections.Counter(); miss = collections.Counter(); use = collections.Counter(); pair = collections.Counter(); n = 0; ids = set()
     for r in map(json.loads, RECIPES.open(encoding='utf-8')):
         rid = re.sub(r'^recipes/|\.md$', '', r['file'])
@@ -127,7 +228,7 @@ def main():
             k = (min(a, b), max(a, b)); best[k] = max(best.get(k, 0), float(e['score']))
     db.executemany("INSERT INTO pairing VALUES (?,?,'flavorgraph',?,NULL)", [(a, b, round(v, 4)) for (a, b), v in best.items()])
     print(f'FlavorGraph: {len(node)} of its names map to {len(set(node.values()))} ingredients, {len(best)} links')
-    add_taste(db); add_nutrition(db); add_mixes(db, alias)
+    add_taste(db); add_nutrition(db); add_norway(db); add_cofid(db); add_open_food_facts(db, alias); add_identity(db); add_mixes(db, alias)
     db.commit(); bad = db.execute('PRAGMA foreign_key_check').fetchall()
     if bad: sys.exit(f'broken links: {bad[:5]}')
     tot = sum(stat.values())

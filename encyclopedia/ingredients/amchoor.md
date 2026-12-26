@@ -2,8 +2,17 @@
 
 *mangopoeder*, fruit. 
 
+## What it is
+
+Dried unripe mango powder. [Wikipedia](https://en.wikipedia.org/wiki/Amchoor) · [Nederlands](https://nl.wikipedia.org/wiki/Amchoor) · [Wikidata Q2015681](https://www.wikidata.org/wiki/Q2015681)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
+- **[black salt](../ingredients/black-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); not in our own recipes
 - **[chile powder](../ingredients/chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
 - **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
 - **[ajwain](../ingredients/ajwain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
@@ -15,7 +24,6 @@
 - **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[okra](../ingredients/okra.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -23,7 +31,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (2)
 

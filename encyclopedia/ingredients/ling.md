@@ -1,0 +1,50 @@
+# ling
+
+*leng*, fish. Family: ling → fish.
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- allergen: contains fish
+- eaten raw: frozen first, 24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish ([European Union](https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx))
+
+## Nutrition per 100 g
+
+Ling, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 19.2 g |
+| Fat | 0.44 g |
+| Saturated fat | 0.11 g |
+| Carbohydrate | trace |
+| Sugars | trace |
+| Fibre | 0 g |
+| Salt | 0.26 g |
+| Calcium | 27.6 mg |
+| Iron | 0.68 mg |
+| Magnesium | 62.5 mg |
+| Potassium | 365 mg |
+| Zinc | 0.59 mg |
+| Iodine | 43.5 µg |
+| Selenium | 37.5 µg |
+| Vitamin D | trace |
+| Vitamin E | 0.3 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | trace |
+| Vitamin B1 | 0.09 mg |
+| Vitamin B2 | 0.11 mg |
+| Vitamin B3 | 2.08 mg |
+| Vitamin B6 | 0.3 mg |
+| Folate (B9) | 7 µg |
+| Vitamin B12 | 0.78 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26130. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

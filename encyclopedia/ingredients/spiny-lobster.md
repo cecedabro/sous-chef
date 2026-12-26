@@ -1,0 +1,51 @@
+# spiny lobster
+
+*langoest*, fish. Family: spiny lobster → lobster.
+
+## What it is
+
+Family of crustaceans. Latin: *Palinuridae*. [Wikipedia](https://en.wikipedia.org/wiki/Spiny_lobster) · [Nederlands](https://nl.wikipedia.org/wiki/Langoesten) · [Wikidata Q916760](https://www.wikidata.org/wiki/Q916760)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- allergen: contains crustacean
+- cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+
+## Nutrition per 100 g
+
+Spiny lobster, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 17.7 g |
+| Fat | 1.34 g |
+| Saturated fat | 0.25 g |
+| Carbohydrate | 1.07 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.45 g |
+| Calcium | 60.6 mg |
+| Iron | 1.12 mg |
+| Magnesium | 30.3 mg |
+| Potassium | 340 mg |
+| Zinc | 5.69 mg |
+| Iodine | 65 µg |
+| Vitamin A | 15 µg |
+| Vitamin E | 1.47 mg |
+| Vitamin C | 2 mg |
+| Vitamin B1 | 0.044 mg |
+| Vitamin B2 | 0.097 mg |
+| Vitamin B3 | 3.06 mg |
+| Vitamin B6 | 0.17 mg |
+| Folate (B9) | 1 µg |
+| Vitamin B12 | 3.5 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10015. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

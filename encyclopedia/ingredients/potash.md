@@ -2,14 +2,18 @@
 
 *potas*, baking and sweet. 
 
+## What it is
+
+Salt mixtures that contain potassium in water-soluble form, mainly: halite, sylvite, carnallite, kieserite. [Wikipedia](https://en.wikipedia.org/wiki/Potash) · [Nederlands](https://nl.wikipedia.org/wiki/Potas) · [Wikidata Q10564271](https://www.wikidata.org/wiki/Q10564271)
+
 ## Goes with
 
-- **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 9 recipes with potash have it, 31.3 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 6 of our 9 recipes with potash have it, 29.1 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 3 of our 9 recipes with potash have it, 26.0 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 9 recipes with potash have it, 31.4 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 6 of our 9 recipes with potash have it, 29.2 times as often as by chance
+- **[crayfish](../ingredients/crayfish.md)**: 3 of our 9 recipes with potash have it, 26.1 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 4 of our 9 recipes with potash have it, 23.0 times as often as by chance
 - **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 9 recipes with potash have it, 13.9 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 9 recipes with potash have it, 1.7 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 9 recipes with potash have it, 1.9 times as often as by chance
 
 ## Cuisines that use it most
 
@@ -17,7 +21,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (9)
 

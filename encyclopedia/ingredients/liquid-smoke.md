@@ -2,9 +2,18 @@
 
 *vloeibare rook*, spice. 
 
+## What it is
+
+Culinary liquid made from condensed wood smoke. [Wikipedia](https://en.wikipedia.org/wiki/Liquid_smoke) · [Wikidata Q909463](https://www.wikidata.org/wiki/Q909463)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 5 recipes with liquid smoke have it, 27.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 5 recipes with liquid smoke have it, 27.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[curing salt](../ingredients/curing-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[beef brisket](../ingredients/beef-brisket.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[pork shoulder](../ingredients/pork-shoulder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -16,11 +25,10 @@
 - **[barbecue sauce](../ingredients/barbecue-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[celery salt](../ingredients/celery-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[textured vegetable protein](../ingredients/textured-vegetable-protein.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[pork ribs](../ingredients/pork-ribs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (5)
 

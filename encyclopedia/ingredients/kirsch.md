@@ -1,0 +1,38 @@
+# kirsch
+
+*kirsch*, drink and liquid. 
+
+## What it is
+
+Fruit brandy made of morello cherries. [Wikipedia](https://en.wikipedia.org/wiki/Kirsch) · [Nederlands](https://nl.wikipedia.org/wiki/Kirsch) · [Wikidata Q279034](https://www.wikidata.org/wiki/Q279034)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Goes with
+
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 3 of our 5 recipes with kirsch have it, 38.7 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 5 recipes with kirsch have it, 18.2 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 3 of our 5 recipes with kirsch have it, 3.1 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 3 of our 5 recipes with kirsch have it, 3.0 times as often as by chance
+- **[sour cherry](../ingredients/sour-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
+- **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[dried cherry](../ingredients/dried-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[gruyère](../ingredients/gruyere.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition tables.
+
+## Recipes (5)
+
+- [Instant Chocolate Mousse](../../catalogue/recipes/i/instant-chocolate-mousse.md)
+- [Fondue Neuchateloise](../../catalogue/recipes/f/fondue-neuchateloise.md)
+- [Schwarzwälder Kirschtorte (Black Forest Cake) II](../../catalogue/recipes/s/schwarzwalder-kirschtorte-black-forest-cake-ii.md)
+- [Christmas Cake](../../catalogue/recipes/c/christmas-cake.md)
+- [Schwarzwälder Kirschtorte (Black Forest Cake)](../../catalogue/recipes/s/schwarzwalder-kirschtorte-black-forest-cake.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

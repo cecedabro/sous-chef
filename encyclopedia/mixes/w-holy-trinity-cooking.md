@@ -6,11 +6,11 @@ Source: [Holy trinity (cooking)](../../catalogue/mixes/holy-trinity-cooking.md).
 
 ## Looks like
 
-- [Mirepoix](../mixes/w-mirepoix.md): shares onion, bell pepper, celery, garlic, parsley, shallot, carrot, tomato
+- [Mirepoix](../mixes/w-mirepoix.md): shares onion, bell pepper, celery, garlic, shallot, carrot, tomato
 - [Vegeta (condiment)](../mixes/w-vegeta-condiment.md): shares onion, celery, parsley, carrot
 - [Sofrito](../mixes/w-sofrito.md): shares onion, bell pepper, celery, garlic, parsley, shallot, carrot, tomato
 - [Vadouvan](../mixes/w-vadouvan.md): shares onion, garlic, shallot
-- [Mrs. Dash](../mixes/w-mrs-dash.md): shares onion, garlic, tomato
+- [Gremolata](../mixes/w-gremolata.md): shares garlic, parsley
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

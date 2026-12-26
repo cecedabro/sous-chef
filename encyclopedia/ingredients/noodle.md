@@ -2,6 +2,14 @@
 
 *noedels*, grain, pasta and bread. 
 
+## What it is
+
+Type of staple food made from some type of unleavened dough. [Wikipedia](https://en.wikipedia.org/wiki/Noodles) · [Nederlands](https://nl.wikipedia.org/wiki/Noedels) · [Wikidata Q192874](https://www.wikidata.org/wiki/Q192874)
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain egg
@@ -16,11 +24,39 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Noodles, cooked (cooked; same food).
 
-## Recipes (4)
+| What | Amount |
+|---|---|
+| Protein | 4.2 g |
+| Fat | 0.8 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 22.9 g |
+| Sugars | 0.3 g |
+| Fibre | 2 g |
+| Salt | 0.1 g |
+| Calcium | 17 mg |
+| Iron | 0.8 mg |
+| Magnesium | 24 mg |
+| Potassium | 38 mg |
+| Zinc | 0.5 mg |
+| Iodine | 2 µg |
+| Selenium | 4 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.2 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.02 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0.5 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (B9) | 6 µg |
+| Vitamin B12 | 0 µg |
 
-- [Nigerian Fried Noodles](../../catalogue/recipes/n/nigerian-fried-noodles.md)
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.522. A nutrient that is not listed is not known.
+
+## Recipes (3)
+
 - [Yerushalmi Kugel (Sweet Noodle Casserole)](../../catalogue/recipes/y/yerushalmi-kugel-sweet-noodle-casserole.md)
 - [Nigerian Noodles](../../catalogue/recipes/n/nigerian-noodles.md)
 - [Thai Shrimp](../../catalogue/recipes/t/thai-shrimp.md)

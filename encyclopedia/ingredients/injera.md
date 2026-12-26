@@ -2,13 +2,17 @@
 
 *injera*, grain, pasta and bread. 
 
+## What it is
+
+Sourdough flatbread. [Wikipedia](https://en.wikipedia.org/wiki/Injera) · [Nederlands](https://nl.wikipedia.org/wiki/Injera) · [Wikidata Q935807](https://www.wikidata.org/wiki/Q935807)
+
 ## Safety
 
 - allergen: may contain gluten
 
 ## Goes with
 
-- **[berbere](../ingredients/berbere.md)**: 5 of our 6 recipes with injera have it, 138.9 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 5 of our 6 recipes with injera have it, 139.2 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 5 of our 6 recipes with injera have it, 13.7 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 4 of our 6 recipes with injera have it, 8.0 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 3 of our 6 recipes with injera have it, 6.1 times as often as by chance
@@ -20,7 +24,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (6)
 

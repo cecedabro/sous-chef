@@ -2,32 +2,44 @@
 
 *komijn*, spice. 
 
+## What it is
+
+Species of plant. Latin: *Cuminum cyminum*. [Wikipedia](https://en.wikipedia.org/wiki/Cumin) · [Nederlands](https://nl.wikipedia.org/wiki/Komijn) · [Wikidata Q132624](https://www.wikidata.org/wiki/Q132624)
+
+## What it weighs
+
+teaspoon: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cumin seeds, ground".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[black cardamom](../ingredients/black-cardamom.md)**: 3 of our 259 recipes with cumin have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[lamb](../ingredients/lamb.md)**: 11 of our 259 recipes with cumin have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[ancho chile](../ingredients/ancho-chile.md)**: 3 of our 259 recipes with cumin have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[berbere](../ingredients/berbere.md)**: 15 of our 259 recipes with cumin have it, 9.7 times as often as by chance
-- **[garlic paste](../ingredients/garlic-paste.md)**: 10 of our 259 recipes with cumin have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 97 of our 259 recipes with cumin have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
-- **[red lentil](../ingredients/red-lentil.md)**: 5 of our 259 recipes with cumin have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[garlic paste](../ingredients/garlic-paste.md)**: 10 of our 259 recipes with cumin have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[lamb](../ingredients/lamb.md)**: 11 of our 259 recipes with cumin have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 97 of our 259 recipes with cumin have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
+- **[red lentil](../ingredients/red-lentil.md)**: 5 of our 259 recipes with cumin have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[mung bean](../ingredients/mung-bean.md)**: 3 of our 259 recipes with cumin have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[annatto](../ingredients/annatto.md)**: 3 of our 259 recipes with cumin have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[mung bean](../ingredients/mung-bean.md)**: 4 of our 259 recipes with cumin have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[ginger paste](../ingredients/ginger-paste.md)**: 9 of our 259 recipes with cumin have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[turmeric](../ingredients/turmeric.md)**: 74 of our 259 recipes with cumin have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 7 of our 259 recipes with cumin have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[fennel seed](../ingredients/fennel-seed.md)**: 5 of our 259 recipes with cumin have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[turmeric](../ingredients/turmeric.md)**: 74 of our 259 recipes with cumin have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
+- **[lentil](../ingredients/lentil.md)**: 3 of our 259 recipes with cumin have it, 7.1 times as often as by chance
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
+- **[black salt](../ingredients/black-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[nigella](../ingredients/nigella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[ajwain](../ingredients/ajwain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
-- **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
-- **[olive](../ingredients/olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
-- **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
-- **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 4 of our own recipes
-- **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
+- **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[moong dal](../ingredients/moong-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 
 ## In threes
 
@@ -40,7 +52,7 @@
 
 ## In spice mixes and flavour bases
 
-[Advieh](../mixes/w-advieh.md), [Awaze](../mixes/w-awaze.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Buknu](../mixes/w-buknu.md), [Chaat masala](../mixes/w-chaat-masala.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chili Mix](../mixes/c-chili-mix.md), [Chili Powder I](../mixes/c-chili-powder-i.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Curry powder](../mixes/w-curry-powder.md), [Dhana jiru](../mixes/w-dhana-jiru.md), [Dry Rub](../mixes/d-dry-rub.md), [Duqqa](../mixes/w-duqqa.md), [Garam masala](../mixes/w-garam-masala.md), [Harissa](../mixes/w-harissa.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Kala masala](../mixes/w-kala-masala.md), [Masala dabba](../mixes/w-masala-dabba.md), [Meat Masala](../mixes/m-meat-masala.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mitmita](../mixes/w-mitmita.md), [Mole (sauce)](../mixes/w-mole-sauce.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Panch phoron](../mixes/w-panch-phoron.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Recado rojo](../mixes/w-recado-rojo.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sofrito](../mixes/w-sofrito.md), [Spice mix](../mixes/w-spice-mix.md), [Svan salt](../mixes/w-svan-salt.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tatbila](../mixes/w-tatbila.md), [Thuna paha](../mixes/w-thuna-paha.md), [Vadouvan](../mixes/w-vadouvan.md), [Xawaash](../mixes/w-xawaash.md)
+[Advieh](../mixes/w-advieh.md), [Awaze](../mixes/w-awaze.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Buknu](../mixes/w-buknu.md), [Chaat masala](../mixes/w-chaat-masala.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chili Mix](../mixes/c-chili-mix.md), [Chili Powder I](../mixes/c-chili-powder-i.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Curry powder](../mixes/w-curry-powder.md), [Dhana jiru](../mixes/w-dhana-jiru.md), [Dry Rub](../mixes/d-dry-rub.md), [Duqqa](../mixes/w-duqqa.md), [Garam masala](../mixes/w-garam-masala.md), [Harissa](../mixes/w-harissa.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Kala masala](../mixes/w-kala-masala.md), [Masala dabba](../mixes/w-masala-dabba.md), [Meat Masala](../mixes/m-meat-masala.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mitmita](../mixes/w-mitmita.md), [Mole (sauce)](../mixes/w-mole-sauce.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Panch phoron](../mixes/w-panch-phoron.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Recado rojo](../mixes/w-recado-rojo.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sofrito](../mixes/w-sofrito.md), [Svan salt](../mixes/w-svan-salt.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tatbila](../mixes/w-tatbila.md), [Thuna paha](../mixes/w-thuna-paha.md), [Vadouvan](../mixes/w-vadouvan.md), [Xawaash](../mixes/w-xawaash.md)
 
 ## Cuisines that use it most
 
@@ -51,34 +63,34 @@
 
 ## Nutrition per 100 g
 
-Cumin, seed (dried; same food).
+Cumin seeds (as-sold; same food).
 
 | What | Amount |
 |---|---|
 | Protein | 17.8 g |
 | Fat | 22.3 g |
 | Saturated fat | 1.54 g |
-| Carbohydrate | 33.7 g |
-| Sugars | 2.25 g |
+| Sugars | 2.3 g |
 | Fibre | 10.5 g |
-| Salt | 0.42 g |
+| Sodium | 168 mg |
 | Calcium | 931 mg |
-| Iron | 66.4 mg |
+| Iron | 66.36 mg |
 | Magnesium | 366 mg |
 | Potassium | 1790 mg |
 | Zinc | 4.8 mg |
-| Vitamin A | 63.5 µg |
+| Vitamin A | 127 µg |
 | Vitamin D | 0 µg |
 | Vitamin E | 3.33 mg |
 | Vitamin K1 | 5.4 µg |
-| Vitamin C | 7.7 mg |
+| Vitamin C | 8 mg |
 | Vitamin B1 | 0.63 mg |
 | Vitamin B2 | 0.33 mg |
-| Vitamin B3 | 4.58 mg |
+| Vitamin B3 | 4.6 mg |
 | Vitamin B6 | 0.44 mg |
+| Folate (B9) | 10 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11042. A nutrient that is not listed is not known.
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-889. A nutrient that is not listed is not known.
 
 ## Recipes (259)
 

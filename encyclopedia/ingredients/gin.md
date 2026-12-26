@@ -2,20 +2,28 @@
 
 *gin*, drink and liquid. 
 
+## What it is
+
+Distilled alcoholic drink. [Wikipedia](https://en.wikipedia.org/wiki/Gin) · [Nederlands](https://nl.wikipedia.org/wiki/Gin) · [Wikidata Q959362](https://www.wikidata.org/wiki/Q959362)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
+- **[tonic water](../ingredients/tonic-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[vermouth](../ingredients/vermouth.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
+- **[campari](../ingredients/campari.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
+- **[benedictine](../ingredients/benedictine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
+- **[elderflower liqueur](../ingredients/elderflower-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[sparkling water](../ingredients/sparkling-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
-- **[cola](../ingredients/cola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
-- **[grapefruit juice](../ingredients/grapefruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[orange blossom water](../ingredients/orange-blossom-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[absinthe](../ingredients/absinthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -48,7 +56,7 @@ Gin (as-sold; same food).
 | Folate (B9) | 0 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 1002. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1002. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

@@ -1,6 +1,6 @@
 # Grill Seasoning
 
-Without amounts we can compare: [brown sugar](../ingredients/brown-sugar.md), [salt](../ingredients/salt.md), [black pepper](../ingredients/black-pepper.md), [chile flakes](../ingredients/chile-flakes.md), [paprika](../ingredients/paprika.md), [cayenne pepper](../ingredients/cayenne-pepper.md), [rosemary](../ingredients/rosemary.md), [garlic powder](../ingredients/garlic-powder.md), [apple](../ingredients/apple.md), [smoked paprika](../ingredients/smoked-paprika.md), [lemon pepper](../ingredients/lemon-pepper.md).
+Without amounts we can compare: [brown sugar](../ingredients/brown-sugar.md), [salt](../ingredients/salt.md), [black pepper](../ingredients/black-pepper.md), [chile flakes](../ingredients/chile-flakes.md), [paprika](../ingredients/paprika.md), [cayenne pepper](../ingredients/cayenne-pepper.md), [rosemary](../ingredients/rosemary.md), [garlic powder](../ingredients/garlic-powder.md), [dried apple](../ingredients/dried-apple.md), [smoked paprika](../ingredients/smoked-paprika.md), [lemon pepper](../ingredients/lemon-pepper.md).
 
 Source: [Grill Seasoning](../../catalogue/recipes/g/grill-seasoning.md).
 

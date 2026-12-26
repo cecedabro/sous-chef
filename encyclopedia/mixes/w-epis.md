@@ -6,11 +6,11 @@ Source: [Epis](../../catalogue/mixes/epis.md). A script picked the names from th
 
 ## Looks like
 
-- [Persillade](../mixes/w-persillade.md): shares garlic, parsley, vinegar
 - [Recado rojo](../mixes/w-recado-rojo.md): shares black pepper, vinegar, cloves, allspice
-- [Mirepoix](../mixes/w-mirepoix.md): shares black pepper, garlic, parsley, spring onion, onion
+- [Persillade](../mixes/w-persillade.md): shares garlic, parsley, vinegar
 - [Chermoula](../mixes/w-chermoula.md): shares black pepper, garlic, parsley, vinegar, cloves, onion
-- [Garum](../mixes/w-garum.md): shares black pepper, garlic, vinegar
+- [Homemade Baharat](../mixes/h-homemade-baharat.md): shares black pepper, cloves, allspice
+- [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md): shares black pepper, thyme, allspice
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

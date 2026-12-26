@@ -100,7 +100,8 @@ WILD = '''Urtica_dioica Taraxacum_officinale Aegopodium_podagraria Stellaria_med
 Portulaca_oleracea Claytonia_perfoliata Chenopodium_album Galinsoga_parviflora Rumex_acetosa Rumex_acetosella Oxalis_acetosella Bellis_perennis Achillea_millefolium Artemisia_vulgaris Tanacetum_vulgare Cardamine_hirsuta Cardamine_pratensis
 Capsella_bursa-pastoris Lamium_album Lamium_purpureum Galium_aparine Galium_odoratum Trifolium_pratense Malva_sylvestris Epilobium_angustifolium Filipendula_ulmaria Sambucus_nigra Rosa_canina Rosa_rugosa Rubus_fruticosus Prunus_spinosa
 Crataegus_monogyna Hippophae_rhamnoides Sorbus_aucuparia Castanea_sativa Corylus_avellana Fagus_sylvatica Tilia Salicornia_europaea Crambe_maritima Beta_vulgaris_subsp._maritima Tripolium_pannonicum Humulus_lupulus Arctium_lappa
-Heracleum_sphondylium Reynoutria_japonica Mentha_aquatica Thymus_serpyllum Origanum_vulgare Tragopogon_pratensis Cichorium_intybus Sonchus_oleraceus Lapsana_communis Symphytum_officinale Borago_officinalis Sanguisorba_minor Viola_odorata Foraging'''.split()
+Heracleum_sphondylium Reynoutria_japonica Mentha_aquatica Thymus_serpyllum Origanum_vulgare Tragopogon_pratensis Cichorium_intybus Sonchus_oleraceus Lapsana_communis Symphytum_officinale Borago_officinalis Sanguisorba_minor Viola_odorata
+Rumex_patientia Mentha_arvensis Galium_verum Oenothera_biennis Halimione_portulacoides Plantago_maritima Malus_sylvestris Foraging'''.split()
 def wild():
     f = C / 'wp/wild.json'; A = json.loads(f.read_text()) if f.exists() else {}
     for t in WILD:

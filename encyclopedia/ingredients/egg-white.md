@@ -2,6 +2,18 @@
 
 *eiwit*, dairy and egg. 
 
+## What it is
+
+Clear liquid contained within an egg. [Wikipedia](https://en.wikipedia.org/wiki/Egg_white) · [Nederlands](https://nl.wikipedia.org/wiki/Eiwit_%28ei%29) · [Wikidata Q796758](https://www.wikidata.org/wiki/Q796758)
+
+## What it weighs
+
+decilitre: about 100 g, piece: about 37 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Egg white, raw".
+
+## Diet
+
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains egg
@@ -9,18 +21,18 @@
 
 ## Goes with
 
-- **[mixed berries](../ingredients/mixed-berries.md)**: 3 of our 70 recipes with egg white have it, 31.4 times as often as by chance
+- **[mixed berries](../ingredients/mixed-berries.md)**: 3 of our 70 recipes with egg white have it, 31.5 times as often as by chance
 - **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 70 recipes with egg white have it, 17.5 times as often as by chance
 - **[gelatin](../ingredients/gelatin.md)**: 3 of our 70 recipes with egg white have it, 17.5 times as often as by chance
 - **[almond flour](../ingredients/almond-flour.md)**: 5 of our 70 recipes with egg white have it, 14.6 times as often as by chance
 - **[cream of tartar](../ingredients/cream-of-tartar.md)**: 7 of our 70 recipes with egg white have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[instant coffee](../ingredients/instant-coffee.md)**: 3 of our 70 recipes with egg white have it, 13.1 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: 14 of our 70 recipes with egg white have it, 10.2 times as often as by chance
 - **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 3 of our 70 recipes with egg white have it, 9.8 times as often as by chance
 - **[condensed milk](../ingredients/condensed-milk.md)**: 4 of our 70 recipes with egg white have it, 7.2 times as often as by chance
-- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: 4 of our 70 recipes with egg white have it, 5.5 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 11 of our 70 recipes with egg white have it, 4.9 times as often as by chance
-- **[jam](../ingredients/jam.md)**: 3 of our 70 recipes with egg white have it, 4.5 times as often as by chance
+- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: 3 of our 70 recipes with egg white have it, 4.8 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 3 of our 70 recipes with egg white have it, 4.1 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 6 of our 70 recipes with egg white have it, 3.7 times as often as by chance
 - **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[cake flour](../ingredients/cake-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[almond paste](../ingredients/almond-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -28,7 +40,7 @@
 ## Cuisines that use it most
 
 - [austrian](../cuisines/austrian.md): in 3 of 32 recipes
-- [french](../cuisines/french.md): in 4 of 76 recipes
+- [french](../cuisines/french.md): in 4 of 77 recipes
 - [italian](../cuisines/italian.md): in 4 of 136 recipes
 
 ## Nutrition per 100 g
@@ -63,7 +75,7 @@ Egg white, raw (raw; same food).
 | Folate (B9) | 4 µg |
 | Vitamin B12 | 0.09 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 22001. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 22001. A nutrient that is not listed is not known.
 
 ## Recipes (70)
 

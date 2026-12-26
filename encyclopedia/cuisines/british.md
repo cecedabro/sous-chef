@@ -16,10 +16,10 @@ Counted in our own 82 open recipes, so this shows what those cooks do, not a who
 - [currant](../ingredients/currant.md): in 3 recipes, 7.5 times as often as in all recipes
 - [lard](../ingredients/lard.md): in 3 recipes, 7.1 times as often as in all recipes
 - [caster sugar](../ingredients/caster-sugar.md): in 10 recipes, 6.2 times as often as in all recipes
-- [jam](../ingredients/jam.md): in 4 recipes, 5.1 times as often as in all recipes
 - [breadcrumbs](../ingredients/breadcrumbs.md): in 8 recipes, 5.1 times as often as in all recipes
 - [condensed milk](../ingredients/condensed-milk.md): in 3 recipes, 4.6 times as often as in all recipes
-- [beef stock](../ingredients/beef-stock.md): in 5 recipes, 4.3 times as often as in all recipes
+- [beef stock](../ingredients/beef-stock.md): in 5 recipes, 4.2 times as often as in all recipes
+- [rolled oats](../ingredients/rolled-oats.md): in 3 recipes, 2.7 times as often as in all recipes
 
 ## Methods
 

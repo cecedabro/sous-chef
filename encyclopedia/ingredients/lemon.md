@@ -2,26 +2,43 @@
 
 *citroen*, fruit. 
 
+## What it is
+
+Nothospecies of plant. Latin: *Citrus × limon*. [Wikipedia](https://en.wikipedia.org/wiki/Lemon) · [Nederlands](https://nl.wikipedia.org/wiki/Citroen_%28vrucht%29) · [Wikidata Q500](https://www.wikidata.org/wiki/Q500)
+
+## What it weighs
+
+piece: about 80 g, slice: about 15 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Lemon, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[orange](../ingredients/orange.md)**: 18 of our 134 recipes with lemon have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
 - **[sparkling water](../ingredients/sparkling-water.md)**: 6 of our 134 recipes with lemon have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[mace](../ingredients/mace.md)**: 4 of our 134 recipes with lemon have it, 6.1 times as often as by chance
-- **[lime](../ingredients/lime.md)**: 8 of our 134 recipes with lemon have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[lime](../ingredients/lime.md)**: 8 of our 134 recipes with lemon have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[capers](../ingredients/capers.md)**: 4 of our 134 recipes with lemon have it, 5.0 times as often as by chance
 - **[tomato purée](../ingredients/tomato-puree.md)**: 4 of our 134 recipes with lemon have it, 4.8 times as often as by chance
 - **[salmon](../ingredients/salmon.md)**: 4 of our 134 recipes with lemon have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[white wine](../ingredients/white-wine.md)**: 10 of our 134 recipes with lemon have it, 4.2 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 10 of our 134 recipes with lemon have it, 4.1 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 8 of our 134 recipes with lemon have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[rosemary](../ingredients/rosemary.md)**: 11 of our 134 recipes with lemon have it, 3.1 times as often as by chance
 - **[fish](../ingredients/fish.md)**: 4 of our 134 recipes with lemon have it, 3.0 times as often as by chance
-- **[mint](../ingredients/mint.md)**: 7 of our 134 recipes with lemon have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[rum](../ingredients/rum.md)**: 3 of our 134 recipes with lemon have it, 2.9 times as often as by chance
+- **[dill](../ingredients/dill.md)**: 4 of our 134 recipes with lemon have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[herbal tea](../ingredients/herbal-tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[limoncello](../ingredients/limoncello.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[catfish](../ingredients/catfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[trout](../ingredients/trout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[artichoke](../ingredients/artichoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[sole](../ingredients/sole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## In threes
@@ -35,7 +52,7 @@
 
 ## In spice mixes and flavour bases
 
-[Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md)
+[Chana masala](../mixes/w-chana-masala.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md)
 
 ## Cuisines that use it most
 
@@ -72,7 +89,7 @@ Lemon, flesh without skin, without seeds, raw (raw; same food).
 | Vitamin B6 | 0.023 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13009. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13009. A nutrient that is not listed is not known.
 
 ## Recipes (134)
 
@@ -82,8 +99,8 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13009.
 - [Limoncello](../../catalogue/recipes/l/limoncello.md)
 - [Meringata with Ginger and Cream](../../catalogue/recipes/m/meringata-with-ginger-and-cream.md)
 - [Quick Finnish Lemon Mead (Sima)](../../catalogue/recipes/q/quick-finnish-lemon-mead-sima.md)
-- [Sparkling Lemonade with Fresh Herbs](../../catalogue/recipes/s/sparkling-lemonade-with-fresh-herbs.md)
-- [Tisane ma Louisa (Algerian Lemon Herb Tea)](../../catalogue/recipes/t/tisane-ma-louisa-algerian-lemon-herb-tea.md)
+- [Adoyo (Nigerian Ogi Beverage)](../../catalogue/recipes/a/adoyo-nigerian-ogi-beverage.md)
+- [Beef Carpaccio II](../../catalogue/recipes/b/beef-carpaccio-ii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

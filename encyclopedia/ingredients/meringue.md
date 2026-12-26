@@ -2,12 +2,25 @@
 
 *meringue*, grain, pasta and bread. 
 
+## What it is
+
+Sugar confectionery made from whipped egg whites and sugar. [Wikipedia](https://en.wikipedia.org/wiki/Meringue) · [Nederlands](https://nl.wikipedia.org/wiki/Meringue) · [Wikidata Q276276](https://www.wikidata.org/wiki/Q276276)
+
+## What it weighs
+
+piece: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Meringue".
+
+## Diet
+
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains egg
 
 ## Goes with
 
+- **[lemon curd](../ingredients/lemon-curd.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[cream of tartar](../ingredients/cream-of-tartar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -43,7 +56,7 @@ Meringue (as-sold; same food).
 | Folate (B9) | 6 µg |
 | Vitamin B12 | 0.1 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 24520. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 24520. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

@@ -1,0 +1,52 @@
+# pearl sugar
+
+*parelsuiker*, baking and sweet. Family: pearl sugar → sugar.
+
+## What it is
+
+Coarse fragments of refined white sugar, often used as a decorative topping for baked goods. [Wikipedia](https://en.wikipedia.org/wiki/Nib_sugar) · [Wikidata Q914538](https://www.wikidata.org/wiki/Q914538)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Nutrition per 100 g
+
+Sugar, white (as-sold; borrowed from sugar).
+
+| What | Amount |
+|---|---|
+| Protein | 0 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 99.7 g |
+| Sugars | 99.7 g |
+| Fibre | 0 g |
+| Salt | 0.0054 g |
+| Calcium | 3.69 mg |
+| Iron | 0.077 mg |
+| Magnesium | 1.65 mg |
+| Potassium | 13.5 mg |
+| Zinc | 0.02 mg |
+| Iodine | 0.3 µg |
+| Selenium | below 10 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0.019 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31016. A nutrient that is not listed is not known.
+
+## Recipes (2)
+
+- [Chokladboll (Swedish Chocolate Balls)](../../catalogue/recipes/c/chokladboll-swedish-chocolate-balls.md)
+- [Cardamom Bread](../../catalogue/recipes/c/cardamom-bread.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

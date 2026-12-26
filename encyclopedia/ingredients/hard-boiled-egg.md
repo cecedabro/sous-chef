@@ -2,6 +2,14 @@
 
 *hardgekookt ei*, dairy and egg. 
 
+## What it is
+
+Egg dish. [Wikipedia](https://en.wikipedia.org/wiki/Boiled_egg) · [Nederlands](https://nl.wikipedia.org/wiki/Gekookt_ei) · [Wikidata Q1062531](https://www.wikidata.org/wiki/Q1062531)
+
+## Diet
+
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains egg
@@ -16,20 +24,24 @@
 
 ## Goes with
 
-- **[black olive](../ingredients/black-olive.md)**: 8 of our 44 recipes with hard boiled egg have it, 25.6 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 3 of our 44 recipes with hard boiled egg have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[black olive](../ingredients/black-olive.md)**: 8 of our 44 recipes with hard boiled egg have it, 25.7 times as often as by chance
 - **[mace](../ingredients/mace.md)**: 3 of our 44 recipes with hard boiled egg have it, 13.9 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: 5 of our 44 recipes with hard boiled egg have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[lettuce](../ingredients/lettuce.md)**: 4 of our 44 recipes with hard boiled egg have it, 10.1 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 7 of our 44 recipes with hard boiled egg have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 7 of our 44 recipes with hard boiled egg have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[evaporated milk](../ingredients/evaporated-milk.md)**: 3 of our 44 recipes with hard boiled egg have it, 8.3 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 4 of our 44 recipes with hard boiled egg have it, 7.1 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 4 of our 44 recipes with hard boiled egg have it, 6.3 times as often as by chance
-- **[bread](../ingredients/bread.md)**: 3 of our 44 recipes with hard boiled egg have it, 6.0 times as often as by chance
+- **[bread](../ingredients/bread.md)**: 3 of our 44 recipes with hard boiled egg have it, 6.3 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 15 of our 44 recipes with hard boiled egg have it, 5.5 times as often as by chance
 - **[pea](../ingredients/pea.md)**: 3 of our 44 recipes with hard boiled egg have it, 5.2 times as often as by chance
+- **[corn](../ingredients/corn.md)**: 3 of our 44 recipes with hard boiled egg have it, 5.1 times as often as by chance
+- **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[pickle juice](../ingredients/pickle-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[smoked haddock](../ingredients/smoked-haddock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[butterhead lettuce](../ingredients/butterhead-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -63,7 +75,7 @@ Egg, hard-boiled (cooked; same food).
 | Folate (B9) | 44 µg |
 | Vitamin B12 | 1.11 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 22010. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 22010. A nutrient that is not listed is not known.
 
 ## Recipes (44)
 

@@ -3,7 +3,7 @@
 | Ingredient | Share |
 |---|---|
 | [honey](../ingredients/honey.md) | 27% |
-| [whisky](../ingredients/whisky.md) | 27% |
+| [bourbon](../ingredients/bourbon.md) | 27% |
 | [apple cider vinegar](../ingredients/apple-cider-vinegar.md) | 20% |
 | [worcestershire sauce](../ingredients/worcestershire-sauce.md) | 13% |
 | [salt](../ingredients/salt.md) | 7% |

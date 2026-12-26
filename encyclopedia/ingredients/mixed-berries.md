@@ -2,10 +2,14 @@
 
 *gemengde bessen*, fruit. 
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[egg white](../ingredients/egg-white.md)**: 3 of our 5 recipes with mixed berries have it, 31.4 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 5 recipes with mixed berries have it, 20.8 times as often as by chance
+- **[egg white](../ingredients/egg-white.md)**: 3 of our 5 recipes with mixed berries have it, 31.5 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 5 recipes with mixed berries have it, 18.2 times as often as by chance
 
 ## In spice mixes and flavour bases
 
@@ -13,7 +17,36 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Berries, mixed, frozen (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.9 g |
+| Fat | 0.7 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 7.6 g |
+| Sugars | 7.6 g |
+| Fibre | 3 g |
+| Salt | 0 g |
+| Calcium | 24 mg |
+| Iron | 0.4 mg |
+| Magnesium | 14 mg |
+| Potassium | 190 mg |
+| Zinc | 0.1 mg |
+| Iodine | 0 µg |
+| Selenium | 0 µg |
+| Vitamin A | 7 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.1 mg |
+| Vitamin C | 49 mg |
+| Vitamin B1 | 0.02 mg |
+| Vitamin B2 | 0.01 mg |
+| Vitamin B3 | 0.3 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (B9) | 28 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.844. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

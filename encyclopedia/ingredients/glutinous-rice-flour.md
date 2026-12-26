@@ -4,9 +4,11 @@
 
 ## Goes with
 
-- **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 9 recipes with glutinous rice flour have it, 22.6 times as often as by chance
+- **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 9 recipes with glutinous rice flour have it, 22.3 times as often as by chance
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); in 2 of our own recipes
+- **[guar gum](../ingredients/guar-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
+- **[sorghum flour](../ingredients/sorghum-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[millet flour](../ingredients/millet-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
 - **[buckwheat flour](../ingredients/buckwheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
@@ -14,11 +16,11 @@
 - **[rice flour](../ingredients/rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[coconut](../ingredients/coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[oat flour](../ingredients/oat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (9)
 

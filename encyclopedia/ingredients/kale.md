@@ -2,6 +2,18 @@
 
 *boerenkool*, vegetable. 
 
+## What it is
+
+Form of cabbage with green or purple leaves. [Wikipedia](https://en.wikipedia.org/wiki/Kale) · [Nederlands](https://nl.wikipedia.org/wiki/Boerenkool_%28groente%29) · [Wikidata Q45989](https://www.wikidata.org/wiki/Q45989)
+
+## What it weighs
+
+decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Kale, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,13 +24,13 @@
 
 ## Goes with
 
-- **[collard greens](../ingredients/collard-greens.md)**: 3 of our 11 recipes with kale have it, 76.9 times as often as by chance
+- **[collard greens](../ingredients/collard-greens.md)**: 3 of our 11 recipes with kale have it, 77.1 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 11 recipes with kale have it, 14.5 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 11 recipes with kale have it, 4.5 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 11 recipes with kale have it, 4.1 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 11 recipes with kale have it, 3.5 times as often as by chance
 - **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[white bean](../ingredients/white-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[smoked sausage](../ingredients/smoked-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[kielbasa](../ingredients/kielbasa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -51,7 +63,7 @@ Curly kale, raw (raw; same food).
 | Vitamin B6 | 0.27 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20218. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20218. A nutrient that is not listed is not known.
 
 ## Recipes (11)
 

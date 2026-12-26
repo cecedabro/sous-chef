@@ -2,6 +2,18 @@
 
 *komkommer*, vegetable. 
 
+## What it is
+
+Species of plant in the Cucurbitaceae family. Latin: *Cucumis sativus*. [Wikipedia](https://en.wikipedia.org/wiki/Cucumber) · [Nederlands](https://nl.wikipedia.org/wiki/Cucumis_sativus) · [Wikidata Q23425](https://www.wikidata.org/wiki/Q23425)
+
+## What it weighs
+
+piece: about 325 g, slice: about 6 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cucumber, Norwegian, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,29 +24,30 @@
 
 ## Goes with
 
-- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: 3 of our 53 recipes with cucumber have it, 34.6 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 6 of our 53 recipes with cucumber have it, 23.1 times as often as by chance
+- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: 3 of our 53 recipes with cucumber have it, 34.7 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 6 of our 53 recipes with cucumber have it, 24.5 times as often as by chance
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 53 recipes with cucumber have it, 20.8 times as often as by chance
 - **[lettuce](../ingredients/lettuce.md)**: 8 of our 53 recipes with cucumber have it, 16.8 times as often as by chance
-- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 53 recipes with cucumber have it, 13.8 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 53 recipes with cucumber have it, 12.0 times as often as by chance
-- **[mint](../ingredients/mint.md)**: 9 of our 53 recipes with cucumber have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 53 recipes with cucumber have it, 13.9 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 53 recipes with cucumber have it, 12.1 times as often as by chance
+- **[white vinegar](../ingredients/white-vinegar.md)**: 5 of our 53 recipes with cucumber have it, 10.8 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 9 of our 53 recipes with cucumber have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 6 of our 53 recipes with cucumber have it, 9.0 times as often as by chance
-- **[white vinegar](../ingredients/white-vinegar.md)**: 4 of our 53 recipes with cucumber have it, 8.9 times as often as by chance
 - **[white onion](../ingredients/white-onion.md)**: 3 of our 53 recipes with cucumber have it, 8.3 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 28 of our 53 recipes with cucumber have it, 6.4 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 4 of our 53 recipes with cucumber have it, 6.3 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 53 recipes with cucumber have it, 6.3 times as often as by chance
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[whole wheat bread](../ingredients/whole-wheat-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[radish](../ingredients/radish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[salad dressing](../ingredients/salad-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[hummus](../ingredients/hummus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[sushi vinegar](../ingredients/sushi-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
-- **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[cherry tomato](../ingredients/cherry-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
-- **[greek yogurt](../ingredients/greek-yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
-- **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
+- **[tzatziki](../ingredients/tzatziki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
@@ -84,18 +97,18 @@ Cucumber, flesh and skin, raw (raw; same food).
 | Vitamin B6 | 0.04 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20019. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20019. A nutrient that is not listed is not known.
 
 ## Recipes (53)
 
 - [Cucumber Bits in Yogurt](../../catalogue/recipes/c/cucumber-bits-in-yogurt.md)
-- [Falafel Salad](../../catalogue/recipes/f/falafel-salad.md)
 - [Yogurt Dip](../../catalogue/recipes/y/yogurt-dip.md)
-- [Gunkanmaki (Topped Oval Sushi)](../../catalogue/recipes/g/gunkanmaki-topped-oval-sushi.md)
-- [Rujak Cingur (Indonesian Cow Snout Salad)](../../catalogue/recipes/r/rujak-cingur-indonesian-cow-snout-salad.md)
+- [Falafel Salad](../../catalogue/recipes/f/falafel-salad.md)
 - [Silog](../../catalogue/recipes/s/silog.md)
 - [Cucumber, Tomato, and Onion Salad](../../catalogue/recipes/c/cucumber-tomato-and-onion-salad.md)
+- [Gunkanmaki (Topped Oval Sushi)](../../catalogue/recipes/g/gunkanmaki-topped-oval-sushi.md)
 - [Manx Smoked Salmon](../../catalogue/recipes/m/manx-smoked-salmon.md)
+- [Marinated Cucumbers and Onions](../../catalogue/recipes/m/marinated-cucumbers-and-onions.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

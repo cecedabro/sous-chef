@@ -2,6 +2,18 @@
 
 *spruitje*, vegetable. 
 
+## What it is
+
+Plant in the genus Brassica grown for use as a vegetable. Latin: *Brassica oleracea var. gemmifera*. [Wikipedia](https://en.wikipedia.org/wiki/Brussels_sprout) · [Nederlands](https://nl.wikipedia.org/wiki/Spruitkool) · [Wikidata Q150463](https://www.wikidata.org/wiki/Q150463)
+
+## What it weighs
+
+piece: about 12 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Brussel sprouts, frozen".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -45,7 +57,7 @@ Brussels sprout, raw (raw; same food).
 | Vitamin B6 | 0.22 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20058. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20058. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

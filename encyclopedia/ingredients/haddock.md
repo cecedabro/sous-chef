@@ -2,12 +2,27 @@
 
 *schelvis*, fish. Family: haddock → fish.
 
+## What it is
+
+Species of fish. Latin: *Melanogrammus aeglefinus*. [Wikipedia](https://en.wikipedia.org/wiki/Haddock) · [Nederlands](https://nl.wikipedia.org/wiki/Schelvis) · [Wikidata Q202406](https://www.wikidata.org/wiki/Q202406)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains fish
 - eaten raw: frozen first, 24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish ([European Union](https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx))
+
+## Goes with
+
+- **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[salt pork](../ingredients/salt-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -41,7 +56,11 @@ Haddock, raw (raw; same food).
 | Folate (B9) | 11.3 µg |
 | Vitamin B12 | 1.07 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 26122. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26122. A nutrient that is not listed is not known.
+
+## Recipes (1)
+
+- [Fish and Chips](../../catalogue/recipes/f/fish-and-chips.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

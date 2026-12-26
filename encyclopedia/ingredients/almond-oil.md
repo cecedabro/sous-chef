@@ -2,13 +2,17 @@
 
 *amandelolie*, oil and fat. 
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains nut
 
 ## Goes with
 
-- **[almond](../ingredients/almond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[almond](../ingredients/almond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -39,7 +43,7 @@ Almond oil (as-sold; same food).
 | Vitamin B6 | 0 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 17030. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17030. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

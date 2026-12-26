@@ -2,20 +2,28 @@
 
 *andijvie*, vegetable. 
 
+## What it is
+
+Leafy vegetable plant. [Wikipedia](https://en.wikipedia.org/wiki/Endive) · [Wikidata Q28604477](https://www.wikidata.org/wiki/Q28604477)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[radicchio](../ingredients/radicchio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[hazelnut oil](../ingredients/hazelnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[endive](../ingredients/endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[white bean](../ingredients/white-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
+- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[walnut oil](../ingredients/walnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[mizuna](../ingredients/mizuna.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[corn salad](../ingredients/corn-salad.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[watercress](../ingredients/watercress.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[salad dressing](../ingredients/salad-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[champagne vinegar](../ingredients/champagne-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[shallot](../ingredients/shallot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[pecorino](../ingredients/pecorino.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -48,7 +56,7 @@ Curly endive, raw (raw; same food).
 | Vitamin B6 | 0.11 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20012. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20012. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

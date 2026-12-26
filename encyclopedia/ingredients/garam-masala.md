@@ -2,36 +2,44 @@
 
 *garam masala*, spice. 
 
+## What it is
+
+Indian blend of ground spices. [Wikipedia](https://en.wikipedia.org/wiki/Garam_masala) · [Nederlands](https://nl.wikipedia.org/wiki/Garam_masala) · [Wikidata Q14624](https://www.wikidata.org/wiki/Q14624)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain mustard
 
 ## Goes with
 
-- **[garlic paste](../ingredients/garlic-paste.md)**: 7 of our 32 recipes with garam masala have it, 53.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 7 of our 32 recipes with garam masala have it, 50.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[garlic paste](../ingredients/garlic-paste.md)**: 7 of our 32 recipes with garam masala have it, 53.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 7 of our 32 recipes with garam masala have it, 50.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
 - **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 32 recipes with garam masala have it, 31.3 times as often as by chance
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 32 recipes with garam masala have it, 24.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
 - **[cashew](../ingredients/cashew.md)**: 5 of our 32 recipes with garam masala have it, 23.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 32 recipes with garam masala have it, 22.9 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 15 of our 32 recipes with garam masala have it, 22.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 32 recipes with garam masala have it, 23.0 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 15 of our 32 recipes with garam masala have it, 22.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
 - **[mustard seed](../ingredients/mustard-seed.md)**: 6 of our 32 recipes with garam masala have it, 16.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 11 of our 32 recipes with garam masala have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[turmeric](../ingredients/turmeric.md)**: 18 of our 32 recipes with garam masala have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
-- **[asafoetida](../ingredients/asafoetida.md)**: 3 of our 32 recipes with garam masala have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[turmeric](../ingredients/turmeric.md)**: 18 of our 32 recipes with garam masala have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
+- **[asafoetida](../ingredients/asafoetida.md)**: 3 of our 32 recipes with garam masala have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[cardamom](../ingredients/cardamom.md)**: 7 of our 32 recipes with garam masala have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 2 of our own recipes
+- **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
-- **[cream](../ingredients/cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
+- **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
+- **[cream](../ingredients/cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[ajwain](../ingredients/ajwain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[tandoori masala](../ingredients/tandoori-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
 - **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
-- **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[chickpea flour](../ingredients/chickpea-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[basmati rice](../ingredients/basmati-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
-- **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
-- **[tamarind](../ingredients/tamarind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[white poppy seed](../ingredients/white-poppy-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 
 ## In threes
 
@@ -48,18 +56,40 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Garam masala (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 15.6 g |
+| Fat | 15.1 g |
+| Carbohydrate | 45.2 g |
+| Sodium | 97 mg |
+| Calcium | 760 mg |
+| Iron | 32.6 mg |
+| Magnesium | 330 mg |
+| Potassium | 1450 mg |
+| Zinc | 3.8 mg |
+| Vitamin A | 57 µg |
+| Vitamin D | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.35 mg |
+| Vitamin B2 | 0.33 mg |
+| Vitamin B3 | 2.5 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-829. A nutrient that is not listed is not known.
 
 ## Recipes (32)
 
 - [Chicken Curry (Mediterranean-inspired)](../../catalogue/recipes/c/chicken-curry-mediterranean-inspired.md)
 - [Spicy Chickpea Soup](../../catalogue/recipes/s/spicy-chickpea-soup.md)
-- [Hyderabadi Haleem (Ground Meat and Wheat)](../../catalogue/recipes/h/hyderabadi-haleem-ground-meat-and-wheat.md)
-- [Chicken Tikka Masala](../../catalogue/recipes/c/chicken-tikka-masala.md)
 - [Dum ka Qimah (Spiced Minced Meat)](../../catalogue/recipes/d/dum-ka-qimah-spiced-minced-meat.md)
+- [Hyderabadi Haleem (Ground Meat and Wheat)](../../catalogue/recipes/h/hyderabadi-haleem-ground-meat-and-wheat.md)
 - [Banana Curry](../../catalogue/recipes/b/banana-curry.md)
-- [Peach Chutney](../../catalogue/recipes/p/peach-chutney.md)
+- [Chicken Tikka Masala](../../catalogue/recipes/c/chicken-tikka-masala.md)
 - [Rajma (Sindhi Kidney Bean Curry)](../../catalogue/recipes/r/rajma-sindhi-kidney-bean-curry.md)
+- [Tadka Dhal (Spiced Lentil Curry) I](../../catalogue/recipes/t/tadka-dhal-spiced-lentil-curry-i.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

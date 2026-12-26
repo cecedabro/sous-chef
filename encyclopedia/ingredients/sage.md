@@ -2,12 +2,20 @@
 
 *salie*, herb. 
 
+## What it is
+
+Species of plant, for the culinary/medicinal herb use Q67206399. Latin: *Salvia officinalis*. [Wikipedia](https://en.wikipedia.org/wiki/Salvia_officinalis) · [Nederlands](https://nl.wikipedia.org/wiki/Echte_salie) · [Wikidata Q1111359](https://www.wikidata.org/wiki/Q1111359)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[rosemary](../ingredients/rosemary.md)**: 5 of our 16 recipes with sage have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[celery](../ingredients/celery.md)**: 4 of our 16 recipes with sage have it, 7.5 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 3 of our 16 recipes with sage have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[garlic powder](../ingredients/garlic-powder.md)**: 3 of our 16 recipes with sage have it, 6.1 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 3 of our 16 recipes with sage have it, 6.2 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 4 of our 16 recipes with sage have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[carrot](../ingredients/carrot.md)**: 4 of our 16 recipes with sage have it, 4.2 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 5 of our 16 recipes with sage have it, 2.0 times as often as by chance
@@ -16,13 +24,13 @@
 - **[cornbread](../ingredients/cornbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[turkey](../ingredients/turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[parsley](../ingredients/parsley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[vin santo](../ingredients/vin-santo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[bread](../ingredients/bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[butternut squash](../ingredients/butternut-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[poultry seasoning](../ingredients/poultry-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[chestnut](../ingredients/chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[prosciutto](../ingredients/prosciutto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[pancetta](../ingredients/pancetta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[celery salt](../ingredients/celery-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
 
@@ -31,7 +39,7 @@
 
 ## In spice mixes and flavour bases
 
-[Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Spice mix](../mixes/w-spice-mix.md)
+[Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md)
 
 ## Nutrition per 100 g
 
@@ -63,7 +71,7 @@ Sage, fresh (raw; same food).
 | Vitamin B3 | below 0.1 mg |
 | Vitamin B6 | 0.14 mg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11069. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11069. A nutrient that is not listed is not known.
 
 ## Recipes (16)
 

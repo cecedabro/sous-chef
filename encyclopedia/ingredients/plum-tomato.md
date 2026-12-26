@@ -2,18 +2,23 @@
 
 *pomodori*, vegetable. Family: plum tomato → tomato.
 
+## What it is
+
+Tomato breed. [Wikipedia](https://en.wikipedia.org/wiki/Plum_tomato) · [Wikidata Q7205370](https://www.wikidata.org/wiki/Q7205370)
+
 ## Goes with
 
 - **[basil](../ingredients/basil.md)**: 7 of our 21 recipes with plum tomato have it, 13.6 times as often as by chance
-- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 21 recipes with plum tomato have it, 12.9 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 21 recipes with plum tomato have it, 10.5 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 5 of our 21 recipes with plum tomato have it, 8.6 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 21 recipes with plum tomato have it, 10.7 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 21 recipes with plum tomato have it, 10.3 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 5 of our 21 recipes with plum tomato have it, 8.7 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 7 of our 21 recipes with plum tomato have it, 5.5 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 13 of our 21 recipes with plum tomato have it, 4.0 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 21 recipes with plum tomato have it, 3.4 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 21 recipes with plum tomato have it, 3.2 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 21 recipes with plum tomato have it, 3.6 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 21 recipes with plum tomato have it, 3.5 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 4 of our 21 recipes with plum tomato have it, 2.7 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 4 of our 21 recipes with plum tomato have it, 2.3 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 21 recipes with plum tomato have it, 1.6 times as often as by chance
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -54,7 +59,7 @@ Tomato, raw (average) (raw; borrowed from tomato).
 | Vitamin B3 | 0.51 mg |
 | Vitamin B6 | 0.073 mg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20385. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20385. A nutrient that is not listed is not known.
 
 ## Recipes (21)
 
@@ -62,8 +67,8 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20385.
 - [Shakshuka II](../../catalogue/recipes/s/shakshuka-ii.md)
 - [Spaghetti with Clams](../../catalogue/recipes/s/spaghetti-with-clams.md)
 - [Fresh Mozzarella Bruschetta](../../catalogue/recipes/f/fresh-mozzarella-bruschetta.md)
-- [Chicken Tikka Masala](../../catalogue/recipes/c/chicken-tikka-masala.md)
 - [Marinara Sauce](../../catalogue/recipes/m/marinara-sauce.md)
+- [Chicken Tikka Masala](../../catalogue/recipes/c/chicken-tikka-masala.md)
 - [Spaghetti alla Puttanesca](../../catalogue/recipes/s/spaghetti-alla-puttanesca.md)
 - [Tomato Basil Soup with Garlic Toasts](../../catalogue/recipes/t/tomato-basil-soup-with-garlic-toasts.md)
 

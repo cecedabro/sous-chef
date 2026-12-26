@@ -2,6 +2,10 @@
 
 *hagelslag*, baking and sweet. 
 
+## What it is
+
+Candy topping. [Wikipedia](https://en.wikipedia.org/wiki/Hagelslag) · [Nederlands](https://nl.wikipedia.org/wiki/Hagelslag) · [Wikidata Q152547](https://www.wikidata.org/wiki/Q152547)
+
 ## Safety
 
 - allergen: may contain milk
@@ -17,24 +21,25 @@
 
 ## Goes with
 
-- **[milk](../ingredients/milk.md)**: 3 of our 6 recipes with chocolate sprinkles have it, 4.1 times as often as by chance
+- **[frosting](../ingredients/frosting.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[liquorice root](../ingredients/liquorice-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[cake mix](../ingredients/cake-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[wafer](../ingredients/wafer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[candy](../ingredients/candy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[white chocolate](../ingredients/white-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[marshmallow](../ingredients/marshmallow.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
-## Recipes (6)
+## Recipes (4)
 
 - [Yoda Soda](../../catalogue/recipes/y/yoda-soda.md)
 - [Brigadeiro (Brazilian Chocolate Fudge)](../../catalogue/recipes/b/brigadeiro-brazilian-chocolate-fudge.md)
 - [No-Bake Chocolate Pie](../../catalogue/recipes/n/no-bake-chocolate-pie.md)
 - [Herrencreme (German Custard Dessert)](../../catalogue/recipes/h/herrencreme-german-custard-dessert.md)
-- [Rainbow Cake](../../catalogue/recipes/r/rainbow-cake.md)
-- [Sugar cookies](../../catalogue/recipes/s/sugar-cookies.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

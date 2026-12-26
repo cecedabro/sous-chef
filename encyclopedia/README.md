@@ -5,8 +5,8 @@ Everything the data knows, linked together. No page is written by an AI: a scrip
 | Start here | What |
 |---|---|
 | [Spice mixes and flavour bases](mixes/README.md) | 144 mixes: what is in them, what returns, which look alike |
-| [Ingredients](ingredients/README.md) | 776 pages: what goes with it, in threes, taste, safety, nutrition (420 known), cuisines, recipes |
-| [Wild herbs and weeds](wild/README.md) | 54 plants, with warnings |
+| [Ingredients](ingredients/README.md) | 1726 pages: what goes with it, in threes, taste, safety, nutrition (1187 known), cuisines, recipes |
+| [Wild herbs and weeds](wild/README.md) | 63 plants, with warnings |
 | [Cuisines](cuisines/README.md) | 15 cuisines: signature spices, combinations, methods |
 | [Methods](methods/README.md) | 26 ways to treat food |
 | [Taste](taste/README.md) | The strongest foods per taste |

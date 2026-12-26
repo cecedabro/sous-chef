@@ -6,11 +6,11 @@ Source: [Merkén](../../catalogue/mixes/merken.md). A script picked the names fr
 
 ## Looks like
 
-- [Ajika](../mixes/w-ajika.md): shares black pepper, bell pepper, coriander seed
 - [Shichimi](../mixes/w-shichimi.md): shares chili pepper, black pepper, bell pepper
 - [Svan salt](../mixes/w-svan-salt.md): shares red bell pepper, coriander seed, salt, potato
-- [Harissa](../mixes/w-harissa.md): shares chili pepper, black pepper, red bell pepper, coriander seed
 - [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md): shares chili pepper, black pepper, salt, peanut
+- [Ajika](../mixes/w-ajika.md): shares black pepper, bell pepper, coriander seed
+- [Lunumiris](../mixes/w-lunumiris.md): shares chili pepper, black pepper, salt
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

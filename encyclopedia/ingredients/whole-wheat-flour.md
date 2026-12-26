@@ -2,21 +2,28 @@
 
 *volkorenmeel*, grain, pasta and bread. 
 
+## What it is
+
+Basic food ingredient, derived by grinding or mashing the whole grain of wheat. [Wikipedia](https://en.wikipedia.org/wiki/Whole-wheat_flour) · [Nederlands](https://nl.wikipedia.org/wiki/Volkorenmeel) · [Wikidata Q13225835](https://www.wikidata.org/wiki/Q13225835)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
 
 ## Goes with
 
-- **[yeast](../ingredients/yeast.md)**: 3 of our 24 recipes with whole wheat flour have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[buttermilk](../ingredients/buttermilk.md)**: 3 of our 24 recipes with whole wheat flour have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[rolled oats](../ingredients/rolled-oats.md)**: 3 of our 24 recipes with whole wheat flour have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[rolled oats](../ingredients/rolled-oats.md)**: 3 of our 24 recipes with whole wheat flour have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[baking powder](../ingredients/baking-powder.md)**: 9 of our 24 recipes with whole wheat flour have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[baking soda](../ingredients/baking-soda.md)**: 5 of our 24 recipes with whole wheat flour have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[milk](../ingredients/milk.md)**: 10 of our 24 recipes with whole wheat flour have it, 3.4 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 3 of our 24 recipes with whole wheat flour have it, 3.4 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 24 recipes with whole wheat flour have it, 3.0 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 24 recipes with whole wheat flour have it, 2.4 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 8 of our 24 recipes with whole wheat flour have it, 3.0 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 24 recipes with whole wheat flour have it, 2.6 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 8 of our 24 recipes with whole wheat flour have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 24 recipes with whole wheat flour have it, 1.5 times as often as by chance
 - **[wheat bran](../ingredients/wheat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -24,11 +31,13 @@
 - **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[oat bran](../ingredients/oat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[yeast](../ingredients/yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[dry yeast](../ingredients/dry-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
-- **[banana](../ingredients/banana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[whey powder](../ingredients/whey-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[soy flour](../ingredients/soy-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -55,7 +64,7 @@ Wheat flour, type 150 (as-sold; same food).
 | Vitamin B3 | 3.48 mg |
 | Vitamin B6 | 0.26 mg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9415. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9415. A nutrient that is not listed is not known.
 
 ## Recipes (24)
 

@@ -2,6 +2,18 @@
 
 *zwarte bes*, fruit. 
 
+## What it is
+
+Species of plant. Latin: *Ribes nigrum*. [Wikipedia](https://en.wikipedia.org/wiki/Blackcurrant) · [Nederlands](https://nl.wikipedia.org/wiki/Zwarte_bes) · [Wikidata Q146604](https://www.wikidata.org/wiki/Q146604)
+
+## What it weighs
+
+decilitre: about 50 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Blackcurrants, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Nutrition per 100 g
 
 Black currant, raw (raw; same food).
@@ -32,7 +44,7 @@ Black currant, raw (raw; same food).
 | Vitamin B6 | 0.066 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13007. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13007. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

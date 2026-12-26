@@ -1,0 +1,44 @@
+# smoked trout
+
+*gerookte forel*, fish. Family: smoked trout → smoked fish.
+
+## Safety
+
+- pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- allergen: contains fish
+
+## Nutrition per 100 g
+
+Trout, smoked, farmed (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 22.3 g |
+| Fat | 7.69 g |
+| Saturated fat | 1.36 g |
+| Carbohydrate | 3.17 g |
+| Sugars | 0.21 g |
+| Fibre | 0.28 g |
+| Salt | 3.1 g |
+| Calcium | 2.7 mg |
+| Iron | 0.4 mg |
+| Magnesium | 31.4 mg |
+| Potassium | 412 mg |
+| Zinc | 0.4 mg |
+| Iodine | 40 µg |
+| Selenium | 23 µg |
+| Vitamin A | 51 µg |
+| Vitamin D | 5.2 µg |
+| Vitamin E | 2.3 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.21 mg |
+| Vitamin B2 | 0.081 mg |
+| Vitamin B3 | 7.1 mg |
+| Vitamin B6 | 0.67 mg |
+| Folate (B9) | 26 µg |
+| Vitamin B12 | 1.7 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 27029. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

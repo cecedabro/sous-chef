@@ -6,11 +6,11 @@ Source: [Vadouvan](../../catalogue/mixes/vadouvan.md). A script picked the names
 
 ## Looks like
 
-- [Curry powder](../mixes/w-curry-powder.md): shares onion, cumin, mustard seed, fenugreek, vegetable oil
 - [Awaze](../mixes/w-awaze.md): shares garlic, onion, cumin, fenugreek
 - [Panch phoron](../mixes/w-panch-phoron.md): shares cumin, mustard seed, fenugreek
-- [Svan salt](../mixes/w-svan-salt.md): shares garlic, cumin, fenugreek
+- [Curry powder](../mixes/w-curry-powder.md): shares onion, cumin, mustard seed, fenugreek, vegetable oil
 - [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md): shares shallot, garlic, onion
+- [Niter kibbeh](../mixes/w-niter-kibbeh.md): shares cumin, fenugreek, vegetable oil
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,40 +2,79 @@
 
 *poedersuiker*, baking and sweet. 
 
+## What it is
+
+Very finely ground sugar, usually contains a small amount of anti-caking agent such as starch. [Wikipedia](https://en.wikipedia.org/wiki/Powdered_sugar) · [Nederlands](https://nl.wikipedia.org/wiki/Poedersuiker) · [Wikidata Q151070](https://www.wikidata.org/wiki/Q151070)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[quark](../ingredients/quark.md)**: 4 of our 117 recipes with powdered sugar have it, 25.1 times as often as by chance
 - **[almond flour](../ingredients/almond-flour.md)**: 9 of our 117 recipes with powdered sugar have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 6 of our 117 recipes with powdered sugar have it, 11.8 times as often as by chance
-- **[poppy seed](../ingredients/poppy-seed.md)**: 3 of our 117 recipes with powdered sugar have it, 10.4 times as often as by chance
-- **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 117 recipes with powdered sugar have it, 10.4 times as often as by chance
-- **[rum](../ingredients/rum.md)**: 8 of our 117 recipes with powdered sugar have it, 9.0 times as often as by chance
+- **[rum](../ingredients/rum.md)**: 5 of our 117 recipes with powdered sugar have it, 11.2 times as often as by chance
+- **[poppy seed](../ingredients/poppy-seed.md)**: 3 of our 117 recipes with powdered sugar have it, 10.5 times as often as by chance
+- **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 117 recipes with powdered sugar have it, 10.5 times as often as by chance
 - **[self rising flour](../ingredients/self-rising-flour.md)**: 13 of our 117 recipes with powdered sugar have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 13 of our 117 recipes with powdered sugar have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[jam](../ingredients/jam.md)**: 8 of our 117 recipes with powdered sugar have it, 7.2 times as often as by chance
-- **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 117 recipes with powdered sugar have it, 7.1 times as often as by chance
+- **[jam](../ingredients/jam.md)**: 6 of our 117 recipes with powdered sugar have it, 7.9 times as often as by chance
+- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: 3 of our 117 recipes with powdered sugar have it, 7.2 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 13 of our 117 recipes with powdered sugar have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[caster sugar](../ingredients/caster-sugar.md)**: 16 of our 117 recipes with powdered sugar have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[dark chocolate](../ingredients/dark-chocolate.md)**: 5 of our 117 recipes with powdered sugar have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[corn syrup](../ingredients/corn-syrup.md)**: 4 of our 117 recipes with powdered sugar have it, 6.3 times as often as by chance
+- **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
+- **[passion fruit juice](../ingredients/passion-fruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[egg white powder](../ingredients/egg-white-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[cake flour](../ingredients/cake-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[marzipan](../ingredients/marzipan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
-- **[graham cracker](../ingredients/graham-cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[custard](../ingredients/custard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 3 of our own recipes
 
 ## Cuisines that use it most
 
 - [austrian](../cuisines/austrian.md): in 9 of 32 recipes
-- [french](../cuisines/french.md): in 4 of 76 recipes
+- [french](../cuisines/french.md): in 4 of 77 recipes
 - [british](../cuisines/british.md): in 4 of 82 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Sugar, icing (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | trace |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 104.9 g |
+| Sugars | 103.8 g |
+| Fibre | 0 g |
+| Sodium | 12 mg |
+| Calcium | 2 mg |
+| Iron | 0.5 mg |
+| Magnesium | trace |
+| Potassium | 11 mg |
+| Zinc | 0.1 mg |
+| Iodine | trace |
+| Selenium | trace |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-062. A nutrient that is not listed is not known.
 
 ## Recipes (117)
 

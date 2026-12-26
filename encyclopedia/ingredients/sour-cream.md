@@ -2,44 +2,86 @@
 
 *zure room*, dairy and egg. 
 
+## What it is
+
+Dairy product produced by fermenting a regular cream with certain kinds of lactic acid bacteria. [Wikipedia](https://en.wikipedia.org/wiki/Sour_cream) · [Nederlands](https://nl.wikipedia.org/wiki/Zure_room) · [Wikidata Q840171](https://www.wikidata.org/wiki/Q840171)
+
+## What it weighs
+
+tablespoon: about 18 g, decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cream, sour, 35 % fat".
+
+## Diet
+
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
 
 ## Goes with
 
-- **[guacamole](../ingredients/guacamole.md)**: 4 of our 73 recipes with sour cream have it, 50.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 73 recipes with sour cream have it, 30.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[guacamole](../ingredients/guacamole.md)**: 4 of our 73 recipes with sour cream have it, 50.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 73 recipes with sour cream have it, 30.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: 3 of our 73 recipes with sour cream have it, 15.1 times as often as by chance
 - **[salsa](../ingredients/salsa.md)**: 3 of our 73 recipes with sour cream have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 73 recipes with sour cream have it, 11.6 times as often as by chance
 - **[dill](../ingredients/dill.md)**: 8 of our 73 recipes with sour cream have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cottage cheese](../ingredients/cottage-cheese.md)**: 3 of our 73 recipes with sour cream have it, 10.0 times as often as by chance
-- **[black bean](../ingredients/black-bean.md)**: 4 of our 73 recipes with sour cream have it, 8.7 times as often as by chance
-- **[chocolate](../ingredients/chocolate.md)**: 3 of our 73 recipes with sour cream have it, 6.8 times as often as by chance
-- **[avocado](../ingredients/avocado.md)**: 3 of our 73 recipes with sour cream have it, 6.8 times as often as by chance
+- **[cottage cheese](../ingredients/cottage-cheese.md)**: 3 of our 73 recipes with sour cream have it, 10.1 times as often as by chance
+- **[black bean](../ingredients/black-bean.md)**: 4 of our 73 recipes with sour cream have it, 8.8 times as often as by chance
+- **[avocado](../ingredients/avocado.md)**: 3 of our 73 recipes with sour cream have it, 7.5 times as often as by chance
+- **[chocolate](../ingredients/chocolate.md)**: 3 of our 73 recipes with sour cream have it, 6.9 times as often as by chance
 - **[tomato purée](../ingredients/tomato-puree.md)**: 3 of our 73 recipes with sour cream have it, 6.6 times as often as by chance
 - **[cream cheese](../ingredients/cream-cheese.md)**: 7 of our 73 recipes with sour cream have it, 6.2 times as often as by chance
+- **[hash browns](../ingredients/hash-browns.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[tortilla chips](../ingredients/tortilla-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 5 of 52 recipes
-- [american](../cuisines/american.md): in 27 of 491 recipes
+- [american](../cuisines/american.md): in 27 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Cream, sour, 35 % fat (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 2 g |
+| Fat | 35 g |
+| Saturated fat | 22.2 g |
+| Carbohydrate | 2.9 g |
+| Sugars | 2.9 g |
+| Fibre | 0 g |
+| Salt | 0.1 g |
+| Calcium | 80 mg |
+| Iron | 0 mg |
+| Magnesium | 6 mg |
+| Potassium | 97 mg |
+| Zinc | 0.2 mg |
+| Iodine | 13 µg |
+| Selenium | 1 µg |
+| Vitamin A | 522 µg |
+| Vitamin D | 0.2 µg |
+| Vitamin E | 0.8 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.03 mg |
+| Vitamin B2 | 0.15 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (B9) | 4 µg |
+| Vitamin B12 | 0.2 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 01.086. A nutrient that is not listed is not known.
 
 ## Recipes (73)
 
 - [Frito Pie (No-bake)](../../catalogue/recipes/f/frito-pie-no-bake.md)
 - [Simple Nachos](../../catalogue/recipes/s/simple-nachos.md)
 - [Atkins-Friendly Mock Tiramisu](../../catalogue/recipes/a/atkins-friendly-mock-tiramisu.md)
-- [Bean and Green Chili Soup](../../catalogue/recipes/b/bean-and-green-chili-soup.md)
 - [Cucumber and Radish Salad](../../catalogue/recipes/c/cucumber-and-radish-salad.md)
 - [Eve's Apple (Cinnamon Raisin-stuffed Apple)](../../catalogue/recipes/e/eve-s-apple-cinnamon-raisin-stuffed-apple.md)
+- [Bean and Green Chili Soup](../../catalogue/recipes/b/bean-and-green-chili-soup.md)
 - [Chicken Parisian](../../catalogue/recipes/c/chicken-parisian.md)
 - [Macho Nachos](../../catalogue/recipes/m/macho-nachos.md)
 

@@ -2,32 +2,40 @@
 
 *kikkererwt*, plant protein and pulse. 
 
+## What it is
+
+Species of legume plant. Latin: *Cicer arietinum*. [Wikipedia](https://en.wikipedia.org/wiki/Chickpea) · [Nederlands](https://nl.wikipedia.org/wiki/Kikkererwt) · [Wikidata Q81375](https://www.wikidata.org/wiki/Q81375)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[tahini](../ingredients/tahini.md)**: 3 of our 31 recipes with chickpea have it, 29.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 31 recipes with chickpea have it, 19.7 times as often as by chance
+- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 31 recipes with chickpea have it, 19.8 times as often as by chance
 - **[zucchini](../ingredients/zucchini.md)**: 3 of our 31 recipes with chickpea have it, 16.9 times as often as by chance
 - **[garam masala](../ingredients/garam-masala.md)**: 3 of our 31 recipes with chickpea have it, 11.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[curry powder](../ingredients/curry-powder.md)**: 3 of our 31 recipes with chickpea have it, 7.6 times as often as by chance
 - **[pea](../ingredients/pea.md)**: 3 of our 31 recipes with chickpea have it, 7.4 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 31 recipes with chickpea have it, 7.1 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 31 recipes with chickpea have it, 7.2 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 31 recipes with chickpea have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[turmeric](../ingredients/turmeric.md)**: 7 of our 31 recipes with chickpea have it, 6.0 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 7 of our 31 recipes with chickpea have it, 6.1 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 13 of our 31 recipes with chickpea have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 7 of our 31 recipes with chickpea have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 7 of our 31 recipes with chickpea have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 31 recipes with chickpea have it, 5.3 times as often as by chance
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[kale](../ingredients/kale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[white bean](../ingredients/white-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[couscous](../ingredients/couscous.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[harissa](../ingredients/harissa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[black eyed pea](../ingredients/black-eyed-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
-- **[lentil](../ingredients/lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## Cuisines that use it most
 
@@ -64,7 +72,7 @@ Chick pea, dried (dried; same food).
 | Vitamin B6 | 0.54 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20516. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20516. A nutrient that is not listed is not known.
 
 ## Recipes (31)
 

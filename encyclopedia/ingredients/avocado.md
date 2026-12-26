@@ -2,28 +2,39 @@
 
 *avocado*, fruit. 
 
+## What it is
+
+Species of plant, use Q961769 for the fruit. Latin: *Persea americana*. [Wikipedia](https://en.wikipedia.org/wiki/Avocado) · [Nederlands](https://nl.wikipedia.org/wiki/Avocado) · [Wikidata Q37153](https://www.wikidata.org/wiki/Q37153)
+
+## What it weighs
+
+piece (large): about 220 g, piece (small): about 130 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Avocado, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[salsa](../ingredients/salsa.md)**: 3 of our 22 recipes with avocado have it, 41.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[lime juice](../ingredients/lime-juice.md)**: 7 of our 22 recipes with avocado have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[lime](../ingredients/lime.md)**: 4 of our 22 recipes with avocado have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[red onion](../ingredients/red-onion.md)**: 4 of our 22 recipes with avocado have it, 11.9 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 22 recipes with avocado have it, 8.0 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 22 recipes with avocado have it, 6.8 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 7 of our 22 recipes with avocado have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[rice](../ingredients/rice.md)**: 3 of our 22 recipes with avocado have it, 3.1 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 5 of our 22 recipes with avocado have it, 2.8 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 3 of our 22 recipes with avocado have it, 1.9 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 22 recipes with avocado have it, 1.7 times as often as by chance
+- **[salsa](../ingredients/salsa.md)**: 3 of our 20 recipes with avocado have it, 45.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[lime juice](../ingredients/lime-juice.md)**: 7 of our 20 recipes with avocado have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[lime](../ingredients/lime.md)**: 4 of our 20 recipes with avocado have it, 17.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[red onion](../ingredients/red-onion.md)**: 4 of our 20 recipes with avocado have it, 13.1 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 20 recipes with avocado have it, 7.5 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 6 of our 20 recipes with avocado have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[tomato](../ingredients/tomato.md)**: 5 of our 20 recipes with avocado have it, 3.0 times as often as by chance
+- **[alfalfa](../ingredients/alfalfa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[tortilla chips](../ingredients/tortilla-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[queso fresco](../ingredients/queso-fresco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[tobiko](../ingredients/tobiko.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[jalapeño](../ingredients/jalapeno.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[wasabi](../ingredients/wasabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[lettuce](../ingredients/lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
+- **[heart of palm](../ingredients/heart-of-palm.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
@@ -33,7 +44,7 @@
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 5 of 52 recipes
-- [american](../cuisines/american.md): in 6 of 491 recipes
+- [american](../cuisines/american.md): in 6 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -66,9 +77,9 @@ Avocado, flesh without skin, pitted, raw (raw; same food).
 | Vitamin B6 | 0.17 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13004. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13004. A nutrient that is not listed is not known.
 
-## Recipes (22)
+## Recipes (20)
 
 - [Chunky Guacamole](../../catalogue/recipes/c/chunky-guacamole.md)
 - [Chocolate Mousse (Vegan)](../../catalogue/recipes/c/chocolate-mousse-vegan.md)

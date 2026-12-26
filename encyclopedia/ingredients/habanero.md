@@ -2,20 +2,29 @@
 
 *habanero*, vegetable. Family: habanero → chili pepper.
 
+## What it is
+
+Strain of pepper (Capsicum). Latin: *Capsicum chinense ‘Habanero’*. [Wikipedia](https://en.wikipedia.org/wiki/Habanero) · [Nederlands](https://nl.wikipedia.org/wiki/Habanero) · [Wikidata Q764375](https://www.wikidata.org/wiki/Q764375)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[scent leaf](../ingredients/scent-leaf.md)**: 3 of our 31 recipes with habanero have it, 71.0 times as often as by chance
-- **[tequila](../ingredients/tequila.md)**: 4 of our 31 recipes with habanero have it, 52.6 times as often as by chance
+- **[scent leaf](../ingredients/scent-leaf.md)**: 3 of our 31 recipes with habanero have it, 71.1 times as often as by chance
+- **[tequila](../ingredients/tequila.md)**: 4 of our 31 recipes with habanero have it, 52.7 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 12 of our 31 recipes with habanero have it, 16.9 times as often as by chance
 - **[crayfish](../ingredients/crayfish.md)**: 6 of our 31 recipes with habanero have it, 15.1 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 9 of our 31 recipes with habanero have it, 15.0 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 4 of our 31 recipes with habanero have it, 9.9 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 4 of our 31 recipes with habanero have it, 10.3 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 31 recipes with habanero have it, 6.3 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 31 recipes with habanero have it, 6.0 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 31 recipes with habanero have it, 6.1 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 5 of our 31 recipes with habanero have it, 4.1 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 31 recipes with habanero have it, 3.9 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 5 of our 31 recipes with habanero have it, 3.6 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 31 recipes with habanero have it, 3.2 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 4 of our 31 recipes with habanero have it, 3.2 times as often as by chance
+- **[pectin](../ingredients/pectin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
@@ -61,7 +70,7 @@ Chili pepper, raw (raw; borrowed from chili pepper).
 | Vitamin B6 | 0.51 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
 
 ## Recipes (31)
 

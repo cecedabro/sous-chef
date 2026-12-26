@@ -1,0 +1,69 @@
+# silken tofu
+
+*zijden tofoe*, plant protein and pulse. Family: silken tofu → tofu.
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- allergen: contains soy
+
+## Goes with
+
+- **[soy milk](../ingredients/soy-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[rice syrup](../ingredients/rice-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[oat bran](../ingredients/oat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[spelt flour](../ingredients/spelt-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[nutritional yeast](../ingredients/nutritional-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[okara](../ingredients/okara.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[white miso](../ingredients/white-miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[arrowroot](../ingredients/arrowroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+
+## Nutrition per 100 g
+
+Tofu, silky, prepacked (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 4.57 g |
+| Fat | 2.9 g |
+| Saturated fat | 0.47 g |
+| Carbohydrate | 1.53 g |
+| Sugars | 1.13 g |
+| Fibre | 0.6 g |
+| Salt | below 0.013 g |
+| Calcium | 21 mg |
+| Iron | 0.64 mg |
+| Magnesium | 64 mg |
+| Potassium | 210 mg |
+| Zinc | 0.47 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | 0.41 mg |
+| Vitamin K1 | 5.48 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin B1 | 0.036 mg |
+| Vitamin B2 | below 0.01 mg |
+| Vitamin B3 | below 0.1 mg |
+| Vitamin B6 | 0.048 mg |
+| Folate (B9) | 24.2 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20906. A nutrient that is not listed is not known.
+
+## Recipes (6)
+
+- [Tofu Chocolate Mousse](../../catalogue/recipes/t/tofu-chocolate-mousse.md)
+- [Mushroom Tofu Soup](../../catalogue/recipes/m/mushroom-tofu-soup.md)
+- [Whole Wheat Bread (Vegan)](../../catalogue/recipes/w/whole-wheat-bread-vegan.md)
+- [Agedashi Tofu](../../catalogue/recipes/a/agedashi-tofu.md)
+- [Mapo Tofu](../../catalogue/recipes/m/mapo-tofu.md)
+- [Tofu Scramble I](../../catalogue/recipes/t/tofu-scramble-i.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

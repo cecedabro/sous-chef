@@ -2,6 +2,14 @@
 
 *buikspek*, meat. Family: pork belly → pork.
 
+## What it is
+
+Boneless cut of fatty meat from the belly of a pig. [Wikipedia](https://en.wikipedia.org/wiki/Pork_belly) · [Wikidata Q1365868](https://www.wikidata.org/wiki/Q1365868)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -9,19 +17,19 @@
 
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 7 recipes with pork belly have it, 3.0 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 6 recipes with pork belly have it, 3.7 times as often as by chance
+- **[curing salt](../ingredients/curing-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[rock sugar](../ingredients/rock-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[pork liver](../ingredients/pork-liver.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[bonito flakes](../ingredients/bonito-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[daikon](../ingredients/daikon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[miso](../ingredients/miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[taro](../ingredients/taro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -54,11 +62,10 @@ Pork, belly, raw (raw; same food).
 | Folate (B9) | 1.67 µg |
 | Vitamin B12 | 0.37 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 28002. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28002. A nutrient that is not listed is not known.
 
-## Recipes (7)
+## Recipes (6)
 
-- [Quiche Lorraine](../../catalogue/recipes/q/quiche-lorraine.md)
 - [Erwtensoep (Split Pea Soup)](../../catalogue/recipes/e/erwtensoep-split-pea-soup.md)
 - [Bánh Chưng](../../catalogue/recipes/b/banh-chung.md)
 - [Bicol Express](../../catalogue/recipes/b/bicol-express.md)

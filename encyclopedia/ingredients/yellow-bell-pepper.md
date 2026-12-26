@@ -2,6 +2,10 @@
 
 *gele paprika*, vegetable. Family: yellow bell pepper → bell pepper.
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -41,7 +45,7 @@ Sweet pepper, yellow, raw (raw; same food).
 | Vitamin B6 | 0.079 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20168. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20168. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

@@ -2,6 +2,14 @@
 
 *oestersaus*, sauce and condiment. 
 
+## What it is
+
+Condiment. [Wikipedia](https://en.wikipedia.org/wiki/Oyster_sauce) · [Nederlands](https://nl.wikipedia.org/wiki/Oestersaus) · [Wikidata Q780827](https://www.wikidata.org/wiki/Q780827)
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain gluten
@@ -10,30 +18,30 @@
 
 ## Goes with
 
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 4 of our 10 recipes with oyster sauce have it, 97.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 10 recipes with oyster sauce have it, 64.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[pickle](../ingredients/pickle.md)**: 3 of our 10 recipes with oyster sauce have it, 61.1 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 10 recipes with oyster sauce have it, 23.9 times as often as by chance
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 4 of our 10 recipes with oyster sauce have it, 98.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[pickle](../ingredients/pickle.md)**: 3 of our 10 recipes with oyster sauce have it, 64.8 times as often as by chance
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 10 recipes with oyster sauce have it, 64.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 10 recipes with oyster sauce have it, 24.0 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 3 of our 10 recipes with oyster sauce have it, 20.8 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 5 of our 10 recipes with oyster sauce have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 10 recipes with oyster sauce have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[chicken](../ingredients/chicken.md)**: 4 of our 10 recipes with oyster sauce have it, 11.2 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 10 recipes with oyster sauce have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[rice](../ingredients/rice.md)**: 3 of our 10 recipes with oyster sauce have it, 6.7 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 10 recipes with oyster sauce have it, 8.7 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 10 recipes with oyster sauce have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[rice](../ingredients/rice.md)**: 3 of our 10 recipes with oyster sauce have it, 7.5 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 3 of our 10 recipes with oyster sauce have it, 3.6 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 10 recipes with oyster sauce have it, 3.1 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 10 recipes with oyster sauce have it, 2.8 times as often as by chance
 - **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
-- **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
+- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
+- **[choy sum](../ingredients/choy-sum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[gai lan](../ingredients/gai-lan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
+- **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
-- **[ground pork](../ingredients/ground-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
-- **[glass noodle](../ingredients/glass-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 
 ## In threes
 
@@ -45,11 +53,39 @@
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 28 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 29 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Oyster sauce, prepacked (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.35 g |
+| Fat | 0.25 g |
+| Saturated fat | 0.043 g |
+| Carbohydrate | 10.6 g |
+| Sugars | 0 g |
+| Fibre | 0.3 g |
+| Salt | 6.83 g |
+| Calcium | 32 mg |
+| Iron | 0.18 mg |
+| Magnesium | 4 mg |
+| Potassium | 54 mg |
+| Zinc | 0.09 mg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0.1 mg |
+| Vitamin B1 | 0.01 mg |
+| Vitamin B2 | 0.12 mg |
+| Vitamin B3 | 1.47 mg |
+| Vitamin B6 | 0.016 mg |
+| Folate (B9) | 15 µg |
+| Vitamin B12 | 0.41 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11223. A nutrient that is not listed is not known.
 
 ## Recipes (10)
 
@@ -60,7 +96,7 @@ Not known: no clear match in our nutrition table.
 - [Leong's Cashew Chicken](../../catalogue/recipes/l/leong-s-cashew-chicken.md)
 - [Beef Yakiniku Pizza](../../catalogue/recipes/b/beef-yakiniku-pizza.md)
 - [Chicken Fried Rice](../../catalogue/recipes/c/chicken-fried-rice.md)
-- [Mushroom Fried Rice](../../catalogue/recipes/m/mushroom-fried-rice.md)
+- [Kung Pao Chicken](../../catalogue/recipes/k/kung-pao-chicken.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

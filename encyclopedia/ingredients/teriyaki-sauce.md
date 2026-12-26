@@ -2,6 +2,10 @@
 
 *teriyakisaus*, sauce and condiment. 
 
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
@@ -9,14 +13,43 @@
 
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 4 recipes with teriyaki sauce have it, 3.9 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 4 recipes with teriyaki sauce have it, 4.2 times as often as by chance
+- **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Teriyaki sauce, prepacked (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 5.93 g |
+| Fat | 0.02 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 16 g |
+| Sugars | 14.1 g |
+| Fibre | 0.1 g |
+| Salt | 9.58 g |
+| Calcium | 25 mg |
+| Iron | 1.7 mg |
+| Magnesium | 61 mg |
+| Potassium | 225 mg |
+| Zinc | 0.1 mg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.03 mg |
+| Vitamin B2 | 0.07 mg |
+| Vitamin B3 | 1.27 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (B9) | 8 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11301. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

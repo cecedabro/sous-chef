@@ -2,9 +2,13 @@
 
 *watermunt*, wild plant. Family: water mint → mint.
 
+## What it is
+
+Species of plant. Latin: *Mentha aquatica*. [Wikipedia](https://en.wikipedia.org/wiki/Mentha_aquatica) · [Nederlands](https://nl.wikipedia.org/wiki/Watermunt) · [Wikidata Q161232](https://www.wikidata.org/wiki/Q161232)
+
 ## In the wild
 
-*Mentha aquatica*. Usually eaten: leaves. *(draft)*
+[Mentha aquatica](../../catalogue/wild/mentha-aquatica.md). Usually eaten: leaves. *(draft)*
 
 **Only eat it when you are completely sure which plant it is.** See [picking wild plants](../wild/README.md).
 
@@ -37,7 +41,7 @@ Mint, fresh (raw; borrowed from mint).
 | Vitamin B6 | 0.14 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11027. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11027. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

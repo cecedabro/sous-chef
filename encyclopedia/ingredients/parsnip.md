@@ -2,6 +2,18 @@
 
 *pastinaak*, vegetable. 
 
+## What it is
+
+Species of plant, source of parsnip root vegetable. Latin: *Pastinaca sativa*. [Wikipedia](https://en.wikipedia.org/wiki/Parsnip) · [Nederlands](https://nl.wikipedia.org/wiki/Pastinaak) · [Wikidata Q188614](https://www.wikidata.org/wiki/Q188614)
+
+## What it weighs
+
+piece: about 100 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Parsnip, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[carrot](../ingredients/carrot.md)**: 4 of our 7 recipes with parsnip have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
@@ -10,11 +22,13 @@
 - **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
+- **[parsley root](../ingredients/parsley-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[leek](../ingredients/leek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[kohlrabi](../ingredients/kohlrabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[butternut squash](../ingredients/butternut-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[sweet potato](../ingredients/sweet-potato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[oxtail](../ingredients/oxtail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[beef bone](../ingredients/beef-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -51,7 +65,7 @@ Parsnip, raw (raw; same food).
 | Vitamin B6 | 0.09 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20181. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20181. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

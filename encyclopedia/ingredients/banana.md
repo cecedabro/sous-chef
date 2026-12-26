@@ -2,6 +2,18 @@
 
 *banaan*, fruit. 
 
+## What it is
+
+Elongated, edible fruit produced by several kinds of large herbaceous flowering plants in the genus Musa. [Wikipedia](https://en.wikipedia.org/wiki/Banana) · [Nederlands](https://nl.wikipedia.org/wiki/Banaan_%28vrucht%29) · [Wikidata Q503](https://www.wikidata.org/wiki/Q503)
+
+## What it weighs
+
+piece: about 120 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Banana, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,24 +24,28 @@
 
 ## Goes with
 
-- **[ice cream](../ingredients/ice-cream.md)**: 6 of our 58 recipes with banana have it, 14.6 times as often as by chance
-- **[strawberry](../ingredients/strawberry.md)**: 4 of our 58 recipes with banana have it, 10.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[pineapple](../ingredients/pineapple.md)**: 3 of our 58 recipes with banana have it, 8.6 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 58 recipes with banana have it, 7.9 times as often as by chance
-- **[orange](../ingredients/orange.md)**: 4 of our 58 recipes with banana have it, 7.2 times as often as by chance
-- **[maple syrup](../ingredients/maple-syrup.md)**: 3 of our 58 recipes with banana have it, 7.0 times as often as by chance
-- **[ice](../ingredients/ice.md)**: 4 of our 58 recipes with banana have it, 6.2 times as often as by chance
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 58 recipes with banana have it, 6.1 times as often as by chance
-- **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 58 recipes with banana have it, 4.8 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 16 of our 58 recipes with banana have it, 4.6 times as often as by chance
-- **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 58 recipes with banana have it, 4.3 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 9 of our 58 recipes with banana have it, 4.0 times as often as by chance
+- **[ice cream](../ingredients/ice-cream.md)**: 4 of our 59 recipes with banana have it, 16.6 times as often as by chance
+- **[strawberry](../ingredients/strawberry.md)**: 5 of our 59 recipes with banana have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[whipped cream](../ingredients/whipped-cream.md)**: 4 of our 59 recipes with banana have it, 11.3 times as often as by chance
+- **[pineapple](../ingredients/pineapple.md)**: 3 of our 59 recipes with banana have it, 11.0 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 59 recipes with banana have it, 7.8 times as often as by chance
+- **[orange](../ingredients/orange.md)**: 4 of our 59 recipes with banana have it, 7.1 times as often as by chance
+- **[maple syrup](../ingredients/maple-syrup.md)**: 3 of our 59 recipes with banana have it, 6.7 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 4 of our 59 recipes with banana have it, 6.1 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 59 recipes with banana have it, 6.0 times as often as by chance
+- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 59 recipes with banana have it, 5.7 times as often as by chance
+- **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 59 recipes with banana have it, 5.0 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 16 of our 59 recipes with banana have it, 4.5 times as often as by chance
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
+- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[almond milk](../ingredients/almond-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[wafer](../ingredients/wafer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[oat bran](../ingredients/oat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[whey powder](../ingredients/whey-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
@@ -66,9 +82,9 @@ Banana, flesh without skin, raw (raw; same food).
 | Vitamin B6 | 0.18 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13005. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13005. A nutrient that is not listed is not known.
 
-## Recipes (58)
+## Recipes (59)
 
 - [Monkey Butter](../../catalogue/recipes/m/monkey-butter.md)
 - [Accra Cassava (Cameroonian Cassava Fritters)](../../catalogue/recipes/a/accra-cassava-cameroonian-cassava-fritters.md)

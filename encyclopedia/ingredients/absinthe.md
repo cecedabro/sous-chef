@@ -1,0 +1,18 @@
+# absinthe
+
+*absint*, drink and liquid. 
+
+## What it is
+
+Alcoholic drink. [Wikipedia](https://en.wikipedia.org/wiki/Absinthe) · [Nederlands](https://nl.wikipedia.org/wiki/Absint) · [Wikidata Q170210](https://www.wikidata.org/wiki/Q170210)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition tables.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

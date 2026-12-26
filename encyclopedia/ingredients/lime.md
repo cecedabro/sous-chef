@@ -2,32 +2,44 @@
 
 *limoen*, fruit. 
 
+## What it is
+
+Green and acidic citrus fruit of various Citrus species. [Wikipedia](https://en.wikipedia.org/wiki/Lime_%28fruit%29) · [Nederlands](https://nl.wikipedia.org/wiki/Limoen) · [Wikidata Q13195](https://www.wikidata.org/wiki/Q13195)
+
+## What it weighs
+
+piece: about 65 g, slice: about 10 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Lime, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 42 recipes with lime have it, 16.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[avocado](../ingredients/avocado.md)**: 4 of our 42 recipes with lime have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 42 recipes with lime have it, 15.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[fish sauce](../ingredients/fish-sauce.md)**: 4 of our 42 recipes with lime have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[sparkling water](../ingredients/sparkling-water.md)**: 3 of our 42 recipes with lime have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[jalapeño](../ingredients/jalapeno.md)**: 4 of our 42 recipes with lime have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[orange](../ingredients/orange.md)**: 3 of our 42 recipes with lime have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 42 recipes with lime have it, 6.1 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 15 of our 42 recipes with lime have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[mint](../ingredients/mint.md)**: 4 of our 42 recipes with lime have it, 5.4 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 8 of our 42 recipes with lime have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[ginger](../ingredients/ginger.md)**: 8 of our 42 recipes with lime have it, 4.3 times as often as by chance
+- **[avocado](../ingredients/avocado.md)**: 4 of our 41 recipes with lime have it, 17.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 41 recipes with lime have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 41 recipes with lime have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 4 of our 41 recipes with lime have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 3 of our 41 recipes with lime have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[jalapeño](../ingredients/jalapeno.md)**: 4 of our 41 recipes with lime have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[orange](../ingredients/orange.md)**: 3 of our 41 recipes with lime have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 41 recipes with lime have it, 6.3 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 14 of our 41 recipes with lime have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[mint](../ingredients/mint.md)**: 4 of our 41 recipes with lime have it, 5.6 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 8 of our 41 recipes with lime have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[ginger](../ingredients/ginger.md)**: 8 of our 41 recipes with lime have it, 4.4 times as often as by chance
 - **[tequila](../ingredients/tequila.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
-- **[basmati rice](../ingredients/basmati-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
-- **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[tonic water](../ingredients/tonic-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[cachaça](../ingredients/cachaca.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[lemon lime soda](../ingredients/lemon-lime-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
+- **[cotija](../ingredients/cotija.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[hominy](../ingredients/hominy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## In threes
 
@@ -40,7 +52,7 @@
 
 ## In spice mixes and flavour bases
 
-[Baharat](../mixes/w-baharat.md), [Chana masala](../mixes/w-chana-masala.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Tajín seasoning](../mixes/w-tajin-seasoning.md)
+[Chana masala](../mixes/w-chana-masala.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Tajín seasoning](../mixes/w-tajin-seasoning.md)
 
 ## Cuisines that use it most
 
@@ -78,18 +90,18 @@ Lime, flesh without skin, without seeds, raw (raw; same food).
 | Vitamin B6 | 0.018 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13067. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13067. A nutrient that is not listed is not known.
 
-## Recipes (42)
+## Recipes (41)
 
 - [Summer Pudding](../../catalogue/recipes/s/summer-pudding.md)
 - [Fruity White Sangria](../../catalogue/recipes/f/fruity-white-sangria.md)
 - [Herbal Iced Tea](../../catalogue/recipes/h/herbal-iced-tea.md)
 - [Quick Guacamole II](../../catalogue/recipes/q/quick-guacamole-ii.md)
-- [Steak Tacos](../../catalogue/recipes/s/steak-tacos.md)
-- [Strawberry Hibiscus Beverage](../../catalogue/recipes/s/strawberry-hibiscus-beverage.md)
 - [Citrus Energy Drink](../../catalogue/recipes/c/citrus-energy-drink.md)
 - [Guacamole II](../../catalogue/recipes/g/guacamole-ii.md)
+- [Lemon-Lime Soda I](../../catalogue/recipes/l/lemon-lime-soda-i.md)
+- [Lime and Mascarpone Cheesecake](../../catalogue/recipes/l/lime-and-mascarpone-cheesecake.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

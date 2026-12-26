@@ -2,6 +2,10 @@
 
 *annatto*, spice. 
 
+## What it is
+
+Orange-red condiment and food coloring derived from the seeds of the achiote tree. [Wikipedia](https://en.wikipedia.org/wiki/Annatto) · [Nederlands](https://nl.wikipedia.org/wiki/Anatto) · [Wikidata Q425902](https://www.wikidata.org/wiki/Q425902)
+
 ## Goes with
 
 - **[cumin](../ingredients/cumin.md)**: 3 of our 5 recipes with annatto have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
@@ -15,7 +19,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (5)
 

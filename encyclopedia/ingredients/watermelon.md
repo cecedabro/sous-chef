@@ -2,12 +2,22 @@
 
 *watermeloen*, fruit. 
 
+## What it is
+
+Species of plant. Latin: *Citrullus lanatus*. [Wikipedia](https://en.wikipedia.org/wiki/Watermelon) · [Nederlands](https://nl.wikipedia.org/wiki/Watermeloen) · [Wikidata Q17507129](https://www.wikidata.org/wiki/Q17507129)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[melon](../ingredients/melon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.79); not in our own recipes
+- **[cantaloupe](../ingredients/cantaloupe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.79); not in our own recipes
+- **[honeydew](../ingredients/honeydew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.73); not in our own recipes
+- **[melon](../ingredients/melon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[mint](../ingredients/mint.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -40,7 +50,7 @@ Watermelon, flesh without skin, without seeds, raw (raw; same food).
 | Vitamin B6 | 0.064 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13036. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13036. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

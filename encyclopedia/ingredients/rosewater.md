@@ -2,18 +2,30 @@
 
 *rozenwater*, spice. 
 
+## What it is
+
+Flavoured water made by distilling rose petals with water. [Wikipedia](https://en.wikipedia.org/wiki/Rose_water) · [Nederlands](https://nl.wikipedia.org/wiki/Rozenwater) · [Wikidata Q900450](https://www.wikidata.org/wiki/Q900450)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[orange blossom water](../ingredients/orange-blossom-water.md)**: 5 of our 13 recipes with rosewater have it, 141.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[pistachio](../ingredients/pistachio.md)**: 4 of our 13 recipes with rosewater have it, 62.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[orange blossom water](../ingredients/orange-blossom-water.md)**: 5 of our 13 recipes with rosewater have it, 128.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[pistachio](../ingredients/pistachio.md)**: 4 of our 13 recipes with rosewater have it, 62.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[cardamom](../ingredients/cardamom.md)**: 4 of our 13 recipes with rosewater have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[almond](../ingredients/almond.md)**: 3 of our 13 recipes with rosewater have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[ghee](../ingredients/ghee.md)**: 3 of our 13 recipes with rosewater have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[almond](../ingredients/almond.md)**: 3 of our 13 recipes with rosewater have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 13 recipes with rosewater have it, 10.1 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 13 recipes with rosewater have it, 4.6 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 4 of our 13 recipes with rosewater have it, 2.5 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 4 of our 13 recipes with rosewater have it, 2.8 times as often as by chance
+- **[rose petal](../ingredients/rose-petal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
+- **[rosé wine](../ingredients/rose-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[semolina](../ingredients/semolina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[sliced almond](../ingredients/sliced-almond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[edible flower](../ingredients/edible-flower.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[basmati rice](../ingredients/basmati-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
@@ -31,7 +43,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (13)
 

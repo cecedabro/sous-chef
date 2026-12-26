@@ -2,24 +2,40 @@
 
 *rozemarijn*, herb. 
 
+## What it is
+
+Species of plant, for the culinary or medicinal herb use Q68315046. Latin: *Salvia rosmarinus*. [Wikipedia](https://en.wikipedia.org/wiki/Rosemary) · [Nederlands](https://nl.wikipedia.org/wiki/Rozemarijn_%28plant%29) · [Wikidata Q102240169](https://www.wikidata.org/wiki/Q102240169)
+
+## What it weighs
+
+teaspoon: about 1 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Rosemary, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[chipotle powder](../ingredients/chipotle-powder.md)**: 7 of our 97 recipes with rosemary have it, 22.1 times as often as by chance
 - **[cognac](../ingredients/cognac.md)**: 4 of our 97 recipes with rosemary have it, 18.9 times as often as by chance
 - **[lemon pepper](../ingredients/lemon-pepper.md)**: 8 of our 97 recipes with rosemary have it, 17.8 times as often as by chance
+- **[sirloin](../ingredients/sirloin.md)**: 7 of our 97 recipes with rosemary have it, 15.6 times as often as by chance
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 97 recipes with rosemary have it, 13.9 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 48 of our 97 recipes with rosemary have it, 12.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[sage](../ingredients/sage.md)**: 5 of our 97 recipes with rosemary have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[bacon fat](../ingredients/bacon-fat.md)**: 3 of our 97 recipes with rosemary have it, 9.5 times as often as by chance
 - **[red wine](../ingredients/red-wine.md)**: 10 of our 97 recipes with rosemary have it, 8.2 times as often as by chance
 - **[lemon zest](../ingredients/lemon-zest.md)**: 17 of our 97 recipes with rosemary have it, 7.4 times as often as by chance
-- **[beef steak](../ingredients/beef-steak.md)**: 5 of our 97 recipes with rosemary have it, 7.0 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 18 of our 97 recipes with rosemary have it, 6.1 times as often as by chance
 - **[balsamic vinegar](../ingredients/balsamic-vinegar.md)**: 3 of our 97 recipes with rosemary have it, 5.7 times as often as by chance
 - **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[leg of lamb](../ingredients/leg-of-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[lamb shank](../ingredients/lamb-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[rabbit](../ingredients/rabbit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
+- **[rack of lamb](../ingredients/rack-of-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[lamb stock](../ingredients/lamb-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pork loin](../ingredients/pork-loin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[lamb chop](../ingredients/lamb-chop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
@@ -33,7 +49,7 @@
 
 ## In spice mixes and flavour bases
 
-[Awaze](../mixes/w-awaze.md), [Barbecue Chicken Rub](../mixes/b-barbecue-chicken-rub.md), [Barbecue Rub](../mixes/b-barbecue-rub.md), [Bouquet garni](../mixes/w-bouquet-garni.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md), [Chop Rub](../mixes/c-chop-rub.md), [Country Roast Chicken Seasoning](../mixes/c-country-roast-chicken-seasoning.md), [Firecracker Rub](../mixes/f-firecracker-rub.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Herbes de Provence](../mixes/w-herbes-de-provence.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Rib Rub](../mixes/r-rib-rub.md), [Seafood Marinade](../mixes/s-seafood-marinade.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Seasoned Salt I](../mixes/s-seasoned-salt-i.md), [Spice Rub](../mixes/s-spice-rub.md), [Spice mix](../mixes/w-spice-mix.md), [Steakhouse Marinade](../mixes/s-steakhouse-marinade.md)
+[Awaze](../mixes/w-awaze.md), [Barbecue Chicken Rub](../mixes/b-barbecue-chicken-rub.md), [Barbecue Rub](../mixes/b-barbecue-rub.md), [Bouquet garni](../mixes/w-bouquet-garni.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md), [Chop Rub](../mixes/c-chop-rub.md), [Country Roast Chicken Seasoning](../mixes/c-country-roast-chicken-seasoning.md), [Firecracker Rub](../mixes/f-firecracker-rub.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Herbes de Provence](../mixes/w-herbes-de-provence.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Rib Rub](../mixes/r-rib-rub.md), [Seafood Marinade](../mixes/s-seafood-marinade.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Seasoned Salt I](../mixes/s-seasoned-salt-i.md), [Spice Rub](../mixes/s-spice-rub.md), [Steakhouse Marinade](../mixes/s-steakhouse-marinade.md)
 
 ## Cuisines that use it most
 
@@ -65,7 +81,7 @@ Rosemary, fresh (raw; same food).
 | Vitamin B6 | 0.34 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11068. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11068. A nutrient that is not listed is not known.
 
 ## Recipes (97)
 

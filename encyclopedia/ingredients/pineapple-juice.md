@@ -2,24 +2,65 @@
 
 *ananassap*, fruit. 
 
+## What it is
+
+Fruit juice made from pineapple fruit. [Wikipedia](https://en.wikipedia.org/wiki/Pineapple_juice) · [Wikidata Q3190226](https://www.wikidata.org/wiki/Q3190226)
+
+## What it weighs
+
+decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pineapple juice".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
+- **[coconut rum](../ingredients/coconut-rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[ginger ale](../ingredients/ginger-ale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[sparkling wine](../ingredients/sparkling-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[champagne](../ingredients/champagne.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[cranberry juice](../ingredients/cranberry-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[lemon lime soda](../ingredients/lemon-lime-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[orange juice](../ingredients/orange-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[peach schnapps](../ingredients/peach-schnapps.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[orange](../ingredients/orange.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Pineapple juice (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.4 g |
+| Fat | 0.1 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 10.8 g |
+| Sugars | 10.8 g |
+| Fibre | 0.2 g |
+| Salt | 0 g |
+| Calcium | 18 mg |
+| Iron | 0.2 mg |
+| Magnesium | 15 mg |
+| Potassium | 141 mg |
+| Zinc | 0.1 mg |
+| Iodine | 1 µg |
+| Selenium | 0 µg |
+| Vitamin A | 3 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin C | 29 mg |
+| Vitamin B1 | 0.06 mg |
+| Vitamin B2 | 0.02 mg |
+| Vitamin B3 | 0.2 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (B9) | 18 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.775. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

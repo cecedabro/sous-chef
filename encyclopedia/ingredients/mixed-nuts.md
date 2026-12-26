@@ -2,6 +2,14 @@
 
 *gemengde noten*, nut and seed. 
 
+## What it is
+
+Snack food consisting of any mixture of mechanically or manually combined nuts. [Wikipedia](https://en.wikipedia.org/wiki/Mixed_nuts) · [Wikidata Q4118270](https://www.wikidata.org/wiki/Q4118270)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains nut
@@ -9,24 +17,26 @@
 
 ## Goes with
 
-- **[dark chocolate](../ingredients/dark-chocolate.md)**: 4 of our 31 recipes with mixed nuts have it, 18.9 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 31 recipes with mixed nuts have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[yeast](../ingredients/yeast.md)**: 3 of our 31 recipes with mixed nuts have it, 8.4 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 18 of our 31 recipes with mixed nuts have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[raisin](../ingredients/raisin.md)**: 5 of our 31 recipes with mixed nuts have it, 6.6 times as often as by chance
+- **[dark chocolate](../ingredients/dark-chocolate.md)**: 3 of our 31 recipes with mixed nuts have it, 16.9 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 31 recipes with mixed nuts have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[yeast](../ingredients/yeast.md)**: 3 of our 31 recipes with mixed nuts have it, 9.4 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 18 of our 31 recipes with mixed nuts have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[raisin](../ingredients/raisin.md)**: 5 of our 31 recipes with mixed nuts have it, 7.0 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 12 of our 31 recipes with mixed nuts have it, 6.4 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: 7 of our 31 recipes with mixed nuts have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[banana](../ingredients/banana.md)**: 3 of our 31 recipes with mixed nuts have it, 6.1 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 31 recipes with mixed nuts have it, 6.1 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 3 of our 31 recipes with mixed nuts have it, 6.0 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 31 recipes with mixed nuts have it, 5.9 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 13 of our 31 recipes with mixed nuts have it, 5.0 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 31 recipes with mixed nuts have it, 5.0 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 4 of our 31 recipes with mixed nuts have it, 3.5 times as often as by chance
+- **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
+- **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[popcorn](../ingredients/popcorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[date](../ingredients/date.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[coconut](../ingredients/coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[white chocolate](../ingredients/white-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
@@ -36,11 +46,39 @@
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 10 of 491 recipes
+- [american](../cuisines/american.md): in 10 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Nuts, mixed (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 23.8 g |
+| Fat | 49.1 g |
+| Saturated fat | 7.72 g |
+| Carbohydrate | 11.6 g |
+| Sugars | 5.6 g |
+| Sodium | 5 mg |
+| Calcium | 94 mg |
+| Iron | 2.93 mg |
+| Magnesium | 222 mg |
+| Potassium | 696 mg |
+| Zinc | 3.5 mg |
+| Iodine | 16 µg |
+| Selenium | 5 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 12.78 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.89 mg |
+| Vitamin B2 | 0.22 mg |
+| Vitamin B3 | 10 mg |
+| Vitamin B6 | 0.51 mg |
+| Folate (B9) | 93 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-880. A nutrient that is not listed is not known.
 
 ## Recipes (31)
 

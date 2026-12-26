@@ -2,6 +2,18 @@
 
 *chayote*, vegetable. 
 
+## What it is
+
+Edible fruiting vine of the gourd family. Latin: *Sicyos edulis*. [Wikipedia](https://en.wikipedia.org/wiki/Chayote) · [Nederlands](https://nl.wikipedia.org/wiki/Chayote) · [Wikidata Q38646266](https://www.wikidata.org/wiki/Q38646266)
+
+## What it weighs
+
+piece: about 270 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Chayote, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Nutrition per 100 g
 
 Chayote, raw (raw; same food).
@@ -31,7 +43,7 @@ Chayote, raw (raw; same food).
 | Vitamin B6 | 0.076 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13128. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13128. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

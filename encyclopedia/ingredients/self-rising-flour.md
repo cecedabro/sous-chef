@@ -2,36 +2,40 @@
 
 *zelfrijzend bakmeel*, grain, pasta and bread. 
 
+## What it is
+
+Flour premixed with chemical leavening agents. [Nederlands](https://nl.wikipedia.org/wiki/Zelfrijzend_bakmeel) · [Wikidata Q2531685](https://www.wikidata.org/wiki/Q2531685)
+
 ## Safety
 
 - allergen: contains gluten
 
 ## Goes with
 
-- **[caster sugar](../ingredients/caster-sugar.md)**: 20 of our 46 recipes with self rising flour have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[raspberry](../ingredients/raspberry.md)**: 3 of our 46 recipes with self rising flour have it, 21.7 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 20 of our 46 recipes with self rising flour have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
+- **[raspberry](../ingredients/raspberry.md)**: 3 of our 46 recipes with self rising flour have it, 21.8 times as often as by chance
 - **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 46 recipes with self rising flour have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[jam](../ingredients/jam.md)**: 5 of our 46 recipes with self rising flour have it, 11.4 times as often as by chance
 - **[chocolate](../ingredients/chocolate.md)**: 3 of our 46 recipes with self rising flour have it, 10.9 times as often as by chance
+- **[jam](../ingredients/jam.md)**: 3 of our 46 recipes with self rising flour have it, 10.0 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 13 of our 46 recipes with self rising flour have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[margarine](../ingredients/margarine.md)**: 10 of our 46 recipes with self rising flour have it, 5.9 times as often as by chance
 - **[buttermilk](../ingredients/buttermilk.md)**: 3 of our 46 recipes with self rising flour have it, 5.7 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 17 of our 46 recipes with self rising flour have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 17 of our 46 recipes with self rising flour have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[baking powder](../ingredients/baking-powder.md)**: 12 of our 46 recipes with self rising flour have it, 4.3 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: 6 of our 46 recipes with self rising flour have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[egg](../ingredients/egg.md)**: 29 of our 46 recipes with self rising flour have it, 3.2 times as often as by chance
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
-- **[raisin](../ingredients/raisin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
+- **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[passion fruit juice](../ingredients/passion-fruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 6 of our own recipes
-- **[cane sugar](../ingredients/cane-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[custard](../ingredients/custard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Cuisines that use it most
 
@@ -50,7 +54,7 @@ Wheat flour, self-raising (as-sold; same food).
 | Sugars | 2.5 g |
 | Fibre | 2.5 g |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9437. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9437. A nutrient that is not listed is not known.
 
 ## Recipes (46)
 

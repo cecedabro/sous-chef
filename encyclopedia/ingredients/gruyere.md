@@ -2,18 +2,28 @@
 
 *gruyère*, dairy and egg. Family: gruyère → cheese.
 
+## What it is
+
+Swiss medium-hard Alpine cheese. [Wikipedia](https://en.wikipedia.org/wiki/Gruyère) · [Nederlands](https://nl.wikipedia.org/wiki/Gruyère_%28kaas%29) · [Wikidata Q2376488](https://www.wikidata.org/wiki/Q2376488)
+
+## Diet
+
+vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
 
 ## Goes with
 
+- **[kirsch](../ingredients/kirsch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[chard](../ingredients/chard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[baguette](../ingredients/baguette.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 3 of 76 recipes
+- [french](../cuisines/french.md): in 3 of 77 recipes
 
 ## Nutrition per 100 g
 
@@ -47,7 +57,7 @@ Gruyere cheese, from cow's milk (as-sold; same food).
 | Folate (B9) | 10 µg |
 | Vitamin B12 | 1.6 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 12114. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12114. A nutrient that is not listed is not known.
 
 ## Recipes (8)
 

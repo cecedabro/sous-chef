@@ -9,7 +9,7 @@
 
 ## Goes with
 
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 3 recipes with chicken carcass have it, 24.1 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 3 recipes with chicken carcass have it, 24.2 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 3 of our 3 recipes with chicken carcass have it, 16.7 times as often as by chance
 
 ## Nutrition per 100 g
@@ -44,13 +44,13 @@ Chicken, meat and skin, raw (raw; borrowed from chicken).
 | Folate (B9) | 6 µg |
 | Vitamin B12 | 2.21 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 36016. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36016. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 
 - [Beef Stock](../../catalogue/recipes/b/beef-stock.md)
-- [Veal Stock](../../catalogue/recipes/v/veal-stock.md)
 - [Chicken Stock](../../catalogue/recipes/c/chicken-stock.md)
+- [Veal Stock](../../catalogue/recipes/v/veal-stock.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -1,0 +1,18 @@
+# aspic
+
+*aspic*, meat. 
+
+## What it is
+
+Molded meat gelatin dish. [Wikipedia](https://en.wikipedia.org/wiki/Aspic) · [Nederlands](https://nl.wikipedia.org/wiki/Aspic) · [Wikidata Q837480](https://www.wikidata.org/wiki/Q837480)
+
+## Safety
+
+- pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition tables.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

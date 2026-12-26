@@ -2,17 +2,25 @@
 
 *rawit*, vegetable. Family: thai chili → chili pepper.
 
+## What it is
+
+Variety of chili pepper. Latin: *Capsicum annuum ‘Bird’s Eye’*. [Wikipedia](https://en.wikipedia.org/wiki/Bird's_eye_chili) · [Nederlands](https://nl.wikipedia.org/wiki/Tjabé_rawit) · [Wikidata Q432426](https://www.wikidata.org/wiki/Q432426)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 6 recipes with thai chili have it, 76.4 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 6 recipes with thai chili have it, 19.1 times as often as by chance
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 6 recipes with thai chili have it, 76.5 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 6 recipes with thai chili have it, 19.0 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 3 of our 6 recipes with thai chili have it, 11.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[peanut](../ingredients/peanut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
-- **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[peanut oil](../ingredients/peanut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -55,7 +63,7 @@ Chili pepper, raw (raw; borrowed from chili pepper).
 | Vitamin B6 | 0.51 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
 
 ## Recipes (6)
 
@@ -63,8 +71,8 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20151.
 - [Korean Shortribs](../../catalogue/recipes/k/korean-shortribs.md)
 - [Spicy Black Beans](../../catalogue/recipes/s/spicy-black-beans.md)
 - [Thai Grilled Chicken I](../../catalogue/recipes/t/thai-grilled-chicken-i.md)
-- [Tom Yum Gai](../../catalogue/recipes/t/tom-yum-gai.md)
 - [Teriyaki Salmon](../../catalogue/recipes/t/teriyaki-salmon.md)
+- [Tom Yum Gai](../../catalogue/recipes/t/tom-yum-gai.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

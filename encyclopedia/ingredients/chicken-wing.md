@@ -2,6 +2,10 @@
 
 *kippenvleugel*, meat. Family: chicken wing → chicken.
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -9,20 +13,20 @@
 
 ## Goes with
 
-- **[hot sauce](../ingredients/hot-sauce.md)**: 8 of our 18 recipes with chicken wing have it, 33.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cornmeal](../ingredients/cornmeal.md)**: 6 of our 18 recipes with chicken wing have it, 23.5 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 18 recipes with chicken wing have it, 13.3 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 8 of our 18 recipes with chicken wing have it, 48.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cornmeal](../ingredients/cornmeal.md)**: 6 of our 18 recipes with chicken wing have it, 23.6 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 18 recipes with chicken wing have it, 14.6 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 3 of our 18 recipes with chicken wing have it, 9.0 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 18 recipes with chicken wing have it, 6.4 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 18 recipes with chicken wing have it, 6.3 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 18 recipes with chicken wing have it, 4.5 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 4 of our 18 recipes with chicken wing have it, 3.9 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 18 recipes with chicken wing have it, 3.7 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 18 recipes with chicken wing have it, 3.2 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 10 of our 18 recipes with chicken wing have it, 3.1 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 491 recipes
+- [american](../cuisines/american.md): in 4 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -56,7 +60,7 @@ Chicken, wing, meat and skin, raw (raw; same food).
 | Folate (B9) | 39.7 µg |
 | Vitamin B12 | 1.73 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 36023. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36023. A nutrient that is not listed is not known.
 
 ## Recipes (18)
 

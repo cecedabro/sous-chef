@@ -19,7 +19,7 @@ Source: [Sesame Ginger Marinade](../../catalogue/recipes/s/sesame-ginger-marinad
 - [Idli podi](../mixes/w-idli-podi.md): shares sesame oil, sesame seed
 - [Tandoori masala](../mixes/w-tandoori-masala.md): shares ginger, garlic
 - [Berbere](../mixes/w-berbere.md): shares ginger, garlic
-- [Garum](../mixes/w-garum.md): shares soy sauce, garlic
+- [Awaze](../mixes/w-awaze.md): shares ginger, garlic
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

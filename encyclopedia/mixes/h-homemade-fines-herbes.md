@@ -15,7 +15,6 @@ Source: [Homemade Fines Herbes](../../catalogue/recipes/h/homemade-fines-herbes.
 
 - [Fines herbes](../mixes/w-fines-herbes.md): shares tarragon, chervil, chives, parsley
 - [Bouquet garni](../mixes/w-bouquet-garni.md): shares tarragon, chervil, parsley
-- [Spice mix](../mixes/w-spice-mix.md): shares tarragon, chervil, chives, parsley
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

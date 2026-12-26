@@ -2,11 +2,19 @@
 
 *foelie*, spice. 
 
+## What it is
+
+Spice obtained from the nutmeg's aril. [Wikipedia](https://en.wikipedia.org/wiki/Mace_%28spice%29) · [Nederlands](https://nl.wikipedia.org/wiki/Foelie) · [Wikidata Q1882876](https://www.wikidata.org/wiki/Q1882876)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[oyster](../ingredients/oyster.md)**: 5 of our 18 recipes with mace have it, 113.2 times as often as by chance
-- **[cider](../ingredients/cider.md)**: 3 of our 18 recipes with mace have it, 101.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[wine](../ingredients/wine.md)**: 3 of our 18 recipes with mace have it, 87.3 times as often as by chance
+- **[oyster](../ingredients/oyster.md)**: 5 of our 18 recipes with mace have it, 113.4 times as often as by chance
+- **[wine](../ingredients/wine.md)**: 3 of our 18 recipes with mace have it, 87.5 times as often as by chance
+- **[cider](../ingredients/cider.md)**: 3 of our 18 recipes with mace have it, 87.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 18 recipes with mace have it, 43.7 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 9 of our 18 recipes with mace have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 18 recipes with mace have it, 13.9 times as often as by chance
@@ -16,14 +24,16 @@
 - **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 18 recipes with mace have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 18 recipes with mace have it, 4.0 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 18 recipes with mace have it, 2.8 times as often as by chance
+- **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
+- **[pork back fat](../ingredients/pork-back-fat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[anise](../ingredients/anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[ground ginger](../ingredients/ground-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[pecan](../ingredients/pecan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
@@ -39,7 +49,29 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Mace, ground (dried; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 6.7 g |
+| Fat | 32.4 g |
+| Saturated fat | 9.5 g |
+| Sodium | 80 mg |
+| Calcium | 250 mg |
+| Iron | 13.9 mg |
+| Magnesium | 160 mg |
+| Potassium | 460 mg |
+| Zinc | 2.3 mg |
+| Vitamin A | 80 µg |
+| Vitamin D | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.31 mg |
+| Vitamin B2 | 0.45 mg |
+| Vitamin B3 | 1.3 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-834. A nutrient that is not listed is not known.
 
 ## Recipes (18)
 

@@ -2,6 +2,10 @@
 
 *gemengde groenten*, vegetable. 
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 26 recipes with mixed vegetables have it, 14.5 times as often as by chance
@@ -9,18 +13,18 @@
 - **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 26 recipes with mixed vegetables have it, 10.1 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 26 recipes with mixed vegetables have it, 7.6 times as often as by chance
 - **[cheese](../ingredients/cheese.md)**: 3 of our 26 recipes with mixed vegetables have it, 7.1 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 3 of our 26 recipes with mixed vegetables have it, 6.3 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 26 recipes with mixed vegetables have it, 5.1 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 5 of our 26 recipes with mixed vegetables have it, 4.3 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 3 of our 26 recipes with mixed vegetables have it, 6.1 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 26 recipes with mixed vegetables have it, 5.2 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 26 recipes with mixed vegetables have it, 3.8 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 14 of our 26 recipes with mixed vegetables have it, 2.8 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 14 of our 26 recipes with mixed vegetables have it, 3.0 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 26 recipes with mixed vegetables have it, 2.9 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 3 of our 26 recipes with mixed vegetables have it, 2.6 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 3 of our 26 recipes with mixed vegetables have it, 2.0 times as often as by chance
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[cracker](../ingredients/cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[turkey](../ingredients/turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[mashed potato](../ingredients/mashed-potato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[potato flakes](../ingredients/potato-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[chicken](../ingredients/chicken.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
@@ -62,7 +66,7 @@ Vegetable, cooked (average) (cooked; same food).
 | Vitamin B6 | 0.058 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20499. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20499. A nutrient that is not listed is not known.
 
 ## Recipes (26)
 

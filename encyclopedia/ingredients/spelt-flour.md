@@ -2,6 +2,18 @@
 
 *speltmeel*, grain, pasta and bread. 
 
+## What it is
+
+Flour from spelt wheat. [Wikidata Q3066924](https://www.wikidata.org/wiki/Q3066924)
+
+## What it weighs
+
+tablespoon: about 9 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Spelt flour".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
@@ -9,13 +21,17 @@
 ## Goes with
 
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
+- **[barley flour](../ingredients/barley-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[cane sugar](../ingredients/cane-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[coconut oil](../ingredients/coconut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[carob powder](../ingredients/carob-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[oat flour](../ingredients/oat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[almond milk](../ingredients/almond-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[tofu](../ingredients/tofu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
-- **[arrowroot](../ingredients/arrowroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[rice syrup](../ingredients/rice-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[silken tofu](../ingredients/silken-tofu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[demerara sugar](../ingredients/demerara-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -45,7 +61,7 @@ Spelt flour (as-sold; same food).
 | Vitamin B3 | 0.64 mg |
 | Vitamin B6 | 0.21 mg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9480. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9480. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

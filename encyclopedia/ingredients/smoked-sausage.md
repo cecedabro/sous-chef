@@ -2,6 +2,14 @@
 
 *rookworst*, meat. 
 
+## What it is
+
+Dutch kind of sausage. [Wikipedia](https://en.wikipedia.org/wiki/Rookworst) · [Nederlands](https://nl.wikipedia.org/wiki/Rookworst) · [Wikidata Q1351116](https://www.wikidata.org/wiki/Q1351116)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
@@ -20,15 +28,15 @@
 
 ## Goes with
 
-- **[rice](../ingredients/rice.md)**: 3 of our 4 recipes with smoked sausage have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[cajun seasoning](../ingredients/cajun-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[okra](../ingredients/okra.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[parboiled rice](../ingredients/parboiled-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[crayfish](../ingredients/crayfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[kale](../ingredients/kale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[long grain rice](../ingredients/long-grain-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
+- **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
@@ -43,7 +51,7 @@ Smoked sausage, raw (raw; same food).
 | Fibre | 0 g |
 | Salt | 2.04 g |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 30102. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30102. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

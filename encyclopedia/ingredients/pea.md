@@ -2,6 +2,18 @@
 
 *doperwt*, vegetable. 
 
+## What it is
+
+Species of plant with edible seeds. Latin: *Pisum sativum*. [Wikipedia](https://en.wikipedia.org/wiki/Pea) · [Nederlands](https://nl.wikipedia.org/wiki/Erwt) · [Wikidata Q25237](https://www.wikidata.org/wiki/Q25237)
+
+## What it weighs
+
+decilitre: about 60 g, tablespoon: about 12 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Peas, frozen".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -13,30 +25,30 @@
 
 ## Goes with
 
-- **[tuna](../ingredients/tuna.md)**: 3 of our 48 recipes with pea have it, 32.7 times as often as by chance
-- **[corn](../ingredients/corn.md)**: 9 of our 48 recipes with pea have it, 14.0 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 3 of our 48 recipes with pea have it, 12.7 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 3 of our 48 recipes with pea have it, 8.8 times as often as by chance
+- **[tuna](../ingredients/tuna.md)**: 3 of our 48 recipes with pea have it, 32.8 times as often as by chance
+- **[corn](../ingredients/corn.md)**: 9 of our 48 recipes with pea have it, 14.1 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 3 of our 48 recipes with pea have it, 9.2 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 25 of our 48 recipes with pea have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[chickpea](../ingredients/chickpea.md)**: 3 of our 48 recipes with pea have it, 7.4 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 4 of our 48 recipes with pea have it, 6.4 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 4 of our 48 recipes with pea have it, 6.7 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 10 of our 48 recipes with pea have it, 6.3 times as often as by chance
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 5 of our 48 recipes with pea have it, 5.5 times as often as by chance
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 48 recipes with pea have it, 5.2 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 48 recipes with pea have it, 5.0 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 3 of our 48 recipes with pea have it, 4.9 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 8 of our 48 recipes with pea have it, 4.9 times as often as by chance
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[risotto rice](../ingredients/risotto-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[beef bone](../ingredients/beef-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[cashew](../ingredients/cashew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[bell pepper](../ingredients/bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
-- **[asparagus](../ingredients/asparagus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## In threes
 
@@ -50,7 +62,7 @@
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 5 of 179 recipes
-- [american](../cuisines/american.md): in 12 of 491 recipes
+- [american](../cuisines/american.md): in 12 of 492 recipes
 - [italian](../cuisines/italian.md): in 3 of 136 recipes
 
 ## Nutrition per 100 g
@@ -84,15 +96,15 @@ Garden peas, raw (raw; same food).
 | Vitamin B6 | 0.17 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20072. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20072. A nutrient that is not listed is not known.
 
 ## Recipes (48)
 
 - [Soup alla Lombarda](../../catalogue/recipes/s/soup-alla-lombarda.md)
 - [Tuna Rice Casserole](../../catalogue/recipes/t/tuna-rice-casserole.md)
-- [Neapolitan Soup](../../catalogue/recipes/n/neapolitan-soup.md)
 - [Ensalada Rusa (Uruguayan Potato Salad)](../../catalogue/recipes/e/ensalada-rusa-uruguayan-potato-salad.md)
 - [Irio (Kenyan Mashed Potatoes with Veggies)](../../catalogue/recipes/i/irio-kenyan-mashed-potatoes-with-veggies.md)
+- [Neapolitan Soup](../../catalogue/recipes/n/neapolitan-soup.md)
 - [Russian Salad](../../catalogue/recipes/r/russian-salad.md)
 - [Cazuela Gallega (Egg, Ham, and Cheese Casserole)](../../catalogue/recipes/c/cazuela-gallega-egg-ham-and-cheese-casserole.md)
 - [Double Pea Soup](../../catalogue/recipes/d/double-pea-soup.md)

@@ -2,6 +2,18 @@
 
 *kwark*, dairy and egg. 
 
+## What it is
+
+Dairy product. [Wikipedia](https://en.wikipedia.org/wiki/Quark_%28dairy_product%29) · [Nederlands](https://nl.wikipedia.org/wiki/Kwark) · [Wikidata Q259642](https://www.wikidata.org/wiki/Q259642)
+
+## What it weighs
+
+tablespoon: about 18 g, decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Quark, 1 % fat".
+
+## Diet
+
+vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
@@ -56,7 +68,7 @@ Quark, plain, 2-3% fat (as-sold; same food).
 | Vitamin B6 | 0.04 mg |
 | Vitamin B12 | 0.25 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 19646. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19646. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

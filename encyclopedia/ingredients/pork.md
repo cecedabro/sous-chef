@@ -2,6 +2,14 @@
 
 *varkensvlees*, meat. 
 
+## What it is
+
+Meat from a pig. [Wikipedia](https://en.wikipedia.org/wiki/Pork) · [Nederlands](https://nl.wikipedia.org/wiki/Varkensvlees) · [Wikidata Q191768](https://www.wikidata.org/wiki/Q191768)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -9,35 +17,35 @@
 
 ## Goes with
 
-- **[bean](../ingredients/bean.md)**: 4 of our 33 recipes with pork have it, 15.3 times as often as by chance
+- **[bean](../ingredients/bean.md)**: 4 of our 33 recipes with pork have it, 15.4 times as often as by chance
 - **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 33 recipes with pork have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[shrimp](../ingredients/shrimp.md)**: 4 of our 33 recipes with pork have it, 9.3 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 33 recipes with pork have it, 9.0 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 8 of our 33 recipes with pork have it, 6.8 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 4 of our 33 recipes with pork have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[shrimp](../ingredients/shrimp.md)**: 4 of our 33 recipes with pork have it, 9.7 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 3 of our 33 recipes with pork have it, 6.5 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 4 of our 33 recipes with pork have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[chili pepper](../ingredients/chili-pepper.md)**: 5 of our 33 recipes with pork have it, 6.3 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 7 of our 33 recipes with pork have it, 6.1 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 7 of our 33 recipes with pork have it, 6.0 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 4 of our 33 recipes with pork have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[chicken](../ingredients/chicken.md)**: 6 of our 33 recipes with pork have it, 5.3 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 3 of our 33 recipes with pork have it, 4.6 times as often as by chance
 - **[vinegar](../ingredients/vinegar.md)**: 3 of our 33 recipes with pork have it, 4.0 times as often as by chance
-- **[veal](../ingredients/veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 2 of our own recipes
+- **[rice](../ingredients/rice.md)**: 5 of our 33 recipes with pork have it, 3.8 times as often as by chance
+- **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); not in our own recipes
+- **[veal](../ingredients/veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 2 of our own recipes
+- **[sausage casing](../ingredients/sausage-casing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[cabbage](../ingredients/cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 2 of our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[hominy](../ingredients/hominy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[sherry](../ingredients/sherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[msg](../ingredients/msg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[miso](../ingredients/miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 4 of 28 recipes
-- [american](../cuisines/american.md): in 7 of 491 recipes
+- [chinese](../cuisines/chinese.md): in 4 of 29 recipes
+- [american](../cuisines/american.md): in 7 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -70,7 +78,7 @@ Pork, meat, cooked (average) (cooked; same food).
 | Folate (B9) | 7.14 µg |
 | Vitamin B12 | 0.57 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 28205. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28205. A nutrient that is not listed is not known.
 
 ## Recipes (33)
 
@@ -79,9 +87,9 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 28205.
 - [Pork Aachi](../../catalogue/recipes/p/pork-aachi.md)
 - [Pork Braised with Garlic and Onions of Indonesia (Babi Kecap)](../../catalogue/recipes/p/pork-braised-with-garlic-and-onions-of-indonesia-babi-kecap.md)
 - [Bigos (Polish Cabbage Meat Stew)](../../catalogue/recipes/b/bigos-polish-cabbage-meat-stew.md)
-- [Wiejska (Polish Pork and Veal Sausage)](../../catalogue/recipes/w/wiejska-polish-pork-and-veal-sausage.md)
 - [Binagoongan (Sautéed Pork with Shrimp Paste)](../../catalogue/recipes/b/binagoongan-sauteed-pork-with-shrimp-paste.md)
-- [Lumpia (Fried Filipino Spring Rolls)](../../catalogue/recipes/l/lumpia-fried-filipino-spring-rolls.md)
+- [Pork Pot Pie](../../catalogue/recipes/p/pork-pot-pie.md)
+- [Wiejska (Polish Pork and Veal Sausage)](../../catalogue/recipes/w/wiejska-polish-pork-and-veal-sausage.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

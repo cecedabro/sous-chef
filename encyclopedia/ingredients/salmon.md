@@ -2,6 +2,18 @@
 
 *zalm*, fish. Family: salmon → fish.
 
+## What it is
+
+Common idea of a fish in the trout family. [Wikipedia](https://en.wikipedia.org/wiki/Salmon) · [Wikidata Q2796766](https://www.wikidata.org/wiki/Q2796766)
+
+## What it weighs
+
+fillet: about 125 g, piece: about 105 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Salmon, farmed, raw".
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -28,6 +40,7 @@
 - **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 23 recipes with salmon have it, 2.4 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 23 recipes with salmon have it, 1.7 times as often as by chance
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -38,7 +51,7 @@
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 7 of 491 recipes
+- [american](../cuisines/american.md): in 7 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -72,7 +85,7 @@ Salmon, raw, farmed (raw; same food).
 | Folate (B9) | 20.8 µg |
 | Vitamin B12 | 3.95 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 26036. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26036. A nutrient that is not listed is not known.
 
 ## Recipes (23)
 

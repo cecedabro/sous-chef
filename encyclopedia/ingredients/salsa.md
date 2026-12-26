@@ -2,14 +2,18 @@
 
 *salsa*, sauce and condiment. 
 
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 12 recipes with salsa have it, 70.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[avocado](../ingredients/avocado.md)**: 3 of our 12 recipes with salsa have it, 41.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 12 recipes with salsa have it, 70.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[avocado](../ingredients/avocado.md)**: 3 of our 12 recipes with salsa have it, 45.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[black bean](../ingredients/black-bean.md)**: 3 of our 12 recipes with salsa have it, 39.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 12 recipes with salsa have it, 38.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[black olive](../ingredients/black-olive.md)**: 3 of our 12 recipes with salsa have it, 35.3 times as often as by chance
-- **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 12 recipes with salsa have it, 32.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[spinach](../ingredients/spinach.md)**: 4 of our 12 recipes with salsa have it, 21.4 times as often as by chance
+- **[spinach](../ingredients/spinach.md)**: 4 of our 12 recipes with salsa have it, 21.9 times as often as by chance
 - **[cheddar](../ingredients/cheddar.md)**: 3 of our 12 recipes with salsa have it, 15.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 12 recipes with salsa have it, 13.9 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 12 recipes with salsa have it, 13.3 times as often as by chance
@@ -35,11 +39,40 @@
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 6 of 52 recipes
-- [american](../cuisines/american.md): in 6 of 491 recipes
+- [american](../cuisines/american.md): in 6 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Tomato salsa (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.6 g |
+| Fat | 0.9 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 2.6 g |
+| Sugars | 2.5 g |
+| Fibre | 2 g |
+| Salt | 0.3 g |
+| Calcium | 15 mg |
+| Iron | 0.3 mg |
+| Magnesium | 10 mg |
+| Potassium | 242 mg |
+| Zinc | 0.1 mg |
+| Iodine | 0.1 µg |
+| Selenium | 0 µg |
+| Vitamin A | 59 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.7 mg |
+| Vitamin C | 15 mg |
+| Vitamin B1 | 0.03 mg |
+| Vitamin B2 | 0.04 mg |
+| Vitamin B3 | 0.3 mg |
+| Vitamin B6 | 0.09 mg |
+| Folate (B9) | 19 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.202. A nutrient that is not listed is not known.
 
 ## Recipes (12)
 

@@ -2,6 +2,18 @@
 
 *bloemkool*, vegetable. 
 
+## What it is
+
+Vegetable in the species Brassica oleracea commonly called cauliflower. Latin: *Brassica oleracea var. botrytis*. [Wikipedia](https://en.wikipedia.org/wiki/Cauliflower) · [Nederlands](https://nl.wikipedia.org/wiki/Bloemkool) · [Wikidata Q7537](https://www.wikidata.org/wiki/Q7537)
+
+## What it weighs
+
+floret: about 30 g, piece: about 480 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cauliflower, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -13,12 +25,12 @@
 
 ## Goes with
 
-- **[broccoli](../ingredients/broccoli.md)**: 3 of our 15 recipes with cauliflower have it, 43.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[green bean](../ingredients/green-bean.md)**: 3 of our 15 recipes with cauliflower have it, 29.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 15 recipes with cauliflower have it, 22.9 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 3 of our 15 recipes with cauliflower have it, 45.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[green bean](../ingredients/green-bean.md)**: 3 of our 15 recipes with cauliflower have it, 29.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 15 recipes with cauliflower have it, 23.0 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 8 of our 15 recipes with cauliflower have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[potato](../ingredients/potato.md)**: 7 of our 15 recipes with cauliflower have it, 7.5 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 15 recipes with cauliflower have it, 7.1 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 15 recipes with cauliflower have it, 7.2 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 4 of our 15 recipes with cauliflower have it, 6.0 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 6 of our 15 recipes with cauliflower have it, 4.8 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 4 of our 15 recipes with cauliflower have it, 4.4 times as often as by chance
@@ -71,7 +83,7 @@ Cauliflower, raw (raw; same food).
 | Vitamin B6 | 0.22 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20016. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20016. A nutrient that is not listed is not known.
 
 ## Recipes (15)
 
@@ -80,9 +92,9 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20016.
 - [Pasta with Pancetta and Cauliflower](../../catalogue/recipes/p/pasta-with-pancetta-and-cauliflower.md)
 - [Soppa ta' l-Armla (Maltese Widow's Soup)](../../catalogue/recipes/s/soppa-ta-l-armla-maltese-widow-s-soup.md)
 - [Gobi Bhagi (Spiced Cauliflower Stew)](../../catalogue/recipes/g/gobi-bhagi-spiced-cauliflower-stew.md)
-- [Kawlata (Maltese Vegetable and Pork Soup)](../../catalogue/recipes/k/kawlata-maltese-vegetable-and-pork-soup.md)
 - [Potato and Cauliflower Curry (Aloo Gobi)](../../catalogue/recipes/p/potato-and-cauliflower-curry-aloo-gobi.md)
 - [Soup alla Canavese](../../catalogue/recipes/s/soup-alla-canavese.md)
+- [Kawlata (Maltese Vegetable and Pork Soup)](../../catalogue/recipes/k/kawlata-maltese-vegetable-and-pork-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

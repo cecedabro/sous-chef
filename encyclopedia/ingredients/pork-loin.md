@@ -2,6 +2,18 @@
 
 *varkenslende*, meat. Family: pork loin → pork.
 
+## What it is
+
+Cut of meat from a pig. [Wikipedia](https://en.wikipedia.org/wiki/Pork_loin) · [Wikidata Q7230136](https://www.wikidata.org/wiki/Q7230136)
+
+## What it weighs
+
+slice: about 15 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pork loin, smoked".
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -10,11 +22,11 @@
 ## Goes with
 
 - **[ice](../ingredients/ice.md)**: 6 of our 17 recipes with pork loin have it, 31.6 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 9 of our 17 recipes with pork loin have it, 25.2 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 9 of our 17 recipes with pork loin have it, 25.3 times as often as by chance
 - **[dijon mustard](../ingredients/dijon-mustard.md)**: 5 of our 17 recipes with pork loin have it, 22.5 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 17 recipes with pork loin have it, 18.8 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 17 recipes with pork loin have it, 15.4 times as often as by chance
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 17 recipes with pork loin have it, 13.2 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 8 of our 17 recipes with pork loin have it, 12.6 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 8 of our 17 recipes with pork loin have it, 12.5 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 17 recipes with pork loin have it, 6.4 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 5 of our 17 recipes with pork loin have it, 4.9 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 3 of our 17 recipes with pork loin have it, 4.0 times as often as by chance
@@ -48,7 +60,7 @@ Pork, loin, raw (raw; same food).
 | Vitamin B3 | 4.5 mg |
 | Vitamin B12 | 0.56 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 28302. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28302. A nutrient that is not listed is not known.
 
 ## Recipes (17)
 

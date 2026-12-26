@@ -55,3 +55,12 @@ common-sow-thistle: {article: Sonchus oleraceus, weed: true, part: "young leaves
 nipplewort: {article: Lapsana communis, weed: true, part: "young leaves"}
 salad-burnet: {article: Sanguisorba minor, weed: false, part: "young leaves"}
 sweet-violet: {article: Viola odorata, weed: false, part: "flowers"}
+patience-dock: {article: Rumex patientia, weed: false, part: "young leaves, cooked"}
+corn-mint: {article: Mentha arvensis, weed: true, part: "leaves"}
+lady-s-bedstraw: {article: Galium verum, weed: false, part: "flowers as seasoning"}
+evening-primrose: {article: Oenothera biennis, weed: true, part: "root of the first year"}
+meadow-salsify: {article: Tragopogon pratensis, weed: false, part: "root, young shoots"}
+wild-chicory: {article: Cichorium intybus, weed: true, part: "young leaves, roasted root"}
+sea-purslane: {article: Halimione portulacoides, weed: false, part: "leaves"}
+sea-plantain: {article: Plantago maritima, weed: false, part: "leaves"}
+crab-apple: {article: Malus sylvestris, weed: false, part: "fruit, cooked"}

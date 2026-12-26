@@ -2,6 +2,14 @@
 
 *citroensap*, fruit. 
 
+## What it weighs
+
+decilitre: about 100 g, tablespoon: about 11 g, piece: about 33 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Lemon juice, bottled".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,7 +20,7 @@
 
 ## Goes with
 
-- **[arugula](../ingredients/arugula.md)**: 3 of our 277 recipes with lemon juice have it, 7.9 times as often as by chance
+- **[arugula](../ingredients/arugula.md)**: 3 of our 277 recipes with lemon juice have it, 8.0 times as often as by chance
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: 3 of our 277 recipes with lemon juice have it, 6.6 times as often as by chance
 - **[bulgur](../ingredients/bulgur.md)**: 4 of our 277 recipes with lemon juice have it, 6.6 times as often as by chance
 - **[phyllo dough](../ingredients/phyllo-dough.md)**: 3 of our 277 recipes with lemon juice have it, 5.0 times as often as by chance
@@ -76,16 +84,16 @@ Lemon juice, homemade (raw; same food).
 | Folate (B9) | 20 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 2007. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 2007. A nutrient that is not listed is not known.
 
 ## Recipes (277)
 
-- [Beer and Rye Bread Porridge (Øllebrød)](../../catalogue/recipes/b/beer-and-rye-bread-porridge-llebrd.md)
 - [Lemon Popsicle](../../catalogue/recipes/l/lemon-popsicle.md)
 - [Lemonade](../../catalogue/recipes/l/lemonade.md)
 - [Mazagran (Algerian Iced Coffee)](../../catalogue/recipes/m/mazagran-algerian-iced-coffee.md)
 - [Pimento Cheese Spread II](../../catalogue/recipes/p/pimento-cheese-spread-ii.md)
 - [Apple Stuffed Pork Chops](../../catalogue/recipes/a/apple-stuffed-pork-chops.md)
+- [Beer and Rye Bread Porridge (Øllebrød)](../../catalogue/recipes/b/beer-and-rye-bread-porridge-llebrd.md)
 - [Corn Bread Fish](../../catalogue/recipes/c/corn-bread-fish.md)
 - [Crème Saint-Honoré](../../catalogue/recipes/c/creme-saint-honore.md)
 

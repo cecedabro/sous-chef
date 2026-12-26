@@ -2,12 +2,19 @@
 
 *witte kool*, vegetable. Family: white cabbage → cabbage.
 
+## What it is
+
+Cabbage, vegetable, and food. [Nederlands](https://nl.wikipedia.org/wiki/Wittekool) · [Wikidata Q113199286](https://www.wikidata.org/wiki/Q113199286)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[turnip](../ingredients/turnip.md)**: 3 of our 12 recipes with white cabbage have it, 65.5 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 5 of our 12 recipes with white cabbage have it, 6.9 times as often as by chance
+- **[turnip](../ingredients/turnip.md)**: 3 of our 12 recipes with white cabbage have it, 65.6 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 5 of our 12 recipes with white cabbage have it, 7.0 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 4 of our 12 recipes with white cabbage have it, 4.0 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 12 recipes with white cabbage have it, 1.7 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 3 of our 12 recipes with white cabbage have it, 1.6 times as often as by chance
 - **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
@@ -49,7 +56,7 @@ White cabbage, raw (raw; same food).
 | Vitamin B6 | 0.17 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20116. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20116. A nutrient that is not listed is not known.
 
 ## Recipes (12)
 

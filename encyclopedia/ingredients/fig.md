@@ -2,11 +2,20 @@
 
 *vijg*, fruit. 
 
+## What it is
+
+Species of plant. Latin: *Ficus carica*. [Wikipedia](https://en.wikipedia.org/wiki/Fig) · [Nederlands](https://nl.wikipedia.org/wiki/Vijgenboom) · [Wikidata Q36146](https://www.wikidata.org/wiki/Q36146)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[prosciutto](../ingredients/prosciutto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[blue cheese](../ingredients/blue-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[gorgonzola](../ingredients/gorgonzola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[mascarpone](../ingredients/mascarpone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
@@ -41,7 +50,7 @@ Fig, raw (raw; same food).
 | Vitamin B6 | 0.059 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13012. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13012. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

@@ -2,15 +2,23 @@
 
 *rode ui*, vegetable. Family: red onion → onion.
 
+## What it is
+
+Cultivar of the onion with purplish-red skin and white flesh tinged with red. [Wikipedia](https://en.wikipedia.org/wiki/Red_onion) · [Wikidata Q622350](https://www.wikidata.org/wiki/Q622350)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[mango](../ingredients/mango.md)**: 4 of our 56 recipes with red onion have it, 16.4 times as often as by chance
-- **[avocado](../ingredients/avocado.md)**: 4 of our 56 recipes with red onion have it, 11.9 times as often as by chance
-- **[broccoli](../ingredients/broccoli.md)**: 3 of our 56 recipes with red onion have it, 11.6 times as often as by chance
+- **[mango](../ingredients/mango.md)**: 4 of our 56 recipes with red onion have it, 17.5 times as often as by chance
+- **[avocado](../ingredients/avocado.md)**: 4 of our 56 recipes with red onion have it, 13.1 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 3 of our 56 recipes with red onion have it, 12.3 times as often as by chance
 - **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 56 recipes with red onion have it, 8.7 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 5 of our 56 recipes with red onion have it, 6.2 times as often as by chance
-- **[mint](../ingredients/mint.md)**: 6 of our 56 recipes with red onion have it, 6.0 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 7 of our 56 recipes with red onion have it, 5.5 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 6 of our 56 recipes with red onion have it, 6.2 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 7 of our 56 recipes with red onion have it, 5.6 times as often as by chance
 - **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 56 recipes with red onion have it, 5.5 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 5 of our 56 recipes with red onion have it, 4.8 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 56 recipes with red onion have it, 4.7 times as often as by chance
@@ -34,7 +42,7 @@
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 3 of 52 recipes
-- [american](../cuisines/american.md): in 12 of 491 recipes
+- [american](../cuisines/american.md): in 12 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -65,14 +73,14 @@ Red onion, raw (raw; same food).
 | Vitamin B3 | 0.18 mg |
 | Vitamin B6 | 0.049 mg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20238. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20238. A nutrient that is not listed is not known.
 
 ## Recipes (56)
 
-- [Acevichada Sauce](../../catalogue/recipes/a/acevichada-sauce.md)
 - [Coleslaw I](../../catalogue/recipes/c/coleslaw-i.md)
 - [Wine-Roasted Pork Roast](../../catalogue/recipes/w/wine-roasted-pork-roast.md)
 - [Southwestern Scramble](../../catalogue/recipes/s/southwestern-scramble.md)
+- [Acevichada Sauce](../../catalogue/recipes/a/acevichada-sauce.md)
 - [Guacamole (Chile-Free)](../../catalogue/recipes/g/guacamole-chile-free.md)
 - [Guacamole III](../../catalogue/recipes/g/guacamole-iii.md)
 - [Mango Avocado Salsa](../../catalogue/recipes/m/mango-avocado-salsa.md)

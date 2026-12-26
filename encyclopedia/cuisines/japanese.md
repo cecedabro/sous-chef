@@ -4,21 +4,21 @@ Counted in our own 38 open recipes, so this shows what those cooks do, not a who
 
 ## Spices and herbs that stand out
 
-- [sesame seed](../ingredients/sesame-seed.md): in 4 recipes, 9.9 times as often as in all recipes
+- [sesame seed](../ingredients/sesame-seed.md): in 3 recipes, 8.1 times as often as in all recipes
 
 ## Other ingredients that stand out
 
 - [dashi](../ingredients/dashi.md): in 3 recipes, and in no other cuisine we have
-- [sushi rice](../ingredients/sushi-rice.md): in 4 recipes, 77.2 times as often as in all recipes
-- [bonito flakes](../ingredients/bonito-flakes.md): in 4 recipes, 77.2 times as often as in all recipes
-- [nori](../ingredients/nori.md): in 5 recipes, 68.9 times as often as in all recipes
-- [mirin](../ingredients/mirin.md): in 6 recipes, 57.9 times as often as in all recipes
-- [sake](../ingredients/sake.md): in 4 recipes, 55.1 times as often as in all recipes
-- [miso](../ingredients/miso.md): in 4 recipes, 55.1 times as often as in all recipes
-- [potato starch](../ingredients/potato-starch.md): in 3 recipes, 17.0 times as often as in all recipes
-- [light soy sauce](../ingredients/light-soy-sauce.md): in 3 recipes, 17.0 times as often as in all recipes
-- [sesame oil](../ingredients/sesame-oil.md): in 4 recipes, 10.4 times as often as in all recipes
-- [soy sauce](../ingredients/soy-sauce.md): in 11 recipes, 8.3 times as often as in all recipes
+- [sushi rice](../ingredients/sushi-rice.md): in 4 recipes, 77.3 times as often as in all recipes
+- [bonito flakes](../ingredients/bonito-flakes.md): in 4 recipes, 77.3 times as often as in all recipes
+- [nori](../ingredients/nori.md): in 5 recipes, 69.1 times as often as in all recipes
+- [mirin](../ingredients/mirin.md): in 6 recipes, 58.0 times as often as in all recipes
+- [sake](../ingredients/sake.md): in 4 recipes, 55.2 times as often as in all recipes
+- [miso](../ingredients/miso.md): in 4 recipes, 55.2 times as often as in all recipes
+- [potato starch](../ingredients/potato-starch.md): in 3 recipes, 36.3 times as often as in all recipes
+- [light soy sauce](../ingredients/light-soy-sauce.md): in 3 recipes, 17.1 times as often as in all recipes
+- [sesame oil](../ingredients/sesame-oil.md): in 4 recipes, 11.7 times as often as in all recipes
+- [soy sauce](../ingredients/soy-sauce.md): in 11 recipes, 8.2 times as often as in all recipes
 - [cornstarch](../ingredients/cornstarch.md): in 6 recipes, 6.9 times as often as in all recipes
 
 ## Methods

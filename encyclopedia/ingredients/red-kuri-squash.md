@@ -1,0 +1,45 @@
+# red kuri squash
+
+*oranje pompoen*, vegetable. Family: red kuri squash → squash.
+
+## What it is
+
+Type of winter squash. [Wikipedia](https://en.wikipedia.org/wiki/Red_kuri_squash) · [Wikidata Q645199](https://www.wikidata.org/wiki/Q645199)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Nutrition per 100 g
+
+Red kuri squash, flesh without skin, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.95 g |
+| Fat | 0.28 g |
+| Saturated fat | 0.027 g |
+| Carbohydrate | 3.1 g |
+| Sugars | 1.69 g |
+| Fibre | 1.7 g |
+| Salt | 0.074 g |
+| Calcium | 18.5 mg |
+| Iron | 0.38 mg |
+| Magnesium | 7.13 mg |
+| Potassium | 342 mg |
+| Zinc | 0.11 mg |
+| Iodine | 0.43 µg |
+| Selenium | below 3.35 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.1 mg |
+| Vitamin C | 9.86 mg |
+| Vitamin B1 | 0.03 mg |
+| Vitamin B2 | 0.02 mg |
+| Vitamin B3 | 0.2 mg |
+| Vitamin B6 | 0.05 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20132. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

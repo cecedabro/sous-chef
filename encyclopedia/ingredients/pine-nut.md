@@ -2,6 +2,18 @@
 
 *pijnboompit*, nut and seed. 
 
+## What it is
+
+Edible seeds of certain species of pines. [Wikipedia](https://en.wikipedia.org/wiki/Pine_nut) · [Nederlands](https://nl.wikipedia.org/wiki/Pijnboompit) · [Wikidata Q212933](https://www.wikidata.org/wiki/Q212933)
+
+## What it weighs
+
+decilitre: about 60 g, tablespoon: about 10 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pine nuts".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,6 +24,7 @@
 
 ## Goes with
 
+- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 13 recipes with pine nut have it, 2.0 times as often as by chance
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[basil](../ingredients/basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
@@ -58,17 +71,17 @@ Pine nut (as-sold; same food).
 | Vitamin B6 | 0.14 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 15025. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15025. A nutrient that is not listed is not known.
 
 ## Recipes (13)
 
-- [Potato Gnocchi with Basil and Sun-dried Tomatoes](../../catalogue/recipes/p/potato-gnocchi-with-basil-and-sun-dried-tomatoes.md)
 - [Pesto II](../../catalogue/recipes/p/pesto-ii.md)
+- [Potato Gnocchi with Basil and Sun-dried Tomatoes](../../catalogue/recipes/p/potato-gnocchi-with-basil-and-sun-dried-tomatoes.md)
 - [Roman Sauce I](../../catalogue/recipes/r/roman-sauce-i.md)
-- [Shrimp Scampi Angel Hair Pasta with Lemon and Pine Nuts](../../catalogue/recipes/s/shrimp-scampi-angel-hair-pasta-with-lemon-and-pine-nuts.md)
 - [Carrot Salad](../../catalogue/recipes/c/carrot-salad.md)
-- [Hake in Herby Breadcrumbs](../../catalogue/recipes/h/hake-in-herby-breadcrumbs.md)
+- [Shrimp Scampi Angel Hair Pasta with Lemon and Pine Nuts](../../catalogue/recipes/s/shrimp-scampi-angel-hair-pasta-with-lemon-and-pine-nuts.md)
 - [Roman Sauce II](../../catalogue/recipes/r/roman-sauce-ii.md)
+- [Fiddlehead-Portobello Linguine](../../catalogue/recipes/f/fiddlehead-portobello-linguine.md)
 - [Broccoli Kugel](../../catalogue/recipes/b/broccoli-kugel.md)
 
 ---

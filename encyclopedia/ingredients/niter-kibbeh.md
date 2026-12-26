@@ -2,6 +2,10 @@
 
 *niter kibbeh*, dairy and egg. 
 
+## What it is
+
+Seasoned clarified butter used in Ethiopian and Eritrean cuisine. [Wikipedia](https://en.wikipedia.org/wiki/Niter_kibbeh) · [Wikidata Q2697883](https://www.wikidata.org/wiki/Q2697883)
+
 ## Safety
 
 - allergen: contains milk
@@ -12,7 +16,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (3)
 

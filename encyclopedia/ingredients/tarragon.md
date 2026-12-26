@@ -2,27 +2,37 @@
 
 *dragon*, herb. 
 
+## What it is
+
+Perennial herb with an aniseed scent. Latin: *Artemisia dracunculus*. [Wikipedia](https://en.wikipedia.org/wiki/Tarragon) · [Nederlands](https://nl.wikipedia.org/wiki/Dragon_%28plant%29) · [Wikidata Q155814](https://www.wikidata.org/wiki/Q155814)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[shallot](../ingredients/shallot.md)**: 5 of our 16 recipes with tarragon have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[basil](../ingredients/basil.md)**: 3 of our 16 recipes with tarragon have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[basil](../ingredients/basil.md)**: 3 of our 16 recipes with tarragon have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[parsley](../ingredients/parsley.md)**: 4 of our 16 recipes with tarragon have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[olive oil](../ingredients/olive-oil.md)**: 7 of our 16 recipes with tarragon have it, 2.8 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 3 of our 16 recipes with tarragon have it, 2.3 times as often as by chance
 - **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
+- **[tarragon vinegar](../ingredients/tarragon-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[oregano](../ingredients/oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[chives](../ingredients/chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[bearnaise](../ingredients/bearnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[thyme](../ingredients/thyme.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
+- **[fromage frais](../ingredients/fromage-frais.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[salmon](../ingredients/salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In spice mixes and flavour bases
 
-[Bouquet garni](../mixes/w-bouquet-garni.md), [Fines herbes](../mixes/w-fines-herbes.md), [Herbes de Provence](../mixes/w-herbes-de-provence.md), [Homemade Fines Herbes](../mixes/h-homemade-fines-herbes.md), [Spice mix](../mixes/w-spice-mix.md)
+[Bouquet garni](../mixes/w-bouquet-garni.md), [Fines herbes](../mixes/w-fines-herbes.md), [Herbes de Provence](../mixes/w-herbes-de-provence.md), [Homemade Fines Herbes](../mixes/h-homemade-fines-herbes.md)
 
 ## Nutrition per 100 g
 
@@ -37,18 +47,18 @@ Tarragon, fresh (raw; same food).
 | Fibre | 6.2 g |
 | Salt | 0.025 g |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11092. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11092. A nutrient that is not listed is not known.
 
 ## Recipes (16)
 
 - [Homemade Fines Herbes](../../catalogue/recipes/h/homemade-fines-herbes.md)
-- [Kanachi (Armenian Herb Salad)](../../catalogue/recipes/k/kanachi-armenian-herb-salad.md)
 - [Garlic and Tarragon Dressing](../../catalogue/recipes/g/garlic-and-tarragon-dressing.md)
 - [Mock Béarnaise Sauce](../../catalogue/recipes/m/mock-bearnaise-sauce.md)
 - [Mediterranean Grilled Tuna](../../catalogue/recipes/m/mediterranean-grilled-tuna.md)
-- [Béarnaise Sauce](../../catalogue/recipes/b/bearnaise-sauce.md)
+- [Kanachi (Armenian Herb Salad)](../../catalogue/recipes/k/kanachi-armenian-herb-salad.md)
 - [Cucumber and Buttermilk Soup](../../catalogue/recipes/c/cucumber-and-buttermilk-soup.md)
 - [Duxelles (Minced Mushrooms with Herbs)](../../catalogue/recipes/d/duxelles-minced-mushrooms-with-herbs.md)
+- [Simple Tarragon Quiche](../../catalogue/recipes/s/simple-tarragon-quiche.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

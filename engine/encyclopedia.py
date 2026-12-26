@@ -7,13 +7,14 @@ from .knowledge import STRONG_LINK
 from .matching import key
 
 ROOT = Path(__file__).resolve().parent.parent
-SHOW = ('protein', 'fat', 'fa-saturated', 'carbohydrate', 'sugars', 'fibres', 'salt', 'calcium', 'iron', 'magnesium', 'potassium', 'zinc', 'iodine', 'selenium',
+SHOW = ('protein', 'fat', 'fa-saturated', 'carbohydrate', 'sugars', 'fibres', 'salt', 'sodium', 'calcium', 'iron', 'magnesium', 'potassium', 'zinc', 'iodine', 'selenium',
         'vitamin-a-activity-retinol-equivalent', 'vitamin-d', 'vitamin-e', 'alpha-tocopherol', 'vitamin-k1', 'vitamin-c', 'vitamin-b1-or-thiamin', 'vitamin-b2-or-riboflavin', 'vitamin-b3-or-niacin', 'vitamin-b6', 'vitamin-b9-or-total-folates', 'vitamin-b12')
 SHORT = {'fa-saturated': 'Saturated fat', 'fibres': 'Fibre', 'vitamin-a-activity-retinol-equivalent': 'Vitamin A', 'alpha-tocopherol': 'Vitamin E', 'vitamin-b1-or-thiamin': 'Vitamin B1', 'vitamin-b2-or-riboflavin': 'Vitamin B2',
          'vitamin-b3-or-niacin': 'Vitamin B3', 'vitamin-b9-or-total-folates': 'Folate (B9)'}
 AROMA = ('spice', 'herb', 'wild plant')
 
 def amount(v): return 'trace' if v[3] == 'trace' else f"{'below ' if v[3] else ''}{v[1]:g} {v[2]}"
+def page(title): return re.sub(r'[ ()?%]', lambda m: {' ': '_', '(': '%28', ')': '%29', '?': '%3F', '%': '%25'}[m[0]], title)      # the title of a Wikipedia article in a link
 def table(head, rows): return '\n'.join(['| ' + ' | '.join(head) + ' |', '|' + '---|' * len(head), *('| ' + ' | '.join(str(c) for c in r) + ' |' for r in rows)])
 
 class Encyclopedia:
@@ -69,6 +70,14 @@ class Encyclopedia:
 
     def ingredient(self, i):
         k = self.k; out = [f'# {k.names[i]}', '', f'*{self.k.dutch[i]}*, {self.k.group[i]}. ' + ('Family: ' + ' → '.join(k.names[x] for x in k.family(i)) + '.' if len(k.family(i)) > 1 else '')]
+        x = k.identity(i)
+        if x:
+            links = [f'[{n}](https://{lang}.wikipedia.org/wiki/{page(t)})' for n, lang, t in (('Wikipedia', 'en', x.article_en), ('Nederlands', 'nl', x.article_nl)) if t] + [f'[Wikidata {x.wikidata}](https://www.wikidata.org/wiki/{x.wikidata})']
+            out += ['', '## What it is', '', ((x.description[0].upper() + x.description[1:] + '. ') if x.description else '') + (f'Latin: *{x.latin}*. ' if x.latin else '') + ' · '.join(links)]
+        w = k.portions(i)
+        if w: out += ['', '## What it weighs', '', ', '.join(f'{u}: about {g:g} g' for u, g, _ in w) + f'. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "{w[0][2]}".']
+        d = k.diet(i)
+        if d: out += ['', '## Diet', '', ', '.join(f'{n}: {a}' for n, a in sorted(d.items())) + '. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.']
         care = [f for f in questions.what_is(k, self.safety, i)[1:]]
         for kind in ('cook_through', 'boil_dried', 'raw_fish', 'look_alike', 'needs_heat'):
             for r in self.safety.find(kind, i): care.append(questions.Finding('ok', r.get('sign') or r.get('text') or (f"mistaken for {r['danger']}. {r.get('tell', '')}" if 'danger' in r else f"eaten raw: frozen first, {r['freeze']}" if 'freeze' in r else f"dried: soak {r['soak_hours']} hours, new water, boil {r['boil_minutes']} minutes"), self.safety.cite(r)))
@@ -91,8 +100,8 @@ class Encyclopedia:
         if c: out += ['', '## Cuisines that use it most', '', *(f'- [{x}](../cuisines/{x}.md): in {hit} of {all_} recipes' for _, x, hit, all_ in c)]
         out += ['', '## Nutrition per 100 g', '']
         n = k.nutrition(i)
-        if n: out += [f'{n.food} ({n.state}; {n.note}).', '', table(('What', 'Amount'), [(SHORT.get(x, n.values[x][0]), amount(n.values[x])) for x in SHOW if x in n.values]), '', f'Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food {n.code}. A nutrient that is not listed is not known.']
-        else: out += ['Not known: no clear match in our nutrition table.']
+        if n: out += [f'{n.food} ({n.state}; {n.note}).', '', table(('What', 'Amount'), [(SHORT.get(x, n.values[x][0]), amount(n.values[x])) for x in SHOW if x in n.values and not (x == 'sodium' and 'salt' in n.values) and not (x == 'alpha-tocopherol' and 'vitamin-e' in n.values)]), '', f'Source: [{k.sources[n.source][0]}](../../data/sources/{n.source}/source.yaml), food {n.code.split(":")[-1]}. A nutrient that is not listed is not known.']
+        else: out += ['Not known: no clear match in our nutrition tables.']
         rs = sorted(k.used_in.get(i, ()), key=lambda r: (len(k.recipes[r]), r))[:8]
         if rs: out += ['', f'## Recipes ({len(k.used_in[i])})', '', *(f'- {self.recipe(r)}' for r in rs)]
         return '\n'.join(out)

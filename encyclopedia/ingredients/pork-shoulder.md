@@ -2,6 +2,10 @@
 
 *varkensschouder*, meat. Family: pork shoulder → pork.
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -17,11 +21,15 @@
 
 ## Goes with
 
+- **[sausage casing](../ingredients/sausage-casing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
+- **[pork liver](../ingredients/pork-liver.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[banana leaf](../ingredients/banana-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[paprika](../ingredients/paprika.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[hominy](../ingredients/hominy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[pork stock](../ingredients/pork-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[guajillo chile](../ingredients/guajillo-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[garlic powder](../ingredients/garlic-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
@@ -57,7 +65,7 @@ Pork, shoulder, raw (raw; same food).
 | Folate (B9) | 5 µg |
 | Vitamin B12 | 0.49 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 28001. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28001. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

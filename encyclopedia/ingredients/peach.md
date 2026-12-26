@@ -2,6 +2,18 @@
 
 *perzik*, fruit. 
 
+## What it is
+
+Species of fruit tree (for the fruit use Q13202263). Latin: *Prunus persica*. [Wikipedia](https://en.wikipedia.org/wiki/Peach) · [Nederlands](https://nl.wikipedia.org/wiki/Perzik) · [Wikidata Q13189](https://www.wikidata.org/wiki/Q13189)
+
+## What it weighs
+
+piece: about 150 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Peach, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -14,29 +26,29 @@
 
 - **[strawberry](../ingredients/strawberry.md)**: 3 of our 20 recipes with peach have it, 22.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[orange](../ingredients/orange.md)**: 3 of our 20 recipes with peach have it, 15.7 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 20 recipes with peach have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[raisin](../ingredients/raisin.md)**: 3 of our 20 recipes with peach have it, 6.2 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 20 recipes with peach have it, 9.2 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 20 recipes with peach have it, 3.6 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 3 of our 20 recipes with peach have it, 3.4 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 3 of our 20 recipes with peach have it, 2.5 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 5 of our 20 recipes with peach have it, 2.1 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 5 of our 20 recipes with peach have it, 2.2 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 20 recipes with peach have it, 2.0 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 6 of our 20 recipes with peach have it, 1.5 times as often as by chance
-- **[pear](../ingredients/pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); in 2 of our own recipes
+- **[dried pear](../ingredients/dried-pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); not in our own recipes
+- **[dried apple](../ingredients/dried-apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[dried fig](../ingredients/dried-fig.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[plum](../ingredients/plum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[nectarine](../ingredients/nectarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 5 of 491 recipes
+- [american](../cuisines/american.md): in 5 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -69,7 +81,7 @@ Peach, flesh and skin, pitted, raw (raw; same food).
 | Vitamin B6 | 0.025 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13043. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13043. A nutrient that is not listed is not known.
 
 ## Recipes (20)
 
@@ -77,10 +89,10 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13043.
 - [Fruit Ice Pops](../../catalogue/recipes/f/fruit-ice-pops.md)
 - [Peach Cobbler](../../catalogue/recipes/p/peach-cobbler.md)
 - [Easy Peach Cobbler](../../catalogue/recipes/e/easy-peach-cobbler.md)
-- [Ginger-Glazed Grilled Peaches](../../catalogue/recipes/g/ginger-glazed-grilled-peaches.md)
-- [Peach Curry Chutney](../../catalogue/recipes/p/peach-curry-chutney.md)
 - [Scheiterhaufen (Austrian Bread Pudding)](../../catalogue/recipes/s/scheiterhaufen-austrian-bread-pudding.md)
 - [California Fusion Peach Salsa](../../catalogue/recipes/c/california-fusion-peach-salsa.md)
+- [Ginger-Glazed Grilled Peaches](../../catalogue/recipes/g/ginger-glazed-grilled-peaches.md)
+- [Ginger Peach Glazed Ham](../../catalogue/recipes/g/ginger-peach-glazed-ham.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

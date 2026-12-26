@@ -10,7 +10,7 @@ Source: [Pistou](../../catalogue/mixes/pistou.md). A script picked the names fro
 - [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md): shares garlic, basil, olive oil
 - [Persillade](../mixes/w-persillade.md): shares garlic, potato
 - [Chimichurri](../mixes/w-chimichurri.md): shares garlic, olive oil
-- [Berbere](../mixes/w-berbere.md): shares garlic, basil
+- [Fred Steak Marinade](../mixes/f-fred-steak-marinade.md): shares garlic, olive oil
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

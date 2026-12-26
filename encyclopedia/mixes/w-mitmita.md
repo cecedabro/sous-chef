@@ -8,9 +8,9 @@ Source: [Mitmita](../../catalogue/mixes/mitmita.md). A script picked the names f
 
 - [Meat Masala](../mixes/m-meat-masala.md): shares black pepper, cardamom, cloves, cinnamon, cumin, chili pepper
 - [Xawaash](../mixes/w-xawaash.md): shares black pepper, cardamom, cloves, cinnamon, cumin
-- [Advieh](../mixes/w-advieh.md): shares black pepper, cardamom, cloves, cinnamon, cumin, ginger
-- [Mole (sauce)](../mixes/w-mole-sauce.md): shares black pepper, cinnamon, cumin, chili pepper
 - [Bafat](../mixes/w-bafat.md): shares black pepper, cloves, cinnamon, cumin, chili pepper
+- [Garam masala](../mixes/w-garam-masala.md): shares black pepper, cardamom, cloves, cinnamon, cumin
+- [Homemade Baharat](../mixes/h-homemade-baharat.md): shares black pepper, cardamom, cloves, cinnamon, cumin
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

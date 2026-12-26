@@ -1,0 +1,87 @@
+# long grain rice
+
+*langkorrelige rijst*, grain, pasta and bread. Family: long grain rice → rice.
+
+## What it is
+
+Type of rice. [Wikipedia](https://en.wikipedia.org/wiki/Long-grain_rice) · [Wikidata Q67594028](https://www.wikidata.org/wiki/Q67594028)
+
+## What it weighs
+
+decilitre: about 80 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Rice, white, long-grain, uncooked".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Goes with
+
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 19 recipes with long grain rice have it, 10.4 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 19 recipes with long grain rice have it, 8.7 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 6 of our 19 recipes with long grain rice have it, 8.5 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 19 recipes with long grain rice have it, 7.1 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 5 of our 19 recipes with long grain rice have it, 6.4 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 4 of our 19 recipes with long grain rice have it, 6.3 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 19 recipes with long grain rice have it, 6.3 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 4 of our 19 recipes with long grain rice have it, 6.1 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 19 recipes with long grain rice have it, 5.7 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 7 of our 19 recipes with long grain rice have it, 4.4 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 3 of our 19 recipes with long grain rice have it, 3.9 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 19 recipes with long grain rice have it, 3.8 times as often as by chance
+- **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[smoked sausage](../ingredients/smoked-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
+- **[glutinous rice](../ingredients/glutinous-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## Cuisines that use it most
+
+- [indian](../cuisines/indian.md): in 3 of 179 recipes
+
+## Nutrition per 100 g
+
+Rice, white, long-grain, uncooked (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 7.8 g |
+| Fat | 0.7 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 75.9 g |
+| Sugars | 0.1 g |
+| Fibre | 1 g |
+| Salt | 0 g |
+| Calcium | 0 mg |
+| Iron | 0 mg |
+| Magnesium | 9 mg |
+| Potassium | 52 mg |
+| Zinc | 1.3 mg |
+| Iodine | 2 µg |
+| Selenium | 0 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin B1 | 0.04 mg |
+| Vitamin B2 | 0.05 mg |
+| Vitamin B3 | 0.5 mg |
+| Vitamin B6 | 0.56 mg |
+| Folate (B9) | 9 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.212. A nutrient that is not listed is not known.
+
+## Recipes (19)
+
+- [Chicken Bog (Grand Strand)](../../catalogue/recipes/c/chicken-bog-grand-strand.md)
+- [Chicken Bog II](../../catalogue/recipes/c/chicken-bog-ii.md)
+- [Egyptian Rice with Vermicelli](../../catalogue/recipes/e/egyptian-rice-with-vermicelli.md)
+- [Kheer (Rice Pudding)](../../catalogue/recipes/k/kheer-rice-pudding.md)
+- [Soso (Coconut Rice)](../../catalogue/recipes/s/soso-coconut-rice.md)
+- [Chicken Bog I](../../catalogue/recipes/c/chicken-bog-i.md)
+- [Hoppin John](../../catalogue/recipes/h/hoppin-john.md)
+- [Liberian Butter Rice](../../catalogue/recipes/l/liberian-butter-rice.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

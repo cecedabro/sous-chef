@@ -1,0 +1,67 @@
+# espresso
+
+*espresso*, drink and liquid. Family: espresso → coffee.
+
+## What it is
+
+Strong type of coffee made using hot water under pressure. [Wikipedia](https://en.wikipedia.org/wiki/Espresso) · [Nederlands](https://nl.wikipedia.org/wiki/Espresso) · [Wikidata Q180289](https://www.wikidata.org/wiki/Q180289)
+
+## What it weighs
+
+decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Espresso, single".
+
+## Goes with
+
+- **[ladyfinger](../ingredients/ladyfinger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
+- **[mascarpone](../ingredients/mascarpone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
+- **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[chocolate milk](../ingredients/chocolate-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[whipped cream](../ingredients/whipped-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[chocolate syrup](../ingredients/chocolate-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[chocolate](../ingredients/chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
+
+## Nutrition per 100 g
+
+Espresso coffee non instant coffee, no added sugars, ready-to-drink (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.25 g |
+| Fat | 0.2 g |
+| Saturated fat | 0.092 g |
+| Carbohydrate | 1.16 g |
+| Sugars | trace |
+| Fibre | below 0.5 g |
+| Salt | 0.0071 g |
+| Calcium | 3.5 mg |
+| Iron | below 0.05 mg |
+| Magnesium | 7.9 mg |
+| Potassium | 150 mg |
+| Zinc | below 0.05 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 0.21 µg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | below 0.08 mg |
+| Vitamin K1 | below 0.8 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin B1 | below 0.015 mg |
+| Vitamin B2 | below 0.01 mg |
+| Vitamin B3 | 1.73 mg |
+| Vitamin B6 | 0.74 mg |
+| Folate (B9) | below 5 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18071. A nutrient that is not listed is not known.
+
+## Recipes (3)
+
+- [Cappucino Mousse](../../catalogue/recipes/c/cappucino-mousse.md)
+- [Tiramisu (Non-Alcoholic)](../../catalogue/recipes/t/tiramisu-non-alcoholic.md)
+- [Tiramisu Mousse](../../catalogue/recipes/t/tiramisu-mousse.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

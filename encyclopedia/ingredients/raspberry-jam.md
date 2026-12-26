@@ -1,0 +1,67 @@
+# raspberry jam
+
+*frambozenjam*, baking and sweet. Family: raspberry jam → jam.
+
+## What it is
+
+Jam made from raspberries. [Wikipedia](https://en.wikipedia.org/wiki/Raspberry_jam) · [Wikidata Q11962286](https://www.wikidata.org/wiki/Q11962286)
+
+## What it weighs
+
+tablespoon: about 16 g, decilitre: about 115 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Raspberry jam".
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Goes with
+
+- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 8 recipes with raspberry jam have it, 62.6 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 3 of our 8 recipes with raspberry jam have it, 3.4 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 5 of our 8 recipes with raspberry jam have it, 3.2 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 4 of our 8 recipes with raspberry jam have it, 2.5 times as often as by chance
+- **[almond paste](../ingredients/almond-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+
+## Nutrition per 100 g
+
+Jam, raspberry (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.56 g |
+| Fat | 0.17 g |
+| Saturated fat | 0.071 g |
+| Carbohydrate | 55.2 g |
+| Sugars | 55.2 g |
+| Fibre | 2.69 g |
+| Salt | 0.013 g |
+| Calcium | 9.9 mg |
+| Iron | 0.28 mg |
+| Magnesium | 9.5 mg |
+| Potassium | 100 mg |
+| Zinc | 0.12 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 0.21 µg |
+| Vitamin K1 | 2 µg |
+| Vitamin C | 2.93 mg |
+| Vitamin B1 | 0.019 mg |
+| Vitamin B2 | 0.012 mg |
+| Vitamin B3 | below 0.1 mg |
+| Vitamin B6 | 0.029 mg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31062. A nutrient that is not listed is not known.
+
+## Recipes (8)
+
+- [Eton Mess Easter Sharing Eggs](../../catalogue/recipes/e/eton-mess-easter-sharing-eggs.md)
+- [Jam Roly-Poly](../../catalogue/recipes/j/jam-roly-poly.md)
+- [Raspberry Scones](../../catalogue/recipes/r/raspberry-scones.md)
+- [Bløtkake (Norwegian Berries and Cream Cake)](../../catalogue/recipes/b/bltkake-norwegian-berries-and-cream-cake.md)
+- [Queen of Puddings](../../catalogue/recipes/q/queen-of-puddings.md)
+- [Raspberry Filled Pastry Strips (Alexandertorte)](../../catalogue/recipes/r/raspberry-filled-pastry-strips-alexandertorte.md)
+- [Rugelach](../../catalogue/recipes/r/rugelach.md)
+- [Crêpes I](../../catalogue/recipes/c/crepes-i.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

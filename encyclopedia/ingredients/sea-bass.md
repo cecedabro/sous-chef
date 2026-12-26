@@ -2,6 +2,10 @@
 
 *zeebaars*, fish. Family: sea bass → fish.
 
+## What it is
+
+Vernacular name used for a group of fishes. [Wikipedia](https://en.wikipedia.org/wiki/Sea_bass) · [Wikidata Q1248017](https://www.wikidata.org/wiki/Q1248017)
+
 ## Safety
 
 - heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -18,35 +22,36 @@
 
 ## Nutrition per 100 g
 
-Fish, cooked (average) (cooked; borrowed from fish).
+Bass, sea, flesh only, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 22.5 g |
-| Fat | 5.62 g |
-| Saturated fat | 1.18 g |
-| Carbohydrate | 0.32 g |
-| Sugars | trace |
+| Protein | 20 g |
+| Fat | 9.8 g |
+| Saturated fat | 2.16 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.25 g |
-| Calcium | 27.5 mg |
-| Iron | 0.6 mg |
-| Magnesium | 29.9 mg |
-| Potassium | 356 mg |
-| Zinc | 0.63 mg |
-| Iodine | 57.7 µg |
-| Selenium | 30.9 µg |
-| Vitamin A | 13 µg |
-| Vitamin D | 3.67 µg |
-| Vitamin C | 0.79 mg |
-| Vitamin B1 | 0.11 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 4.32 mg |
-| Vitamin B6 | 0.32 mg |
-| Folate (B9) | 16.1 µg |
-| Vitamin B12 | 3.9 µg |
+| Sodium | 72 mg |
+| Calcium | 14 mg |
+| Iron | 0.27 mg |
+| Magnesium | 30 mg |
+| Potassium | 370 mg |
+| Zinc | 0.6 mg |
+| Iodine | 8 µg |
+| Selenium | 29 µg |
+| Vitamin A | 34 µg |
+| Vitamin D | trace |
+| Vitamin E | 0.48 mg |
+| Vitamin C | trace |
+| Vitamin B1 | 0.39 mg |
+| Vitamin B2 | 0.2 mg |
+| Vitamin B3 | 3 mg |
+| Vitamin B6 | 0.37 mg |
+| Folate (B9) | 5 µg |
+| Vitamin B12 | 3 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 26140. A nutrient that is not listed is not known.
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-385. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

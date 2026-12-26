@@ -1,0 +1,46 @@
+# rice bran
+
+*rijstzemelen*, grain, pasta and bread. 
+
+## What it is
+
+Food. [Wikipedia](https://en.wikipedia.org/wiki/Rice_bran) · [Wikidata Q34041491](https://www.wikidata.org/wiki/Q34041491)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Nutrition per 100 g
+
+Rice bran (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 14 g |
+| Fat | 20.9 g |
+| Saturated fat | 4.17 g |
+| Carbohydrate | 28 g |
+| Sugars | 0.9 g |
+| Fibre | 21 g |
+| Salt | 0.013 g |
+| Calcium | 57 mg |
+| Iron | 18.5 mg |
+| Magnesium | 781 mg |
+| Potassium | 1490 mg |
+| Zinc | 6.04 mg |
+| Selenium | 15.6 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 4.92 mg |
+| Vitamin K1 | 1.9 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 2.75 mg |
+| Vitamin B2 | 0.28 mg |
+| Vitamin B3 | 34 mg |
+| Vitamin B6 | 4.07 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9643. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

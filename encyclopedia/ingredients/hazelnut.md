@@ -2,9 +2,21 @@
 
 *hazelnoot*, nut and seed. 
 
+## What it is
+
+Species of plant. Latin: *Corylus avellana*. [Wikipedia](https://en.wikipedia.org/wiki/Corylus_avellana) · [Nederlands](https://nl.wikipedia.org/wiki/Hazelaar_%28plant%29) · [Wikidata Q124969](https://www.wikidata.org/wiki/Q124969)
+
+## What it weighs
+
+decilitre: about 60 g, piece: about 1 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Hazelnuts".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## In the wild
 
-*Corylus avellana*. Usually eaten: nuts. *(draft)*
+[Corylus avellana](../../catalogue/wild/corylus-avellana.md). Usually eaten: nuts. *(draft)*
 
 **Only eat it when you are completely sure which plant it is.** See [picking wild plants](../wild/README.md).
 
@@ -14,17 +26,17 @@
 
 ## Goes with
 
+- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 9 recipes with hazelnut have it, 55.7 times as often as by chance
 - **[egg white](../ingredients/egg-white.md)**: 3 of our 9 recipes with hazelnut have it, 17.5 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 9 recipes with hazelnut have it, 10.4 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 9 recipes with hazelnut have it, 8.7 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 9 recipes with hazelnut have it, 4.0 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 9 recipes with hazelnut have it, 10.5 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 3 of our 9 recipes with hazelnut have it, 3.0 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 3 of our 9 recipes with hazelnut have it, 1.7 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 3 of our 9 recipes with hazelnut have it, 1.7 times as often as by chance
-- **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[chocolate hazelnut spread](../ingredients/chocolate-hazelnut-spread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
+- **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[brazil nut](../ingredients/brazil-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[pear](../ingredients/pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[instant coffee](../ingredients/instant-coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[dried pear](../ingredients/dried-pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -61,7 +73,7 @@ Hazelnut, no added salt (as-sold; same food).
 | Vitamin B6 | 0.21 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 15004. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15004. A nutrient that is not listed is not known.
 
 ## Recipes (9)
 
@@ -71,7 +83,7 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 15004.
 - [Passover Hazelnut Chocolate Loaf](../../catalogue/recipes/p/passover-hazelnut-chocolate-loaf.md)
 - [Puff Pastry with Nuts and Whipped Cream (Om Ali)](../../catalogue/recipes/p/puff-pastry-with-nuts-and-whipped-cream-om-ali.md)
 - [Xató (Catalan Endives and Fish)](../../catalogue/recipes/x/xato-catalan-endives-and-fish.md)
-- [Stroopwafels](../../catalogue/recipes/s/stroopwafels.md)
+- [Nuremberg Gingerbread](../../catalogue/recipes/n/nuremberg-gingerbread.md)
 - [Nutella Crepes](../../catalogue/recipes/n/nutella-crepes.md)
 
 ---

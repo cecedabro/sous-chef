@@ -19,9 +19,9 @@ Source: [Jamaican Jerk Spice II](../../catalogue/recipes/j/jamaican-jerk-spice-i
 
 - [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md): shares thyme, paprika, cayenne pepper, garlic powder, salt, black pepper
 - [Salmon Seasoning](../mixes/s-salmon-seasoning.md): shares paprika, cayenne pepper, garlic powder, salt, black pepper
-- [Spice rub](../mixes/w-spice-rub.md): shares paprika, garlic powder, onion powder, salt, black pepper
 - [Poultry Shake](../mixes/p-poultry-shake.md): shares paprika, cayenne pepper, garlic powder, salt
 - [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md): shares allspice, thyme, cayenne pepper, onion powder, salt
+- [Spice rub](../mixes/w-spice-rub.md): shares paprika, garlic powder, onion powder, salt, black pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

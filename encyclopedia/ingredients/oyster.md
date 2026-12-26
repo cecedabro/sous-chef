@@ -2,6 +2,14 @@
 
 *oester*, fish. 
 
+## What it is
+
+Salt-water bivalve mollusc. [Wikipedia](https://en.wikipedia.org/wiki/Oyster) · [Nederlands](https://nl.wikipedia.org/wiki/Oester_%28gerecht%29) · [Wikidata Q107411](https://www.wikidata.org/wiki/Q107411)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
@@ -10,11 +18,16 @@
 
 ## Goes with
 
-- **[mace](../ingredients/mace.md)**: 5 of our 9 recipes with oyster have it, 113.2 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 5 of our 9 recipes with oyster have it, 113.4 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 3 of our 9 recipes with oyster have it, 11.3 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 9 recipes with oyster have it, 7.3 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 9 recipes with oyster have it, 7.4 times as often as by chance
+- **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[hollandaise](../ingredients/hollandaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[cocktail sauce](../ingredients/cocktail-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[cornbread](../ingredients/cornbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -47,7 +60,7 @@ Oyster, raw (raw; same food).
 | Folate (B9) | 12.5 µg |
 | Vitamin B12 | 28.6 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 10011. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10011. A nutrient that is not listed is not known.
 
 ## Recipes (9)
 

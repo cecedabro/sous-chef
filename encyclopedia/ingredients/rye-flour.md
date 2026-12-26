@@ -2,6 +2,14 @@
 
 *roggemeel*, grain, pasta and bread. 
 
+## What it weighs
+
+decilitre: about 50 g, tablespoon: about 9 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Rye flour".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
@@ -15,11 +23,11 @@
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[dry yeast](../ingredients/dry-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[yeast](../ingredients/yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[fresh yeast](../ingredients/fresh-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[barley flour](../ingredients/barley-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[anise](../ingredients/anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[fennel seed](../ingredients/fennel-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[cornmeal](../ingredients/cornmeal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -50,7 +58,7 @@ Rye flour, type 85 (as-sold; same food).
 | Vitamin B6 | 0.23 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9532. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9532. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

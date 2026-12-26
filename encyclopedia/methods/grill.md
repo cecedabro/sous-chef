@@ -2,11 +2,11 @@
 
 Dry heat: pan, oven, grill or hot fat. It can brown food.
 
-Words we look for: grill, broil, toast, barbecue. Named in 365 of 3667 recipes.
+Words we look for: grill, broil, toast, barbecue. Named in 365 of 3674 recipes.
 
 ## Ingredients that get this most
 
-[hamburger bun](../ingredients/hamburger-bun.md) (13 of 19), [beef steak](../ingredients/beef-steak.md) (18 of 27), [barbecue sauce](../ingredients/barbecue-sauce.md) (10 of 15), [barbecue rub](../ingredients/barbecue-rub.md) (30 of 46), [salmon](../ingredients/salmon.md) (10 of 23), [dijon mustard](../ingredients/dijon-mustard.md) (19 of 48), [bread](../ingredients/bread.md) (16 of 42), [lamb](../ingredients/lamb.md) (6 of 16), [white bread](../ingredients/white-bread.md) (6 of 17), [apple cider vinegar](../ingredients/apple-cider-vinegar.md) (25 of 77), [monterey jack](../ingredients/monterey-jack.md) (9 of 28), [smoked paprika](../ingredients/smoked-paprika.md) (15 of 49), [lemon pepper](../ingredients/lemon-pepper.md) (5 of 17), [rosemary](../ingredients/rosemary.md) (28 of 97), [worcestershire sauce](../ingredients/worcestershire-sauce.md) (22 of 79)
+[hamburger bun](../ingredients/hamburger-bun.md) (13 of 19), [barbecue sauce](../ingredients/barbecue-sauce.md) (10 of 15), [sirloin](../ingredients/sirloin.md) (11 of 17), [barbecue rub](../ingredients/barbecue-rub.md) (27 of 42), [salmon](../ingredients/salmon.md) (10 of 23), [bread](../ingredients/bread.md) (17 of 40), [dijon mustard](../ingredients/dijon-mustard.md) (19 of 48), [white bread](../ingredients/white-bread.md) (6 of 17), [lamb](../ingredients/lamb.md) (6 of 17), [apple cider vinegar](../ingredients/apple-cider-vinegar.md) (25 of 77), [smoked paprika](../ingredients/smoked-paprika.md) (15 of 49), [lemon pepper](../ingredients/lemon-pepper.md) (5 of 17), [rosemary](../ingredients/rosemary.md) (28 of 97), [sesame seed](../ingredients/sesame-seed.md) (10 of 36), [chicken wing](../ingredients/chicken-wing.md) (5 of 18)
 
 ## Cuisines that do it most
 

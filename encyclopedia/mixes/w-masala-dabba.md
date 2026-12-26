@@ -9,8 +9,8 @@ Source: [Masala dabba](../../catalogue/mixes/masala-dabba.md). A script picked t
 - [Panch phoron](../mixes/w-panch-phoron.md): shares cumin, fenugreek
 - [Chili Mix](../mixes/c-chili-mix.md): shares chili powder, cumin
 - [Vadouvan](../mixes/w-vadouvan.md): shares cumin, fenugreek
-- [Curry powder](../mixes/w-curry-powder.md): shares mustard, cumin, fenugreek
 - [Berbere](../mixes/w-berbere.md): shares fenugreek, ajwain
+- [Curry powder](../mixes/w-curry-powder.md): shares mustard, cumin, fenugreek
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

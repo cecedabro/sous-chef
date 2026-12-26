@@ -2,6 +2,14 @@
 
 *sperzieboon*, vegetable. 
 
+## What it is
+
+Vegetable. [Wikipedia](https://en.wikipedia.org/wiki/Green_bean) · [Nederlands](https://nl.wikipedia.org/wiki/Sperzieboon) · [Wikidata Q2987371](https://www.wikidata.org/wiki/Q2987371)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - cooked; natural toxins partly break down ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/peulvruchten.aspx))
@@ -17,11 +25,11 @@
 
 ## Goes with
 
-- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 25 recipes with green bean have it, 29.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[broccoli](../ingredients/broccoli.md)**: 3 of our 25 recipes with green bean have it, 25.9 times as often as by chance
+- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 25 recipes with green bean have it, 29.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[broccoli](../ingredients/broccoli.md)**: 3 of our 25 recipes with green bean have it, 27.6 times as often as by chance
 - **[white onion](../ingredients/white-onion.md)**: 3 of our 25 recipes with green bean have it, 17.6 times as often as by chance
 - **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 25 recipes with green bean have it, 14.7 times as often as by chance
-- **[eggplant](../ingredients/eggplant.md)**: 3 of our 25 recipes with green bean have it, 12.9 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 3 of our 25 recipes with green bean have it, 13.0 times as often as by chance
 - **[cabbage](../ingredients/cabbage.md)**: 3 of our 25 recipes with green bean have it, 9.6 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 25 recipes with green bean have it, 7.9 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 11 of our 25 recipes with green bean have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
@@ -37,10 +45,10 @@
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[fried onion](../ingredients/fried-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 
 ## In threes
 
@@ -86,13 +94,13 @@ French bean, raw (raw; same food).
 | Vitamin B6 | 0.14 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20061. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20061. A nutrient that is not listed is not known.
 
 ## Recipes (25)
 
 - [Kid-Friendly Pasta](../../catalogue/recipes/k/kid-friendly-pasta.md)
-- [Green Bean Casserole](../../catalogue/recipes/g/green-bean-casserole.md)
 - [Bean and Bacon Bake](../../catalogue/recipes/b/bean-and-bacon-bake.md)
+- [Green Bean Casserole](../../catalogue/recipes/g/green-bean-casserole.md)
 - [Pennsylvania Pot Pie](../../catalogue/recipes/p/pennsylvania-pot-pie.md)
 - [Pad Kra Pao Gai (Thai Basil Chicken Stir Fry)](../../catalogue/recipes/p/pad-kra-pao-gai-thai-basil-chicken-stir-fry.md)
 - [Tod Mun (Thai Fish Cakes)](../../catalogue/recipes/t/tod-mun-thai-fish-cakes.md)

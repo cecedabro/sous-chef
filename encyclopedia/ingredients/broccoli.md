@@ -2,6 +2,18 @@
 
 *broccoli*, vegetable. 
 
+## What it is
+
+Edible green plant in the cabbage family. Latin: *Brassica oleracea var. italica*. [Wikipedia](https://en.wikipedia.org/wiki/Broccoli) · [Nederlands](https://nl.wikipedia.org/wiki/Broccoli) · [Wikidata Q47722](https://www.wikidata.org/wiki/Q47722)
+
+## What it weighs
+
+floret: about 25 g, piece: about 395 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Broccoli, imported, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -13,18 +25,18 @@
 
 ## Goes with
 
-- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 17 recipes with broccoli have it, 43.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 17 recipes with broccoli have it, 28.1 times as often as by chance
-- **[green bean](../ingredients/green-bean.md)**: 3 of our 17 recipes with broccoli have it, 25.9 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 17 recipes with broccoli have it, 13.1 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 17 recipes with broccoli have it, 11.6 times as often as by chance
-- **[red onion](../ingredients/red-onion.md)**: 3 of our 17 recipes with broccoli have it, 11.6 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 17 recipes with broccoli have it, 9.0 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 3 of our 17 recipes with broccoli have it, 7.2 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 17 recipes with broccoli have it, 6.3 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 3 of our 17 recipes with broccoli have it, 5.8 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 4 of our 17 recipes with broccoli have it, 5.3 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 17 recipes with broccoli have it, 3.9 times as often as by chance
+- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 16 recipes with broccoli have it, 45.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 16 recipes with broccoli have it, 30.0 times as often as by chance
+- **[green bean](../ingredients/green-bean.md)**: 3 of our 16 recipes with broccoli have it, 27.6 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 16 recipes with broccoli have it, 13.9 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 16 recipes with broccoli have it, 12.3 times as often as by chance
+- **[red onion](../ingredients/red-onion.md)**: 3 of our 16 recipes with broccoli have it, 12.3 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 16 recipes with broccoli have it, 9.6 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 16 recipes with broccoli have it, 6.7 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 4 of our 16 recipes with broccoli have it, 5.6 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 4 of our 16 recipes with broccoli have it, 4.2 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 5 of our 16 recipes with broccoli have it, 3.8 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 3 of our 16 recipes with broccoli have it, 3.3 times as often as by chance
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[chicken](../ingredients/chicken.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -73,18 +85,18 @@ Broccoli, raw (raw; same food).
 | Vitamin B6 | 0.17 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20057. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20057. A nutrient that is not listed is not known.
 
-## Recipes (17)
+## Recipes (16)
 
 - [Chicken and Broccoli Casserole](../../catalogue/recipes/c/chicken-and-broccoli-casserole.md)
 - [Stir-Fried Shrimp with Broccoli](../../catalogue/recipes/s/stir-fried-shrimp-with-broccoli.md)
-- [Broccoli Kugel](../../catalogue/recipes/b/broccoli-kugel.md)
-- [Garlic Parmesan Pasta](../../catalogue/recipes/g/garlic-parmesan-pasta.md)
 - [Broccoli Burgers](../../catalogue/recipes/b/broccoli-burgers.md)
+- [Broccoli Kugel](../../catalogue/recipes/b/broccoli-kugel.md)
 - [Broccoli Salad](../../catalogue/recipes/b/broccoli-salad.md)
 - [Cheddar and Broccoli Bread Roll](../../catalogue/recipes/c/cheddar-and-broccoli-bread-roll.md)
 - [Eggplant and Chickpea Skillet](../../catalogue/recipes/e/eggplant-and-chickpea-skillet.md)
+- [Chicken Bacon Broccoli Alfredo Spaghetti](../../catalogue/recipes/c/chicken-bacon-broccoli-alfredo-spaghetti.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

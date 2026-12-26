@@ -2,6 +2,14 @@
 
 *koffie*, drink and liquid. 
 
+## What it is
+
+Brewed beverage made from seeds of Coffea genus. [Wikipedia](https://en.wikipedia.org/wiki/Coffee) · [Nederlands](https://nl.wikipedia.org/wiki/Koffie_%28drank%29) · [Wikidata Q8486](https://www.wikidata.org/wiki/Q8486)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,16 +20,16 @@
 
 ## Goes with
 
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 4 of our 8 recipes with coffee have it, 32.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 8 recipes with coffee have it, 10.1 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 8 recipes with coffee have it, 4.5 times as often as by chance
-- **[ladyfinger](../ingredients/ladyfinger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
-- **[mascarpone](../ingredients/mascarpone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
-- **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 6 recipes with coffee have it, 13.5 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 6 recipes with coffee have it, 6.0 times as often as by chance
+- **[cream liqueur](../ingredients/cream-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[whipped cream](../ingredients/whipped-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
+- **[ladyfinger](../ingredients/ladyfinger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[chocolate syrup](../ingredients/chocolate-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[chocolate](../ingredients/chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[hot chocolate mix](../ingredients/hot-chocolate-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[amaretto](../ingredients/amaretto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[instant coffee](../ingredients/instant-coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In spice mixes and flavour bases
@@ -57,16 +65,14 @@ Coffee, ground (dried; same food).
 | Folate (B9) | 22 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 18003. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18003. A nutrient that is not listed is not known.
 
-## Recipes (8)
+## Recipes (6)
 
-- [Chokladboll (Swedish Chocolate Balls)](../../catalogue/recipes/c/chokladboll-swedish-chocolate-balls.md)
-- [Tiramisu (Non-Alcoholic)](../../catalogue/recipes/t/tiramisu-non-alcoholic.md)
-- [Instant Chocolate Mousse](../../catalogue/recipes/i/instant-chocolate-mousse.md)
-- [Tiramisu Mousse](../../catalogue/recipes/t/tiramisu-mousse.md)
 - [Cola de Mono](../../catalogue/recipes/c/cola-de-mono.md)
 - [Gingerbread Pancakes II](../../catalogue/recipes/g/gingerbread-pancakes-ii.md)
+- [Instant Chocolate Mousse](../../catalogue/recipes/i/instant-chocolate-mousse.md)
+- [Chokladboll (Swedish Chocolate Balls)](../../catalogue/recipes/c/chokladboll-swedish-chocolate-balls.md)
 - [Fred Steak Marinade](../../catalogue/recipes/f/fred-steak-marinade.md)
 - [Mincemeat](../../catalogue/recipes/m/mincemeat.md)
 

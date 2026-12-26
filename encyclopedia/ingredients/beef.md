@@ -2,6 +2,14 @@
 
 *rundvlees*, meat. 
 
+## What it is
+
+Meat from cattle. [Wikipedia](https://en.wikipedia.org/wiki/Beef) · [Nederlands](https://nl.wikipedia.org/wiki/Rundvlees) · [Wikidata Q192628](https://www.wikidata.org/wiki/Q192628)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -9,21 +17,23 @@
 
 ## Goes with
 
-- **[lamb](../ingredients/lamb.md)**: 7 of our 67 recipes with beef have it, 23.9 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: 13 of our 67 recipes with beef have it, 13.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[berbere](../ingredients/berbere.md)**: 5 of our 67 recipes with beef have it, 12.4 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 5 of our 67 recipes with beef have it, 10.1 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 9 of our 67 recipes with beef have it, 8.3 times as often as by chance
-- **[marjoram](../ingredients/marjoram.md)**: 3 of our 67 recipes with beef have it, 7.8 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 10 of our 67 recipes with beef have it, 7.7 times as often as by chance
-- **[pork](../ingredients/pork.md)**: 4 of our 67 recipes with beef have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 3 of our 67 recipes with beef have it, 6.3 times as often as by chance
-- **[chives](../ingredients/chives.md)**: 3 of our 67 recipes with beef have it, 6.3 times as often as by chance
-- **[peanut oil](../ingredients/peanut-oil.md)**: 4 of our 67 recipes with beef have it, 6.3 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 5 of our 67 recipes with beef have it, 5.8 times as often as by chance
+- **[mutton](../ingredients/mutton.md)**: 3 of our 69 recipes with beef have it, 39.9 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 7 of our 69 recipes with beef have it, 21.9 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 13 of our 69 recipes with beef have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[berbere](../ingredients/berbere.md)**: 5 of our 69 recipes with beef have it, 12.1 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 5 of our 69 recipes with beef have it, 9.9 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 9 of our 69 recipes with beef have it, 8.3 times as often as by chance
+- **[marjoram](../ingredients/marjoram.md)**: 3 of our 69 recipes with beef have it, 7.6 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 10 of our 69 recipes with beef have it, 7.5 times as often as by chance
+- **[pork](../ingredients/pork.md)**: 4 of our 69 recipes with beef have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 3 of our 69 recipes with beef have it, 6.1 times as often as by chance
+- **[chives](../ingredients/chives.md)**: 3 of our 69 recipes with beef have it, 6.1 times as often as by chance
+- **[peanut oil](../ingredients/peanut-oil.md)**: 4 of our 69 recipes with beef have it, 5.9 times as often as by chance
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[madeira](../ingredients/madeira.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[gravy](../ingredients/gravy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Cuisines that use it most
@@ -35,9 +45,38 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Beef, meat, raw (raw; same food).
 
-## Recipes (67)
+| What | Amount |
+|---|---|
+| Protein | 22 g |
+| Fat | 4.7 g |
+| Saturated fat | 2.2 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.1 g |
+| Calcium | 4 mg |
+| Iron | 2.1 mg |
+| Magnesium | 21 mg |
+| Potassium | 347 mg |
+| Zinc | 3.8 mg |
+| Iodine | 2 µg |
+| Selenium | 7 µg |
+| Vitamin A | 3 µg |
+| Vitamin D | 0.1 µg |
+| Vitamin E | 0.3 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.03 mg |
+| Vitamin B2 | 0.04 mg |
+| Vitamin B3 | 5.3 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (B9) | 7 µg |
+| Vitamin B12 | 1.2 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.476. A nutrient that is not listed is not known.
+
+## Recipes (69)
 
 - [Confederate Cush](../../catalogue/recipes/c/confederate-cush.md)
 - [Beef Gravy Soup](../../catalogue/recipes/b/beef-gravy-soup.md)

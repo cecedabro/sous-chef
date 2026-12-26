@@ -2,6 +2,14 @@
 
 *koffiemelk*, dairy and egg. 
 
+## What it is
+
+Dairy product. [Wikipedia](https://en.wikipedia.org/wiki/Evaporated_milk) · [Nederlands](https://nl.wikipedia.org/wiki/Koffiemelk) · [Wikidata Q13417087](https://www.wikidata.org/wiki/Q13417087)
+
+## Diet
+
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
@@ -9,14 +17,15 @@
 ## Goes with
 
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 30 recipes with evaporated milk have it, 8.3 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 3 of our 30 recipes with evaporated milk have it, 6.8 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 10 of our 30 recipes with evaporated milk have it, 4.5 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 3 of our 30 recipes with evaporated milk have it, 6.7 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 10 of our 30 recipes with evaporated milk have it, 4.6 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 30 recipes with evaporated milk have it, 2.7 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 4 of our 30 recipes with evaporated milk have it, 2.1 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 30 recipes with evaporated milk have it, 2.0 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 11 of our 30 recipes with evaporated milk have it, 1.9 times as often as by chance
 - **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
+- **[whole wheat pasta](../ingredients/whole-wheat-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[wild rice](../ingredients/wild-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[pumpkin puree](../ingredients/pumpkin-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[pumpkin](../ingredients/pumpkin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
@@ -52,7 +61,7 @@ Condensed milk, no added sugars, whole (as-sold; same food).
 | Folate (B9) | 30.7 µg |
 | Vitamin B12 | 0.16 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 19026. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19026. A nutrient that is not listed is not known.
 
 ## Recipes (30)
 

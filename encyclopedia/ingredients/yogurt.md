@@ -2,6 +2,18 @@
 
 *yoghurt*, dairy and egg. 
 
+## What it is
+
+Food produced by bacterial fermentation of milk. [Wikipedia](https://en.wikipedia.org/wiki/Yogurt) · [Nederlands](https://nl.wikipedia.org/wiki/Yoghurt) · [Wikidata Q13317](https://www.wikidata.org/wiki/Q13317)
+
+## What it weighs
+
+tablespoon: about 18 g, decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Yoghurt, whole milk, plain".
+
+## Diet
+
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
@@ -16,25 +28,25 @@
 
 ## Goes with
 
-- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 77 recipes with yogurt have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 77 recipes with yogurt have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[sunflower oil](../ingredients/sunflower-oil.md)**: 3 of our 77 recipes with yogurt have it, 9.5 times as often as by chance
-- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 77 recipes with yogurt have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[mint](../ingredients/mint.md)**: 12 of our 77 recipes with yogurt have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[dill](../ingredients/dill.md)**: 7 of our 77 recipes with yogurt have it, 8.5 times as often as by chance
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 13 of our 77 recipes with yogurt have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[strawberry](../ingredients/strawberry.md)**: 4 of our 77 recipes with yogurt have it, 7.6 times as often as by chance
-- **[tomato purée](../ingredients/tomato-puree.md)**: 3 of our 77 recipes with yogurt have it, 6.2 times as often as by chance
-- **[white pepper](../ingredients/white-pepper.md)**: 5 of our 77 recipes with yogurt have it, 6.1 times as often as by chance
-- **[ice](../ingredients/ice.md)**: 5 of our 77 recipes with yogurt have it, 5.8 times as often as by chance
-- **[saffron](../ingredients/saffron.md)**: 3 of our 77 recipes with yogurt have it, 5.5 times as often as by chance
-- **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
-- **[salad dressing](../ingredients/salad-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
+- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 79 recipes with yogurt have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 79 recipes with yogurt have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[sunflower oil](../ingredients/sunflower-oil.md)**: 3 of our 79 recipes with yogurt have it, 9.3 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 12 of our 79 recipes with yogurt have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 79 recipes with yogurt have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[dill](../ingredients/dill.md)**: 7 of our 79 recipes with yogurt have it, 8.3 times as often as by chance
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 13 of our 79 recipes with yogurt have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[strawberry](../ingredients/strawberry.md)**: 4 of our 79 recipes with yogurt have it, 7.4 times as often as by chance
+- **[tomato purée](../ingredients/tomato-puree.md)**: 3 of our 79 recipes with yogurt have it, 6.1 times as often as by chance
+- **[white pepper](../ingredients/white-pepper.md)**: 5 of our 79 recipes with yogurt have it, 6.0 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 5 of our 79 recipes with yogurt have it, 5.7 times as often as by chance
+- **[saffron](../ingredients/saffron.md)**: 3 of our 79 recipes with yogurt have it, 5.4 times as often as by chance
+- **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
+- **[tikka masala paste](../ingredients/tikka-masala-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
+- **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
+- **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
 - **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
-- **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[mixed salad greens](../ingredients/mixed-salad-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[milk powder](../ingredients/milk-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[curry paste](../ingredients/curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -80,18 +92,18 @@ Yogurt or fermented milk, plain (as-sold; same food).
 | Vitamin B6 | 0.05 mg |
 | Vitamin B12 | 0.15 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 19593. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19593. A nutrient that is not listed is not known.
 
-## Recipes (77)
+## Recipes (79)
 
 - [Cucumber Bits in Yogurt](../../catalogue/recipes/c/cucumber-bits-in-yogurt.md)
 - [Plain Lassi](../../catalogue/recipes/p/plain-lassi.md)
 - [Pumpkin Substitute](../../catalogue/recipes/p/pumpkin-substitute.md)
-- [Sweet Mango Lassi](../../catalogue/recipes/s/sweet-mango-lassi.md)
 - [Yogurt Dip](../../catalogue/recipes/y/yogurt-dip.md)
 - [Ayran (Turkish Yogurt Drink)](../../catalogue/recipes/a/ayran-turkish-yogurt-drink.md)
 - [Mishti Doi (Bengali Sweetened Yogurt)](../../catalogue/recipes/m/mishti-doi-bengali-sweetened-yogurt.md)
 - [Peach, Strawberry and Ice Cream Smoothie](../../catalogue/recipes/p/peach-strawberry-and-ice-cream-smoothie.md)
+- [Sour Mashed Sweet Potato](../../catalogue/recipes/s/sour-mashed-sweet-potato.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

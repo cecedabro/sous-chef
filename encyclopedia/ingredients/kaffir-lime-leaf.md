@@ -2,24 +2,28 @@
 
 *limoenblad*, fruit. 
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[lemongrass](../ingredients/lemongrass.md)**: 4 of our 8 recipes with kaffir lime leaf have it, 114.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[chicken](../ingredients/chicken.md)**: 3 of our 8 recipes with kaffir lime leaf have it, 10.5 times as often as by chance
+- **[lemongrass](../ingredients/lemongrass.md)**: 4 of our 8 recipes with kaffir lime leaf have it, 114.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[chicken](../ingredients/chicken.md)**: 3 of our 8 recipes with kaffir lime leaf have it, 10.9 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 3 of our 8 recipes with kaffir lime leaf have it, 8.4 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 8 recipes with kaffir lime leaf have it, 2.6 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 8 recipes with kaffir lime leaf have it, 2.8 times as often as by chance
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.69); in 2 of our own recipes
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 2 of our own recipes
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 2 of our own recipes
+- **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
-- **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
+- **[fresh turmeric](../ingredients/fresh-turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
+- **[tom yum paste](../ingredients/tom-yum-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 2 of our own recipes
 - **[green curry paste](../ingredients/green-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
-- **[thai chili](../ingredients/thai-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
-- **[jasmine rice](../ingredients/jasmine-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 
 ## In threes
 
@@ -36,7 +40,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (8)
 

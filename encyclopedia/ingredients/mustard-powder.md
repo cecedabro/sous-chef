@@ -2,13 +2,21 @@
 
 *mosterdpoeder*, spice. 
 
+## What it is
+
+Spice made from ground mustard seeds. [Wikipedia](https://en.wikipedia.org/wiki/Mustard_powder) · [Wikidata Q57655865](https://www.wikidata.org/wiki/Q57655865)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains mustard
 
 ## Goes with
 
-- **[celery seed](../ingredients/celery-seed.md)**: 3 of our 30 recipes with mustard powder have it, 33.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[celery seed](../ingredients/celery-seed.md)**: 3 of our 30 recipes with mustard powder have it, 33.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 30 recipes with mustard powder have it, 30.6 times as often as by chance
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 30 recipes with mustard powder have it, 11.1 times as often as by chance
 - **[red onion](../ingredients/red-onion.md)**: 4 of our 30 recipes with mustard powder have it, 8.7 times as often as by chance
@@ -22,7 +30,7 @@
 - **[thyme](../ingredients/thyme.md)**: 5 of our 30 recipes with mustard powder have it, 4.1 times as often as by chance
 - **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[white bean](../ingredients/white-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 - **[salt pork](../ingredients/salt-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
@@ -41,11 +49,30 @@
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 11 of 491 recipes
+- [american](../cuisines/american.md): in 11 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Mustard powder (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 28.9 g |
+| Fat | 28.7 g |
+| Saturated fat | 1.5 g |
+| Carbohydrate | 20.7 g |
+| Sodium | 5 mg |
+| Calcium | 330 mg |
+| Iron | 9.5 mg |
+| Magnesium | 260 mg |
+| Potassium | 940 mg |
+| Zinc | 6.5 mg |
+| Vitamin D | 0 µg |
+| Vitamin C | 0 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-362. A nutrient that is not listed is not known.
 
 ## Recipes (30)
 

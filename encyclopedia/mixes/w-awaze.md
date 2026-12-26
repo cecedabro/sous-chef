@@ -9,8 +9,8 @@ Source: [Awaze](../../catalogue/mixes/awaze.md). A script picked the names from 
 - [Curry powder](../mixes/w-curry-powder.md): shares onion, ginger, coriander seed, cinnamon, cardamom, fenugreek, cumin
 - [Hawaij](../mixes/w-hawaij.md): shares onion, ginger, coriander seed, cinnamon, cardamom, fenugreek, cumin
 - [Niter kibbeh](../mixes/w-niter-kibbeh.md): shares coriander seed, cinnamon, cardamom, fenugreek, cumin
-- [Advieh](../mixes/w-advieh.md): shares ginger, coriander seed, cinnamon, cardamom, cumin
 - [Mexican Seasoning](../mixes/m-mexican-seasoning.md): shares onion, garlic, coriander seed, cinnamon, cumin
+- [Vadouvan](../mixes/w-vadouvan.md): shares onion, garlic, fenugreek, cumin
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

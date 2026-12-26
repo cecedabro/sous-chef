@@ -1,0 +1,60 @@
+# rock sugar
+
+*kandijsuiker*, baking and sweet. Family: rock sugar → sugar.
+
+## What it is
+
+Confection composed of relatively large sugar crystals. [Wikipedia](https://en.wikipedia.org/wiki/Rock_candy) · [Nederlands](https://nl.wikipedia.org/wiki/Kandij) · [Wikidata Q849816](https://www.wikidata.org/wiki/Q849816)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Goes with
+
+- **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[pork belly](../ingredients/pork-belly.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## Nutrition per 100 g
+
+Sugar, white (as-sold; borrowed from sugar).
+
+| What | Amount |
+|---|---|
+| Protein | 0 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 99.7 g |
+| Sugars | 99.7 g |
+| Fibre | 0 g |
+| Salt | 0.0054 g |
+| Calcium | 3.69 mg |
+| Iron | 0.077 mg |
+| Magnesium | 1.65 mg |
+| Potassium | 13.5 mg |
+| Zinc | 0.02 mg |
+| Iodine | 0.3 µg |
+| Selenium | below 10 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0.019 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31016. A nutrient that is not listed is not known.
+
+## Recipes (1)
+
+- [Ume-shu (Japanese Plum Juice)](../../catalogue/recipes/u/ume-shu-japanese-plum-juice.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

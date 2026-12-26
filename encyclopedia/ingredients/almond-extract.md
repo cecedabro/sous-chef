@@ -8,30 +8,32 @@
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 6 of our 11 recipes with almond extract have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 6 of our 11 recipes with almond extract have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[milk](../ingredients/milk.md)**: 6 of our 11 recipes with almond extract have it, 4.9 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 3 of our 11 recipes with almond extract have it, 4.5 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 6 of our 11 recipes with almond extract have it, 4.5 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 8 of our 11 recipes with almond extract have it, 3.7 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 7 of our 11 recipes with almond extract have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 11 recipes with almond extract have it, 1.5 times as often as by chance
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[almond paste](../ingredients/almond-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
-- **[almond](../ingredients/almond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
+- **[sliced almond](../ingredients/sliced-almond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[cherry pie filling](../ingredients/cherry-pie-filling.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[sour cherry](../ingredients/sour-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
-- **[raisin](../ingredients/raisin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
-- **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[almond](../ingredients/almond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
+- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 491 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (11)
 

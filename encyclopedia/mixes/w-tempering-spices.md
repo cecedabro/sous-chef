@@ -9,8 +9,8 @@ Source: [Tempering (spices)](../../catalogue/mixes/tempering-spices.md). A scrip
 - [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md): shares chili pepper, ginger, vegetable oil
 - [Berbere](../mixes/w-berbere.md): shares chili pepper, ginger
 - [Curry powder](../mixes/w-curry-powder.md): shares chili pepper, ginger, vegetable oil
-- [Curry paste](../mixes/w-curry-paste.md): shares chili pepper, ginger, vegetable oil
 - [Harissa](../mixes/w-harissa.md): shares chili pepper, vegetable oil
+- [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md): shares chili pepper, ginger
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

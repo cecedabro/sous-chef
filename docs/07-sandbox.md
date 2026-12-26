@@ -111,8 +111,8 @@ not calculated.
 
 | Missing | For | Option |
 |---|---|---|
-| Nutrition for the other ingredients | B12 and weekly goals | **In:** the French CIQUAL table, 420 of 776 ingredients. The Dutch NEVO table could fill gaps, but he has to accept its conditions himself |
-| Weight of "1 onion" or "1 cup" | Portions and nutrition | RIVM Portie-online (Dutch), same kind of conditions as NEVO. Our recipes give it well for only 47 ingredients |
+| Nutrition for the other ingredients | B12 and weekly goals | **In:** the French, Norwegian and British tables, 1,187 of 1,726 ingredients. The Dutch NEVO table could fill gaps, but he has to accept its conditions himself |
+| Weight of "1 onion" or "1 cup" | Portions and nutrition | **Partly in:** pieces, cloves, slices and spoons of 310 ingredients, from the Norwegian table. RIVM Portie-online (Dutch) has more, same kind of conditions as NEVO |
 | Medieval cookery that a modern cook can follow | Old French dishes | **In:** The Forme of Cury (about 1390) and Le Viandier, but in Middle English and old French. They need a translation with the original next to it |
 | More recipes per cuisine | Better cuisine guesses and fewer false "new" combinations | See the datasets in [06](06-engine.md) |
 | A check by a person | The taste links and method list are AI drafts | Go through [the link table](../data/links/dutch-taste-database.csv) |
@@ -120,6 +120,6 @@ not calculated.
 ## 7. Order
 
 1. **Rules and safety:** done for the salmon evening.
-2. **Nutrition:** done for 420 ingredients. Weights are missing.
+2. **Nutrition:** done for 1,187 ingredients, with weights for 310.
 3. **Encyclopedia:** done as pages. Next a mock-up in his style, then the first real tab, because it needs nothing personal.
 4. **AI with tools**, then pantry and nudges.

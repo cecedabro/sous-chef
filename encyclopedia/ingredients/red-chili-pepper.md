@@ -2,32 +2,40 @@
 
 *rode peper*, vegetable. Family: red chili pepper → chili pepper.
 
+## What it weighs
+
+piece: about 7 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pepper, chili, red, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 46 recipes with red chili pepper have it, 79.7 times as often as by chance
-- **[galangal](../ingredients/galangal.md)**: 3 of our 46 recipes with red chili pepper have it, 59.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[chana dal](../ingredients/chana-dal.md)**: 3 of our 46 recipes with red chili pepper have it, 29.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 46 recipes with red chili pepper have it, 23.9 times as often as by chance
-- **[shrimp paste](../ingredients/shrimp-paste.md)**: 3 of our 46 recipes with red chili pepper have it, 21.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[tamarind](../ingredients/tamarind.md)**: 4 of our 46 recipes with red chili pepper have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 46 recipes with red chili pepper have it, 79.9 times as often as by chance
+- **[galangal](../ingredients/galangal.md)**: 3 of our 46 recipes with red chili pepper have it, 59.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[chana dal](../ingredients/chana-dal.md)**: 3 of our 46 recipes with red chili pepper have it, 30.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 46 recipes with red chili pepper have it, 24.0 times as often as by chance
+- **[shrimp paste](../ingredients/shrimp-paste.md)**: 3 of our 46 recipes with red chili pepper have it, 21.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[pickle](../ingredients/pickle.md)**: 4 of our 46 recipes with red chili pepper have it, 18.8 times as often as by chance
 - **[light soy sauce](../ingredients/light-soy-sauce.md)**: 4 of our 46 recipes with red chili pepper have it, 18.8 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 4 of our 46 recipes with red chili pepper have it, 17.7 times as often as by chance
-- **[curry leaf](../ingredients/curry-leaf.md)**: 7 of our 46 recipes with red chili pepper have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 46 recipes with red chili pepper have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 7 of our 46 recipes with red chili pepper have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 46 recipes with red chili pepper have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[asafoetida](../ingredients/asafoetida.md)**: 5 of our 46 recipes with red chili pepper have it, 14.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[mustard seed](../ingredients/mustard-seed.md)**: 7 of our 46 recipes with red chili pepper have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 5 of our 46 recipes with red chili pepper have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[black lentil](../ingredients/black-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); not in our own recipes
 - **[urad dal](../ingredients/urad-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes
+- **[fresh turmeric](../ingredients/fresh-turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[olive](../ingredients/olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[tamarind](../ingredients/tamarind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
-- **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[pecorino](../ingredients/pecorino.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[pork tenderloin](../ingredients/pork-tenderloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## In threes
 
@@ -40,7 +48,7 @@
 
 ## In spice mixes and flavour bases
 
-[Gochujang](../mixes/w-gochujang.md), [Kroeung](../mixes/w-kroeung.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Spice mix](../mixes/w-spice-mix.md)
+[Gochujang](../mixes/w-gochujang.md), [Kroeung](../mixes/w-kroeung.md), [Seeni sambol](../mixes/w-seeni-sambol.md)
 
 ## Cuisines that use it most
 
@@ -50,34 +58,36 @@
 
 ## Nutrition per 100 g
 
-Chili pepper, raw (raw; the closest food in the table).
+Pepper, chili, red, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.87 g |
-| Fat | 0.44 g |
-| Saturated fat | 0.042 g |
-| Carbohydrate | 5.75 g |
-| Sugars | 4.01 g |
-| Fibre | 1.5 g |
-| Salt | 0.023 g |
+| Protein | 1.9 g |
+| Fat | 0.4 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 5.3 g |
+| Sugars | 5.3 g |
+| Fibre | 2 g |
+| Salt | 0 g |
 | Calcium | 14 mg |
-| Iron | 1.03 mg |
+| Iron | 1 mg |
 | Magnesium | 23 mg |
 | Potassium | 322 mg |
-| Zinc | 0.26 mg |
-| Vitamin A | 44.5 µg |
+| Zinc | 0.3 mg |
+| Iodine | 0.5 µg |
+| Selenium | 1 µg |
+| Vitamin A | 89 µg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.69 mg |
-| Vitamin K1 | 14 µg |
+| Vitamin E | 0.7 mg |
 | Vitamin C | 144 mg |
-| Vitamin B1 | 0.072 mg |
-| Vitamin B2 | 0.086 mg |
-| Vitamin B3 | 1.24 mg |
-| Vitamin B6 | 0.51 mg |
+| Vitamin B1 | 0.07 mg |
+| Vitamin B2 | 0.08 mg |
+| Vitamin B3 | 1.2 mg |
+| Vitamin B6 | 0.5 mg |
+| Folate (B9) | 23 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.115. A nutrient that is not listed is not known.
 
 ## Recipes (46)
 

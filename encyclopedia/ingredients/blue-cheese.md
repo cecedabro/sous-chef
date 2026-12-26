@@ -2,13 +2,21 @@
 
 *blauwe kaas*, dairy and egg. Family: blue cheese → cheese.
 
+## What it is
+
+Cheese made with cultures of the mold Penicillium roqueforti. [Wikipedia](https://en.wikipedia.org/wiki/Blue_cheese) · [Nederlands](https://nl.wikipedia.org/wiki/Blauwschimmelkaas) · [Wikidata Q746471](https://www.wikidata.org/wiki/Q746471)
+
+## Diet
+
+vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
 
 ## Goes with
 
-- **[fig](../ingredients/fig.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[buffalo sauce](../ingredients/buffalo-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[iceberg lettuce](../ingredients/iceberg-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
@@ -44,12 +52,11 @@ Blue cheese, from cow's milk (as-sold; same food).
 | Folate (B9) | 47 µg |
 | Vitamin B12 | 0.74 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 12520. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12520. A nutrient that is not listed is not known.
 
-## Recipes (5)
+## Recipes (4)
 
 - [Focaccia with Onion Marmalade, Blue Cheese, and Walnuts](../../catalogue/recipes/f/focaccia-with-onion-marmalade-blue-cheese-and-walnuts.md)
-- [Four Cheese Pizza](../../catalogue/recipes/f/four-cheese-pizza.md)
 - [Hot Wing Dip](../../catalogue/recipes/h/hot-wing-dip.md)
 - [Fresh Herb and Cheese Ravioli Filling](../../catalogue/recipes/f/fresh-herb-and-cheese-ravioli-filling.md)
 - [Gorgonzola Stuffed Chateaubriand](../../catalogue/recipes/g/gorgonzola-stuffed-chateaubriand.md)

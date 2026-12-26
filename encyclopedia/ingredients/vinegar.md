@@ -2,14 +2,26 @@
 
 *azijn*, sauce and condiment. 
 
+## What it is
+
+Liquid consisting mainly of acetic acid and water. [Wikipedia](https://en.wikipedia.org/wiki/Vinegar) · [Nederlands](https://nl.wikipedia.org/wiki/Azijn) · [Wikidata Q41354](https://www.wikidata.org/wiki/Q41354)
+
+## What it weighs
+
+teaspoon: about 5 g, decilitre: about 100 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[mustard](../ingredients/mustard.md)**: 6 of our 83 recipes with vinegar have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[cucumber](../ingredients/cucumber.md)**: 7 of our 83 recipes with vinegar have it, 5.8 times as often as by chance
-- **[pork](../ingredients/pork.md)**: 3 of our 83 recipes with vinegar have it, 4.0 times as often as by chance
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 4 of our 83 recipes with vinegar have it, 4.0 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 4 of our 83 recipes with vinegar have it, 3.3 times as often as by chance
-- **[allspice](../ingredients/allspice.md)**: 3 of our 83 recipes with vinegar have it, 2.9 times as often as by chance
+- **[pork](../ingredients/pork.md)**: 3 of our 83 recipes with vinegar have it, 4.0 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 4 of our 83 recipes with vinegar have it, 3.2 times as often as by chance
+- **[allspice](../ingredients/allspice.md)**: 3 of our 83 recipes with vinegar have it, 3.0 times as often as by chance
 - **[cabbage](../ingredients/cabbage.md)**: 3 of our 83 recipes with vinegar have it, 2.9 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 3 of our 83 recipes with vinegar have it, 2.6 times as often as by chance
 - **[beef stock](../ingredients/beef-stock.md)**: 3 of our 83 recipes with vinegar have it, 2.5 times as often as by chance
@@ -18,7 +30,8 @@
 - **[lemon juice](../ingredients/lemon-juice.md)**: 13 of our 83 recipes with vinegar have it, 2.1 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 20 of our own recipes
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 19 of our own recipes
+- **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[mustard powder](../ingredients/mustard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
@@ -33,7 +46,7 @@
 
 ## In spice mixes and flavour bases
 
-[Adobo](../mixes/w-adobo.md), [Chermoula](../mixes/w-chermoula.md), [Epis](../mixes/w-epis.md), [Garum](../mixes/w-garum.md), [Persillade](../mixes/w-persillade.md), [Powder-forte](../mixes/w-powder-forte.md), [Recado rojo](../mixes/w-recado-rojo.md), [Sofrito](../mixes/w-sofrito.md), [Spice mix](../mixes/w-spice-mix.md)
+[Adobo](../mixes/w-adobo.md), [Chermoula](../mixes/w-chermoula.md), [Epis](../mixes/w-epis.md), [Persillade](../mixes/w-persillade.md), [Powder-forte](../mixes/w-powder-forte.md), [Recado rojo](../mixes/w-recado-rojo.md), [Sofrito](../mixes/w-sofrito.md)
 
 ## Nutrition per 100 g
 
@@ -67,7 +80,7 @@ Vinegar (as-sold; same food).
 | Folate (B9) | 0 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11018. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11018. A nutrient that is not listed is not known.
 
 ## Recipes (83)
 

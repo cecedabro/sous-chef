@@ -1,0 +1,49 @@
+# manchego
+
+*manchego*, dairy and egg. Family: manchego → cheese.
+
+## What it is
+
+Spanish protected designation of origin for Manchego cheese. [Wikipedia](https://en.wikipedia.org/wiki/Manchego) · [Nederlands](https://nl.wikipedia.org/wiki/Manchego_%28kaas%29) · [Wikidata Q72305](https://www.wikidata.org/wiki/Q72305)
+
+## Diet
+
+vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- allergen: contains milk
+
+## Nutrition per 100 g
+
+Cheese, Manchego (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 28.8 g |
+| Fat | 30.4 g |
+| Saturated fat | 18.9 g |
+| Carbohydrate | 0.5 g |
+| Sugars | 0.5 g |
+| Fibre | 0 g |
+| Salt | 1.7 g |
+| Calcium | 765 mg |
+| Iron | 0.6 mg |
+| Magnesium | 36 mg |
+| Potassium | 100 mg |
+| Zinc | 4 mg |
+| Iodine | 34 µg |
+| Selenium | 2 µg |
+| Vitamin D | 0.3 µg |
+| Vitamin E | 0.6 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.04 mg |
+| Vitamin B2 | 0.3 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (B9) | 21 µg |
+| Vitamin B12 | 1.5 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 01.300. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

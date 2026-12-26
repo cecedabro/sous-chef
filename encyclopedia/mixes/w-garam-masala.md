@@ -8,9 +8,9 @@ Source: [Garam masala](../../catalogue/mixes/garam-masala.md). A script picked t
 
 - [Xawaash](../mixes/w-xawaash.md): shares cardamom, cinnamon, cumin, cloves, black pepper
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cardamom, cinnamon, cumin, cloves, black pepper
+- [Meat Masala](../mixes/m-meat-masala.md): shares cardamom, cinnamon, cumin, cloves, black pepper
 - [Thuna paha](../mixes/w-thuna-paha.md): shares cardamom, cinnamon, cumin, cloves, black pepper
 - [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md): shares cinnamon, cumin, cloves, bay leaf, black pepper
-- [Meat Masala](../mixes/m-meat-masala.md): shares cardamom, cinnamon, cumin, cloves, black pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

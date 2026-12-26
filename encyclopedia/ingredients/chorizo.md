@@ -2,6 +2,18 @@
 
 *chorizo*, meat. 
 
+## What it is
+
+Spiced and dried pork sausage from the Iberian Peninsula. [Wikipedia](https://en.wikipedia.org/wiki/Chorizo) · [Nederlands](https://nl.wikipedia.org/wiki/Chorizo) · [Wikidata Q23374](https://www.wikidata.org/wiki/Q23374)
+
+## What it weighs
+
+slice: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sausage, chorizo".
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
@@ -9,20 +21,55 @@
 
 ## Goes with
 
-- **[rice](../ingredients/rice.md)**: 3 of our 5 recipes with chorizo have it, 13.5 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 5 recipes with chorizo have it, 15.1 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 3 of our 5 recipes with chorizo have it, 7.3 times as often as by chance
+- **[manchego](../ingredients/manchego.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[oaxaca cheese](../ingredients/oaxaca-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[cockle](../ingredients/cockle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[queso fresco](../ingredients/queso-fresco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[poblano](../ingredients/poblano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[cotija](../ingredients/cotija.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[pork trotter](../ingredients/pork-trotter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 491 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Sausage, chorizo (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 20.7 g |
+| Fat | 29.1 g |
+| Saturated fat | 11.3 g |
+| Carbohydrate | 3.4 g |
+| Sugars | 3 g |
+| Fibre | 1 g |
+| Salt | 3.8 g |
+| Calcium | 29 mg |
+| Iron | 1.5 mg |
+| Magnesium | 16 mg |
+| Potassium | 249 mg |
+| Zinc | 2.3 mg |
+| Iodine | 2 µg |
+| Selenium | 11 µg |
+| Vitamin A | 18 µg |
+| Vitamin D | 0.6 µg |
+| Vitamin E | 0.4 mg |
+| Vitamin C | 9 mg |
+| Vitamin B1 | 0.21 mg |
+| Vitamin B2 | 0.12 mg |
+| Vitamin B3 | 5.5 mg |
+| Vitamin B6 | 0.17 mg |
+| Folate (B9) | 3 µg |
+| Vitamin B12 | 0.9 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.363. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

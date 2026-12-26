@@ -2,6 +2,18 @@
 
 *ananas*, fruit. 
 
+## What it is
+
+Species of flowering plant. Latin: *Ananas comosus*. [Wikipedia](https://en.wikipedia.org/wiki/Pineapple) · [Nederlands](https://nl.wikipedia.org/wiki/Ananas) · [Wikidata Q1493](https://www.wikidata.org/wiki/Q1493)
+
+## What it weighs
+
+piece: about 665 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pineapple, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -13,25 +25,22 @@
 
 ## Goes with
 
-- **[mandarin](../ingredients/mandarin.md)**: 3 of our 22 recipes with pineapple have it, 125.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[orange](../ingredients/orange.md)**: 3 of our 22 recipes with pineapple have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cheddar](../ingredients/cheddar.md)**: 3 of our 22 recipes with pineapple have it, 8.6 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 3 of our 22 recipes with pineapple have it, 8.6 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 22 recipes with pineapple have it, 2.5 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 22 recipes with pineapple have it, 2.3 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 22 recipes with pineapple have it, 2.2 times as often as by chance
-- **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); in 2 of our own recipes
-- **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes
+- **[orange](../ingredients/orange.md)**: 3 of our 17 recipes with pineapple have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[banana](../ingredients/banana.md)**: 3 of our 17 recipes with pineapple have it, 11.0 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 17 recipes with pineapple have it, 3.2 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 3 of our 17 recipes with pineapple have it, 2.9 times as often as by chance
+- **[dried mango](../ingredients/dried-mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes
+- **[banana chips](../ingredients/banana-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
+- **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
 - **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[macadamia](../ingredients/macadamia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[papaya](../ingredients/papaya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[coconut extract](../ingredients/coconut-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[marshmallow](../ingredients/marshmallow.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
-- **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[carambola](../ingredients/carambola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[dried cherry](../ingredients/dried-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -64,18 +73,18 @@ Pineapple, flesh without skin, raw (raw; same food).
 | Vitamin B6 | 0.052 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13002. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13002. A nutrient that is not listed is not known.
 
-## Recipes (22)
+## Recipes (17)
 
 - [Pineapple Juice](../../catalogue/recipes/p/pineapple-juice.md)
 - [Adoyo (Nigerian Ogi Beverage)](../../catalogue/recipes/a/adoyo-nigerian-ogi-beverage.md)
 - [Chapman (Nigerian Party Drink)](../../catalogue/recipes/c/chapman-nigerian-party-drink.md)
-- [Mandarin Orange Cake](../../catalogue/recipes/m/mandarin-orange-cake.md)
 - [Caramelized Pineapple](../../catalogue/recipes/c/caramelized-pineapple.md)
-- [Frog's Eye Salad](../../catalogue/recipes/f/frog-s-eye-salad.md)
 - [Nigerian Fruit Skewer](../../catalogue/recipes/n/nigerian-fruit-skewer.md)
 - [Ambrosia Fruit Salad](../../catalogue/recipes/a/ambrosia-fruit-salad.md)
+- [Green Leaf Juice](../../catalogue/recipes/g/green-leaf-juice.md)
+- [Pineapple Curry](../../catalogue/recipes/p/pineapple-curry.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

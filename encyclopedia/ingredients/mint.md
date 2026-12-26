@@ -2,41 +2,49 @@
 
 *munt*, herb. 
 
+## What it is
+
+Genus of plants. Latin: *Mentha*. [Wikipedia](https://en.wikipedia.org/wiki/Mentha) · [Nederlands](https://nl.wikipedia.org/wiki/Munt_%28geslacht%29) · [Wikidata Q47859](https://www.wikidata.org/wiki/Q47859)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[bulgur](../ingredients/bulgur.md)**: 3 of our 65 recipes with mint have it, 21.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 65 recipes with mint have it, 16.1 times as often as by chance
-- **[mango](../ingredients/mango.md)**: 3 of our 65 recipes with mint have it, 10.6 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 9 of our 65 recipes with mint have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[yogurt](../ingredients/yogurt.md)**: 12 of our 65 recipes with mint have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[garam masala](../ingredients/garam-masala.md)**: 4 of our 65 recipes with mint have it, 7.1 times as often as by chance
-- **[sparkling water](../ingredients/sparkling-water.md)**: 3 of our 65 recipes with mint have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[red onion](../ingredients/red-onion.md)**: 6 of our 65 recipes with mint have it, 6.0 times as often as by chance
-- **[dill](../ingredients/dill.md)**: 4 of our 65 recipes with mint have it, 5.8 times as often as by chance
-- **[lime](../ingredients/lime.md)**: 4 of our 65 recipes with mint have it, 5.4 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 7 of our 65 recipes with mint have it, 5.1 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 21 of our 65 recipes with mint have it, 4.6 times as often as by chance
+- **[bulgur](../ingredients/bulgur.md)**: 3 of our 64 recipes with mint have it, 21.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 64 recipes with mint have it, 16.4 times as often as by chance
+- **[mango](../ingredients/mango.md)**: 3 of our 64 recipes with mint have it, 11.5 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 9 of our 64 recipes with mint have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 4 of our 64 recipes with mint have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[yogurt](../ingredients/yogurt.md)**: 12 of our 64 recipes with mint have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[garam masala](../ingredients/garam-masala.md)**: 4 of our 64 recipes with mint have it, 7.2 times as often as by chance
+- **[red onion](../ingredients/red-onion.md)**: 6 of our 64 recipes with mint have it, 6.2 times as often as by chance
+- **[dill](../ingredients/dill.md)**: 4 of our 64 recipes with mint have it, 5.9 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 4 of our 64 recipes with mint have it, 5.6 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 7 of our 64 recipes with mint have it, 5.2 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 20 of our 64 recipes with mint have it, 4.4 times as often as by chance
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
-- **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
-- **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[rice vermicelli](../ingredients/rice-vermicelli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[honeydew](../ingredients/honeydew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[sumac](../ingredients/sumac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[raspberry](../ingredients/raspberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[lamb chop](../ingredients/lamb-chop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[watermelon](../ingredients/watermelon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[melon](../ingredients/melon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[peach nectar](../ingredients/peach-nectar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
 
 - [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [mint](../ingredients/mint.md): 9 recipes
-- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [mint](../ingredients/mint.md): 8 recipes
 - [lemon juice](../ingredients/lemon-juice.md) + [mint](../ingredients/mint.md) + [tomato](../ingredients/tomato.md): 8 recipes
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [mint](../ingredients/mint.md): 7 recipes
 - [cumin](../ingredients/cumin.md) + [lemon juice](../ingredients/lemon-juice.md) + [mint](../ingredients/mint.md): 7 recipes
-- [cumin](../ingredients/cumin.md) + [mint](../ingredients/mint.md) + [parsley](../ingredients/parsley.md): 7 recipes
 - [chile powder](../ingredients/chile-powder.md) + [cumin](../ingredients/cumin.md) + [mint](../ingredients/mint.md): 6 recipes
+- [cumin](../ingredients/cumin.md) + [mint](../ingredients/mint.md) + [parsley](../ingredients/parsley.md): 6 recipes
 
 ## In spice mixes and flavour bases
 
@@ -76,9 +84,9 @@ Mint, fresh (raw; same food).
 | Vitamin B6 | 0.14 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11027. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11027. A nutrient that is not listed is not known.
 
-## Recipes (65)
+## Recipes (64)
 
 - [Creme de Papaya](../../catalogue/recipes/c/creme-de-papaya.md)
 - [Meringata di Frutta in Coppa (Meringue with Fruit and Cream)](../../catalogue/recipes/m/meringata-di-frutta-in-coppa-meringue-with-fruit-and-cream.md)
@@ -87,7 +95,7 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11027.
 - [Algerian Mint Tea](../../catalogue/recipes/a/algerian-mint-tea.md)
 - [Ayran (Turkish Yogurt Drink)](../../catalogue/recipes/a/ayran-turkish-yogurt-drink.md)
 - [Jal-jeera (Cumin Mango Lemonade)](../../catalogue/recipes/j/jal-jeera-cumin-mango-lemonade.md)
-- [Kanachi (Armenian Herb Salad)](../../catalogue/recipes/k/kanachi-armenian-herb-salad.md)
+- [Orange Brulée](../../catalogue/recipes/o/orange-brulee.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

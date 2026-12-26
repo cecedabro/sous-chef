@@ -1,0 +1,44 @@
+# sweet and sour sauce
+
+*zoetzure saus*, sauce and condiment. 
+
+## What it is
+
+Type of sauce. [Wikidata Q2550606](https://www.wikidata.org/wiki/Q2550606)
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Goes with
+
+- **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[meatball](../ingredients/meatball.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[water chestnut](../ingredients/water-chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+
+## Nutrition per 100 g
+
+Sweet and sour sauce, prepacked (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.3 g |
+| Fat | 0.2 g |
+| Saturated fat | 0.2 g |
+| Carbohydrate | 37 g |
+| Sugars | 15.9 g |
+| Fibre | 0.97 g |
+| Salt | 3.4 g |
+| Iodine | 1.2 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11163. A nutrient that is not listed is not known.
+
+## Recipes (2)
+
+- [Cream Cheese Wontons](../../catalogue/recipes/c/cream-cheese-wontons.md)
+- [Lumpia (Fried Filipino Spring Rolls)](../../catalogue/recipes/l/lumpia-fried-filipino-spring-rolls.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

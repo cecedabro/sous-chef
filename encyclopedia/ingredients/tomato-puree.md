@@ -2,23 +2,35 @@
 
 *gezeefde tomaten*, sauce and condiment. 
 
+## What it is
+
+Tomato based food. [Wikipedia](https://en.wikipedia.org/wiki/Tomato_purée) · [Nederlands](https://nl.wikipedia.org/wiki/Passata) · [Wikidata Q1114674](https://www.wikidata.org/wiki/Q1114674)
+
+## What it weighs
+
+tablespoon: about 18 g, decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tomato purée".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[oregano](../ingredients/oregano.md)**: 6 of our 23 recipes with tomato purée have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 23 recipes with tomato purée have it, 7.3 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 23 recipes with tomato purée have it, 7.4 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 4 of our 23 recipes with tomato purée have it, 7.1 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 3 of our 23 recipes with tomato purée have it, 6.6 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 5 of our 23 recipes with tomato purée have it, 6.5 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 3 of our 23 recipes with tomato purée have it, 6.2 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 3 of our 23 recipes with tomato purée have it, 6.1 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 3 of our 23 recipes with tomato purée have it, 5.7 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 4 of our 23 recipes with tomato purée have it, 4.8 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 3 of our 23 recipes with tomato purée have it, 4.7 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 4 of our 23 recipes with tomato purée have it, 3.9 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 23 recipes with tomato purée have it, 3.7 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 4 of our 23 recipes with tomato purée have it, 4.4 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 23 recipes with tomato purée have it, 3.8 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 5 of our 23 recipes with tomato purée have it, 3.6 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[white bean](../ingredients/white-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
@@ -48,43 +60,45 @@
 
 ## Nutrition per 100 g
 
-Tomato puree, canned (tinned; same food).
+Tomato purée (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.5 g |
+| Protein | 4.8 g |
 | Fat | 0.2 g |
-| Saturated fat | 0.052 g |
-| Carbohydrate | 8.42 g |
-| Sugars | 3.3 g |
-| Fibre | 1.6 g |
-| Salt | 0.42 g |
-| Calcium | 19.9 mg |
-| Iron | 0.6 mg |
-| Magnesium | 30 mg |
-| Potassium | 798 mg |
-| Zinc | 0.2 mg |
-| Iodine | 2.2 µg |
-| Selenium | 0.4 µg |
+| Saturated fat | 0 g |
+| Carbohydrate | 14.5 g |
+| Sugars | 14.5 g |
+| Fibre | 2 g |
+| Salt | 1 g |
+| Calcium | 45 mg |
+| Iron | 4.5 mg |
+| Magnesium | 57 mg |
+| Potassium | 1257 mg |
+| Zinc | 0.6 mg |
+| Iodine | 2 µg |
+| Selenium | 1 µg |
+| Vitamin A | 291 µg |
 | Vitamin D | 0 µg |
-| Vitamin E | 2.3 mg |
-| Vitamin C | 9 mg |
-| Vitamin B1 | 0.1 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 1.3 mg |
-| Vitamin B6 | 0.18 mg |
+| Vitamin E | 5.2 mg |
+| Vitamin C | 45 mg |
+| Vitamin B1 | 0.98 mg |
+| Vitamin B2 | 0.12 mg |
+| Vitamin B3 | 3.6 mg |
+| Vitamin B6 | 0.28 mg |
+| Folate (B9) | 39 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20170. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.080. A nutrient that is not listed is not known.
 
 ## Recipes (23)
 
-- [Pasta Romanov](../../catalogue/recipes/p/pasta-romanov.md)
 - [Spaghetti Sauce](../../catalogue/recipes/s/spaghetti-sauce.md)
 - [Ham Sauce (Modern)](../../catalogue/recipes/h/ham-sauce-modern.md)
+- [Pasta Romanov](../../catalogue/recipes/p/pasta-romanov.md)
 - [Beef Curry](../../catalogue/recipes/b/beef-curry.md)
-- [Chorba Frik (Freekeh Soup)](../../catalogue/recipes/c/chorba-frik-freekeh-soup.md)
 - [Chicken Parmigiana](../../catalogue/recipes/c/chicken-parmigiana.md)
+- [Chorba Frik (Freekeh Soup)](../../catalogue/recipes/c/chorba-frik-freekeh-soup.md)
 - [Egyptian Okra Stew](../../catalogue/recipes/e/egyptian-okra-stew.md)
 - [Filipino-style Spaghetti](../../catalogue/recipes/f/filipino-style-spaghetti.md)
 

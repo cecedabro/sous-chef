@@ -11,7 +11,10 @@
 
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 4 recipes with old bay seasoning have it, 12.4 times as often as by chance
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
+- **[cocktail sauce](../ingredients/cocktail-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[tilapia](../ingredients/tilapia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[shrimp](../ingredients/shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In spice mixes and flavour bases
@@ -20,7 +23,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (4)
 

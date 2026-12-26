@@ -2,20 +2,28 @@
 
 *wodka*, drink and liquid. 
 
+## What it is
+
+Distilled alcoholic beverage. [Wikipedia](https://en.wikipedia.org/wiki/Vodka) · [Nederlands](https://nl.wikipedia.org/wiki/Wodka) · [Wikidata Q374](https://www.wikidata.org/wiki/Q374)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
+- **[crème de menthe](../ingredients/creme-de-menthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[cranberry juice](../ingredients/cranberry-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
+- **[peach schnapps](../ingredients/peach-schnapps.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[cream liqueur](../ingredients/cream-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[lemon lime soda](../ingredients/lemon-lime-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[orange](../ingredients/orange.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
-- **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
-- **[grapefruit juice](../ingredients/grapefruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[cola](../ingredients/cola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[limoncello](../ingredients/limoncello.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -48,7 +56,7 @@ Vodka (as-sold; same food).
 | Folate (B9) | 0 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 1008. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1008. A nutrient that is not listed is not known.
 
 ## Recipes (8)
 
@@ -56,8 +64,8 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 1008. 
 - [French Martini](../../catalogue/recipes/f/french-martini.md)
 - [Homemade Coffee Liqueur](../../catalogue/recipes/h/homemade-coffee-liqueur.md)
 - [White Russian Cocktail](../../catalogue/recipes/w/white-russian-cocktail.md)
-- [Pasta Romanov](../../catalogue/recipes/p/pasta-romanov.md)
 - [Shashlik (Russian Skewered Meat)](../../catalogue/recipes/s/shashlik-russian-skewered-meat.md)
+- [Pasta Romanov](../../catalogue/recipes/p/pasta-romanov.md)
 - [Long Island Iced Tea](../../catalogue/recipes/l/long-island-iced-tea.md)
 - [Spicy Chicken Cutlets](../../catalogue/recipes/s/spicy-chicken-cutlets.md)
 

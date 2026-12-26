@@ -2,6 +2,14 @@
 
 *mousserende wijn*, drink and liquid. Family: sparkling wine → wine.
 
+## What it is
+
+Wine with significant levels of carbon dioxide, making it fizzy, with pressure above 3 bar. [Wikipedia](https://en.wikipedia.org/wiki/Sparkling_wine) · [Nederlands](https://nl.wikipedia.org/wiki/Mousserende_wijn) · [Wikidata Q321263](https://www.wikidata.org/wiki/Q321263)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains sulphite
@@ -37,7 +45,7 @@ Champagne (as-sold; same food).
 | Folate (B9) | trace |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 5207. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 5207. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

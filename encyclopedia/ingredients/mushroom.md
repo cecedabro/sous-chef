@@ -2,6 +2,14 @@
 
 *champignon*, vegetable. 
 
+## What it is
+
+Spore-bearing fruiting body of a fungus. [Wikipedia](https://en.wikipedia.org/wiki/Mushroom) · [Nederlands](https://nl.wikipedia.org/wiki/Paddenstoel_%28schimmel%29) · [Wikidata Q83093](https://www.wikidata.org/wiki/Q83093)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heated; natural toxins partly break down ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
@@ -16,30 +24,29 @@
 
 ## Goes with
 
-- **[shiitake](../ingredients/shiitake.md)**: 3 of our 72 recipes with mushroom have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[shiitake](../ingredients/shiitake.md)**: 3 of our 72 recipes with mushroom have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 72 recipes with mushroom have it, 11.8 times as often as by chance
-- **[cooking spray](../ingredients/cooking-spray.md)**: 3 of our 72 recipes with mushroom have it, 9.5 times as often as by chance
-- **[broccoli](../ingredients/broccoli.md)**: 3 of our 72 recipes with mushroom have it, 9.0 times as often as by chance
+- **[cooking spray](../ingredients/cooking-spray.md)**: 3 of our 72 recipes with mushroom have it, 9.6 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 3 of our 72 recipes with mushroom have it, 9.6 times as often as by chance
 - **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 72 recipes with mushroom have it, 8.9 times as often as by chance
-- **[tofu](../ingredients/tofu.md)**: 3 of our 72 recipes with mushroom have it, 6.4 times as often as by chance
 - **[leek](../ingredients/leek.md)**: 4 of our 72 recipes with mushroom have it, 6.4 times as often as by chance
 - **[lettuce](../ingredients/lettuce.md)**: 4 of our 72 recipes with mushroom have it, 6.2 times as often as by chance
 - **[white onion](../ingredients/white-onion.md)**: 3 of our 72 recipes with mushroom have it, 6.1 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 7 of our 72 recipes with mushroom have it, 5.9 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 7 of our 72 recipes with mushroom have it, 6.0 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 3 of our 72 recipes with mushroom have it, 5.9 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 5 of our 72 recipes with mushroom have it, 5.5 times as often as by chance
 - **[red wine](../ingredients/red-wine.md)**: 5 of our 72 recipes with mushroom have it, 5.5 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 4 of our 72 recipes with mushroom have it, 5.5 times as often as by chance
-- **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
-- **[oyster mushroom](../ingredients/oyster-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
-- **[barley](../ingredients/barley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[mushroom stock](../ingredients/mushroom-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[madeira](../ingredients/madeira.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[marsala](../ingredients/marsala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
-- **[puff pastry](../ingredients/puff-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[oyster mushroom](../ingredients/oyster-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[lardons](../ingredients/lardons.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[rabbit](../ingredients/rabbit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[sunflower oil](../ingredients/sunflower-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 19 of our own recipes
+- **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
@@ -52,12 +59,12 @@
 
 ## In spice mixes and flavour bases
 
-[Dashi](../mixes/w-dashi.md), [Mirepoix](../mixes/w-mirepoix.md)
+[Mirepoix](../mixes/w-mirepoix.md)
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 28 recipes
-- [french](../cuisines/french.md): in 5 of 76 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 29 recipes
+- [french](../cuisines/french.md): in 5 of 77 recipes
 - [italian](../cuisines/italian.md): in 7 of 136 recipes
 
 ## Nutrition per 100 g
@@ -91,16 +98,16 @@ Mushroom, all types, raw (raw; same food).
 | Vitamin B6 | 0.1 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20010. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20010. A nutrient that is not listed is not known.
 
 ## Recipes (72)
 
 - [Cream of Duck and Mushroom Soup](../../catalogue/recipes/c/cream-of-duck-and-mushroom-soup.md)
-- [English Breakfast](../../catalogue/recipes/e/english-breakfast.md)
 - [Brown Rice Casserole](../../catalogue/recipes/b/brown-rice-casserole.md)
-- [Sausage and Tortellini Soup](../../catalogue/recipes/s/sausage-and-tortellini-soup.md)
+- [English Breakfast](../../catalogue/recipes/e/english-breakfast.md)
 - [Spaghetti Sauce](../../catalogue/recipes/s/spaghetti-sauce.md)
 - [Pizza-Flavored Omelet](../../catalogue/recipes/p/pizza-flavored-omelet.md)
+- [Sausage and Tortellini Soup](../../catalogue/recipes/s/sausage-and-tortellini-soup.md)
 - [Miso Soup](../../catalogue/recipes/m/miso-soup.md)
 - [Mushroom Soup (Gabi Supa)](../../catalogue/recipes/m/mushroom-soup-gabi-supa.md)
 

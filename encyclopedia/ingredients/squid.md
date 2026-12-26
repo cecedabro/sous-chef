@@ -2,6 +2,14 @@
 
 *inktvis*, fish. 
 
+## What it is
+
+Order of mollusks. Latin: *Teuthida*. [Wikipedia](https://en.wikipedia.org/wiki/Squid) · [Nederlands](https://nl.wikipedia.org/wiki/Pijlinktvissen) · [Wikidata Q81900](https://www.wikidata.org/wiki/Q81900)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
@@ -11,17 +19,17 @@
 ## Goes with
 
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
+- **[cockle](../ingredients/cockle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[swordfish](../ingredients/swordfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[tiger prawn](../ingredients/tiger-prawn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[octopus](../ingredients/octopus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[shrimp](../ingredients/shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[parsley](../ingredients/parsley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[olive oil](../ingredients/olive-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
-- **[rice](../ingredients/rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[lemon](../ingredients/lemon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -55,12 +63,12 @@ Squid, raw (raw; same food).
 | Folate (B9) | 11 µg |
 | Vitamin B12 | 3.15 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 10001. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10001. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 
-- [Arroz Negro (Valencian Squid Rice)](../../catalogue/recipes/a/arroz-negro-valencian-squid-rice.md)
 - [Mực Nhồi Thịt (Vietnamese Stuffed Squid)](../../catalogue/recipes/m/muc-nhoi-thit-vietnamese-stuffed-squid.md)
+- [Arroz Negro (Valencian Squid Rice)](../../catalogue/recipes/a/arroz-negro-valencian-squid-rice.md)
 - [Seafood Kebabs with Zhoug Sauce](../../catalogue/recipes/s/seafood-kebabs-with-zhoug-sauce.md)
 
 ---

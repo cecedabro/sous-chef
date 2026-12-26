@@ -2,20 +2,28 @@
 
 *paprika*, vegetable. 
 
+## What it is
+
+Group of fruits of Capsicum annuum. [Wikipedia](https://en.wikipedia.org/wiki/Bell_pepper) · [Nederlands](https://nl.wikipedia.org/wiki/Paprika) · [Wikidata Q1548030](https://www.wikidata.org/wiki/Q1548030)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[zucchini](../ingredients/zucchini.md)**: 4 of our 59 recipes with bell pepper have it, 11.8 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 3 of our 59 recipes with bell pepper have it, 11.7 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 9 of our 59 recipes with bell pepper have it, 8.3 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: 6 of our 59 recipes with bell pepper have it, 7.2 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 3 of our 59 recipes with bell pepper have it, 6.9 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 59 recipes with bell pepper have it, 6.4 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 9 of our 59 recipes with bell pepper have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[habanero](../ingredients/habanero.md)**: 3 of our 59 recipes with bell pepper have it, 6.0 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 8 of our 59 recipes with bell pepper have it, 5.9 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 28 of our 59 recipes with bell pepper have it, 5.7 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 5 of our 59 recipes with bell pepper have it, 5.5 times as often as by chance
-- **[eggplant](../ingredients/eggplant.md)**: 3 of our 59 recipes with bell pepper have it, 5.5 times as often as by chance
+- **[zucchini](../ingredients/zucchini.md)**: 4 of our 58 recipes with bell pepper have it, 12.1 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 3 of our 58 recipes with bell pepper have it, 11.2 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 9 of our 58 recipes with bell pepper have it, 8.3 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 6 of our 58 recipes with bell pepper have it, 7.2 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 3 of our 58 recipes with bell pepper have it, 7.0 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 58 recipes with bell pepper have it, 6.5 times as often as by chance
+- **[habanero](../ingredients/habanero.md)**: 3 of our 58 recipes with bell pepper have it, 6.1 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 8 of our 58 recipes with bell pepper have it, 6.0 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 8 of our 58 recipes with bell pepper have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 5 of our 58 recipes with bell pepper have it, 5.7 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 27 of our 58 recipes with bell pepper have it, 5.6 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 3 of our 58 recipes with bell pepper have it, 5.6 times as often as by chance
 - **[provolone](../ingredients/provolone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
@@ -73,18 +81,18 @@ Sweet pepper, green, yellow or red, raw (raw; same food).
 | Vitamin B3 | 0.74 mg |
 | Vitamin B6 | 0.38 mg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20041. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20041. A nutrient that is not listed is not known.
 
-## Recipes (59)
+## Recipes (58)
 
 - [Meat and Rice-Stuffed Bell Peppers](../../catalogue/recipes/m/meat-and-rice-stuffed-bell-peppers.md)
 - [Ager Soup](../../catalogue/recipes/a/ager-soup.md)
 - [Asun (Goat in Pepper Sauce)](../../catalogue/recipes/a/asun-goat-in-pepper-sauce.md)
 - [Cajun Red Beans and Rice](../../catalogue/recipes/c/cajun-red-beans-and-rice.md)
+- [Cream Cheese-Stuffed Bell Peppers](../../catalogue/recipes/c/cream-cheese-stuffed-bell-peppers.md)
 - [Nigerian Fried Noodles](../../catalogue/recipes/n/nigerian-fried-noodles.md)
 - [Pudina Hilsa (Bengali Fish with Mint)](../../catalogue/recipes/p/pudina-hilsa-bengali-fish-with-mint.md)
-- [Sirene po Shopski (Bulgarian Cheese and Tomatoes)](../../catalogue/recipes/s/sirene-po-shopski-bulgarian-cheese-and-tomatoes.md)
-- [Cream Cheese-Stuffed Bell Peppers](../../catalogue/recipes/c/cream-cheese-stuffed-bell-peppers.md)
+- [Kyopulo (Eggplant with Peppers and Tomatoes)](../../catalogue/recipes/k/kyopulo-eggplant-with-peppers-and-tomatoes.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

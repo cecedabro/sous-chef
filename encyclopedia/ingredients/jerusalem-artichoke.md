@@ -2,6 +2,18 @@
 
 *aardpeer*, vegetable. 
 
+## What it is
+
+Species of sunflower native to eastern North America (for the root vegetable use Q55706475). Latin: *Helianthus tuberosus*. [Wikipedia](https://en.wikipedia.org/wiki/Jerusalem_artichoke) · [Nederlands](https://nl.wikipedia.org/wiki/Aardpeer) · [Wikidata Q146190](https://www.wikidata.org/wiki/Q146190)
+
+## What it weighs
+
+piece: about 17 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Jerusalem artichoke, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Nutrition per 100 g
 
 Jerusalem artichoke, raw (raw; same food).
@@ -33,7 +45,7 @@ Jerusalem artichoke, raw (raw; same food).
 | Vitamin B6 | 0.077 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20196. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20196. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,6 +2,14 @@
 
 *gecondenseerde melk*, dairy and egg. 
 
+## What it is
+
+Cow's milk from which water has been removed. [Wikipedia](https://en.wikipedia.org/wiki/Condensed_milk) · [Nederlands](https://nl.wikipedia.org/wiki/Gecondenseerde_melk) · [Wikidata Q2830455](https://www.wikidata.org/wiki/Q2830455)
+
+## Diet
+
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
@@ -20,15 +28,18 @@
 - **[egg white](../ingredients/egg-white.md)**: 4 of our 29 recipes with condensed milk have it, 7.2 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 29 recipes with condensed milk have it, 7.0 times as often as by chance
 - **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 29 recipes with condensed milk have it, 5.0 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 10 of our 29 recipes with condensed milk have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[raisin](../ingredients/raisin.md)**: 3 of our 29 recipes with condensed milk have it, 4.3 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 3 of our 29 recipes with condensed milk have it, 4.5 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 29 recipes with condensed milk have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[cloves](../ingredients/cloves.md)**: 3 of our 29 recipes with condensed milk have it, 3.5 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 29 recipes with condensed milk have it, 2.5 times as often as by chance
-- **[graham cracker](../ingredients/graham-cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
-- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
+- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 29 recipes with condensed milk have it, 2.9 times as often as by chance
+- **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
+- **[graham cracker](../ingredients/graham-cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[coconut flakes](../ingredients/coconut-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[cherry pie filling](../ingredients/cherry-pie-filling.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
@@ -68,13 +79,13 @@ Condensed milk, with sugar(s), whole (as-sold; same food).
 | Folate (B9) | 11 µg |
 | Vitamin B12 | 0.44 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 19027. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19027. A nutrient that is not listed is not known.
 
 ## Recipes (29)
 
-- [Coconut Pudding I](../../catalogue/recipes/c/coconut-pudding-i.md)
 - [Simple Chocolate Fudge](../../catalogue/recipes/s/simple-chocolate-fudge.md)
 - [Brigadeiro (Brazilian Chocolate Fudge)](../../catalogue/recipes/b/brigadeiro-brazilian-chocolate-fudge.md)
+- [Coconut Pudding I](../../catalogue/recipes/c/coconut-pudding-i.md)
 - [Egg Soda](../../catalogue/recipes/e/egg-soda.md)
 - [Key Lime Meringue Pie](../../catalogue/recipes/k/key-lime-meringue-pie.md)
 - [Lolly Cake](../../catalogue/recipes/l/lolly-cake.md)

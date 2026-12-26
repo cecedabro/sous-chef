@@ -2,20 +2,32 @@
 
 *chinese kool*, vegetable. Family: napa cabbage → cabbage.
 
+## What it is
+
+Subspecies of plant in the genus Brassica. Latin: *Brassica rapa subsp. pekinensis*. [Wikipedia](https://en.wikipedia.org/wiki/Napa_cabbage) · [Nederlands](https://nl.wikipedia.org/wiki/Chinese_kool) · [Wikidata Q13360268](https://www.wikidata.org/wiki/Q13360268)
+
+## What it weighs
+
+piece: about 735 g, decilitre: about 30 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, Chinese, Norwegian, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
+- **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[shimeji](../ingredients/shimeji.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[enoki](../ingredients/enoki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[mizuna](../ingredients/mizuna.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[pork belly](../ingredients/pork-belly.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
-- **[daikon](../ingredients/daikon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[miso](../ingredients/miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[ramen noodle](../ingredients/ramen-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[stock cube](../ingredients/stock-cube.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -47,15 +59,15 @@ Chinese cabbage (nappa cabbage), raw (raw; same food).
 | Vitamin B6 | 0.14 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20167. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20167. A nutrient that is not listed is not known.
 
 ## Recipes (6)
 
 - [Salad Beijing](../../catalogue/recipes/s/salad-beijing.md)
-- [Nilagang Baka (Boiled Beef and Vegetables in Broth)](../../catalogue/recipes/n/nilagang-baka-boiled-beef-and-vegetables-in-broth.md)
 - [Summer Rolls](../../catalogue/recipes/s/summer-rolls.md)
-- [Cabbage Kimchi](../../catalogue/recipes/c/cabbage-kimchi.md)
+- [Nilagang Baka (Boiled Beef and Vegetables in Broth)](../../catalogue/recipes/n/nilagang-baka-boiled-beef-and-vegetables-in-broth.md)
 - [Coleslaw II](../../catalogue/recipes/c/coleslaw-ii.md)
+- [Cabbage Kimchi](../../catalogue/recipes/c/cabbage-kimchi.md)
 - [Sukiyaki](../../catalogue/recipes/s/sukiyaki.md)
 
 ---

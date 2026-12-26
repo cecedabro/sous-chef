@@ -2,9 +2,21 @@
 
 *vlierbes*, wild plant. 
 
+## What it is
+
+Genus of plants. Latin: *Sambucus*. [Wikipedia](https://en.wikipedia.org/wiki/Sambucus) · [Nederlands](https://nl.wikipedia.org/wiki/Vlier_%28geslacht%29) · [Wikidata Q131448](https://www.wikidata.org/wiki/Q131448)
+
+## What it weighs
+
+decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Elderberries, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## In the wild
 
-*Sambucus nigra*. Usually eaten: ripe berries, always cooked. *(draft)*
+[Sambucus nigra](../../catalogue/wild/sambucus-nigra.md). Usually eaten: ripe berries, always cooked. *(draft)*
 
 **Only eat it when you are completely sure which plant it is.** See [picking wild plants](../wild/README.md).
 
@@ -41,7 +53,7 @@ Elderberry, berries, raw (raw; same food).
 | Vitamin B6 | 0.23 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13126. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13126. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

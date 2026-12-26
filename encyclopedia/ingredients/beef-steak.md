@@ -2,6 +2,14 @@
 
 *biefstuk*, meat. Family: beef steak → beef.
 
+## What it is
+
+Flat cut of beef. [Wikipedia](https://en.wikipedia.org/wiki/Beefsteak) · [Nederlands](https://nl.wikipedia.org/wiki/Biefstuk) · [Wikidata Q10859394](https://www.wikidata.org/wiki/Q10859394)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 55 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
@@ -17,18 +25,14 @@
 
 ## Goes with
 
-- **[cognac](../ingredients/cognac.md)**: 3 of our 27 recipes with beef steak have it, 50.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[red wine](../ingredients/red-wine.md)**: 5 of our 27 recipes with beef steak have it, 14.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 27 recipes with beef steak have it, 11.8 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 5 of our 27 recipes with beef steak have it, 7.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 18 of our 27 recipes with beef steak have it, 4.3 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 4 of our 27 recipes with beef steak have it, 3.6 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 5 of our 27 recipes with beef steak have it, 3.1 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 27 recipes with beef steak have it, 2.9 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
+- **[olive oil](../ingredients/olive-oil.md)**: 8 of our 13 recipes with beef steak have it, 3.9 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[port](../ingredients/port.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[cognac](../ingredients/cognac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[green peppercorn](../ingredients/green-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[montreal steak seasoning](../ingredients/montreal-steak-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[red wine](../ingredients/red-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -62,18 +66,18 @@ Beef, steak or beef steak, raw (raw; same food).
 | Folate (B9) | 6 µg |
 | Vitamin B12 | 2.95 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 6201. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6201. A nutrient that is not listed is not known.
 
-## Recipes (27)
+## Recipes (13)
 
 - [Pan-fried Beef Steak](../../catalogue/recipes/p/pan-fried-beef-steak.md)
-- [Dry Rub Grilled Ribeye](../../catalogue/recipes/d/dry-rub-grilled-ribeye.md)
 - [Steak Sandwiches](../../catalogue/recipes/s/steak-sandwiches.md)
 - [Broiled Sirloin Steak](../../catalogue/recipes/b/broiled-sirloin-steak.md)
-- [Steak Melts](../../catalogue/recipes/s/steak-melts.md)
 - [Blackened Sirloin](../../catalogue/recipes/b/blackened-sirloin.md)
 - [Grilled Sirloin Steak](../../catalogue/recipes/g/grilled-sirloin-steak.md)
 - [Beef Tenderloin Steak](../../catalogue/recipes/b/beef-tenderloin-steak.md)
+- [Char-Broiled Sirloin Steak with Cabernet Butter Sauce](../../catalogue/recipes/c/char-broiled-sirloin-steak-with-cabernet-butter-sauce.md)
+- [Pabellón Criollo (Venezuelan Rice and Beans with Steak)](../../catalogue/recipes/p/pabellon-criollo-venezuelan-rice-and-beans-with-steak.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

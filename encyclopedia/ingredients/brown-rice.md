@@ -2,6 +2,14 @@
 
 *zilvervliesrijst*, grain, pasta and bread. Family: brown rice → rice.
 
+## What it is
+
+Rice with the brownish hull not polished off as in white rice. [Wikipedia](https://en.wikipedia.org/wiki/Brown_rice) · [Nederlands](https://nl.wikipedia.org/wiki/Zilvervliesrijst) · [Wikidata Q1066624](https://www.wikidata.org/wiki/Q1066624)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -13,12 +21,12 @@
 ## Goes with
 
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 13 recipes with brown rice have it, 7.6 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 13 recipes with brown rice have it, 3.8 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with brown rice have it, 3.0 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 13 recipes with brown rice have it, 3.9 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 3 of our 13 recipes with brown rice have it, 2.8 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 13 recipes with brown rice have it, 2.5 times as often as by chance
 - **[wild rice](../ingredients/wild-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[lentil](../ingredients/lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -51,7 +59,7 @@ Rice, wholegrain, raw (raw; same food).
 | Vitamin B6 | 0.09 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9102. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9102. A nutrient that is not listed is not known.
 
 ## Recipes (13)
 

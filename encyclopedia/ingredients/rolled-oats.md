@@ -2,36 +2,48 @@
 
 *havermout*, grain, pasta and bread. 
 
+## What it is
+
+Lightly processed whole-grain food made from oat. [Wikipedia](https://en.wikipedia.org/wiki/Rolled_oats) · [Nederlands](https://nl.wikipedia.org/wiki/Havermout) · [Wikidata Q1208221](https://www.wikidata.org/wiki/Q1208221)
+
+## What it weighs
+
+tablespoon: about 7 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Oatmeal".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
 
 ## Goes with
 
-- **[golden syrup](../ingredients/golden-syrup.md)**: 3 of our 53 recipes with rolled oats have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 6 of our 53 recipes with rolled oats have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 53 recipes with rolled oats have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 22 of our 53 recipes with rolled oats have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[baking soda](../ingredients/baking-soda.md)**: 14 of our 53 recipes with rolled oats have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[margarine](../ingredients/margarine.md)**: 10 of our 53 recipes with rolled oats have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[apple](../ingredients/apple.md)**: 5 of our 53 recipes with rolled oats have it, 4.9 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 4 of our 53 recipes with rolled oats have it, 4.8 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 6 of our 53 recipes with rolled oats have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[walnut](../ingredients/walnut.md)**: 3 of our 53 recipes with rolled oats have it, 3.8 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 3 of our 53 recipes with rolled oats have it, 3.4 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 12 of our 53 recipes with rolled oats have it, 3.1 times as often as by chance
+- **[golden syrup](../ingredients/golden-syrup.md)**: 3 of our 50 recipes with rolled oats have it, 20.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 6 of our 50 recipes with rolled oats have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 50 recipes with rolled oats have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 21 of our 50 recipes with rolled oats have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[baking soda](../ingredients/baking-soda.md)**: 13 of our 50 recipes with rolled oats have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[margarine](../ingredients/margarine.md)**: 10 of our 50 recipes with rolled oats have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[banana](../ingredients/banana.md)**: 4 of our 50 recipes with rolled oats have it, 5.0 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 4 of our 50 recipes with rolled oats have it, 4.9 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 5 of our 50 recipes with rolled oats have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[shortening](../ingredients/shortening.md)**: 3 of our 50 recipes with rolled oats have it, 3.6 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 12 of our 50 recipes with rolled oats have it, 3.3 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 11 of our 50 recipes with rolled oats have it, 2.6 times as often as by chance
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[sunflower seed](../ingredients/sunflower-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[oat bran](../ingredients/oat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[chia seed](../ingredients/chia-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
+- **[coconut flakes](../ingredients/coconut-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[brewer's yeast](../ingredients/brewer-s-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[pumpkin seed](../ingredients/pumpkin-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[dried cherry](../ingredients/dried-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[dried cranberry](../ingredients/dried-cranberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[maple syrup](../ingredients/maple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[wheat bran](../ingredients/wheat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Cuisines that use it most
 
@@ -65,9 +77,9 @@ Oat, raw (raw; same food).
 | Vitamin B6 | 0.12 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9310. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9310. A nutrient that is not listed is not known.
 
-## Recipes (53)
+## Recipes (50)
 
 - [Oat Fufu](../../catalogue/recipes/o/oat-fufu.md)
 - [Oat Milk (Homemade)](../../catalogue/recipes/o/oat-milk-homemade.md)

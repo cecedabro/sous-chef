@@ -2,12 +2,27 @@
 
 *oesterzwam*, vegetable. 
 
+## What it is
+
+Species of fungus. Latin: *Pleurotus ostreatus*. [Wikipedia](https://en.wikipedia.org/wiki/Pleurotus_ostreatus) · [Nederlands](https://nl.wikipedia.org/wiki/Gewone_oesterzwam) · [Wikidata Q186451](https://www.wikidata.org/wiki/Q186451)
+
+## What it weighs
+
+piece: about 7 g, decilitre: about 30 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Mushroom, oyster, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
+- **[enoki](../ingredients/enoki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[mushroom](../ingredients/mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[portobello](../ingredients/portobello.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[mushroom](../ingredients/mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -38,7 +53,7 @@ Oyster mushroom, raw (raw; same food).
 | Vitamin B6 | 0.11 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20114. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20114. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

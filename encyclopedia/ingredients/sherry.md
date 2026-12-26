@@ -2,39 +2,80 @@
 
 *sherry*, drink and liquid. 
 
+## What it is
+
+Fortified wine made from white grapes. [Wikipedia](https://en.wikipedia.org/wiki/Sherry) · [Nederlands](https://nl.wikipedia.org/wiki/Sherry) · [Wikidata Q16398](https://www.wikidata.org/wiki/Q16398)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains sulphite
 
 ## Goes with
 
-- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 15 recipes with sherry have it, 19.8 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 15 recipes with sherry have it, 8.7 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 15 recipes with sherry have it, 7.6 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 15 recipes with sherry have it, 5.4 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 4 of our 15 recipes with sherry have it, 3.2 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 15 recipes with sherry have it, 1.7 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 17 recipes with sherry have it, 19.6 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 17 recipes with sherry have it, 10.3 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 5 of our 17 recipes with sherry have it, 8.4 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 17 recipes with sherry have it, 4.7 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 17 recipes with sherry have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[parsley](../ingredients/parsley.md)**: 4 of our 17 recipes with sherry have it, 2.8 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 17 recipes with sherry have it, 1.9 times as often as by chance
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[yellow bean sauce](../ingredients/yellow-bean-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[chili pepper](../ingredients/chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[chili pepper](../ingredients/chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
+- **[black bean sauce](../ingredients/black-bean-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[fermented black bean](../ingredients/fermented-black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[peanut oil](../ingredients/peanut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[ginger](../ingredients/ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[water chestnut](../ingredients/water-chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 491 recipes
+- [french](../cuisines/french.md): in 3 of 77 recipes
+- [american](../cuisines/american.md): in 4 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Sherry, medium (as-sold; same food).
 
-## Recipes (15)
+| What | Amount |
+|---|---|
+| Protein | 0.1 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 5.9 g |
+| Sugars | 5.9 g |
+| Fibre | 0 g |
+| Sodium | 27 mg |
+| Calcium | 8 mg |
+| Iron | 0.4 mg |
+| Magnesium | 5 mg |
+| Potassium | 55 mg |
+| Zinc | trace |
+| Selenium | trace |
+| Vitamin A | trace |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | trace |
+| Vitamin B2 | 0.01 mg |
+| Vitamin B3 | 0.1 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (B9) | trace |
+| Vitamin B12 | trace |
 
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-236. A nutrient that is not listed is not known.
+
+## Recipes (17)
+
+- [Demi-glace](../../catalogue/recipes/d/demi-glace.md)
 - [Trifle](../../catalogue/recipes/t/trifle.md)
 - [Babi Panggang Sauce](../../catalogue/recipes/b/babi-panggang-sauce.md)
 - [Gambas al Ajillo (Garlic Shrimp)](../../catalogue/recipes/g/gambas-al-ajillo-garlic-shrimp.md)
@@ -42,7 +83,6 @@ Not known: no clear match in our nutrition table.
 - [Rumaki (Bacon-wrapped Chicken Liver and Water Chestnut)](../../catalogue/recipes/r/rumaki-bacon-wrapped-chicken-liver-and-water-chestnut.md)
 - [Mushroom Soup](../../catalogue/recipes/m/mushroom-soup.md)
 - [Mussels in Onion and Butter Sauce (Moules Mariniere)](../../catalogue/recipes/m/mussels-in-onion-and-butter-sauce-moules-mariniere.md)
-- [Lobster Thermidor](../../catalogue/recipes/l/lobster-thermidor.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

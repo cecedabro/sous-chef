@@ -2,24 +2,35 @@
 
 *ahornsiroop*, baking and sweet. 
 
+## What it is
+
+Syrup usually made from the xylem sap of sugar maple, red maple, or black maple trees. [Wikipedia](https://en.wikipedia.org/wiki/Maple_syrup) · [Nederlands](https://nl.wikipedia.org/wiki/Esdoornsiroop) · [Wikidata Q402563](https://www.wikidata.org/wiki/Q402563)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 27 recipes with maple syrup have it, 8.8 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 3 of our 27 recipes with maple syrup have it, 7.0 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 6 of our 27 recipes with maple syrup have it, 5.9 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 3 of our 27 recipes with maple syrup have it, 5.9 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 27 recipes with maple syrup have it, 4.0 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 5 of our 27 recipes with maple syrup have it, 3.1 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 6 of our 27 recipes with maple syrup have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 27 recipes with maple syrup have it, 3.0 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 3 of our 27 recipes with maple syrup have it, 2.5 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 5 of our 27 recipes with maple syrup have it, 2.5 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 5 of our 27 recipes with maple syrup have it, 1.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 28 recipes with maple syrup have it, 8.5 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 3 of our 28 recipes with maple syrup have it, 7.2 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 3 of our 28 recipes with maple syrup have it, 6.7 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 6 of our 28 recipes with maple syrup have it, 5.7 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 28 recipes with maple syrup have it, 3.9 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 28 recipes with maple syrup have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[baking powder](../ingredients/baking-powder.md)**: 5 of our 28 recipes with maple syrup have it, 3.0 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 28 recipes with maple syrup have it, 2.9 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 28 recipes with maple syrup have it, 2.4 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 5 of our 28 recipes with maple syrup have it, 2.4 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 5 of our 28 recipes with maple syrup have it, 1.6 times as often as by chance
 - **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[skim milk](../ingredients/skim-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[hemp seed](../ingredients/hemp-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 6 of 491 recipes
+- [american](../cuisines/american.md): in 6 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -50,17 +61,17 @@ Maple syrup (as-sold; same food).
 | Vitamin B6 | 0.002 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 31034. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31034. A nutrient that is not listed is not known.
 
-## Recipes (27)
+## Recipes (28)
 
 - [Cocoa-Coconut Bites](../../catalogue/recipes/c/cocoa-coconut-bites.md)
 - [Maple Cumin Glazed Grilled Bananas](../../catalogue/recipes/m/maple-cumin-glazed-grilled-bananas.md)
-- [Supercharger Tea](../../catalogue/recipes/s/supercharger-tea.md)
 - [Microwave 1-2-3 Cake](../../catalogue/recipes/m/microwave-1-2-3-cake.md)
 - [Switchel (Ginger Water)](../../catalogue/recipes/s/switchel-ginger-water.md)
 - [Grilled Peaches with Vanilla Maple Sauce](../../catalogue/recipes/g/grilled-peaches-with-vanilla-maple-sauce.md)
-- [Banana Spirulina Pancakes](../../catalogue/recipes/b/banana-spirulina-pancakes.md)
+- [Imitation Caramel Sauce (vegan)](../../catalogue/recipes/i/imitation-caramel-sauce-vegan.md)
+- [Supercharger Tea](../../catalogue/recipes/s/supercharger-tea.md)
 - [Crispy Sweet Potato Fries](../../catalogue/recipes/c/crispy-sweet-potato-fries.md)
 
 ---

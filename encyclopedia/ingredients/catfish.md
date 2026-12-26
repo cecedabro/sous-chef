@@ -2,6 +2,10 @@
 
 *meerval*, fish. Family: catfish → fish.
 
+## What it is
+
+Order of fishes. Latin: *Siluriformes*. [Wikipedia](https://en.wikipedia.org/wiki/Catfish) · [Nederlands](https://nl.wikipedia.org/wiki/Meervalachtigen) · [Wikidata Q59576](https://www.wikidata.org/wiki/Q59576)
+
 ## Safety
 
 - heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -11,7 +15,8 @@
 
 ## Goes with
 
-- **[palm oil](../ingredients/palm-oil.md)**: 3 of our 3 recipes with catfish have it, 51.6 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 3 of our 3 recipes with catfish have it, 51.7 times as often as by chance
+- **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[cornmeal](../ingredients/cornmeal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cajun seasoning](../ingredients/cajun-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -24,35 +29,36 @@
 
 ## Nutrition per 100 g
 
-Fish, cooked (average) (cooked; borrowed from fish).
+Catfish, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 22.5 g |
-| Fat | 5.62 g |
-| Saturated fat | 1.18 g |
-| Carbohydrate | 0.32 g |
-| Sugars | trace |
+| Protein | 18.6 g |
+| Fat | 2.5 g |
+| Saturated fat | 0.5 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.25 g |
-| Calcium | 27.5 mg |
-| Iron | 0.6 mg |
-| Magnesium | 29.9 mg |
-| Potassium | 356 mg |
-| Zinc | 0.63 mg |
-| Iodine | 57.7 µg |
-| Selenium | 30.9 µg |
-| Vitamin A | 13 µg |
-| Vitamin D | 3.67 µg |
-| Vitamin C | 0.79 mg |
-| Vitamin B1 | 0.11 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 4.32 mg |
-| Vitamin B6 | 0.32 mg |
-| Folate (B9) | 16.1 µg |
-| Vitamin B12 | 3.9 µg |
+| Salt | 0.2 g |
+| Calcium | 13 mg |
+| Iron | 0.2 mg |
+| Magnesium | 20 mg |
+| Potassium | 363 mg |
+| Zinc | 0.9 mg |
+| Iodine | 90 µg |
+| Selenium | 50 µg |
+| Vitamin A | 27 µg |
+| Vitamin D | 1.8 µg |
+| Vitamin E | 1.1 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.07 mg |
+| Vitamin B2 | 0.08 mg |
+| Vitamin B3 | 2.2 mg |
+| Vitamin B6 | 0.3 mg |
+| Folate (B9) | 10 µg |
+| Vitamin B12 | 2 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 26140. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.037. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

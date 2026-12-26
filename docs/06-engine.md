@@ -291,7 +291,7 @@ These are the real test. Each answer must show its reasons.
 | Level | What we know | For which recipes |
 |---|---|---|
 | 1. Text | Original words and source | All, now |
-| 2. Linked | Ingredients recognised | Open ones, now: about 86% of the lines sure |
+| 2. Linked | Ingredients recognised | Open ones, now: about 88% of the lines sure |
 | 3. Structured | Steps, methods, heat, done-when | Only recipes you cook or that the AI builds on |
 
 For level 3 the AI makes a draft from the text, the code checks it, and you see what is unsure. The original text always stays.

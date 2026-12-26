@@ -2,6 +2,14 @@
 
 *mandarijn*, fruit. 
 
+## What it is
+
+Fruit. [Wikipedia](https://en.wikipedia.org/wiki/Mandarin_%28fruit%29) · [Wikidata Q190024](https://www.wikidata.org/wiki/Q190024)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,19 +20,18 @@
 
 ## Goes with
 
-- **[pineapple](../ingredients/pineapple.md)**: 3 of our 4 recipes with mandarin have it, 125.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 2 of our own recipes
+- **[fruit cocktail](../ingredients/fruit-cocktail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[spinach](../ingredients/spinach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[grapefruit](../ingredients/grapefruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[pomegranate](../ingredients/pomegranate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[chow mein noodle](../ingredients/chow-mein-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[marshmallow](../ingredients/marshmallow.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
+- **[pudding mix](../ingredients/pudding-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[wheat berry](../ingredients/wheat-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[banana](../ingredients/banana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[milk](../ingredients/milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[mixed salad greens](../ingredients/mixed-salad-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -32,13 +39,13 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (4)
 
 - [Fruit for the Day Smoothie](../../catalogue/recipes/f/fruit-for-the-day-smoothie.md)
-- [Mandarin Orange Cake](../../catalogue/recipes/m/mandarin-orange-cake.md)
 - [Frog's Eye Salad](../../catalogue/recipes/f/frog-s-eye-salad.md)
+- [Mandarin Orange Cake](../../catalogue/recipes/m/mandarin-orange-cake.md)
 - [Ambrosia Fruit Salad](../../catalogue/recipes/a/ambrosia-fruit-salad.md)
 
 ---

@@ -2,6 +2,10 @@
 
 *gemengd vlees*, meat. 
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -9,18 +13,18 @@
 
 ## Goes with
 
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: 3 of our 39 recipes with mixed meat have it, 70.5 times as often as by chance
-- **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 39 recipes with mixed meat have it, 52.2 times as often as by chance
-- **[dried fish](../ingredients/dried-fish.md)**: 4 of our 39 recipes with mixed meat have it, 41.8 times as often as by chance
-- **[potash](../ingredients/potash.md)**: 3 of our 39 recipes with mixed meat have it, 31.3 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 14 of our 39 recipes with mixed meat have it, 28.0 times as often as by chance
-- **[locust bean](../ingredients/locust-bean.md)**: 3 of our 39 recipes with mixed meat have it, 25.6 times as often as by chance
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: 3 of our 39 recipes with mixed meat have it, 70.7 times as often as by chance
+- **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 39 recipes with mixed meat have it, 52.3 times as often as by chance
+- **[dried fish](../ingredients/dried-fish.md)**: 4 of our 39 recipes with mixed meat have it, 41.9 times as often as by chance
+- **[potash](../ingredients/potash.md)**: 3 of our 39 recipes with mixed meat have it, 31.4 times as often as by chance
+- **[crayfish](../ingredients/crayfish.md)**: 14 of our 39 recipes with mixed meat have it, 28.1 times as often as by chance
+- **[locust bean](../ingredients/locust-bean.md)**: 3 of our 39 recipes with mixed meat have it, 25.7 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 15 of our 39 recipes with mixed meat have it, 19.9 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 39 recipes with mixed meat have it, 19.6 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 14 of our 39 recipes with mixed meat have it, 15.7 times as often as by chance
 - **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 4 of our 39 recipes with mixed meat have it, 14.5 times as often as by chance
 - **[fish](../ingredients/fish.md)**: 4 of our 39 recipes with mixed meat have it, 10.2 times as often as by chance
-- **[spinach](../ingredients/spinach.md)**: 5 of our 39 recipes with mixed meat have it, 8.2 times as often as by chance
+- **[spinach](../ingredients/spinach.md)**: 5 of our 39 recipes with mixed meat have it, 8.4 times as often as by chance
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In spice mixes and flavour bases
@@ -63,17 +67,17 @@ Meat, cooked (average) (cooked; same food).
 | Folate (B9) | 7.91 µg |
 | Vitamin B12 | 1.34 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 6999. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6999. A nutrient that is not listed is not known.
 
 ## Recipes (39)
 
 - [Po' Boy](../../catalogue/recipes/p/po-boy.md)
-- [Liberian Potato Greens](../../catalogue/recipes/l/liberian-potato-greens.md)
 - [Miyan Karkashi (Nigerian Sesame Leaf Soup)](../../catalogue/recipes/m/miyan-karkashi-nigerian-sesame-leaf-soup.md)
 - [Miyan Lalo (Hausa Jute Leaf Soup)](../../catalogue/recipes/m/miyan-lalo-hausa-jute-leaf-soup.md)
 - [Ora Soup II](../../catalogue/recipes/o/ora-soup-ii.md)
 - [Ukazi Soup](../../catalogue/recipes/u/ukazi-soup.md)
 - [Atama Soup](../../catalogue/recipes/a/atama-soup.md)
+- [Liberian Potato Greens](../../catalogue/recipes/l/liberian-potato-greens.md)
 - [Ofe Owerri](../../catalogue/recipes/o/ofe-owerri.md)
 
 ---

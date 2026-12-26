@@ -2,6 +2,14 @@
 
 *tortillachips*, grain, pasta and bread. 
 
+## What it is
+
+Snack food made from fried or baked corn tortilla wedges. [Wikipedia](https://en.wikipedia.org/wiki/Tortilla_chips) · [Nederlands](https://nl.wikipedia.org/wiki/Tortillachips) · [Wikidata Q175641](https://www.wikidata.org/wiki/Q175641)
+
+## What it weighs
+
+piece: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tortilla chips".
+
 ## Goes with
 
 - **[cheddar](../ingredients/cheddar.md)**: 3 of our 7 recipes with tortilla chips have it, 27.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
@@ -15,16 +23,45 @@
 - **[monterey jack](../ingredients/monterey-jack.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[black olive](../ingredients/black-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[avocado](../ingredients/avocado.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[cheese sauce](../ingredients/cheese-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[enchilada sauce](../ingredients/enchilada-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 5 of 491 recipes
+- [american](../cuisines/american.md): in 5 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Tortilla chips (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 7.4 g |
+| Fat | 22.5 g |
+| Saturated fat | 2 g |
+| Carbohydrate | 57.4 g |
+| Sugars | 1.9 g |
+| Fibre | 7 g |
+| Salt | 1.4 g |
+| Calcium | 84 mg |
+| Iron | 1.2 mg |
+| Magnesium | 75 mg |
+| Potassium | 250 mg |
+| Zinc | 1.3 mg |
+| Iodine | 3 µg |
+| Selenium | 3 µg |
+| Vitamin A | 22 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 7 mg |
+| Vitamin C | 2 mg |
+| Vitamin B1 | 0.5 mg |
+| Vitamin B2 | 0.09 mg |
+| Vitamin B3 | 1.1 mg |
+| Vitamin B6 | 0.37 mg |
+| Folate (B9) | 19 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 12.017. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

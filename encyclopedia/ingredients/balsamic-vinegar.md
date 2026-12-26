@@ -2,6 +2,18 @@
 
 *balsamicoazijn*, sauce and condiment. Family: balsamic vinegar → vinegar.
 
+## What it is
+
+Type of vinegar. [Wikipedia](https://en.wikipedia.org/wiki/Balsamic_vinegar) · [Nederlands](https://nl.wikipedia.org/wiki/Balsamicoazijn) · [Wikidata Q170037](https://www.wikidata.org/wiki/Q170037)
+
+## What it weighs
+
+teaspoon: about 5 g, decilitre: about 100 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Balsamic vinegar".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain sulphite
@@ -9,7 +21,6 @@
 ## Goes with
 
 - **[red wine](../ingredients/red-wine.md)**: 3 of our 20 recipes with balsamic vinegar have it, 12.0 times as often as by chance
-- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 20 recipes with balsamic vinegar have it, 10.2 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 4 of our 20 recipes with balsamic vinegar have it, 7.3 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 3 of our 20 recipes with balsamic vinegar have it, 6.1 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 3 of our 20 recipes with balsamic vinegar have it, 5.7 times as often as by chance
@@ -25,7 +36,7 @@
 ## Cuisines that use it most
 
 - [italian](../cuisines/italian.md): in 4 of 136 recipes
-- [american](../cuisines/american.md): in 5 of 491 recipes
+- [american](../cuisines/american.md): in 5 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -57,7 +68,7 @@ Vinegar, balsamic (as-sold; same food).
 | Vitamin B6 | 1.71 mg |
 | Folate (B9) | 5.5 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11091. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11091. A nutrient that is not listed is not known.
 
 ## Recipes (20)
 

@@ -2,20 +2,32 @@
 
 *jalapeño*, vegetable. Family: jalapeño → chili pepper.
 
+## What it is
+
+Hot pepper. Latin: *Capsicum annuum ‘Jalapeño’*. [Wikipedia](https://en.wikipedia.org/wiki/Jalapeño) · [Nederlands](https://nl.wikipedia.org/wiki/Jalapeño) · [Wikidata Q504133](https://www.wikidata.org/wiki/Q504133)
+
+## What it weighs
+
+piece: about 14 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Jalapeño, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[pickle](../ingredients/pickle.md)**: 3 of our 36 recipes with jalapeño have it, 17.0 times as often as by chance
-- **[lime](../ingredients/lime.md)**: 4 of our 36 recipes with jalapeño have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[bacon](../ingredients/bacon.md)**: 5 of our 36 recipes with jalapeño have it, 7.0 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 36 recipes with jalapeño have it, 6.6 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 36 recipes with jalapeño have it, 6.4 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 36 recipes with jalapeño have it, 18.0 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 4 of our 36 recipes with jalapeño have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[bacon](../ingredients/bacon.md)**: 5 of our 36 recipes with jalapeño have it, 7.2 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 3 of our 36 recipes with jalapeño have it, 6.7 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 36 recipes with jalapeño have it, 6.7 times as often as by chance
 - **[corn](../ingredients/corn.md)**: 3 of our 36 recipes with jalapeño have it, 6.2 times as often as by chance
 - **[cornmeal](../ingredients/cornmeal.md)**: 3 of our 36 recipes with jalapeño have it, 5.9 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 4 of our 36 recipes with jalapeño have it, 5.6 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 12 of our 36 recipes with jalapeño have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[red onion](../ingredients/red-onion.md)**: 3 of our 36 recipes with jalapeño have it, 5.5 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 6 of our 36 recipes with jalapeño have it, 4.5 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 6 of our 36 recipes with jalapeño have it, 3.7 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 5 of our 36 recipes with jalapeño have it, 3.8 times as often as by chance
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
@@ -24,6 +36,7 @@
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[avocado](../ingredients/avocado.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[cotija](../ingredients/cotija.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
@@ -41,38 +54,39 @@
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 3 of 52 recipes
-- [american](../cuisines/american.md): in 13 of 491 recipes
+- [american](../cuisines/american.md): in 13 of 492 recipes
 
 ## Nutrition per 100 g
 
-Chili pepper, raw (raw; the closest food in the table).
+Jalapeño, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.87 g |
-| Fat | 0.44 g |
-| Saturated fat | 0.042 g |
-| Carbohydrate | 5.75 g |
-| Sugars | 4.01 g |
-| Fibre | 1.5 g |
-| Salt | 0.023 g |
-| Calcium | 14 mg |
-| Iron | 1.03 mg |
-| Magnesium | 23 mg |
-| Potassium | 322 mg |
-| Zinc | 0.26 mg |
-| Vitamin A | 44.5 µg |
+| Protein | 0.9 g |
+| Fat | 0.4 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 4.1 g |
+| Sugars | 4.1 g |
+| Fibre | 3 g |
+| Salt | 0 g |
+| Calcium | 12 mg |
+| Iron | 0.3 mg |
+| Magnesium | 15 mg |
+| Potassium | 248 mg |
+| Zinc | 0.1 mg |
+| Iodine | 0.4 µg |
+| Selenium | 0 µg |
+| Vitamin A | 93 µg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.69 mg |
-| Vitamin K1 | 14 µg |
-| Vitamin C | 144 mg |
-| Vitamin B1 | 0.072 mg |
-| Vitamin B2 | 0.086 mg |
-| Vitamin B3 | 1.24 mg |
-| Vitamin B6 | 0.51 mg |
-| Vitamin B12 | 0 µg |
+| Vitamin E | 3.6 mg |
+| Vitamin C | 119 mg |
+| Vitamin B1 | 0.04 mg |
+| Vitamin B2 | 0.07 mg |
+| Vitamin B3 | 1.3 mg |
+| Vitamin B6 | 0.42 mg |
+| Folate (B9) | 14 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.125. A nutrient that is not listed is not known.
 
 ## Recipes (36)
 
@@ -80,10 +94,10 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20151.
 - [Jalapeno Sausage and Bacon Appetizers (Atomic Buffalo Turds)](../../catalogue/recipes/j/jalapeno-sausage-and-bacon-appetizers-atomic-buffalo-turds.md)
 - [Chocolate-Jalapeno Truffles](../../catalogue/recipes/c/chocolate-jalapeno-truffles.md)
 - [Eärgon Salsa](../../catalogue/recipes/e/eargon-salsa.md)
-- [Dinuguan (Pork Blood Stew)](../../catalogue/recipes/d/dinuguan-pork-blood-stew.md)
 - [Jalapeno Glazed Seared Salmon](../../catalogue/recipes/j/jalapeno-glazed-seared-salmon.md)
 - [Macho Nachos](../../catalogue/recipes/m/macho-nachos.md)
-- [Mohingha (Burmese Fish Noodle Soup)](../../catalogue/recipes/m/mohingha-burmese-fish-noodle-soup.md)
+- [Dinuguan (Pork Blood Stew)](../../catalogue/recipes/d/dinuguan-pork-blood-stew.md)
+- [Guacamole III](../../catalogue/recipes/g/guacamole-iii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

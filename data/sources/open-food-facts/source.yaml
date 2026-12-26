@@ -1,0 +1,13 @@
+id: open-food-facts
+name: Open Food Facts, the ingredient taxonomy
+makers: Open Food Facts contributors
+url: https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/food/ingredients.txt
+licence: Open Database Licence (ODbL) 1.0
+retrieved: 2026-12-26
+kind: written
+gives: For about 5,000 ingredients the allergen, whether it is vegan or vegetarian, names in many languages and the Wikidata number
+limits: >
+  Made by volunteers from food labels, so a second opinion and no proof. No allergen here does NOT mean free from it.
+  Share alike: whoever publishes a database made with this must use the same licence. The file is the original, only compressed with gzip.
+files:
+  ingredients.txt.gz: 653e9932bdd2fbed0f8f389fcec0fbedaa86cf4c930bb2aa412c5649251d7ccb

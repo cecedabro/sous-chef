@@ -8,7 +8,6 @@ Source: [Idli podi](../../catalogue/mixes/idli-podi.md). A script picked the nam
 
 - [Sesame Ginger Marinade](../mixes/s-sesame-ginger-marinade.md): shares sesame seed, sesame oil
 - [Kala masala](../mixes/w-kala-masala.md): shares chili pepper, sesame seed
-- [Spice mix](../mixes/w-spice-mix.md): shares chili pepper, sesame seed
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

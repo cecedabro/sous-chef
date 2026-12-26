@@ -47,6 +47,7 @@ class Safety:
     def _core(self, i, use, hot, vulnerable):
         name = self.k.names[i]
         if i in self.rules['follow_the_label']: return [Finding('unknown', f'{name}: cured, smoked or cooked in advance. Follow the label', ('safety/rules.yaml, follow_the_label',))]
+        if i in self.rules['no_rule_yet']: return [Finding('unknown', f'{name}: we have no official rule for this yet. Look it up before you use it', ('safety/rules.yaml, no_rule_yet',))]
         got = self.core_temperature(i, vulnerable)
         if not got: return []
         need, rule = got; because = (*self.why(i, rule), f'at least {need} °C in the middle', *self.cite(rule))

@@ -2,6 +2,14 @@
 
 *geitenkaas*, dairy and egg. Family: goat cheese → cheese.
 
+## What it is
+
+Cheese made out of the milk of goats. [Wikipedia](https://en.wikipedia.org/wiki/Goat_cheese) · [Nederlands](https://nl.wikipedia.org/wiki/Geitenkaas) · [Wikidata Q198815](https://www.wikidata.org/wiki/Q198815)
+
+## Diet
+
+vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
@@ -19,6 +27,7 @@
 
 - **[basil](../ingredients/basil.md)**: 3 of our 4 recipes with goat cheese have it, 30.6 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 4 of our 4 recipes with goat cheese have it, 6.4 times as often as by chance
+- **[balsamic glaze](../ingredients/balsamic-glaze.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[mixed salad greens](../ingredients/mixed-salad-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[beetroot](../ingredients/beetroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -54,7 +63,7 @@ Cheese, fresh, from goat's milk, (as-sold; the closest food in the table).
 | Vitamin B6 | 0.046 mg |
 | Folate (B9) | 47 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 12805. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12805. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

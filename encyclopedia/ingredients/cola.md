@@ -2,6 +2,10 @@
 
 *cola*, drink and liquid. 
 
+## What it is
+
+Carbonated soft drink. [Wikipedia](https://en.wikipedia.org/wiki/Cola) · [Nederlands](https://nl.wikipedia.org/wiki/Cola) · [Wikidata Q134041](https://www.wikidata.org/wiki/Q134041)
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -17,11 +21,41 @@
 - **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[tequila](../ingredients/tequila.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[steak sauce](../ingredients/steak-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Cola (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | trace |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 10.9 g |
+| Sugars | 10.9 g |
+| Fibre | 0 g |
+| Sodium | 5 mg |
+| Calcium | 6 mg |
+| Iron | trace |
+| Magnesium | 1 mg |
+| Potassium | 1 mg |
+| Zinc | trace |
+| Iodine | trace |
+| Selenium | trace |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-175. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

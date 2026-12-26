@@ -2,6 +2,14 @@
 
 *knolselderij*, vegetable. 
 
+## What it is
+
+Variety of plant. Latin: *Apium graveolens var. rapaceum*. [Wikipedia](https://en.wikipedia.org/wiki/Celeriac) · [Nederlands](https://nl.wikipedia.org/wiki/Knolselderij) · [Wikidata Q575174](https://www.wikidata.org/wiki/Q575174)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains celery
@@ -16,9 +24,10 @@
 
 ## Goes with
 
-- **[leek](../ingredients/leek.md)**: 3 of our 4 recipes with celeriac have it, 85.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 4 recipes with celeriac have it, 24.1 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 3 of our 4 recipes with celeriac have it, 86.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 4 recipes with celeriac have it, 24.2 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 4 of our 4 recipes with celeriac have it, 16.7 times as often as by chance
+- **[parsley root](../ingredients/parsley-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 1 of our own recipes
 - **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[jerusalem artichoke](../ingredients/jerusalem-artichoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -26,6 +35,7 @@
 - **[kohlrabi](../ingredients/kohlrabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[celery](../ingredients/celery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
@@ -69,14 +79,14 @@ Celeriac, raw (raw; same food).
 | Vitamin B6 | 0.2 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20055. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20055. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 
 - [Erwtensoep (Split Pea Soup)](../../catalogue/recipes/e/erwtensoep-split-pea-soup.md)
 - [Zupa Ogórkowa (Polish Cucumber Soup)](../../catalogue/recipes/z/zupa-ogorkowa-polish-cucumber-soup.md)
-- [Rosół (Polish Meat Soup)](../../catalogue/recipes/r/roso-polish-meat-soup.md)
 - [Chicken and Dumplings](../../catalogue/recipes/c/chicken-and-dumplings.md)
+- [Rosół (Polish Meat Soup)](../../catalogue/recipes/r/roso-polish-meat-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

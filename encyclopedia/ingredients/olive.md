@@ -2,6 +2,14 @@
 
 *olijf*, vegetable. 
 
+## What it is
+
+Fruit of the olive tree. [Wikipedia](https://en.wikipedia.org/wiki/Olive) · [Wikidata Q1621080](https://www.wikidata.org/wiki/Q1621080)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -14,6 +22,7 @@
 
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cumin](../ingredients/cumin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[caper berry](../ingredients/caper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[capers](../ingredients/capers.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
@@ -52,7 +61,7 @@ Olive (average) (as-sold; same food).
 | Vitamin B6 | 0.021 mg |
 | Vitamin B12 | 0.011 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13184. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13184. A nutrient that is not listed is not known.
 
 ## Recipes (6)
 

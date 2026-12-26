@@ -2,6 +2,18 @@
 
 *kiwi*, fruit. 
 
+## What it is
+
+Edible berry of several species of woody vines in the genus Actinidia, native to India. [Wikipedia](https://en.wikipedia.org/wiki/Kiwifruit) · [Nederlands](https://nl.wikipedia.org/wiki/Kiwi_%28fruit%29) · [Wikidata Q13194](https://www.wikidata.org/wiki/Q13194)
+
+## What it weighs
+
+slice: about 15 g, piece: about 75 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Kiwi fruit, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,18 +24,18 @@
 
 ## Goes with
 
-- **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[carambola](../ingredients/carambola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[frozen yogurt](../ingredients/frozen-yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[honeydew](../ingredients/honeydew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[passion fruit](../ingredients/passion-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[papaya](../ingredients/papaya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[melon](../ingredients/melon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[cantaloupe](../ingredients/cantaloupe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[melon](../ingredients/melon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[nectarine](../ingredients/nectarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -56,7 +68,7 @@ Kiwi fruit, flesh without skin, with seeds, raw (raw; same food).
 | Vitamin B6 | 0.036 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13021. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13021. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

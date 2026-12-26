@@ -2,6 +2,14 @@
 
 *zilverui*, vegetable. Family: pearl onion → onion.
 
+## What it is
+
+Small variety of onions, close relative of leek. [Wikipedia](https://en.wikipedia.org/wiki/Pearl_onion) · [Wikidata Q508630](https://www.wikidata.org/wiki/Q508630)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,22 +20,22 @@
 
 ## Goes with
 
+- **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[pepperoncini](../ingredients/pepperoncini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[vermouth](../ingredients/vermouth.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[lamb stock](../ingredients/lamb-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[mushroom](../ingredients/mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[rabbit](../ingredients/rabbit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[red wine](../ingredients/red-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Nutrition per 100 g
 
-Onion, raw (raw; borrowed from onion).
+Onion, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|
@@ -56,7 +64,7 @@ Onion, raw (raw; borrowed from onion).
 | Vitamin B6 | 0.1 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20034. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20034. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

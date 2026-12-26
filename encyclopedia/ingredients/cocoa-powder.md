@@ -2,22 +2,42 @@
 
 *cacaopoeder*, baking and sweet. 
 
+## What it is
+
+Mixture of many substances remaining after cocoa butter is extracted from cacao beans. [Wikipedia](https://en.wikipedia.org/wiki/Cocoa_powder) · [Nederlands](https://nl.wikipedia.org/wiki/Cacaopoeder) · [Wikidata Q1062396](https://www.wikidata.org/wiki/Q1062396)
+
+## What it weighs
+
+decilitre: about 50 g, tablespoon: about 7 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cocoa powder".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[coffee](../ingredients/coffee.md)**: 4 of our 56 recipes with cocoa powder have it, 32.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[mascarpone](../ingredients/mascarpone.md)**: 7 of our 56 recipes with cocoa powder have it, 27.0 times as often as by chance
-- **[instant coffee](../ingredients/instant-coffee.md)**: 3 of our 56 recipes with cocoa powder have it, 16.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[dark chocolate](../ingredients/dark-chocolate.md)**: 4 of our 56 recipes with cocoa powder have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 13 of our 56 recipes with cocoa powder have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 56 recipes with cocoa powder have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 22 of our 56 recipes with cocoa powder have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[cream](../ingredients/cream.md)**: 5 of our 56 recipes with cocoa powder have it, 5.2 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 10 of our 56 recipes with cocoa powder have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[cream cheese](../ingredients/cream-cheese.md)**: 4 of our 56 recipes with cocoa powder have it, 4.6 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 8 of our 56 recipes with cocoa powder have it, 3.9 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 6 of our 56 recipes with cocoa powder have it, 3.9 times as often as by chance
+- **[kirsch](../ingredients/kirsch.md)**: 3 of our 57 recipes with cocoa powder have it, 38.7 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 7 of our 57 recipes with cocoa powder have it, 26.5 times as often as by chance
+- **[soy milk](../ingredients/soy-milk.md)**: 3 of our 57 recipes with cocoa powder have it, 14.9 times as often as by chance
+- **[dark chocolate](../ingredients/dark-chocolate.md)**: 4 of our 57 recipes with cocoa powder have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 57 recipes with cocoa powder have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 13 of our 57 recipes with cocoa powder have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cream](../ingredients/cream.md)**: 5 of our 57 recipes with cocoa powder have it, 6.2 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 10 of our 57 recipes with cocoa powder have it, 5.3 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 22 of our 57 recipes with cocoa powder have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[almond](../ingredients/almond.md)**: 4 of our 57 recipes with cocoa powder have it, 4.7 times as often as by chance
+- **[cream cheese](../ingredients/cream-cheese.md)**: 4 of our 57 recipes with cocoa powder have it, 4.5 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 9 of our 57 recipes with cocoa powder have it, 4.3 times as often as by chance
+- **[crème de menthe](../ingredients/creme-de-menthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
+- **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
+- **[cream liqueur](../ingredients/cream-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[whipped cream](../ingredients/whipped-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[coffee](../ingredients/coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[chocolate](../ingredients/chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[instant coffee](../ingredients/instant-coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
+- **[espresso](../ingredients/espresso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -51,18 +71,18 @@ Cocoa powder, no added sugars, powder, instant (as-sold; same food).
 | Folate (B9) | 107 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 18100. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18100. A nutrient that is not listed is not known.
 
-## Recipes (56)
+## Recipes (57)
 
 - [Chocolate Truffles](../../catalogue/recipes/c/chocolate-truffles.md)
 - [Hot Cocoa](../../catalogue/recipes/h/hot-cocoa.md)
 - [Chocolate Mousse (Vegan)](../../catalogue/recipes/c/chocolate-mousse-vegan.md)
 - [Chocolate Sandesh](../../catalogue/recipes/c/chocolate-sandesh.md)
 - [Simple Chocolate Cheese Pie](../../catalogue/recipes/s/simple-chocolate-cheese-pie.md)
-- [Tiramisu Paninis](../../catalogue/recipes/t/tiramisu-paninis.md)
 - [Brigadeiro (Brazilian Chocolate Fudge)](../../catalogue/recipes/b/brigadeiro-brazilian-chocolate-fudge.md)
 - [Chocolate-Jalapeno Truffles](../../catalogue/recipes/c/chocolate-jalapeno-truffles.md)
+- [Cocoa-Coconut Bites](../../catalogue/recipes/c/cocoa-coconut-bites.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,6 +2,18 @@
 
 *ketchup*, sauce and condiment. 
 
+## What it is
+
+Table condiment usually made of tomatoes. [Wikipedia](https://en.wikipedia.org/wiki/Ketchup) · [Nederlands](https://nl.wikipedia.org/wiki/Ketchup) · [Wikidata Q178143](https://www.wikidata.org/wiki/Q178143)
+
+## What it weighs
+
+decilitre: about 110 g, tablespoon: about 20 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tomato ketchup".
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain celery
@@ -16,47 +28,77 @@
 
 ## Goes with
 
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 20 of our 47 recipes with ketchup have it, 19.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 20 of our 47 recipes with ketchup have it, 19.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[tabasco](../ingredients/tabasco.md)**: 3 of our 47 recipes with ketchup have it, 15.6 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 47 recipes with ketchup have it, 13.8 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: 6 of our 47 recipes with ketchup have it, 13.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[pickle](../ingredients/pickle.md)**: 3 of our 47 recipes with ketchup have it, 13.0 times as often as by chance
-- **[hot sauce](../ingredients/hot-sauce.md)**: 7 of our 47 recipes with ketchup have it, 11.1 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 4 of our 47 recipes with ketchup have it, 10.4 times as often as by chance
-- **[white vinegar](../ingredients/white-vinegar.md)**: 4 of our 47 recipes with ketchup have it, 10.1 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 4 of our 47 recipes with ketchup have it, 12.0 times as often as by chance
 - **[molasses](../ingredients/molasses.md)**: 5 of our 47 recipes with ketchup have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[white vinegar](../ingredients/white-vinegar.md)**: 4 of our 47 recipes with ketchup have it, 9.8 times as often as by chance
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 47 recipes with ketchup have it, 9.8 times as often as by chance
 - **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 47 recipes with ketchup have it, 9.4 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 4 of our 47 recipes with ketchup have it, 9.2 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 13 of our 47 recipes with ketchup have it, 7.9 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 47 recipes with ketchup have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 47 recipes with ketchup have it, 7.1 times as often as by chance
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[pork ribs](../ingredients/pork-ribs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[mustard powder](../ingredients/mustard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[bell pepper](../ingredients/bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[honey](../ingredients/honey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[hot dog](../ingredients/hot-dog.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[steak sauce](../ingredients/steak-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[frankfurter](../ingredients/frankfurter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
 - [ketchup](../ingredients/ketchup.md) + [soy sauce](../ingredients/soy-sauce.md) + [worcestershire sauce](../ingredients/worcestershire-sauce.md): 7 recipes
 - [apple cider vinegar](../ingredients/apple-cider-vinegar.md) + [ketchup](../ingredients/ketchup.md) + [worcestershire sauce](../ingredients/worcestershire-sauce.md): 5 recipes
 - [apple cider vinegar](../ingredients/apple-cider-vinegar.md) + [ketchup](../ingredients/ketchup.md) + [soy sauce](../ingredients/soy-sauce.md): 4 recipes
-- [hot sauce](../ingredients/hot-sauce.md) + [ketchup](../ingredients/ketchup.md) + [worcestershire sauce](../ingredients/worcestershire-sauce.md): 4 recipes
 - [ketchup](../ingredients/ketchup.md) + [lemon juice](../ingredients/lemon-juice.md) + [worcestershire sauce](../ingredients/worcestershire-sauce.md): 4 recipes
 - [carrot](../ingredients/carrot.md) + [ketchup](../ingredients/ketchup.md) + [worcestershire sauce](../ingredients/worcestershire-sauce.md): 3 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [ketchup](../ingredients/ketchup.md) + [worcestershire sauce](../ingredients/worcestershire-sauce.md): 3 recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 15 of 491 recipes
+- [american](../cuisines/american.md): in 15 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Ketchup, prepacked (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.23 g |
+| Fat | 0.16 g |
+| Saturated fat | 0.035 g |
+| Carbohydrate | 23.7 g |
+| Sugars | 21.1 g |
+| Fibre | 1.77 g |
+| Salt | 2.35 g |
+| Calcium | 21.4 mg |
+| Iron | 0.77 mg |
+| Magnesium | 21.2 mg |
+| Potassium | 440 mg |
+| Zinc | 0.12 mg |
+| Iodine | 2 µg |
+| Selenium | below 10 µg |
+| Vitamin A | 46.7 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.48 mg |
+| Vitamin K1 | 2.8 µg |
+| Vitamin C | 10.2 mg |
+| Vitamin B1 | 0.24 mg |
+| Vitamin B2 | 0.078 mg |
+| Vitamin B3 | 1.27 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (B9) | 6.67 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11008. A nutrient that is not listed is not known.
 
 ## Recipes (47)
 

@@ -1,0 +1,66 @@
+# digestive biscuit
+
+*digestive*, grain, pasta and bread. 
+
+## What it is
+
+Scottish semi-sweet biscuit. [Wikipedia](https://en.wikipedia.org/wiki/Digestive_biscuit) · [Wikidata Q1247120](https://www.wikidata.org/wiki/Q1247120)
+
+## Safety
+
+- allergen: contains gluten
+
+## Goes with
+
+- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[condensed milk](../ingredients/condensed-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
+- **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[chocolate](../ingredients/chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[milk chocolate](../ingredients/milk-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+
+## Nutrition per 100 g
+
+Biscuits, digestive, plain (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 6.2 g |
+| Fat | 21.3 g |
+| Saturated fat | 7.71 g |
+| Carbohydrate | 65.6 g |
+| Sugars | 17.5 g |
+| Fibre | 3.8 g |
+| Sodium | 561 mg |
+| Calcium | 95 mg |
+| Iron | 1.8 mg |
+| Magnesium | 31 mg |
+| Potassium | 215 mg |
+| Zinc | 0.9 mg |
+| Iodine | trace |
+| Selenium | 4 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 5.32 mg |
+| Vitamin K1 | 1.51 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.12 mg |
+| Vitamin B2 | 0.02 mg |
+| Vitamin B3 | 1.9 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (B9) | 11 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-799. A nutrient that is not listed is not known.
+
+## Recipes (1)
+
+- [Lemon Meringue Pie (British)](../../catalogue/recipes/l/lemon-meringue-pie-british.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

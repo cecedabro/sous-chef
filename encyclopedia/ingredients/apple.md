@@ -2,6 +2,18 @@
 
 *appel*, fruit. 
 
+## What it is
+
+Edible fruit of the apple tree. [Wikipedia](https://en.wikipedia.org/wiki/Apple) · [Nederlands](https://nl.wikipedia.org/wiki/Appel_%28vrucht%29) · [Wikidata Q89](https://www.wikidata.org/wiki/Q89)
+
+## What it weighs
+
+piece (medium): about 125 g, piece (small): about 90 g, piece (large): about 165 g, decilitre: about 105 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Apple, imported, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,28 +24,22 @@
 
 ## Goes with
 
-- **[suet](../ingredients/suet.md)**: 4 of our 71 recipes with apple have it, 25.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[cider](../ingredients/cider.md)**: 3 of our 71 recipes with apple have it, 25.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[cornbread](../ingredients/cornbread.md)**: 4 of our 71 recipes with apple have it, 20.7 times as often as by chance
-- **[pear](../ingredients/pear.md)**: 3 of our 71 recipes with apple have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[currant](../ingredients/currant.md)**: 5 of our 71 recipes with apple have it, 14.3 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 71 recipes with apple have it, 11.1 times as often as by chance
-- **[rum](../ingredients/rum.md)**: 5 of our 71 recipes with apple have it, 9.2 times as often as by chance
-- **[orange juice](../ingredients/orange-juice.md)**: 4 of our 71 recipes with apple have it, 8.6 times as often as by chance
-- **[brandy](../ingredients/brandy.md)**: 3 of our 71 recipes with apple have it, 8.6 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 9 of our 71 recipes with apple have it, 8.6 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 14 of our 71 recipes with apple have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[peach](../ingredients/peach.md)**: 3 of our 71 recipes with apple have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
-- **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
-- **[cane sugar](../ingredients/cane-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[dried fig](../ingredients/dried-fig.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[cider](../ingredients/cider.md)**: 4 of our 60 recipes with apple have it, 35.0 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 4 of our 60 recipes with apple have it, 30.6 times as often as by chance
+- **[pear](../ingredients/pear.md)**: 3 of our 60 recipes with apple have it, 23.0 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 60 recipes with apple have it, 13.1 times as often as by chance
+- **[rum](../ingredients/rum.md)**: 3 of our 60 recipes with apple have it, 13.1 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 3 of our 60 recipes with apple have it, 10.2 times as often as by chance
+- **[brandy](../ingredients/brandy.md)**: 3 of our 60 recipes with apple have it, 9.7 times as often as by chance
+- **[peach](../ingredients/peach.md)**: 3 of our 60 recipes with apple have it, 9.2 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 12 of our 60 recipes with apple have it, 8.6 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 7 of our 60 recipes with apple have it, 7.8 times as often as by chance
+- **[orange juice](../ingredients/orange-juice.md)**: 3 of our 60 recipes with apple have it, 7.7 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 60 recipes with apple have it, 5.9 times as often as by chance
+- **[calvados](../ingredients/calvados.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[carambola](../ingredients/carambola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[dried cranberry](../ingredients/dried-cranberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[butternut squash](../ingredients/butternut-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[cranberry](../ingredients/cranberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
@@ -46,12 +52,11 @@
 
 ## In spice mixes and flavour bases
 
-[Cinnamon sugar](../mixes/w-cinnamon-sugar.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Mixed spice](../mixes/w-mixed-spice.md), [Mulling spices](../mixes/w-mulling-spices.md)
+[Cinnamon sugar](../mixes/w-cinnamon-sugar.md), [Mixed spice](../mixes/w-mixed-spice.md), [Mulling spices](../mixes/w-mulling-spices.md)
 
 ## Cuisines that use it most
 
 - [austrian](../cuisines/austrian.md): in 3 of 32 recipes
-- [british](../cuisines/british.md): in 4 of 82 recipes
 
 ## Nutrition per 100 g
 
@@ -84,18 +89,18 @@ Apple, flesh and skin, raw (raw; same food).
 | Vitamin B6 | 0.044 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13039. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13039. A nutrient that is not listed is not known.
 
-## Recipes (71)
+## Recipes (60)
 
 - [Homemade Cider Vinegar](../../catalogue/recipes/h/homemade-cider-vinegar.md)
-- [Apple Crusted Ham](../../catalogue/recipes/a/apple-crusted-ham.md)
 - [Baked Pork Chops](../../catalogue/recipes/b/baked-pork-chops.md)
 - [Chapman (Nigerian Party Drink)](../../catalogue/recipes/c/chapman-nigerian-party-drink.md)
 - [Charoset (Ashkenazi)](../../catalogue/recipes/c/charoset-ashkenazi.md)
 - [Homemade Applesauce](../../catalogue/recipes/h/homemade-applesauce.md)
 - [Microwave Applesauce](../../catalogue/recipes/m/microwave-applesauce.md)
-- [Persian Apple Dessert](../../catalogue/recipes/p/persian-apple-dessert.md)
+- [Simmering Tofu Stir-fry](../../catalogue/recipes/s/simmering-tofu-stir-fry.md)
+- [Swiss Pudding](../../catalogue/recipes/s/swiss-pudding.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

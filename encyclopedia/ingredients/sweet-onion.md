@@ -2,17 +2,21 @@
 
 *zoete ui*, vegetable. Family: sweet onion → onion.
 
-## Goes with
+## What it is
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 7 recipes with sweet onion have it, 2.2 times as often as by chance
+Variety of onion that is not pungent, due to low sulfur content and high water content when compared to other onion varieties. [Wikipedia](https://en.wikipedia.org/wiki/Sweet_onion) · [Wikidata Q3496785](https://www.wikidata.org/wiki/Q3496785)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 491 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
-Onion, raw (raw; borrowed from onion).
+Onion, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|
@@ -41,7 +45,7 @@ Onion, raw (raw; borrowed from onion).
 | Vitamin B6 | 0.1 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20034. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20034. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

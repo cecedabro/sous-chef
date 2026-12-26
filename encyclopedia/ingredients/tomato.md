@@ -2,6 +2,18 @@
 
 *tomaat*, vegetable. 
 
+## What it is
+
+Type of plant species with edible, often red, berry fruit. Latin: *Solanum lycopersicum*. [Wikipedia](https://en.wikipedia.org/wiki/Tomato) · [Nederlands](https://nl.wikipedia.org/wiki/Tomaat) · [Wikidata Q23501](https://www.wikidata.org/wiki/Q23501)
+
+## What it weighs
+
+piece: about 95 g, slice: about 13 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tomato, imported, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -17,13 +29,13 @@
 - **[chorizo](../ingredients/chorizo.md)**: 3 of our 303 recipes with tomato have it, 7.3 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 28 of our 303 recipes with tomato have it, 6.4 times as often as by chance
 - **[bean](../ingredients/bean.md)**: 15 of our 303 recipes with tomato have it, 6.3 times as often as by chance
+- **[bulgur](../ingredients/bulgur.md)**: 4 of our 303 recipes with tomato have it, 6.1 times as often as by chance
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: 3 of our 303 recipes with tomato have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[injera](../ingredients/injera.md)**: 3 of our 303 recipes with tomato have it, 6.1 times as often as by chance
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 303 recipes with tomato have it, 6.1 times as often as by chance
-- **[bulgur](../ingredients/bulgur.md)**: 4 of our 303 recipes with tomato have it, 6.1 times as often as by chance
 - **[lettuce](../ingredients/lettuce.md)**: 16 of our 303 recipes with tomato have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 28 of our 303 recipes with tomato have it, 5.7 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 11 of our 303 recipes with tomato have it, 5.5 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 27 of our 303 recipes with tomato have it, 5.6 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 11 of our 303 recipes with tomato have it, 5.6 times as often as by chance
 
 ## In threes
 
@@ -36,7 +48,7 @@
 
 ## In spice mixes and flavour bases
 
-[Chana masala](../mixes/w-chana-masala.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Mirepoix](../mixes/w-mirepoix.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Sofrito](../mixes/w-sofrito.md), [Spice mix](../mixes/w-spice-mix.md), [Zhug](../mixes/w-zhug.md)
+[Chana masala](../mixes/w-chana-masala.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Mirepoix](../mixes/w-mirepoix.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Sofrito](../mixes/w-sofrito.md), [Zhug](../mixes/w-zhug.md)
 
 ## Cuisines that use it most
 
@@ -74,18 +86,18 @@ Tomato, raw (average) (raw; same food).
 | Vitamin B3 | 0.51 mg |
 | Vitamin B6 | 0.073 mg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20385. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20385. A nutrient that is not listed is not known.
 
 ## Recipes (303)
 
 - [Tomato Concassé](../../catalogue/recipes/t/tomato-concasse.md)
 - [Friggione (Onion and Tomato Relish)](../../catalogue/recipes/f/friggione-onion-and-tomato-relish.md)
 - [Choripán (Argentine Chorizo Sandwich)](../../catalogue/recipes/c/choripan-argentine-chorizo-sandwich.md)
-- [Falafel Salad](../../catalogue/recipes/f/falafel-salad.md)
 - [Italian Tricolor Soup](../../catalogue/recipes/i/italian-tricolor-soup.md)
 - [Quick Tomato Noodle Soup](../../catalogue/recipes/q/quick-tomato-noodle-soup.md)
 - [Tomato Paste and Ham Sandwiches (Pan Tomaca)](../../catalogue/recipes/t/tomato-paste-and-ham-sandwiches-pan-tomaca.md)
 - [Bachelor Fish Stew](../../catalogue/recipes/b/bachelor-fish-stew.md)
+- [BLT Sandwich](../../catalogue/recipes/b/blt-sandwich.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

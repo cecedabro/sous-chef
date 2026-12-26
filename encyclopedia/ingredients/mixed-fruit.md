@@ -2,16 +2,26 @@
 
 *gemengd fruit*, fruit. 
 
+## What it is
+
+Dish consisting of various kinds of fruit, sometimes served in a liquid, either in their own juices or a syrup. [Wikipedia](https://en.wikipedia.org/wiki/Fruit_salad) · [Nederlands](https://nl.wikipedia.org/wiki/Vruchtensalade) · [Wikidata Q152834](https://www.wikidata.org/wiki/Q152834)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 10 recipes with mixed fruit have it, 84.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 10 recipes with mixed fruit have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 10 recipes with mixed fruit have it, 4.0 times as often as by chance
+- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 10 recipes with mixed fruit have it, 84.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 10 recipes with mixed fruit have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 10 recipes with mixed fruit have it, 4.1 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 5 of our 10 recipes with mixed fruit have it, 2.6 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 3 of our 10 recipes with mixed fruit have it, 1.5 times as often as by chance
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
+- **[pectin](../ingredients/pectin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[steel cut oats](../ingredients/steel-cut-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[mixed nuts](../ingredients/mixed-nuts.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[sunflower seed](../ingredients/sunflower-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -19,8 +29,6 @@
 - **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[baking soda](../ingredients/baking-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[pumpkin seed](../ingredients/pumpkin-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Cuisines that use it most
 
@@ -56,7 +64,7 @@ Fruit salad, raw (raw; same food).
 | Vitamin B6 | 0.17 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13134. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13134. A nutrient that is not listed is not known.
 
 ## Recipes (10)
 

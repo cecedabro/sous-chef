@@ -2,6 +2,10 @@
 
 *gehakt van soja*, plant protein and pulse. 
 
+## What it is
+
+Defatted seed flour product, usually made from soy. [Wikipedia](https://en.wikipedia.org/wiki/Textured_vegetable_protein) · [Nederlands](https://nl.wikipedia.org/wiki/Textured_vegetable_proteine) · [Wikidata Q2120234](https://www.wikidata.org/wiki/Q2120234)
+
 ## Safety
 
 - allergen: contains soy
@@ -42,7 +46,7 @@ Soy protein, textured, rehydrated (cooked; same food).
 | Vitamin B6 | 0.21 mg |
 | Folate (B9) | 52.7 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20591. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20591. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

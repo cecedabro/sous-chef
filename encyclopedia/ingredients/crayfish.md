@@ -2,6 +2,14 @@
 
 *rivierkreeft*, fish. 
 
+## What it is
+
+Common name for freshwater crustaceans members of the superfamilies Astacoidea and Parastacoidea. [Wikipedia](https://en.wikipedia.org/wiki/Crayfish) · [Nederlands](https://nl.wikipedia.org/wiki/Rivierkreeften) · [Wikidata Q1211742](https://www.wikidata.org/wiki/Q1211742)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
@@ -10,23 +18,25 @@
 
 ## Goes with
 
-- **[stockfish](../ingredients/stockfish.md)**: 5 of our 47 recipes with crayfish have it, 65.0 times as often as by chance
-- **[bitterleaf](../ingredients/bitterleaf.md)**: 4 of our 47 recipes with crayfish have it, 62.4 times as often as by chance
-- **[utazi leaf](../ingredients/utazi-leaf.md)**: 3 of our 47 recipes with crayfish have it, 58.5 times as often as by chance
-- **[periwinkle](../ingredients/periwinkle.md)**: 3 of our 47 recipes with crayfish have it, 58.5 times as often as by chance
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: 3 of our 47 recipes with crayfish have it, 58.5 times as often as by chance
-- **[dried fish](../ingredients/dried-fish.md)**: 6 of our 47 recipes with crayfish have it, 52.0 times as often as by chance
-- **[scent leaf](../ingredients/scent-leaf.md)**: 3 of our 47 recipes with crayfish have it, 46.8 times as often as by chance
+- **[stockfish](../ingredients/stockfish.md)**: 5 of our 47 recipes with crayfish have it, 65.1 times as often as by chance
+- **[bitterleaf](../ingredients/bitterleaf.md)**: 4 of our 47 recipes with crayfish have it, 62.5 times as often as by chance
+- **[utazi leaf](../ingredients/utazi-leaf.md)**: 3 of our 47 recipes with crayfish have it, 58.6 times as often as by chance
+- **[periwinkle](../ingredients/periwinkle.md)**: 3 of our 47 recipes with crayfish have it, 58.6 times as often as by chance
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: 3 of our 47 recipes with crayfish have it, 58.6 times as often as by chance
+- **[dried fish](../ingredients/dried-fish.md)**: 6 of our 47 recipes with crayfish have it, 52.1 times as often as by chance
+- **[scent leaf](../ingredients/scent-leaf.md)**: 3 of our 47 recipes with crayfish have it, 46.9 times as often as by chance
 - **[locust bean](../ingredients/locust-bean.md)**: 6 of our 47 recipes with crayfish have it, 42.6 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 33 of our 47 recipes with crayfish have it, 36.3 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 11 of our 47 recipes with crayfish have it, 35.8 times as often as by chance
 - **[smoked fish](../ingredients/smoked-fish.md)**: 4 of our 47 recipes with crayfish have it, 34.7 times as often as by chance
-- **[goat](../ingredients/goat.md)**: 3 of our 47 recipes with crayfish have it, 33.4 times as often as by chance
+- **[goat](../ingredients/goat.md)**: 3 of our 47 recipes with crayfish have it, 33.5 times as often as by chance
+- **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
+- **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[cajun seasoning](../ingredients/cajun-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[smoked sausage](../ingredients/smoked-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[artichoke](../ingredients/artichoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 3 of our own recipes
 - **[oregano](../ingredients/oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
@@ -67,18 +77,18 @@ Crayfish, raw (raw; same food).
 | Folate (B9) | 26 µg |
 | Vitamin B12 | 2.2 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 10030. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10030. A nutrient that is not listed is not known.
 
 ## Recipes (47)
 
-- [Okpo Ogede (Plantain Moi-Moi)](../../catalogue/recipes/o/okpo-ogede-plantain-moi-moi.md)
 - [Ata Ekuru (Ekuru Sauce)](../../catalogue/recipes/a/ata-ekuru-ekuru-sauce.md)
-- [Kwacoco (Cameroonian Steamed Taro Bundles)](../../catalogue/recipes/k/kwacoco-cameroonian-steamed-taro-bundles.md)
 - [Miyan Kuka (Baobab Leaf Soup)](../../catalogue/recipes/m/miyan-kuka-baobab-leaf-soup.md)
 - [Nigerian peper soup](../../catalogue/recipes/n/nigerian-peper-soup.md)
+- [Okpo Ogede (Plantain Moi-Moi)](../../catalogue/recipes/o/okpo-ogede-plantain-moi-moi.md)
 - [Ora Soup II](../../catalogue/recipes/o/ora-soup-ii.md)
 - [Ukazi Soup](../../catalogue/recipes/u/ukazi-soup.md)
 - [Agbugbu (Nigerian Pigeon Pea and Yam Porridge)](../../catalogue/recipes/a/agbugbu-nigerian-pigeon-pea-and-yam-porridge.md)
+- [Atama Soup](../../catalogue/recipes/a/atama-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

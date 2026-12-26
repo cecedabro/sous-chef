@@ -2,9 +2,13 @@
 
 *maïsmeel*, grain, pasta and bread. 
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 11 recipes with corn flour have it, 2.8 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 11 recipes with corn flour have it, 3.0 times as often as by chance
 
 ## Cuisines that use it most
 
@@ -12,7 +16,35 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Flour, corn (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.6 g |
+| Fat | 0.7 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 92 g |
+| Sugars | trace |
+| Sodium | 11 mg |
+| Calcium | 2 mg |
+| Iron | 0.1 mg |
+| Magnesium | 2 mg |
+| Potassium | 3 mg |
+| Zinc | 0.5 mg |
+| Iodine | trace |
+| Selenium | trace |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | trace |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.02 mg |
+| Vitamin B2 | trace |
+| Vitamin B3 | trace |
+| Vitamin B6 | trace |
+| Folate (B9) | 2 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-1045. A nutrient that is not listed is not known.
 
 ## Recipes (11)
 
@@ -22,8 +54,8 @@ Not known: no clear match in our nutrition table.
 - [Aadun (Nigerian Corn Flour with Palm Oil)](../../catalogue/recipes/a/aadun-nigerian-corn-flour-with-palm-oil.md)
 - [Posho (Ugandan Cornmeal Porridge)](../../catalogue/recipes/p/posho-ugandan-cornmeal-porridge.md)
 - [Mató de Pedralbes (Spanish Maize Custard)](../../catalogue/recipes/m/mato-de-pedralbes-spanish-maize-custard.md)
-- [Kokoro (Nigerian Cornmeal Snacks)](../../catalogue/recipes/k/kokoro-nigerian-cornmeal-snacks.md)
 - [Dambun Masara](../../catalogue/recipes/d/dambun-masara.md)
+- [Kokoro (Nigerian Cornmeal Snacks)](../../catalogue/recipes/k/kokoro-nigerian-cornmeal-snacks.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

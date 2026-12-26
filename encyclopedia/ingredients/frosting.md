@@ -1,0 +1,62 @@
+# frosting
+
+*glazuur*, baking and sweet. 
+
+## What it weighs
+
+tablespoon: about 8 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Frosting".
+
+## Safety
+
+- allergen: may contain milk
+
+## Goes with
+
+- **[cake mix](../ingredients/cake-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
+- **[candy](../ingredients/candy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[liquorice root](../ingredients/liquorice-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[chocolate sprinkles](../ingredients/chocolate-sprinkles.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[marzipan](../ingredients/marzipan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[egg white powder](../ingredients/egg-white-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## Nutrition per 100 g
+
+Frosting (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 100 g |
+| Sugars | 100 g |
+| Fibre | 0 g |
+| Salt | 0 g |
+| Calcium | 0 mg |
+| Iron | 0 mg |
+| Magnesium | 0 mg |
+| Potassium | 2 mg |
+| Zinc | 0 mg |
+| Iodine | 0 µg |
+| Selenium | 0 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 09.004. A nutrient that is not listed is not known.
+
+## Recipes (1)
+
+- [Cannoli](../../catalogue/recipes/c/cannoli.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

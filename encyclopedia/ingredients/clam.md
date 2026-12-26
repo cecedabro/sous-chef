@@ -2,6 +2,14 @@
 
 *venusschelp*, fish. 
 
+## What it is
+
+Common name for several kinds of bivalve molluscs. [Wikipedia](https://en.wikipedia.org/wiki/Clam) · [Wikidata Q1192868](https://www.wikidata.org/wiki/Q1192868)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
@@ -10,25 +18,25 @@
 
 ## Goes with
 
-- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 7 recipes with clam have it, 314.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 7 recipes with clam have it, 314.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[celery](../ingredients/celery.md)**: 3 of our 7 recipes with clam have it, 12.9 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 5 of our 7 recipes with clam have it, 11.5 times as often as by chance
-- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
+- **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[white wine](../ingredients/white-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[linguine](../ingredients/linguine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[monkfish](../ingredients/monkfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[aioli](../ingredients/aioli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[chorizo](../ingredients/chorizo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[plum tomato](../ingredients/plum-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[shrimp](../ingredients/shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[parsley](../ingredients/parsley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 491 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -61,7 +69,7 @@ Clam, raw (raw; same food).
 | Folate (B9) | 10.5 µg |
 | Vitamin B12 | 11.3 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 10017. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10017. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

@@ -1,0 +1,22 @@
+# maggi seasoning
+
+*maggi*, sauce and condiment. 
+
+## Safety
+
+- allergen: may contain celery
+- allergen: may contain gluten
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition tables.
+
+## Recipes (4)
+
+- [Nigerian Bean Porridge](../../catalogue/recipes/n/nigerian-bean-porridge.md)
+- [Sizzling Sisig (Filipino Pork Sauté)](../../catalogue/recipes/s/sizzling-sisig-filipino-pork-saute.md)
+- [Ndole (Cameroonian Bitter Leaf and Peanut Soup)](../../catalogue/recipes/n/ndole-cameroonian-bitter-leaf-and-peanut-soup.md)
+- [Roast Leg of Lamb with Gravy](../../catalogue/recipes/r/roast-leg-of-lamb-with-gravy.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

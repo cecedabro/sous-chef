@@ -2,24 +2,39 @@
 
 *kool*, vegetable. 
 
+## What it is
+
+Variety of plants. Latin: *Brassica oleracea var. capitata*. [Wikipedia](https://en.wikipedia.org/wiki/Cabbage) · [Wikidata Q35051](https://www.wikidata.org/wiki/Q35051)
+
+## What it weighs
+
+piece: about 1150 g, decilitre: about 35 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, white, Norwegian, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[gochujang](../ingredients/gochujang.md)**: 3 of our 46 recipes with cabbage have it, 47.8 times as often as by chance
-- **[bonito flakes](../ingredients/bonito-flakes.md)**: 3 of our 46 recipes with cabbage have it, 47.8 times as often as by chance
+- **[gochujang](../ingredients/gochujang.md)**: 3 of our 46 recipes with cabbage have it, 47.9 times as often as by chance
+- **[bonito flakes](../ingredients/bonito-flakes.md)**: 3 of our 46 recipes with cabbage have it, 47.9 times as often as by chance
 - **[beetroot](../ingredients/beetroot.md)**: 4 of our 46 recipes with cabbage have it, 39.9 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 46 recipes with cabbage have it, 17.3 times as often as by chance
-- **[sunflower oil](../ingredients/sunflower-oil.md)**: 3 of our 46 recipes with cabbage have it, 15.9 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 46 recipes with cabbage have it, 17.4 times as often as by chance
+- **[tabasco](../ingredients/tabasco.md)**: 3 of our 46 recipes with cabbage have it, 16.0 times as often as by chance
+- **[sunflower oil](../ingredients/sunflower-oil.md)**: 3 of our 46 recipes with cabbage have it, 16.0 times as often as by chance
 - **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 46 recipes with cabbage have it, 14.1 times as often as by chance
 - **[lettuce](../ingredients/lettuce.md)**: 4 of our 46 recipes with cabbage have it, 9.7 times as often as by chance
 - **[green bean](../ingredients/green-bean.md)**: 3 of our 46 recipes with cabbage have it, 9.6 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 21 of our 46 recipes with cabbage have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 46 recipes with cabbage have it, 6.6 times as often as by chance
-- **[dill](../ingredients/dill.md)**: 3 of our 46 recipes with cabbage have it, 6.1 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 10 of our 46 recipes with cabbage have it, 5.8 times as often as by chance
+- **[tomato sauce](../ingredients/tomato-sauce.md)**: 4 of our 46 recipes with cabbage have it, 7.6 times as often as by chance
+- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 46 recipes with cabbage have it, 6.7 times as often as by chance
 - **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 2 of our own recipes
 - **[corned beef](../ingredients/corned-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[beef bone](../ingredients/beef-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[bratwurst](../ingredients/bratwurst.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
@@ -40,36 +55,36 @@
 
 ## Nutrition per 100 g
 
-White cabbage, raw (raw; the closest food in the table).
+Cabbage, white, Norwegian, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.38 g |
-| Fat | 0.6 g |
-| Saturated fat | 0.27 g |
-| Carbohydrate | 4.63 g |
-| Sugars | 4.2 g |
-| Fibre | 3.5 g |
-| Salt | 0.033 g |
-| Calcium | 59 mg |
-| Iron | 0.3 mg |
-| Magnesium | 11 mg |
-| Potassium | 240 mg |
-| Zinc | 0.16 mg |
-| Iodine | below 20 µg |
-| Selenium | 20 µg |
-| Vitamin A | 0.21 µg |
+| Protein | 1.2 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 4.5 g |
+| Sugars | 4.5 g |
+| Fibre | 2 g |
+| Salt | 0 g |
+| Calcium | 48 mg |
+| Iron | 0.2 mg |
+| Magnesium | 12 mg |
+| Potassium | 250 mg |
+| Zinc | 0.1 mg |
+| Iodine | 0 µg |
+| Selenium | 0 µg |
+| Vitamin A | 0 µg |
 | Vitamin D | 0 µg |
-| Vitamin E | below 0.08 mg |
-| Vitamin K1 | 9.6 µg |
-| Vitamin C | 8.88 mg |
+| Vitamin E | 0 mg |
+| Vitamin C | 14 mg |
 | Vitamin B1 | 0.04 mg |
-| Vitamin B2 | below 0.01 mg |
+| Vitamin B2 | 0.08 mg |
 | Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.17 mg |
+| Vitamin B6 | 0.15 mg |
+| Folate (B9) | 23 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20116. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.037. A nutrient that is not listed is not known.
 
 ## Recipes (46)
 
@@ -77,10 +92,10 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20116.
 - [Cabbage Fufu](../../catalogue/recipes/c/cabbage-fufu.md)
 - [Nigerian Coleslaw](../../catalogue/recipes/n/nigerian-coleslaw.md)
 - [Rice and Cabbage Minestrone](../../catalogue/recipes/r/rice-and-cabbage-minestrone.md)
-- [Nilagang Baka (Boiled Beef and Vegetables in Broth)](../../catalogue/recipes/n/nilagang-baka-boiled-beef-and-vegetables-in-broth.md)
 - [Swedish Cabbage Soup (Kålsoppa)](../../catalogue/recipes/s/swedish-cabbage-soup-kalsoppa.md)
-- [Iguana Pozole](../../catalogue/recipes/i/iguana-pozole.md)
+- [Nilagang Baka (Boiled Beef and Vegetables in Broth)](../../catalogue/recipes/n/nilagang-baka-boiled-beef-and-vegetables-in-broth.md)
 - [Bigos (Polish Cabbage Meat Stew)](../../catalogue/recipes/b/bigos-polish-cabbage-meat-stew.md)
+- [Egg with Cabbage and Turkish Sausage](../../catalogue/recipes/e/egg-with-cabbage-and-turkish-sausage.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

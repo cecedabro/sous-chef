@@ -2,6 +2,18 @@
 
 *aardbei*, fruit. 
 
+## What it is
+
+Hybrid species in the rose family. Latin: *Fragaria × ananassa*. [Wikipedia](https://en.wikipedia.org/wiki/Strawberry) · [Nederlands](https://nl.wikipedia.org/wiki/Aardbei) · [Wikidata Q13158](https://www.wikidata.org/wiki/Q13158)
+
+## What it weighs
+
+decilitre: about 60 g, piece (small): about 10 g, piece (large): about 30 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Strawberries, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,29 +24,29 @@
 
 ## Goes with
 
-- **[ice cream](../ingredients/ice-cream.md)**: 4 of our 25 recipes with strawberry have it, 22.6 times as often as by chance
+- **[whipped cream](../ingredients/whipped-cream.md)**: 5 of our 25 recipes with strawberry have it, 33.4 times as often as by chance
 - **[peach](../ingredients/peach.md)**: 3 of our 25 recipes with strawberry have it, 22.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[orange](../ingredients/orange.md)**: 3 of our 25 recipes with strawberry have it, 12.6 times as often as by chance
-- **[ice](../ingredients/ice.md)**: 3 of our 25 recipes with strawberry have it, 10.7 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 4 of our 25 recipes with strawberry have it, 10.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[heavy cream](../ingredients/heavy-cream.md)**: 9 of our 25 recipes with strawberry have it, 9.4 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 4 of our 25 recipes with strawberry have it, 7.6 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 5 of our 25 recipes with strawberry have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[ice](../ingredients/ice.md)**: 3 of our 25 recipes with strawberry have it, 10.8 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 4 of our 25 recipes with strawberry have it, 7.4 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 25 recipes with strawberry have it, 5.0 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 5 of our 25 recipes with strawberry have it, 2.6 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 5 of our 25 recipes with strawberry have it, 1.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 25 recipes with strawberry have it, 1.6 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 25 recipes with strawberry have it, 4.9 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 5 of our 25 recipes with strawberry have it, 2.7 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 5 of our 25 recipes with strawberry have it, 1.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 25 recipes with strawberry have it, 1.7 times as often as by chance
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[raspberry](../ingredients/raspberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
-- **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[blackberry](../ingredients/blackberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[rhubarb](../ingredients/rhubarb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[fruit syrup](../ingredients/fruit-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[cake mix](../ingredients/cake-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[jam](../ingredients/jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[white chocolate](../ingredients/white-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[red currant](../ingredients/red-currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -67,7 +79,7 @@ Strawberry, raw (raw; same food).
 | Vitamin B6 | 0.04 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13014. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13014. A nutrient that is not listed is not known.
 
 ## Recipes (25)
 
@@ -76,9 +88,9 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13014.
 - [Fruity White Sangria](../../catalogue/recipes/f/fruity-white-sangria.md)
 - [Peach, Strawberry and Ice Cream Smoothie](../../catalogue/recipes/p/peach-strawberry-and-ice-cream-smoothie.md)
 - [Strawberry Frozen Yogurt](../../catalogue/recipes/s/strawberry-frozen-yogurt.md)
-- [Strawberry Hibiscus Beverage](../../catalogue/recipes/s/strawberry-hibiscus-beverage.md)
 - [Strawberry Italian Ice](../../catalogue/recipes/s/strawberry-italian-ice.md)
 - [Chocolate and Nut Covered Strawberries](../../catalogue/recipes/c/chocolate-and-nut-covered-strawberries.md)
+- [Fruit Ice Pops](../../catalogue/recipes/f/fruit-ice-pops.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

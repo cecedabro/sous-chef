@@ -2,6 +2,10 @@
 
 *vogelmuur*, wild plant. 
 
+## What it is
+
+Species of plant. Latin: *Stellaria media*. [Wikipedia](https://en.wikipedia.org/wiki/Stellaria_media) · [Nederlands](https://nl.wikipedia.org/wiki/Vogelmuur) · [Wikidata Q158711](https://www.wikidata.org/wiki/Q158711)
+
 ## In the wild
 
 [Stellaria media](../../catalogue/wild/stellaria-media.md), a common garden weed. Usually eaten: tops. *(draft)*
@@ -10,7 +14,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

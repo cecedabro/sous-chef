@@ -1,0 +1,22 @@
+# grappa
+
+*grappa*, drink and liquid. 
+
+## What it is
+
+Italian alcoholic beverage. [Wikipedia](https://en.wikipedia.org/wiki/Grappa) · [Nederlands](https://nl.wikipedia.org/wiki/Grappa_%28drank%29) · [Wikidata Q693078](https://www.wikidata.org/wiki/Q693078)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition tables.
+
+## Recipes (1)
+
+- [Puerto Rican Chicken Soup (Asopao)](../../catalogue/recipes/p/puerto-rican-chicken-soup-asopao.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

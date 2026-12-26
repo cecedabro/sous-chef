@@ -2,8 +2,21 @@
 
 *quinoa*, grain, pasta and bread. 
 
+## What it is
+
+Species of plant. Latin: *Chenopodium quinoa*. [Wikipedia](https://en.wikipedia.org/wiki/Quinoa) · [Nederlands](https://nl.wikipedia.org/wiki/Quinoa_%28plant%29) · [Wikidata Q139925](https://www.wikidata.org/wiki/Q139925)
+
+## What it weighs
+
+decilitre: about 70 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Quinoa, uncooked".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
+- **[amaranth](../ingredients/amaranth.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Nutrition per 100 g
@@ -33,7 +46,7 @@ Quinoa, raw (raw; same food).
 | Vitamin B6 | 0.49 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9340. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9340. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

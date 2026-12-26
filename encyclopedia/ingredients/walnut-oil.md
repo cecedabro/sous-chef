@@ -2,6 +2,18 @@
 
 *walnotenolie*, oil and fat. 
 
+## What it is
+
+Oil extracted from English walnuts. [Wikipedia](https://en.wikipedia.org/wiki/Walnut_oil) · [Nederlands](https://nl.wikipedia.org/wiki/Walnootolie) · [Wikidata Q1434098](https://www.wikidata.org/wiki/Q1434098)
+
+## What it weighs
+
+teaspoon: about 5 g, tablespoon: about 10 g, decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Oil, walnut".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains nut
@@ -11,8 +23,10 @@
 - **[walnut](../ingredients/walnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[endive](../ingredients/endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[raspberry vinegar](../ingredients/raspberry-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[radicchio](../ingredients/radicchio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[corn salad](../ingredients/corn-salad.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[champagne vinegar](../ingredients/champagne-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[beetroot](../ingredients/beetroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[jerusalem artichoke](../ingredients/jerusalem-artichoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
@@ -47,7 +61,7 @@ Walnut oil (as-sold; same food).
 | Vitamin B6 | 0 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 17220. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17220. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

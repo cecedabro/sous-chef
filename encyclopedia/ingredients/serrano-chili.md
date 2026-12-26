@@ -2,12 +2,19 @@
 
 *serranopeper*, vegetable. Family: serrano chili → chili pepper.
 
+## What it is
+
+Mexican variety of chili pepper. Latin: *Capsicum annuum ‘Serrano pepero ’*. [Wikipedia](https://en.wikipedia.org/wiki/Serrano_pepper) · [Nederlands](https://nl.wikipedia.org/wiki/Serranopeper) · [Wikidata Q617583](https://www.wikidata.org/wiki/Q617583)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 5 of our 9 recipes with serrano chili have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cilantro](../ingredients/cilantro.md)**: 5 of our 9 recipes with serrano chili have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[cumin](../ingredients/cumin.md)**: 3 of our 9 recipes with serrano chili have it, 4.7 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 3 of our 9 recipes with serrano chili have it, 2.1 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 9 recipes with serrano chili have it, 1.7 times as often as by chance
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
@@ -56,7 +63,7 @@ Chili pepper, raw (raw; borrowed from chili pepper).
 | Vitamin B6 | 0.51 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
 
 ## Recipes (9)
 

@@ -1,0 +1,34 @@
+# mushroom stock
+
+*paddenstoelenbouillon*, stock and soup. Family: mushroom stock → stock.
+
+## Nutrition per 100 g
+
+Broth or stock, meat and vegetables, dehydrated and reconstituted (as-sold; borrowed from stock).
+
+| What | Amount |
+|---|---|
+| Protein | 0.53 g |
+| Fat | 0.3 g |
+| Saturated fat | 0.13 g |
+| Carbohydrate | 0.24 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.82 g |
+| Calcium | 1 mg |
+| Iron | 0.1 mg |
+| Magnesium | 2 mg |
+| Potassium | 15 mg |
+| Selenium | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.06 mg |
+| Vitamin B2 | 0.01 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (B9) | 12 µg |
+| Vitamin B12 | 0.05 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25909. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

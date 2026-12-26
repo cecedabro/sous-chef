@@ -2,6 +2,10 @@
 
 *varkensgehakt*, meat. Family: ground pork → pork.
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -9,69 +13,69 @@
 
 ## Goes with
 
-- **[veal](../ingredients/veal.md)**: 3 of our 17 recipes with ground pork have it, 64.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 17 recipes with ground pork have it, 216.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 17 recipes with ground pork have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[ground beef](../ingredients/ground-beef.md)**: 4 of our 17 recipes with ground pork have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 17 recipes with ground pork have it, 5.1 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 17 recipes with ground pork have it, 5.0 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 17 recipes with ground pork have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[rice](../ingredients/rice.md)**: 3 of our 17 recipes with ground pork have it, 4.0 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 17 recipes with ground pork have it, 4.4 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 5 of our 17 recipes with ground pork have it, 3.5 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 7 of our 17 recipes with ground pork have it, 2.1 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 3 of our 17 recipes with ground pork have it, 1.6 times as often as by chance
+- **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[glass noodle](../ingredients/glass-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[black vinegar](../ingredients/black-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[spring roll wrapper](../ingredients/spring-roll-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[water chestnut](../ingredients/water-chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[venison](../ingredients/venison.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
-Pork, meat, cooked (average) (cooked; borrowed from pork).
+Pork, mince, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 29.4 g |
-| Fat | 9.89 g |
-| Saturated fat | 3.69 g |
-| Carbohydrate | 0.22 g |
+| Protein | 19.2 g |
+| Fat | 9.7 g |
+| Saturated fat | 3.57 g |
+| Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Fibre | 0 g |
-| Salt | 0.12 g |
-| Calcium | 9.97 mg |
-| Iron | 0.85 mg |
-| Magnesium | 28.4 mg |
-| Potassium | 385 mg |
-| Zinc | 2.44 mg |
-| Iodine | 6.41 µg |
-| Selenium | 16.2 µg |
-| Vitamin D | 0.5 µg |
-| Vitamin E | 0.11 mg |
-| Vitamin K1 | below 0.34 µg |
-| Vitamin C | 0.25 mg |
-| Vitamin B1 | 0.78 mg |
-| Vitamin B2 | 0.14 mg |
-| Vitamin B3 | 6.73 mg |
-| Vitamin B6 | 0.36 mg |
-| Folate (B9) | 7.14 µg |
-| Vitamin B12 | 0.57 µg |
+| Sodium | 66 mg |
+| Calcium | 7 mg |
+| Iron | 0.9 mg |
+| Magnesium | 20 mg |
+| Potassium | 390 mg |
+| Zinc | 2.4 mg |
+| Selenium | 12 µg |
+| Vitamin A | trace |
+| Vitamin D | 0.8 µg |
+| Vitamin E | 0.27 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.96 mg |
+| Vitamin B2 | 0.22 mg |
+| Vitamin B3 | 6.5 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (B9) | 2 µg |
+| Vitamin B12 | 0.5 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 28205. A nutrient that is not listed is not known.
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-606. A nutrient that is not listed is not known.
 
 ## Recipes (17)
 
-- [Pork Gyoza](../../catalogue/recipes/p/pork-gyoza.md)
 - [Lumpiang Shanghai (Filipino Pork Spring Rolls)](../../catalogue/recipes/l/lumpiang-shanghai-filipino-pork-spring-rolls.md)
+- [Pork Gyoza](../../catalogue/recipes/p/pork-gyoza.md)
 - [Swedish Meatballs I](../../catalogue/recipes/s/swedish-meatballs-i.md)
 - [Bulk Sausage](../../catalogue/recipes/b/bulk-sausage.md)
 - [Frikadeller (Danish Meatballs)](../../catalogue/recipes/f/frikadeller-danish-meatballs.md)
 - [Fuk-Thong Pad Khai (Thai Stir-Fried Pumpkin)](../../catalogue/recipes/f/fuk-thong-pad-khai-thai-stir-fried-pumpkin.md)
 - [Tokyo Pancake (Khanom Tokyo)](../../catalogue/recipes/t/tokyo-pancake-khanom-tokyo.md)
-- [Austrian Meatloaf (Faschierter Braten)](../../catalogue/recipes/a/austrian-meatloaf-faschierter-braten.md)
+- [Filipino-style Spaghetti](../../catalogue/recipes/f/filipino-style-spaghetti.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

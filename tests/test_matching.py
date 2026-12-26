@@ -3,7 +3,7 @@ import unittest
 from engine.matching import Matcher, load_list
 M = Matcher(load_list()[1])
 SURE = {
-    "4 ea. (24 ounces) wild salmon fillets with skin on one side": "salmon", "24 oz skin-on Coho salmon filets": "salmon",
+    "100 g chicken skin": "chicken-skin", "2 oz salmon roe": "salmon-roe", "1 cup cherry juice": "cherry-juice", "4 ea. (24 ounces) wild salmon fillets with skin on one side": "salmon", "24 oz skin-on Coho salmon filets": "salmon",
     "2 cloves garlic, minced": "garlic", "1 tsp ground cloves": "cloves", "1 lb boneless, skinless chicken breasts": "chicken-breast",
     "¾ cup half and half, lukewarm": "half-and-half", "1 or more jalapeño chiles": "jalapeno", "Juice of 2 limes": "lime-juice",
     "2 tbsp peanut butter": "peanut-butter", "1 cup coconut milk": "coconut-milk", "8 green chillies, chopped": "green-chili-pepper",
@@ -13,7 +13,7 @@ SURE = {
 EITHER = {
     "½ cup butter or margarine": {"butter", "margarine"}, "2 cups chicken or vegetable broth": {"chicken-stock", "vegetable-stock"},
     "1 cup rice or bulgur": {"rice", "bulgur"}}
-NOT_SURE = ["100 g chicken skin", "2 oz salmon roe", "duck fat potatoes", "1 can pea soup", "¼ cup chopped carrot, celery, etc.", "4 oz cubanelle peppers", "1 cup cherry juice", "2 cups almond cookies"]
+NOT_SURE = ["100 g chicken crackling", "2 oz salmon mousse", "duck fat potatoes", "1 can pea soup", "¼ cup chopped carrot, celery, etc.", "4 oz cubanelle peppers", "1 cup cherry compote", "2 cups almond cookies"]
 
 class MatcherTest(unittest.TestCase):
     def test_sure(self):

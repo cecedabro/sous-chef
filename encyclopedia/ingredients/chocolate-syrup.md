@@ -2,30 +2,78 @@
 
 *chocoladesaus*, baking and sweet. 
 
+## What it is
+
+Chocolate-flavored condiment. [Wikipedia](https://en.wikipedia.org/wiki/Chocolate_syrup) · [Nederlands](https://nl.wikipedia.org/wiki/Chocoladesiroop) · [Wikidata Q599901](https://www.wikidata.org/wiki/Q599901)
+
+## What it weighs
+
+tablespoon: about 17 g, decilitre: about 130 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sauce, chocolate, industrially made".
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain milk
 
 ## Goes with
 
-- **[heavy cream](../ingredients/heavy-cream.md)**: 6 of our 8 recipes with chocolate syrup have it, 19.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[milk](../ingredients/milk.md)**: 3 of our 8 recipes with chocolate syrup have it, 3.1 times as often as by chance
+- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 8 recipes with chocolate syrup have it, 62.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 8 recipes with chocolate syrup have it, 11.4 times as often as by chance
 - **[ice cream](../ingredients/ice-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
+- **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[chocolate milk](../ingredients/chocolate-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[malted milk powder](../ingredients/malted-milk-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[crème de menthe](../ingredients/creme-de-menthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[espresso](../ingredients/espresso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[coffee](../ingredients/coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[caramel sauce](../ingredients/caramel-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[fruit syrup](../ingredients/fruit-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[instant coffee](../ingredients/instant-coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[cream liqueur](../ingredients/cream-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Chocolate sauce, prepacked (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 2.16 g |
+| Fat | 5.1 g |
+| Saturated fat | 2.37 g |
+| Carbohydrate | 62.3 g |
+| Sugars | 48.9 g |
+| Fibre | 1.8 g |
+| Salt | 0.048 g |
+| Calcium | 16.7 mg |
+| Iron | 12 mg |
+| Magnesium | 54.6 mg |
+| Potassium | 364 mg |
+| Zinc | 0.77 mg |
+| Iodine | below 2.5 µg |
+| Selenium | below 2 µg |
+| Vitamin A | 9.25 µg |
+| Vitamin D | trace |
+| Vitamin E | below 0.1 mg |
+| Vitamin K1 | 1 µg |
+| Vitamin C | below 2 mg |
+| Vitamin B1 | 0.02 mg |
+| Vitamin B2 | 0.02 mg |
+| Vitamin B3 | 2.35 mg |
+| Vitamin B6 | 0.07 mg |
+| Vitamin B12 | below 0.1 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11300. A nutrient that is not listed is not known.
 
 ## Recipes (8)
 
 - [Chocolate Milk](../../catalogue/recipes/c/chocolate-milk.md)
 - [Banana Split I](../../catalogue/recipes/b/banana-split-i.md)
-- [Cappucino Mousse](../../catalogue/recipes/c/cappucino-mousse.md)
 - [Mascarpone Chocolate Sauce](../../catalogue/recipes/m/mascarpone-chocolate-sauce.md)
+- [Cappucino Mousse](../../catalogue/recipes/c/cappucino-mousse.md)
 - [Soft Boiled Meringues](../../catalogue/recipes/s/soft-boiled-meringues.md)
 - [Creamy Mascarpone Dessert](../../catalogue/recipes/c/creamy-mascarpone-dessert.md)
 - [Sweet Masa Bites with Hazelnut Chocolate Dipping Sauce](../../catalogue/recipes/s/sweet-masa-bites-with-hazelnut-chocolate-dipping-sauce.md)

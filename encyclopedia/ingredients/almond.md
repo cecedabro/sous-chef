@@ -2,41 +2,56 @@
 
 *amandel*, nut and seed. 
 
+## What it is
+
+Species of plant. Latin: *Prunus amygdalus*. [Wikipedia](https://en.wikipedia.org/wiki/Almond) · [Nederlands](https://nl.wikipedia.org/wiki/Amandelboom) · [Wikidata Q15545507](https://www.wikidata.org/wiki/Q15545507)
+
+## What it weighs
+
+decilitre: about 60 g, piece: about 1 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Almonds".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains nut
 
 ## Goes with
 
-- **[pistachio](../ingredients/pistachio.md)**: 12 of our 69 recipes with almond have it, 35.4 times as often as by chance
-- **[currant](../ingredients/currant.md)**: 8 of our 69 recipes with almond have it, 23.6 times as often as by chance
-- **[cashew](../ingredients/cashew.md)**: 8 of our 69 recipes with almond have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[date](../ingredients/date.md)**: 5 of our 69 recipes with almond have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[rosewater](../ingredients/rosewater.md)**: 3 of our 69 recipes with almond have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[saffron](../ingredients/saffron.md)**: 5 of our 69 recipes with almond have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[brandy](../ingredients/brandy.md)**: 3 of our 69 recipes with almond have it, 8.9 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 14 of our 69 recipes with almond have it, 8.4 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 9 of our 69 recipes with almond have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[ghee](../ingredients/ghee.md)**: 8 of our 69 recipes with almond have it, 6.5 times as often as by chance
-- **[orange](../ingredients/orange.md)**: 4 of our 69 recipes with almond have it, 6.1 times as often as by chance
-- **[pecan](../ingredients/pecan.md)**: 3 of our 69 recipes with almond have it, 5.9 times as often as by chance
+- **[pistachio](../ingredients/pistachio.md)**: 12 of our 55 recipes with almond have it, 44.5 times as often as by chance
+- **[sultana](../ingredients/sultana.md)**: 3 of our 55 recipes with almond have it, 33.4 times as often as by chance
+- **[cashew](../ingredients/cashew.md)**: 7 of our 55 recipes with almond have it, 19.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[currant](../ingredients/currant.md)**: 5 of our 55 recipes with almond have it, 18.6 times as often as by chance
+- **[date](../ingredients/date.md)**: 5 of our 55 recipes with almond have it, 17.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[rosewater](../ingredients/rosewater.md)**: 3 of our 55 recipes with almond have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[brandy](../ingredients/brandy.md)**: 3 of our 55 recipes with almond have it, 10.5 times as often as by chance
+- **[ghee](../ingredients/ghee.md)**: 8 of our 55 recipes with almond have it, 8.2 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 10 of our 55 recipes with almond have it, 7.9 times as often as by chance
+- **[saffron](../ingredients/saffron.md)**: 3 of our 55 recipes with almond have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[maple syrup](../ingredients/maple-syrup.md)**: 3 of our 55 recipes with almond have it, 7.2 times as often as by chance
+- **[orange](../ingredients/orange.md)**: 3 of our 55 recipes with almond have it, 5.7 times as often as by chance
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
-- **[ramen noodle](../ingredients/ramen-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[orange blossom water](../ingredients/orange-blossom-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
-- **[almond oil](../ingredients/almond-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
+- **[almond oil](../ingredients/almond-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[amaretto](../ingredients/amaretto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[marshmallow](../ingredients/marshmallow.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 3 of our own recipes
+- **[khoya](../ingredients/khoya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[whipped cream](../ingredients/whipped-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
-- [almond](../ingredients/almond.md) + [cashew](../ingredients/cashew.md) + [raisin](../ingredients/raisin.md): 5 recipes
-- [almond](../ingredients/almond.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 4 recipes
-- [almond](../ingredients/almond.md) + [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md): 4 recipes
-- [almond](../ingredients/almond.md) + [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md): 4 recipes
-- [almond](../ingredients/almond.md) + [apple](../ingredients/apple.md) + [raisin](../ingredients/raisin.md): 3 recipes
 - [almond](../ingredients/almond.md) + [cardamom](../ingredients/cardamom.md) + [cashew](../ingredients/cashew.md): 3 recipes
+- [almond](../ingredients/almond.md) + [cashew](../ingredients/cashew.md) + [pistachio](../ingredients/pistachio.md): 3 recipes
+- [almond](../ingredients/almond.md) + [cashew](../ingredients/cashew.md) + [raisin](../ingredients/raisin.md): 3 recipes
+- [almond](../ingredients/almond.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 3 recipes
+- [almond](../ingredients/almond.md) + [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md): 3 recipes
+- [almond](../ingredients/almond.md) + [cinnamon](../ingredients/cinnamon.md) + [pistachio](../ingredients/pistachio.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -78,18 +93,18 @@ Almond, with peel, no added salt (as-sold; same food).
 | Vitamin B6 | 0.07 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 15000. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15000. A nutrient that is not listed is not known.
 
-## Recipes (69)
+## Recipes (55)
 
 - [Almond Milk II](../../catalogue/recipes/a/almond-milk-ii.md)
 - [Almond Gambols](../../catalogue/recipes/a/almond-gambols.md)
 - [Candied Almonds (Brända mandlar)](../../catalogue/recipes/c/candied-almonds-branda-mandlar.md)
-- [Pralin](../../catalogue/recipes/p/pralin.md)
 - [Almond-Cowitch Matcha Smoothie](../../catalogue/recipes/a/almond-cowitch-matcha-smoothie.md)
 - [Almond Milk I](../../catalogue/recipes/a/almond-milk-i.md)
 - [Kulfi (South Asian Frozen Custard)](../../catalogue/recipes/k/kulfi-south-asian-frozen-custard.md)
 - [Nutty Brownie Bars](../../catalogue/recipes/n/nutty-brownie-bars.md)
+- [Sharbat bil Loz](../../catalogue/recipes/s/sharbat-bil-loz.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

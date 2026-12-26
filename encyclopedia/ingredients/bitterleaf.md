@@ -4,20 +4,20 @@
 
 ## Goes with
 
-- **[crayfish](../ingredients/crayfish.md)**: 4 of our 5 recipes with bitterleaf have it, 62.4 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 5 recipes with bitterleaf have it, 41.3 times as often as by chance
-- **[spinach](../ingredients/spinach.md)**: 3 of our 5 recipes with bitterleaf have it, 38.6 times as often as by chance
+- **[crayfish](../ingredients/crayfish.md)**: 4 of our 5 recipes with bitterleaf have it, 62.5 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 5 recipes with bitterleaf have it, 41.4 times as often as by chance
+- **[spinach](../ingredients/spinach.md)**: 3 of our 5 recipes with bitterleaf have it, 39.4 times as often as by chance
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (5)
 
 - [Miyan Shuwaka (Hausa Bitter Leaf Soup)](../../catalogue/recipes/m/miyan-shuwaka-hausa-bitter-leaf-soup.md)
 - [Egusi soup](../../catalogue/recipes/e/egusi-soup.md)
-- [Ndole (Cameroonian Bitter Leaf and Peanut Soup)](../../catalogue/recipes/n/ndole-cameroonian-bitter-leaf-and-peanut-soup.md)
 - [Ekwang (Cameroonian Taro Leaf Stew)](../../catalogue/recipes/e/ekwang-cameroonian-taro-leaf-stew.md)
+- [Ndole (Cameroonian Bitter Leaf and Peanut Soup)](../../catalogue/recipes/n/ndole-cameroonian-bitter-leaf-and-peanut-soup.md)
 - [Sauce Feuilles (Greens Stew)](../../catalogue/recipes/s/sauce-feuilles-greens-stew.md)
 
 ---

@@ -1,0 +1,80 @@
+# tamarind paste
+
+*tamarindepasta*, sauce and condiment. 
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Goes with
+
+- **[asafoetida](../ingredients/asafoetida.md)**: 4 of our 7 recipes with tamarind paste have it, 77.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 7 recipes with tamarind paste have it, 65.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 7 recipes with tamarind paste have it, 50.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[coconut](../ingredients/coconut.md)**: 3 of our 7 recipes with tamarind paste have it, 45.0 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 4 of our 7 recipes with tamarind paste have it, 13.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[cilantro](../ingredients/cilantro.md)**: 5 of our 7 recipes with tamarind paste have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 7 recipes with tamarind paste have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[cumin](../ingredients/cumin.md)**: 3 of our 7 recipes with tamarind paste have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 7 recipes with tamarind paste have it, 4.8 times as often as by chance
+- **[jaggery](../ingredients/jaggery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 1 of our own recipes
+- **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
+- **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
+- **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
+- **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
+- **[urad dal](../ingredients/urad-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[chile powder](../ingredients/chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
+- **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
+- **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+
+## In threes
+
+- [asafoetida](../ingredients/asafoetida.md) + [curry leaf](../ingredients/curry-leaf.md) + [tamarind paste](../ingredients/tamarind-paste.md): 4 recipes
+- [asafoetida](../ingredients/asafoetida.md) + [mustard seed](../ingredients/mustard-seed.md) + [tamarind paste](../ingredients/tamarind-paste.md): 4 recipes
+- [curry leaf](../ingredients/curry-leaf.md) + [mustard seed](../ingredients/mustard-seed.md) + [tamarind paste](../ingredients/tamarind-paste.md): 4 recipes
+- [asafoetida](../ingredients/asafoetida.md) + [cilantro](../ingredients/cilantro.md) + [tamarind paste](../ingredients/tamarind-paste.md): 3 recipes
+- [asafoetida](../ingredients/asafoetida.md) + [coriander seed](../ingredients/coriander-seed.md) + [tamarind paste](../ingredients/tamarind-paste.md): 3 recipes
+- [asafoetida](../ingredients/asafoetida.md) + [tamarind paste](../ingredients/tamarind-paste.md) + [turmeric](../ingredients/turmeric.md): 3 recipes
+
+## Cuisines that use it most
+
+- [indian](../cuisines/indian.md): in 6 of 179 recipes
+
+## Nutrition per 100 g
+
+Tamarind pulp, flesh only (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Protein | 3.2 g |
+| Fat | 0.3 g |
+| Carbohydrate | 64.5 g |
+| Sugars | 64.5 g |
+| Calcium | 110 mg |
+| Iron | 4.2 mg |
+| Potassium | 100 mg |
+| Vitamin A | 10 µg |
+| Vitamin D | 0 µg |
+| Vitamin C | 5 mg |
+| Vitamin B1 | 0.29 mg |
+| Vitamin B2 | 0.15 mg |
+| Vitamin B3 | 1.4 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-856. A nutrient that is not listed is not known.
+
+## Recipes (7)
+
+- [Onion Chutney](../../catalogue/recipes/o/onion-chutney.md)
+- [Coconut Chutney (South Indian)](../../catalogue/recipes/c/coconut-chutney-south-indian.md)
+- [Sindhi Spiced Fish](../../catalogue/recipes/s/sindhi-spiced-fish.md)
+- [Sambar II (Kerala/Tamil style)](../../catalogue/recipes/s/sambar-ii-kerala-tamil-style.md)
+- [Puliyodarai (South Indian Tamarind Rice)](../../catalogue/recipes/p/puliyodarai-south-indian-tamarind-rice.md)
+- [Rasam (Tamarind and Tomato Soup)](../../catalogue/recipes/r/rasam-tamarind-and-tomato-soup.md)
+- [Bhel Puri (Indian Puffed Rice and Vegetable Snack)](../../catalogue/recipes/b/bhel-puri-indian-puffed-rice-and-vegetable-snack.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

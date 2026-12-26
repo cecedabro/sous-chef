@@ -1,21 +1,25 @@
 # candied peel
 
-*sukade*, fruit. 
+*gekonfijte citrusschil*, fruit. 
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
 ## Goes with
 
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 1 of our own recipes
-- **[raisin](../ingredients/raisin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 2 of our own recipes
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 1 of our own recipes
+- **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 1 of our own recipes
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes
-- **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 2 of our own recipes
-- **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
-- **[cloves](../ingredients/cloves.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
+- **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
-- **[cane sugar](../ingredients/cane-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[demerara sugar](../ingredients/demerara-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[brown sugar](../ingredients/brown-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[baking soda](../ingredients/baking-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[almond](../ingredients/almond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -44,12 +48,11 @@ Candied orange peel (as-sold; same food).
 | Vitamin B6 | 0 mg |
 | Folate (B9) | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 31021. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31021. A nutrient that is not listed is not known.
 
-## Recipes (2)
+## Recipes (1)
 
 - [Christmas Cake](../../catalogue/recipes/c/christmas-cake.md)
-- [Mincemeat Tart](../../catalogue/recipes/m/mincemeat-tart.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

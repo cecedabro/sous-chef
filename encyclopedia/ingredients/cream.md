@@ -2,43 +2,49 @@
 
 *room*, dairy and egg. 
 
+## What it is
+
+Fatty dairy product. [Wikipedia](https://en.wikipedia.org/wiki/Cream) · [Nederlands](https://nl.wikipedia.org/wiki/Room_%28product%29) · [Wikidata Q13228](https://www.wikidata.org/wiki/Q13228)
+
+## Diet
+
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
 
 ## Goes with
 
-- **[date](../ingredients/date.md)**: 3 of our 63 recipes with cream have it, 9.2 times as often as by chance
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 5 of our 63 recipes with cream have it, 5.2 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 8 of our 63 recipes with cream have it, 4.6 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 5 of our 63 recipes with cream have it, 4.0 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 4 of our 63 recipes with cream have it, 3.6 times as often as by chance
-- **[corn](../ingredients/corn.md)**: 3 of our 63 recipes with cream have it, 3.6 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 7 of our 63 recipes with cream have it, 3.5 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 63 recipes with cream have it, 3.2 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 4 of our 63 recipes with cream have it, 3.0 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 4 of our 63 recipes with cream have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[cheese](../ingredients/cheese.md)**: 3 of our 63 recipes with cream have it, 2.9 times as often as by chance
-- **[ghee](../ingredients/ghee.md)**: 3 of our 63 recipes with cream have it, 2.7 times as often as by chance
+- **[date](../ingredients/date.md)**: 3 of our 52 recipes with cream have it, 11.2 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 5 of our 52 recipes with cream have it, 6.2 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 8 of our 52 recipes with cream have it, 5.6 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 5 of our 52 recipes with cream have it, 4.9 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 7 of our 52 recipes with cream have it, 4.2 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 4 of our 52 recipes with cream have it, 4.2 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 52 recipes with cream have it, 3.9 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 3 of our 52 recipes with cream have it, 3.9 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 4 of our 52 recipes with cream have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[yogurt](../ingredients/yogurt.md)**: 4 of our 52 recipes with cream have it, 3.6 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 3 of our 52 recipes with cream have it, 3.5 times as often as by chance
+- **[egg white](../ingredients/egg-white.md)**: 3 of our 52 recipes with cream have it, 3.0 times as often as by chance
+- **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
-- **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
-- **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
-- **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
-- **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
+- **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 3 of our own recipes
+- **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
-- **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 3 of our own recipes
+- **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[cashew](../ingredients/cashew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
-- **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 4 of 76 recipes
-- [british](../cuisines/british.md): in 3 of 82 recipes
-- [indian](../cuisines/indian.md): in 6 of 179 recipes
-- [italian](../cuisines/italian.md): in 4 of 136 recipes
+- [french](../cuisines/french.md): in 3 of 77 recipes
+- [indian](../cuisines/indian.md): in 4 of 179 recipes
 
 ## Nutrition per 100 g
 
@@ -70,18 +76,18 @@ Cream 30% fat, liquid, UHT (as-sold; same food).
 | Vitamin B6 | 0.02 mg |
 | Vitamin B12 | 0.28 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 19417. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19417. A nutrient that is not listed is not known.
 
-## Recipes (63)
+## Recipes (52)
 
 - [Chocolate Icing](../../catalogue/recipes/c/chocolate-icing.md)
 - [Chocolate Sandesh](../../catalogue/recipes/c/chocolate-sandesh.md)
 - [Strawberry Cream Pie](../../catalogue/recipes/s/strawberry-cream-pie.md)
-- [Agnolotti Pasta Soup (Agnolotti in Brodo)](../../catalogue/recipes/a/agnolotti-pasta-soup-agnolotti-in-brodo.md)
 - [Brown Sugar Icing](../../catalogue/recipes/b/brown-sugar-icing.md)
-- [Cappelletti Pasta Soup (Cappelletti in Brodo)](../../catalogue/recipes/c/cappelletti-pasta-soup-cappelletti-in-brodo.md)
 - [Jigarthanda Milk](../../catalogue/recipes/j/jigarthanda-milk.md)
 - [Stewed Oysters II](../../catalogue/recipes/s/stewed-oysters-ii.md)
+- [Breaded Fried Oysters](../../catalogue/recipes/b/breaded-fried-oysters.md)
+- [Chocolate Mousse](../../catalogue/recipes/c/chocolate-mousse.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

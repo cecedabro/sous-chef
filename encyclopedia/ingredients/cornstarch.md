@@ -2,36 +2,48 @@
 
 *maizena*, grain, pasta and bread. 
 
+## What it is
+
+Starch derived from the corn grain. [Wikipedia](https://en.wikipedia.org/wiki/Corn_starch) · [Nederlands](https://nl.wikipedia.org/wiki/Maïszetmeel) · [Wikidata Q3393961](https://www.wikidata.org/wiki/Q3393961)
+
+## What it weighs
+
+decilitre: about 60 g, tablespoon: about 9 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Corn starch".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 3 of our 84 recipes with cornstarch have it, 26.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[potato starch](../ingredients/potato-starch.md)**: 4 of our 84 recipes with cornstarch have it, 21.9 times as often as by chance
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 84 recipes with cornstarch have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[orange blossom water](../ingredients/orange-blossom-water.md)**: 3 of our 84 recipes with cornstarch have it, 13.1 times as often as by chance
 - **[mirin](../ingredients/mirin.md)**: 3 of our 84 recipes with cornstarch have it, 13.1 times as often as by chance
-- **[potato starch](../ingredients/potato-starch.md)**: 4 of our 84 recipes with cornstarch have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[orange blossom water](../ingredients/orange-blossom-water.md)**: 3 of our 84 recipes with cornstarch have it, 11.9 times as often as by chance
+- **[sherry](../ingredients/sherry.md)**: 4 of our 84 recipes with cornstarch have it, 10.3 times as often as by chance
 - **[light soy sauce](../ingredients/light-soy-sauce.md)**: 4 of our 84 recipes with cornstarch have it, 10.3 times as often as by chance
 - **[rosewater](../ingredients/rosewater.md)**: 3 of our 84 recipes with cornstarch have it, 10.1 times as often as by chance
 - **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 84 recipes with cornstarch have it, 10.1 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 8 of our 84 recipes with cornstarch have it, 9.4 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 7 of our 84 recipes with cornstarch have it, 9.3 times as often as by chance
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 5 of our 84 recipes with cornstarch have it, 9.1 times as often as by chance
-- **[sherry](../ingredients/sherry.md)**: 3 of our 84 recipes with cornstarch have it, 8.7 times as often as by chance
 - **[rice flour](../ingredients/rice-flour.md)**: 4 of our 84 recipes with cornstarch have it, 7.6 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
+- **[soy flour](../ingredients/soy-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[pork tenderloin](../ingredients/pork-tenderloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[peanut sauce](../ingredients/peanut-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[rump steak](../ingredients/rump-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[bell pepper](../ingredients/bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[chicken thigh](../ingredients/chicken-thigh.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[lamb](../ingredients/lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 23 of our own recipes
-- **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
-- **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 7 of 28 recipes
+- [chinese](../cuisines/chinese.md): in 7 of 29 recipes
 - [japanese](../cuisines/japanese.md): in 6 of 38 recipes
 - [thai](../cuisines/thai.md): in 3 of 36 recipes
 
@@ -66,7 +78,7 @@ Maize/corn starch (as-sold; same food).
 | Vitamin B6 | 0 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9510. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9510. A nutrient that is not listed is not known.
 
 ## Recipes (84)
 

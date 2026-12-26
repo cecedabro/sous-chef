@@ -2,6 +2,14 @@
 
 *ricotta*, dairy and egg. 
 
+## What it is
+
+Italian whey cheese. [Wikipedia](https://en.wikipedia.org/wiki/Ricotta) · [Nederlands](https://nl.wikipedia.org/wiki/Ricotta) · [Wikidata Q216781](https://www.wikidata.org/wiki/Q216781)
+
+## Diet
+
+vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
@@ -9,23 +17,28 @@
 ## Goes with
 
 - **[cottage cheese](../ingredients/cottage-cheese.md)**: 5 of our 28 recipes with ricotta have it, 43.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[mozzarella](../ingredients/mozzarella.md)**: 11 of our 28 recipes with ricotta have it, 26.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.62)
+- **[mozzarella](../ingredients/mozzarella.md)**: 11 of our 28 recipes with ricotta have it, 28.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.62)
 - **[parmesan](../ingredients/parmesan.md)**: 12 of our 28 recipes with ricotta have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[basil](../ingredients/basil.md)**: 9 of our 28 recipes with ricotta have it, 13.1 times as often as by chance
-- **[spinach](../ingredients/spinach.md)**: 5 of our 28 recipes with ricotta have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[spinach](../ingredients/spinach.md)**: 5 of our 28 recipes with ricotta have it, 11.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 6 of our 28 recipes with ricotta have it, 11.2 times as often as by chance
 - **[cream cheese](../ingredients/cream-cheese.md)**: 4 of our 28 recipes with ricotta have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[oregano](../ingredients/oregano.md)**: 6 of our 28 recipes with ricotta have it, 7.8 times as often as by chance
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: 3 of our 28 recipes with ricotta have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 6 of our 28 recipes with ricotta have it, 5.8 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 3 of our 28 recipes with ricotta have it, 4.8 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 20 of our 28 recipes with ricotta have it, 3.6 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 20 of our 28 recipes with ricotta have it, 3.7 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 28 recipes with ricotta have it, 2.9 times as often as by chance
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes
+- **[cannelloni](../ingredients/cannelloni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[shell pasta](../ingredients/shell-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[semolina](../ingredients/semolina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[orange blossom water](../ingredients/orange-blossom-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[durum flour](../ingredients/durum-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[ground turkey](../ingredients/ground-turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[sausage](../ingredients/sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[zucchini flower](../ingredients/zucchini-flower.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[italian sausage](../ingredients/italian-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 
 ## Cuisines that use it most
 
@@ -62,7 +75,7 @@ Ricotta cheese, from cow's milk (as-sold; same food).
 | Folate (B9) | 12 µg |
 | Vitamin B12 | 0.34 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 19585. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19585. A nutrient that is not listed is not known.
 
 ## Recipes (28)
 

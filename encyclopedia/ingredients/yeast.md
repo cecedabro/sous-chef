@@ -2,32 +2,40 @@
 
 *gist*, baking and sweet. 
 
+## What it is
+
+Unicellular fungus. [Wikipedia](https://en.wikipedia.org/wiki/Yeast) · [Nederlands](https://nl.wikipedia.org/wiki/Gist) · [Wikidata Q45422](https://www.wikidata.org/wiki/Q45422)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[black cumin](../ingredients/black-cumin.md)**: 3 of our 42 recipes with yeast have it, 65.5 times as often as by chance
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 42 recipes with yeast have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[semolina](../ingredients/semolina.md)**: 3 of our 42 recipes with yeast have it, 10.1 times as often as by chance
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 42 recipes with yeast have it, 8.4 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 4 of our 42 recipes with yeast have it, 3.9 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 3 of our 42 recipes with yeast have it, 3.8 times as often as by chance
-- **[egg white](../ingredients/egg-white.md)**: 3 of our 42 recipes with yeast have it, 3.7 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 17 of our 42 recipes with yeast have it, 3.3 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 5 of our 42 recipes with yeast have it, 3.3 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 26 of our 42 recipes with yeast have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 42 recipes with yeast have it, 3.0 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 5 of our 42 recipes with yeast have it, 2.0 times as often as by chance
+- **[black cumin](../ingredients/black-cumin.md)**: 3 of our 38 recipes with yeast have it, 72.5 times as often as by chance
+- **[semolina](../ingredients/semolina.md)**: 3 of our 38 recipes with yeast have it, 11.2 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 38 recipes with yeast have it, 9.4 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 4 of our 38 recipes with yeast have it, 4.5 times as often as by chance
+- **[egg white](../ingredients/egg-white.md)**: 3 of our 38 recipes with yeast have it, 4.1 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 5 of our 38 recipes with yeast have it, 3.6 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 38 recipes with yeast have it, 3.3 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 14 of our 38 recipes with yeast have it, 3.3 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 22 of our 38 recipes with yeast have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[baking powder](../ingredients/baking-powder.md)**: 5 of our 38 recipes with yeast have it, 2.2 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 38 recipes with yeast have it, 1.9 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 38 recipes with yeast have it, 1.6 times as often as by chance
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[irish moss](../ingredients/irish-moss.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[malt extract](../ingredients/malt-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[milk powder](../ingredients/milk-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[buttermilk](../ingredients/buttermilk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[sourdough starter](../ingredients/sourdough-starter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[millet flour](../ingredients/millet-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-
-## Cuisines that use it most
-
-- [british](../cuisines/british.md): in 3 of 82 recipes
+- **[ascorbic acid](../ingredients/ascorbic-acid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -61,18 +69,18 @@ Baker's yeast, fresh (raw; same food).
 | Folate (B9) | 785 µg |
 | Vitamin B12 | 0.01 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11010. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11010. A nutrient that is not listed is not known.
 
-## Recipes (42)
+## Recipes (38)
 
 - [Preparing Yeast](../../catalogue/recipes/p/preparing-yeast.md)
 - [Duonos Gira (Lithuanian Rye Drink)](../../catalogue/recipes/d/duonos-gira-lithuanian-rye-drink.md)
-- [Lahoh (Spongy Flatbread) I](../../catalogue/recipes/l/lahoh-spongy-flatbread-i.md)
 - [No-Knead Bread](../../catalogue/recipes/n/no-knead-bread.md)
-- [North Staffordshire Oatcakes](../../catalogue/recipes/n/north-staffordshire-oatcakes.md)
 - [Saj Bread III](../../catalogue/recipes/s/saj-bread-iii.md)
 - [Taboon Bread](../../catalogue/recipes/t/taboon-bread.md)
 - [Cheese and Bacon Rolls](../../catalogue/recipes/c/cheese-and-bacon-rolls.md)
+- [Chocolate and Banana Bread](../../catalogue/recipes/c/chocolate-and-banana-bread.md)
+- [Kubaneh (Yemenite Pull-Apart Bread)](../../catalogue/recipes/k/kubaneh-yemenite-pull-apart-bread.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

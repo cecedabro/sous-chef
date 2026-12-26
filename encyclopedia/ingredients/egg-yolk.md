@@ -2,6 +2,18 @@
 
 *eidooier*, dairy and egg. 
 
+## What it is
+
+Part of an egg which feeds the developing embryo (for egg yolks from chickens specifically use Q14523825). [Wikipedia](https://en.wikipedia.org/wiki/Yolk) · [Nederlands](https://nl.wikipedia.org/wiki/Dooier) · [Wikidata Q181409](https://www.wikidata.org/wiki/Q181409)
+
+## What it weighs
+
+decilitre: about 100 g, piece: about 18 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Egg yolk, raw".
+
+## Diet
+
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains egg
@@ -9,25 +21,26 @@
 
 ## Goes with
 
-- **[mascarpone](../ingredients/mascarpone.md)**: 7 of our 101 recipes with egg yolk have it, 14.9 times as often as by chance
-- **[cornbread](../ingredients/cornbread.md)**: 4 of our 101 recipes with egg yolk have it, 14.5 times as often as by chance
+- **[vanilla powder](../ingredients/vanilla-powder.md)**: 3 of our 101 recipes with egg yolk have it, 21.8 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 7 of our 101 recipes with egg yolk have it, 15.0 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 4 of our 101 recipes with egg yolk have it, 14.6 times as often as by chance
 - **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 6 of our 101 recipes with egg yolk have it, 13.6 times as often as by chance
-- **[graham cracker](../ingredients/graham-cracker.md)**: 3 of our 101 recipes with egg yolk have it, 12.1 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 3 of our 101 recipes with egg yolk have it, 10.9 times as often as by chance
 - **[chocolate](../ingredients/chocolate.md)**: 5 of our 101 recipes with egg yolk have it, 8.3 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 24 of our 101 recipes with egg yolk have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[rum](../ingredients/rum.md)**: 3 of our 101 recipes with egg yolk have it, 7.8 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 23 of our 101 recipes with egg yolk have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[cream](../ingredients/cream.md)**: 8 of our 101 recipes with egg yolk have it, 5.6 times as often as by chance
 - **[condensed milk](../ingredients/condensed-milk.md)**: 4 of our 101 recipes with egg yolk have it, 5.0 times as often as by chance
-- **[cream](../ingredients/cream.md)**: 8 of our 101 recipes with egg yolk have it, 4.6 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: 9 of our 101 recipes with egg yolk have it, 4.5 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 10 of our 101 recipes with egg yolk have it, 4.3 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 10 of our 101 recipes with egg yolk have it, 4.2 times as often as by chance
-- **[jam](../ingredients/jam.md)**: 4 of our 101 recipes with egg yolk have it, 4.1 times as often as by chance
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
+- **[whole milk](../ingredients/whole-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[cake flour](../ingredients/cake-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Cuisines that use it most
 
 - [austrian](../cuisines/austrian.md): in 3 of 32 recipes
-- [french](../cuisines/french.md): in 6 of 76 recipes
+- [french](../cuisines/french.md): in 6 of 77 recipes
 - [italian](../cuisines/italian.md): in 6 of 136 recipes
 
 ## Nutrition per 100 g
@@ -62,18 +75,18 @@ Egg yolk, raw (raw; same food).
 | Folate (B9) | 159 µg |
 | Vitamin B12 | 3.03 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 22002. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 22002. A nutrient that is not listed is not known.
 
 ## Recipes (101)
 
 - [Crème Anglaise](../../catalogue/recipes/c/creme-anglaise.md)
 - [Crème Brûlée III](../../catalogue/recipes/c/creme-brulee-iii.md)
-- [Soup alla Lombarda](../../catalogue/recipes/s/soup-alla-lombarda.md)
 - [Albanian Meat with Walnuts](../../catalogue/recipes/a/albanian-meat-with-walnuts.md)
 - [Coconut Cream and Pound Cake with Moscatel (Bienmesabe)](../../catalogue/recipes/c/coconut-cream-and-pound-cake-with-moscatel-bienmesabe.md)
 - [Crème Brûlée I](../../catalogue/recipes/c/creme-brulee-i.md)
 - [Egg Soda](../../catalogue/recipes/e/egg-soda.md)
 - [Key Lime Meringue Pie](../../catalogue/recipes/k/key-lime-meringue-pie.md)
+- [Lemon Icing](../../catalogue/recipes/l/lemon-icing.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

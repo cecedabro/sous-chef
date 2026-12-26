@@ -2,6 +2,14 @@
 
 *witte ui*, vegetable. Family: white onion → onion.
 
+## What it is
+
+Onion cultivar. [Wikipedia](https://en.wikipedia.org/wiki/White_onion) · [Wikidata Q7995660](https://www.wikidata.org/wiki/Q7995660)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[capers](../ingredients/capers.md)**: 3 of our 25 recipes with white onion have it, 20.0 times as often as by chance
@@ -18,9 +26,12 @@
 - **[cumin](../ingredients/cumin.md)**: 4 of our 25 recipes with white onion have it, 2.3 times as often as by chance
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[guajillo chile](../ingredients/guajillo-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[serrano chili](../ingredients/serrano-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[poblano](../ingredients/poblano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[queso fresco](../ingredients/queso-fresco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[pasilla chile](../ingredients/pasilla-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## In threes
@@ -58,7 +69,7 @@ Onion, raw (raw; the closest food in the table).
 | Vitamin B6 | 0.1 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20034. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20034. A nutrient that is not listed is not known.
 
 ## Recipes (25)
 
@@ -67,9 +78,9 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20034.
 - [Risotto ai Funghi](../../catalogue/recipes/r/risotto-ai-funghi.md)
 - [Marinated Cucumbers and Onions](../../catalogue/recipes/m/marinated-cucumbers-and-onions.md)
 - [Tortilla Española](../../catalogue/recipes/t/tortilla-espanola.md)
-- [Beef Tongue with Chiles, Corn and Tomato (Lengua de Res)](../../catalogue/recipes/b/beef-tongue-with-chiles-corn-and-tomato-lengua-de-res.md)
 - [Musakhan (Palestinian Spiced Chicken)](../../catalogue/recipes/m/musakhan-palestinian-spiced-chicken.md)
 - [Pork Braised with Garlic and Onions of Indonesia (Babi Kecap)](../../catalogue/recipes/p/pork-braised-with-garlic-and-onions-of-indonesia-babi-kecap.md)
+- [Beef Tongue with Chiles, Corn and Tomato (Lengua de Res)](../../catalogue/recipes/b/beef-tongue-with-chiles-corn-and-tomato-lengua-de-res.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

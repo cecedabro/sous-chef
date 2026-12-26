@@ -2,32 +2,44 @@
 
 *fijne kristalsuiker*, baking and sweet. Family: caster sugar → sugar.
 
+## What it is
+
+Very fine sugar. [Wikidata Q3502834](https://www.wikidata.org/wiki/Q3502834)
+
+## What it weighs
+
+teaspoon: about 5 g, piece: about 2 g, tablespoon: about 13 g, decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sugar, white, caster sugar, cube sugar".
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 20 of our 72 recipes with caster sugar have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 20 of our 72 recipes with caster sugar have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
 - **[cake flour](../ingredients/cake-flour.md)**: 4 of our 72 recipes with caster sugar have it, 20.4 times as often as by chance
-- **[golden syrup](../ingredients/golden-syrup.md)**: 4 of our 72 recipes with caster sugar have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[golden syrup](../ingredients/golden-syrup.md)**: 4 of our 72 recipes with caster sugar have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[gelatin](../ingredients/gelatin.md)**: 3 of our 72 recipes with caster sugar have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[raspberry](../ingredients/raspberry.md)**: 3 of our 72 recipes with caster sugar have it, 13.9 times as often as by chance
 - **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 72 recipes with caster sugar have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[egg white](../ingredients/egg-white.md)**: 14 of our 72 recipes with caster sugar have it, 10.2 times as often as by chance
 - **[chocolate](../ingredients/chocolate.md)**: 4 of our 72 recipes with caster sugar have it, 9.3 times as often as by chance
-- **[jam](../ingredients/jam.md)**: 5 of our 72 recipes with caster sugar have it, 7.3 times as often as by chance
 - **[condensed milk](../ingredients/condensed-milk.md)**: 4 of our 72 recipes with caster sugar have it, 7.0 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 16 of our 72 recipes with caster sugar have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[egg yolk](../ingredients/egg-yolk.md)**: 9 of our 72 recipes with caster sugar have it, 4.5 times as often as by chance
+- **[jam](../ingredients/jam.md)**: 3 of our 72 recipes with caster sugar have it, 6.4 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 12 of our 72 recipes with caster sugar have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 16 of our own recipes
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
+- **[passion fruit juice](../ingredients/passion-fruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[graham cracker](../ingredients/graham-cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
-- **[raisin](../ingredients/raisin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[sparkling water](../ingredients/sparkling-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[custard](../ingredients/custard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 
 ## Cuisines that use it most
 
@@ -35,7 +47,7 @@
 
 ## Nutrition per 100 g
 
-Sugar, white (as-sold; borrowed from sugar).
+Sugar, white (as-sold; same food).
 
 | What | Amount |
 |---|---|
@@ -64,7 +76,7 @@ Sugar, white (as-sold; borrowed from sugar).
 | Vitamin B6 | 0 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 31016. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31016. A nutrient that is not listed is not known.
 
 ## Recipes (72)
 

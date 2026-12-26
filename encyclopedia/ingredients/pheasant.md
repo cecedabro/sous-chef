@@ -1,0 +1,50 @@
+# pheasant
+
+*fazant*, meat. 
+
+## What it is
+
+Bird in family Phasianidae. [Wikipedia](https://en.wikipedia.org/wiki/Pheasant) · [Wikidata Q214169](https://www.wikidata.org/wiki/Q214169)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+
+## Nutrition per 100 g
+
+Pheasant, meat, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 23.2 g |
+| Fat | 3.73 g |
+| Saturated fat | 1.27 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.097 g |
+| Calcium | 14.3 mg |
+| Iron | 1.22 mg |
+| Magnesium | 20.3 mg |
+| Potassium | 261 mg |
+| Zinc | 1.02 mg |
+| Iodine | 5 µg |
+| Selenium | 14 µg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 5.83 mg |
+| Vitamin B1 | 0.075 mg |
+| Vitamin B2 | 0.16 mg |
+| Vitamin B3 | 6.36 mg |
+| Vitamin B6 | 0.72 mg |
+| Folate (B9) | 6.5 µg |
+| Vitamin B12 | 0.82 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36401. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

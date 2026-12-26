@@ -2,26 +2,44 @@
 
 *peterselie*, herb. 
 
+## What it is
+
+Species of flowering plant in the celery family Apiaceae cultivated as an herb. Latin: *Petroselinum crispum*. [Wikipedia](https://en.wikipedia.org/wiki/Parsley) · [Nederlands](https://nl.wikipedia.org/wiki/Peterselie) · [Wikidata Q25284](https://www.wikidata.org/wiki/Q25284)
+
+## What it weighs
+
+decilitre: about 12 g, teaspoon: about 1 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Parsley, herb, Norwegian, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
+- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 306 recipes with parsley have it, 12.0 times as often as by chance
 - **[berbere](../ingredients/berbere.md)**: 17 of our 306 recipes with parsley have it, 9.3 times as often as by chance
 - **[bulgur](../ingredients/bulgur.md)**: 6 of our 306 recipes with parsley have it, 9.0 times as often as by chance
 - **[injera](../ingredients/injera.md)**: 4 of our 306 recipes with parsley have it, 8.0 times as often as by chance
 - **[kalamata olive](../ingredients/kalamata-olive.md)**: 3 of our 306 recipes with parsley have it, 7.2 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 8 of our 306 recipes with parsley have it, 6.0 times as often as by chance
-- **[feta](../ingredients/feta.md)**: 8 of our 306 recipes with parsley have it, 5.6 times as often as by chance
-- **[celery seed](../ingredients/celery-seed.md)**: 5 of our 306 recipes with parsley have it, 5.4 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 8 of our 306 recipes with parsley have it, 5.7 times as often as by chance
+- **[feta](../ingredients/feta.md)**: 8 of our 306 recipes with parsley have it, 5.7 times as often as by chance
+- **[celery seed](../ingredients/celery-seed.md)**: 5 of our 306 recipes with parsley have it, 5.5 times as often as by chance
 - **[marjoram](../ingredients/marjoram.md)**: 9 of our 306 recipes with parsley have it, 5.1 times as often as by chance
 - **[chives](../ingredients/chives.md)**: 11 of our 306 recipes with parsley have it, 5.1 times as often as by chance
-- **[veal](../ingredients/veal.md)**: 4 of our 306 recipes with parsley have it, 4.8 times as often as by chance
-- **[fish stock](../ingredients/fish-stock.md)**: 4 of our 306 recipes with parsley have it, 4.8 times as often as by chance
 - **[cauliflower](../ingredients/cauliflower.md)**: 6 of our 306 recipes with parsley have it, 4.8 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 22 of our 306 recipes with parsley have it, 4.7 times as often as by chance
+- **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[cuttlefish](../ingredients/cuttlefish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[grana padano](../ingredients/grana-padano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[razor clam](../ingredients/razor-clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[beef shank](../ingredients/beef-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[veal shank](../ingredients/veal-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[pecorino](../ingredients/pecorino.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[piquillo pepper](../ingredients/piquillo-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
-- **[chestnut](../ingredients/chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
@@ -34,14 +52,14 @@
 
 ## In spice mixes and flavour bases
 
-[Bouquet garni](../mixes/w-bouquet-garni.md), [Chermoula](../mixes/w-chermoula.md), [Chimichurri](../mixes/w-chimichurri.md), [Epis](../mixes/w-epis.md), [Fines herbes](../mixes/w-fines-herbes.md), [Gremolata](../mixes/w-gremolata.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Homemade Fines Herbes](../mixes/h-homemade-fines-herbes.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Khmeli suneli](../mixes/w-khmeli-suneli.md), [Mirepoix](../mixes/w-mirepoix.md), [Persillade](../mixes/w-persillade.md), [Seafood Marinade](../mixes/s-seafood-marinade.md), [Seasoned Salt I](../mixes/s-seasoned-salt-i.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sofrito](../mixes/w-sofrito.md), [Spice mix](../mixes/w-spice-mix.md), [Tatbila](../mixes/w-tatbila.md), [Vegeta (condiment)](../mixes/w-vegeta-condiment.md), [Zhug](../mixes/w-zhug.md)
+[Bouquet garni](../mixes/w-bouquet-garni.md), [Chermoula](../mixes/w-chermoula.md), [Chimichurri](../mixes/w-chimichurri.md), [Epis](../mixes/w-epis.md), [Fines herbes](../mixes/w-fines-herbes.md), [Gremolata](../mixes/w-gremolata.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Homemade Fines Herbes](../mixes/h-homemade-fines-herbes.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Khmeli suneli](../mixes/w-khmeli-suneli.md), [Persillade](../mixes/w-persillade.md), [Seafood Marinade](../mixes/s-seafood-marinade.md), [Seasoned Salt I](../mixes/s-seasoned-salt-i.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sofrito](../mixes/w-sofrito.md), [Tatbila](../mixes/w-tatbila.md), [Vegeta (condiment)](../mixes/w-vegeta-condiment.md), [Zhug](../mixes/w-zhug.md)
 
 ## Cuisines that use it most
 
 - [ethiopian](../cuisines/ethiopian.md): in 24 of 36 recipes
 - [egyptian](../cuisines/egyptian.md): in 11 of 26 recipes
 - [italian](../cuisines/italian.md): in 25 of 136 recipes
-- [french](../cuisines/french.md): in 12 of 76 recipes
+- [french](../cuisines/french.md): in 12 of 77 recipes
 - [spanish](../cuisines/spanish.md): in 4 of 26 recipes
 
 ## Nutrition per 100 g
@@ -75,7 +93,7 @@ Parsley, fresh (raw; same food).
 | Vitamin B6 | 0.09 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11014. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11014. A nutrient that is not listed is not known.
 
 ## Recipes (306)
 

@@ -2,6 +2,14 @@
 
 *gerookte zalm*, fish. 
 
+## What it is
+
+Smoked food. [Wikipedia](https://en.wikipedia.org/wiki/Smoked_salmon) · [Wikidata Q2302413](https://www.wikidata.org/wiki/Q2302413)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
@@ -18,16 +26,20 @@
 ## Goes with
 
 - **[egg](../ingredients/egg.md)**: 3 of our 7 recipes with smoked salmon have it, 2.2 times as often as by chance
+- **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
+- **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
+- **[bagel](../ingredients/bagel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[crème fraîche](../ingredients/creme-fraiche.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[capers](../ingredients/capers.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[chives](../ingredients/chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[horseradish sauce](../ingredients/horseradish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 491 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -61,12 +73,12 @@ Salmon, smoked (as-sold; same food).
 | Folate (B9) | 10 µg |
 | Vitamin B12 | 3.35 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 26037. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26037. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 
-- [Manx Smoked Salmon](../../catalogue/recipes/m/manx-smoked-salmon.md)
 - [Portable Eggs Benedict](../../catalogue/recipes/p/portable-eggs-benedict.md)
+- [Manx Smoked Salmon](../../catalogue/recipes/m/manx-smoked-salmon.md)
 - [Smoked Salmon Dip](../../catalogue/recipes/s/smoked-salmon-dip.md)
 - [Basic Omelet](../../catalogue/recipes/b/basic-omelet.md)
 - [Smoked Salmon Ravioli Filling](../../catalogue/recipes/s/smoked-salmon-ravioli-filling.md)

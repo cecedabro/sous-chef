@@ -2,6 +2,18 @@
 
 *grapefruitsap*, fruit. 
 
+## What it is
+
+Fruit juice from grapefruits. [Wikipedia](https://en.wikipedia.org/wiki/Grapefruit_juice) · [Wikidata Q1138468](https://www.wikidata.org/wiki/Q1138468)
+
+## What it weighs
+
+decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Grapefruit juice".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,6 +24,9 @@
 
 ## Goes with
 
+- **[campari](../ingredients/campari.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[elderflower liqueur](../ingredients/elderflower-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[tonic water](../ingredients/tonic-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[cranberry juice](../ingredients/cranberry-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -53,7 +68,7 @@ Grapefruit juice, fresh (raw; same food).
 | Folate (B9) | 10 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 2025. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 2025. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

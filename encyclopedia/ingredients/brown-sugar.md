@@ -2,22 +2,34 @@
 
 *bruine basterdsuiker*, baking and sweet. 
 
+## What it weighs
+
+tablespoon: about 10 g, decilitre: about 70 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sugar, brown".
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[mixed spice](../ingredients/mixed-spice.md)**: 7 of our 202 recipes with brown sugar have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[rhubarb](../ingredients/rhubarb.md)**: 4 of our 202 recipes with brown sugar have it, 8.1 times as often as by chance
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 5 of our 202 recipes with brown sugar have it, 7.6 times as often as by chance
-- **[rolled oats](../ingredients/rolled-oats.md)**: 22 of our 202 recipes with brown sugar have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[mixed fruit](../ingredients/mixed-fruit.md)**: 4 of our 202 recipes with brown sugar have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: 7 of our 202 recipes with brown sugar have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[pear](../ingredients/pear.md)**: 3 of our 202 recipes with brown sugar have it, 6.8 times as often as by chance
-- **[pecan](../ingredients/pecan.md)**: 10 of our 202 recipes with brown sugar have it, 6.7 times as often as by chance
-- **[pork loin](../ingredients/pork-loin.md)**: 6 of our 202 recipes with brown sugar have it, 6.4 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 13 of our 202 recipes with brown sugar have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[baking soda](../ingredients/baking-soda.md)**: 39 of our 202 recipes with brown sugar have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[orange zest](../ingredients/orange-zest.md)**: 7 of our 202 recipes with brown sugar have it, 5.1 times as often as by chance
+- **[mixed spice](../ingredients/mixed-spice.md)**: 7 of our 203 recipes with brown sugar have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[rhubarb](../ingredients/rhubarb.md)**: 4 of our 203 recipes with brown sugar have it, 8.0 times as often as by chance
+- **[rolled oats](../ingredients/rolled-oats.md)**: 21 of our 203 recipes with brown sugar have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 5 of our 203 recipes with brown sugar have it, 7.5 times as often as by chance
+- **[mixed fruit](../ingredients/mixed-fruit.md)**: 4 of our 203 recipes with brown sugar have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: 5 of our 203 recipes with brown sugar have it, 7.0 times as often as by chance
+- **[pear](../ingredients/pear.md)**: 3 of our 203 recipes with brown sugar have it, 6.8 times as often as by chance
+- **[pecan](../ingredients/pecan.md)**: 10 of our 203 recipes with brown sugar have it, 6.7 times as often as by chance
+- **[molasses](../ingredients/molasses.md)**: 14 of our 203 recipes with brown sugar have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[pork loin](../ingredients/pork-loin.md)**: 6 of our 203 recipes with brown sugar have it, 6.4 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 3 of our 203 recipes with brown sugar have it, 5.4 times as often as by chance
+- **[corn syrup](../ingredients/corn-syrup.md)**: 6 of our 203 recipes with brown sugar have it, 5.4 times as often as by chance
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
-- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 10 of our own recipes
+- **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[cooking apple](../ingredients/cooking-apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[quick oats](../ingredients/quick-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 9 of our own recipes
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 3 of our own recipes
 
 ## In spice mixes and flavour bases
@@ -27,7 +39,7 @@
 ## Cuisines that use it most
 
 - [british](../cuisines/british.md): in 8 of 82 recipes
-- [american](../cuisines/american.md): in 46 of 491 recipes
+- [american](../cuisines/american.md): in 46 of 492 recipes
 - [thai](../cuisines/thai.md): in 3 of 36 recipes
 
 ## Nutrition per 100 g
@@ -61,13 +73,13 @@ Sugar, brown (as-sold; same food).
 | Vitamin B6 | 0.041 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 31017. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31017. A nutrient that is not listed is not known.
 
-## Recipes (202)
+## Recipes (203)
 
-- [Hot Peach Drink](../../catalogue/recipes/h/hot-peach-drink.md)
 - [Rooibos Tea](../../catalogue/recipes/r/rooibos-tea.md)
 - [Basic Flapjacks](../../catalogue/recipes/b/basic-flapjacks.md)
+- [Hot Peach Drink](../../catalogue/recipes/h/hot-peach-drink.md)
 - [Quick Finnish Lemon Mead (Sima)](../../catalogue/recipes/q/quick-finnish-lemon-mead-sima.md)
 - [Turon (Filipino Plantain Spring Rolls)](../../catalogue/recipes/t/turon-filipino-plantain-spring-rolls.md)
 - [Baked Beans](../../catalogue/recipes/b/baked-beans.md)

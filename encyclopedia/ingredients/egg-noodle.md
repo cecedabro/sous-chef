@@ -11,6 +11,7 @@
 
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[soy sauce](../ingredients/soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[tuna](../ingredients/tuna.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -22,7 +23,35 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Noodles, egg, dried, raw (dried; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 12 g |
+| Fat | 2 g |
+| Saturated fat | 0.31 g |
+| Carbohydrate | 72.6 g |
+| Sugars | 1.7 g |
+| Sodium | 500 mg |
+| Calcium | 73 mg |
+| Iron | 2.65 mg |
+| Magnesium | 49 mg |
+| Potassium | 378 mg |
+| Zinc | 1.3 mg |
+| Iodine | 6 µg |
+| Selenium | 16 µg |
+| Vitamin A | 11 µg |
+| Vitamin D | 0.2 µg |
+| Vitamin E | 0.53 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.12 mg |
+| Vitamin B2 | 0.02 mg |
+| Vitamin B3 | 3.3 mg |
+| Vitamin B6 | 0.15 mg |
+| Folate (B9) | 19 µg |
+| Vitamin B12 | trace |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-719. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

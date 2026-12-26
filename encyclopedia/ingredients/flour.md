@@ -2,41 +2,53 @@
 
 *bloem*, grain, pasta and bread. 
 
+## What it is
+
+Powder which is made by grinding cereal grains. [Wikipedia](https://en.wikipedia.org/wiki/Flour) · [Nederlands](https://nl.wikipedia.org/wiki/Meel) · [Wikidata Q36465](https://www.wikidata.org/wiki/Q36465)
+
+## What it weighs
+
+tablespoon: about 9 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Wheat flour, organic".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
 
 ## Goes with
 
-- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 720 recipes with flour have it, 4.5 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 51 of our 720 recipes with flour have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[blueberry](../ingredients/blueberry.md)**: 5 of our 720 recipes with flour have it, 4.2 times as often as by chance
-- **[baking soda](../ingredients/baking-soda.md)**: 109 of our 720 recipes with flour have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[quark](../ingredients/quark.md)**: 4 of our 720 recipes with flour have it, 4.1 times as often as by chance
-- **[dry yeast](../ingredients/dry-yeast.md)**: 58 of our 720 recipes with flour have it, 4.0 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 174 of our 720 recipes with flour have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[marzipan](../ingredients/marzipan.md)**: 3 of our 720 recipes with flour have it, 3.8 times as often as by chance
-- **[black cumin](../ingredients/black-cumin.md)**: 3 of our 720 recipes with flour have it, 3.8 times as often as by chance
-- **[buttermilk](../ingredients/buttermilk.md)**: 31 of our 720 recipes with flour have it, 3.8 times as often as by chance
-- **[lard](../ingredients/lard.md)**: 13 of our 720 recipes with flour have it, 3.5 times as often as by chance
-- **[almond extract](../ingredients/almond-extract.md)**: 7 of our 720 recipes with flour have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[rice milk](../ingredients/rice-milk.md)**: 3 of our 723 recipes with flour have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[eel](../ingredients/eel.md)**: 3 of our 723 recipes with flour have it, 5.1 times as often as by chance
+- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 723 recipes with flour have it, 4.4 times as often as by chance
+- **[fresh yeast](../ingredients/fresh-yeast.md)**: 6 of our 723 recipes with flour have it, 4.4 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 110 of our 723 recipes with flour have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[shortening](../ingredients/shortening.md)**: 51 of our 723 recipes with flour have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[blueberry](../ingredients/blueberry.md)**: 5 of our 723 recipes with flour have it, 4.2 times as often as by chance
+- **[quark](../ingredients/quark.md)**: 4 of our 723 recipes with flour have it, 4.1 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 58 of our 723 recipes with flour have it, 4.0 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 175 of our 723 recipes with flour have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[marzipan](../ingredients/marzipan.md)**: 3 of our 723 recipes with flour have it, 3.8 times as often as by chance
+- **[black cumin](../ingredients/black-cumin.md)**: 3 of our 723 recipes with flour have it, 3.8 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 16 of our own recipes
-- **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 11 of our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[raisin](../ingredients/raisin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 25 of our own recipes
+- **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[seasoned salt](../ingredients/seasoned-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 3 of our own recipes
 - **[milk powder](../ingredients/milk-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
-- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 34 of our own recipes
-- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 9 of our own recipes
+- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 27 of our own recipes
+- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 7 of our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 6 of our own recipes
 - **[pork belly](../ingredients/pork-belly.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 
 ## Cuisines that use it most
 
 - [austrian](../cuisines/austrian.md): in 21 of 32 recipes
-- [french](../cuisines/french.md): in 26 of 76 recipes
+- [french](../cuisines/french.md): in 26 of 77 recipes
 
 ## Nutrition per 100 g
 
@@ -69,9 +81,9 @@ Wheat flour, type 55 (for bread) (as-sold; same food).
 | Vitamin B6 | 0.054 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9436. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9436. A nutrient that is not listed is not known.
 
-## Recipes (720)
+## Recipes (723)
 
 - [Beurre Manié](../../catalogue/recipes/b/beurre-manie.md)
 - [Cake Pan Goop](../../catalogue/recipes/c/cake-pan-goop.md)

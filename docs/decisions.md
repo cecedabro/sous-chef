@@ -53,9 +53,12 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 46 | 2026-12-26 | Safety gets its own folder, [safety/](../safety/README.md), with official sources only: Dutch first, then EU. No USDA | His words: "use real confirmed sources, I prefer dutch and european regulatory things" | Agreed |
 | 47 | 2026-12-26 | No more work on scores and percentages for recipes. What exists of 42 stays | His words: "we dont need to nerd out on random scores" | Agreed, narrows 42 |
 | 48 | 2026-12-26 | The encyclopedia of spice combinations and flavour mixes comes first, to learn from and for the AI | His wish | Agreed, first version built |
-| 49 | 2026-12-26 | Every ingredient has a nutrient profile in the data model. No match = "not known" | His wish | Agreed. 420 of 776 filled, from the French CIQUAL table |
-| 50 | 2026-12-26 | Wild herbs and weeds ("onkruid") are part of the ingredient list | His wish | Agreed, 54 plants |
+| 49 | 2026-12-26 | Every ingredient has a nutrient profile in the data model. No match = "not known" | His wish | Agreed. 1,187 of 1,726 filled, see 53 |
+| 50 | 2026-12-26 | Wild herbs and weeds ("onkruid") are part of the ingredient list | His wish | Agreed, 63 plants |
 | 51 | 2026-12-26 | The app never tells you a wild plant is the right one, and never suggests comfrey, borage, cow parsley or hogweed | Mistakes can kill; NVIC and BfR warn for it | Proposed |
+| 52 | 2026-12-26 | A big ingredient list, linked to real sources: nutrition, weight, what it is, allergens | His wish | Agreed, built: 1,726 ingredients |
+| 53 | 2026-12-26 | Nutrition comes from the French table, else the Norwegian, else the British. One profile = one table, never mixed | Tables count some nutrients in different ways; mixed numbers would look exact and be wrong | Proposed |
+| 54 | 2026-12-26 | Volunteers (Open Food Facts, Wikidata) may add a warning, never take one away or call something free from | A label or a person decides, not a wiki | Proposed |
 
 ## Still open
 
@@ -72,6 +75,6 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | Step | State |
 |---|---|
 | 0. Mock-up | Version 3 in [mockup/](../mockup/README.md): the drawn kitchen in five art styles. After five wilder styles with real examples his shortlist is old master, woodblock print or realistic |
-| 1. Foundation | Ingredient list: first version, 86% of lines matched with confidence, goal 95%. The rest not started |
+| 1. Foundation | Ingredient list: second version, 88% of lines matched with confidence, goal 95%. The rest not started |
 | Engine | Built: data layout, taste, nutrition, safety rules, the salmon evening (step B), ideas, [encyclopedia](../encyclopedia/README.md). Next: bread as the second test (step C) |
 | 2 to 7 | Not started |

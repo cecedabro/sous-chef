@@ -2,6 +2,14 @@
 
 *brie*, dairy and egg. Family: brie → cheese.
 
+## What it is
+
+Soft cow's-milk cheese named after Brie, the French region from which it originated. [Wikipedia](https://en.wikipedia.org/wiki/Brie) · [Nederlands](https://nl.wikipedia.org/wiki/Brie_%28kaas%29) · [Wikidata Q193411](https://www.wikidata.org/wiki/Q193411)
+
+## Diet
+
+vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
@@ -16,6 +24,8 @@
 
 ## Goes with
 
+- **[cranberry sauce](../ingredients/cranberry-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[fig jam](../ingredients/fig-jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[baguette](../ingredients/baguette.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[puff pastry](../ingredients/puff-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
@@ -51,7 +61,7 @@ Brie cheese, from cow's milk (as-sold; same food).
 | Folate (B9) | 69.6 µg |
 | Vitamin B12 | 0.76 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 12020. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12020. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

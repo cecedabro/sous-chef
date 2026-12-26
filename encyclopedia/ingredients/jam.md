@@ -2,6 +2,14 @@
 
 *jam*, baking and sweet. 
 
+## What it is
+
+Preparations of fruits. [Wikipedia](https://en.wikipedia.org/wiki/Fruit_preserves) · [Wikidata Q74048276](https://www.wikidata.org/wiki/Q74048276)
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,47 +20,60 @@
 
 ## Goes with
 
-- **[cornbread](../ingredients/cornbread.md)**: 4 of our 35 recipes with jam have it, 41.9 times as often as by chance
-- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 3 of our 35 recipes with jam have it, 19.6 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 5 of our 35 recipes with jam have it, 11.4 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 4 of our 35 recipes with jam have it, 7.8 times as often as by chance
-- **[bread](../ingredients/bread.md)**: 3 of our 35 recipes with jam have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[caster sugar](../ingredients/caster-sugar.md)**: 5 of our 35 recipes with jam have it, 7.3 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 8 of our 35 recipes with jam have it, 7.2 times as often as by chance
-- **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 35 recipes with jam have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[apple](../ingredients/apple.md)**: 4 of our 35 recipes with jam have it, 5.9 times as often as by chance
-- **[cream cheese](../ingredients/cream-cheese.md)**: 3 of our 35 recipes with jam have it, 5.5 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 7 of our 35 recipes with jam have it, 5.2 times as often as by chance
-- **[egg white](../ingredients/egg-white.md)**: 3 of our 35 recipes with jam have it, 4.5 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 4 of our 24 recipes with jam have it, 61.2 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 4 of our 24 recipes with jam have it, 61.2 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 24 recipes with jam have it, 10.0 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 3 of our 24 recipes with jam have it, 8.3 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 24 recipes with jam have it, 7.9 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 24 recipes with jam have it, 6.4 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 5 of our 24 recipes with jam have it, 3.4 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 24 recipes with jam have it, 3.3 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 24 recipes with jam have it, 2.9 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 13 of our 24 recipes with jam have it, 2.8 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 11 of our 24 recipes with jam have it, 2.3 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 24 recipes with jam have it, 2.0 times as often as by chance
+- **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
-- **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[raspberry](../ingredients/raspberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
-- **[marzipan](../ingredients/marzipan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[almond paste](../ingredients/almond-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[custard](../ingredients/custard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[peanut butter](../ingredients/peanut-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
+- **[whole wheat bread](../ingredients/whole-wheat-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[pork loin](../ingredients/pork-loin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
-
-## Cuisines that use it most
-
-- [austrian](../cuisines/austrian.md): in 4 of 32 recipes
-- [british](../cuisines/british.md): in 4 of 82 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Jam or marmalade, miscellaneaous fruits, sugar content unknown, (average) (as-sold; same food).
 
-## Recipes (35)
+| What | Amount |
+|---|---|
+| Protein | 0.36 g |
+| Fat | 0.27 g |
+| Saturated fat | 0.068 g |
+| Carbohydrate | 57.1 g |
+| Sugars | 55.7 g |
+| Fibre | 1.34 g |
+| Salt | 0.015 g |
+| Calcium | 12.5 mg |
+| Iron | 0.18 mg |
+| Magnesium | 6.4 mg |
+| Potassium | 88.8 mg |
+| Zinc | 0.068 mg |
+| Vitamin A | 3.2 µg |
+| Vitamin C | 15.2 mg |
+| Vitamin B2 | 0.0074 mg |
+| Vitamin B3 | 0.062 mg |
+| Vitamin B6 | 0.018 mg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30999. A nutrient that is not listed is not known.
+
+## Recipes (24)
 
 - [Jam Sandwich](../../catalogue/recipes/j/jam-sandwich.md)
-- [Eton Mess Easter Sharing Eggs](../../catalogue/recipes/e/eton-mess-easter-sharing-eggs.md)
 - [Peanut Butter and Jelly Sandwich](../../catalogue/recipes/p/peanut-butter-and-jelly-sandwich.md)
 - [Microwave Applesauce](../../catalogue/recipes/m/microwave-applesauce.md)
 - [Apple BBQ Sauce](../../catalogue/recipes/a/apple-bbq-sauce.md)
-- [Raspberry Scones](../../catalogue/recipes/r/raspberry-scones.md)
 - [Welsh Fruit Bread (Bara Brith) II](../../catalogue/recipes/w/welsh-fruit-bread-bara-brith-ii.md)
-- [Jam Roly-Poly](../../catalogue/recipes/j/jam-roly-poly.md)
+- [Pastries Filled with Jam (Marmeladetascherl)](../../catalogue/recipes/p/pastries-filled-with-jam-marmeladetascherl.md)
+- [Thumbprint Jam Cookies](../../catalogue/recipes/t/thumbprint-jam-cookies.md)
+- [Hilda Rolls](../../catalogue/recipes/h/hilda-rolls.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -10,7 +10,7 @@ Source: [Sharena sol](../../catalogue/mixes/sharena-sol.md). A script picked the
 - [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md): shares salt, paprika, thyme
 - [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md): shares salt, paprika, thyme
 - [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md): shares salt, paprika, thyme
-- [Gochujang](../mixes/w-gochujang.md): shares salt, savory
+- [Adobo](../mixes/w-adobo.md): shares salt, paprika
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,44 +2,74 @@
 
 *rijstwijn*, drink and liquid. 
 
+## What it is
+
+Alcoholic beverage from fermented rice. [Wikipedia](https://en.wikipedia.org/wiki/Rice_wine) · [Nederlands](https://nl.wikipedia.org/wiki/Rijstwijn) · [Wikidata Q1142986](https://www.wikidata.org/wiki/Q1142986)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain gluten
 
 ## Goes with
 
-- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 7 recipes with rice wine have it, 19.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[ginger](../ingredients/ginger.md)**: 4 of our 7 recipes with rice wine have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 7 recipes with rice wine have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 7 recipes with rice wine have it, 11.7 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 7 recipes with rice wine have it, 3.7 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
-- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 2 of our own recipes
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 4 recipes with rice wine have it, 21.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 4 recipes with rice wine have it, 20.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[doubanjiang](../ingredients/doubanjiang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[peanut oil](../ingredients/peanut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[thai chili](../ingredients/thai-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[yellow bean sauce](../ingredients/yellow-bean-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
-- **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
-- **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[fermented black bean](../ingredients/fermented-black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[rock sugar](../ingredients/rock-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 6 of 28 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 29 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Sake or rice wine (as-sold; same food).
 
-## Recipes (7)
+| What | Amount |
+|---|---|
+| Protein | 0 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.005 g |
+| Calcium | 5 mg |
+| Iron | 0.1 mg |
+| Magnesium | 6 mg |
+| Potassium | 25 mg |
+| Zinc | 0.02 mg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
 
-- [Char Siu (Chinese BBQ pork)](../../catalogue/recipes/c/char-siu-chinese-bbq-pork.md)
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1026. A nutrient that is not listed is not known.
+
+## Recipes (4)
+
 - [Steamed Pork With Mustard Greens](../../catalogue/recipes/s/steamed-pork-with-mustard-greens.md)
-- [Taro Fish](../../catalogue/recipes/t/taro-fish.md)
-- [Hongshao Rou (Red Braised Pork Belly)](../../catalogue/recipes/h/hongshao-rou-red-braised-pork-belly.md)
 - [Mapo Tofu](../../catalogue/recipes/m/mapo-tofu.md)
 - [Black Bean Stir-Fry](../../catalogue/recipes/b/black-bean-stir-fry.md)
 - [Kung Pao Chicken](../../catalogue/recipes/k/kung-pao-chicken.md)

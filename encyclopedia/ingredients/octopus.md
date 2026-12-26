@@ -2,6 +2,14 @@
 
 *octopus*, fish. 
 
+## What it is
+
+Order of molluscs. Latin: *Octopoda*. [Wikipedia](https://en.wikipedia.org/wiki/Octopus) · [Nederlands](https://nl.wikipedia.org/wiki/Octopoda) · [Wikidata Q40152](https://www.wikidata.org/wiki/Q40152)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
@@ -40,7 +48,7 @@ Octopus, common, raw (raw; same food).
 | Folate (B9) | 14 µg |
 | Vitamin B12 | 15 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 10018. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10018. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,27 +2,35 @@
 
 *bruiswater*, drink and liquid. 
 
+## What it is
+
+Water containing dissolved carbon dioxide gas and intended for drinking. [Wikipedia](https://en.wikipedia.org/wiki/Carbonated_water) · [Nederlands](https://nl.wikipedia.org/wiki/Sodawater) · [Wikidata Q264554](https://www.wikidata.org/wiki/Q264554)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[orange](../ingredients/orange.md)**: 5 of our 25 recipes with sparkling water have it, 21.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[lime juice](../ingredients/lime-juice.md)**: 7 of our 25 recipes with sparkling water have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[lime](../ingredients/lime.md)**: 3 of our 25 recipes with sparkling water have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[mint](../ingredients/mint.md)**: 3 of our 25 recipes with sparkling water have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[lime](../ingredients/lime.md)**: 3 of our 25 recipes with sparkling water have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[mint](../ingredients/mint.md)**: 4 of our 25 recipes with sparkling water have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[lemon](../ingredients/lemon.md)**: 6 of our 25 recipes with sparkling water have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 25 recipes with sparkling water have it, 2.9 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 25 recipes with sparkling water have it, 2.7 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 25 recipes with sparkling water have it, 2.8 times as often as by chance
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[white grape juice](../ingredients/white-grape-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[campari](../ingredients/campari.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[zucchini flower](../ingredients/zucchini-flower.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[spearmint](../ingredients/spearmint.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[pisco](../ingredients/pisco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[rice flour](../ingredients/rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[sparkling wine](../ingredients/sparkling-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[grapefruit juice](../ingredients/grapefruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[ginger ale](../ingredients/ginger-ale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -54,7 +62,7 @@ Mineral sparkling water, bottled (average) (as-sold; same food).
 | Vitamin B6 | 0 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 18046. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18046. A nutrient that is not listed is not known.
 
 ## Recipes (25)
 
@@ -63,9 +71,9 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 18046.
 - [Jamaican Sorrel Soda](../../catalogue/recipes/j/jamaican-sorrel-soda.md)
 - [Orange Soda I](../../catalogue/recipes/o/orange-soda-i.md)
 - [Orange Soda II](../../catalogue/recipes/o/orange-soda-ii.md)
-- [Prickly Pear Soda](../../catalogue/recipes/p/prickly-pear-soda.md)
 - [Soda from Extract](../../catalogue/recipes/s/soda-from-extract.md)
-- [Sparkling Lemonade with Fresh Herbs](../../catalogue/recipes/s/sparkling-lemonade-with-fresh-herbs.md)
+- [Cherry Soda](../../catalogue/recipes/c/cherry-soda.md)
+- [Cream Soda](../../catalogue/recipes/c/cream-soda.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,6 +2,10 @@
 
 *nigellazaad*, spice. 
 
+## What it is
+
+Genus of plants. Latin: *Nigella*. [Wikipedia](https://en.wikipedia.org/wiki/Nigella) · [Nederlands](https://nl.wikipedia.org/wiki/Nigelle) · [Wikidata Q161065](https://www.wikidata.org/wiki/Q161065)
+
 ## Goes with
 
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
@@ -17,11 +21,11 @@
 
 ## In spice mixes and flavour bases
 
-[Berbere](../mixes/w-berbere.md), [Panch phoron](../mixes/w-panch-phoron.md), [Spice mix](../mixes/w-spice-mix.md)
+[Berbere](../mixes/w-berbere.md), [Panch phoron](../mixes/w-panch-phoron.md)
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (4)
 

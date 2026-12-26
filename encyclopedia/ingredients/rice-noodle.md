@@ -2,55 +2,64 @@
 
 *rijstnoedels*, grain, pasta and bread. 
 
+## What it is
+
+Noodles that are made from rice. [Wikipedia](https://en.wikipedia.org/wiki/Rice_noodles) · [Wikidata Q1322949](https://www.wikidata.org/wiki/Q1322949)
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 2 of our own recipes
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
-- **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[dried shrimp](../ingredients/dried-shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[peanut](../ingredients/peanut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[peanut](../ingredients/peanut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[yellow curry paste](../ingredients/yellow-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[mint](../ingredients/mint.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[spring roll wrapper](../ingredients/spring-roll-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[chili pepper](../ingredients/chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
-Rice vermicelli, dry, raw (dried; same food).
+Noodles, rice, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 7.44 g |
-| Fat | 1 g |
-| Saturated fat | 0.3 g |
-| Carbohydrate | 80.5 g |
-| Sugars | trace |
-| Fibre | 1.2 g |
-| Salt | 0.03 g |
-| Calcium | 14.2 mg |
-| Iron | below 1 mg |
-| Magnesium | 13 mg |
-| Potassium | 20.3 mg |
-| Zinc | 1.3 mg |
-| Iodine | below 10 µg |
-| Selenium | below 5 µg |
-| Vitamin A | 2.08 µg |
-| Vitamin E | below 0.1 mg |
-| Vitamin B1 | below 0.05 mg |
-| Vitamin B2 | below 0.05 mg |
-| Vitamin B3 | below 0.05 mg |
-| Vitamin B6 | below 0.05 mg |
-| Folate (B9) | 10 µg |
+| Protein | 6 g |
+| Fat | 0.6 g |
+| Saturated fat | 0.2 g |
+| Carbohydrate | 82.2 g |
+| Sugars | 0.6 g |
+| Fibre | 2 g |
+| Salt | 0.5 g |
+| Calcium | 18 mg |
+| Iron | 0.7 mg |
+| Magnesium | 12 mg |
+| Potassium | 30 mg |
+| Zinc | 0.7 mg |
+| Iodine | 3 µg |
+| Selenium | 15 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.1 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.03 mg |
+| Vitamin B2 | 0.02 mg |
+| Vitamin B3 | 0.2 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (B9) | 3 µg |
+| Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9900. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.331. A nutrient that is not listed is not known.
 
-## Recipes (4)
+## Recipes (2)
 
-- [Mohingha (Burmese Fish Noodle Soup)](../../catalogue/recipes/m/mohingha-burmese-fish-noodle-soup.md)
-- [Summer Rolls](../../catalogue/recipes/s/summer-rolls.md)
 - [Pad Thai](../../catalogue/recipes/p/pad-thai.md)
 - [Vietnamese Rice Noodle and Beef Soup (Bún bò Huế)](../../catalogue/recipes/v/vietnamese-rice-noodle-and-beef-soup-bun-bo-hue.md)
 

@@ -2,46 +2,59 @@
 
 *asperge*, vegetable. 
 
+## What it is
+
+Species of edible plant. Latin: *Asparagus officinalis*. [Wikipedia](https://en.wikipedia.org/wiki/Asparagus) · [Nederlands](https://nl.wikipedia.org/wiki/Asperge) · [Wikidata Q28367](https://www.wikidata.org/wiki/Q28367)
+
+## What it weighs
+
+piece: about 16 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Asparagus, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[olive oil](../ingredients/olive-oil.md)**: 5 of our 7 recipes with asparagus have it, 4.6 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 3 of our 7 recipes with asparagus have it, 2.2 times as often as by chance
+- **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 - **[risotto rice](../ingredients/risotto-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
-Asparagus, canned, drained (tinned; same food).
+Asparagus, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.57 g |
-| Fat | 0.65 g |
-| Saturated fat | 0.15 g |
-| Carbohydrate | 1.2 g |
-| Sugars | 1.03 g |
-| Fibre | 1.55 g |
-| Salt | 0.72 g |
-| Calcium | 16 mg |
-| Iron | 1.83 mg |
-| Magnesium | 10 mg |
-| Potassium | 172 mg |
-| Zinc | 0.4 mg |
-| Iodine | 0.53 µg |
-| Selenium | 0.97 µg |
-| Vitamin A | 41.1 µg |
+| Protein | 2.2 g |
+| Fat | 0.1 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 2 g |
+| Sugars | 1.9 g |
+| Fibre | 2 g |
+| Salt | 0 g |
+| Calcium | 24 mg |
+| Iron | 2.1 mg |
+| Magnesium | 14 mg |
+| Potassium | 202 mg |
+| Zinc | 0.5 mg |
+| Iodine | 0.2 µg |
+| Selenium | 1 µg |
+| Vitamin A | 73 µg |
 | Vitamin D | 0 µg |
-| Vitamin E | 1.22 mg |
-| Vitamin K1 | 41.3 µg |
-| Vitamin C | 18.4 mg |
-| Vitamin B1 | 0.061 mg |
-| Vitamin B2 | 0.1 mg |
-| Vitamin B3 | 0.95 mg |
-| Vitamin B6 | 0.11 mg |
+| Vitamin E | 1.1 mg |
+| Vitamin C | 6 mg |
+| Vitamin B1 | 0.14 mg |
+| Vitamin B2 | 0.14 mg |
+| Vitamin B3 | 1 mg |
+| Vitamin B6 | 0.09 mg |
+| Folate (B9) | 52 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20076. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.012. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

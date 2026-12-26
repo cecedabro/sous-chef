@@ -2,6 +2,14 @@
 
 *rundergehakt*, meat. Family: ground beef → beef.
 
+## What it is
+
+Finely chopped beef. [Wikipedia](https://en.wikipedia.org/wiki/Ground_beef) · [Wikidata Q3408258](https://www.wikidata.org/wiki/Q3408258)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -17,32 +25,35 @@
 
 ## Goes with
 
-- **[lamb](../ingredients/lamb.md)**: 6 of our 82 recipes with ground beef have it, 16.8 times as often as by chance
+- **[pepper jack](../ingredients/pepper-jack.md)**: 3 of our 82 recipes with ground beef have it, 19.2 times as often as by chance
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: 7 of our 82 recipes with ground beef have it, 16.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[lamb](../ingredients/lamb.md)**: 6 of our 82 recipes with ground beef have it, 15.8 times as often as by chance
 - **[garlic salt](../ingredients/garlic-salt.md)**: 3 of our 82 recipes with ground beef have it, 12.2 times as often as by chance
 - **[chili powder](../ingredients/chili-powder.md)**: 12 of our 82 recipes with ground beef have it, 11.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[ground pork](../ingredients/ground-pork.md)**: 4 of our 82 recipes with ground beef have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 82 recipes with ground beef have it, 8.9 times as often as by chance
+- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 82 recipes with ground beef have it, 9.0 times as often as by chance
 - **[cooking spray](../ingredients/cooking-spray.md)**: 3 of our 82 recipes with ground beef have it, 8.4 times as often as by chance
+- **[sirloin](../ingredients/sirloin.md)**: 3 of our 82 recipes with ground beef have it, 7.9 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 7 of our 82 recipes with ground beef have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 82 recipes with ground beef have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[canned tomato](../ingredients/canned-tomato.md)**: 13 of our 82 recipes with ground beef have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[mozzarella](../ingredients/mozzarella.md)**: 7 of our 82 recipes with ground beef have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 10 of our 82 recipes with ground beef have it, 5.7 times as often as by chance
+- **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
-- **[veal](../ingredients/veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[breakfast sausage](../ingredients/breakfast-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[tomato soup](../ingredients/tomato-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
-- **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 4 of 26 recipes
-- [american](../cuisines/american.md): in 30 of 491 recipes
+- [american](../cuisines/american.md): in 30 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -76,7 +87,7 @@ Beef, minced steak, 15% fat, raw (raw; same food).
 | Folate (B9) | 6 µg |
 | Vitamin B12 | 1.9 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 6254. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6254. A nutrient that is not listed is not known.
 
 ## Recipes (82)
 

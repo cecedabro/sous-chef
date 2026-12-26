@@ -2,6 +2,10 @@
 
 *jus*, sauce and condiment. 
 
+## What it is
+
+Food sauce often made from the juices of meats. [Wikipedia](https://en.wikipedia.org/wiki/Gravy) · [Nederlands](https://nl.wikipedia.org/wiki/Jus_%28saus%29) · [Wikidata Q945934](https://www.wikidata.org/wiki/Q945934)
+
 ## Safety
 
 - allergen: may contain celery
@@ -10,13 +14,15 @@
 
 ## Goes with
 
+- **[stuffing mix](../ingredients/stuffing-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
+- **[cranberry sauce](../ingredients/cranberry-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[mashed potato](../ingredients/mashed-potato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[turkey](../ingredients/turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[beef](../ingredients/beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (5)
 

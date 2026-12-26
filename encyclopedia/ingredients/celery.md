@@ -2,26 +2,39 @@
 
 *bleekselderij*, vegetable. 
 
+## What it is
+
+Common edible part of the celery plant. [Wikipedia](https://en.wikipedia.org/wiki/Celery) · [Nederlands](https://nl.wikipedia.org/wiki/Selderij) · [Wikidata Q23012379](https://www.wikidata.org/wiki/Q23012379)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains celery
 
 ## Goes with
 
-- **[lima bean](../ingredients/lima-bean.md)**: 3 of our 122 recipes with celery have it, 18.0 times as often as by chance
-- **[fennel](../ingredients/fennel.md)**: 3 of our 122 recipes with celery have it, 18.0 times as often as by chance
+- **[lima bean](../ingredients/lima-bean.md)**: 3 of our 122 recipes with celery have it, 18.1 times as often as by chance
+- **[fennel](../ingredients/fennel.md)**: 3 of our 122 recipes with celery have it, 18.1 times as often as by chance
 - **[clam](../ingredients/clam.md)**: 3 of our 122 recipes with celery have it, 12.9 times as often as by chance
 - **[beetroot](../ingredients/beetroot.md)**: 3 of our 122 recipes with celery have it, 11.3 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 67 of our 122 recipes with celery have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[fish stock](../ingredients/fish-stock.md)**: 3 of our 122 recipes with celery have it, 9.0 times as often as by chance
 - **[garlic salt](../ingredients/garlic-salt.md)**: 3 of our 122 recipes with celery have it, 8.2 times as often as by chance
-- **[turkey](../ingredients/turkey.md)**: 3 of our 122 recipes with celery have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[split pea](../ingredients/split-pea.md)**: 3 of our 122 recipes with celery have it, 7.5 times as often as by chance
 - **[sage](../ingredients/sage.md)**: 4 of our 122 recipes with celery have it, 7.5 times as often as by chance
 - **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 122 recipes with celery have it, 7.5 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 36 of our 122 recipes with celery have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[beef stock](../ingredients/beef-stock.md)**: 12 of our 122 recipes with celery have it, 6.8 times as often as by chance
+- **[tomato purée](../ingredients/tomato-puree.md)**: 5 of our 122 recipes with celery have it, 6.5 times as often as by chance
+- **[long grain rice](../ingredients/long-grain-rice.md)**: 4 of our 122 recipes with celery have it, 6.3 times as often as by chance
+- **[turkey](../ingredients/turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[poultry seasoning](../ingredients/poultry-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[veal shank](../ingredients/veal-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[cornbread](../ingredients/cornbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
@@ -35,14 +48,14 @@
 
 ## In spice mixes and flavour bases
 
-[Bouquet garni](../mixes/w-bouquet-garni.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Mirepoix](../mixes/w-mirepoix.md), [Sofrito](../mixes/w-sofrito.md), [Spice mix](../mixes/w-spice-mix.md), [Vegeta (condiment)](../mixes/w-vegeta-condiment.md)
+[Bouquet garni](../mixes/w-bouquet-garni.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Mirepoix](../mixes/w-mirepoix.md), [Sofrito](../mixes/w-sofrito.md), [Vegeta (condiment)](../mixes/w-vegeta-condiment.md)
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 28 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 29 recipes
 - [italian](../cuisines/italian.md): in 11 of 136 recipes
-- [french](../cuisines/french.md): in 5 of 76 recipes
-- [american](../cuisines/american.md): in 32 of 491 recipes
+- [american](../cuisines/american.md): in 32 of 492 recipes
+- [french](../cuisines/french.md): in 5 of 77 recipes
 
 ## Nutrition per 100 g
 
@@ -75,7 +88,7 @@ Celery stalk, raw (raw; same food).
 | Vitamin B6 | 0.052 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20023. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20023. A nutrient that is not listed is not known.
 
 ## Recipes (122)
 

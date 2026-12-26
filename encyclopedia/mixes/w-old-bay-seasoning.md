@@ -9,8 +9,8 @@ Source: [Old Bay Seasoning](../../catalogue/mixes/old-bay-seasoning.md). A scrip
 - [Mitmita](../mixes/w-mitmita.md): shares salt, black pepper, cardamom, cloves, ginger
 - [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md): shares salt, celery seed, black pepper, paprika
 - [Garam masala](../mixes/w-garam-masala.md): shares black pepper, bay leaf, cardamom, cloves
-- [Mixed spice](../mixes/w-mixed-spice.md): shares black pepper, cardamom, cloves, ginger
 - [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md): shares salt, black pepper, cloves, ginger
+- [Mixed spice](../mixes/w-mixed-spice.md): shares black pepper, cardamom, cloves, ginger
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

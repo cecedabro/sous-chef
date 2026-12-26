@@ -2,24 +2,37 @@
 
 *tomaten uit blik*, vegetable. 
 
+## What it is
+
+Processed tomatoes sealed in a can. [Wikipedia](https://en.wikipedia.org/wiki/Canned_tomato) · [Wikidata Q5032643](https://www.wikidata.org/wiki/Q5032643)
+
+## What it weighs
+
+decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tomato, canned".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
+- **[chipotle](../ingredients/chipotle.md)**: 3 of our 92 recipes with canned tomato have it, 24.0 times as often as by chance
+- **[italian sausage](../ingredients/italian-sausage.md)**: 4 of our 92 recipes with canned tomato have it, 20.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[kale](../ingredients/kale.md)**: 4 of our 92 recipes with canned tomato have it, 14.5 times as often as by chance
 - **[black bean](../ingredients/black-bean.md)**: 8 of our 92 recipes with canned tomato have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[salsa](../ingredients/salsa.md)**: 4 of our 92 recipes with canned tomato have it, 13.3 times as often as by chance
 - **[pecorino](../ingredients/pecorino.md)**: 3 of our 92 recipes with canned tomato have it, 13.3 times as often as by chance
 - **[kidney bean](../ingredients/kidney-bean.md)**: 4 of our 92 recipes with canned tomato have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[turnip](../ingredients/turnip.md)**: 3 of our 92 recipes with canned tomato have it, 8.5 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 5 of our 92 recipes with canned tomato have it, 7.7 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 3 of our 92 recipes with canned tomato have it, 7.5 times as often as by chance
+- **[turnip](../ingredients/turnip.md)**: 3 of our 92 recipes with canned tomato have it, 8.6 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 5 of our 92 recipes with canned tomato have it, 8.0 times as often as by chance
 - **[chili powder](../ingredients/chili-powder.md)**: 9 of our 92 recipes with canned tomato have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[okra](../ingredients/okra.md)**: 5 of our 92 recipes with canned tomato have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[ground beef](../ingredients/ground-beef.md)**: 13 of our 92 recipes with canned tomato have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[beef stock](../ingredients/beef-stock.md)**: 8 of our 92 recipes with canned tomato have it, 6.1 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 3 of our 92 recipes with canned tomato have it, 7.0 times as often as by chance
+- **[buffalo mozzarella](../ingredients/buffalo-mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[taco shell](../ingredients/taco-shell.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[cooking spray](../ingredients/cooking-spray.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[veal](../ingredients/veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[lettuce](../ingredients/lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
@@ -40,50 +53,52 @@
 - [egyptian](../cuisines/egyptian.md): in 4 of 26 recipes
 - [mexican](../cuisines/mexican.md): in 5 of 52 recipes
 - [italian](../cuisines/italian.md): in 9 of 136 recipes
-- [american](../cuisines/american.md): in 29 of 491 recipes
+- [american](../cuisines/american.md): in 29 of 492 recipes
 - [indian](../cuisines/indian.md): in 7 of 179 recipes
 
 ## Nutrition per 100 g
 
-Tomato, peeled, canned, in juice, solids and liquids (tinned; same food).
+Tomato, canned (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 0.79 g |
-| Fat | 0.25 g |
-| Saturated fat | 0.034 g |
-| Carbohydrate | 3.15 g |
-| Sugars | 2.55 g |
-| Fibre | 1.9 g |
-| Salt | 0.025 g |
-| Calcium | 33 mg |
-| Iron | 0.57 mg |
-| Magnesium | 10 mg |
-| Potassium | 191 mg |
-| Zinc | 0.12 mg |
-| Vitamin A | 22.1 µg |
+| Protein | 0.8 g |
+| Fat | 0.2 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 3.3 g |
+| Sugars | 3.3 g |
+| Fibre | 1 g |
+| Salt | 0.1 g |
+| Calcium | 11 mg |
+| Iron | 0.7 mg |
+| Magnesium | 12 mg |
+| Potassium | 290 mg |
+| Zinc | 0.1 mg |
+| Iodine | 2 µg |
+| Selenium | 0 µg |
+| Vitamin A | 56 µg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.59 mg |
-| Vitamin K1 | 2.9 µg |
-| Vitamin C | 12.6 mg |
-| Vitamin B1 | 0.58 mg |
-| Vitamin B2 | 0.055 mg |
-| Vitamin B3 | 0.71 mg |
-| Vitamin B6 | 0.11 mg |
+| Vitamin E | 1.4 mg |
+| Vitamin C | 13 mg |
+| Vitamin B1 | 0.04 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0.8 mg |
+| Vitamin B6 | 0.12 mg |
+| Folate (B9) | 26 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20137. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.070. A nutrient that is not listed is not known.
 
 ## Recipes (92)
 
 - [Easy Chili](../../catalogue/recipes/e/easy-chili.md)
 - [Four Cheese Pizza](../../catalogue/recipes/f/four-cheese-pizza.md)
 - [Pepperoni Pasta Salad](../../catalogue/recipes/p/pepperoni-pasta-salad.md)
-- [Sausage and Tortellini Soup](../../catalogue/recipes/s/sausage-and-tortellini-soup.md)
 - [Albanian Mixed Vegetables](../../catalogue/recipes/a/albanian-mixed-vegetables.md)
 - [Italian Marinated Chicken](../../catalogue/recipes/i/italian-marinated-chicken.md)
 - [Rice and Turnip Minestrone](../../catalogue/recipes/r/rice-and-turnip-minestrone.md)
 - [Salsa (recipe)](../../catalogue/recipes/s/salsa-recipe.md)
+- [Sausage and Tortellini Soup](../../catalogue/recipes/s/sausage-and-tortellini-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

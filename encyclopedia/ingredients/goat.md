@@ -2,6 +2,14 @@
 
 *geitenvlees*, meat. 
 
+## What it is
+
+Domesticated mammal raised for its meat and milk. Latin: *Capra aegagrus hircus*. [Wikipedia](https://en.wikipedia.org/wiki/Goat) · [Nederlands](https://nl.wikipedia.org/wiki/Geit) · [Wikidata Q2934](https://www.wikidata.org/wiki/Q2934)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -9,9 +17,9 @@
 
 ## Goes with
 
-- **[crayfish](../ingredients/crayfish.md)**: 3 of our 7 recipes with goat have it, 33.4 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 7 recipes with goat have it, 29.5 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 4 of our 7 recipes with goat have it, 24.9 times as often as by chance
+- **[crayfish](../ingredients/crayfish.md)**: 3 of our 7 recipes with goat have it, 33.5 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 7 recipes with goat have it, 29.6 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 4 of our 7 recipes with goat have it, 25.0 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[curry powder](../ingredients/curry-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
@@ -21,7 +29,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (7)
 

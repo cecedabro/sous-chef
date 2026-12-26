@@ -2,8 +2,18 @@
 
 *teffmeel*, grain, pasta and bread. 
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- allergen: may contain gluten
+
 ## Goes with
 
+- **[sorghum flour](../ingredients/sorghum-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
+- **[guar gum](../ingredients/guar-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[glutinous rice flour](../ingredients/glutinous-rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
@@ -13,7 +23,35 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Teff flour (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 10.8 g |
+| Fat | 0.6 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 69.1 g |
+| Sugars | 2.8 g |
+| Fibre | 7 g |
+| Salt | 0 g |
+| Calcium | 145 mg |
+| Iron | 7.1 mg |
+| Magnesium | 162 mg |
+| Potassium | 356 mg |
+| Zinc | 2.8 mg |
+| Iodine | 0 µg |
+| Selenium | 0 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.1 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.39 mg |
+| Vitamin B2 | 0.27 mg |
+| Vitamin B3 | 3.4 mg |
+| Vitamin B6 | 0.48 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.482. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

@@ -1,0 +1,49 @@
+# veal shank
+
+*kalfsschenkel*, meat. Family: veal shank → veal.
+
+## Safety
+
+- heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+
+## Goes with
+
+- **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
+- **[risotto rice](../ingredients/risotto-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[white wine](../ingredients/white-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[celery](../ingredients/celery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[parsley](../ingredients/parsley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+
+## Nutrition per 100 g
+
+Veal, knuckle or shank, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 21.3 g |
+| Fat | 3.66 g |
+| Saturated fat | 1.11 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.21 g |
+| Calcium | 9 mg |
+| Iron | 1.2 mg |
+| Zinc | 5.01 mg |
+| Selenium | 6.29 µg |
+| Vitamin B3 | 5.92 mg |
+| Vitamin B6 | 0.3 mg |
+| Vitamin B12 | 2.3 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6583. A nutrient that is not listed is not known.
+
+## Recipes (2)
+
+- [Beef Stock](../../catalogue/recipes/b/beef-stock.md)
+- [Veal Stock](../../catalogue/recipes/v/veal-stock.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

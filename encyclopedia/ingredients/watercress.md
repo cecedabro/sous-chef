@@ -2,11 +2,24 @@
 
 *waterkers*, vegetable. 
 
+## What it is
+
+Species of plant. Latin: *Nasturtium officinale*. [Wikipedia](https://en.wikipedia.org/wiki/Watercress) · [Nederlands](https://nl.wikipedia.org/wiki/Witte_waterkers) · [Wikidata Q150452](https://www.wikidata.org/wiki/Q150452)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[endive](../ingredients/endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[smoked trout](../ingredients/smoked-trout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[horseradish sauce](../ingredients/horseradish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[roast beef](../ingredients/roast-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[heart of palm](../ingredients/heart-of-palm.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[butterhead lettuce](../ingredients/butterhead-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -38,7 +51,7 @@ Watercress, raw (raw; same food).
 | Vitamin B6 | 0.13 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20022. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20022. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

@@ -2,6 +2,14 @@
 
 *marshmallow*, baking and sweet. 
 
+## What it is
+
+Sugar-based confection. [Wikipedia](https://en.wikipedia.org/wiki/Marshmallow) · [Nederlands](https://nl.wikipedia.org/wiki/Spek_%28snoep%29) · [Wikidata Q272198](https://www.wikidata.org/wiki/Q272198)
+
+## What it weighs
+
+piece: about 7 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Marshmallows".
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,19 +20,21 @@
 
 ## Goes with
 
-- **[graham cracker](../ingredients/graham-cracker.md)**: 3 of our 15 recipes with marshmallow have it, 81.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 15 recipes with marshmallow have it, 6.3 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 15 recipes with marshmallow have it, 5.2 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 5 of our 15 recipes with marshmallow have it, 2.7 times as often as by chance
+- **[graham cracker](../ingredients/graham-cracker.md)**: 3 of our 15 recipes with marshmallow have it, 105.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 15 recipes with marshmallow have it, 6.4 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 4 of our 15 recipes with marshmallow have it, 2.4 times as often as by chance
 - **[puffed rice](../ingredients/puffed-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
-- **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[liquorice root](../ingredients/liquorice-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[fruit cocktail](../ingredients/fruit-cocktail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[hot chocolate mix](../ingredients/hot-chocolate-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[popcorn](../ingredients/popcorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[peanut](../ingredients/peanut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[chocolate sprinkles](../ingredients/chocolate-sprinkles.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[almond](../ingredients/almond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -56,7 +66,7 @@ Marshmallow (as-sold; same food).
 | Folate (B9) | 1 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 31050. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31050. A nutrient that is not listed is not known.
 
 ## Recipes (15)
 

@@ -20,29 +20,27 @@
 
 ## Goes with
 
-- **[cheddar](../ingredients/cheddar.md)**: 3 of our 10 recipes with hot dog have it, 19.0 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 10 recipes with hot dog have it, 10.9 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 3 of our 10 recipes with hot dog have it, 2.5 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 3 of our 10 recipes with hot dog have it, 1.5 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 3 of our 9 recipes with hot dog have it, 3.0 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 3 of our 9 recipes with hot dog have it, 1.7 times as often as by chance
+- **[bread roll](../ingredients/bread-roll.md)**: a strong pair in FlavorGraph, from about a million recipes (0.68); in 1 of our own recipes
 - **[mustard](../ingredients/mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
-## Recipes (10)
+## Recipes (9)
 
 - [Fruity Cheese Dogs](../../catalogue/recipes/f/fruity-cheese-dogs.md)
-- [Pizza Hot Dogs](../../catalogue/recipes/p/pizza-hot-dogs.md)
 - [Silog](../../catalogue/recipes/s/silog.md)
-- [Mini Three-Cheese English Muffin Pizzas](../../catalogue/recipes/m/mini-three-cheese-english-muffin-pizzas.md)
+- [Pizza Hot Dogs](../../catalogue/recipes/p/pizza-hot-dogs.md)
 - [Corn Dogs](../../catalogue/recipes/c/corn-dogs.md)
 - [Pasta with Hot Dogs](../../catalogue/recipes/p/pasta-with-hot-dogs.md)
 - [Glorified Mac and Cheese](../../catalogue/recipes/g/glorified-mac-and-cheese.md)
 - [Filipino-style Spaghetti](../../catalogue/recipes/f/filipino-style-spaghetti.md)
+- [Tuna Salad](../../catalogue/recipes/t/tuna-salad.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

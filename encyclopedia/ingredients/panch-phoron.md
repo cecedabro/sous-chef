@@ -2,6 +2,10 @@
 
 *panch phoron*, spice. 
 
+## What it is
+
+South Asian spice blend. [Wikipedia](https://en.wikipedia.org/wiki/Panch_phoron) · [Wikidata Q241933](https://www.wikidata.org/wiki/Q241933)
+
 ## Safety
 
 - allergen: contains mustard
@@ -12,7 +16,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (3)
 

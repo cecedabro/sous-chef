@@ -2,19 +2,27 @@
 
 *selderijzaad*, spice. 
 
+## What it is
+
+Food ingredient. [Wikidata Q102256772](https://www.wikidata.org/wiki/Q102256772)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains celery
 
 ## Goes with
 
-- **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 11 recipes with celery seed have it, 33.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 11 recipes with celery seed have it, 33.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 11 recipes with celery seed have it, 15.2 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 6 of our 11 recipes with celery seed have it, 9.7 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 3 of our 11 recipes with celery seed have it, 8.9 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 3 of our 11 recipes with celery seed have it, 6.7 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 11 recipes with celery seed have it, 6.6 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 5 of our 11 recipes with celery seed have it, 5.4 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 5 of our 11 recipes with celery seed have it, 5.5 times as often as by chance
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[dill seed](../ingredients/dill-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[green tomato](../ingredients/green-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -37,22 +45,41 @@
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 491 recipes
+- [american](../cuisines/american.md): in 4 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Celery seeds (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 18.1 g |
+| Fat | 25.3 g |
+| Saturated fat | 2.2 g |
+| Sodium | 160 mg |
+| Calcium | 1770 mg |
+| Iron | 44.9 mg |
+| Magnesium | 440 mg |
+| Potassium | 1400 mg |
+| Zinc | 5.7 mg |
+| Vitamin A | 5 µg |
+| Vitamin D | 0 µg |
+| Vitamin C | 0 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-810. A nutrient that is not listed is not known.
 
 ## Recipes (11)
 
 - [Prime Rib Seasoning](../../catalogue/recipes/p/prime-rib-seasoning.md)
 - [Seasoned Salt I](../../catalogue/recipes/s/seasoned-salt-i.md)
 - [Spice Rub for Chicken](../../catalogue/recipes/s/spice-rub-for-chicken.md)
-- [American Potato Salad I](../../catalogue/recipes/a/american-potato-salad-i.md)
 - [Coleslaw II](../../catalogue/recipes/c/coleslaw-ii.md)
 - [New England Potato Salad](../../catalogue/recipes/n/new-england-potato-salad.md)
 - [Seafood Seasoning](../../catalogue/recipes/s/seafood-seasoning.md)
-- [Peach Chutney](../../catalogue/recipes/p/peach-chutney.md)
+- [American Potato Salad I](../../catalogue/recipes/a/american-potato-salad-i.md)
+- [Barbecue Sauce (Sweet)](../../catalogue/recipes/b/barbecue-sauce-sweet.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,6 +2,18 @@
 
 *radijs*, vegetable. 
 
+## What it is
+
+Species of plant. Latin: *Raphanus sativus*. [Wikipedia](https://en.wikipedia.org/wiki/Radish) · [Nederlands](https://nl.wikipedia.org/wiki/Tuinradijs) · [Wikidata Q7224565](https://www.wikidata.org/wiki/Q7224565)
+
+## What it weighs
+
+piece: about 4 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Radish, Norwegian, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -13,6 +25,7 @@
 ## Goes with
 
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 3 recipes with radish have it, 26.8 times as often as by chance
+- **[hominy](../ingredients/hominy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[sugar snap pea](../ingredients/sugar-snap-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
@@ -47,7 +60,7 @@ Radish, raw (raw; same food).
 | Vitamin B6 | 0.063 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20045. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20045. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

@@ -9,8 +9,8 @@ Source: [Tajín seasoning](../../catalogue/mixes/tajin-seasoning.md). A script p
 - [Doubanjiang](../mixes/w-doubanjiang.md): shares chili pepper, salt
 - [Lunumiris](../mixes/w-lunumiris.md): shares chili pepper, salt
 - [Nam phrik](../mixes/w-nam-phrik.md): shares chili pepper, salt
-- [Mrs. Dash](../mixes/w-mrs-dash.md): shares lime, salt
 - [Merkén](../mixes/w-merken.md): shares chili pepper, salt
+- [Mrs. Dash](../mixes/w-mrs-dash.md): shares lime, salt
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

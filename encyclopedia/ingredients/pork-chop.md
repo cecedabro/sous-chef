@@ -2,6 +2,14 @@
 
 *karbonade*, meat. Family: pork chop → pork.
 
+## What it is
+
+Type of meat cut. [Wikipedia](https://en.wikipedia.org/wiki/Pork_chop) · [Wikidata Q860985](https://www.wikidata.org/wiki/Q860985)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -17,7 +25,7 @@
 
 ## Goes with
 
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 4 of our 8 recipes with pork chop have it, 23.8 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 4 of our 8 recipes with pork chop have it, 23.9 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 3 of our 8 recipes with pork chop have it, 10.0 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 8 recipes with pork chop have it, 8.3 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 3 of our 8 recipes with pork chop have it, 2.4 times as often as by chance
@@ -54,7 +62,7 @@ Pork, chop, raw (raw; same food).
 | Folate (B9) | 0 µg |
 | Vitamin B12 | 0.35 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 28100. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28100. A nutrient that is not listed is not known.
 
 ## Recipes (8)
 

@@ -2,16 +2,24 @@
 
 *wijn*, drink and liquid. 
 
+## What it is
+
+Alcoholic drink typically made from grapes through the fermentation process. [Wikipedia](https://en.wikipedia.org/wiki/Wine) · [Nederlands](https://nl.wikipedia.org/wiki/Wijn) · [Wikidata Q282](https://www.wikidata.org/wiki/Q282)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains sulphite
 
 ## Goes with
 
-- **[cider](../ingredients/cider.md)**: 3 of our 7 recipes with wine have it, 261.9 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 7 recipes with wine have it, 112.3 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 7 recipes with wine have it, 87.3 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 7 recipes with wine have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[cider](../ingredients/cider.md)**: 3 of our 7 recipes with wine have it, 224.9 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 7 recipes with wine have it, 112.5 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 7 recipes with wine have it, 87.5 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 7 recipes with wine have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 7 recipes with wine have it, 11.6 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 7 recipes with wine have it, 11.5 times as often as by chance
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -49,7 +57,7 @@ Wine (average) (as-sold; same food).
 | Vitamin B6 | 0.036 mg |
 | Vitamin B12 | trace |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 5210. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 5210. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

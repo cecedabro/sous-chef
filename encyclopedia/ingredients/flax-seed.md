@@ -2,6 +2,14 @@
 
 *lijnzaad*, nut and seed. 
 
+## What it is
+
+Seed of the flax plant. [Wikipedia](https://en.wikipedia.org/wiki/Flaxseed) · [Nederlands](https://nl.wikipedia.org/wiki/Lijnzaad) · [Wikidata Q911332](https://www.wikidata.org/wiki/Q911332)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Nutrition per 100 g
 
 Flaxseed, seed (dried; same food).
@@ -33,7 +41,7 @@ Flaxseed, seed (dried; same food).
 | Vitamin B6 | 0.31 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 15034. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15034. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

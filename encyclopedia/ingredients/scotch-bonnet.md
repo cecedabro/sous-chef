@@ -1,20 +1,28 @@
 # scotch bonnet
 
-*madame jeanette*, vegetable. Family: scotch bonnet → chili pepper.
+*scotch bonnet*, vegetable. Family: scotch bonnet → chili pepper.
+
+## What it is
+
+Cultivar of chili pepper. Latin: *Capsicum chinense ‘Scotch Bonnet’*. [Wikipedia](https://en.wikipedia.org/wiki/Scotch_bonnet) · [Wikidata Q466854](https://www.wikidata.org/wiki/Q466854)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
 ## Goes with
 
 - **[crayfish](../ingredients/crayfish.md)**: 11 of our 24 recipes with scotch bonnet have it, 35.8 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 15 of our 24 recipes with scotch bonnet have it, 32.3 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 4 of our 24 recipes with scotch bonnet have it, 22.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[okra](../ingredients/okra.md)**: 4 of our 24 recipes with scotch bonnet have it, 22.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 24 recipes with scotch bonnet have it, 19.6 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 9 of our 24 recipes with scotch bonnet have it, 16.4 times as often as by chance
 - **[curry powder](../ingredients/curry-powder.md)**: 4 of our 24 recipes with scotch bonnet have it, 13.0 times as often as by chance
 - **[fish](../ingredients/fish.md)**: 3 of our 24 recipes with scotch bonnet have it, 12.4 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 4 of our 24 recipes with scotch bonnet have it, 12.0 times as often as by chance
-- **[spinach](../ingredients/spinach.md)**: 4 of our 24 recipes with scotch bonnet have it, 10.7 times as often as by chance
-- **[ground ginger](../ingredients/ground-ginger.md)**: 3 of our 24 recipes with scotch bonnet have it, 7.6 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 24 recipes with scotch bonnet have it, 7.4 times as often as by chance
+- **[spinach](../ingredients/spinach.md)**: 4 of our 24 recipes with scotch bonnet have it, 10.9 times as often as by chance
+- **[ground ginger](../ingredients/ground-ginger.md)**: 3 of our 24 recipes with scotch bonnet have it, 7.7 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 24 recipes with scotch bonnet have it, 7.5 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 6 of our 24 recipes with scotch bonnet have it, 6.1 times as often as by chance
 - **[goat](../ingredients/goat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
@@ -39,7 +47,7 @@
 
 ## In spice mixes and flavour bases
 
-[Epis](../mixes/w-epis.md), [Spice mix](../mixes/w-spice-mix.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md)
+[Epis](../mixes/w-epis.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md)
 
 ## Cuisines that use it most
 
@@ -74,7 +82,7 @@ Chili pepper, raw (raw; borrowed from chili pepper).
 | Vitamin B6 | 0.51 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
 
 ## Recipes (24)
 

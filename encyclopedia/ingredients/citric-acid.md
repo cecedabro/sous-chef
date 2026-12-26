@@ -2,13 +2,19 @@
 
 *citroenzuur*, baking and sweet. 
 
+## What it is
+
+Weak organic acid. [Wikipedia](https://en.wikipedia.org/wiki/Citric_acid) · [Nederlands](https://nl.wikipedia.org/wiki/Citroenzuur) · [Wikidata Q159683](https://www.wikidata.org/wiki/Q159683)
+
 ## Goes with
 
+- **[glucose syrup](../ingredients/glucose-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
+- **[pectin](../ingredients/pectin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (10)
 

@@ -2,24 +2,40 @@
 
 *kappertjes*, vegetable. 
 
+## What it is
+
+Species of plant, caper. Latin: *Capparis spinosa*. [Wikipedia](https://en.wikipedia.org/wiki/Caper) · [Nederlands](https://nl.wikipedia.org/wiki/Kappertjesplant) · [Wikidata Q156251](https://www.wikidata.org/wiki/Q156251)
+
+## What it weighs
+
+decilitre: about 60 g, piece: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Capers, canned".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[anchovy](../ingredients/anchovy.md)**: 3 of our 22 recipes with capers have it, 45.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[anchovy](../ingredients/anchovy.md)**: 4 of our 22 recipes with capers have it, 55.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[white onion](../ingredients/white-onion.md)**: 3 of our 22 recipes with capers have it, 20.0 times as often as by chance
 - **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 22 recipes with capers have it, 20.0 times as often as by chance
-- **[black olive](../ingredients/black-olive.md)**: 3 of our 22 recipes with capers have it, 19.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[black olive](../ingredients/black-olive.md)**: 3 of our 22 recipes with capers have it, 19.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[basil](../ingredients/basil.md)**: 6 of our 22 recipes with capers have it, 11.1 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 4 of our 22 recipes with capers have it, 6.6 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 4 of our 22 recipes with capers have it, 5.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 17 of our 22 recipes with capers have it, 4.9 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 17 of our 22 recipes with capers have it, 5.0 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 22 recipes with capers have it, 4.9 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 22 recipes with capers have it, 4.5 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 3 of our 22 recipes with capers have it, 3.3 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 5 of our 22 recipes with capers have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[green olive](../ingredients/green-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[skate](../ingredients/skate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[smoked salmon](../ingredients/smoked-salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[anchovy paste](../ingredients/anchovy-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
+- **[gherkin](../ingredients/gherkin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[remoulade](../ingredients/remoulade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[pecorino](../ingredients/pecorino.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[olive](../ingredients/olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
@@ -65,7 +81,7 @@ Capers, pickled in vinegar (tinned; same food).
 | Folate (B9) | 23 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11040. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11040. A nutrient that is not listed is not known.
 
 ## Recipes (22)
 

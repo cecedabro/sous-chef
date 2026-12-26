@@ -1,6 +1,6 @@
 # Chaat masala
 
-Named in the article, without amounts: [amchoor](../ingredients/amchoor.md), [cumin](../ingredients/cumin.md), [coriander seed](../ingredients/coriander-seed.md), [ground ginger](../ingredients/ground-ginger.md), [salt](../ingredients/salt.md), [black pepper](../ingredients/black-pepper.md), [asafoetida](../ingredients/asafoetida.md), [chili powder](../ingredients/chili-powder.md).
+Named in the article, without amounts: [amchoor](../ingredients/amchoor.md), [cumin](../ingredients/cumin.md), [coriander seed](../ingredients/coriander-seed.md), [ground ginger](../ingredients/ground-ginger.md), [salt](../ingredients/salt.md), [black salt](../ingredients/black-salt.md), [black pepper](../ingredients/black-pepper.md), [asafoetida](../ingredients/asafoetida.md), [chili powder](../ingredients/chili-powder.md).
 
 Source: [Chaat masala](../../catalogue/mixes/chaat-masala.md). A script picked the names from the text, so read the article for the details and variants.
 

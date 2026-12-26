@@ -2,23 +2,33 @@
 
 *aardappelzetmeel*, grain, pasta and bread. 
 
+## What it is
+
+Thickening agent. [Wikipedia](https://en.wikipedia.org/wiki/Potato_starch) · [Nederlands](https://nl.wikipedia.org/wiki/Aardappelzetmeel) · [Wikidata Q715160](https://www.wikidata.org/wiki/Q715160)
+
+## What it weighs
+
+decilitre: about 70 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Potato starch".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 17 recipes with potato starch have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[milk](../ingredients/milk.md)**: 4 of our 17 recipes with potato starch have it, 1.9 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 6 of our 17 recipes with potato starch have it, 1.8 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 8 recipes with potato starch have it, 21.9 times as often as by chance
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.68); not in our own recipes
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); in 1 of our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes
+- **[sorghum flour](../ingredients/sorghum-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes
 - **[glutinous rice flour](../ingredients/glutinous-rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); in 2 of our own recipes
-- **[rice flour](../ingredients/rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes
+- **[rice flour](../ingredients/rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
+- **[guar gum](../ingredients/guar-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
 - **[millet flour](../ingredients/millet-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
-- **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
-- **[matzo meal](../ingredients/matzo-meal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[dry yeast](../ingredients/dry-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
+- **[okara](../ingredients/okara.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 
 ## Cuisines that use it most
 
@@ -52,18 +62,18 @@ Potato starch (as-sold; same food).
 | Vitamin B6 | 0.01 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 4090. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 4090. A nutrient that is not listed is not known.
 
-## Recipes (17)
+## Recipes (8)
 
-- [Poundo Potato](../../catalogue/recipes/p/poundo-potato.md)
 - [Daifuku (Sweet Filled Mochi)](../../catalogue/recipes/d/daifuku-sweet-filled-mochi.md)
 - [Rhubarb Fool](../../catalogue/recipes/r/rhubarb-fool.md)
 - [Creamy Cornstarch Scrambled Eggs](../../catalogue/recipes/c/creamy-cornstarch-scrambled-eggs.md)
-- [Neapolitan Soup](../../catalogue/recipes/n/neapolitan-soup.md)
-- [Rosehip Soup](../../catalogue/recipes/r/rosehip-soup.md)
-- [Shortcrust Pastry](../../catalogue/recipes/s/shortcrust-pastry.md)
 - [Yubeshi (Japanese Walnut Mochi Confection)](../../catalogue/recipes/y/yubeshi-japanese-walnut-mochi-confection.md)
+- [Agedashi Tofu](../../catalogue/recipes/a/agedashi-tofu.md)
+- [Mango Atchar](../../catalogue/recipes/m/mango-atchar.md)
+- [Lemon Meringue Pie (Vegan)](../../catalogue/recipes/l/lemon-meringue-pie-vegan.md)
+- [Gboma Dessi and Akoume (Togolese Spinach Stew with Corn Swallow)](../../catalogue/recipes/g/gboma-dessi-and-akoume-togolese-spinach-stew-with-corn-swallow.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,6 +2,18 @@
 
 *witbrood*, grain, pasta and bread. Family: white bread → bread.
 
+## What it is
+
+Bread made from light-colored wheat flour. [Wikipedia](https://en.wikipedia.org/wiki/White_bread) · [Nederlands](https://nl.wikipedia.org/wiki/Witbrood) · [Wikidata Q1501889](https://www.wikidata.org/wiki/Q1501889)
+
+## What it weighs
+
+slice: about 40 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Bread, white (0-25 %), industrially made".
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
@@ -17,50 +29,52 @@
 ## Goes with
 
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 17 recipes with white bread have it, 2.3 times as often as by chance
+- **[cod roe](../ingredients/cod-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[cornbread](../ingredients/cornbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## Nutrition per 100 g
 
-Bread (average) (as-sold; borrowed from bread).
+Bread, white (0-25 %), industrially made (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 8.18 g |
-| Fat | 1.36 g |
-| Saturated fat | 0.34 g |
-| Carbohydrate | 55 g |
-| Sugars | 2.38 g |
-| Fibre | 3.86 g |
-| Salt | 1.25 g |
-| Calcium | 26.4 mg |
-| Iron | 1.25 mg |
-| Magnesium | 27 mg |
-| Potassium | 163 mg |
-| Zinc | 0.71 mg |
-| Iodine | 3.18 µg |
-| Selenium | 9.82 µg |
-| Vitamin A | 0.36 µg |
-| Vitamin D | 0.25 µg |
-| Vitamin E | 0.25 mg |
-| Vitamin K1 | 0.51 µg |
-| Vitamin C | 0.3 mg |
-| Vitamin B1 | 0.094 mg |
-| Vitamin B2 | 0.0089 mg |
-| Vitamin B3 | 0.57 mg |
-| Vitamin B6 | 0.017 mg |
+| Protein | 8.5 g |
+| Fat | 3.4 g |
+| Saturated fat | 1 g |
+| Carbohydrate | 45.7 g |
+| Sugars | 0.9 g |
+| Fibre | 4 g |
+| Salt | 1.1 g |
+| Calcium | 15 mg |
+| Iron | 0.9 mg |
+| Magnesium | 28 mg |
+| Potassium | 149 mg |
+| Zinc | 0.8 mg |
+| Iodine | 0.2 µg |
+| Selenium | 1 µg |
+| Vitamin A | 3 µg |
+| Vitamin D | 0.1 µg |
+| Vitamin E | 0.7 mg |
+| Vitamin C | 1 mg |
+| Vitamin B1 | 0.21 mg |
+| Vitamin B2 | 0.06 mg |
+| Vitamin B3 | 1.1 mg |
+| Vitamin B6 | 0.08 mg |
+| Folate (B9) | 25 µg |
+| Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 7000. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.060. A nutrient that is not listed is not known.
 
 ## Recipes (17)
 
 - [Chip Butty](../../catalogue/recipes/c/chip-butty.md)
 - [Peanut Butter and Jelly Sandwich](../../catalogue/recipes/p/peanut-butter-and-jelly-sandwich.md)
+- [Smokehouse Turkey Panini](../../catalogue/recipes/s/smokehouse-turkey-panini.md)
 - [Smoky Tuna Melts](../../catalogue/recipes/s/smoky-tuna-melts.md)
-- [Tiramisu Paninis](../../catalogue/recipes/t/tiramisu-paninis.md)
 - [Grilled Peanut Butter Sandwiches](../../catalogue/recipes/g/grilled-peanut-butter-sandwiches.md)
 - [Monte Cristo Sandwich](../../catalogue/recipes/m/monte-cristo-sandwich.md)
-- [Smokehouse Turkey Panini](../../catalogue/recipes/s/smokehouse-turkey-panini.md)
-- [Steak Melts](../../catalogue/recipes/s/steak-melts.md)
+- [Tiramisu Paninis](../../catalogue/recipes/t/tiramisu-paninis.md)
+- [Chicken and Ricotta Paninis](../../catalogue/recipes/c/chicken-and-ricotta-paninis.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

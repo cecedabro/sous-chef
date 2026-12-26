@@ -2,6 +2,18 @@
 
 *kruisbes*, fruit. 
 
+## What it is
+
+Fruit. [Wikipedia](https://en.wikipedia.org/wiki/Gooseberry) · [Wikidata Q17638951](https://www.wikidata.org/wiki/Q17638951)
+
+## What it weighs
+
+decilitre: about 60 g, piece: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Gooseberries, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Nutrition per 100 g
 
 Gooseberry, raw (raw; same food).
@@ -30,7 +42,7 @@ Gooseberry, raw (raw; same food).
 | Vitamin B6 | 0.08 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13020. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13020. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

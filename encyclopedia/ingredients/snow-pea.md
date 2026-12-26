@@ -2,6 +2,14 @@
 
 *peultjes*, vegetable. 
 
+## What it is
+
+Type of edible-pod pea. Latin: *Pisum sativum var. macrocarpum*. [Wikipedia](https://en.wikipedia.org/wiki/Snow_pea) · [Nederlands](https://nl.wikipedia.org/wiki/Peultjes) · [Wikidata Q1422840](https://www.wikidata.org/wiki/Q1422840)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Nutrition per 100 g
 
 Snow pea, raw (raw; same food).
@@ -31,7 +39,7 @@ Snow pea, raw (raw; same food).
 | Vitamin B6 | 0.16 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20173. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20173. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

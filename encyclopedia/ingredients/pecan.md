@@ -2,31 +2,43 @@
 
 *pecannoot*, nut and seed. 
 
+## What it is
+
+Species of hickory native to the southern USA and northern Mexico. Latin: *Carya illinoinensis*. [Wikipedia](https://en.wikipedia.org/wiki/Pecan) · [Nederlands](https://nl.wikipedia.org/wiki/Pecannoot) · [Wikidata Q333877](https://www.wikidata.org/wiki/Q333877)
+
+## What it weighs
+
+decilitre: about 45 g, piece: about 2 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pecan nuts".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains nut
 
 ## Goes with
 
-- **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 27 recipes with pecan have it, 30.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: 3 of our 27 recipes with pecan have it, 22.6 times as often as by chance
+- **[bourbon](../ingredients/bourbon.md)**: 4 of our 27 recipes with pecan have it, 90.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 27 recipes with pecan have it, 34.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 27 recipes with pecan have it, 17.0 times as often as by chance
 - **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 27 recipes with pecan have it, 11.9 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 10 of our 27 recipes with pecan have it, 6.7 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 3 of our 27 recipes with pecan have it, 5.9 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 11 of our 27 recipes with pecan have it, 5.5 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 5 of our 27 recipes with pecan have it, 5.1 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 3 of our 27 recipes with pecan have it, 4.6 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 11 of our 27 recipes with pecan have it, 5.6 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 5 of our 27 recipes with pecan have it, 5.0 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 3 of our 27 recipes with pecan have it, 4.8 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 6 of our 27 recipes with pecan have it, 3.7 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 27 recipes with pecan have it, 3.5 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 27 recipes with pecan have it, 3.4 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: 3 of our 27 recipes with pecan have it, 3.1 times as often as by chance
 - **[mace](../ingredients/mace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[whisky](../ingredients/whisky.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
+- **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[caramel sauce](../ingredients/caramel-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 14 of 491 recipes
+- [american](../cuisines/american.md): in 14 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -59,7 +71,7 @@ Pecan nut, no added salt (as-sold; same food).
 | Vitamin B6 | 0.21 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 15026. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15026. A nutrient that is not listed is not known.
 
 ## Recipes (27)
 
@@ -67,9 +79,9 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 15026.
 - [Glazed Sweet Potatoes](../../catalogue/recipes/g/glazed-sweet-potatoes.md)
 - [Chocolate Bourbon Pecan Pie](../../catalogue/recipes/c/chocolate-bourbon-pecan-pie.md)
 - [Nutty Buddy Chocolate Cookie Bars](../../catalogue/recipes/n/nutty-buddy-chocolate-cookie-bars.md)
-- [Quick and Delicious Pineapple Upside-Down Cake](../../catalogue/recipes/q/quick-and-delicious-pineapple-upside-down-cake.md)
 - [Denver Crunch](../../catalogue/recipes/d/denver-crunch.md)
 - [Layered Pecan Pie](../../catalogue/recipes/l/layered-pecan-pie.md)
+- [Quick and Delicious Pineapple Upside-Down Cake](../../catalogue/recipes/q/quick-and-delicious-pineapple-upside-down-cake.md)
 - [Toasted Baguette Slices with Pecan Butter, Brie and Apples](../../catalogue/recipes/t/toasted-baguette-slices-with-pecan-butter-brie-and-apples.md)
 
 ---

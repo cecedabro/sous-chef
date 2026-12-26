@@ -1,0 +1,40 @@
+# apricot nectar
+
+*abrikozennectar*, drink and liquid. 
+
+## Nutrition per 100 g
+
+Apricot nectar (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.21 g |
+| Fat | 0.03 g |
+| Saturated fat | 0.005 g |
+| Carbohydrate | 13.7 g |
+| Sugars | 11 g |
+| Fibre | 0.08 g |
+| Salt | 0.0042 g |
+| Calcium | 11.5 mg |
+| Iron | 0.38 mg |
+| Magnesium | 5.28 mg |
+| Potassium | 114 mg |
+| Zinc | 0.05 mg |
+| Iodine | 0.2 µg |
+| Selenium | below 2.2 µg |
+| Vitamin A | 65.5 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.31 mg |
+| Vitamin K1 | 1.2 µg |
+| Vitamin C | 17.6 mg |
+| Vitamin B1 | 0.009 mg |
+| Vitamin B2 | 0.014 mg |
+| Vitamin B3 | 0.26 mg |
+| Vitamin B6 | 0.022 mg |
+| Folate (B9) | 1 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 2043. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

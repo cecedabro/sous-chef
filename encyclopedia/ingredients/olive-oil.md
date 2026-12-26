@@ -2,6 +2,18 @@
 
 *olijfolie*, oil and fat. 
 
+## What it is
+
+Liquid fat extracted by pressing olives. [Wikipedia](https://en.wikipedia.org/wiki/Olive_oil) · [Nederlands](https://nl.wikipedia.org/wiki/Olijfolie) · [Wikidata Q93165](https://www.wikidata.org/wiki/Q93165)
+
+## What it weighs
+
+tablespoon: about 10 g, decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Oil, olive".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -14,17 +26,19 @@
 
 - **[sun dried tomato](../ingredients/sun-dried-tomato.md)**: 5 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
 - **[pesto](../ingredients/pesto.md)**: 3 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
+- **[navy bean](../ingredients/navy-bean.md)**: 3 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
+- **[montreal steak seasoning](../ingredients/montreal-steak-seasoning.md)**: 4 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
 - **[kalamata olive](../ingredients/kalamata-olive.md)**: 5 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
-- **[broad bean](../ingredients/broad-bean.md)**: 5 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
+- **[halibut](../ingredients/halibut.md)**: 3 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
 - **[goat cheese](../ingredients/goat-cheese.md)**: 4 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
+- **[broad bean](../ingredients/broad-bean.md)**: 5 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
+- **[bocconcini](../ingredients/bocconcini.md)**: 3 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
 - **[red lentil](../ingredients/red-lentil.md)**: 7 of our 573 recipes with olive oil have it, 5.6 times as often as by chance
 - **[linguine](../ingredients/linguine.md)**: 7 of our 573 recipes with olive oil have it, 5.6 times as often as by chance
-- **[capers](../ingredients/capers.md)**: 17 of our 573 recipes with olive oil have it, 4.9 times as often as by chance
-- **[portobello](../ingredients/portobello.md)**: 3 of our 573 recipes with olive oil have it, 4.8 times as often as by chance
-- **[leg of lamb](../ingredients/leg-of-lamb.md)**: 3 of our 573 recipes with olive oil have it, 4.8 times as often as by chance
-- **[cognac](../ingredients/cognac.md)**: 6 of our 573 recipes with olive oil have it, 4.8 times as often as by chance
-- **[bulgur](../ingredients/bulgur.md)**: 6 of our 573 recipes with olive oil have it, 4.8 times as often as by chance
+- **[sirloin](../ingredients/sirloin.md)**: 14 of our 573 recipes with olive oil have it, 5.3 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[ancho chile](../ingredients/ancho-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[red snapper](../ingredients/red-snapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
@@ -70,7 +84,7 @@ Olive oil, extra virgin (as-sold; same food).
 | Vitamin B6 | 0 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 17270. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17270. A nutrient that is not listed is not known.
 
 ## Recipes (573)
 

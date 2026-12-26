@@ -2,17 +2,53 @@
 
 *gemengde sla*, vegetable. 
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[salad dressing](../ingredients/salad-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[ciabatta](../ingredients/ciabatta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[frozen yogurt](../ingredients/frozen-yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[salad dressing](../ingredients/salad-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[raspberry vinegar](../ingredients/raspberry-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[italian dressing](../ingredients/italian-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[goat cheese](../ingredients/goat-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Salad, green (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1 g |
+| Fat | 0.4 g |
+| Saturated fat | 0.04 g |
+| Carbohydrate | 1.6 g |
+| Sugars | 1.6 g |
+| Sodium | 8 mg |
+| Calcium | 19 mg |
+| Iron | 0.29 mg |
+| Magnesium | 9 mg |
+| Potassium | 172 mg |
+| Zinc | 0.1 mg |
+| Iodine | 2 µg |
+| Selenium | trace |
+| Vitamin A | 20 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.42 mg |
+| Vitamin C | 35 mg |
+| Vitamin B1 | 0.05 mg |
+| Vitamin B2 | 0.02 mg |
+| Vitamin B3 | 0.3 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (B9) | 32 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 15-648. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

@@ -2,13 +2,20 @@
 
 *griekse yoghurt*, dairy and egg. Family: greek yogurt → yogurt.
 
+## Diet
+
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
 
 ## Goes with
 
+- **[stevia sweetener](../ingredients/stevia-sweetener.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[naan](../ingredients/naan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sweetener](../ingredients/sweetener.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[tzatziki](../ingredients/tzatziki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[chia seed](../ingredients/chia-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -42,7 +49,7 @@ Yogurt, Greek-style, plain (as-sold; same food).
 | Vitamin B6 | 0.03 mg |
 | Vitamin B12 | 0.13 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 19860. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19860. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

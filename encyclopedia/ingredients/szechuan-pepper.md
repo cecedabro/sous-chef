@@ -2,13 +2,21 @@
 
 *szechuanpeper*, spice. 
 
+## What it is
+
+Spice, crude drug. [Wikipedia](https://en.wikipedia.org/wiki/Sichuan_pepper) · [Nederlands](https://nl.wikipedia.org/wiki/Szechuanpeper) · [Wikidata Q756800](https://www.wikidata.org/wiki/Q756800)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## In spice mixes and flavour bases
 
 [Five-spice powder](../mixes/w-five-spice-powder.md)
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (2)
 

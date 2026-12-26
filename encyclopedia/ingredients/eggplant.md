@@ -2,17 +2,25 @@
 
 *aubergine*, vegetable. 
 
+## What it is
+
+Species of plant. Latin: *Solanum melongena*. [Wikipedia](https://en.wikipedia.org/wiki/Eggplant) · [Nederlands](https://nl.wikipedia.org/wiki/Aubergine_%28plant%29) · [Wikidata Q7540](https://www.wikidata.org/wiki/Q7540)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[squash](../ingredients/squash.md)**: 3 of our 34 recipes with eggplant have it, 46.2 times as often as by chance
+- **[squash](../ingredients/squash.md)**: 3 of our 34 recipes with eggplant have it, 46.3 times as often as by chance
 - **[tahini](../ingredients/tahini.md)**: 3 of our 34 recipes with eggplant have it, 27.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[okra](../ingredients/okra.md)**: 6 of our 34 recipes with eggplant have it, 24.0 times as often as by chance
 - **[zucchini](../ingredients/zucchini.md)**: 3 of our 34 recipes with eggplant have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[green bean](../ingredients/green-bean.md)**: 3 of our 34 recipes with eggplant have it, 12.9 times as often as by chance
+- **[green bean](../ingredients/green-bean.md)**: 3 of our 34 recipes with eggplant have it, 13.0 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 4 of our 34 recipes with eggplant have it, 6.1 times as often as by chance
-- **[spinach](../ingredients/spinach.md)**: 3 of our 34 recipes with eggplant have it, 5.7 times as often as by chance
+- **[spinach](../ingredients/spinach.md)**: 3 of our 34 recipes with eggplant have it, 5.8 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: 4 of our 34 recipes with eggplant have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 34 recipes with eggplant have it, 5.5 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 34 recipes with eggplant have it, 5.6 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 14 of our 34 recipes with eggplant have it, 5.0 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 4 of our 34 recipes with eggplant have it, 4.8 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 5 of our 34 recipes with eggplant have it, 4.0 times as often as by chance
@@ -21,7 +29,8 @@
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[yellow squash](../ingredients/yellow-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[ricotta salata](../ingredients/ricotta-salata.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
@@ -68,7 +77,7 @@ Eggplant, raw (raw; same food).
 | Vitamin B6 | 0.084 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20053. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20053. A nutrient that is not listed is not known.
 
 ## Recipes (34)
 

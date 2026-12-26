@@ -2,20 +2,24 @@
 
 *citroenrasp*, fruit. 
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[hickory smoke powder](../ingredients/hickory-smoke-powder.md)**: 3 of our 87 recipes with lemon zest have it, 21.1 times as often as by chance
 - **[suet](../ingredients/suet.md)**: 3 of our 87 recipes with lemon zest have it, 15.8 times as often as by chance
-- **[poppy seed](../ingredients/poppy-seed.md)**: 3 of our 87 recipes with lemon zest have it, 14.0 times as often as by chance
-- **[currant](../ingredients/currant.md)**: 6 of our 87 recipes with lemon zest have it, 14.0 times as often as by chance
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 4 of our 87 recipes with lemon zest have it, 14.0 times as often as by chance
+- **[poppy seed](../ingredients/poppy-seed.md)**: 3 of our 87 recipes with lemon zest have it, 14.1 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 6 of our 87 recipes with lemon zest have it, 14.1 times as often as by chance
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 4 of our 87 recipes with lemon zest have it, 14.1 times as often as by chance
 - **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 5 of our 87 recipes with lemon zest have it, 13.2 times as often as by chance
-- **[brandy](../ingredients/brandy.md)**: 5 of our 87 recipes with lemon zest have it, 11.7 times as often as by chance
+- **[brandy](../ingredients/brandy.md)**: 5 of our 87 recipes with lemon zest have it, 11.1 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 17 of our 87 recipes with lemon zest have it, 7.4 times as often as by chance
-- **[rum](../ingredients/rum.md)**: 4 of our 87 recipes with lemon zest have it, 6.0 times as often as by chance
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 6 of our 87 recipes with lemon zest have it, 5.2 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 6 of our 87 recipes with lemon zest have it, 4.2 times as often as by chance
 - **[egg yolk](../ingredients/egg-yolk.md)**: 10 of our 87 recipes with lemon zest have it, 4.2 times as often as by chance
-- **[allspice](../ingredients/allspice.md)**: 4 of our 87 recipes with lemon zest have it, 3.7 times as often as by chance
+- **[allspice](../ingredients/allspice.md)**: 4 of our 87 recipes with lemon zest have it, 3.8 times as often as by chance
 - **[orange zest](../ingredients/orange-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[cooking spray](../ingredients/cooking-spray.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
@@ -30,7 +34,7 @@
 
 ## In spice mixes and flavour bases
 
-[Barbecue Rub](../mixes/b-barbecue-rub.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md), [Chop Rub](../mixes/c-chop-rub.md), [Firecracker Marinade](../mixes/f-firecracker-marinade.md), [Gremolata](../mixes/w-gremolata.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Lemon pepper](../mixes/w-lemon-pepper.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md), [Seafood Marinade](../mixes/s-seafood-marinade.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Seasoned Salt I](../mixes/s-seasoned-salt-i.md), [Spice Rub](../mixes/s-spice-rub.md), [Spice mix](../mixes/w-spice-mix.md)
+[Barbecue Rub](../mixes/b-barbecue-rub.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md), [Chop Rub](../mixes/c-chop-rub.md), [Firecracker Marinade](../mixes/f-firecracker-marinade.md), [Gremolata](../mixes/w-gremolata.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Lemon pepper](../mixes/w-lemon-pepper.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md), [Seafood Marinade](../mixes/s-seafood-marinade.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Seasoned Salt I](../mixes/s-seasoned-salt-i.md), [Spice Rub](../mixes/s-spice-rub.md)
 
 ## Cuisines that use it most
 
@@ -67,14 +71,14 @@ Lemon zest, raw (raw; same food).
 | Vitamin B6 | 0.17 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13125. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13125. A nutrient that is not listed is not known.
 
 ## Recipes (87)
 
-- [Latte di Suocera (Lemon Cream Liqueur)](../../catalogue/recipes/l/latte-di-suocera-lemon-cream-liqueur.md)
 - [Baked Chicken Breasts](../../catalogue/recipes/b/baked-chicken-breasts.md)
 - [Garlic and Lemon Dressing](../../catalogue/recipes/g/garlic-and-lemon-dressing.md)
 - [Garlic Lemon Dressing](../../catalogue/recipes/g/garlic-lemon-dressing.md)
+- [Latte di Suocera (Lemon Cream Liqueur)](../../catalogue/recipes/l/latte-di-suocera-lemon-cream-liqueur.md)
 - [Shortcrust Pastry](../../catalogue/recipes/s/shortcrust-pastry.md)
 - [Carbonara Pasta](../../catalogue/recipes/c/carbonara-pasta.md)
 - [Grilled Summer Fruit](../../catalogue/recipes/g/grilled-summer-fruit.md)

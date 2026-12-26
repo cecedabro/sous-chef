@@ -4,9 +4,9 @@
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 4 recipes with peach nectar have it, 10.1 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 4 recipes with peach nectar have it, 10.3 times as often as by chance
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[sparkling wine](../ingredients/sparkling-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[champagne](../ingredients/champagne.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[sparkling water](../ingredients/sparkling-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[mint](../ingredients/mint.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -42,13 +42,13 @@ Peach nectar (as-sold; same food).
 | Folate (B9) | 1 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 2371. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 2371. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 
-- [Ginger-Glazed Grilled Peaches](../../catalogue/recipes/g/ginger-glazed-grilled-peaches.md)
 - [Grilled Peaches with Vanilla Maple Sauce](../../catalogue/recipes/g/grilled-peaches-with-vanilla-maple-sauce.md)
 - [Grilled Summer Fruit](../../catalogue/recipes/g/grilled-summer-fruit.md)
+- [Ginger-Glazed Grilled Peaches](../../catalogue/recipes/g/ginger-glazed-grilled-peaches.md)
 - [Ginger Peach Glazed Ham](../../catalogue/recipes/g/ginger-peach-glazed-ham.md)
 
 ---

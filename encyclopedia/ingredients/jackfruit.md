@@ -2,6 +2,14 @@
 
 *jackfruit*, fruit. 
 
+## What it is
+
+Species of flowering plant. Latin: *Artocarpus heterophyllus*. [Wikipedia](https://en.wikipedia.org/wiki/Jackfruit) · [Nederlands](https://nl.wikipedia.org/wiki/Nangka) · [Wikidata Q45757](https://www.wikidata.org/wiki/Q45757)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Nutrition per 100 g
 
 Jackfruit, flesh without skin, raw (raw; same food).
@@ -29,7 +37,7 @@ Jackfruit, flesh without skin, raw (raw; same food).
 | Vitamin B6 | 0.33 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13499. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13499. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

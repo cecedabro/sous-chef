@@ -2,19 +2,26 @@
 
 *sushirijst*, grain, pasta and bread. Family: sushi rice → rice.
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[nori](../ingredients/nori.md)**: 4 of our 5 recipes with sushi rice have it, 419.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
+- **[wasabi](../ingredients/wasabi.md)**: 3 of our 5 recipes with sushi rice have it, 734.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[nori](../ingredients/nori.md)**: 4 of our 5 recipes with sushi rice have it, 419.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
+- **[pickled ginger](../ingredients/pickled-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
+- **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
+- **[tobiko](../ingredients/tobiko.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
+- **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
+- **[eel](../ingredients/eel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[sushi vinegar](../ingredients/sushi-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[smoked salmon](../ingredients/smoked-salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[black sesame seed](../ingredients/black-sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[salmon](../ingredients/salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[avocado](../ingredients/avocado.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[tuna](../ingredients/tuna.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Cuisines that use it most
 
@@ -22,36 +29,36 @@
 
 ## Nutrition per 100 g
 
-Rice, white, raw (raw; borrowed from rice).
+Rice, sushi rice, cooked (cooked; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 7.02 g |
-| Fat | 0.79 g |
-| Saturated fat | 0.16 g |
-| Carbohydrate | 77.5 g |
-| Sugars | 0.12 g |
-| Fibre | 1.53 g |
-| Salt | 0.0079 g |
-| Calcium | 13.3 mg |
-| Iron | 1.94 mg |
-| Magnesium | 27.7 mg |
-| Potassium | 92.3 mg |
-| Zinc | 1.12 mg |
-| Iodine | 6.54 µg |
-| Selenium | 9.42 µg |
+| Protein | 2.8 g |
+| Fat | 0.4 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 33.9 g |
+| Sugars | 0.6 g |
+| Fibre | 1 g |
+| Salt | 0.7 g |
+| Calcium | 6 mg |
+| Iron | 0.1 mg |
+| Magnesium | 6 mg |
+| Potassium | 23 mg |
+| Zinc | 0.4 mg |
+| Iodine | 22 µg |
+| Selenium | 1 µg |
 | Vitamin A | 0 µg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.11 mg |
-| Vitamin K1 | 0.1 µg |
+| Vitamin E | 0 mg |
 | Vitamin C | 0 mg |
-| Vitamin B1 | 0.24 mg |
-| Vitamin B2 | 0.048 mg |
-| Vitamin B3 | 2.44 mg |
-| Vitamin B6 | 0.16 mg |
+| Vitamin B1 | 0.01 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0.1 mg |
+| Vitamin B6 | 0 mg |
+| Folate (B9) | 2 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9100. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.521. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

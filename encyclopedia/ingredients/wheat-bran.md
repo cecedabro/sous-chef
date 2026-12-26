@@ -2,22 +2,36 @@
 
 *tarwezemelen*, grain, pasta and bread. 
 
+## What it is
+
+Hard outer layers of wheat seeds. [Wikidata Q10714691](https://www.wikidata.org/wiki/Q10714691)
+
+## What it weighs
+
+tablespoon: about 3.5 g, decilitre: about 25 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Wheat bran".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
 
 ## Goes with
 
+- **[oat bran](../ingredients/oat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[soy flour](../ingredients/soy-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[sunflower seed](../ingredients/sunflower-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[steel cut oats](../ingredients/steel-cut-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[milk powder](../ingredients/milk-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -50,7 +64,7 @@ Wheat bran (as-sold; same food).
 | Vitamin B6 | 1.3 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9621. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9621. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

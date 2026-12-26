@@ -2,6 +2,14 @@
 
 *rozijn*, fruit. 
 
+## What it weighs
+
+decilitre: about 60 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Raisins".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain sulphite
@@ -16,39 +24,33 @@
 
 ## Goes with
 
-- **[sunflower seed](../ingredients/sunflower-seed.md)**: 3 of our 89 recipes with raisin have it, 24.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[dried apricot](../ingredients/dried-apricot.md)**: 3 of our 89 recipes with raisin have it, 20.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[suet](../ingredients/suet.md)**: 4 of our 89 recipes with raisin have it, 20.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[cashew](../ingredients/cashew.md)**: 11 of our 89 recipes with raisin have it, 18.9 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 14 of our 89 recipes with raisin have it, 8.4 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 14 of our 89 recipes with raisin have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[orange](../ingredients/orange.md)**: 6 of our 89 recipes with raisin have it, 7.1 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 12 of our 89 recipes with raisin have it, 7.0 times as often as by chance
-- **[pistachio](../ingredients/pistachio.md)**: 3 of our 89 recipes with raisin have it, 6.9 times as often as by chance
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: 3 of our 89 recipes with raisin have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[brandy](../ingredients/brandy.md)**: 3 of our 89 recipes with raisin have it, 6.9 times as often as by chance
-- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 89 recipes with raisin have it, 6.9 times as often as by chance
-- **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 2 of our own recipes
-- **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 2 of our own recipes
-- **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
-- **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 25 of our own recipes
-- **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[cane sugar](../ingredients/cane-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[marmalade](../ingredients/marmalade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
-- **[date](../ingredients/date.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
-- **[pear](../ingredients/pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[suet](../ingredients/suet.md)**: 4 of our 85 recipes with raisin have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cashew](../ingredients/cashew.md)**: 10 of our 85 recipes with raisin have it, 18.0 times as often as by chance
+- **[jaggery](../ingredients/jaggery.md)**: 3 of our 85 recipes with raisin have it, 13.0 times as often as by chance
+- **[sliced almond](../ingredients/sliced-almond.md)**: 3 of our 85 recipes with raisin have it, 9.3 times as often as by chance
+- **[rum](../ingredients/rum.md)**: 3 of our 85 recipes with raisin have it, 9.3 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 12 of our 85 recipes with raisin have it, 8.6 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 10 of our 85 recipes with raisin have it, 7.9 times as often as by chance
+- **[orange](../ingredients/orange.md)**: 6 of our 85 recipes with raisin have it, 7.4 times as often as by chance
+- **[pistachio](../ingredients/pistachio.md)**: 3 of our 85 recipes with raisin have it, 7.2 times as often as by chance
+- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 85 recipes with raisin have it, 7.2 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 5 of our 85 recipes with raisin have it, 7.0 times as often as by chance
+- **[brandy](../ingredients/brandy.md)**: 3 of our 85 recipes with raisin have it, 6.8 times as often as by chance
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
+- **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[sunflower seed](../ingredients/sunflower-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
+- **[bran flakes](../ingredients/bran-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## In threes
 
-- [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md) + [vanilla extract](../ingredients/vanilla-extract.md): 11 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md) + [vanilla extract](../ingredients/vanilla-extract.md): 10 recipes
 - [cardamom](../ingredients/cardamom.md) + [cashew](../ingredients/cashew.md) + [raisin](../ingredients/raisin.md): 7 recipes
 - [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md): 6 recipes
-- [almond](../ingredients/almond.md) + [cashew](../ingredients/cashew.md) + [raisin](../ingredients/raisin.md): 5 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [raisin](../ingredients/raisin.md): 5 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [lemon zest](../ingredients/lemon-zest.md) + [raisin](../ingredients/raisin.md): 5 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md) + [raisin](../ingredients/raisin.md): 5 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md) + [raisin](../ingredients/raisin.md): 5 recipes
 
 ## In spice mixes and flavour bases
 
@@ -57,51 +59,51 @@
 ## Cuisines that use it most
 
 - [austrian](../cuisines/austrian.md): in 3 of 32 recipes
-- [indian](../cuisines/indian.md): in 12 of 179 recipes
+- [indian](../cuisines/indian.md): in 11 of 179 recipes
 
 ## Nutrition per 100 g
 
-Raisin (dried; same food).
+Raisins (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 3 g |
-| Fat | 0.9 g |
-| Saturated fat | 0.31 g |
-| Carbohydrate | 73.2 g |
-| Sugars | 70.3 g |
-| Fibre | 4.2 g |
-| Salt | 0.013 g |
-| Calcium | 54 mg |
-| Iron | 1.7 mg |
-| Magnesium | 35 mg |
-| Potassium | 960 mg |
-| Zinc | 0.24 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
-| Vitamin A | 0.21 µg |
-| Vitamin D | below 0.25 µg |
-| Vitamin E | 1.67 mg |
-| Vitamin K1 | 12.6 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.075 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 0.53 mg |
-| Vitamin B6 | 0.061 mg |
+| Protein | 3.3 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 75.3 g |
+| Sugars | 64.3 g |
+| Fibre | 5 g |
+| Salt | 0.1 g |
+| Calcium | 59 mg |
+| Iron | 1.9 mg |
+| Magnesium | 36 mg |
+| Potassium | 907 mg |
+| Zinc | 0.2 mg |
+| Iodine | 0 µg |
+| Selenium | 19 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.3 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.1 mg |
+| Vitamin B2 | 0.01 mg |
+| Vitamin B3 | 0.6 mg |
+| Vitamin B6 | 0.14 mg |
+| Folate (B9) | 6 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13046. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.549. A nutrient that is not listed is not known.
 
-## Recipes (89)
+## Recipes (85)
 
 - [Ants on a Log](../../catalogue/recipes/a/ants-on-a-log.md)
 - [Mead](../../catalogue/recipes/m/mead.md)
 - [Quick Finnish Lemon Mead (Sima)](../../catalogue/recipes/q/quick-finnish-lemon-mead-sima.md)
 - [Duonos Gira (Lithuanian Rye Drink)](../../catalogue/recipes/d/duonos-gira-lithuanian-rye-drink.md)
 - [Eve's Apple (Cinnamon Raisin-stuffed Apple)](../../catalogue/recipes/e/eve-s-apple-cinnamon-raisin-stuffed-apple.md)
-- [No-Bake Matsa Cake](../../catalogue/recipes/n/no-bake-matsa-cake.md)
 - [Boilo (Hot Spiced Citrus Whiskey)](../../catalogue/recipes/b/boilo-hot-spiced-citrus-whiskey.md)
-- [Kheer (Rice Pudding)](../../catalogue/recipes/k/kheer-rice-pudding.md)
+- [No-Bake Matsa Cake](../../catalogue/recipes/n/no-bake-matsa-cake.md)
+- [Rhubarb Marmalade](../../catalogue/recipes/r/rhubarb-marmalade.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

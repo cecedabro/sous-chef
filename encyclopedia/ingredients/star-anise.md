@@ -2,16 +2,25 @@
 
 *steranijs*, spice. 
 
+## What it is
+
+Species of plant. Latin: *Illicium verum*. [Wikipedia](https://en.wikipedia.org/wiki/Illicium_verum) · [Nederlands](https://nl.wikipedia.org/wiki/Steranijs) · [Wikidata Q2878644](https://www.wikidata.org/wiki/Q2878644)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[fennel seed](../ingredients/fennel-seed.md)**: 4 of our 11 recipes with star anise have it, 121.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[fennel seed](../ingredients/fennel-seed.md)**: 4 of our 11 recipes with star anise have it, 121.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[cloves](../ingredients/cloves.md)**: 7 of our 11 recipes with star anise have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 11 recipes with star anise have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[ginger](../ingredients/ginger.md)**: 4 of our 11 recipes with star anise have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 11 recipes with star anise have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[cinnamon](../ingredients/cinnamon.md)**: 8 of our 11 recipes with star anise have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[ginger](../ingredients/ginger.md)**: 4 of our 11 recipes with star anise have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 11 recipes with star anise have it, 7.3 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 3 of our 11 recipes with star anise have it, 4.5 times as often as by chance
 - **[fennel](../ingredients/fennel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
+- **[rock sugar](../ingredients/rock-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[oxtail](../ingredients/oxtail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
@@ -19,14 +28,13 @@
 - **[rice](../ingredients/rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 
 ## In threes
 
-- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [star anise](../ingredients/star-anise.md): 5 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [star anise](../ingredients/star-anise.md): 6 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [fennel seed](../ingredients/fennel-seed.md) + [star anise](../ingredients/star-anise.md): 4 recipes
 - [cloves](../ingredients/cloves.md) + [fennel seed](../ingredients/fennel-seed.md) + [star anise](../ingredients/star-anise.md): 4 recipes
 - [cardamom](../ingredients/cardamom.md) + [cilantro](../ingredients/cilantro.md) + [star anise](../ingredients/star-anise.md): 3 recipes
@@ -35,7 +43,7 @@
 
 ## In spice mixes and flavour bases
 
-[Curry paste](../mixes/w-curry-paste.md), [Five-spice powder](../mixes/w-five-spice-powder.md), [Garam masala](../mixes/w-garam-masala.md), [Homemade Five-Spice Powder](../mixes/h-homemade-five-spice-powder.md), [Húng lìu](../mixes/w-hung-liu.md), [Mulling spices](../mixes/w-mulling-spices.md), [Spice mix](../mixes/w-spice-mix.md)
+[Curry paste](../mixes/w-curry-paste.md), [Five-spice powder](../mixes/w-five-spice-powder.md), [Garam masala](../mixes/w-garam-masala.md), [Homemade Five-Spice Powder](../mixes/h-homemade-five-spice-powder.md), [Húng lìu](../mixes/w-hung-liu.md), [Mulling spices](../mixes/w-mulling-spices.md)
 
 ## Cuisines that use it most
 
@@ -43,15 +51,15 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (11)
 
 - [Homemade Five-Spice Powder](../../catalogue/recipes/h/homemade-five-spice-powder.md)
 - [Lemon Pickle II](../../catalogue/recipes/l/lemon-pickle-ii.md)
 - [Hongshao Rou (Red Braised Pork Belly)](../../catalogue/recipes/h/hongshao-rou-red-braised-pork-belly.md)
-- [Indian Baked Yoghurt with Saffron and Cardamom](../../catalogue/recipes/i/indian-baked-yoghurt-with-saffron-and-cardamom.md)
 - [Pork Spare Rib Soup (Bah Kut Teh)](../../catalogue/recipes/p/pork-spare-rib-soup-bah-kut-teh.md)
+- [Indian Baked Yoghurt with Saffron and Cardamom](../../catalogue/recipes/i/indian-baked-yoghurt-with-saffron-and-cardamom.md)
 - [Asian Grilled Duck Breasts](../../catalogue/recipes/a/asian-grilled-duck-breasts.md)
 - [Pepper Soda](../../catalogue/recipes/p/pepper-soda.md)
 - [Italian Mulled Wine](../../catalogue/recipes/i/italian-mulled-wine.md)

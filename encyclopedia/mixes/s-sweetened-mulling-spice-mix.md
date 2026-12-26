@@ -18,8 +18,8 @@ Source: [Sweetened Mulling Spice Mix](../../catalogue/recipes/s/sweetened-mullin
 - [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md): shares cinnamon, cloves, allspice, nutmeg
 - [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md): shares cinnamon, cloves, allspice, nutmeg
 - [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md): shares cinnamon, cloves, allspice, nutmeg
-- [Qâlat daqqa](../mixes/w-qalat-daqqa.md): shares cinnamon, cloves, nutmeg
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cinnamon, cloves, allspice, nutmeg
+- [Quatre épices](../mixes/w-quatre-epices.md): shares cinnamon, cloves, allspice, nutmeg
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

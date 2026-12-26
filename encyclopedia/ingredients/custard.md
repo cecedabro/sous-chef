@@ -2,6 +2,10 @@
 
 *vla*, dairy and egg. 
 
+## What it is
+
+Variety of culinary preparations based on a cooked mixture of milk or cream and egg yolk. [Wikipedia](https://en.wikipedia.org/wiki/Custard) · [Nederlands](https://nl.wikipedia.org/wiki/Custard) · [Wikidata Q625825](https://www.wikidata.org/wiki/Q625825)
+
 ## Safety
 
 - allergen: may contain egg
@@ -9,16 +13,17 @@
 
 ## Goes with
 
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 5 recipes with custard have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[ladyfinger](../ingredients/ladyfinger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[jam](../ingredients/jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[strawberry jam](../ingredients/strawberry-jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (5)
 

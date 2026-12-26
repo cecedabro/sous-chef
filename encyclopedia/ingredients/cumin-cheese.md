@@ -1,0 +1,26 @@
+# cumin cheese
+
+*komijnekaas*, dairy and egg. Family: cumin cheese → cheese.
+
+## Safety
+
+- allergen: contains milk
+
+## Nutrition per 100 g
+
+Gouda cheese, with cumin seed, from cow's milk (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 24.1 g |
+| Fat | 31 g |
+| Saturated fat | 20.9 g |
+| Carbohydrate | 0.6 g |
+| Sugars | 3.3e-05 g |
+| Fibre | 0.9 g |
+| Salt | 1.96 g |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12767. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

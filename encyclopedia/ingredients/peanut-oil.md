@@ -2,36 +2,48 @@
 
 *arachideolie*, oil and fat. Family: peanut oil → vegetable oil.
 
+## What it is
+
+Mild-tasting vegetable oil derived from peanuts. [Wikipedia](https://en.wikipedia.org/wiki/Peanut_oil) · [Nederlands](https://nl.wikipedia.org/wiki/Pindaolie) · [Wikidata Q265878](https://www.wikidata.org/wiki/Q265878)
+
+## What it weighs
+
+tablespoon: about 10 g, decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Oil, peanut".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain peanut
 
 ## Goes with
 
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 35 recipes with peanut oil have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[crayfish](../ingredients/crayfish.md)**: 4 of our 35 recipes with peanut oil have it, 8.9 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 35 recipes with peanut oil have it, 7.4 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 35 recipes with peanut oil have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 35 recipes with peanut oil have it, 6.5 times as often as by chance
-- **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 35 recipes with peanut oil have it, 6.4 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 4 of our 35 recipes with peanut oil have it, 6.3 times as often as by chance
-- **[cornmeal](../ingredients/cornmeal.md)**: 3 of our 35 recipes with peanut oil have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 35 recipes with peanut oil have it, 5.3 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 8 of our 35 recipes with peanut oil have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[stock cube](../ingredients/stock-cube.md)**: 4 of our 35 recipes with peanut oil have it, 5.0 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 35 recipes with peanut oil have it, 3.1 times as often as by chance
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 36 recipes with peanut oil have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 36 recipes with peanut oil have it, 9.0 times as often as by chance
+- **[crayfish](../ingredients/crayfish.md)**: 4 of our 36 recipes with peanut oil have it, 8.7 times as often as by chance
+- **[cornmeal](../ingredients/cornmeal.md)**: 4 of our 36 recipes with peanut oil have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 36 recipes with peanut oil have it, 7.2 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 36 recipes with peanut oil have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[beef](../ingredients/beef.md)**: 4 of our 36 recipes with peanut oil have it, 5.9 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 36 recipes with peanut oil have it, 5.3 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 8 of our 36 recipes with peanut oil have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[stock cube](../ingredients/stock-cube.md)**: 4 of our 36 recipes with peanut oil have it, 4.9 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 36 recipes with peanut oil have it, 3.0 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 36 recipes with peanut oil have it, 2.3 times as often as by chance
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[doubanjiang](../ingredients/doubanjiang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
+- **[fermented black bean](../ingredients/fermented-black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[light soy sauce](../ingredients/light-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
-- **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[peanut](../ingredients/peanut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[chili oil](../ingredients/chili-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[choy sum](../ingredients/choy-sum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[black vinegar](../ingredients/black-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[yellow bean sauce](../ingredients/yellow-bean-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
 ## Cuisines that use it most
 
@@ -68,18 +80,18 @@ Peanut oil (as-sold; same food).
 | Vitamin B6 | 0 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 17040. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17040. A nutrient that is not listed is not known.
 
-## Recipes (35)
+## Recipes (36)
 
 - [Deep Fried Turkey](../../catalogue/recipes/d/deep-fried-turkey.md)
 - [Chilli Oil](../../catalogue/recipes/c/chilli-oil.md)
 - [Fried Potatoes](../../catalogue/recipes/f/fried-potatoes.md)
 - [Hickory BBQ Chicken Wings](../../catalogue/recipes/h/hickory-bbq-chicken-wings.md)
 - [Kuwese U Logo (Nigerian Fried Cassava)](../../catalogue/recipes/k/kuwese-u-logo-nigerian-fried-cassava.md)
+- [Ove (Nigerian Yam Moi Moi)](../../catalogue/recipes/o/ove-nigerian-yam-moi-moi.md)
 - [Red Bean Paste](../../catalogue/recipes/r/red-bean-paste.md)
-- [Bean Balls](../../catalogue/recipes/b/bean-balls.md)
-- [Chicken Barbecue Sauce](../../catalogue/recipes/c/chicken-barbecue-sauce.md)
+- [Sweet and Sour Grilled Tuna](../../catalogue/recipes/s/sweet-and-sour-grilled-tuna.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

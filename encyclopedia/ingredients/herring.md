@@ -2,6 +2,14 @@
 
 *haring*, fish. Family: herring → fish.
 
+## What it is
+
+Forage fish, mostly belonging to the family Clupeidae. [Wikipedia](https://en.wikipedia.org/wiki/Herring) · [Wikidata Q3127419](https://www.wikidata.org/wiki/Q3127419)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -20,6 +28,8 @@
 
 ## Goes with
 
+- **[rye bread](../ingredients/rye-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[beetroot](../ingredients/beetroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
@@ -55,7 +65,7 @@ Atlantic herring, raw (raw; same food).
 | Folate (B9) | 9.4 µg |
 | Vitamin B12 | 11.5 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 26011. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26011. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

@@ -2,30 +2,44 @@
 
 *rijstmeel*, grain, pasta and bread. 
 
+## What it is
+
+Form of flour made from finely milled rice. [Wikipedia](https://en.wikipedia.org/wiki/Rice_flour) · [Nederlands](https://nl.wikipedia.org/wiki/Rijstmeel) · [Wikidata Q1269205](https://www.wikidata.org/wiki/Q1269205)
+
+## What it weighs
+
+decilitre: about 70 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Rice flour".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[coconut cream](../ingredients/coconut-cream.md)**: 3 of our 23 recipes with rice flour have it, 59.8 times as often as by chance
-- **[palm sugar](../ingredients/palm-sugar.md)**: 5 of our 23 recipes with rice flour have it, 34.7 times as often as by chance
+- **[coconut cream](../ingredients/coconut-cream.md)**: 3 of our 23 recipes with rice flour have it, 59.9 times as often as by chance
+- **[jaggery](../ingredients/jaggery.md)**: 3 of our 23 recipes with rice flour have it, 47.9 times as often as by chance
 - **[coconut](../ingredients/coconut.md)**: 5 of our 23 recipes with rice flour have it, 22.8 times as often as by chance
-- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: 4 of our 23 recipes with rice flour have it, 16.8 times as often as by chance
-- **[coconut milk](../ingredients/coconut-milk.md)**: 4 of our 23 recipes with rice flour have it, 11.8 times as often as by chance
+- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: 3 of our 23 recipes with rice flour have it, 14.5 times as often as by chance
+- **[coconut milk](../ingredients/coconut-milk.md)**: 5 of our 23 recipes with rice flour have it, 14.5 times as often as by chance
 - **[ghee](../ingredients/ghee.md)**: 4 of our 23 recipes with rice flour have it, 9.8 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 23 recipes with rice flour have it, 7.6 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 23 recipes with rice flour have it, 6.7 times as often as by chance
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 23 recipes with rice flour have it, 5.9 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 23 recipes with rice flour have it, 3.1 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 10 of our 23 recipes with rice flour have it, 2.3 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 3 of our 23 recipes with rice flour have it, 1.8 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 23 recipes with rice flour have it, 3.2 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 10 of our 23 recipes with rice flour have it, 2.4 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 3 of our 23 recipes with rice flour have it, 1.9 times as often as by chance
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); not in our own recipes
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 1 of our own recipes
-- **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes
+- **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
+- **[sorghum flour](../ingredients/sorghum-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[millet flour](../ingredients/millet-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[glutinous rice flour](../ingredients/glutinous-rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[guar gum](../ingredients/guar-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[potato flour](../ingredients/potato-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[ascorbic acid](../ingredients/ascorbic-acid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[soy flour](../ingredients/soy-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[chickpea flour](../ingredients/chickpea-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
-- **[sparkling water](../ingredients/sparkling-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[arrowroot](../ingredients/arrowroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[buckwheat flour](../ingredients/buckwheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[psyllium husk](../ingredients/psyllium-husk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## Cuisines that use it most
 
@@ -62,7 +76,7 @@ Rice flour (as-sold; same food).
 | Vitamin B6 | 0.13 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9520. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9520. A nutrient that is not listed is not known.
 
 ## Recipes (23)
 
@@ -73,7 +87,7 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9520. 
 - [Kanom Piak Poon (Thai Coconut and Pandan Pudding)](../../catalogue/recipes/k/kanom-piak-poon-thai-coconut-and-pandan-pudding.md)
 - [Deep Fried Chiles Filled with Chickpea Flour (Mirchi Bhajji)](../../catalogue/recipes/d/deep-fried-chiles-filled-with-chickpea-flour-mirchi-bhajji.md)
 - [Deep Fried Urad and Rice Flour Dough Balls (Murukku)](../../catalogue/recipes/d/deep-fried-urad-and-rice-flour-dough-balls-murukku.md)
-- [Durian Pancake](../../catalogue/recipes/d/durian-pancake.md)
+- [Passover Hazelnut Chocolate Loaf](../../catalogue/recipes/p/passover-hazelnut-chocolate-loaf.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

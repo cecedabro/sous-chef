@@ -2,6 +2,18 @@
 
 *pruim*, fruit. 
 
+## What it is
+
+Fruit; use Q6401215 for the taxon; Q13223298 for the species. [Wikipedia](https://en.wikipedia.org/wiki/Plum) · [Nederlands](https://nl.wikipedia.org/wiki/Pruim_%28vrucht%29) · [Wikidata Q12372598](https://www.wikidata.org/wiki/Q12372598)
+
+## What it weighs
+
+piece: about 50 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Plums, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[nectarine](../ingredients/nectarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
@@ -40,7 +52,7 @@ Plum, flesh and skin, pitted, raw (raw; same food).
 | Vitamin B6 | 0.029 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13100. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13100. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

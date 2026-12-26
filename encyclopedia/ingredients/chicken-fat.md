@@ -2,6 +2,14 @@
 
 *kippenvet*, oil and fat. 
 
+## What it is
+
+Animal fat from domestic chicken. [Wikipedia](https://en.wikipedia.org/wiki/Chicken_fat) · [Wikidata Q5096296](https://www.wikidata.org/wiki/Q5096296)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[matzo meal](../ingredients/matzo-meal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
@@ -37,7 +45,7 @@ Chicken fat (as-sold; same food).
 | Folate (B9) | 0 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 16540. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 16540. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

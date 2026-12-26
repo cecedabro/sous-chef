@@ -4,18 +4,46 @@
 
 ## Goes with
 
-- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 7 recipes with squash have it, 98.2 times as often as by chance
-- **[eggplant](../ingredients/eggplant.md)**: 3 of our 7 recipes with squash have it, 46.2 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 4 of our 7 recipes with squash have it, 41.1 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 7 recipes with squash have it, 98.4 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 3 of our 7 recipes with squash have it, 46.3 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 4 of our 7 recipes with squash have it, 41.2 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 7 recipes with squash have it, 11.6 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 3 of our 7 recipes with squash have it, 5.2 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 7 recipes with squash have it, 2.7 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 7 recipes with squash have it, 2.2 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 7 recipes with squash have it, 2.4 times as often as by chance
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Squash, all types, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.95 g |
+| Fat | 0.13 g |
+| Saturated fat | 0.027 g |
+| Carbohydrate | 1.6 g |
+| Sugars | 1.6 g |
+| Fibre | 1.5 g |
+| Salt | 0.01 g |
+| Calcium | 28 mg |
+| Iron | 0.58 mg |
+| Magnesium | 14 mg |
+| Potassium | 350 mg |
+| Zinc | 0.21 mg |
+| Iodine | 0.15 µg |
+| Selenium | 0.24 µg |
+| Vitamin A | 68.3 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.12 mg |
+| Vitamin K1 | 1.1 µg |
+| Vitamin C | 12.3 mg |
+| Vitamin B1 | 0.03 mg |
+| Vitamin B2 | 0.062 mg |
+| Vitamin B3 | 0.5 mg |
+| Vitamin B6 | 0.16 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20139. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

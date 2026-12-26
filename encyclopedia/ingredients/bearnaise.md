@@ -1,0 +1,53 @@
+# bearnaise
+
+*bearnaisesaus*, sauce and condiment. 
+
+## What it is
+
+Sauce made of clarified butter. [Wikipedia](https://en.wikipedia.org/wiki/Béarnaise_sauce) · [Nederlands](https://nl.wikipedia.org/wiki/Bearnaisesaus) · [Wikidata Q58265](https://www.wikidata.org/wiki/Q58265)
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- allergen: contains egg
+- allergen: contains milk
+
+## Nutrition per 100 g
+
+Béarnaise sauce, prepacked (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.88 g |
+| Fat | 47.7 g |
+| Saturated fat | 3.55 g |
+| Carbohydrate | 4.87 g |
+| Sugars | 2.3 g |
+| Fibre | 0.13 g |
+| Salt | 1.95 g |
+| Calcium | 15 mg |
+| Iron | 0.27 mg |
+| Magnesium | 2.5 mg |
+| Potassium | 39 mg |
+| Zinc | 0.17 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 41.3 µg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | 10.9 mg |
+| Vitamin K1 | 89.4 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin B1 | below 0.015 mg |
+| Vitamin B2 | 0.018 mg |
+| Vitamin B3 | below 0.1 mg |
+| Vitamin B6 | 0.014 mg |
+| Folate (B9) | 11.5 µg |
+| Vitamin B12 | 0.18 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11102. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

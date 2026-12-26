@@ -2,24 +2,32 @@
 
 *kaas*, dairy and egg. 
 
+## What it is
+
+Yellow or white, creamy or solid food made from the pressed curds of milk. [Wikipedia](https://en.wikipedia.org/wiki/Cheese) · [Nederlands](https://nl.wikipedia.org/wiki/Kaas) · [Wikidata Q10943](https://www.wikidata.org/wiki/Q10943)
+
+## Diet
+
+vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
 
 ## Goes with
 
-- **[macaroni](../ingredients/macaroni.md)**: 3 of our 60 recipes with cheese have it, 18.3 times as often as by chance
+- **[macaroni](../ingredients/macaroni.md)**: 3 of our 60 recipes with cheese have it, 18.4 times as often as by chance
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 60 recipes with cheese have it, 9.7 times as often as by chance
 - **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 60 recipes with cheese have it, 8.7 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 3 of our 60 recipes with cheese have it, 7.1 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 3 of our 60 recipes with cheese have it, 7.3 times as often as by chance
 - **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 3 of our 60 recipes with cheese have it, 7.1 times as often as by chance
 - **[black olive](../ingredients/black-olive.md)**: 3 of our 60 recipes with cheese have it, 7.1 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 7 of our 60 recipes with cheese have it, 5.9 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 7 of our 60 recipes with cheese have it, 6.0 times as often as by chance
 - **[lettuce](../ingredients/lettuce.md)**: 3 of our 60 recipes with cheese have it, 5.6 times as often as by chance
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 6 of our 60 recipes with cheese have it, 5.2 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 7 of our 60 recipes with cheese have it, 5.2 times as often as by chance
-- **[bread](../ingredients/bread.md)**: 3 of our 60 recipes with cheese have it, 4.4 times as often as by chance
-- **[bacon](../ingredients/bacon.md)**: 5 of our 60 recipes with cheese have it, 4.2 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 5 of our 60 recipes with cheese have it, 4.3 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 3 of our 60 recipes with cheese have it, 3.6 times as often as by chance
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 
 ## Cuisines that use it most
@@ -55,7 +63,7 @@ Cheese (average) (as-sold; same food).
 | Folate (B9) | 53.7 µg |
 | Vitamin B12 | 1.32 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 12999. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12999. A nutrient that is not listed is not known.
 
 ## Recipes (60)
 

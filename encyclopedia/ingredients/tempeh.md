@@ -45,12 +45,12 @@ Tempeh (as-sold; same food).
 | Folate (B9) | 38.5 µg |
 | Vitamin B12 | 0.019 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20917. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20917. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 
-- [Stuffed Kabocha Squash](../../catalogue/recipes/s/stuffed-kabocha-squash.md)
 - [Tempe Mendoan II](../../catalogue/recipes/t/tempe-mendoan-ii.md)
+- [Stuffed Kabocha Squash](../../catalogue/recipes/s/stuffed-kabocha-squash.md)
 - [Tempe Mendoan I](../../catalogue/recipes/t/tempe-mendoan-i.md)
 
 ---

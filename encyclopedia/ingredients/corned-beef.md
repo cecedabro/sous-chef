@@ -2,6 +2,10 @@
 
 *corned beef*, meat. Family: corned beef → beef.
 
+## What it is
+
+Salt-cured beef product. [Wikipedia](https://en.wikipedia.org/wiki/Corned_beef) · [Nederlands](https://nl.wikipedia.org/wiki/Cornedbeef) · [Wikidata Q1133209](https://www.wikidata.org/wiki/Q1133209)
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
@@ -16,11 +20,12 @@
 
 ## Goes with
 
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 8 recipes with corned beef have it, 10.0 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 8 recipes with corned beef have it, 10.1 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 3 of our 8 recipes with corned beef have it, 6.0 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 3 of our 8 recipes with corned beef have it, 1.9 times as often as by chance
-- **[salad dressing](../ingredients/salad-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.65); not in our own recipes
+- **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.65); not in our own recipes
 - **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); in 1 of our own recipes
+- **[rye bread](../ingredients/rye-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
 - **[emmental](../ingredients/emmental.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[cabbage](../ingredients/cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -57,7 +62,7 @@ Corned-beef, canned (tinned; same food).
 | Folate (B9) | 9 µg |
 | Vitamin B12 | 1.62 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 28505. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28505. A nutrient that is not listed is not known.
 
 ## Recipes (8)
 

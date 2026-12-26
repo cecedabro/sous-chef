@@ -2,6 +2,18 @@
 
 *passievrucht*, fruit. 
 
+## What it is
+
+Species of plant. Latin: *Passiflora edulis*. [Wikipedia](https://en.wikipedia.org/wiki/Passiflora_edulis) · [Nederlands](https://nl.wikipedia.org/wiki/Passiflora_edulis) · [Wikidata Q156790](https://www.wikidata.org/wiki/Q156790)
+
+## What it weighs
+
+piece: about 18 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Passion fruit, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -42,7 +54,7 @@ Passion fruit, flesh without skin, with seeds, raw (raw; same food).
 | Vitamin B6 | 0.17 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13016. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13016. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

@@ -2,26 +2,35 @@
 
 *golden syrup*, baking and sweet. 
 
+## What it is
+
+Thick amber-colored form of inverted sugar syrup. [Wikipedia](https://en.wikipedia.org/wiki/Golden_syrup) · [Wikidata Q2688129](https://www.wikidata.org/wiki/Q2688129)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[rolled oats](../ingredients/rolled-oats.md)**: 3 of our 11 recipes with golden syrup have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 11 recipes with golden syrup have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[rolled oats](../ingredients/rolled-oats.md)**: 3 of our 11 recipes with golden syrup have it, 20.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 11 recipes with golden syrup have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[ground ginger](../ingredients/ground-ginger.md)**: 3 of our 11 recipes with golden syrup have it, 16.7 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 11 recipes with golden syrup have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 11 recipes with golden syrup have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[flour](../ingredients/flour.md)**: 5 of our 11 recipes with golden syrup have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[egg](../ingredients/egg.md)**: 4 of our 11 recipes with golden syrup have it, 1.9 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 11 recipes with golden syrup have it, 1.5 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 2 of our own recipes
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
-- **[graham cracker](../ingredients/graham-cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
-- **[raisin](../ingredients/raisin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[cane sugar](../ingredients/cane-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[demerara sugar](../ingredients/demerara-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[condensed milk](../ingredients/condensed-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Cuisines that use it most
 
@@ -29,7 +38,36 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Syrup, golden (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.3 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 79 g |
+| Sugars | 79 g |
+| Fibre | 0 g |
+| Sodium | 270 mg |
+| Calcium | 16 mg |
+| Iron | 0.4 mg |
+| Magnesium | 3 mg |
+| Potassium | 58 mg |
+| Zinc | 0.1 mg |
+| Iodine | trace |
+| Selenium | trace |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | trace |
+| Vitamin B2 | trace |
+| Vitamin B3 | trace |
+| Vitamin B6 | trace |
+| Folate (B9) | trace |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-065. A nutrient that is not listed is not known.
 
 ## Recipes (11)
 

@@ -2,6 +2,18 @@
 
 *zongedroogde tomaat*, vegetable. 
 
+## What it is
+
+Tomatoes which have been dried in the sun. [Wikipedia](https://en.wikipedia.org/wiki/Sun-dried_tomato) · [Wikidata Q978399](https://www.wikidata.org/wiki/Q978399)
+
+## What it weighs
+
+piece: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tomatoes, sun-dried".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[olive oil](../ingredients/olive-oil.md)**: 5 of our 5 recipes with sun dried tomato have it, 6.4 times as often as by chance
@@ -12,35 +24,36 @@
 
 ## Nutrition per 100 g
 
-Tomato, dried (dried; same food).
+Tomatoes, sun-dried (as-sold; same food).
 
 | What | Amount |
 |---|---|
 | Protein | 14.1 g |
-| Fat | 2.97 g |
-| Saturated fat | 0.43 g |
-| Carbohydrate | 43.5 g |
-| Sugars | 37.6 g |
-| Fibre | 12.3 g |
-| Salt | 0.62 g |
+| Fat | 3 g |
+| Saturated fat | 0.4 g |
+| Carbohydrate | 43 g |
+| Sugars | 43 g |
+| Fibre | 12 g |
+| Salt | 5.2 g |
 | Calcium | 110 mg |
-| Iron | 9.09 mg |
+| Iron | 9.1 mg |
 | Magnesium | 194 mg |
-| Potassium | 3430 mg |
-| Zinc | 1.99 mg |
-| Selenium | 5.5 µg |
-| Vitamin A | 43.7 µg |
+| Potassium | 3427 mg |
+| Zinc | 2 mg |
+| Iodine | 0.7 µg |
+| Selenium | 6 µg |
+| Vitamin A | 87 µg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.01 mg |
-| Vitamin K1 | 43 µg |
-| Vitamin C | 39.2 mg |
+| Vitamin E | 0 mg |
+| Vitamin C | 39 mg |
 | Vitamin B1 | 0.53 mg |
 | Vitamin B2 | 0.49 mg |
-| Vitamin B3 | 9.05 mg |
+| Vitamin B3 | 9.1 mg |
 | Vitamin B6 | 0.33 mg |
+| Folate (B9) | 68 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20189. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.102. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

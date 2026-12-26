@@ -13,7 +13,7 @@ Measure in the middle of the thickest part, away from bone.
 | fish | **60 °C** |  | [Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx) |
 | beef steak, flank steak, beef tenderloin, pork tenderloin | **55 °C** | rosé, one whole piece. Pregnant, very young, old or ill: 75 °C | [Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx), [Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx) |
 
-Cured, smoked or cooked in advance (ham, prosciutto, salami, pepperoni, corned beef, smoked sausage, hot dog, chorizo, smoked salmon, smoked fish, smoked haddock): follow the label.
+Cured, smoked or cooked in advance (ham, prosciutto, salami, pepperoni, corned beef, smoked sausage, hot dog, chorizo, smoked salmon, smoked fish, smoked haddock, beef jerky, bresaola, pastrami, roast beef, smoked ham, cooked ham, serrano ham, coppa, speck, mortadella, nduja, kielbasa, frankfurter, liver pâté, canned luncheon meat, rotisserie chicken, smoked turkey, duck confit, goose fat, aspic, canned tuna, canned salmon, canned sardine, soused herring, pickled herring, anchovy, anchovy paste, stockfish, dried fish, bonito flakes, dried shrimp, smoked eel, smoked mackerel, smoked trout, kipper, smoked oyster, salmon roe, caviar, tobiko, bottarga, cod liver, fish sticks, surimi, fish ball, squid ink): follow the label.
 
 ## Heat it, and look at the sign
 
@@ -23,8 +23,8 @@ I found no official temperature for these.
 |---|---|---|
 | mussel | the shell opens; throw closed ones away | [Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx) |
 | clam | the shell opens; throw closed ones away | [Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx) |
-| oyster, shrimp, crayfish, crab, lobster, scallop, squid, octopus, snail, periwinkle | cooked through | [Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx), [Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx) |
-| egg | white and yolk are no longer runny; most important for vulnerable people | [Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx), [Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx) |
+| oyster, shrimp, crayfish, crab, lobster, scallop, squid, octopus, snail, periwinkle, barnacle | cooked through | [Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx), [Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx) |
+| egg, quail egg, duck egg, goose egg | white and yolk are no longer runny; most important for vulnerable people | [Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx), [Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx) |
 | egg yolk | no longer runny | [Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx), [Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx) |
 | egg white | set | [Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx), [Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx) |
 | bean sprout | dipped in boiling water or stir-fried well | [Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx) |
@@ -43,7 +43,7 @@ Frozen first: 24 hours at -20 °C or 15 hours at -35 °C, in every part of the f
 
 - meat: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 - fish: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
-- egg: not runny or raw ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx))
+- egg, quail egg, duck egg, goose egg: not runny or raw ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx))
 
 ## Keeping food
 

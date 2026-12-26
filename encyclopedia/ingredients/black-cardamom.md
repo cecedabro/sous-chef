@@ -2,11 +2,21 @@
 
 *zwarte kardemom*, spice. 
 
+## What it is
+
+Species of plant. Latin: *Amomum subulatum*. [Wikipedia](https://en.wikipedia.org/wiki/Black_cardamom) · [Nederlands](https://nl.wikipedia.org/wiki/Zwarte_kardemom) · [Wikidata Q1369048](https://www.wikidata.org/wiki/Q1369048)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[cumin](../ingredients/cumin.md)**: 3 of our 4 recipes with black cardamom have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 4 recipes with black cardamom have it, 3.9 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 4 recipes with black cardamom have it, 4.2 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 2 of our own recipes
+- **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
+- **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[chile powder](../ingredients/chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
@@ -16,8 +26,6 @@
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[cloves](../ingredients/cloves.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
-- **[basmati rice](../ingredients/basmati-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -29,7 +37,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (4)
 

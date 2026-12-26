@@ -6,10 +6,10 @@ Source: [Garlic salt](../../catalogue/mixes/garlic-salt.md). A script picked the
 
 ## Looks like
 
-- [Spice rub](../mixes/w-spice-rub.md): shares garlic, salt, garlic powder
 - [Adobo](../mixes/w-adobo.md): shares garlic, salt
 - [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md): shares garlic, salt
 - [Poultry Shake](../mixes/p-poultry-shake.md): shares salt, garlic powder
+- [Spice rub](../mixes/w-spice-rub.md): shares garlic, salt, garlic powder
 - [Tamil Spice Mix (Milagai Podi)](../mixes/t-tamil-spice-mix-milagai-podi.md): shares garlic, salt
 
 ---

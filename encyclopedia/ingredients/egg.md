@@ -2,6 +2,14 @@
 
 *ei*, dairy and egg. 
 
+## What it weighs
+
+decilitre: about 100 g, piece: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Egg, raw".
+
+## Diet
+
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not runny or raw ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx))
@@ -11,17 +19,17 @@
 ## Goes with
 
 - **[lemon extract](../ingredients/lemon-extract.md)**: 4 of our 718 recipes with egg have it, 5.1 times as often as by chance
+- **[cooking apple](../ingredients/cooking-apple.md)**: 4 of our 718 recipes with egg have it, 5.1 times as often as by chance
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: 5 of our 718 recipes with egg have it, 5.1 times as often as by chance
+- **[chocolate hazelnut spread](../ingredients/chocolate-hazelnut-spread.md)**: 3 of our 718 recipes with egg have it, 5.1 times as often as by chance
 - **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 718 recipes with egg have it, 4.5 times as often as by chance
 - **[quark](../ingredients/quark.md)**: 4 of our 718 recipes with egg have it, 4.1 times as often as by chance
 - **[gochujang](../ingredients/gochujang.md)**: 4 of our 718 recipes with egg have it, 4.1 times as often as by chance
+- **[candied cherry](../ingredients/candied-cherry.md)**: 4 of our 718 recipes with egg have it, 4.1 times as often as by chance
 - **[cake flour](../ingredients/cake-flour.md)**: 8 of our 718 recipes with egg have it, 4.1 times as often as by chance
 - **[bonito flakes](../ingredients/bonito-flakes.md)**: 4 of our 718 recipes with egg have it, 4.1 times as often as by chance
 - **[mixed spice](../ingredients/mixed-spice.md)**: 10 of our 718 recipes with egg have it, 3.9 times as often as by chance
 - **[suet](../ingredients/suet.md)**: 6 of our 718 recipes with egg have it, 3.8 times as often as by chance
-- **[almond extract](../ingredients/almond-extract.md)**: 8 of our 718 recipes with egg have it, 3.7 times as often as by chance
-- **[ricotta](../ingredients/ricotta.md)**: 20 of our 718 recipes with egg have it, 3.6 times as often as by chance
-- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 11 of our 718 recipes with egg have it, 3.5 times as often as by chance
-- **[cottage cheese](../ingredients/cottage-cheese.md)**: 10 of our 718 recipes with egg have it, 3.4 times as often as by chance
 - **[serrano chili](../ingredients/serrano-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Cuisines that use it most
@@ -61,18 +69,18 @@ Egg, raw (raw; same food).
 | Folate (B9) | 47 µg |
 | Vitamin B12 | 0.89 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 22000. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 22000. A nutrient that is not listed is not known.
 
 ## Recipes (718)
 
 - [Hard Cooked Eggs](../../catalogue/recipes/h/hard-cooked-eggs.md)
-- [Two-Ingredient Brownies](../../catalogue/recipes/t/two-ingredient-brownies.md)
 - [Cottage Cheese Eggs](../../catalogue/recipes/c/cottage-cheese-eggs.md)
-- [Easy Onion Chicken](../../catalogue/recipes/e/easy-onion-chicken.md)
 - [Egg Noodles IV](../../catalogue/recipes/e/egg-noodles-iv.md)
 - [Green Eggs and Ham](../../catalogue/recipes/g/green-eggs-and-ham.md)
 - [Gyuveche (Bulgarian Casserole) II](../../catalogue/recipes/g/gyuveche-bulgarian-casserole-ii.md)
 - [Jersey Breakfast Dog](../../catalogue/recipes/j/jersey-breakfast-dog.md)
+- [Microwaved Scrambled Egg](../../catalogue/recipes/m/microwaved-scrambled-egg.md)
+- [Mozzarella Sticks](../../catalogue/recipes/m/mozzarella-sticks.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

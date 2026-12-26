@@ -1,0 +1,15 @@
+id: cofid
+name: McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+makers: Public Health England, now the UK Department of Health and Social Care
+url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+licence: Open Government Licence v3.0
+retrieved: 2026-12-26
+kind: measured
+gives: Nutrition of 2,887 foods per 100 g, strong in vegetables, spices and dried beans
+limits: >
+  Foods as sold in Britain; some values are decades old. "N" means there is a real amount but nobody knows how much: we leave it out. "Tr" is a trace.
+  Alcoholic drinks are per 100 ml. Carbohydrate, sugars and starch are given as monosaccharides, so a little higher than in the other tables.
+  Code 13-669 is used twice in the original (roasted aubergine and raw watercress); we call the second one 13-669-2.
+  We do not use foods "weighed with skin" or "fat only".
+files:
+  cofid-2021.xlsx: 436e9445ef2adb2a75f3d7edd51302de3adad25385f9795fc94ba58bd030e97d

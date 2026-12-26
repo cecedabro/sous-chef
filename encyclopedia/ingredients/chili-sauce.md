@@ -2,36 +2,69 @@
 
 *chilisaus*, sauce and condiment. 
 
+## What it is
+
+Condiment prepared with chili peppers. [Wikipedia](https://en.wikipedia.org/wiki/Chili_sauce_and_paste) · [Nederlands](https://nl.wikipedia.org/wiki/Chilisaus) · [Wikidata Q5098942](https://www.wikidata.org/wiki/Q5098942)
+
 ## Goes with
 
 - **[mushroom](../ingredients/mushroom.md)**: 3 of our 13 recipes with chili sauce have it, 11.8 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 13 recipes with chili sauce have it, 10.1 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 13 recipes with chili sauce have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 13 recipes with chili sauce have it, 8.2 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 13 recipes with chili sauce have it, 6.5 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 13 recipes with chili sauce have it, 3.8 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 13 recipes with chili sauce have it, 8.3 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 13 recipes with chili sauce have it, 6.7 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 13 recipes with chili sauce have it, 3.9 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 3 of our 13 recipes with chili sauce have it, 2.8 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 13 recipes with chili sauce have it, 2.4 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 13 recipes with chili sauce have it, 2.1 times as often as by chance
+- **[wheat starch](../ingredients/wheat-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
-- **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[rice vermicelli](../ingredients/rice-vermicelli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[ginger](../ingredients/ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[jasmine rice](../ingredients/jasmine-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 28 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 29 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Chilli sauce (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.3 g |
+| Fat | 0.8 g |
+| Saturated fat | trace |
+| Carbohydrate | 7.3 g |
+| Sugars | 6.9 g |
+| Fibre | 2.2 g |
+| Sodium | 1250 mg |
+| Calcium | 17 mg |
+| Iron | 2.8 mg |
+| Magnesium | 15 mg |
+| Potassium | 140 mg |
+| Zinc | 0.1 mg |
+| Iodine | 2 µg |
+| Selenium | trace |
+| Vitamin A | 95 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.97 mg |
+| Vitamin C | 8 mg |
+| Vitamin B1 | 0.01 mg |
+| Vitamin B2 | 0.09 mg |
+| Vitamin B3 | 0.6 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (B9) | 10 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-719. A nutrient that is not listed is not known.
 
 ## Recipes (13)
 

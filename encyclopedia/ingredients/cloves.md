@@ -2,30 +2,44 @@
 
 *kruidnagel*, spice. 
 
+## What it is
+
+Species of plant. Latin: *Syzygium aromaticum*. [Wikipedia](https://en.wikipedia.org/wiki/Clove) · [Nederlands](https://nl.wikipedia.org/wiki/Kruidnagel) · [Wikidata Q26736](https://www.wikidata.org/wiki/Q26736)
+
+## What it weighs
+
+teaspoon: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cloves, ground".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[star anise](../ingredients/star-anise.md)**: 7 of our 108 recipes with cloves have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 108 recipes with cloves have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[mace](../ingredients/mace.md)**: 9 of our 108 recipes with cloves have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[allspice](../ingredients/allspice.md)**: 22 of our 108 recipes with cloves have it, 16.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[fennel seed](../ingredients/fennel-seed.md)**: 5 of our 108 recipes with cloves have it, 15.4 times as often as by chance
+- **[fennel seed](../ingredients/fennel-seed.md)**: 5 of our 108 recipes with cloves have it, 15.5 times as often as by chance
+- **[veal](../ingredients/veal.md)**: 3 of our 108 recipes with cloves have it, 14.6 times as often as by chance
 - **[tea](../ingredients/tea.md)**: 3 of our 108 recipes with cloves have it, 14.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 3 of our 108 recipes with cloves have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 3 of our 108 recipes with cloves have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[cardamom](../ingredients/cardamom.md)**: 25 of our 108 recipes with cloves have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[oyster](../ingredients/oyster.md)**: 3 of our 108 recipes with cloves have it, 11.3 times as often as by chance
-- **[veal](../ingredients/veal.md)**: 3 of our 108 recipes with cloves have it, 10.2 times as often as by chance
+- **[stewing beef](../ingredients/stewing-beef.md)**: 3 of our 108 recipes with cloves have it, 9.3 times as often as by chance
 - **[cashew](../ingredients/cashew.md)**: 6 of our 108 recipes with cloves have it, 8.5 times as often as by chance
-- **[orange zest](../ingredients/orange-zest.md)**: 6 of our 108 recipes with cloves have it, 8.1 times as often as by chance
-- **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[apple cider](../ingredients/apple-cider.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
+- **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
+- **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
+- **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[anise](../ingredients/anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[guajillo chile](../ingredients/guajillo-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[jaggery](../ingredients/jaggery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
-- **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 3 of our own recipes
-- **[pumpkin](../ingredients/pumpkin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## In threes
 
@@ -38,12 +52,12 @@
 
 ## In spice mixes and flavour bases
 
-[Advieh](../mixes/w-advieh.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md), [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md), [Chermoula](../mixes/w-chermoula.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Curry paste](../mixes/w-curry-paste.md), [Epis](../mixes/w-epis.md), [Five-spice powder](../mixes/w-five-spice-powder.md), [Garam masala](../mixes/w-garam-masala.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Homemade Five-Spice Powder](../mixes/h-homemade-five-spice-powder.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Húng lìu](../mixes/w-hung-liu.md), [Kala masala](../mixes/w-kala-masala.md), [Meat Masala](../mixes/m-meat-masala.md), [Mitmita](../mixes/w-mitmita.md), [Mixed spice](../mixes/w-mixed-spice.md), [Mulling Spice with Anise](../mixes/m-mulling-spice-with-anise.md), [Mulling spices](../mixes/w-mulling-spices.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Powder-douce](../mixes/w-powder-douce.md), [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md), [Quatre épices](../mixes/w-quatre-epices.md), [Qâlat daqqa](../mixes/w-qalat-daqqa.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Recado rojo](../mixes/w-recado-rojo.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Spice mix](../mixes/w-spice-mix.md), [Sweetened Mulling Spice Mix](../mixes/s-sweetened-mulling-spice-mix.md), [Thuna paha](../mixes/w-thuna-paha.md), [Xawaash](../mixes/w-xawaash.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md)
+[Advieh](../mixes/w-advieh.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md), [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md), [Chermoula](../mixes/w-chermoula.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Curry paste](../mixes/w-curry-paste.md), [Epis](../mixes/w-epis.md), [Five-spice powder](../mixes/w-five-spice-powder.md), [Garam masala](../mixes/w-garam-masala.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Homemade Five-Spice Powder](../mixes/h-homemade-five-spice-powder.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Húng lìu](../mixes/w-hung-liu.md), [Kala masala](../mixes/w-kala-masala.md), [Meat Masala](../mixes/m-meat-masala.md), [Mitmita](../mixes/w-mitmita.md), [Mixed spice](../mixes/w-mixed-spice.md), [Mulling Spice with Anise](../mixes/m-mulling-spice-with-anise.md), [Mulling spices](../mixes/w-mulling-spices.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Powder-douce](../mixes/w-powder-douce.md), [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md), [Quatre épices](../mixes/w-quatre-epices.md), [Qâlat daqqa](../mixes/w-qalat-daqqa.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Recado rojo](../mixes/w-recado-rojo.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Sweetened Mulling Spice Mix](../mixes/s-sweetened-mulling-spice-mix.md), [Thuna paha](../mixes/w-thuna-paha.md), [Xawaash](../mixes/w-xawaash.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md)
 
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 16 of 179 recipes
-- [french](../cuisines/french.md): in 4 of 76 recipes
+- [french](../cuisines/french.md): in 4 of 77 recipes
 
 ## Nutrition per 100 g
 
@@ -74,14 +88,14 @@ Cloves (as-sold; same food).
 | Vitamin B6 | 0.39 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11052. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11052. A nutrient that is not listed is not known.
 
 ## Recipes (108)
 
 - [Mulling Spice with Anise](../../catalogue/recipes/m/mulling-spice-with-anise.md)
-- [Sweet Mole with Vanilla Bean Ice Cream](../../catalogue/recipes/s/sweet-mole-with-vanilla-bean-ice-cream.md)
 - [Hartshorne Catsup for Sea-stores](../../catalogue/recipes/h/hartshorne-catsup-for-sea-stores.md)
 - [Homemade Five-Spice Powder](../../catalogue/recipes/h/homemade-five-spice-powder.md)
+- [Sweet Mole with Vanilla Bean Ice Cream](../../catalogue/recipes/s/sweet-mole-with-vanilla-bean-ice-cream.md)
 - [Basic Mulling Spice](../../catalogue/recipes/b/basic-mulling-spice.md)
 - [Homemade Corned Beef](../../catalogue/recipes/h/homemade-corned-beef.md)
 - [Pickled Oysters](../../catalogue/recipes/p/pickled-oysters.md)

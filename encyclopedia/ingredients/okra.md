@@ -2,25 +2,39 @@
 
 *okra*, vegetable. 
 
+## What it is
+
+Species of edible plant. Latin: *Abelmoschus esculentus*. [Wikipedia](https://en.wikipedia.org/wiki/Okra) · [Nederlands](https://nl.wikipedia.org/wiki/Okra_%28plant%29) · [Wikidata Q80531](https://www.wikidata.org/wiki/Q80531)
+
+## What it weighs
+
+piece: about 7 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Okra, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[eggplant](../ingredients/eggplant.md)**: 6 of our 27 recipes with okra have it, 24.0 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 27 recipes with okra have it, 22.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 27 recipes with okra have it, 22.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[palm oil](../ingredients/palm-oil.md)**: 7 of our 27 recipes with okra have it, 13.4 times as often as by chance
-- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 27 recipes with okra have it, 12.7 times as often as by chance
-- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 27 recipes with okra have it, 12.3 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 5 of our 27 recipes with okra have it, 10.1 times as often as by chance
+- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 27 recipes with okra have it, 12.8 times as often as by chance
+- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 27 recipes with okra have it, 12.4 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 5 of our 27 recipes with okra have it, 9.9 times as often as by chance
 - **[ground ginger](../ingredients/ground-ginger.md)**: 4 of our 27 recipes with okra have it, 9.1 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 3 of our 27 recipes with okra have it, 8.0 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 5 of our 27 recipes with okra have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 27 recipes with okra have it, 7.0 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 7 of our 27 recipes with okra have it, 7.0 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 27 recipes with okra have it, 6.9 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 27 recipes with okra have it, 6.1 times as often as by chance
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
+- **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[black eyed pea](../ingredients/black-eyed-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[cajun seasoning](../ingredients/cajun-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[bean](../ingredients/bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[yardlong bean](../ingredients/yardlong-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[smoked sausage](../ingredients/smoked-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
@@ -62,7 +76,7 @@ Okra, raw (raw; same food).
 | Vitamin B6 | 0.22 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 58100. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 58100. A nutrient that is not listed is not known.
 
 ## Recipes (27)
 

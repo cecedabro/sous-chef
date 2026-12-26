@@ -2,6 +2,10 @@
 
 *hamburger*, meat. 
 
+## What it weighs
+
+piece: about 125 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Beef patties, raw".
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -24,7 +28,36 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Beef patties, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 13.6 g |
+| Fat | 14 g |
+| Saturated fat | 6.7 g |
+| Carbohydrate | 4.4 g |
+| Sugars | 1.6 g |
+| Fibre | 0.1 g |
+| Salt | 1.3 g |
+| Calcium | 50 mg |
+| Iron | 1.2 mg |
+| Magnesium | 19 mg |
+| Potassium | 214 mg |
+| Zinc | 2.9 mg |
+| Iodine | 4 µg |
+| Selenium | 5 µg |
+| Vitamin A | 6 µg |
+| Vitamin D | 0.2 µg |
+| Vitamin E | 0.3 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.04 mg |
+| Vitamin B2 | 0.09 mg |
+| Vitamin B3 | 2.9 mg |
+| Vitamin B6 | 0.13 mg |
+| Folate (B9) | 5 µg |
+| Vitamin B12 | 0.6 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.136. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

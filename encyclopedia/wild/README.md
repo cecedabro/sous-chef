@@ -28,38 +28,47 @@ Which plants are in this list and which part is eaten is a draft by the AI, with
 | [yarrow](../ingredients/yarrow.md) | duizendblad | [Achillea millefolium](../../catalogue/wild/achillea-millefolium.md) | yes | a few young leaves |  |
 | [mugwort](../ingredients/mugwort.md) | bijvoet | [Artemisia vulgaris](../../catalogue/wild/artemisia-vulgaris.md) | yes | buds as seasoning |  |
 | [hairy bittercress](../ingredients/hairy-bittercress.md) | kleine veldkers | [Cardamine hirsuta](../../catalogue/wild/cardamine-hirsuta.md) | yes | leaves |  |
-| [cuckooflower](../ingredients/cuckooflower.md) | pinksterbloem | *Cardamine pratensis* |  | leaves, flowers |  |
-| [shepherd's purse](../ingredients/shepherd-s-purse.md) | herderstasje | *Capsella bursa-pastoris* | yes | young leaves |  |
-| [white dead-nettle](../ingredients/white-dead-nettle.md) | witte dovenetel | *Lamium album* | yes | flowers, young leaves |  |
-| [red dead-nettle](../ingredients/red-dead-nettle.md) | paarse dovenetel | *Lamium purpureum* | yes | tops |  |
-| [cleavers](../ingredients/cleavers.md) | kleefkruid | *Galium aparine* | yes | young tops, cooked |  |
-| [sweet woodruff](../ingredients/sweet-woodruff.md) | lievevrouwebedstro | *Galium odoratum* |  | a little, dried, as flavouring |  |
-| [red clover](../ingredients/red-clover.md) | rode klaver | *Trifolium pratense* | yes | flowers |  |
-| [common mallow](../ingredients/common-mallow.md) | groot kaasjeskruid | *Malva sylvestris* | yes | leaves, flowers |  |
-| [fireweed](../ingredients/fireweed.md) | wilgenroosje | *Epilobium angustifolium* | yes | young shoots, leaves for tea |  |
-| [meadowsweet](../ingredients/meadowsweet.md) | moerasspirea | *Filipendula ulmaria* |  | flowers as flavouring |  |
-| [elderflower](../ingredients/elderflower.md) | vlierbloesem | *Sambucus nigra* |  | flowers |  |
-| [elderberry](../ingredients/elderberry.md) | vlierbes | *Sambucus nigra* |  | ripe berries, always cooked | Never raw or unripe: that causes stomach pain and vomiting |
-| [rose hip](../ingredients/rose-hip.md) | rozenbottel | *Rosa canina* |  | flesh without the hairy seeds |  |
-| [blackberry](../ingredients/blackberry.md) | braam | *Rubus fruticosus* | yes | berries |  |
-| [sloe](../ingredients/sloe.md) | sleedoornpruim | *Prunus spinosa* |  | berries |  |
-| [hawthorn berry](../ingredients/hawthorn-berry.md) | meidoornbes | *Crataegus monogyna* |  | flesh of the berries |  |
-| [sea buckthorn](../ingredients/sea-buckthorn.md) | duindoornbes | *Hippophae rhamnoides* |  | berries |  |
-| [rowan berry](../ingredients/rowan-berry.md) | lijsterbes | *Sorbus aucuparia* |  | berries, cooked |  |
-| [chestnut](../ingredients/chestnut.md) | tamme kastanje | *Castanea sativa* |  | nuts, cooked |  |
-| [hazelnut](../ingredients/hazelnut.md) | hazelnoot | *Corylus avellana* |  | nuts |  |
-| [linden blossom](../ingredients/linden-blossom.md) | lindebloesem | *Tilia* |  | blossom, young leaves |  |
-| [glasswort](../ingredients/glasswort.md) | zeekraal | *Salicornia europaea* |  | young tops |  |
-| [sea kale](../ingredients/sea-kale.md) | zeekool | *Crambe maritima* |  | young shoots |  |
-| [sea beet](../ingredients/sea-beet.md) | strandbiet | *Beta vulgaris subsp. maritima* |  | leaves |  |
-| [sea aster](../ingredients/sea-aster.md) | lamsoor | *Tripolium pannonicum* |  | leaves |  |
-| [hop shoot](../ingredients/hop-shoot.md) | hopscheut | *Humulus lupulus* | yes | young shoots |  |
-| [burdock](../ingredients/burdock.md) | klis | *Arctium lappa* | yes | root of the first year |  |
-| [water mint](../ingredients/water-mint.md) | watermunt | *Mentha aquatica* |  | leaves |  |
-| [common sow-thistle](../ingredients/common-sow-thistle.md) | melkdistel | *Sonchus oleraceus* | yes | young leaves |  |
-| [nipplewort](../ingredients/nipplewort.md) | akkerkool | *Lapsana communis* | yes | young leaves |  |
-| [salad burnet](../ingredients/salad-burnet.md) | kleine pimpernel | *Sanguisorba minor* |  | young leaves |  |
-| [sweet violet](../ingredients/sweet-violet.md) | maarts viooltje | *Viola odorata* |  | flowers |  |
+| [cuckooflower](../ingredients/cuckooflower.md) | pinksterbloem | [Cardamine pratensis](../../catalogue/wild/cardamine-pratensis.md) |  | leaves, flowers |  |
+| [shepherd's purse](../ingredients/shepherd-s-purse.md) | herderstasje | [Capsella bursa-pastoris](../../catalogue/wild/capsella-bursa-pastoris.md) | yes | young leaves |  |
+| [white dead-nettle](../ingredients/white-dead-nettle.md) | witte dovenetel | [Lamium album](../../catalogue/wild/lamium-album.md) | yes | flowers, young leaves |  |
+| [red dead-nettle](../ingredients/red-dead-nettle.md) | paarse dovenetel | [Lamium purpureum](../../catalogue/wild/lamium-purpureum.md) | yes | tops |  |
+| [cleavers](../ingredients/cleavers.md) | kleefkruid | [Galium aparine](../../catalogue/wild/galium-aparine.md) | yes | young tops, cooked |  |
+| [sweet woodruff](../ingredients/sweet-woodruff.md) | lievevrouwebedstro | [Galium odoratum](../../catalogue/wild/galium-odoratum.md) |  | a little, dried, as flavouring |  |
+| [red clover](../ingredients/red-clover.md) | rode klaver | [Trifolium pratense](../../catalogue/wild/trifolium-pratense.md) | yes | flowers |  |
+| [common mallow](../ingredients/common-mallow.md) | groot kaasjeskruid | [Malva sylvestris](../../catalogue/wild/malva-sylvestris.md) | yes | leaves, flowers |  |
+| [fireweed](../ingredients/fireweed.md) | wilgenroosje | [Epilobium angustifolium](../../catalogue/wild/chamaenerion-angustifolium.md) | yes | young shoots, leaves for tea |  |
+| [meadowsweet](../ingredients/meadowsweet.md) | moerasspirea | [Filipendula ulmaria](../../catalogue/wild/filipendula-ulmaria.md) |  | flowers as flavouring |  |
+| [elderflower](../ingredients/elderflower.md) | vlierbloesem | [Sambucus nigra](../../catalogue/wild/sambucus-nigra.md) |  | flowers |  |
+| [elderberry](../ingredients/elderberry.md) | vlierbes | [Sambucus nigra](../../catalogue/wild/sambucus-nigra.md) |  | ripe berries, always cooked | Never raw or unripe: that causes stomach pain and vomiting |
+| [rose hip](../ingredients/rose-hip.md) | rozenbottel | [Rosa canina](../../catalogue/wild/rosa-canina.md) |  | flesh without the hairy seeds |  |
+| [blackberry](../ingredients/blackberry.md) | braam | [Rubus fruticosus](../../catalogue/wild/rubus-fruticosus.md) | yes | berries |  |
+| [sloe](../ingredients/sloe.md) | sleedoornpruim | [Prunus spinosa](../../catalogue/wild/prunus-spinosa.md) |  | berries |  |
+| [hawthorn berry](../ingredients/hawthorn-berry.md) | meidoornbes | [Crataegus monogyna](../../catalogue/wild/crataegus-monogyna.md) |  | flesh of the berries |  |
+| [sea buckthorn](../ingredients/sea-buckthorn.md) | duindoornbes | [Hippophae rhamnoides](../../catalogue/wild/sea-buckthorn.md) |  | berries |  |
+| [rowan berry](../ingredients/rowan-berry.md) | lijsterbes | [Sorbus aucuparia](../../catalogue/wild/sorbus-aucuparia.md) |  | berries, cooked |  |
+| [chestnut](../ingredients/chestnut.md) | tamme kastanje | [Castanea sativa](../../catalogue/wild/sweet-chestnut.md) |  | nuts, cooked |  |
+| [hazelnut](../ingredients/hazelnut.md) | hazelnoot | [Corylus avellana](../../catalogue/wild/corylus-avellana.md) |  | nuts |  |
+| [linden blossom](../ingredients/linden-blossom.md) | lindebloesem | [Tilia](../../catalogue/wild/tilia.md) |  | blossom, young leaves |  |
+| [glasswort](../ingredients/glasswort.md) | zeekraal | [Salicornia europaea](../../catalogue/wild/salicornia-europaea.md) |  | young tops |  |
+| [sea kale](../ingredients/sea-kale.md) | zeekool | [Crambe maritima](../../catalogue/wild/crambe-maritima.md) |  | young shoots |  |
+| [sea beet](../ingredients/sea-beet.md) | strandbiet | [Beta vulgaris subsp. maritima](../../catalogue/wild/sea-beet.md) |  | leaves |  |
+| [sea aster](../ingredients/sea-aster.md) | lamsoor | [Tripolium pannonicum](../../catalogue/wild/tripolium-pannonicum.md) |  | leaves |  |
+| [hop shoot](../ingredients/hop-shoot.md) | hopscheut | [Humulus lupulus](../../catalogue/wild/humulus-lupulus.md) | yes | young shoots |  |
+| [burdock](../ingredients/burdock.md) | klis | [Arctium lappa](../../catalogue/wild/arctium-lappa.md) | yes | root of the first year |  |
+| [water mint](../ingredients/water-mint.md) | watermunt | [Mentha aquatica](../../catalogue/wild/mentha-aquatica.md) |  | leaves |  |
+| [common sow-thistle](../ingredients/common-sow-thistle.md) | melkdistel | [Sonchus oleraceus](../../catalogue/wild/sonchus-oleraceus.md) | yes | young leaves |  |
+| [nipplewort](../ingredients/nipplewort.md) | akkerkool | [Lapsana communis](../../catalogue/wild/lapsana-communis.md) | yes | young leaves |  |
+| [salad burnet](../ingredients/salad-burnet.md) | kleine pimpernel | [Sanguisorba minor](../../catalogue/wild/sanguisorba-minor.md) |  | young leaves |  |
+| [sweet violet](../ingredients/sweet-violet.md) | maarts viooltje | [Viola odorata](../../catalogue/wild/viola-odorata.md) |  | flowers |  |
+| [patience dock](../ingredients/patience-dock.md) | patiëntiezuring | [Rumex patientia](../../catalogue/wild/rumex-patientia.md) |  | young leaves, cooked |  |
+| [corn mint](../ingredients/corn-mint.md) | akkermunt | [Mentha arvensis](../../catalogue/wild/mentha-arvensis.md) | yes | leaves |  |
+| [lady's bedstraw](../ingredients/lady-s-bedstraw.md) | geel walstro | [Galium verum](../../catalogue/wild/galium-verum.md) |  | flowers as seasoning |  |
+| [evening primrose](../ingredients/evening-primrose.md) | teunisbloem | [Oenothera biennis](../../catalogue/wild/oenothera-biennis.md) | yes | root of the first year |  |
+| [meadow salsify](../ingredients/meadow-salsify.md) | gele morgenster | [Tragopogon pratensis](../../catalogue/wild/tragopogon-pratensis.md) |  | root, young shoots |  |
+| [wild chicory](../ingredients/wild-chicory.md) | wilde cichorei | [Cichorium intybus](../../catalogue/wild/chicory.md) | yes | young leaves, roasted root |  |
+| [sea purslane](../ingredients/sea-purslane.md) | gewone zoutmelde | [Halimione portulacoides](../../catalogue/wild/halimione-portulacoides.md) |  | leaves |  |
+| [sea plantain](../ingredients/sea-plantain.md) | zeeweegbree | [Plantago maritima](../../catalogue/wild/plantago-maritima.md) |  | leaves |  |
+| [crab apple](../ingredients/crab-apple.md) | wilde appel | [Malus sylvestris](../../catalogue/wild/malus-sylvestris.md) |  | fruit, cooked |  |
 
 ## Never suggested
 

@@ -1,0 +1,50 @@
+# brioche
+
+*brioche*, grain, pasta and bread. Family: brioche → bread.
+
+## What it is
+
+Bread of French origin that is similar to a highly enriched pastry, and whose high egg and butter content give it a rich and tender crumb. [Wikipedia](https://en.wikipedia.org/wiki/Brioche) · [Nederlands](https://nl.wikipedia.org/wiki/Brioche) · [Wikidata Q917574](https://www.wikidata.org/wiki/Q917574)
+
+## Safety
+
+- allergen: contains egg
+- allergen: contains gluten
+- allergen: contains milk
+
+## Nutrition per 100 g
+
+Brioche (average) (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 8.41 g |
+| Fat | 13 g |
+| Saturated fat | 5.09 g |
+| Carbohydrate | 52.1 g |
+| Sugars | 13.9 g |
+| Fibre | 1.94 g |
+| Salt | 1.04 g |
+| Calcium | 34 mg |
+| Iron | 1.24 mg |
+| Magnesium | 20.5 mg |
+| Potassium | 136 mg |
+| Zinc | 0.74 mg |
+| Iodine | 13.6 µg |
+| Selenium | 9.03 µg |
+| Vitamin A | 66.5 µg |
+| Vitamin D | below 0.28 µg |
+| Vitamin E | 1.78 mg |
+| Vitamin K1 | 7.13 µg |
+| Vitamin C | below 0.54 mg |
+| Vitamin B1 | 0.13 mg |
+| Vitamin B2 | 0.077 mg |
+| Vitamin B3 | 0.73 mg |
+| Vitamin B6 | 0.045 mg |
+| Folate (B9) | 27.9 µg |
+| Vitamin B12 | 0.21 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7746. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

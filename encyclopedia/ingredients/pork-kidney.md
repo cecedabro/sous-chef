@@ -1,0 +1,48 @@
+# pork kidney
+
+*varkensnier*, meat. 
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+
+## Nutrition per 100 g
+
+Kidney, pork, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 16.5 g |
+| Fat | 3.25 g |
+| Saturated fat | 1.04 g |
+| Carbohydrate | 1.1 g |
+| Sugars | trace |
+| Fibre | 0 g |
+| Salt | 0.3 g |
+| Calcium | 9 mg |
+| Iron | 4.89 mg |
+| Magnesium | 17 mg |
+| Potassium | 229 mg |
+| Zinc | 2.75 mg |
+| Iodine | 6.35 µg |
+| Selenium | 187 µg |
+| Vitamin D | 1 µg |
+| Vitamin E | 0.2 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 13.3 mg |
+| Vitamin B1 | 0.34 mg |
+| Vitamin B2 | 1.7 mg |
+| Vitamin B3 | 8.21 mg |
+| Vitamin B6 | 0.44 mg |
+| Folate (B9) | 42 µg |
+| Vitamin B12 | 8.49 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40404. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

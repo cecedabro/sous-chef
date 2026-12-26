@@ -2,32 +2,44 @@
 
 *basmatirijst*, grain, pasta and bread. Family: basmati rice → rice.
 
+## What it is
+
+Variety of long-grain rice. [Wikipedia](https://en.wikipedia.org/wiki/Basmati) · [Wikidata Q1649635](https://www.wikidata.org/wiki/Q1649635)
+
+## What it weighs
+
+decilitre: about 80 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Rice, Basmati, uncooked".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[cashew](../ingredients/cashew.md)**: 4 of our 18 recipes with basmati rice have it, 34.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[saffron](../ingredients/saffron.md)**: 3 of our 18 recipes with basmati rice have it, 23.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[chickpea](../ingredients/chickpea.md)**: 3 of our 18 recipes with basmati rice have it, 19.7 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 5 of our 18 recipes with basmati rice have it, 13.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[saffron](../ingredients/saffron.md)**: 3 of our 18 recipes with basmati rice have it, 23.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[chickpea](../ingredients/chickpea.md)**: 3 of our 18 recipes with basmati rice have it, 19.8 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 5 of our 18 recipes with basmati rice have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[curry powder](../ingredients/curry-powder.md)**: 3 of our 18 recipes with basmati rice have it, 13.0 times as often as by chance
 - **[ghee](../ingredients/ghee.md)**: 3 of our 18 recipes with basmati rice have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 18 recipes with basmati rice have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 18 recipes with basmati rice have it, 7.5 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 3 of our 18 recipes with basmati rice have it, 6.9 times as often as by chance
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 18 recipes with basmati rice have it, 7.6 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 3 of our 18 recipes with basmati rice have it, 7.2 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 18 recipes with basmati rice have it, 6.7 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 4 of our 18 recipes with basmati rice have it, 6.2 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 4 of our 18 recipes with basmati rice have it, 6.5 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 3 of our 18 recipes with basmati rice have it, 5.7 times as often as by chance
+- **[barberry](../ingredients/barberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[lime](../ingredients/lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[dried lime](../ingredients/dried-lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
+- **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
+- **[baharat](../ingredients/baharat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[curry paste](../ingredients/curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[smoked haddock](../ingredients/smoked-haddock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Cuisines that use it most
 
@@ -47,7 +59,7 @@ Rice, basmati, raw (raw; same food).
 | Fibre | 1.06 g |
 | Salt | 0.032 g |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9119. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9119. A nutrient that is not listed is not known.
 
 ## Recipes (18)
 

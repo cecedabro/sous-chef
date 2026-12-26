@@ -2,21 +2,28 @@
 
 *kers*, fruit. 
 
+## What it is
+
+Fruit of the cherry tree. [Wikipedia](https://en.wikipedia.org/wiki/Cherry) · [Nederlands](https://nl.wikipedia.org/wiki/Kers_%28fruit%29) · [Wikidata Q196](https://www.wikidata.org/wiki/Q196)
+
+## What it weighs
+
+piece: about 7 g, decilitre: about 60 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cherries, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 3 of our 7 recipes with cherry have it, 2.2 times as often as by chance
-- **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[kirsch](../ingredients/kirsch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[red currant](../ingredients/red-currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[apple](../ingredients/apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[nectarine](../ingredients/nectarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[plum](../ingredients/plum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
-- **[white chocolate](../ingredients/white-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -53,17 +60,14 @@ Cherry, flesh and skin, pitted, raw (raw; same food).
 | Vitamin B6 | 0.04 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13008. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13008. A nutrient that is not listed is not known.
 
-## Recipes (7)
+## Recipes (4)
 
 - [Cherry Soda](../../catalogue/recipes/c/cherry-soda.md)
-- [Irish Fruit Cake](../../catalogue/recipes/i/irish-fruit-cake.md)
 - [Fruit Salad with Orange Soda (Ensalada de Fruta)](../../catalogue/recipes/f/fruit-salad-with-orange-soda-ensalada-de-fruta.md)
 - [Schwarzwälder Kirschtorte (Black Forest Cake) II](../../catalogue/recipes/s/schwarzwalder-kirschtorte-black-forest-cake-ii.md)
-- [Roast Turkey with Stuffing](../../catalogue/recipes/r/roast-turkey-with-stuffing.md)
 - [Pepper Soda](../../catalogue/recipes/p/pepper-soda.md)
-- [Schwarzwälder Kirschtorte (Black Forest Cake)](../../catalogue/recipes/s/schwarzwalder-kirschtorte-black-forest-cake.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

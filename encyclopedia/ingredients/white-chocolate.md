@@ -2,6 +2,14 @@
 
 *witte chocolade*, baking and sweet. Family: white chocolate → chocolate.
 
+## What it is
+
+Confection based on cocoa butter extracted from cacao. [Wikipedia](https://en.wikipedia.org/wiki/White_chocolate) · [Nederlands](https://nl.wikipedia.org/wiki/Witte_chocolade) · [Wikidata Q742385](https://www.wikidata.org/wiki/Q742385)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
@@ -17,20 +25,53 @@
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 8 recipes with white chocolate have it, 8.4 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 8 recipes with white chocolate have it, 8.6 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 5 of our 8 recipes with white chocolate have it, 3.2 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 3 of our 8 recipes with white chocolate have it, 1.9 times as often as by chance
+- **[cocoa butter](../ingredients/cocoa-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[macadamia](../ingredients/macadamia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[candy](../ingredients/candy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[chocolate sprinkles](../ingredients/chocolate-sprinkles.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[sprinkles](../ingredients/sprinkles.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[peppermint extract](../ingredients/peppermint-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[dried cranberry](../ingredients/dried-cranberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[mixed nuts](../ingredients/mixed-nuts.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[cranberry](../ingredients/cranberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
-- **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[dried cherry](../ingredients/dried-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+White chocolate, bar (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 6.16 g |
+| Fat | 34.2 g |
+| Saturated fat | 21.3 g |
+| Carbohydrate | 57.1 g |
+| Sugars | 56 g |
+| Fibre | 1 g |
+| Salt | 0.22 g |
+| Calcium | 281 mg |
+| Iron | 0.2 mg |
+| Magnesium | 26.5 mg |
+| Potassium | 350 mg |
+| Zinc | 0.9 mg |
+| Iodine | 0.8 µg |
+| Selenium | 3 µg |
+| Vitamin A | 12.8 µg |
+| Vitamin D | trace |
+| Vitamin E | 1.14 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.08 mg |
+| Vitamin B2 | 0.49 mg |
+| Vitamin B3 | 0.2 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (B9) | 10 µg |
+| Vitamin B12 | trace |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31010. A nutrient that is not listed is not known.
 
 ## Recipes (8)
 

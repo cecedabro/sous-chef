@@ -2,6 +2,14 @@
 
 *palmkool*, vegetable. Family: cavolo nero → kale.
 
+## What it is
+
+Variety of kale with a long tradition in Italian cuisine. Latin: *Brassica oleracea var. palmifolia*. [Wikipedia](https://en.wikipedia.org/wiki/Lacinato_kale) · [Nederlands](https://nl.wikipedia.org/wiki/Palmkool) · [Wikidata Q2048275](https://www.wikidata.org/wiki/Q2048275)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Nutrition per 100 g
 
 Curly kale, raw (raw; borrowed from kale).
@@ -33,7 +41,7 @@ Curly kale, raw (raw; borrowed from kale).
 | Vitamin B6 | 0.27 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20218. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20218. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

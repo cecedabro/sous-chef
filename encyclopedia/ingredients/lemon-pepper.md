@@ -2,16 +2,24 @@
 
 *citroenpeper*, spice. 
 
+## What it is
+
+Seasoning made from granulated lemon zest and cracked black peppercorns. [Wikipedia](https://en.wikipedia.org/wiki/Lemon_pepper) · [Wikidata Q206491](https://www.wikidata.org/wiki/Q206491)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 5 of our 17 recipes with lemon pepper have it, 22.0 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 5 of our 17 recipes with lemon pepper have it, 22.1 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 8 of our 17 recipes with lemon pepper have it, 17.8 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 7 of our 17 recipes with lemon pepper have it, 13.5 times as often as by chance
 - **[chili powder](../ingredients/chili-powder.md)**: 3 of our 17 recipes with lemon pepper have it, 13.5 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 7 of our 17 recipes with lemon pepper have it, 13.5 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 12 of our 17 recipes with lemon pepper have it, 11.7 times as often as by chance
 - **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 17 recipes with lemon pepper have it, 8.5 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 8 of our 17 recipes with lemon pepper have it, 8.3 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 17 recipes with lemon pepper have it, 8.2 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 8 of our 17 recipes with lemon pepper have it, 8.4 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 17 recipes with lemon pepper have it, 8.1 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 17 recipes with lemon pepper have it, 6.4 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 4 of our 17 recipes with lemon pepper have it, 5.8 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 3 of our 17 recipes with lemon pepper have it, 4.7 times as often as by chance
@@ -28,15 +36,15 @@
 
 ## In spice mixes and flavour bases
 
-[Barbecue Chicken Rub](../mixes/b-barbecue-chicken-rub.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Country Roast Chicken Seasoning](../mixes/c-country-roast-chicken-seasoning.md), [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Poultry Shake](../mixes/p-poultry-shake.md), [Spice mix](../mixes/w-spice-mix.md)
+[Barbecue Chicken Rub](../mixes/b-barbecue-chicken-rub.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Country Roast Chicken Seasoning](../mixes/c-country-roast-chicken-seasoning.md), [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Poultry Shake](../mixes/p-poultry-shake.md)
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 491 recipes
+- [american](../cuisines/american.md): in 4 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (17)
 

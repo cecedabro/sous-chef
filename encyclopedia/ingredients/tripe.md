@@ -2,6 +2,10 @@
 
 *pens*, meat. 
 
+## What it is
+
+Edible offal from the stomachs of various farm animals. [Wikipedia](https://en.wikipedia.org/wiki/Tripe) · [Wikidata Q470873](https://www.wikidata.org/wiki/Q470873)
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -9,6 +13,7 @@
 
 ## Goes with
 
+- **[hominy](../ingredients/hominy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## Nutrition per 100 g
@@ -41,12 +46,12 @@ Tripe, beef, raw (raw; same food).
 | Folate (B9) | 5 µg |
 | Vitamin B12 | 1.39 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 40502. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40502. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 
-- [Tripes à la mode de Caen (Norman Stewed Tripe)](../../catalogue/recipes/t/tripes-a-la-mode-de-caen-norman-stewed-tripe.md)
 - [Bulgarian Tripe Soup (Shkembe Chorba)](../../catalogue/recipes/b/bulgarian-tripe-soup-shkembe-chorba.md)
+- [Tripes à la mode de Caen (Norman Stewed Tripe)](../../catalogue/recipes/t/tripes-a-la-mode-de-caen-norman-stewed-tripe.md)
 - [Bánh Mì](../../catalogue/recipes/b/banh-mi.md)
 
 ---

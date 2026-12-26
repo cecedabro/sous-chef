@@ -2,6 +2,18 @@
 
 *tomatensap*, drink and liquid. 
 
+## What it is
+
+Beverage made from tomatoes. [Wikipedia](https://en.wikipedia.org/wiki/Tomato_juice) · [Nederlands](https://nl.wikipedia.org/wiki/Tomatensap) · [Wikidata Q787325](https://www.wikidata.org/wiki/Q787325)
+
+## What it weighs
+
+decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tomato juice".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain celery
@@ -20,12 +32,41 @@
 - **[carrot](../ingredients/carrot.md)**: 4 of our 7 recipes with tomato juice have it, 9.5 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 5 of our 7 recipes with tomato juice have it, 4.6 times as often as by chance
 - **[celery salt](../ingredients/celery-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[hot sauce](../ingredients/hot-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[tabasco](../ingredients/tabasco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Tomato juice (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.8 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 2.5 g |
+| Sugars | 2.5 g |
+| Fibre | 0.4 g |
+| Salt | 0.5 g |
+| Calcium | 14 mg |
+| Iron | 0.4 mg |
+| Magnesium | 10 mg |
+| Potassium | 209 mg |
+| Zinc | 0.1 mg |
+| Iodine | 1 µg |
+| Selenium | 1 µg |
+| Vitamin A | 32 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.3 mg |
+| Vitamin C | 8 mg |
+| Vitamin B1 | 0.1 mg |
+| Vitamin B2 | 0.08 mg |
+| Vitamin B3 | 0.6 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (B9) | 20 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.071. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

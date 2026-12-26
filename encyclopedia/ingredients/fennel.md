@@ -2,23 +2,35 @@
 
 *venkel*, vegetable. 
 
+## What it is
+
+Species of plant, fennel (for the herb use Q104005460). Latin: *Foeniculum vulgare*. [Wikipedia](https://en.wikipedia.org/wiki/Fennel) · [Nederlands](https://nl.wikipedia.org/wiki/Venkel) · [Wikidata Q43511](https://www.wikidata.org/wiki/Q43511)
+
+## What it weighs
+
+decilitre: about 45 g, piece: about 140 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Fennel, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[celery](../ingredients/celery.md)**: 3 of our 5 recipes with fennel have it, 18.0 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 5 recipes with fennel have it, 18.1 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 5 recipes with fennel have it, 14.5 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 3 of our 5 recipes with fennel have it, 3.8 times as often as by chance
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
-- **[sardine](../ingredients/sardine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[sardine](../ingredients/sardine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[radicchio](../ingredients/radicchio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[sea bass](../ingredients/sea-bass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
@@ -26,7 +38,7 @@
 
 ## In spice mixes and flavour bases
 
-[Húng lìu](../mixes/w-hung-liu.md), [Spice mix](../mixes/w-spice-mix.md)
+[Húng lìu](../mixes/w-hung-liu.md)
 
 ## Nutrition per 100 g
 
@@ -59,7 +71,7 @@ Fennel, raw (raw; same food).
 | Vitamin B6 | 0.05 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20028. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20028. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

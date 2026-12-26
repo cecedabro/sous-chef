@@ -2,15 +2,19 @@
 
 *gebakken ei*, dairy and egg. 
 
+## What it is
+
+Fresh eggs fried whole with minimal accompaniment. [Wikipedia](https://en.wikipedia.org/wiki/Fried_egg) · [Nederlands](https://nl.wikipedia.org/wiki/Spiegelei) · [Wikidata Q274151](https://www.wikidata.org/wiki/Q274151)
+
 ## Safety
 
 - allergen: contains egg
 
 ## Goes with
 
-- **[pickle](../ingredients/pickle.md)**: 3 of our 4 recipes with fried egg have it, 152.8 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 4 recipes with fried egg have it, 79.7 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 4 of our 4 recipes with fried egg have it, 22.5 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 4 recipes with fried egg have it, 162.1 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 4 recipes with fried egg have it, 79.9 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 4 of our 4 recipes with fried egg have it, 25.2 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 4 recipes with fried egg have it, 20.1 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 3 of our 4 recipes with fried egg have it, 12.5 times as often as by chance
 
@@ -44,7 +48,7 @@ Egg, fried, without added fat (cooked; same food).
 | Vitamin B6 | 0.08 mg |
 | Vitamin B12 | 1.4 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 22505. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 22505. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

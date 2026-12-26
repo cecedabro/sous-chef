@@ -2,6 +2,18 @@
 
 *prei*, vegetable. 
 
+## What it is
+
+Vegetable in the onion family. [Wikipedia](https://en.wikipedia.org/wiki/Leek) · [Nederlands](https://nl.wikipedia.org/wiki/Prei) · [Wikidata Q1807269](https://www.wikidata.org/wiki/Q1807269)
+
+## What it weighs
+
+slice: about 2 g, piece: about 210 g, decilitre: about 45 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Leek, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -13,20 +25,21 @@
 
 ## Goes with
 
-- **[celeriac](../ingredients/celeriac.md)**: 3 of our 32 recipes with leek have it, 85.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[celeriac](../ingredients/celeriac.md)**: 3 of our 32 recipes with leek have it, 86.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[turnip](../ingredients/turnip.md)**: 3 of our 32 recipes with leek have it, 24.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[white pepper](../ingredients/white-pepper.md)**: 3 of our 32 recipes with leek have it, 8.8 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 15 of our 32 recipes with leek have it, 7.8 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 32 recipes with leek have it, 6.9 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 32 recipes with leek have it, 7.0 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 9 of our 32 recipes with leek have it, 6.8 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 4 of our 32 recipes with leek have it, 6.4 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 32 recipes with leek have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 32 recipes with leek have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[celery](../ingredients/celery.md)**: 6 of our 32 recipes with leek have it, 5.6 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 6 of our 32 recipes with leek have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[potato](../ingredients/potato.md)**: 7 of our 32 recipes with leek have it, 3.5 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 8 of our 32 recipes with leek have it, 3.0 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 4 of our 32 recipes with leek have it, 3.1 times as often as by chance
 - **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
@@ -45,7 +58,7 @@
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 3 of 76 recipes
+- [french](../cuisines/french.md): in 3 of 77 recipes
 
 ## Nutrition per 100 g
 
@@ -78,7 +91,7 @@ Leek, raw (raw; same food).
 | Vitamin B6 | 0.23 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20039. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20039. A nutrient that is not listed is not known.
 
 ## Recipes (32)
 
@@ -86,10 +99,10 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20039.
 - [Potato and Leek Soup II](../../catalogue/recipes/p/potato-and-leek-soup-ii.md)
 - [Spelt Burger](../../catalogue/recipes/s/spelt-burger.md)
 - [Baked Leeks](../../catalogue/recipes/b/baked-leeks.md)
-- [Beef Stock](../../catalogue/recipes/b/beef-stock.md)
 - [Erwtensoep (Split Pea Soup)](../../catalogue/recipes/e/erwtensoep-split-pea-soup.md)
-- [Hilbah (Fenugreek Condiment)](../../catalogue/recipes/h/hilbah-fenugreek-condiment.md)
 - [Pasta with Hot Dogs](../../catalogue/recipes/p/pasta-with-hot-dogs.md)
+- [Potage Parmentier](../../catalogue/recipes/p/potage-parmentier.md)
+- [Rice-Oat-Semolina Burger](../../catalogue/recipes/r/rice-oat-semolina-burger.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

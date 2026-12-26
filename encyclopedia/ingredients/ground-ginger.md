@@ -2,6 +2,14 @@
 
 *gemberpoeder*, spice. 
 
+## What it weighs
+
+teaspoon: about 2 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Ginger, ground".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[golden syrup](../ingredients/golden-syrup.md)**: 3 of our 60 recipes with ground ginger have it, 16.7 times as often as by chance
@@ -9,7 +17,7 @@
 - **[molasses](../ingredients/molasses.md)**: 7 of our 60 recipes with ground ginger have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[okra](../ingredients/okra.md)**: 4 of our 60 recipes with ground ginger have it, 9.1 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 14 of our 60 recipes with ground ginger have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 3 of our 60 recipes with ground ginger have it, 7.6 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 3 of our 60 recipes with ground ginger have it, 7.7 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 60 recipes with ground ginger have it, 6.3 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: 7 of our 60 recipes with ground ginger have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[stock](../ingredients/stock.md)**: 5 of our 60 recipes with ground ginger have it, 6.0 times as often as by chance
@@ -34,7 +42,7 @@
 
 ## In spice mixes and flavour bases
 
-[Chaat masala](../mixes/w-chaat-masala.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Quatre épices](../mixes/w-quatre-epices.md), [Spice mix](../mixes/w-spice-mix.md)
+[Chaat masala](../mixes/w-chaat-masala.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Quatre épices](../mixes/w-quatre-epices.md)
 
 ## Cuisines that use it most
 
@@ -70,7 +78,7 @@ Ginger, powder (dried; same food).
 | Vitamin B6 | 0.63 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11006. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11006. A nutrient that is not listed is not known.
 
 ## Recipes (60)
 

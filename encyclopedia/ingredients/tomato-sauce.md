@@ -2,42 +2,43 @@
 
 *tomatensaus*, sauce and condiment. 
 
+## What it is
+
+Sauce made primarily from tomatoes. [Wikipedia](https://en.wikipedia.org/wiki/Tomato_sauce) · [Nederlands](https://nl.wikipedia.org/wiki/Tomatensaus) · [Wikidata Q3596097](https://www.wikidata.org/wiki/Q3596097)
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain celery
 
 ## Goes with
 
-- **[pepperoni](../ingredients/pepperoni.md)**: 3 of our 59 recipes with tomato sauce have it, 26.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
-- **[pecorino](../ingredients/pecorino.md)**: 3 of our 59 recipes with tomato sauce have it, 20.7 times as often as by chance
-- **[mozzarella](../ingredients/mozzarella.md)**: 15 of our 59 recipes with tomato sauce have it, 17.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[spaghetti](../ingredients/spaghetti.md)**: 6 of our 59 recipes with tomato sauce have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cottage cheese](../ingredients/cottage-cheese.md)**: 3 of our 59 recipes with tomato sauce have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[cooking spray](../ingredients/cooking-spray.md)**: 3 of our 59 recipes with tomato sauce have it, 11.7 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 17 of our 59 recipes with tomato sauce have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[basil](../ingredients/basil.md)**: 11 of our 59 recipes with tomato sauce have it, 7.6 times as often as by chance
-- **[ricotta](../ingredients/ricotta.md)**: 3 of our 59 recipes with tomato sauce have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[ham](../ingredients/ham.md)**: 3 of our 59 recipes with tomato sauce have it, 6.2 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 4 of our 59 recipes with tomato sauce have it, 5.4 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 6 of our 59 recipes with tomato sauce have it, 5.3 times as often as by chance
-- **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
-- **[pizza dough](../ingredients/pizza-dough.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
+- **[mozzarella](../ingredients/mozzarella.md)**: 7 of our 42 recipes with tomato sauce have it, 12.0 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 9 of our 42 recipes with tomato sauce have it, 7.8 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 8 of our 42 recipes with tomato sauce have it, 7.8 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 4 of our 42 recipes with tomato sauce have it, 7.6 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 4 of our 42 recipes with tomato sauce have it, 6.9 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 42 recipes with tomato sauce have it, 5.3 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 5 of our 42 recipes with tomato sauce have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[celery](../ingredients/celery.md)**: 6 of our 42 recipes with tomato sauce have it, 4.3 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 42 recipes with tomato sauce have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 42 recipes with tomato sauce have it, 3.7 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 6 of our 42 recipes with tomato sauce have it, 3.6 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 3 of our 42 recipes with tomato sauce have it, 3.6 times as often as by chance
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
-- **[sausage](../ingredients/sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
-- **[ground turkey](../ingredients/ground-turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[ground turkey](../ingredients/ground-turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[italian seasoning](../ingredients/italian-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[artichoke](../ingredients/artichoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[chili powder](../ingredients/chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
-- **[eggplant](../ingredients/eggplant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
-- **[spinach](../ingredients/spinach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
+- **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
 
-- [basil](../ingredients/basil.md) + [oregano](../ingredients/oregano.md) + [tomato sauce](../ingredients/tomato-sauce.md): 4 recipes
 - [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [tomato sauce](../ingredients/tomato-sauce.md): 4 recipes
-- [basil](../ingredients/basil.md) + [parsley](../ingredients/parsley.md) + [tomato sauce](../ingredients/tomato-sauce.md): 3 recipes
+- [basil](../ingredients/basil.md) + [oregano](../ingredients/oregano.md) + [tomato sauce](../ingredients/tomato-sauce.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -45,22 +46,50 @@
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 13 of 136 recipes
+- [italian](../cuisines/italian.md): in 7 of 136 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Tomato sauce, homemade (as-sold; same food).
 
-## Recipes (59)
+| What | Amount |
+|---|---|
+| Protein | 2.2 g |
+| Fat | 5.5 g |
+| Saturated fat | 1.8 g |
+| Carbohydrate | 8.6 g |
+| Sugars | 4 g |
+| Sodium | 340 mg |
+| Calcium | 19 mg |
+| Iron | 0.6 mg |
+| Magnesium | 10 mg |
+| Potassium | 280 mg |
+| Zinc | 0.3 mg |
+| Iodine | 5 µg |
+| Selenium | 1 µg |
+| Vitamin A | 204 µg |
+| Vitamin D | 0.3 µg |
+| Vitamin E | 1.47 mg |
+| Vitamin C | 8 mg |
+| Vitamin B1 | 0.11 mg |
+| Vitamin B2 | 0.02 mg |
+| Vitamin B3 | 1.2 mg |
+| Vitamin B6 | 0.14 mg |
+| Folate (B9) | 9 µg |
+| Vitamin B12 | 0 µg |
 
-- [Chupaqueso](../../catalogue/recipes/c/chupaqueso.md)
-- [Kid-Friendly Pasta](../../catalogue/recipes/k/kid-friendly-pasta.md)
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 50-1173. A nutrient that is not listed is not known.
+
+## Recipes (42)
+
 - [Kid-Friendly Pizza](../../catalogue/recipes/k/kid-friendly-pizza.md)
-- [Mini English Muffin Pizzas](../../catalogue/recipes/m/mini-english-muffin-pizzas.md)
-- [Pizza Hot Dogs](../../catalogue/recipes/p/pizza-hot-dogs.md)
-- [Cheese-Stuffed Crust Pizza](../../catalogue/recipes/c/cheese-stuffed-crust-pizza.md)
-- [Matzah Lasagne](../../catalogue/recipes/m/matzah-lasagne.md)
+- [Kid-Friendly Pasta](../../catalogue/recipes/k/kid-friendly-pasta.md)
 - [Meat and Rice-Stuffed Bell Peppers](../../catalogue/recipes/m/meat-and-rice-stuffed-bell-peppers.md)
+- [Oysters Kilpatrick](../../catalogue/recipes/o/oysters-kilpatrick.md)
+- [Rice and Cabbage Minestrone](../../catalogue/recipes/r/rice-and-cabbage-minestrone.md)
+- [Salad Beijing](../../catalogue/recipes/s/salad-beijing.md)
+- [Tandoori Tofu](../../catalogue/recipes/t/tandoori-tofu.md)
+- [Meatloaf III](../../catalogue/recipes/m/meatloaf-iii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

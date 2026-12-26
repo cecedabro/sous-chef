@@ -2,6 +2,18 @@
 
 *goudse kaas*, dairy and egg. Family: gouda → cheese.
 
+## What it is
+
+Dutch yellow cheese made from cow's milk. [Wikipedia](https://en.wikipedia.org/wiki/Gouda_cheese) · [Nederlands](https://nl.wikipedia.org/wiki/Goudse_kaas) · [Wikidata Q593675](https://www.wikidata.org/wiki/Q593675)
+
+## What it weighs
+
+slice: about 10 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cheese, gouda".
+
+## Diet
+
+vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
@@ -46,7 +58,7 @@ Gouda cheese, from cow's milk (as-sold; same food).
 | Folate (B9) | 21 µg |
 | Vitamin B12 | 1.54 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 12736. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12736. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

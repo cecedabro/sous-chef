@@ -1,0 +1,48 @@
+# wolffish
+
+*zeewolf*, fish. Family: wolffish → fish.
+
+## What it is
+
+Family of fishes. Latin: *Anarhichadidae*. [Wikipedia](https://en.wikipedia.org/wiki/Anarhichadidae) · [Nederlands](https://nl.wikipedia.org/wiki/Zeewolven) · [Wikidata Q604663](https://www.wikidata.org/wiki/Q604663)
+
+## Safety
+
+- heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- allergen: contains fish
+- eaten raw: frozen first, 24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish ([European Union](https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx))
+
+## Nutrition per 100 g
+
+Spotted wolffish, raw (raw; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Protein | 16.3 g |
+| Fat | 4.8 g |
+| Saturated fat | 0.96 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.26 g |
+| Calcium | 35 mg |
+| Iron | 1 mg |
+| Magnesium | 25 mg |
+| Potassium | 282 mg |
+| Iodine | 60 µg |
+| Vitamin D | 1.3 µg |
+| Vitamin E | 2.4 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.18 mg |
+| Vitamin B2 | 0.045 mg |
+| Vitamin B3 | 2.5 mg |
+| Vitamin B6 | 0.35 mg |
+| Folate (B9) | 1 µg |
+| Vitamin B12 | 2.2 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26172. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

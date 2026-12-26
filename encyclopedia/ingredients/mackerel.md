@@ -2,6 +2,14 @@
 
 *makreel*, fish. Family: mackerel → fish.
 
+## What it is
+
+Pelagic fish. [Wikipedia](https://en.wikipedia.org/wiki/Mackerel) · [Wikidata Q8064278](https://www.wikidata.org/wiki/Q8064278)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -57,7 +65,7 @@ Mackerel, raw (raw; same food).
 | Folate (B9) | 8.16 µg |
 | Vitamin B12 | 4.9 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 26051. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26051. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

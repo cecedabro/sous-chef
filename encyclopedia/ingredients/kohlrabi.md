@@ -2,6 +2,18 @@
 
 *koolrabi*, vegetable. 
 
+## What it is
+
+Biennial cultivar of wild cabbage. Latin: *Brassica oleracea var. gongylodes*. [Wikipedia](https://en.wikipedia.org/wiki/Kohlrabi) · [Nederlands](https://nl.wikipedia.org/wiki/Koolrabi) · [Wikidata Q147202](https://www.wikidata.org/wiki/Q147202)
+
+## What it weighs
+
+slice: about 55 g, piece: about 110 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Kohlrabi, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -39,7 +51,7 @@ Kohlrabi, raw (raw; same food).
 | Vitamin B6 | 0.15 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20065. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20065. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

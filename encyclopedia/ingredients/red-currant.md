@@ -2,6 +2,18 @@
 
 *rode bes*, fruit. 
 
+## What it is
+
+Fruit of Ribes rubrum. [Nederlands](https://nl.wikipedia.org/wiki/Rode_bes) · [Wikidata Q14714085](https://www.wikidata.org/wiki/Q14714085)
+
+## What it weighs
+
+decilitre: about 50 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Redcurrants, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Nutrition per 100 g
 
 Red currant, raw (raw; same food).
@@ -33,7 +45,7 @@ Red currant, raw (raw; same food).
 | Vitamin B6 | 0.03 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13019. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13019. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,6 +2,18 @@
 
 *zuurkool*, vegetable. 
 
+## What it is
+
+Cabbage that has been fermented by various lactic acid bacteria. [Wikipedia](https://en.wikipedia.org/wiki/Sauerkraut) · [Nederlands](https://nl.wikipedia.org/wiki/Zuurkool) · [Wikidata Q154166](https://www.wikidata.org/wiki/Q154166)
+
+## What it weighs
+
+decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sauerkraut".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,24 +24,56 @@
 
 ## Goes with
 
-- **[salad dressing](../ingredients/salad-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.66); in 1 of our own recipes
+- **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.66); in 1 of our own recipes
 - **[corned beef](../ingredients/corned-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); in 1 of our own recipes
 - **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes
+- **[rye bread](../ingredients/rye-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 2 of our own recipes
+- **[bratwurst](../ingredients/bratwurst.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[emmental](../ingredients/emmental.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
-- **[smoked sausage](../ingredients/smoked-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[kielbasa](../ingredients/kielbasa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
+- **[pastrami](../ingredients/pastrami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[pork ribs](../ingredients/pork-ribs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[hot dog](../ingredients/hot-dog.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[frankfurter](../ingredients/frankfurter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[white wine](../ingredients/white-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Sauerkraut (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.4 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 5.1 g |
+| Sugars | 5.1 g |
+| Fibre | 2 g |
+| Salt | 1.5 g |
+| Calcium | 50 mg |
+| Iron | 1.2 mg |
+| Magnesium | 10 mg |
+| Potassium | 180 mg |
+| Zinc | 0.3 mg |
+| Iodine | 0.7 µg |
+| Selenium | 0 µg |
+| Vitamin A | 3 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin C | 10 mg |
+| Vitamin B1 | 0.04 mg |
+| Vitamin B2 | 0.01 mg |
+| Vitamin B3 | 0.2 mg |
+| Vitamin B6 | 0.15 mg |
+| Folate (B9) | 16 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.078. A nutrient that is not listed is not known.
 
 ## Recipes (6)
 
-- [Modern Reuben Sandwich](../../catalogue/recipes/m/modern-reuben-sandwich.md)
 - [Sauerkraut Pierogi Filling](../../catalogue/recipes/s/sauerkraut-pierogi-filling.md)
+- [Modern Reuben Sandwich](../../catalogue/recipes/m/modern-reuben-sandwich.md)
 - [Reuben Sandwich](../../catalogue/recipes/r/reuben-sandwich.md)
 - [Choucroute (Sauerkraut with Meat and Potatoes)](../../catalogue/recipes/c/choucroute-sauerkraut-with-meat-and-potatoes.md)
 - [Sarmale (Romanian Cabbage Rolls)](../../catalogue/recipes/s/sarmale-romanian-cabbage-rolls.md)

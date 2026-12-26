@@ -2,6 +2,14 @@
 
 *rodewijnazijn*, sauce and condiment. Family: red wine vinegar → vinegar.
 
+## What it weighs
+
+teaspoon: about 5 g, decilitre: about 100 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, red wine".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain sulphite
@@ -9,7 +17,7 @@
 ## Goes with
 
 - **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 16 recipes with red wine vinegar have it, 30.6 times as often as by chance
-- **[dijon mustard](../ingredients/dijon-mustard.md)**: 3 of our 16 recipes with red wine vinegar have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[dijon mustard](../ingredients/dijon-mustard.md)**: 3 of our 16 recipes with red wine vinegar have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[oregano](../ingredients/oregano.md)**: 4 of our 16 recipes with red wine vinegar have it, 9.1 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 16 recipes with red wine vinegar have it, 8.3 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 4 of our 16 recipes with red wine vinegar have it, 7.5 times as often as by chance
@@ -56,18 +64,18 @@ Vinegar, red wine (as-sold; same food).
 | Vitamin B6 | 0.015 mg |
 | Folate (B9) | below 5 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11220. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11220. A nutrient that is not listed is not known.
 
 ## Recipes (16)
 
-- [Sprout Salad](../../catalogue/recipes/s/sprout-salad.md)
 - [Basic Vinaigrette](../../catalogue/recipes/b/basic-vinaigrette.md)
+- [Sprout Salad](../../catalogue/recipes/s/sprout-salad.md)
 - [Steak, Bacon, and Arugula Salad](../../catalogue/recipes/s/steak-bacon-and-arugula-salad.md)
 - [Grilled Radicchio with Bacon Dressing](../../catalogue/recipes/g/grilled-radicchio-with-bacon-dressing.md)
 - [Middle Eastern Lamb Kabobs](../../catalogue/recipes/m/middle-eastern-lamb-kabobs.md)
 - [Sweet and Sour Sauce](../../catalogue/recipes/s/sweet-and-sour-sauce.md)
 - [Cuban Picadillo](../../catalogue/recipes/c/cuban-picadillo.md)
-- [Cucumber Sprout Sandwich](../../catalogue/recipes/c/cucumber-sprout-sandwich.md)
+- [Spinach Salad](../../catalogue/recipes/s/spinach-salad.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

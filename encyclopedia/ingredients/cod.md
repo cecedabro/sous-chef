@@ -2,6 +2,14 @@
 
 *kabeljauw*, fish. Family: cod → fish.
 
+## What it is
+
+Common name for any of the species of fish in the genus Gadus, and sometimes also some members of the families Euclichthyidae, Moridae and Muraenolepididae. [Wikipedia](https://en.wikipedia.org/wiki/Cod) · [Wikidata Q13194939](https://www.wikidata.org/wiki/Q13194939)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -19,7 +27,9 @@
 
 ## Goes with
 
+- **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
@@ -53,11 +63,12 @@ Cod, raw (raw; same food).
 | Folate (B9) | 21.2 µg |
 | Vitamin B12 | 1.32 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 26043. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26043. A nutrient that is not listed is not known.
 
-## Recipes (4)
+## Recipes (5)
 
 - [Coconut Crusted Baked Cod](../../catalogue/recipes/c/coconut-crusted-baked-cod.md)
+- [Fish and Chips](../../catalogue/recipes/f/fish-and-chips.md)
 - [Daniel Webster's Chowder](../../catalogue/recipes/d/daniel-webster-s-chowder.md)
 - [Salt Cod and Potato Casserole (Bacalhau à Zé do Pipo)](../../catalogue/recipes/s/salt-cod-and-potato-casserole-bacalhau-a-ze-do-pipo.md)
 - [Palaver Sauce](../../catalogue/recipes/p/palaver-sauce.md)

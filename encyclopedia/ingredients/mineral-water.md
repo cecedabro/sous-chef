@@ -1,0 +1,47 @@
+# mineral water
+
+*mineraalwater*, drink and liquid. Family: mineral water → water.
+
+## What it is
+
+Water from a mineral spring. [Wikipedia](https://en.wikipedia.org/wiki/Mineral_water) · [Nederlands](https://nl.wikipedia.org/wiki/Mineraalwater) · [Wikidata Q178921](https://www.wikidata.org/wiki/Q178921)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Goes with
+
+- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+
+## Nutrition per 100 g
+
+Spring water, bottled (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Sodium | 2.17 mg |
+| Calcium | 16.9 mg |
+| Iron | 0.023 mg |
+| Magnesium | 1.81 mg |
+| Potassium | 0.99 mg |
+| Zinc | 0.011 mg |
+| Selenium | below 10 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18430. A nutrient that is not listed is not known.
+
+## Recipes (4)
+
+- [Coffee Concentrate](../../catalogue/recipes/c/coffee-concentrate.md)
+- [Palatschinken (Czech/Austrian Crepes)](../../catalogue/recipes/p/palatschinken-czech-austrian-crepes.md)
+- [Savory Pumpkin Scones](../../catalogue/recipes/s/savory-pumpkin-scones.md)
+- [Proja (Serbian Cornbread)](../../catalogue/recipes/p/proja-serbian-cornbread.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

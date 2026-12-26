@@ -1,0 +1,45 @@
+# oak leaf lettuce
+
+*eikenbladsla*, vegetable. Family: oak leaf lettuce → lettuce.
+
+## What it is
+
+Lettuce cultivar. [Nederlands](https://nl.wikipedia.org/wiki/Eikenbladsla) · [Wikidata Q2590939](https://www.wikidata.org/wiki/Q2590939)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Nutrition per 100 g
+
+Lettuce, oak-leaf, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.13 g |
+| Fat | below 0.5 g |
+| Saturated fat | below 0.01 g |
+| Carbohydrate | 1.03 g |
+| Sugars | 0.6 g |
+| Fibre | 1.8 g |
+| Salt | 0.023 g |
+| Calcium | 33 mg |
+| Iron | 0.82 mg |
+| Magnesium | 12 mg |
+| Potassium | 280 mg |
+| Zinc | 0.18 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 71.2 µg |
+| Vitamin E | below 0.08 mg |
+| Vitamin K1 | 34.8 µg |
+| Vitamin C | 2.16 mg |
+| Vitamin B1 | 0.047 mg |
+| Vitamin B2 | below 0.01 mg |
+| Vitamin B3 | 0.2 mg |
+| Vitamin B6 | 0.069 mg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20295. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

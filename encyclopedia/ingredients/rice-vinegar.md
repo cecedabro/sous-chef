@@ -2,13 +2,21 @@
 
 *rijstazijn*, sauce and condiment. Family: rice vinegar → vinegar.
 
+## What it is
+
+Acidic solution made from fermented rice. [Wikipedia](https://en.wikipedia.org/wiki/Rice_vinegar) · [Nederlands](https://nl.wikipedia.org/wiki/Rijstazijn) · [Wikidata Q1849012](https://www.wikidata.org/wiki/Q1849012)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[thai chili](../ingredients/thai-chili.md)**: 3 of our 24 recipes with rice vinegar have it, 76.4 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 7 of our 24 recipes with rice vinegar have it, 28.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 17 of our 24 recipes with rice vinegar have it, 20.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[sesame seed](../ingredients/sesame-seed.md)**: 4 of our 24 recipes with rice vinegar have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[peanut oil](../ingredients/peanut-oil.md)**: 3 of our 24 recipes with rice vinegar have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[thai chili](../ingredients/thai-chili.md)**: 3 of our 24 recipes with rice vinegar have it, 76.5 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 6 of our 24 recipes with rice vinegar have it, 27.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 17 of our 24 recipes with rice vinegar have it, 20.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[sesame seed](../ingredients/sesame-seed.md)**: 4 of our 24 recipes with rice vinegar have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[peanut oil](../ingredients/peanut-oil.md)**: 3 of our 24 recipes with rice vinegar have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 24 recipes with rice vinegar have it, 10.7 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 3 of our 24 recipes with rice vinegar have it, 9.8 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 5 of our 24 recipes with rice vinegar have it, 9.1 times as often as by chance
@@ -16,18 +24,18 @@
 - **[spring onion](../ingredients/spring-onion.md)**: 6 of our 24 recipes with rice vinegar have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[honey](../ingredients/honey.md)**: 6 of our 24 recipes with rice vinegar have it, 6.7 times as often as by chance
 - **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 24 recipes with rice vinegar have it, 6.0 times as often as by chance
+- **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[chili sauce](../ingredients/chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[chili oil](../ingredients/chili-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[miso](../ingredients/miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[white miso](../ingredients/white-miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[pickled ginger](../ingredients/pickled-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[wasabi](../ingredients/wasabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
-- **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 
 ## In threes
 
@@ -40,7 +48,7 @@
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 28 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 29 recipes
 
 ## Nutrition per 100 g
 
@@ -74,7 +82,7 @@ Vinegar (as-sold; borrowed from vinegar).
 | Folate (B9) | 0 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11018. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11018. A nutrient that is not listed is not known.
 
 ## Recipes (24)
 

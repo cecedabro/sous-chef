@@ -10,9 +10,9 @@
 
 ## Goes with
 
-- **[smoked fish](../ingredients/smoked-fish.md)**: 3 of our 4 recipes with periwinkle have it, 305.6 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 3 of our 4 recipes with periwinkle have it, 58.5 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 4 recipes with periwinkle have it, 32.7 times as often as by chance
+- **[smoked fish](../ingredients/smoked-fish.md)**: 3 of our 4 recipes with periwinkle have it, 306.2 times as often as by chance
+- **[crayfish](../ingredients/crayfish.md)**: 3 of our 4 recipes with periwinkle have it, 58.6 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 4 recipes with periwinkle have it, 32.8 times as often as by chance
 
 ## Cuisines that use it most
 
@@ -20,7 +20,35 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Periwinkle, common, Norwegian (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 15.2 g |
+| Fat | 1.4 g |
+| Saturated fat | 0.2 g |
+| Carbohydrate | 3.3 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 1.1 g |
+| Calcium | 10 mg |
+| Iron | 3.5 mg |
+| Magnesium | 250 mg |
+| Potassium | 382 mg |
+| Zinc | 1 mg |
+| Selenium | 27 µg |
+| Vitamin A | 30 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 5 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.01 mg |
+| Vitamin B2 | 0.12 mg |
+| Vitamin B3 | 1.4 mg |
+| Vitamin B6 | 0.13 mg |
+| Folate (B9) | 6 µg |
+| Vitamin B12 | 0.5 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.367. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

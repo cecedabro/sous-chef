@@ -2,32 +2,44 @@
 
 *bosui*, vegetable. 
 
+## What it is
+
+One of various Allium species. [Wikipedia](https://en.wikipedia.org/wiki/Scallion) · [Nederlands](https://nl.wikipedia.org/wiki/Bosui) · [Wikidata Q774278](https://www.wikidata.org/wiki/Q774278)
+
+## What it weighs
+
+decilitre: about 40 g, piece: about 19 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Scallion, spring onion, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[radish](../ingredients/radish.md)**: 3 of our 137 recipes with spring onion have it, 26.8 times as often as by chance
+- **[rice wine](../ingredients/rice-wine.md)**: 3 of our 137 recipes with spring onion have it, 20.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[fried egg](../ingredients/fried-egg.md)**: 3 of our 137 recipes with spring onion have it, 20.1 times as often as by chance
-- **[rice wine](../ingredients/rice-wine.md)**: 5 of our 137 recipes with spring onion have it, 19.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[five spice powder](../ingredients/five-spice-powder.md)**: 4 of our 137 recipes with spring onion have it, 17.8 times as often as by chance
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 11 of our 137 recipes with spring onion have it, 17.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[five spice powder](../ingredients/five-spice-powder.md)**: 4 of our 137 recipes with spring onion have it, 17.9 times as often as by chance
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 11 of our 137 recipes with spring onion have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[bean sprout](../ingredients/bean-sprout.md)**: 14 of our 137 recipes with spring onion have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[bonito flakes](../ingredients/bonito-flakes.md)**: 3 of our 137 recipes with spring onion have it, 16.1 times as often as by chance
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 3 of our 137 recipes with spring onion have it, 16.1 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 5 of our 137 recipes with spring onion have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[bulgur](../ingredients/bulgur.md)**: 4 of our 137 recipes with spring onion have it, 13.4 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 16 of our 137 recipes with spring onion have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 5 of our 137 recipes with spring onion have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[wine](../ingredients/wine.md)**: 3 of our 137 recipes with spring onion have it, 11.5 times as often as by chance
+- **[sake](../ingredients/sake.md)**: 3 of our 137 recipes with spring onion have it, 11.5 times as often as by chance
+- **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
+- **[doubanjiang](../ingredients/doubanjiang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
+- **[yellow bean sauce](../ingredients/yellow-bean-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
+- **[rump steak](../ingredients/rump-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[tiger prawn](../ingredients/tiger-prawn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
-- **[bell pepper](../ingredients/bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 3 of our own recipes
-- **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
-- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 5 of our own recipes
-- **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[pork tenderloin](../ingredients/pork-tenderloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
@@ -44,43 +56,43 @@
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 13 of 28 recipes
+- [chinese](../cuisines/chinese.md): in 13 of 29 recipes
 - [indonesian](../cuisines/indonesian.md): in 6 of 26 recipes
 - [japanese](../cuisines/japanese.md): in 8 of 38 recipes
 - [thai](../cuisines/thai.md): in 5 of 36 recipes
 
 ## Nutrition per 100 g
 
-Chive or spring onion, fresh (raw; the closest food in the table).
+Scallion, spring onion, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 2.55 g |
-| Fat | 0.46 g |
-| Saturated fat | 0.089 g |
-| Carbohydrate | 2.85 g |
-| Sugars | 2.09 g |
-| Fibre | 2.55 g |
-| Salt | 0.024 g |
-| Calcium | 82 mg |
-| Iron | 1.54 mg |
-| Magnesium | 31 mg |
-| Potassium | 286 mg |
-| Zinc | 0.48 mg |
-| Iodine | 2.2 µg |
-| Selenium | 0.12 µg |
-| Vitamin A | 134 µg |
+| Protein | 1.8 g |
+| Fat | 0.2 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 2.3 g |
+| Sugars | 2.3 g |
+| Fibre | 3 g |
+| Salt | 0 g |
+| Calcium | 72 mg |
+| Iron | 1.5 mg |
+| Magnesium | 20 mg |
+| Potassium | 276 mg |
+| Zinc | 0.4 mg |
+| Iodine | 2 µg |
+| Selenium | 1 µg |
+| Vitamin A | 99 µg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.38 mg |
-| Vitamin K1 | 210 µg |
-| Vitamin C | 38.5 mg |
-| Vitamin B1 | 0.067 mg |
-| Vitamin B2 | 0.098 mg |
-| Vitamin B3 | 0.59 mg |
-| Vitamin B6 | 0.1 mg |
+| Vitamin E | 0.6 mg |
+| Vitamin C | 19 mg |
+| Vitamin B1 | 0.06 mg |
+| Vitamin B2 | 0.08 mg |
+| Vitamin B3 | 0.5 mg |
+| Vitamin B6 | 0.06 mg |
+| Folate (B9) | 64 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11003. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.113. A nutrient that is not listed is not known.
 
 ## Recipes (137)
 
@@ -88,10 +100,10 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11003.
 - [New Orleans Style Chicken Wing Dipping Sauce](../../catalogue/recipes/n/new-orleans-style-chicken-wing-dipping-sauce.md)
 - [Cucumber and Radish Salad](../../catalogue/recipes/c/cucumber-and-radish-salad.md)
 - [Jerk Lobster](../../catalogue/recipes/j/jerk-lobster.md)
-- [Kanachi (Armenian Herb Salad)](../../catalogue/recipes/k/kanachi-armenian-herb-salad.md)
 - [Scribbled Eggs](../../catalogue/recipes/s/scribbled-eggs.md)
-- [Tofu Scramble II](../../catalogue/recipes/t/tofu-scramble-ii.md)
 - [Albanian Vegetable Pie](../../catalogue/recipes/a/albanian-vegetable-pie.md)
+- [Champ (Irish Mashed Potato with Scallion)](../../catalogue/recipes/c/champ-irish-mashed-potato-with-scallion.md)
+- [Gochujang (imitation)](../../catalogue/recipes/g/gochujang-imitation.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

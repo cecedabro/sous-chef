@@ -2,6 +2,14 @@
 
 *wilde rijst*, grain, pasta and bread. 
 
+## What it is
+
+Genus of plants, the wild rices. Latin: *Zizania*. [Wikipedia](https://en.wikipedia.org/wiki/Wild_rice) · [Nederlands](https://nl.wikipedia.org/wiki/Wilde_rijst) · [Wikidata Q831681](https://www.wikidata.org/wiki/Q831681)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Nutrition per 100 g
 
 Rice, wild, raw (raw; same food).
@@ -33,7 +41,7 @@ Rice, wild, raw (raw; same food).
 | Vitamin B6 | 0.24 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9108. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9108. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

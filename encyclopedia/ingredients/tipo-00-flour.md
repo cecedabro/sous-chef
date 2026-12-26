@@ -1,0 +1,43 @@
+# tipo 00 flour
+
+*tipo 00-bloem*, grain, pasta and bread. Family: tipo 00 flour → flour.
+
+## Safety
+
+- allergen: contains gluten
+
+## Nutrition per 100 g
+
+Wheat flour, type 55 (for bread) (as-sold; borrowed from flour).
+
+| What | Amount |
+|---|---|
+| Protein | 9.03 g |
+| Fat | 1 g |
+| Saturated fat | 0.19 g |
+| Carbohydrate | 73.7 g |
+| Sugars | 1.5 g |
+| Fibre | 3.2 g |
+| Salt | below 0.13 g |
+| Calcium | 23 mg |
+| Iron | 1 mg |
+| Magnesium | 27 mg |
+| Potassium | 180 mg |
+| Zinc | 0.81 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 0.083 µg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | 0.4 mg |
+| Vitamin K1 | below 0.8 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin B1 | 0.15 mg |
+| Vitamin B2 | below 0.01 mg |
+| Vitamin B3 | below 0.1 mg |
+| Vitamin B6 | 0.054 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9436. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,6 +2,18 @@
 
 *pompoen*, vegetable. 
 
+## What it is
+
+Orange (yellow, green) winter squash native to North America. [Wikipedia](https://en.wikipedia.org/wiki/Pumpkin) · [Nederlands](https://nl.wikipedia.org/wiki/Pompoen) · [Wikidata Q165308](https://www.wikidata.org/wiki/Q165308)
+
+## What it weighs
+
+decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pumpkin, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,14 +24,14 @@
 
 ## Goes with
 
-- **[squash](../ingredients/squash.md)**: 3 of our 16 recipes with pumpkin have it, 98.2 times as often as by chance
+- **[squash](../ingredients/squash.md)**: 3 of our 16 recipes with pumpkin have it, 98.4 times as often as by chance
 - **[ground ginger](../ingredients/ground-ginger.md)**: 4 of our 16 recipes with pumpkin have it, 15.3 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 16 recipes with pumpkin have it, 14.6 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 16 recipes with pumpkin have it, 14.7 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 3 of our 16 recipes with pumpkin have it, 13.5 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 3 of our 16 recipes with pumpkin have it, 9.7 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 4 of our 16 recipes with pumpkin have it, 4.4 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 5 of our 16 recipes with pumpkin have it, 3.8 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 16 recipes with pumpkin have it, 2.6 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 16 recipes with pumpkin have it, 2.8 times as often as by chance
 - **[pumpkin pie spice](../ingredients/pumpkin-pie-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[cinnamon](../ingredients/cinnamon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[nutmeg](../ingredients/nutmeg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
@@ -63,16 +75,16 @@ Pumpkin, raw (raw; same food).
 | Vitamin B6 | 0.041 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20044. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20044. A nutrient that is not listed is not known.
 
 ## Recipes (16)
 
 - [Mashed Pumpkin](../../catalogue/recipes/m/mashed-pumpkin.md)
 - [Pumpkin Chips](../../catalogue/recipes/p/pumpkin-chips.md)
 - [Pumpkin Soup](../../catalogue/recipes/p/pumpkin-soup.md)
-- [Savory Pumpkin Scones](../../catalogue/recipes/s/savory-pumpkin-scones.md)
 - [Ator mboro](../../catalogue/recipes/a/ator-mboro.md)
 - [Isombe na Kariyo (Cassava Leaves with Pumpkin)](../../catalogue/recipes/i/isombe-na-kariyo-cassava-leaves-with-pumpkin.md)
+- [Savory Pumpkin Scones](../../catalogue/recipes/s/savory-pumpkin-scones.md)
 - [Chibwabwa (Zambian Pumpkin Leaves with Groundnut Sauce)](../../catalogue/recipes/c/chibwabwa-zambian-pumpkin-leaves-with-groundnut-sauce.md)
 - [Pumpkin Pie II](../../catalogue/recipes/p/pumpkin-pie-ii.md)
 

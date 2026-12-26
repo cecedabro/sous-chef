@@ -2,17 +2,25 @@
 
 *lavendel*, herb. 
 
+## What it is
+
+Genus of plants. Latin: *Lavandula*. [Wikipedia](https://en.wikipedia.org/wiki/Lavandula) · [Nederlands](https://nl.wikipedia.org/wiki/Lavendel) · [Wikidata Q171892](https://www.wikidata.org/wiki/Q171892)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 
 ## In spice mixes and flavour bases
 
-[Herbes de Provence](../mixes/w-herbes-de-provence.md), [Spice mix](../mixes/w-spice-mix.md)
+[Herbes de Provence](../mixes/w-herbes-de-provence.md)
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (1)
 

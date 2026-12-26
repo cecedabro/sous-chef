@@ -2,14 +2,20 @@
 
 *troebel appelsap*, drink and liquid. 
 
+## What it is
+
+Unfiltered and unsweetened apple juice. [Wikipedia](https://en.wikipedia.org/wiki/Apple_cider) · [Wikidata Q5977438](https://www.wikidata.org/wiki/Q5977438)
+
 ## Goes with
 
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 6 of our 10 recipes with apple cider have it, 28.6 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 10 recipes with apple cider have it, 13.9 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 10 recipes with apple cider have it, 13.8 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with apple cider have it, 8.0 times as often as by chance
 - **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[cinnamon](../ingredients/cinnamon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[cloves](../ingredients/cloves.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[calvados](../ingredients/calvados.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[everclear](../ingredients/everclear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[nutmeg](../ingredients/nutmeg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In spice mixes and flavour bases
@@ -18,7 +24,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (10)
 
@@ -28,8 +34,8 @@ Not known: no clear match in our nutrition table.
 - [Honey Apple Marinade](../../catalogue/recipes/h/honey-apple-marinade.md)
 - [Peach Curry Chutney](../../catalogue/recipes/p/peach-curry-chutney.md)
 - [Spicy Apple Glazed Ribs](../../catalogue/recipes/s/spicy-apple-glazed-ribs.md)
-- [Classic American Apple Pie](../../catalogue/recipes/c/classic-american-apple-pie.md)
 - [Pork Roast with Cayenne Apple Glaze](../../catalogue/recipes/p/pork-roast-with-cayenne-apple-glaze.md)
+- [Classic American Apple Pie](../../catalogue/recipes/c/classic-american-apple-pie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

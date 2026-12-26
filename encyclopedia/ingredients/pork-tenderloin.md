@@ -2,6 +2,14 @@
 
 *varkenshaas*, meat. Family: pork tenderloin → pork.
 
+## What it is
+
+Cut of pork. [Wikipedia](https://en.wikipedia.org/wiki/Pork_tenderloin) · [Nederlands](https://nl.wikipedia.org/wiki/Varkenshaas) · [Wikidata Q17045135](https://www.wikidata.org/wiki/Q17045135)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 55 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
@@ -17,7 +25,6 @@
 
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 5 recipes with pork tenderloin have it, 3.1 times as often as by chance
 - **[honey](../ingredients/honey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -58,12 +65,12 @@ Pork, filet mignon, raw (raw; same food).
 | Folate (B9) | 0 µg |
 | Vitamin B12 | 0.31 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 28204. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28204. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 
-- [Steamed Pork With Mustard Greens](../../catalogue/recipes/s/steamed-pork-with-mustard-greens.md)
 - [Chipotle Maple Glazed Pork Tenderloin](../../catalogue/recipes/c/chipotle-maple-glazed-pork-tenderloin.md)
+- [Steamed Pork With Mustard Greens](../../catalogue/recipes/s/steamed-pork-with-mustard-greens.md)
 - [Pork Tenderloin with Asparagus and Prosciutto](../../catalogue/recipes/p/pork-tenderloin-with-asparagus-and-prosciutto.md)
 - [Lemon Rosemary Pork Tenderloin](../../catalogue/recipes/l/lemon-rosemary-pork-tenderloin.md)
 - [Grilled Pork Tenderloin](../../catalogue/recipes/g/grilled-pork-tenderloin.md)

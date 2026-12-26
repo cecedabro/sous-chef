@@ -2,6 +2,18 @@
 
 *pindakaas*, nut and seed. 
 
+## What it is
+
+Spread made primarily from ground dry roasted peanuts. [Wikipedia](https://en.wikipedia.org/wiki/Peanut_butter) · [Nederlands](https://nl.wikipedia.org/wiki/Pindakaas) · [Wikidata Q147651](https://www.wikidata.org/wiki/Q147651)
+
+## What it weighs
+
+tablespoon: about 17 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Peanut butter".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains peanut
@@ -16,21 +28,25 @@
 
 ## Goes with
 
-- **[puffed rice](../ingredients/puffed-rice.md)**: 3 of our 44 recipes with peanut butter have it, 50.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[okra](../ingredients/okra.md)**: 4 of our 44 recipes with peanut butter have it, 12.3 times as often as by chance
-- **[corn syrup](../ingredients/corn-syrup.md)**: 3 of our 44 recipes with peanut butter have it, 11.4 times as often as by chance
+- **[puffed rice](../ingredients/puffed-rice.md)**: 3 of our 44 recipes with peanut butter have it, 50.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[corn syrup](../ingredients/corn-syrup.md)**: 3 of our 44 recipes with peanut butter have it, 12.5 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 4 of our 44 recipes with peanut butter have it, 12.4 times as often as by chance
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 44 recipes with peanut butter have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 44 recipes with peanut butter have it, 7.8 times as often as by chance
-- **[jam](../ingredients/jam.md)**: 3 of our 44 recipes with peanut butter have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[bread](../ingredients/bread.md)**: 3 of our 44 recipes with peanut butter have it, 6.0 times as often as by chance
+- **[bread](../ingredients/bread.md)**: 3 of our 44 recipes with peanut butter have it, 6.3 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 4 of our 44 recipes with peanut butter have it, 5.7 times as often as by chance
 - **[cabbage](../ingredients/cabbage.md)**: 3 of our 44 recipes with peanut butter have it, 5.4 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 4 of our 44 recipes with peanut butter have it, 5.0 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: 3 of our 44 recipes with peanut butter have it, 4.8 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 4 of our 44 recipes with peanut butter have it, 4.8 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 3 of our 44 recipes with peanut butter have it, 4.7 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 4 of our 44 recipes with peanut butter have it, 4.7 times as often as by chance
-- **[spinach](../ingredients/spinach.md)**: 3 of our 44 recipes with peanut butter have it, 4.4 times as often as by chance
+- **[spinach](../ingredients/spinach.md)**: 3 of our 44 recipes with peanut butter have it, 4.5 times as often as by chance
+- **[wheat berry](../ingredients/wheat-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[ice cream](../ingredients/ice-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[jam](../ingredients/jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[chili oil](../ingredients/chili-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[milk](../ingredients/milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 5 of our own recipes
+- **[skim milk](../ingredients/skim-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[whey powder](../ingredients/whey-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
@@ -72,7 +88,7 @@ Peanut butter or peanut paste (as-sold; same food).
 | Vitamin B6 | 0.44 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 15202. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15202. A nutrient that is not listed is not known.
 
 ## Recipes (44)
 

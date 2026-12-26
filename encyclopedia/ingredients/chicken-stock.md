@@ -2,30 +2,37 @@
 
 *kippenbouillon*, stock and soup. Family: chicken stock → stock.
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain celery
 
 ## Goes with
 
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 4 of our 134 recipes with chicken stock have it, 21.9 times as often as by chance
-- **[risotto rice](../ingredients/risotto-rice.md)**: 5 of our 134 recipes with chicken stock have it, 13.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[rice wine](../ingredients/rice-wine.md)**: 3 of our 134 recipes with chicken stock have it, 11.7 times as often as by chance
-- **[bacon fat](../ingredients/bacon-fat.md)**: 5 of our 134 recipes with chicken stock have it, 11.4 times as often as by chance
-- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 134 recipes with chicken stock have it, 8.2 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 4 of our 134 recipes with chicken stock have it, 6.4 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 134 recipes with chicken stock have it, 5.7 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 27 of our 134 recipes with chicken stock have it, 5.6 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 5 of our 134 recipes with chicken stock have it, 5.1 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 6 of our 134 recipes with chicken stock have it, 4.4 times as often as by chance
-- **[chicken breast](../ingredients/chicken-breast.md)**: 12 of our 134 recipes with chicken stock have it, 4.3 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 19 of our 134 recipes with chicken stock have it, 4.3 times as often as by chance
-- **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 4 of our own recipes
+- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 4 of our 136 recipes with chicken stock have it, 21.6 times as often as by chance
+- **[risotto rice](../ingredients/risotto-rice.md)**: 5 of our 136 recipes with chicken stock have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[bacon fat](../ingredients/bacon-fat.md)**: 5 of our 136 recipes with chicken stock have it, 11.3 times as often as by chance
+- **[long grain rice](../ingredients/long-grain-rice.md)**: 6 of our 136 recipes with chicken stock have it, 8.5 times as often as by chance
+- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 136 recipes with chicken stock have it, 8.1 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 4 of our 136 recipes with chicken stock have it, 6.4 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 28 of our 136 recipes with chicken stock have it, 6.0 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 136 recipes with chicken stock have it, 5.6 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 5 of our 136 recipes with chicken stock have it, 5.0 times as often as by chance
+- **[pea](../ingredients/pea.md)**: 8 of our 136 recipes with chicken stock have it, 4.5 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 11 of our 136 recipes with chicken stock have it, 4.4 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 20 of our 136 recipes with chicken stock have it, 4.4 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 3 of our own recipes
+- **[parboiled rice](../ingredients/parboiled-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[half and half](../ingredients/half-and-half.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[cooking spray](../ingredients/cooking-spray.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[ground turkey](../ingredients/ground-turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## In spice mixes and flavour bases
@@ -34,16 +41,30 @@
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 6 of 28 recipes
+- [chinese](../cuisines/chinese.md): in 6 of 29 recipes
 - [italian](../cuisines/italian.md): in 19 of 136 recipes
 - [thai](../cuisines/thai.md): in 3 of 36 recipes
-- [american](../cuisines/american.md): in 34 of 491 recipes
+- [american](../cuisines/american.md): in 35 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Stock, chicken, ready made, retail (as-sold; same food).
 
-## Recipes (134)
+| What | Amount |
+|---|---|
+| Protein | 2.3 g |
+| Fat | 0.2 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 0.2 g |
+| Sugars | 0.1 g |
+| Fibre | 0.3 g |
+| Sodium | 225 mg |
+| Vitamin D | 0 µg |
+| Vitamin C | 0 mg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-681. A nutrient that is not listed is not known.
+
+## Recipes (136)
 
 - [Easy Wedding Soup](../../catalogue/recipes/e/easy-wedding-soup.md)
 - [Black Bean Soup and Salsa Verde](../../catalogue/recipes/b/black-bean-soup-and-salsa-verde.md)
@@ -52,7 +73,7 @@ Not known: no clear match in our nutrition table.
 - [Chile Lime Marinade](../../catalogue/recipes/c/chile-lime-marinade.md)
 - [Jalapeno Glazed Seared Salmon](../../catalogue/recipes/j/jalapeno-glazed-seared-salmon.md)
 - [Risotto ai Funghi](../../catalogue/recipes/r/risotto-ai-funghi.md)
-- [Sausage and Tortellini Soup](../../catalogue/recipes/s/sausage-and-tortellini-soup.md)
+- [Sweet Italian Sausage Skillet](../../catalogue/recipes/s/sweet-italian-sausage-skillet.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

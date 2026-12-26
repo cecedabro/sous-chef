@@ -2,17 +2,32 @@
 
 *boekweitmeel*, grain, pasta and bread. 
 
+## What it is
+
+Type of flour. [Wikipedia](https://en.wikipedia.org/wiki/Buckwheat_flour) · [Wikidata Q11621982](https://www.wikidata.org/wiki/Q11621982)
+
+## What it weighs
+
+decilitre: about 65 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Buckwheat flour".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[glutinous rice flour](../ingredients/glutinous-rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
+- **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[millet flour](../ingredients/millet-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[quinoa flour](../ingredients/quinoa-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[soy flour](../ingredients/soy-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[sorghum flour](../ingredients/sorghum-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[arrowroot](../ingredients/arrowroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[millet](../ingredients/millet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[rice flour](../ingredients/rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -44,7 +59,7 @@ Buckwheat flour (as-sold; same food).
 | Vitamin B6 | 0.46 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9540. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9540. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

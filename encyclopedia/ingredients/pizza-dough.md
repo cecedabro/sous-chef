@@ -2,22 +2,44 @@
 
 *pizzadeeg*, grain, pasta and bread. 
 
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
 
 ## Goes with
 
-- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 4 recipes with pizza dough have it, 50.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
+- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 4 recipes with pizza dough have it, 54.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[pizza sauce](../ingredients/pizza-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[fontina](../ingredients/fontina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[taleggio](../ingredients/taleggio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[coppa](../ingredients/coppa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[cornmeal](../ingredients/cornmeal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[provolone](../ingredients/provolone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[bell pepper](../ingredients/bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[garlic oil](../ingredients/garlic-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[buffalo mozzarella](../ingredients/buffalo-mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Pizza dough, prepacked, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 7.05 g |
+| Fat | 3.45 g |
+| Saturated fat | 0.25 g |
+| Carbohydrate | 44.2 g |
+| Sugars | 1.4 g |
+| Fibre | 2.2 g |
+| Salt | 1.31 g |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 37001. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

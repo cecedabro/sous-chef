@@ -2,13 +2,17 @@
 
 *salamblad*, herb. 
 
+## What it is
+
+Aromatic leaf of Syzygium polyanthum. [Nederlands](https://nl.wikipedia.org/wiki/Daun_salam) · [Wikidata Q107862813](https://www.wikidata.org/wiki/Q107862813)
+
 ## Cuisines that use it most
 
 - [indonesian](../cuisines/indonesian.md): in 3 of 26 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (3)
 

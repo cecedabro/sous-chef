@@ -1,6 +1,6 @@
 # Spice rub
 
-Named in the article, without amounts: [vegetable oil](../ingredients/vegetable-oil.md), [salt](../ingredients/salt.md), [black pepper](../ingredients/black-pepper.md), [paprika](../ingredients/paprika.md), [chili powder](../ingredients/chili-powder.md), [garlic powder](../ingredients/garlic-powder.md), [onion powder](../ingredients/onion-powder.md), [garlic](../ingredients/garlic.md).
+Named in the article, without amounts: [vegetable oil](../ingredients/vegetable-oil.md), [salt](../ingredients/salt.md), [himalayan salt](../ingredients/himalayan-salt.md), [black pepper](../ingredients/black-pepper.md), [paprika](../ingredients/paprika.md), [chili powder](../ingredients/chili-powder.md), [garlic powder](../ingredients/garlic-powder.md), [onion powder](../ingredients/onion-powder.md), [garlic](../ingredients/garlic.md).
 
 Source: [Spice rub](../../catalogue/mixes/spice-rub.md). A script picked the names from the text, so read the article for the details and variants.
 

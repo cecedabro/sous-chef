@@ -2,6 +2,18 @@
 
 *ansjovis*, fish. 
 
+## What it is
+
+Family of fishes. Latin: *Engraulidae*. [Wikipedia](https://en.wikipedia.org/wiki/Anchovy) · [Nederlands](https://nl.wikipedia.org/wiki/Ansjovissen) · [Wikidata Q192662](https://www.wikidata.org/wiki/Q192662)
+
+## What it weighs
+
+piece: about 20 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Anchovies, canned".
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
@@ -9,11 +21,13 @@
 
 ## Goes with
 
-- **[capers](../ingredients/capers.md)**: 3 of our 11 recipes with anchovy have it, 45.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[parsley](../ingredients/parsley.md)**: 3 of our 11 recipes with anchovy have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 11 recipes with anchovy have it, 2.3 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 4 of our 12 recipes with anchovy have it, 55.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[parsley](../ingredients/parsley.md)**: 4 of our 12 recipes with anchovy have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 12 recipes with anchovy have it, 2.7 times as often as by chance
 - **[sardine](../ingredients/sardine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[piquillo pepper](../ingredients/piquillo-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[black olive](../ingredients/black-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[croutons](../ingredients/croutons.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -54,9 +68,9 @@ Anchovy, raw (raw; same food).
 | Folate (B9) | 9 µg |
 | Vitamin B12 | 0.62 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 26079. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26079. A nutrient that is not listed is not known.
 
-## Recipes (11)
+## Recipes (12)
 
 - [Dashi (Japanese Soup Stock)](../../catalogue/recipes/d/dashi-japanese-soup-stock.md)
 - [Minestrone alla Capucina](../../catalogue/recipes/m/minestrone-alla-capucina.md)

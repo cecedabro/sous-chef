@@ -1,0 +1,18 @@
+# rennet
+
+*stremsel*, dairy and egg. 
+
+## What it is
+
+Complex of enzymes from the stomachs of ruminant mammals, usually calves but also kid goats or lambs, used in the production of cheese. [Wikipedia](https://en.wikipedia.org/wiki/Rennet) · [Nederlands](https://nl.wikipedia.org/wiki/Stremsel) · [Wikidata Q326900](https://www.wikidata.org/wiki/Q326900)
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition tables.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

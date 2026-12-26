@@ -2,6 +2,14 @@
 
 *salami*, meat. 
 
+## What it is
+
+Cured sausage, fermented and air-dried meat. [Wikipedia](https://en.wikipedia.org/wiki/Salami) · [Nederlands](https://nl.wikipedia.org/wiki/Salami) · [Wikidata Q188655](https://www.wikidata.org/wiki/Q188655)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
@@ -17,18 +25,18 @@
 
 ## Goes with
 
+- **[coppa](../ingredients/coppa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.69); not in our own recipes
+- **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.65); in 1 of our own recipes
 - **[provolone](../ingredients/provolone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); in 1 of our own recipes
 - **[pepperoncini](../ingredients/pepperoncini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[cooked ham](../ingredients/cooked-ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[prosciutto](../ingredients/prosciutto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[roasted red pepper](../ingredients/roasted-red-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[green olive](../ingredients/green-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[iceberg lettuce](../ingredients/iceberg-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[mozzarella](../ingredients/mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[black olive](../ingredients/black-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -62,7 +70,7 @@ Salami (as-sold; same food).
 | Folate (B9) | 8.54 µg |
 | Vitamin B12 | 1.58 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 30350. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30350. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

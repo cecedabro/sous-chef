@@ -1,0 +1,41 @@
+# white peach
+
+*witte perzik*, fruit. Family: white peach → peach.
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Nutrition per 100 g
+
+Peach, white-flesh variety, flesh and skin, pitted, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.69 g |
+| Fat | below 0.5 g |
+| Saturated fat | below 0.01 g |
+| Carbohydrate | 9.48 g |
+| Sugars | 8.7 g |
+| Fibre | 2.1 g |
+| Salt | below 0.013 g |
+| Calcium | 4.1 mg |
+| Iron | 0.11 mg |
+| Magnesium | 7.1 mg |
+| Potassium | 180 mg |
+| Zinc | 0.11 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 0.21 µg |
+| Vitamin E | 0.19 mg |
+| Vitamin K1 | below 0.8 µg |
+| Vitamin C | 3.85 mg |
+| Vitamin B1 | below 0.015 mg |
+| Vitamin B2 | below 0.01 mg |
+| Vitamin B3 | 0.2 mg |
+| Vitamin B6 | below 0.01 mg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13193. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

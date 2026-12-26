@@ -2,23 +2,36 @@
 
 *pistachenoot*, nut and seed. 
 
+## What it is
+
+Species of plant. Latin: *Pistacia vera*. [Wikipedia](https://en.wikipedia.org/wiki/Pistachio) · [Nederlands](https://nl.wikipedia.org/wiki/Pistache) · [Wikidata Q36071](https://www.wikidata.org/wiki/Q36071)
+
+## What it weighs
+
+decilitre: about 50 g, piece: about 1 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pistachio nuts".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains nut
 
 ## Goes with
 
-- **[rosewater](../ingredients/rosewater.md)**: 4 of our 18 recipes with pistachio have it, 62.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[orange blossom water](../ingredients/orange-blossom-water.md)**: 3 of our 18 recipes with pistachio have it, 61.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[almond](../ingredients/almond.md)**: 12 of our 18 recipes with pistachio have it, 35.4 times as often as by chance
+- **[rosewater](../ingredients/rosewater.md)**: 4 of our 18 recipes with pistachio have it, 62.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[orange blossom water](../ingredients/orange-blossom-water.md)**: 3 of our 18 recipes with pistachio have it, 55.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[almond](../ingredients/almond.md)**: 12 of our 18 recipes with pistachio have it, 44.5 times as often as by chance
 - **[cashew](../ingredients/cashew.md)**: 3 of our 18 recipes with pistachio have it, 25.5 times as often as by chance
-- **[ghee](../ingredients/ghee.md)**: 4 of our 18 recipes with pistachio have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[walnut](../ingredients/walnut.md)**: 3 of our 18 recipes with pistachio have it, 11.3 times as often as by chance
+- **[ghee](../ingredients/ghee.md)**: 4 of our 18 recipes with pistachio have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[walnut](../ingredients/walnut.md)**: 3 of our 18 recipes with pistachio have it, 11.1 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 18 recipes with pistachio have it, 7.3 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 3 of our 18 recipes with pistachio have it, 6.9 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 9 of our 18 recipes with pistachio have it, 4.1 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 18 recipes with pistachio have it, 3.3 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 3 of our 18 recipes with pistachio have it, 7.2 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 9 of our 18 recipes with pistachio have it, 4.5 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 18 recipes with pistachio have it, 4.0 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 18 recipes with pistachio have it, 2.9 times as often as by chance
+- **[khoya](../ingredients/khoya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[semolina](../ingredients/semolina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
@@ -63,7 +76,7 @@ Pistachio nut, grilled, no added salt (as-sold; same food).
 | Vitamin B6 | 1.12 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 15044. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15044. A nutrient that is not listed is not known.
 
 ## Recipes (18)
 

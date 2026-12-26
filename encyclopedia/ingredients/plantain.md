@@ -2,20 +2,31 @@
 
 *bakbanaan*, fruit. 
 
+## What it is
+
+Banana cultivars commonly used in cooking. [Wikipedia](https://en.wikipedia.org/wiki/Cooking_banana) · [Nederlands](https://nl.wikipedia.org/wiki/Bakbanaan) · [Wikidata Q165449](https://www.wikidata.org/wiki/Q165449)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[culantro](../ingredients/culantro.md)**: 3 of our 24 recipes with plantain have it, 114.6 times as often as by chance
+- **[culantro](../ingredients/culantro.md)**: 3 of our 24 recipes with plantain have it, 114.8 times as often as by chance
 - **[fish](../ingredients/fish.md)**: 3 of our 24 recipes with plantain have it, 12.4 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 5 of our 24 recipes with plantain have it, 10.8 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 24 recipes with plantain have it, 5.5 times as often as by chance
+- **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 3 of our 24 recipes with plantain have it, 9.8 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 24 recipes with plantain have it, 5.6 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 24 recipes with plantain have it, 4.1 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 24 recipes with plantain have it, 3.1 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 24 recipes with plantain have it, 3.0 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 24 recipes with plantain have it, 2.8 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 13 of our 24 recipes with plantain have it, 2.8 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 10 of our 24 recipes with plantain have it, 2.3 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 3 of our 24 recipes with plantain have it, 2.1 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 3 of our 24 recipes with plantain have it, 1.8 times as often as by chance
 - **[annatto](../ingredients/annatto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
+- **[ancho chile](../ingredients/ancho-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[pasilla chile](../ingredients/pasilla-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[banana leaf](../ingredients/banana-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -53,7 +64,7 @@ Plantain banana, raw (raw; same food).
 | Vitamin B6 | 0.3 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 53100. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 53100. A nutrient that is not listed is not known.
 
 ## Recipes (24)
 

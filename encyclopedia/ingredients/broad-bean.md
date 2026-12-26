@@ -2,12 +2,21 @@
 
 *tuinboon*, vegetable. 
 
+## What it is
+
+Species of plant, vegetable. Latin: *Vicia faba*. [Wikipedia](https://en.wikipedia.org/wiki/Vicia_faba) · [Nederlands](https://nl.wikipedia.org/wiki/Tuinboon) · [Wikidata Q131342](https://www.wikidata.org/wiki/Q131342)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[olive oil](../ingredients/olive-oil.md)**: 5 of our 5 recipes with broad bean have it, 6.4 times as often as by chance
 - **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[parsley](../ingredients/parsley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[pecorino](../ingredients/pecorino.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -23,34 +32,35 @@
 
 ## Nutrition per 100 g
 
-Broad bean, dried (dried; same food).
+Broad beans, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 26.1 g |
-| Fat | 1.53 g |
-| Saturated fat | 0.25 g |
-| Carbohydrate | 33.3 g |
-| Sugars | 5.7 g |
-| Fibre | 25 g |
-| Salt | 0.033 g |
-| Calcium | 103 mg |
-| Iron | 6.7 mg |
+| Protein | 25 g |
+| Fat | 1.7 g |
+| Saturated fat | 0.2 g |
+| Carbohydrate | 41.9 g |
+| Sugars | 3.5 g |
+| Fibre | 16 g |
+| Salt | 0 g |
+| Calcium | 102 mg |
+| Iron | 7.1 mg |
 | Magnesium | 192 mg |
-| Potassium | 1060 mg |
-| Zinc | 3.14 mg |
-| Vitamin A | 2.67 µg |
+| Potassium | 1530 mg |
+| Zinc | 2.8 mg |
+| Selenium | 2 µg |
+| Vitamin A | 70 µg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.05 mg |
-| Vitamin K1 | 9 µg |
-| Vitamin C | 1.4 mg |
-| Vitamin B1 | 0.56 mg |
-| Vitamin B2 | 0.33 mg |
-| Vitamin B3 | 2.83 mg |
-| Vitamin B6 | 0.37 mg |
+| Vitamin E | 0.3 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.5 mg |
+| Vitamin B2 | 0.3 mg |
+| Vitamin B3 | 2.5 mg |
+| Vitamin B6 | 0.56 mg |
+| Folate (B9) | 423 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20518. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.180. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

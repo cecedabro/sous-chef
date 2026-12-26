@@ -1,0 +1,43 @@
+# purple potato
+
+*paarse aardappel*, vegetable. Family: purple potato → potato.
+
+## Nutrition per 100 g
+
+Potato, peeled, raw (raw; borrowed from potato).
+
+| What | Amount |
+|---|---|
+| Protein | 2.02 g |
+| Fat | 0.09 g |
+| Saturated fat | 0.026 g |
+| Carbohydrate | 16.2 g |
+| Sugars | 0.78 g |
+| Fibre | 2.2 g |
+| Salt | below 0.0011 g |
+| Calcium | 14.3 mg |
+| Iron | 0.78 mg |
+| Magnesium | 22 mg |
+| Potassium | 421 mg |
+| Zinc | 0.35 mg |
+| Iodine | 1.74 µg |
+| Selenium | 22.9 µg |
+| Vitamin A | 0.083 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.01 mg |
+| Vitamin K1 | 1.9 µg |
+| Vitamin C | 19.7 mg |
+| Vitamin B1 | 0.08 mg |
+| Vitamin B2 | 0.032 mg |
+| Vitamin B3 | 1.05 mg |
+| Vitamin B6 | 0.3 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 4008. A nutrient that is not listed is not known.
+
+## Recipes (1)
+
+- [Potato and Chicken Stew (Ajiaco)](../../catalogue/recipes/p/potato-and-chicken-stew-ajiaco.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

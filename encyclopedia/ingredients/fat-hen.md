@@ -2,6 +2,10 @@
 
 *melganzenvoet*, wild plant. 
 
+## What it is
+
+Species of plant. Latin: *Chenopodium album*. [Wikipedia](https://en.wikipedia.org/wiki/Chenopodium_album) · [Nederlands](https://nl.wikipedia.org/wiki/Melganzenvoet) · [Wikidata Q158610](https://www.wikidata.org/wiki/Q158610)
+
 ## In the wild
 
 [Chenopodium album](../../catalogue/wild/chenopodium-album.md), a common garden weed. Usually eaten: young leaves, cooked. *(draft)*
@@ -10,7 +14,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (1)
 

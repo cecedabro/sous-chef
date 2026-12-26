@@ -2,6 +2,10 @@
 
 *chocoladedruppels*, baking and sweet. Family: chocolate chips → chocolate.
 
+## What it is
+
+Small chunk of chocolate. [Wikipedia](https://en.wikipedia.org/wiki/Chocolate_chip) · [Wikidata Q1329680](https://www.wikidata.org/wiki/Q1329680)
+
 ## Safety
 
 - allergen: may contain milk
@@ -9,34 +13,65 @@
 
 ## Goes with
 
+- **[corn syrup](../ingredients/corn-syrup.md)**: 4 of our 40 recipes with chocolate chips have it, 18.4 times as often as by chance
 - **[pecan](../ingredients/pecan.md)**: 5 of our 40 recipes with chocolate chips have it, 17.0 times as often as by chance
-- **[corn syrup](../ingredients/corn-syrup.md)**: 4 of our 40 recipes with chocolate chips have it, 16.7 times as often as by chance
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 4 of our 40 recipes with chocolate chips have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[rolled oats](../ingredients/rolled-oats.md)**: 6 of our 40 recipes with chocolate chips have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 4 of our 40 recipes with chocolate chips have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[rolled oats](../ingredients/rolled-oats.md)**: 6 of our 40 recipes with chocolate chips have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[condensed milk](../ingredients/condensed-milk.md)**: 3 of our 40 recipes with chocolate chips have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 25 of our 40 recipes with chocolate chips have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 25 of our 40 recipes with chocolate chips have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 40 recipes with chocolate chips have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 40 recipes with chocolate chips have it, 8.0 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 5 of our 40 recipes with chocolate chips have it, 7.9 times as often as by chance
+- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 40 recipes with chocolate chips have it, 8.1 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 5 of our 40 recipes with chocolate chips have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[banana](../ingredients/banana.md)**: 5 of our 40 recipes with chocolate chips have it, 7.8 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: 11 of our 40 recipes with chocolate chips have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[walnut](../ingredients/walnut.md)**: 4 of our 40 recipes with chocolate chips have it, 6.8 times as often as by chance
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 4 of our 40 recipes with chocolate chips have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[walnut](../ingredients/walnut.md)**: 4 of our 40 recipes with chocolate chips have it, 6.7 times as often as by chance
+- **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[puffed rice](../ingredients/puffed-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
-- **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[shortening](../ingredients/shortening.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Dark chocolate, 50% cocoa, bar (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Protein | 5.98 g |
+| Fat | 29.6 g |
+| Saturated fat | 19 g |
+| Carbohydrate | 53 g |
+| Sugars | 46.3 g |
+| Fibre | 8.31 g |
+| Salt | 0.035 g |
+| Calcium | 40 mg |
+| Iron | 3.5 mg |
+| Magnesium | 100 mg |
+| Potassium | 490 mg |
+| Zinc | 2 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 12.3 µg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | 0.72 mg |
+| Vitamin K1 | below 0.8 µg |
+| Vitamin C | below 0.1 mg |
+| Vitamin B1 | 0.15 mg |
+| Vitamin B2 | 0.065 mg |
+| Vitamin B3 | 0.5 mg |
+| Vitamin B6 | 0.14 mg |
+| Folate (B9) | 22.3 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31005. A nutrient that is not listed is not known.
 
 ## Recipes (40)
 
 - [Campfire Banana Boat](../../catalogue/recipes/c/campfire-banana-boat.md)
 - [Chocolate Chip Peanut Butter Toast](../../catalogue/recipes/c/chocolate-chip-peanut-butter-toast.md)
 - [Simple Chocolate Fudge](../../catalogue/recipes/s/simple-chocolate-fudge.md)
-- [Cannoli](../../catalogue/recipes/c/cannoli.md)
 - [Cheesecake Cups](../../catalogue/recipes/c/cheesecake-cups.md)
 - [Buckeyes](../../catalogue/recipes/b/buckeyes.md)
+- [Cannoli](../../catalogue/recipes/c/cannoli.md)
 - [Chocolate Scotcheroos](../../catalogue/recipes/c/chocolate-scotcheroos.md)
 - [Very Simple Cookies](../../catalogue/recipes/v/very-simple-cookies.md)
 

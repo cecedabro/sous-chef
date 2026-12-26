@@ -20,7 +20,7 @@ class Sources(unittest.TestCase):
     def test_every_safety_rule_has_an_official_source(self):
         for kind, rules in S.rules.items():
             for r in rules:
-                if kind == 'follow_the_label': self.assertIn(r, K.names); continue
+                if kind in ('follow_the_label', 'no_rule_yet'): self.assertIn(r, K.names); continue
                 self.assertTrue(r['sources'], r)
                 for x in r['sources']: self.assertIn(S.sources[x]['kind'], ('law', 'official advice'))
                 for i in r.get('applies_to', []): self.assertTrue(i in K.names or i[6:] in K.group.values(), i)
@@ -43,6 +43,11 @@ class SafetyRules(unittest.TestCase):
         self.assertEqual(S.core_temperature('ground-beef')[0], 75); self.assertEqual(S.core_temperature('chicken-breast')[0], 75)
     def test_steak_exception_not_for_vulnerable(self):
         self.assertEqual(S.core_temperature('beef-steak')[0], 55); self.assertEqual(S.core_temperature('beef-steak', vulnerable=True)[0], 75)
+    def test_ready_made_is_no_false_alarm(self): self.assertEqual(safety(('mix', ['canned-tuna'])), ['unknown'])
+    def test_risk_without_a_rule_is_said(self): self.assertEqual((safety(('mix', ['raw-milk'])), safety(('mix', ['sea-urchin']))), (['unknown'], ['unknown']))
+    def test_every_meat_fish_and_egg_gets_an_answer(self):
+        for i in K.names:
+            if K.group[i] in ('meat', 'fish') or 'egg' in K.family(i)[1:]: self.assertTrue(safety(('mix', [i])), i)
     def test_beans(self):
         dried = {'item': 'kidney-bean', 'state': 'dried'}
         self.assertEqual(safety(('boil', [dried], {'minutes': 30})), ['ok'])

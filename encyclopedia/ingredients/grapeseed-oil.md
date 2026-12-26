@@ -1,0 +1,61 @@
+# grapeseed oil
+
+*druivenpitolie*, oil and fat. Family: grapeseed oil → vegetable oil.
+
+## What it is
+
+Oil from the seeds of Vitis vinifera. [Wikipedia](https://en.wikipedia.org/wiki/Grape_seed_oil) · [Wikidata Q898982](https://www.wikidata.org/wiki/Q898982)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Goes with
+
+- **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[coconut flour](../ingredients/coconut-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[demi-glace](../ingredients/demi-glace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[yuzu](../ingredients/yuzu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## Nutrition per 100 g
+
+Grapeseed oil (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0 g |
+| Fat | 100 g |
+| Saturated fat | 11.4 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | below 0.013 g |
+| Calcium | 0.3 mg |
+| Iron | below 0.05 mg |
+| Magnesium | below 0.05 mg |
+| Potassium | 1.1 mg |
+| Zinc | below 0.05 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 0.21 µg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | 15.7 mg |
+| Vitamin K1 | 189 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17350. A nutrient that is not listed is not known.
+
+## Recipes (3)
+
+- [Maple Syrup Planked Salmon](../../catalogue/recipes/m/maple-syrup-planked-salmon.md)
+- [Smoked Salmon Chowder](../../catalogue/recipes/s/smoked-salmon-chowder.md)
+- [Hamburger Deluxe](../../catalogue/recipes/h/hamburger-deluxe.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

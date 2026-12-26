@@ -2,35 +2,30 @@
 
 *rietsuiker*, baking and sweet. 
 
+## What it is
+
+Sugar obtained from sugar cane. [Wikipedia](https://en.wikipedia.org/wiki/Cane_sugar) · [Nederlands](https://nl.wikipedia.org/wiki/Rietsuiker) · [Wikidata Q18012503](https://www.wikidata.org/wiki/Q18012503)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[soy milk](../ingredients/soy-milk.md)**: 3 of our 6 recipes with cane sugar have it, 131.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[walnut](../ingredients/walnut.md)**: 3 of our 6 recipes with cane sugar have it, 34.0 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 6 recipes with cane sugar have it, 8.3 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 6 recipes with cane sugar have it, 6.7 times as often as by chance
-- **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
-- **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[margarine](../ingredients/margarine.md)**: 3 of our 3 recipes with cane sugar have it, 27.2 times as often as by chance
 - **[spelt flour](../ingredients/spelt-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[apple](../ingredients/apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[raisin](../ingredients/raisin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[baking soda](../ingredients/baking-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[onion powder](../ingredients/onion-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[soy milk](../ingredients/soy-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
-## Recipes (6)
+## Recipes (3)
 
-- [Imitation Caramel Sauce (vegan)](../../catalogue/recipes/i/imitation-caramel-sauce-vegan.md)
 - [Whole Wheat Bread (Vegan)](../../catalogue/recipes/w/whole-wheat-bread-vegan.md)
-- [Banana Bread with Walnuts](../../catalogue/recipes/b/banana-bread-with-walnuts.md)
-- [Sponge Cake II](../../catalogue/recipes/s/sponge-cake-ii.md)
 - [Imitation Cheese (Vegan)](../../catalogue/recipes/i/imitation-cheese-vegan.md)
 - [Chocolate Mousse Cake (Vegan)](../../catalogue/recipes/c/chocolate-mousse-cake-vegan.md)
 

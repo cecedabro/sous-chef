@@ -2,6 +2,14 @@
 
 *pesto*, sauce and condiment. 
 
+## What it is
+
+Sauce made from basil, pine nuts, Parmigiano Reggiano, olive oil, and garlic. [Wikipedia](https://en.wikipedia.org/wiki/Pesto) · [Nederlands](https://nl.wikipedia.org/wiki/Pesto) · [Wikidata Q9896](https://www.wikidata.org/wiki/Q9896)
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
@@ -20,11 +28,41 @@
 - **[olive oil](../ingredients/olive-oil.md)**: 3 of our 3 recipes with pesto have it, 6.4 times as often as by chance
 - **[mozzarella](../ingredients/mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[sun dried tomato](../ingredients/sun-dried-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[bocconcini](../ingredients/bocconcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pine nut](../ingredients/pine-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Pesto sauce, prepacked (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 3.94 g |
+| Fat | 35.4 g |
+| Saturated fat | 4.39 g |
+| Carbohydrate | 6.6 g |
+| Sugars | 3.2 g |
+| Fibre | 2.5 g |
+| Salt | 2.64 g |
+| Calcium | 150 mg |
+| Iron | 0.59 mg |
+| Magnesium | 36 mg |
+| Potassium | 200 mg |
+| Zinc | 0.66 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 82.3 µg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | 17.9 mg |
+| Vitamin K1 | 127 µg |
+| Vitamin C | 92.6 mg |
+| Vitamin B1 | 0.047 mg |
+| Vitamin B2 | 0.097 mg |
+| Vitamin B3 | 0.59 mg |
+| Vitamin B6 | 0.073 mg |
+| Folate (B9) | 25.8 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11179. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

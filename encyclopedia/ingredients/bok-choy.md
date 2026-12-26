@@ -2,10 +2,18 @@
 
 *paksoi*, vegetable. 
 
+## What it is
+
+Subspecies of plant. Latin: *Brassica rapa subsp. chinensis*. [Wikipedia](https://en.wikipedia.org/wiki/Bok_choy) · [Nederlands](https://nl.wikipedia.org/wiki/Paksoi) · [Wikidata Q165178](https://www.wikidata.org/wiki/Q165178)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 5 recipes with bok choy have it, 95.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 5 recipes with bok choy have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 5 recipes with bok choy have it, 95.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 5 recipes with bok choy have it, 17.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -17,7 +25,7 @@
 - **[spring onion](../ingredients/spring-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[udon](../ingredients/udon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
+- **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 
 ## In threes
 
@@ -52,15 +60,15 @@ Chinese cabbage, pak choï ou pak choy, raw (raw; same food).
 | Vitamin B6 | 0.19 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20340. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20340. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 
 - [Pan-Fried Shanghai Noodles](../../catalogue/recipes/p/pan-fried-shanghai-noodles.md)
 - [Pineapple Fried Rice](../../catalogue/recipes/p/pineapple-fried-rice.md)
 - [Egg Roll](../../catalogue/recipes/e/egg-roll.md)
-- [Fried Rice](../../catalogue/recipes/f/fried-rice.md)
 - [Chow Mein](../../catalogue/recipes/c/chow-mein.md)
+- [Fried Rice](../../catalogue/recipes/f/fried-rice.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

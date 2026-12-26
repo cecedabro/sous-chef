@@ -1,0 +1,47 @@
+# cod liver
+
+*kabeljauwlever*, fish. 
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- allergen: contains fish
+
+## Nutrition per 100 g
+
+Cod liver, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 5 g |
+| Fat | 66.6 g |
+| Saturated fat | 14 g |
+| Carbohydrate | 1 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 1.47 g |
+| Calcium | 10 mg |
+| Iron | 4 mg |
+| Magnesium | 8 mg |
+| Potassium | 130 mg |
+| Zinc | 1.94 mg |
+| Iodine | 500 µg |
+| Selenium | 63.5 µg |
+| Vitamin D | 100 µg |
+| Vitamin E | 20 mg |
+| Vitamin C | 4 mg |
+| Vitamin B1 | 0.1 mg |
+| Vitamin B2 | 0.65 mg |
+| Vitamin B3 | 2.5 mg |
+| Vitamin B6 | 0.15 mg |
+| Folate (B9) | 300 µg |
+| Vitamin B12 | 10 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26141. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

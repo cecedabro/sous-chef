@@ -2,6 +2,10 @@
 
 *marsepein*, nut and seed. 
 
+## What it is
+
+Confection consisting primarily of sugar or honey and almond meal (ground almonds). [Wikipedia](https://en.wikipedia.org/wiki/Marzipan) · [Nederlands](https://nl.wikipedia.org/wiki/Marsepein) · [Wikidata Q106252](https://www.wikidata.org/wiki/Q106252)
+
 ## Safety
 
 - allergen: contains nut
@@ -9,15 +13,44 @@
 ## Goes with
 
 - **[flour](../ingredients/flour.md)**: 3 of our 4 recipes with marzipan have it, 3.8 times as often as by chance
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[frosting](../ingredients/frosting.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
-- **[jam](../ingredients/jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[apricot jam](../ingredients/apricot-jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Marzipan, homemade (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 10.4 g |
+| Fat | 25.7 g |
+| Saturated fat | 2.17 g |
+| Carbohydrate | 50.1 g |
+| Sugars | 48.7 g |
+| Sodium | 22 mg |
+| Calcium | 114 mg |
+| Iron | 1.63 mg |
+| Magnesium | 123 mg |
+| Potassium | 368 mg |
+| Zinc | 1.6 mg |
+| Iodine | 5 µg |
+| Selenium | 2 µg |
+| Vitamin A | 9 µg |
+| Vitamin D | 0.2 µg |
+| Vitamin E | 10.83 mg |
+| Vitamin C | 1 mg |
+| Vitamin B1 | 0.1 mg |
+| Vitamin B2 | 0.37 mg |
+| Vitamin B3 | 1.4 mg |
+| Vitamin B6 | 0.08 mg |
+| Folate (B9) | 25 µg |
+| Vitamin B12 | 0.2 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-893. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

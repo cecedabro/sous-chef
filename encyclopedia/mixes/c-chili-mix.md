@@ -7,10 +7,10 @@ Source: [Chili Mix](../../catalogue/recipes/c/chili-mix.md).
 ## Looks like
 
 - [Mexican Seasoning](../mixes/m-mexican-seasoning.md): shares chili powder, cumin, black pepper, salt, cinnamon
-- [Mole (sauce)](../mixes/w-mole-sauce.md): shares cumin, black pepper, cinnamon
 - [Chaat masala](../mixes/w-chaat-masala.md): shares chili powder, cumin, black pepper, salt
 - [Dhana jiru](../mixes/w-dhana-jiru.md): shares cumin, black pepper, cinnamon
-- [Duqqa](../mixes/w-duqqa.md): shares cumin, black pepper, salt
+- [Mole (sauce)](../mixes/w-mole-sauce.md): shares cumin, black pepper, cinnamon
+- [Mitmita](../mixes/w-mitmita.md): shares cumin, black pepper, salt, cinnamon
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

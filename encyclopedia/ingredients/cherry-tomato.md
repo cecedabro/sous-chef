@@ -2,9 +2,18 @@
 
 *kerstomaat*, vegetable. Family: cherry tomato → tomato.
 
+## What it is
+
+A type of small tomato. Latin: *Solanum lycopersicum var. cerasiforme*. [Wikipedia](https://en.wikipedia.org/wiki/Cherry_tomato) · [Nederlands](https://nl.wikipedia.org/wiki/Kerstomaat) · [Wikidata Q6540634](https://www.wikidata.org/wiki/Q6540634)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[olive oil](../ingredients/olive-oil.md)**: 3 of our 8 recipes with cherry tomato have it, 2.4 times as often as by chance
+- **[bocconcini](../ingredients/bocconcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
@@ -40,7 +49,7 @@ Tomato, cherry, raw (raw; same food).
 | Vitamin B6 | 0.096 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20172. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20172. A nutrient that is not listed is not known.
 
 ## Recipes (8)
 

@@ -2,6 +2,14 @@
 
 *bier*, drink and liquid. 
 
+## What it is
+
+Alcoholic beverage obtained by fermenting starchy materials and not distilled. [Wikipedia](https://en.wikipedia.org/wiki/Beer) · [Nederlands](https://nl.wikipedia.org/wiki/Bier) · [Wikidata Q44](https://www.wikidata.org/wiki/Q44)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
@@ -16,14 +24,14 @@
 
 ## Goes with
 
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 12 recipes with beer have it, 11.6 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 5 of our 12 recipes with beer have it, 2.1 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 12 recipes with beer have it, 1.7 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 11 recipes with beer have it, 2.0 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 4 of our 11 recipes with beer have it, 1.8 times as often as by chance
+- **[bratwurst](../ingredients/bratwurst.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[beef brisket](../ingredients/beef-brisket.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 5 of 491 recipes
+- [american](../cuisines/american.md): in 5 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -57,9 +65,9 @@ Beer, regular (4-5° alcohol) (as-sold; same food).
 | Folate (B9) | 5.64 µg |
 | Vitamin B12 | 0.02 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 5001. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 5001. A nutrient that is not listed is not known.
 
-## Recipes (12)
+## Recipes (11)
 
 - [Beer-can Chicken](../../catalogue/recipes/b/beer-can-chicken.md)
 - [Au Jus Sandwich](../../catalogue/recipes/a/au-jus-sandwich.md)

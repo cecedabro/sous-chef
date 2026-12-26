@@ -2,9 +2,17 @@
 
 *zeekraal*, wild plant. 
 
+## What it is
+
+Halophytic perennial dicot. Latin: *Salicornia europaea*. [Wikipedia](https://en.wikipedia.org/wiki/Salicornia_europaea) · [Nederlands](https://nl.wikipedia.org/wiki/Roodachtige_zeekraal) · [Wikidata Q27943](https://www.wikidata.org/wiki/Q27943)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## In the wild
 
-*Salicornia europaea*. Usually eaten: young tops. *(draft)*
+[Salicornia europaea](../../catalogue/wild/salicornia-europaea.md). Usually eaten: young tops. *(draft)*
 
 **Only eat it when you are completely sure which plant it is.** See [picking wild plants](../wild/README.md).
 
@@ -38,7 +46,7 @@ Glasswort (Salicornia sp.), fresh, raw (raw; same food).
 | Vitamin B6 | 0.043 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20283. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20283. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

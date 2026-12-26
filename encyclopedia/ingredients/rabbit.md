@@ -2,6 +2,14 @@
 
 *konijn*, meat. 
 
+## What it is
+
+Mammals of the family Leporidae. [Wikipedia](https://en.wikipedia.org/wiki/Rabbit) · [Nederlands](https://nl.wikipedia.org/wiki/Konijnen) · [Wikidata Q9394](https://www.wikidata.org/wiki/Q9394)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -46,7 +54,7 @@ Rabbit, meat, raw (raw; same food).
 | Folate (B9) | below 20 µg |
 | Vitamin B12 | 2.9 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 34001. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 34001. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

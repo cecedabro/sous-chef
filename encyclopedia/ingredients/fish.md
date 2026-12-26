@@ -2,6 +2,14 @@
 
 *vis*, fish. 
 
+## What it is
+
+Vertebrate animal that lives in water and (typically) has gills. Latin: *Pisces*. [Wikipedia](https://en.wikipedia.org/wiki/Fish) · [Nederlands](https://nl.wikipedia.org/wiki/Vissen_%28dieren%29) · [Wikidata Q152](https://www.wikidata.org/wiki/Q152)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -16,15 +24,17 @@
 - **[plantain](../ingredients/plantain.md)**: 3 of our 37 recipes with fish have it, 12.4 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 37 recipes with fish have it, 10.2 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 7 of our 37 recipes with fish have it, 9.8 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 37 recipes with fish have it, 6.2 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 5 of our 37 recipes with fish have it, 5.9 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 37 recipes with fish have it, 5.4 times as often as by chance
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 37 recipes with fish have it, 4.8 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 10 of our 37 recipes with fish have it, 4.8 times as often as by chance
 - **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 37 recipes with fish have it, 4.5 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 9 of our 37 recipes with fish have it, 4.3 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 9 of our 37 recipes with fish have it, 4.0 times as often as by chance
-- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
+- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 37 recipes with fish have it, 3.9 times as often as by chance
+- **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[matzo meal](../ingredients/matzo-meal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
@@ -62,7 +72,7 @@ Fish, cooked (average) (cooked; same food).
 | Folate (B9) | 16.1 µg |
 | Vitamin B12 | 3.9 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 26140. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26140. A nutrient that is not listed is not known.
 
 ## Recipes (37)
 

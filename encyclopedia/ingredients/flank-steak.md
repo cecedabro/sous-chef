@@ -2,6 +2,10 @@
 
 *bavette*, meat. Family: flank steak → beef.
 
+## What it is
+
+Beef steak cut from the abdominal muscles of the cow. [Wikipedia](https://en.wikipedia.org/wiki/Flank_steak) · [Nederlands](https://nl.wikipedia.org/wiki/Vanglap) · [Wikidata Q2165995](https://www.wikidata.org/wiki/Q2165995)
+
 ## Safety
 
 - heat it to 55 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
@@ -41,7 +45,7 @@ Beef, flank steak, raw (raw; same food).
 | Folate (B9) | 11 µg |
 | Vitamin B12 | 3.12 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 6212. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6212. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

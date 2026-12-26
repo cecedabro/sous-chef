@@ -2,6 +2,14 @@
 
 *sojaboon*, plant protein and pulse. 
 
+## What it is
+
+Species of plant in the Fabaceae family. Latin: *Glycine max*. [Wikipedia](https://en.wikipedia.org/wiki/Soybean) · [Nederlands](https://nl.wikipedia.org/wiki/Sojaboon) · [Wikidata Q11006](https://www.wikidata.org/wiki/Q11006)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains soy
@@ -42,7 +50,7 @@ Soybean, seed, whole (dried; same food).
 | Vitamin B6 | 0.38 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20901. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20901. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

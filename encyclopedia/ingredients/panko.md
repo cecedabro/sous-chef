@@ -2,6 +2,14 @@
 
 *panko*, grain, pasta and bread. Family: panko → breadcrumbs.
 
+## What it is
+
+Flaky bread crumbs used in Japanese cuisine. [Wikipedia](https://en.wikipedia.org/wiki/Panko) · [Nederlands](https://nl.wikipedia.org/wiki/Panko) · [Wikidata Q1820454](https://www.wikidata.org/wiki/Q1820454)
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
@@ -44,7 +52,7 @@ Breadcrumbs (as-sold; the closest food in the table).
 | Folate (B9) | 4.3 µg |
 | Vitamin B12 | below 0.1 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 7500. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7500. A nutrient that is not listed is not known.
 
 ## Recipes (6)
 

@@ -2,6 +2,10 @@
 
 *schapenzuring*, wild plant. 
 
+## What it is
+
+Species of plant. Latin: *Rumex acetosella*. [Wikipedia](https://en.wikipedia.org/wiki/Rumex_acetosella) · [Nederlands](https://nl.wikipedia.org/wiki/Schapenzuring) · [Wikidata Q29951](https://www.wikidata.org/wiki/Q29951)
+
 ## In the wild
 
 [Rumex acetosella](../../catalogue/wild/rumex-acetosella.md), a common garden weed. Usually eaten: a few leaves. *(draft)*
@@ -14,7 +18,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

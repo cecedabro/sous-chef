@@ -2,21 +2,30 @@
 
 *zuurdesemstarter*, baking and sweet. 
 
+## What it is
+
+Microbial culture based on fermented dough containing flour and water. [Wikidata Q96694045](https://www.wikidata.org/wiki/Q96694045)
+
+## Diet
+
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 3 of our 5 recipes with sourdough starter have it, 3.1 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 3 of our 5 recipes with sourdough starter have it, 3.0 times as often as by chance
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[dry yeast](../ingredients/dry-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[yeast](../ingredients/yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[potato flakes](../ingredients/potato-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (5)
 

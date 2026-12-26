@@ -2,6 +2,14 @@
 
 *witlof*, vegetable. 
 
+## What it weighs
+
+decilitre: about 20 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Chicory, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -17,8 +25,11 @@
 - **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[walnut oil](../ingredients/walnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[watercress](../ingredients/watercress.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[duck](../ingredients/duck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[champagne vinegar](../ingredients/champagne-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[corn salad](../ingredients/corn-salad.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[hazelnut oil](../ingredients/hazelnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[duck breast](../ingredients/duck-breast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[butterhead lettuce](../ingredients/butterhead-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[salad dressing](../ingredients/salad-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
@@ -53,7 +64,7 @@ Chicory, raw (raw; same food).
 | Vitamin B6 | 0.026 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20026. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20026. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

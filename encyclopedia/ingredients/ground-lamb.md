@@ -9,37 +9,51 @@
 
 ## Goes with
 
-- **[mint](../ingredients/mint.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
+- **[tzatziki](../ingredients/tzatziki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
+- **[mint](../ingredients/mint.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[baharat](../ingredients/baharat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[lamb stock](../ingredients/lamb-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[harissa](../ingredients/harissa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sumac](../ingredients/sumac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[bulgur](../ingredients/bulgur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[greek yogurt](../ingredients/greek-yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[pomegranate molasses](../ingredients/pomegranate-molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[veal](../ingredients/veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
-Lamb, meat, cooked (average) (cooked; borrowed from lamb).
+Lamb, mince, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 28.5 g |
-| Fat | 8.78 g |
-| Saturated fat | 3.14 g |
+| Protein | 19.1 g |
+| Fat | 13.3 g |
+| Saturated fat | 6.2 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Iron | 1.56 mg |
-| Zinc | 4.33 mg |
-| Selenium | 9.2 µg |
-| Vitamin B3 | 6.63 mg |
-| Vitamin B6 | 0.23 mg |
+| Sodium | 69 mg |
+| Calcium | 17 mg |
+| Iron | 1.6 mg |
+| Magnesium | 21 mg |
+| Potassium | 310 mg |
+| Zinc | 3.5 mg |
+| Iodine | 6 µg |
+| Selenium | 2 µg |
+| Vitamin A | 5 µg |
+| Vitamin D | 0.8 µg |
+| Vitamin E | 0.18 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.12 mg |
+| Vitamin B2 | 0.18 mg |
+| Vitamin B3 | 4.8 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (B9) | 2 µg |
 | Vitamin B12 | 2 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 21523. A nutrient that is not listed is not known.
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-481. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

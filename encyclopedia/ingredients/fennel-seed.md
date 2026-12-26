@@ -2,16 +2,24 @@
 
 *venkelzaad*, spice. 
 
+## What it is
+
+Fruit ("seed") of the fennel plant used as herb, spice, or medicine. [Wikidata Q27658833](https://www.wikidata.org/wiki/Q27658833)
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[star anise](../ingredients/star-anise.md)**: 4 of our 11 recipes with fennel seed have it, 121.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[star anise](../ingredients/star-anise.md)**: 4 of our 11 recipes with fennel seed have it, 121.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[garam masala](../ingredients/garam-masala.md)**: 3 of our 11 recipes with fennel seed have it, 31.3 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 5 of our 11 recipes with fennel seed have it, 15.4 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 5 of our 11 recipes with fennel seed have it, 15.5 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 4 of our 11 recipes with fennel seed have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 11 recipes with fennel seed have it, 8.8 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 11 recipes with fennel seed have it, 7.6 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 11 recipes with fennel seed have it, 7.2 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 11 recipes with fennel seed have it, 6.6 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 11 recipes with fennel seed have it, 8.0 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 11 recipes with fennel seed have it, 7.3 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 11 recipes with fennel seed have it, 6.5 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 5 of our 11 recipes with fennel seed have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 11 recipes with fennel seed have it, 3.6 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 3 of our 11 recipes with fennel seed have it, 3.3 times as often as by chance
@@ -20,12 +28,13 @@
 - **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[nigella](../ingredients/nigella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[white poppy seed](../ingredients/white-poppy-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
-- **[anise](../ingredients/anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## In threes
 
@@ -38,45 +47,43 @@
 
 ## In spice mixes and flavour bases
 
-[Five-spice powder](../mixes/w-five-spice-powder.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Five-Spice Powder](../mixes/h-homemade-five-spice-powder.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Panch phoron](../mixes/w-panch-phoron.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Spice mix](../mixes/w-spice-mix.md), [Thuna paha](../mixes/w-thuna-paha.md)
+[Five-spice powder](../mixes/w-five-spice-powder.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Five-Spice Powder](../mixes/h-homemade-five-spice-powder.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Panch phoron](../mixes/w-panch-phoron.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Thuna paha](../mixes/w-thuna-paha.md)
 
 ## Nutrition per 100 g
 
-Fennel, seed (dried; same food).
+Fennel seeds (as-sold; same food).
 
 | What | Amount |
 |---|---|
 | Protein | 15.8 g |
 | Fat | 14.9 g |
-| Saturated fat | 0.48 g |
+| Saturated fat | 0.5 g |
 | Carbohydrate | 12.5 g |
 | Sugars | 12.5 g |
-| Fibre | 39.8 g |
-| Salt | 0.22 g |
-| Calcium | 1200 mg |
+| Fibre | 40 g |
+| Salt | 0.2 g |
+| Calcium | 1196 mg |
 | Iron | 18.5 mg |
 | Magnesium | 385 mg |
-| Potassium | 1690 mg |
+| Potassium | 1694 mg |
 | Zinc | 3.7 mg |
-| Vitamin A | 6.75 µg |
+| Vitamin A | 14 µg |
 | Vitamin D | 0 µg |
-| Vitamin E | 2.72 mg |
-| Vitamin K1 | 0 µg |
 | Vitamin C | 21 mg |
 | Vitamin B1 | 0.41 mg |
 | Vitamin B2 | 0.35 mg |
-| Vitamin B3 | 6.05 mg |
+| Vitamin B3 | 6.1 mg |
 | Vitamin B6 | 0.47 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11066. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.204. A nutrient that is not listed is not known.
 
 ## Recipes (11)
 
 - [Homemade Five-Spice Powder](../../catalogue/recipes/h/homemade-five-spice-powder.md)
 - [Italian Dressing I](../../catalogue/recipes/i/italian-dressing-i.md)
-- [Homemade Garam Masala](../../catalogue/recipes/h/homemade-garam-masala.md)
 - [Marinated Green Olives](../../catalogue/recipes/m/marinated-green-olives.md)
+- [Homemade Garam Masala](../../catalogue/recipes/h/homemade-garam-masala.md)
 - [Chicken Stock](../../catalogue/recipes/c/chicken-stock.md)
 - [Behari Kabab](../../catalogue/recipes/b/behari-kabab.md)
 - [Italian Mulled Wine](../../catalogue/recipes/i/italian-mulled-wine.md)

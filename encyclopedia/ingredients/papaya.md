@@ -2,17 +2,32 @@
 
 *papaja*, fruit. 
 
+## What it is
+
+Species of plant. Latin: *Carica papaya*. [Wikipedia](https://en.wikipedia.org/wiki/Papaya) · [Nederlands](https://nl.wikipedia.org/wiki/Papaja) · [Wikidata Q34887](https://www.wikidata.org/wiki/Q34887)
+
+## What it weighs
+
+piece: about 250 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Papaya, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
+- **[carambola](../ingredients/carambola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[dried shrimp](../ingredients/dried-shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[bean](../ingredients/bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[yardlong bean](../ingredients/yardlong-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[melon](../ingredients/melon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[guava](../ingredients/guava.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[passion fruit](../ingredients/passion-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[lime](../ingredients/lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[honeydew](../ingredients/honeydew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[cantaloupe](../ingredients/cantaloupe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -45,7 +60,7 @@ Papaya, flesh without skin, raw (raw; same food).
 | Vitamin B6 | 0.02 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13035. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13035. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

@@ -2,12 +2,23 @@
 
 *abrikoos*, fruit. 
 
+## What it is
+
+Cultivated fruit. [Wikipedia](https://en.wikipedia.org/wiki/Apricot) · [Nederlands](https://nl.wikipedia.org/wiki/Abrikoos_%28vrucht%29) · [Wikidata Q3733836](https://www.wikidata.org/wiki/Q3733836)
+
+## What it weighs
+
+piece: about 35 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Apricots, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[pear](../ingredients/pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[jam](../ingredients/jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[plum](../ingredients/plum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[nectarine](../ingredients/nectarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -48,7 +59,7 @@ Apricot, pitted, raw (raw; same food).
 | Vitamin B6 | 0.054 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13000. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13000. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

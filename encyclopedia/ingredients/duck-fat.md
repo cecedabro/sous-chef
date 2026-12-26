@@ -2,11 +2,13 @@
 
 *eendenvet*, oil and fat. 
 
-## Goes with
+## What it is
 
-- **[duck](../ingredients/duck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
-- **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
-- **[port](../ingredients/port.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+Animal fat from duck. [Wikidata Q47472133](https://www.wikidata.org/wiki/Q47472133)
+
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
 ## Nutrition per 100 g
 
@@ -39,12 +41,7 @@ Duck fat (as-sold; same food).
 | Folate (B9) | 0 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 16550. A nutrient that is not listed is not known.
-
-## Recipes (2)
-
-- [Roast Beef](../../catalogue/recipes/r/roast-beef.md)
-- [Cassoulet](../../catalogue/recipes/c/cassoulet.md)
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 16550. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

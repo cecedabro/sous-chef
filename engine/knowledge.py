@@ -6,6 +6,8 @@ from pathlib import Path
 
 DB = Path(__file__).resolve().parent.parent/'data/knowledge.db'
 STRONG_LINK = 0.28       # the strongest third of the FlavorGraph links
+STATES = ('raw', 'as-sold', 'dried', 'tinned', 'cooked', 'smoked')          # which one to show first
+TABLES = ('ciqual', 'norwegian-food-table', 'cofid')                        # one profile comes from one table, never mixed. The French one has the most nutrients
 MIN_CUISINE = 25        # a cuisine with fewer recipes says too little
 
 @dataclass(frozen=True)
@@ -40,6 +42,18 @@ class Nutrition:
     state: str
     note: str           # same food, close, or the name of the family it was borrowed from
     values: dict        # nutrient id -> (name, amount, unit, None | 'trace' | 'below')
+    source: str         # which table
+
+@dataclass(frozen=True)
+class Identity:
+    """What it is, according to Wikidata."""
+    wikidata: str
+    label: str
+    description: str | None
+    latin: str | None
+    article_en: str | None
+    article_nl: str | None
+    dutch_name: str | None      # is our Dutch name the same: confirmed, differs, or not known
 
 @dataclass(frozen=True)
 class Mix:
@@ -141,13 +155,26 @@ class Knowledge:
                WHERE ingredient_id = ? ORDER BY sense, score DESC'''
         return [Taste(*r) for r in self.db.execute(q, (ingredient,))]
 
+    def portions(self, ingredient):
+        """[(piece, 160.0, food)]: what one of it weighs, by the Norwegian table. Empty = not known."""
+        return self.db.execute('SELECT unit, grams, name_en FROM portion JOIN nutrition_food USING (code) WHERE ingredient_id = ? ORDER BY portion.rowid', (ingredient,)).fetchall()
+
+    @cached_property
+    def sources(self): return {i: (n, l) for i, n, l in self.db.execute('SELECT id, name, licence FROM source')}
+    def identity(self, ingredient):
+        r = self.db.execute('SELECT wikidata, label, description, latin, article_en, article_nl, dutch_name FROM identity WHERE ingredient_id = ?', (ingredient,)).fetchone()
+        return Identity(*r) if r else None
+    def diet(self, ingredient): return dict(self.db.execute('SELECT diet, answer FROM diet WHERE ingredient_id = ?', (ingredient,)))
+    def confirmed(self, ingredient):
+        """Allergens that a source says too, not only our draft."""
+        return {a for i in self.family(ingredient) for a, in self.db.execute('SELECT allergen FROM allergen WHERE ingredient_id = ? AND source_id IS NOT NULL', (i,))}
+
     def nutrition(self, ingredient, state=None):
         """The profile in this state. Without a state: raw, else as it is sold. Nothing of its own: that of its family, and it says so. None = not known."""
         for i in self.family(ingredient):
-            got = {s: (c, m) for s, c, m in self.db.execute('SELECT state, code, match FROM nutrition_link WHERE ingredient_id = ?', (i,))}
-            s = state if state in got else None if state else next((x for x in ('raw', 'as-sold', 'dried', 'tinned', 'cooked') if x in got), None)
-            if not s: continue
-            code, match = got[s]
+            got = [r for r in self.db.execute('SELECT state, code, match, source_id, name_en FROM nutrition_link JOIN nutrition_food USING (code) WHERE ingredient_id = ?', (i,)) if state in (None, r[0])]
+            if not got: continue
+            s, code, match, source, food = min(got, key=lambda r: (r[2] == 'close', STATES.index(r[0]), TABLES.index(r[3]), r[1]))
             note = f'borrowed from {self.names[i]}' if i != ingredient else 'the closest food in the table' if match == 'close' else 'same food'
             values = {n: (name, a, unit, q) for n, name, a, unit, q in self.db.execute('SELECT id, name, amount, unit, note FROM nutrition_value JOIN nutrient ON nutrient = id WHERE code = ? ORDER BY pos', (code,))}
-            return Nutrition(self.db.execute('SELECT name_en FROM nutrition_food WHERE code = ?', (code,)).fetchone()[0], code, s, note, values)
+            return Nutrition(food, code, s, note, values, source)

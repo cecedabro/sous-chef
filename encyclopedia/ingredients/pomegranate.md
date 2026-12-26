@@ -2,12 +2,27 @@
 
 *granaatappel*, fruit. 
 
+## What it is
+
+Fruit-bearing deciduous shrub. Latin: *Punica granatum*. [Wikipedia](https://en.wikipedia.org/wiki/Pomegranate) · [Nederlands](https://nl.wikipedia.org/wiki/Granaatappel) · [Wikidata Q13188](https://www.wikidata.org/wiki/Q13188)
+
+## What it weighs
+
+piece: about 190 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pomegranate, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[clementine](../ingredients/clementine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[blood orange](../ingredients/blood-orange.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[beetroot](../ingredients/beetroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[lamb shoulder](../ingredients/lamb-shoulder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[sparkling wine](../ingredients/sparkling-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[prosecco](../ingredients/prosecco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -40,7 +55,7 @@ Pomegranate, flesh without skin, with seeds, raw (raw; same food).
 | Vitamin B6 | 0.032 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13018. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13018. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

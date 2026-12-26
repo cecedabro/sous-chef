@@ -2,6 +2,18 @@
 
 *ijsbergsla*, vegetable. Family: iceberg lettuce → lettuce.
 
+## What it is
+
+Variety of lettuce. Latin: *Lactuca sativa var. capitata*. [Wikipedia](https://en.wikipedia.org/wiki/Iceberg_lettuce) · [Nederlands](https://nl.wikipedia.org/wiki/IJsbergsla) · [Wikidata Q1310886](https://www.wikidata.org/wiki/Q1310886)
+
+## What it weighs
+
+piece: about 470 g, leaf: about 40 g, decilitre: about 25 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Lettuce, Iceberg, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -41,7 +53,7 @@ Iceberg lettuce, raw (raw; same food).
 | Vitamin B6 | 0.042 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20200. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20200. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

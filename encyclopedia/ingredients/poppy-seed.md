@@ -2,13 +2,25 @@
 
 *maanzaad*, spice. 
 
+## What it is
+
+Edible oilseed obtained from poppy. [Wikipedia](https://en.wikipedia.org/wiki/Poppy_seed) · [Nederlands](https://nl.wikipedia.org/wiki/Blauwmaanzaad) · [Wikidata Q2007388](https://www.wikidata.org/wiki/Q2007388)
+
+## What it weighs
+
+teaspoon: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Poppy seeds".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 9 recipes with poppy seed have it, 14.0 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 9 recipes with poppy seed have it, 10.4 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 9 recipes with poppy seed have it, 14.1 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 9 recipes with poppy seed have it, 10.5 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 9 recipes with poppy seed have it, 4.0 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 9 recipes with poppy seed have it, 3.5 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 3 of our 9 recipes with poppy seed have it, 2.7 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 9 recipes with poppy seed have it, 3.7 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 3 of our 9 recipes with poppy seed have it, 3.0 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 4 of our 9 recipes with poppy seed have it, 2.3 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 4 of our 9 recipes with poppy seed have it, 2.3 times as often as by chance
 - **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
@@ -19,33 +31,35 @@
 
 ## Nutrition per 100 g
 
-Poppy, seed (dried; same food).
+Poppy seeds (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 21.2 g |
+| Protein | 18 g |
 | Fat | 41.6 g |
-| Saturated fat | 4.52 g |
-| Carbohydrate | 13.7 g |
-| Sugars | 2.99 g |
-| Fibre | 10 g |
-| Salt | 0.065 g |
-| Calcium | 1440 mg |
-| Iron | 9.76 mg |
+| Saturated fat | 4.5 g |
+| Carbohydrate | 3 g |
+| Sugars | 3 g |
+| Fibre | 20 g |
+| Salt | 0.1 g |
+| Calcium | 1438 mg |
+| Iron | 9.8 mg |
 | Magnesium | 347 mg |
 | Potassium | 719 mg |
 | Zinc | 7.9 mg |
+| Selenium | 14 µg |
+| Vitamin A | 0 µg |
 | Vitamin D | 0 µg |
-| Vitamin E | 1.77 mg |
-| Vitamin K1 | 0 µg |
+| Vitamin E | 1.8 mg |
 | Vitamin C | 1 mg |
 | Vitamin B1 | 0.85 mg |
 | Vitamin B2 | 0.1 mg |
 | Vitamin B3 | 0.9 mg |
 | Vitamin B6 | 0.25 mg |
+| Folate (B9) | 82 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11061. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.173. A nutrient that is not listed is not known.
 
 ## Recipes (9)
 

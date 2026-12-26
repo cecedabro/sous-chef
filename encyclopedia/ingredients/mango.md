@@ -2,24 +2,35 @@
 
 *mango*, fruit. 
 
+## What it is
+
+Fruit of the mango tree. [Wikipedia](https://en.wikipedia.org/wiki/Mango) · [Nederlands](https://nl.wikipedia.org/wiki/Mango_%28fruit%29) · [Wikidata Q169](https://www.wikidata.org/wiki/Q169)
+
+## What it weighs
+
+piece: about 335 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Mango, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[red onion](../ingredients/red-onion.md)**: 4 of our 16 recipes with mango have it, 16.4 times as often as by chance
-- **[lime juice](../ingredients/lime-juice.md)**: 4 of our 16 recipes with mango have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[mint](../ingredients/mint.md)**: 3 of our 16 recipes with mango have it, 10.6 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 16 recipes with mango have it, 8.9 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 16 recipes with mango have it, 5.0 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 4 of our 16 recipes with mango have it, 4.1 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 4 of our 16 recipes with mango have it, 3.5 times as often as by chance
-- **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); in 2 of our own recipes
+- **[red onion](../ingredients/red-onion.md)**: 4 of our 15 recipes with mango have it, 17.5 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 4 of our 15 recipes with mango have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[mint](../ingredients/mint.md)**: 3 of our 15 recipes with mango have it, 11.5 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 15 recipes with mango have it, 9.5 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 15 recipes with mango have it, 5.4 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 4 of our 15 recipes with mango have it, 4.4 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 4 of our 15 recipes with mango have it, 3.8 times as often as by chance
 - **[papaya](../ingredients/papaya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
+- **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[macadamia](../ingredients/macadamia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[passion fruit](../ingredients/passion-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[carambola](../ingredients/carambola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[lime](../ingredients/lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[jicama](../ingredients/jicama.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[habanero](../ingredients/habanero.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
 
@@ -63,9 +74,9 @@ Mango, flesh without skin, pitted, raw (raw; same food).
 | Vitamin B6 | 0.1 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13025. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13025. A nutrient that is not listed is not known.
 
-## Recipes (16)
+## Recipes (15)
 
 - [Asian-Inspired Chicken Salad](../../catalogue/recipes/a/asian-inspired-chicken-salad.md)
 - [Fruit Ice Pops](../../catalogue/recipes/f/fruit-ice-pops.md)

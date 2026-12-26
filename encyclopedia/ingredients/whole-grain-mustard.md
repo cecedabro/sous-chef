@@ -9,46 +9,41 @@
 ## Goes with
 
 - **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
+- **[remoulade](../ingredients/remoulade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[white cabbage](../ingredients/white-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[cajun seasoning](../ingredients/cajun-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[catfish](../ingredients/catfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[horseradish](../ingredients/horseradish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[oregano](../ingredients/oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[crayfish](../ingredients/crayfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[corned beef](../ingredients/corned-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[lemon](../ingredients/lemon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Nutrition per 100 g
 
-Mustard (as-sold; borrowed from mustard).
+Mustard, wholegrain (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 6.92 g |
-| Fat | 11.2 g |
-| Saturated fat | 1.1 g |
-| Carbohydrate | 4.33 g |
-| Sugars | 1.73 g |
-| Fibre | below 1 g |
-| Salt | 6.3 g |
-| Calcium | 207 mg |
-| Iron | 2.64 mg |
-| Magnesium | 98.8 mg |
-| Potassium | 205 mg |
-| Zinc | 1.12 mg |
-| Iodine | 10.7 µg |
-| Selenium | 21 µg |
+| Protein | 8.2 g |
+| Fat | 10.2 g |
+| Saturated fat | 0.6 g |
+| Carbohydrate | 4.2 g |
+| Sugars | 3.9 g |
+| Sodium | 1620 mg |
+| Calcium | 120 mg |
+| Iron | 2.8 mg |
+| Magnesium | 93 mg |
+| Potassium | 220 mg |
+| Zinc | 1.2 mg |
 | Vitamin D | 0 µg |
-| Vitamin B1 | 0.076 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 0.8 mg |
-| Vitamin B6 | 0.071 mg |
-| Folate (B9) | 13 µg |
+| Vitamin C | 0 mg |
+| Folate (B9) | 0 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11013. A nutrient that is not listed is not known.
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-365. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

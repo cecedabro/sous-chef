@@ -1,0 +1,28 @@
+# pectin
+
+*pectine*, baking and sweet. 
+
+## What it is
+
+Structural heteropolysaccharide contained in the primary cell walls of terrestrial plants and some algae. [Wikipedia](https://en.wikipedia.org/wiki/Pectin) · [Nederlands](https://nl.wikipedia.org/wiki/Pectine) · [Wikidata Q188154](https://www.wikidata.org/wiki/Q188154)
+
+## Goes with
+
+- **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[citric acid](../ingredients/citric-acid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[glucose syrup](../ingredients/glucose-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[chili pepper](../ingredients/chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[habanero](../ingredients/habanero.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition tables.
+
+## Recipes (2)
+
+- [Jam (recipe)](../../catalogue/recipes/j/jam-recipe.md)
+- [Italian Dressing II](../../catalogue/recipes/i/italian-dressing-ii.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,6 +2,10 @@
 
 *kalkoengehakt*, meat. Family: ground turkey → turkey.
 
+## What it is
+
+Dark and light turkey meat along with fat processed together. [Wikipedia](https://en.wikipedia.org/wiki/Ground_turkey) · [Wikidata Q5610979](https://www.wikidata.org/wiki/Q5610979)
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -9,7 +13,7 @@
 
 ## Goes with
 
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[tomato sauce](../ingredients/tomato-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[ricotta](../ingredients/ricotta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[chicken stock](../ingredients/chicken-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
@@ -47,7 +51,7 @@ Turkey, meat, raw (raw; borrowed from turkey).
 | Folate (B9) | 7 µg |
 | Vitamin B12 | 1.24 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 36301. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36301. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

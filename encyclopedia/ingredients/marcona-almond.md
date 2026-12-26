@@ -1,0 +1,47 @@
+# marcona almond
+
+*marcona-amandel*, nut and seed. Family: marcona almond → almond.
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- allergen: contains nut
+
+## Nutrition per 100 g
+
+Almond, with peel, no added salt (as-sold; borrowed from almond).
+
+| What | Amount |
+|---|---|
+| Protein | 18.8 g |
+| Fat | 51.3 g |
+| Saturated fat | 4.11 g |
+| Carbohydrate | 9.51 g |
+| Sugars | 4.2 g |
+| Fibre | 12.5 g |
+| Salt | below 0.013 g |
+| Calcium | 260 mg |
+| Iron | 3.4 mg |
+| Magnesium | 270 mg |
+| Potassium | 800 mg |
+| Zinc | 3.5 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 0.61 µg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | 22.3 mg |
+| Vitamin K1 | below 0.8 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin B1 | 0.15 mg |
+| Vitamin B2 | 0.29 mg |
+| Vitamin B3 | 1.97 mg |
+| Vitamin B6 | 0.07 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15000. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,6 +2,10 @@
 
 *dashi*, stock and soup. 
 
+## What it is
+
+Class of soup and cooking stock used in Japanese cuisines. [Wikipedia](https://en.wikipedia.org/wiki/Dashi) · [Nederlands](https://nl.wikipedia.org/wiki/Dashi_%28gerecht%29) · [Wikidata Q851746](https://www.wikidata.org/wiki/Q851746)
+
 ## Safety
 
 - allergen: contains fish
@@ -11,15 +15,15 @@
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); in 1 of our own recipes
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); not in our own recipes
+- **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes
 - **[daikon](../ingredients/daikon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
+- **[shichimi togarashi](../ingredients/shichimi-togarashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[miso](../ingredients/miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
 - **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[bonito flakes](../ingredients/bonito-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[soy sauce](../ingredients/soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
-- **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[taro](../ingredients/taro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
-- **[udon](../ingredients/udon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 
 ## Cuisines that use it most
 
@@ -27,7 +31,7 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition table.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (3)
 

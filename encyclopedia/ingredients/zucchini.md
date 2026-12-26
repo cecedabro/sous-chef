@@ -2,6 +2,10 @@
 
 *courgette*, vegetable. 
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -16,11 +20,11 @@
 - **[chickpea](../ingredients/chickpea.md)**: 3 of our 21 recipes with zucchini have it, 16.9 times as often as by chance
 - **[eggplant](../ingredients/eggplant.md)**: 3 of our 21 recipes with zucchini have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 21 recipes with zucchini have it, 12.5 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 4 of our 21 recipes with zucchini have it, 11.8 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 4 of our 21 recipes with zucchini have it, 12.1 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 21 recipes with zucchini have it, 7.9 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 5 of our 21 recipes with zucchini have it, 6.3 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 21 recipes with zucchini have it, 6.3 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 5 of our 21 recipes with zucchini have it, 5.7 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 21 recipes with zucchini have it, 6.4 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 5 of our 21 recipes with zucchini have it, 6.4 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 5 of our 21 recipes with zucchini have it, 5.8 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 21 recipes with zucchini have it, 5.1 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 6 of our 21 recipes with zucchini have it, 4.8 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 7 of our 21 recipes with zucchini have it, 4.0 times as often as by chance
@@ -67,7 +71,7 @@ Courgette or zucchini, flesh and skin, raw (raw; same food).
 | Vitamin B6 | 0.16 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20020. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20020. A nutrient that is not listed is not known.
 
 ## Recipes (21)
 

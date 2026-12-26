@@ -2,6 +2,10 @@
 
 *groene paprika*, vegetable. Family: green bell pepper → bell pepper.
 
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -12,20 +16,25 @@
 
 ## Goes with
 
+- **[long grain rice](../ingredients/long-grain-rice.md)**: 5 of our 111 recipes with green bell pepper have it, 8.7 times as often as by chance
 - **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 111 recipes with green bell pepper have it, 8.3 times as often as by chance
 - **[zucchini](../ingredients/zucchini.md)**: 5 of our 111 recipes with green bell pepper have it, 7.9 times as often as by chance
 - **[brown rice](../ingredients/brown-rice.md)**: 3 of our 111 recipes with green bell pepper have it, 7.6 times as often as by chance
 - **[black bean](../ingredients/black-bean.md)**: 5 of our 111 recipes with green bell pepper have it, 7.2 times as often as by chance
 - **[bean](../ingredients/bean.md)**: 6 of our 111 recipes with green bell pepper have it, 6.8 times as often as by chance
 - **[black olive](../ingredients/black-olive.md)**: 5 of our 111 recipes with green bell pepper have it, 6.4 times as often as by chance
-- **[white bean](../ingredients/white-bean.md)**: 3 of our 111 recipes with green bell pepper have it, 6.2 times as often as by chance
 - **[okra](../ingredients/okra.md)**: 5 of our 111 recipes with green bell pepper have it, 6.1 times as often as by chance
 - **[curry powder](../ingredients/curry-powder.md)**: 8 of our 111 recipes with green bell pepper have it, 5.6 times as often as by chance
 - **[chili powder](../ingredients/chili-powder.md)**: 8 of our 111 recipes with green bell pepper have it, 5.5 times as often as by chance
 - **[fish](../ingredients/fish.md)**: 6 of our 111 recipes with green bell pepper have it, 5.4 times as often as by chance
 - **[chickpea](../ingredients/chickpea.md)**: 5 of our 111 recipes with green bell pepper have it, 5.3 times as often as by chance
+- **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[pizza base](../ingredients/pizza-base.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[pizza sauce](../ingredients/pizza-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
 
@@ -43,7 +52,7 @@
 ## Cuisines that use it most
 
 - [spanish](../cuisines/spanish.md): in 4 of 26 recipes
-- [american](../cuisines/american.md): in 24 of 491 recipes
+- [american](../cuisines/american.md): in 24 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -76,18 +85,18 @@ Sweet pepper, green, raw (raw; same food).
 | Vitamin B6 | 0.21 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20085. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20085. A nutrient that is not listed is not known.
 
 ## Recipes (111)
 
-- [Ratatouille II](../../catalogue/recipes/r/ratatouille-ii.md)
 - [Recaíto (Puerto Rican Culantro Sauce)](../../catalogue/recipes/r/recaito-puerto-rican-culantro-sauce.md)
 - [Meatless Sloppy Joes](../../catalogue/recipes/m/meatless-sloppy-joes.md)
 - [Pizza-Flavored Omelet](../../catalogue/recipes/p/pizza-flavored-omelet.md)
-- [Skillet Lasagna](../../catalogue/recipes/s/skillet-lasagna.md)
+- [Ratatouille II](../../catalogue/recipes/r/ratatouille-ii.md)
 - [Southwestern Scramble](../../catalogue/recipes/s/southwestern-scramble.md)
-- [Chicken Bog I](../../catalogue/recipes/c/chicken-bog-i.md)
 - [Chicken Fajitas](../../catalogue/recipes/c/chicken-fajitas.md)
+- [Deep Fried Chiles Filled with Chickpea Flour (Mirchi Bhajji)](../../catalogue/recipes/d/deep-fried-chiles-filled-with-chickpea-flour-mirchi-bhajji.md)
+- [Skillet Lasagna](../../catalogue/recipes/s/skillet-lasagna.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

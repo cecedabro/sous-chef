@@ -2,6 +2,18 @@
 
 *rode kool*, vegetable. Family: red cabbage → cabbage.
 
+## What it is
+
+Vegetable. [Wikipedia](https://en.wikipedia.org/wiki/Red_cabbage) · [Nederlands](https://nl.wikipedia.org/wiki/Rodekool) · [Wikidata Q263203](https://www.wikidata.org/wiki/Q263203)
+
+## What it weighs
+
+decilitre: about 35 g, piece: about 1200 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, red, raw".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
 - **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -41,7 +53,7 @@ Red cabbage, raw (raw; same food).
 | Vitamin B6 | 0.14 mg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20014. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20014. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

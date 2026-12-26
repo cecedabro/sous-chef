@@ -2,6 +2,14 @@
 
 *miso*, sauce and condiment. 
 
+## What it is
+
+Fermented soybean paste. [Wikipedia](https://en.wikipedia.org/wiki/Miso) · [Nederlands](https://nl.wikipedia.org/wiki/Miso) · [Wikidata Q235169](https://www.wikidata.org/wiki/Q235169)
+
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain gluten
@@ -14,14 +22,14 @@
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
+- **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
 - **[daikon](../ingredients/daikon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[tahini](../ingredients/tahini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[shimeji](../ingredients/shimeji.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[yuzu](../ingredients/yuzu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[tofu](../ingredients/tofu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[kombu](../ingredients/kombu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[taro](../ingredients/taro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -61,7 +69,7 @@ Miso (as-sold; same food).
 | Folate (B9) | 19 µg |
 | Vitamin B12 | 0.08 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20916. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20916. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

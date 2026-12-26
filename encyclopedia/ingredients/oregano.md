@@ -2,20 +2,32 @@
 
 *oregano*, herb. 
 
+## What it is
+
+Species of flowering plant. Latin: *Origanum vulgare*. [Wikipedia](https://en.wikipedia.org/wiki/Oregano) · [Nederlands](https://nl.wikipedia.org/wiki/Wilde_marjolein) · [Wikidata Q134283](https://www.wikidata.org/wiki/Q134283)
+
+## What it weighs
+
+teaspoon: about 1 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Oregano, dried".
+
+## Diet
+
+vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Goes with
 
-- **[savory](../ingredients/savory.md)**: 4 of our 101 recipes with oregano have it, 16.1 times as often as by chance
+- **[ancho chile](../ingredients/ancho-chile.md)**: 3 of our 101 recipes with oregano have it, 27.3 times as often as by chance
+- **[savory](../ingredients/savory.md)**: 4 of our 101 recipes with oregano have it, 16.2 times as often as by chance
 - **[tomato juice](../ingredients/tomato-juice.md)**: 3 of our 101 recipes with oregano have it, 15.6 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 29 of our 101 recipes with oregano have it, 11.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
 - **[feta](../ingredients/feta.md)**: 5 of our 101 recipes with oregano have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[marjoram](../ingredients/marjoram.md)**: 6 of our 101 recipes with oregano have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[tabasco](../ingredients/tabasco.md)**: 4 of our 101 recipes with oregano have it, 9.7 times as often as by chance
 - **[tomato purée](../ingredients/tomato-puree.md)**: 6 of our 101 recipes with oregano have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: 4 of our 101 recipes with oregano have it, 9.1 times as often as by chance
 - **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 101 recipes with oregano have it, 9.1 times as often as by chance
-- **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: 4 of our 101 recipes with oregano have it, 8.1 times as often as by chance
 - **[ricotta](../ingredients/ricotta.md)**: 6 of our 101 recipes with oregano have it, 7.8 times as often as by chance
 - **[chili powder](../ingredients/chili-powder.md)**: 10 of our 101 recipes with oregano have it, 7.6 times as often as by chance
-- **[mozzarella](../ingredients/mozzarella.md)**: 11 of our 101 recipes with oregano have it, 7.4 times as often as by chance
-- **[balsamic vinegar](../ingredients/balsamic-vinegar.md)**: 4 of our 101 recipes with oregano have it, 7.3 times as often as by chance
 - **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[onion powder](../ingredients/onion-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
@@ -23,6 +35,8 @@
 - **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[crayfish](../ingredients/crayfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[italian dressing](../ingredients/italian-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
@@ -35,7 +49,7 @@
 
 ## In spice mixes and flavour bases
 
-[Adobo](../mixes/w-adobo.md), [Chili Mix](../mixes/c-chili-mix.md), [Chili Powder I](../mixes/c-chili-powder-i.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Chimichurri](../mixes/w-chimichurri.md), [Herbes de Provence](../mixes/w-herbes-de-provence.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Recado rojo](../mixes/w-recado-rojo.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sofrito](../mixes/w-sofrito.md), [Spice mix](../mixes/w-spice-mix.md)
+[Adobo](../mixes/w-adobo.md), [Chili Mix](../mixes/c-chili-mix.md), [Chili Powder I](../mixes/c-chili-powder-i.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Chimichurri](../mixes/w-chimichurri.md), [Herbes de Provence](../mixes/w-herbes-de-provence.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Recado rojo](../mixes/w-recado-rojo.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sofrito](../mixes/w-sofrito.md)
 
 ## Cuisines that use it most
 
@@ -43,34 +57,33 @@
 
 ## Nutrition per 100 g
 
-Oregano, dried (dried; same food).
+Oregano, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 9 g |
-| Fat | 4.28 g |
-| Saturated fat | 1.55 g |
-| Carbohydrate | 26.4 g |
-| Sugars | 4.09 g |
-| Fibre | 42.5 g |
-| Salt | 0.063 g |
-| Calcium | 1600 mg |
-| Iron | 36.8 mg |
-| Magnesium | 270 mg |
-| Potassium | 1260 mg |
-| Zinc | 2.69 mg |
-| Vitamin A | 83.9 µg |
+| Protein | 1.8 g |
+| Fat | 0.9 g |
+| Saturated fat | 0.23 g |
+| Sugars | 0.8 g |
+| Fibre | 8.6 g |
+| Sodium | 5 mg |
+| Calcium | 323 mg |
+| Iron | 7.43 mg |
+| Magnesium | 55 mg |
+| Potassium | 255 mg |
+| Zinc | 0.5 mg |
+| Selenium | 1 µg |
+| Vitamin A | 34 µg |
 | Vitamin D | 0 µg |
-| Vitamin E | 18.3 mg |
-| Vitamin K1 | 622 µg |
-| Vitamin C | 2.3 mg |
-| Vitamin B1 | 0.18 mg |
-| Vitamin B2 | 0.53 mg |
-| Vitamin B3 | 4.64 mg |
-| Vitamin B6 | 1.04 mg |
+| Vitamin C | 45 mg |
+| Vitamin B1 | 0.04 mg |
+| Vitamin B2 | 0.11 mg |
+| Vitamin B3 | 0.9 mg |
+| Vitamin B6 | 0.21 mg |
+| Folate (B9) | 48 µg |
 | Vitamin B12 | 0 µg |
 
-Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11035. A nutrient that is not listed is not known.
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-891. A nutrient that is not listed is not known.
 
 ## Recipes (101)
 
@@ -79,9 +92,9 @@ Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11035.
 - [Chili Powder I](../../catalogue/recipes/c/chili-powder-i.md)
 - [Grilled Vegetable Sandwich](../../catalogue/recipes/g/grilled-vegetable-sandwich.md)
 - [Greek Chicken Wrap](../../catalogue/recipes/g/greek-chicken-wrap.md)
-- [Roast Iguana with Birria Marinade](../../catalogue/recipes/r/roast-iguana-with-birria-marinade.md)
 - [Spaghetti Sauce](../../catalogue/recipes/s/spaghetti-sauce.md)
 - [Bean-Semolina Burger](../../catalogue/recipes/b/bean-semolina-burger.md)
+- [Sirene po Shopski (Bulgarian Cheese and Tomatoes)](../../catalogue/recipes/s/sirene-po-shopski-bulgarian-cheese-and-tomatoes.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*
