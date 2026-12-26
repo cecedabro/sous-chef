@@ -36,6 +36,11 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 29 | 2026-12-26 | Every mock-up round is kept as HTML and pictures, in the repo and in his Downloads folder | He wants the artistic journey logged | Agreed |
 | 30 | 2026-12-26 | Art style: Dutch old master, Japanese woodblock print, or realistic small versions of each item. A switch in the app can offer more than one | His favourites after seeing real examples. He is setting up image generation on his own PC to make the pictures | Agreed as shortlist, final choice open |
 | 31 | 2026-12-26 | Recipes from his paid memberships are imported for his own use only. They live in `private/`, which git ignores | He pays for them and wants to cook them with less effort. The rights stay with the maker | Agreed |
+| 32 | 2026-12-26 | The engine (ingredients, methods, rules, recipes) is designed and built before tools, screens and AI | His words: "that logical framework should first be built" | Agreed |
+| 33 | 2026-12-26 | Six building blocks: Ingredient, Method, Fact, Rule, Link, Recipe. See [06](06-engine.md) | Small enough to understand, each with one job | Proposed |
+| 34 | 2026-12-26 | Knowledge lives in readable text files with a source per fact; the database is built from them. Onion is data, not a class | Can be checked and corrected without programming | Proposed |
+| 35 | 2026-12-26 | Temperature limits belong to family, method and goal; "goes with" is a link with its evidence, not a property | An onion has no single maximum temperature, and mixed scores are a black box | Proposed |
+| 36 | 2026-12-26 | Build the salmon evening first, then one very different dish (advice: bread), then all ingredients | Shows early whether the model holds | Proposed |
 
 ## Still open
 
@@ -53,4 +58,5 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 |---|---|
 | 0. Mock-up | Version 3 in [mockup/](../mockup/README.md): the drawn kitchen in five art styles. After five wilder styles with real examples his shortlist is old master, woodblock print or realistic |
 | 1. Foundation | Ingredient list: first version, 86% of lines matched with confidence, goal 95%. The rest not started |
+| Engine | Proposal in [06-engine.md](06-engine.md), waiting for his choice. Comes before the other steps |
 | 2 to 7 | Not started |

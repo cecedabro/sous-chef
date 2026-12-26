@@ -1,0 +1,251 @@
+# The engine: a proposal
+
+*26 December 2026. Status: **proposed**, nothing of this is built. Cédric decides first.*
+
+The engine is the part that knows ingredients, cooking methods, rules and recipes, and can reason with them. It has no
+screen and no AI. The app and the AI are both users of it.
+
+## In short
+
+- Others have built parts of this. I found nobody who combined ingredients, methods, sourced rules and recipes in one readable
+  model for a home kitchen. The parts that worked are worth copying.
+- The idea "an ingredient is a thing with properties" is right. Two changes: **onion is data, not its own class**, and
+  **maximum temperature and synergy do not belong on the onion**.
+- Six building blocks: **Ingredient, Method, Fact, Rule, Link, Recipe**.
+- Every answer comes with its reasons. "Unknown" is a normal answer.
+- Build it for one evening first (the salmon dinner), then one very different dish, and only then make it big.
+
+## 1. Who tried this, and what we learn
+
+| Who | How they did it | What we take | Where it stops |
+|---|---|---|---|
+| [MUHAI](https://aclanthology.org/2024.lrec-main.3.pdf), universities, 2024 | 38 cooking actions with typed inputs and outputs. A simulated kitchen can carry them out | A **small fixed list of methods**; each step takes something in and gives something back | 30 recipes, for testing language software |
+| [Action graph](https://arxiv.org/html/2509.04159v1), Ashoka University, 2025 | A recipe is a network of steps, not a list. Methods come from a separate word list with defaults | Steps point to earlier steps; a recipe can sit inside another recipe; "done when" next to time | Early work, tried by hand on one breakfast |
+| [Bikakis and others](https://arxiv.org/abs/2306.09042), 2023 | Family trees for ingredients *and* actions. Defines when a combination makes sense and how a swap works | **Rules at the highest level that is true**: "fish", not 33 separate fish | Theory on paper |
+| [FoodOn](https://github.com/FoodOntology/foodon), since 2018 | A very large scientific family tree of food and food processes | Fixed ids and family trees. We can link to their ids later | Made for research and food tracing. Too heavy to be our core |
+| [FoodKG](https://dspace.rpi.edu/items/2322e8ed-4227-4667-9113-69ec0748fb9f), 2019 | Recipes, nutrition and FoodOn joined in one network | Joining sources stands or falls with **matching names** | Knows what is in a dish, much less why it works |
+| [Taaable](https://hal.archives-ouvertes.fr/hal-00912767), since 2008 | Takes a real recipe and adapts it, using family trees of food | **Start from a real recipe and change it on purpose** | I read only the summary |
+| [Corel](https://fse.studenttheses.ub.rug.nl/25731/1/bsc.pdf), Groningen, 2021 | A small recipe language that calculates nutrition and warns about mistakes | A checker that explains itself. Also a warning: matching on letters turned *ham* into *jam* | Methods stay plain text |
+| [Recipe Grid](https://mossblaser.github.io/recipe_grid/), 2020 | Recipes as readable text; a Python library makes a step network and checks it | Proof that **readable text and strict structure go together** | No knowledge about ingredients |
+| [Cooklang](https://github.com/cooklang/spec) | Recipes as text with small marks. The rules come with a set of about 99 test examples | **Test examples are part of the definition** | Marks words, does not know what a step produces |
+| [Tandoor](https://github.com/TandoorRecipes/recipes) | Recipe app with a food tree, properties, unit conversion per food, and the original text kept | Values inherited from the family; keep the original words | A swap is only a link: no amount, effect or source. A step is text |
+| [Chef Watson](https://spectrum.ieee.org/computing/software/creating-recipes-with-artificial-intelligence), IBM | Scored combinations on surprise, pleasantness and shared flavour compounds | Ideas can be scored, people still have to taste | The reasoning was not open. I read articles, not the technical papers |
+
+Three lessons come back everywhere:
+
+1. **Going from recipe text to exact steps is the hard part.** One early project got about 300 recipes done, MUHAI 30. We should
+   not promise 3,699 fully structured recipes.
+2. **Family trees save the most work.** One rule on "fish" covers every fish.
+3. **Big and vague loses from small and exact.** The very large models are hard to use; the small ones can really run.
+
+## 2. What I would change in the first idea
+
+The example was: *onion: type vegetable, max temperature x, synergy with x, y, z.*
+
+**One class `Ingredient`, and onion is an entry in a data file.** With 726 ingredients as 726 pieces of code, every correction is
+programming work, and the AI or a person cannot easily check it.
+
+**Maximum temperature depends on the situation.** An onion that should turn soft, brown or crisp needs three different heats. So it
+belongs to *ingredient + method + goal*. For safety it is a *minimum*, and it belongs to the family: fish, at least 63 °C inside.
+
+**Synergy is a link between two things, with evidence.** "Salmon goes with dill" can come from counting recipes, from a book or
+from your own cooking. Those are different kinds of proof and stay apart. One mixed score would be a black box.
+
+**Not everything needs filling in.** An empty field is honest. A guessed field looks the same as a real one, and that is exactly
+how a nice-looking mess starts.
+
+## 3. The six building blocks
+
+| Block | Answers | Example |
+|---|---|---|
+| **Ingredient** | What is it, and what family is it in? | salmon → oily fish → fish |
+| **Method** | What can you do to food, and what does that need? | fry: needs a pan and heat, usually fat |
+| **Fact** | What is true about it, according to whom? | fish: at least 63 °C inside, source: safety sheet |
+| **Rule** | When this, then that | *if* you want browning, *then* dry it first |
+| **Link** | How do two things relate? | goes with, can replace, made from |
+| **Recipe** | What do you do, in which order? | steps that use ingredients or the result of earlier steps |
+
+What you have at home, what you cooked and what you like stay outside the engine, in the private `kitchen.db`. The engine gets
+them as input. That way the knowledge can be rebuilt without touching anything of yours.
+
+### How they fit together
+
+```
+ family tree        Ingredient ──< Link >── Ingredient
+     │                  │
+     └── Fact ──────────┤          Method ── Fact
+                        │             │
+                        └── Step ─────┘
+                              │
+                           Recipe ── checked by ── Rule ── gives ── Finding + reasons
+```
+
+### Rules for facts
+
+- Every fact has a source and a grade (A to D, as in [the research](01-what-makes-a-great-cook.md)).
+- A fact counts for the whole family below it. A more exact fact wins: "tuna" goes before "fish".
+- **Safety is the exception: the strictest one wins**, and an allergen can never disappear because of a more exact entry.
+- Missing means *unknown*. The engine never fills it in.
+
+## 4. What it looks like
+
+Knowledge is plain text that you can read and correct:
+
+```yaml
+ingredients:
+  fish:       {name: {en: fish, nl: vis}}
+  oily-fish:  {name: {en: oily fish, nl: vette vis}, kind_of: fish}
+  salmon:     {name: {en: salmon, nl: zalm}, kind_of: oily-fish}
+  lemon:      {name: {en: lemon, nl: citroen}}
+
+facts:
+  - {about: fish, what: safe_core_temp_c, value: 63, source: catalogue/safety.md, grade: A}
+
+recipe:
+  id: pan-fried-salmon
+  steps:
+    - {id: dry,   method: pat-dry, uses: [salmon]}
+    - {id: fry,   method: fry,     uses: [dry], core_temp_c: 55}
+    - {id: serve, method: combine, uses: [fry, lemon]}
+```
+
+The code is small and says what it does:
+
+```python
+from dataclasses import dataclass
+
+@dataclass(frozen=True)
+class Fact:
+    about: str
+    what: str
+    value: float
+    source: str
+    grade: str
+
+@dataclass(frozen=True)
+class Finding:
+    ok: bool
+    text: str
+    because: list[str]
+
+def family(ingredient, ingredients):
+    """salmon -> [salmon, oily-fish, fish]"""
+    line = [ingredient]
+    while parent := ingredients[line[-1]].get("kind_of"):
+        line.append(parent)
+    return line
+
+def raw_ingredients(step, steps, ingredients):
+    """Follow a step back to the ingredients that went into it."""
+    for item in step["uses"]:
+        if item in ingredients:
+            yield item
+        else:
+            yield from raw_ingredients(steps[item], steps, ingredients)
+
+def check_core_temperature(step, steps, ingredients, facts):
+    """Safety: of all facts in the family, the strictest one counts."""
+    for name in raw_ingredients(step, steps, ingredients):
+        line = family(name, ingredients)
+        found = [f for f in facts if f.what == "safe_core_temp_c" and f.about in line]
+        if not found:
+            continue
+        fact = max(found, key=lambda f: f.value)
+        yield Finding(
+            ok=step["core_temp_c"] >= fact.value,
+            text=f"{name}: {step['core_temp_c']} °C planned, at least {fact.value} °C needed",
+            because=[" is a kind of ".join(line), f"{fact.about}: {fact.value} °C", f"source: {fact.source}, grade {fact.grade}"],
+        )
+```
+
+And the answer explains itself:
+
+```
+NOT OK  salmon: 55 °C planned, at least 63 °C needed
+        because: salmon is a kind of oily-fish is a kind of fish
+        because: fish: 63 °C
+        because: source: catalogue/safety.md, grade A
+```
+
+This example was run and gives exactly this answer. It is a sketch: the real version also reports "unknown" when no fact is found.
+Many people like salmon below 63 °C. The engine then says what the safety source says, and you choose. It does not hide it.
+
+## 5. How many methods do we need?
+
+I searched our own recipes for action words. **32 actions** appear in 98% of the 25,586 steps in the open recipes and in 90% of the
+1,111 lines in the private set, where many lines without an action are just headings.
+
+This was a simple word search, so it is an estimate. "Has an action word" is not the same as "fully understood". It does show that a
+short list is realistic. MUHAI came to 38.
+
+Also useful: of the steps with heat, only about **11% give a temperature and 30% a time, while 33% say "until ..."**. So "done when it
+is golden and soft" must be a full part of a step, not a side note.
+
+## 6. How we keep it from becoming a mess
+
+1. **One direction.** Knowledge → engine → tools → app and AI. The engine never imports the app, the database or the AI.
+2. **One place for each fact.** Text files are the truth. The database is built from them and can be thrown away.
+3. **No source, no entry.** The build stops. AI drafts are allowed, but marked *draft*, and never count for safety or allergens.
+4. **Every rule has a good and a bad example** that run as tests.
+5. **No cooking rules hidden in AI instructions.** If it matters, it is a rule card in the engine.
+6. **A field exists only if a question needs it.** See the ten questions below.
+7. **One page explains every word** used in the model, and code uses the same words.
+8. **Large imports stay apart.** Nutrition and the 25,332 pairings are made by script, per source, never edited by hand.
+
+```
+knowledge/   ingredients, methods, facts, rules, links     text files, the truth
+engine/      model, load, family, checks, search, explain   plain Python, no AI, no web
+tests/       good and bad examples, the ten questions
+```
+
+### Ten questions it must answer
+
+These are the real test. Each answer must show its reasons.
+
+1. Is salmon a fish, and what follows from that?
+2. What can I make with what is in the house?
+3. What am I missing for this dish, and is it essential?
+4. What can replace crème fraîche here, and what changes?
+5. Is this recipe safe for someone with a milk allergy: yes, no or unknown?
+6. Why do I dry the fish first?
+7. Is this step hot enough, and who says so?
+8. What goes with salmon, and what is the proof?
+9. What can I prepare at the same time?
+10. What exactly did the AI change compared with the real recipe?
+
+## 7. Three levels for recipes
+
+| Level | What we know | For which recipes |
+|---|---|---|
+| 1. Text | Original words and source | All, now |
+| 2. Linked | Ingredients recognised | Open ones, now: about 86% of the lines sure |
+| 3. Structured | Steps, methods, heat, done-when | Only recipes you cook or that the AI builds on |
+
+For level 3 the AI makes a draft from the text, the code checks it, and you see what is unsure. The original text always stays.
+
+## 8. Order of work
+
+| Step | What | Done when |
+|---|---|---|
+| A | Word list and model on paper: this file, adjusted with you | You say yes |
+| B | **Salmon evening:** about 25 ingredients, 10 methods, 12 rules, 3 recipes | Questions 1, 3, 5, 6, 7 and 9 answered with reasons |
+| C | **Something very different:** a stew or bread | It fits without rebuilding the model. If not, we repair the model now, while it is small |
+| D | Move over all 726 ingredients, plus links and swaps | The other questions work |
+| E | Tools for the AI, then the app | As in the [build plan](05-build-plan.md) |
+
+Step C matters most. A model that only knows salmon proves little.
+
+## 9. Open choices
+
+| Choice | My advice |
+|---|---|
+| Text files or straight into a database? | Text files: readable, and every change is visible in git |
+| Own model or adopt FoodOn? | Own small model, with room for a FoodOn id |
+| All ingredients first, or one evening first? | One evening first |
+| Which second dish for step C? | Bread: no pan, long waiting times, weights matter. The most different from salmon |
+
+## How far I read the sources
+
+Read in the source itself, in part: MUHAI, action graph, Bikakis, Corel, Cooklang, the front page of Recipe Grid and the Tandoor code. Only
+summaries or articles: FoodOn, FoodKG, Taaable, Chef Watson. "I found nobody" means: not in these searches. It is no proof that it does not
+exist. Earlier findings about similar apps are in [04](04-what-others-built.md).

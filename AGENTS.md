@@ -2,7 +2,7 @@
 
 1. Read [docs/use-case.md](docs/use-case.md): what Cédric wants.
 2. Read [docs/decisions.md](docs/decisions.md): what is decided, what is open, where we are.
-3. Read [docs/05-build-plan.md](docs/05-build-plan.md): foundation, lineage, order of work.
+3. Read [docs/05-build-plan.md](docs/05-build-plan.md): foundation, lineage, order of work. Then [docs/06-engine.md](docs/06-engine.md): the proposed data model, not agreed yet.
 
 Rules:
 
