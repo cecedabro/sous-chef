@@ -22,10 +22,10 @@ Counted in our own 26 open recipes, so this shows what those cooks do, not a who
 ## Methods
 
 - [fry](../methods/fry.md): 58% of the recipes (29% overall)
-- [reduce](../methods/reduce.md): 31% of the recipes (17% overall)
 - [boil](../methods/boil.md): 31% of the recipes (32% overall)
-- [simmer](../methods/simmer.md): 27% of the recipes (20% overall)
+- [reduce](../methods/reduce.md): 31% of the recipes (17% overall)
 - [grill](../methods/grill.md): 27% of the recipes (10% overall)
+- [simmer](../methods/simmer.md): 27% of the recipes (20% overall)
 - [bake](../methods/bake.md): 8% of the recipes (30% overall)
 
 ---

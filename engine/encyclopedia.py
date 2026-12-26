@@ -32,11 +32,11 @@ class Encyclopedia:
     def recipe(self, r): return f'[{self.k.titles[r]}](../../catalogue/recipes/{r}.md)'
 
     def look_up(self, name):
-        """The page about anything we know, or None. This is what the AI gets to read. An ingredient wins over a mix with the same name."""
+        """The page about anything we know, or None. This is what the AI gets to read. Berbere is an ingredient and a mix: then you get both."""
         n = key(name); i = self.k.aliases.get((n, 'en')) or self.k.aliases.get((n, 'nl'))
-        if i: return self.ingredient(i)
-        for m in self.k.mixes.values():
-            if key(m.title) == n: return self.mix_page(m)
+        pages = [self.ingredient(i)] if i else []
+        pages += [self.mix_page(m) for m in self.k.mixes.values() if key(m.title) == n]
+        if pages: return '\n\n'.join(pages)
         if n in self.k.cuisines: return self.cuisine_page(n)
         x = self.methods.by_word.get(n)
         return self.method_page(x) if x else None
@@ -119,7 +119,7 @@ class Encyclopedia:
         t = self.groups_of_three(rs)
         if t: out += ['', '## Flavours that return in threes', '', *(f"- {' + '.join(self.ing(x) for x in y)}: {n} recipes" for y, n in t)]
         m = collections.Counter(x for r in rs for x in k.recipe_methods.get(r, ()) if self.methods.heat(x) != 'none'); allm = collections.Counter(x for r in k.recipes for x in k.recipe_methods.get(r, ()))
-        out += ['', '## Methods', '', *(f'- [{x}](../methods/{x}.md): {n / len(rs):.0%} of the recipes ({allm[x] / len(k.recipes):.0%} overall)' for x, n in m.most_common(6))]
+        out += ['', '## Methods', '', *(f'- [{x}](../methods/{x}.md): {n / len(rs):.0%} of the recipes ({allm[x] / len(k.recipes):.0%} overall)' for x, n in sorted(m.items(), key=lambda x: (-x[1], x[0]))[:6])]
         return '\n'.join(out)
 
     def method_page(self, x):
@@ -138,5 +138,5 @@ class Encyclopedia:
         together = collections.Counter(p for m in self.k.mixes.values() for p in itertools.combinations(sorted(i for i in m.items if self.k.group[i] in AROMA and i not in self.k.basics), 2) if not self.k.related(*p))
         single = collections.Counter(i for m in self.k.mixes.values() for i in m.items if self.k.group[i] in AROMA and i not in self.k.basics)
         rows = [(self.mix(m).replace('../mixes/', ''), 'with amounts' if any(m.items.values()) else 'names', ', '.join(self.k.names[i] for i in list(m.items)[:9]) + (' ...' if len(m.items) > 9 else '')) for m in sorted(self.k.mixes.values(), key=lambda m: m.title.lower())]
-        return '\n'.join([f'# Spice mixes, marinades and flavour bases ({len(rows)})', '', '## What returns most', '', 'Spices and herbs: ' + ', '.join(f'{self.ing(i)} ({n})' for i, n in single.most_common(20)) + '.', '',
+        return '\n'.join([f'# Spice mixes, marinades and flavour bases ({len(rows)})', '', '## What returns most', '', 'Spices and herbs: ' + ', '.join(f'{self.ing(i)} ({n})' for i, n in sorted(single.items(), key=lambda x: (-x[1], x[0]))[:20]) + '.', '',
                           'Salt and black pepper are in most of them and are left out here. Pairs that sit together in the most mixes:', '', *(f'- {self.ing(a)} + {self.ing(b)}: {n} mixes' for (a, b), n in sorted(together.items(), key=lambda x: (-x[1], x[0]))[:25]), '', '## All of them', '', table(('Mix', 'Kind', 'In it'), rows)])

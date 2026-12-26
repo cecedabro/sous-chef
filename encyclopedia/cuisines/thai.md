@@ -29,12 +29,12 @@ Counted in our own 36 open recipes, so this shows what those cooks do, not a who
 
 ## Methods
 
-- [fry](../methods/fry.md): 42% of the recipes (29% overall)
 - [boil](../methods/boil.md): 42% of the recipes (32% overall)
+- [fry](../methods/fry.md): 42% of the recipes (29% overall)
 - [simmer](../methods/simmer.md): 22% of the recipes (20% overall)
 - [reduce](../methods/reduce.md): 14% of the recipes (17% overall)
 - [bake](../methods/bake.md): 8% of the recipes (30% overall)
-- [steam](../methods/steam.md): 8% of the recipes (4% overall)
+- [melt](../methods/melt.md): 8% of the recipes (14% overall)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

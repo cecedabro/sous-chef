@@ -26,8 +26,8 @@ Counted in our own 82 open recipes, so this shows what those cooks do, not a who
 - [bake](../methods/bake.md): 51% of the recipes (30% overall)
 - [boil](../methods/boil.md): 30% of the recipes (32% overall)
 - [fry](../methods/fry.md): 22% of the recipes (29% overall)
-- [simmer](../methods/simmer.md): 16% of the recipes (20% overall)
 - [melt](../methods/melt.md): 16% of the recipes (14% overall)
+- [simmer](../methods/simmer.md): 16% of the recipes (20% overall)
 - [steam](../methods/steam.md): 11% of the recipes (4% overall)
 
 ---
