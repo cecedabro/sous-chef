@@ -1,6 +1,7 @@
 # The engine: a proposal
 
-*26 December 2026. Status: **proposed**, nothing of this is built. Cédric decides first.*
+*26 December 2026. Status: outline agreed ("it looks solid"); state, goal and amounts added at his request; the taste layer in section 5 is
+**proposed**. Nothing of this is built.*
 
 The engine is the part that knows ingredients, cooking methods, rules and recipes, and can reason with them. It has no
 screen and no AI. The app and the AI are both users of it.
@@ -65,6 +66,18 @@ how a nice-looking mess starts.
 | **Link** | How do two things relate? | goes with, can replace, made from |
 | **Recipe** | What do you do, in which order? | steps that use ingredients or the result of earlier steps |
 
+### What a step knows
+
+| Part | Why | Example |
+|---|---|---|
+| **Amount** | The original words always stay. Grams are an estimate and say so | "half an onion", about 60 g, *estimate* |
+| **State** | Raw, dried, tinned, frozen, cooked; whole or sliced. It decides which facts count, and a method can change it | Dried kidney beans must be boiled, tinned ones are already cooked |
+| **Goal** | What you want to reach. It decides which rules count | soft, brown, crisp |
+| **Done when** | What you see, feel or measure | "flakes easily", 63 °C inside |
+
+An ingredient does not have a state by itself: *this* onion in *this* step does. A fact may say for which state it counts
+(`when: {state: dried}`). If a step does not say the state, a fact that needs one gives *unknown*, not "fine".
+
 What you have at home, what you cooked and what you like stay outside the engine, in the private `kitchen.db`. The engine gets
 them as input. That way the knowledge can be rebuilt without touching anything of yours.
 
@@ -104,9 +117,18 @@ facts:
 recipe:
   id: pan-fried-salmon
   steps:
-    - {id: dry,   method: pat-dry, uses: [salmon]}
-    - {id: fry,   method: fry,     uses: [dry], core_temp_c: 55}
-    - {id: serve, method: combine, uses: [fry, lemon]}
+    - id: dry
+      method: pat-dry
+      uses: [{item: salmon, state: raw, amount: 2 fillets, grams: 300, grams_are: estimate}]
+    - id: fry
+      method: fry
+      goal: brown
+      uses: [{item: dry}]
+      core_temp_c: 55
+      done_when: flakes easily
+    - id: serve
+      method: combine
+      uses: [{item: fry}, {item: lemon, state: raw, amount: half a lemon}]
 ```
 
 The code is small and says what it does:
@@ -137,7 +159,8 @@ def family(ingredient, ingredients):
 
 def raw_ingredients(step, steps, ingredients):
     """Follow a step back to the ingredients that went into it."""
-    for item in step["uses"]:
+    for used in step["uses"]:
+        item = used["item"]
         if item in ingredients:
             yield item
         else:
@@ -170,7 +193,57 @@ NOT OK  salmon: 55 °C planned, at least 63 °C needed
 This example was run and gives exactly this answer. It is a sketch: the real version also reports "unknown" when no fact is found.
 Many people like salmon below 63 °C. The engine then says what the safety source says, and you choose. It does not hide it.
 
-## 5. How many methods do we need?
+## 5. What tastes good together
+
+People have studied this a lot. The short version: **what cooks really do predicts more than chemistry does.**
+
+### What research found
+
+| Idea | What came out |
+|---|---|
+| Foods that share aroma molecules go together | Famous, but weak. It fits Western recipes and [not East Asian ones](https://arxiv.org/abs/1111.6074); in [22 regions](https://arxiv.org/abs/1803.04343) ingredient popularity explained much of the pattern. A [2020 review](https://pubmed.ncbi.nlm.nih.gov/32466920/) rejects it as a general rule |
+| Combinations from real recipes | Better. With 6,653 ingredient names cleaned to 1,032, [taste, texture and culture could be read](https://arxiv.org/abs/2604.22776) from the recipe data |
+| Predicting ratings | [Possible, partly](https://arxiv.org/abs/1111.3919): of two similar recipes, the higher rated one was picked 79% of the time, against 71% for the simple baseline |
+| Adding up the taste of the ingredients | [Too low for 77% of the values](https://arxiv.org/abs/2604.20206): browning, reducing and cooking create taste. So **method and state count too** |
+| Cuisines have a fingerprint | [Yes](https://arxiv.org/abs/2408.15162): a computer recognises a cuisine from its combinations |
+
+### Do combinations return across cuisines? We tested it
+
+16 cuisines in our own open recipes with at least 25 recipes each. Counted: pairs used together more often than chance *within* a cuisine.
+
+- **60 pairs return in four or more cuisines.** With the ingredients dealt out at random (10 tries) it is 0 to 3.
+- Garlic + onion in 12 of 16. Garlic + ginger in 7: American, Nigerian, Japanese, Ethiopian, Indian, Indonesian, Thai.
+- Most pairs (1,751) stand out in only one cuisine. Those carry its character, but many of them are chance: random dealing also gives about 1,100.
+
+So there is a **shared base** and a **local signature**. Limits: small numbers per cuisine, recipes from one English website, and part of
+the effect is simply savoury against sweet. It shows what cooks combine, not that it tastes good.
+Script: [check_pairs_across_cuisines.py](../tools/check_pairs_across_cuisines.py).
+
+### Datasets we can use
+
+| Data | What | Use? |
+|---|---|---|
+| [Dutch taste database](https://doi.org/10.17026/dans-xst-ughm), Wageningen | 627 foods scored 0 to 100 by a trained panel: sweet, sour, salt, bitter, umami, fat. Linked to NEVO | **Yes, best find.** Open, CC BY-SA 4.0. Not downloaded yet |
+| FlavorGraph | Pairs from about a million recipes | Already in |
+| Our open recipes | Pairs per cuisine | Already in |
+| [Food.com set](https://cseweb.ucsd.edu/~jmcauley/datasets.html) | 231,637 recipes, 1.1 million reviews | Perhaps for ratings. Licence not found |
+| [RecipeDB](https://pmc.ncbi.nlm.nih.gov/articles/PMC7687679) | 118,000 recipes, 26 regions | Best for cuisines. Data licence not found |
+| FlavorDB | Aroma molecules | No: weak predictor, non-commercial licence |
+
+This corrects [the plan](03-plan-kitchen-app.md), which said that open taste profiles do not exist.
+
+### How it fits in the engine
+
+No new block is needed.
+
+- **Taste profile = Facts** on an ingredient, per state, with the panel as source.
+- **Goes with = Link**, one per kind of proof: *shared base*, *signature of a cuisine*, *in a book*, *you liked it*.
+- **Balance = Rules**: "rich and salty, nothing sour: try lemon". This is advice, never "wrong".
+- **Your rating** goes on top. It is the only proof for *your* taste.
+
+There is no total "tastiness score". The engine shows the separate reasons, and the AI may use them to come up with ideas.
+
+## 6. How many methods do we need?
 
 I searched our own recipes for action words. **32 actions** appear in 98% of the 25,586 steps in the open recipes and in 90% of the
 1,111 lines in the private set, where many lines without an action are just headings.
@@ -181,7 +254,7 @@ short list is realistic. MUHAI came to 38.
 Also useful: of the steps with heat, only about **11% give a temperature and 30% a time, while 33% say "until ..."**. So "done when it
 is golden and soft" must be a full part of a step, not a side note.
 
-## 6. How we keep it from becoming a mess
+## 7. How we keep it from becoming a mess
 
 1. **One direction.** Knowledge → engine → tools → app and AI. The engine never imports the app, the database or the AI.
 2. **One place for each fact.** Text files are the truth. The database is built from them and can be thrown away.
@@ -213,7 +286,7 @@ These are the real test. Each answer must show its reasons.
 9. What can I prepare at the same time?
 10. What exactly did the AI change compared with the real recipe?
 
-## 7. Three levels for recipes
+## 8. Three levels for recipes
 
 | Level | What we know | For which recipes |
 |---|---|---|
@@ -223,19 +296,19 @@ These are the real test. Each answer must show its reasons.
 
 For level 3 the AI makes a draft from the text, the code checks it, and you see what is unsure. The original text always stays.
 
-## 8. Order of work
+## 9. Order of work
 
 | Step | What | Done when |
 |---|---|---|
 | A | Word list and model on paper: this file, adjusted with you | You say yes |
-| B | **Salmon evening:** about 25 ingredients, 10 methods, 12 rules, 3 recipes | Questions 1, 3, 5, 6, 7 and 9 answered with reasons |
+| B | **Salmon evening:** about 25 ingredients, 10 methods, 12 rules, 3 recipes | Questions 1, 3, 5, 6, 7, 8 and 9 answered with reasons |
 | C | **Something very different:** a stew or bread | It fits without rebuilding the model. If not, we repair the model now, while it is small |
 | D | Move over all 726 ingredients, plus links and swaps | The other questions work |
 | E | Tools for the AI, then the app | As in the [build plan](05-build-plan.md) |
 
 Step C matters most. A model that only knows salmon proves little.
 
-## 9. Open choices
+## 10. Open choices
 
 | Choice | My advice |
 |---|---|
@@ -247,5 +320,6 @@ Step C matters most. A model that only knows salmon proves little.
 ## How far I read the sources
 
 Read in the source itself, in part: MUHAI, action graph, Bikakis, Corel, Cooklang, the front page of Recipe Grid and the Tandoor code. Only
-summaries or articles: FoodOn, FoodKG, Taaable, Chef Watson. "I found nobody" means: not in these searches. It is no proof that it does not
+summaries or articles: FoodOn, FoodKG, Taaable, Chef Watson. For section 5: parts of the papers on ratings, taste sums, ingredient names, 22 regions and
+fingerprints; only the summary of the 2020 review and RecipeDB; the catalogue page of the Dutch taste database. "I found nobody" means: not in these searches. It is no proof that it does not
 exist. Earlier findings about similar apps are in [04](04-what-others-built.md).

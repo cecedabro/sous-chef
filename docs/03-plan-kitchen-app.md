@@ -156,7 +156,7 @@ I tested this instead of guessing.
 So: FlavorGraph for breadth, our recipes for the cuisine, your ratings on top. **I would leave out its shared-molecule links**, because the
 research report found weak support for that theory. Show each pair as *classic*, *common* or *experiment*, never as a promise.
 
-The flavour profiles do not exist as open data that I could find. Plan: the AI makes a first draft for the 300 most used ingredients, each
+**Corrected on 26 December 2026:** open taste profiles do exist for 627 Dutch foods, see [06](06-engine.md). The original text was: the flavour profiles do not exist as open data that I could find. Plan: the AI makes a first draft for the 300 most used ingredients, each
 marked *draft*, and you correct what you know. Draft values may guide ideas, but may not block or approve anything.
 
 ## 6. The weekly nutrition check
