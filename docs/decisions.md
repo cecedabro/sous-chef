@@ -31,7 +31,7 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 24 | 2026-12-26 | One art style everywhere: flat drawn shapes, soft shadow, light from the left, no outlines | Fits the recipe pictures he liked, and one style can be repeated for hundreds of items | One style everywhere: Proposed. Which style: open, see 27 |
 | 25 | 2026-12-26 | The drawing shows the rough amount: fuller jar, more onions | Less text needed | Proposed |
 | 26 | 2026-12-26 | Later, maybe: AI makes the picture for AI recipes, in our art style and with the "AI" label. Refines 15 | His idea, "later" | Idea, not planned |
-| 27 | 2026-12-26 | Choose from five art styles before drawing the full item list: flat, storybook, clay, paper, retro print | He asked to compare first. Recommendation: storybook | Open, his choice |
+| 27 | 2026-12-26 | Choose from five art styles before drawing the full item list: flat, storybook, clay, paper, retro print | He asked to compare first. I recommended storybook; he still likes flat best | Flat leads, not final. Five very different styles are being explored first, see [the journey](../mockup/journey/README.md) |
 | 28 | 2026-12-26 | Keep the drawing of an item apart from its style: one set of drawings, the style adds colours, lines and texture | A later change of style does not mean drawing everything again | Proposed; works in the mock-up for all sample items |
 | 29 | 2026-12-26 | Every mock-up round is kept as HTML and pictures, in the repo and in his Downloads folder | He wants the artistic journey logged | Agreed |
 
@@ -49,6 +49,6 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 
 | Step | State |
 |---|---|
-| 0. Mock-up | Version 3 in [mockup/](../mockup/README.md): the drawn kitchen in five art styles; waiting for his choice |
+| 0. Mock-up | Version 3 in [mockup/](../mockup/README.md): the drawn kitchen in five art styles. He prefers flat so far; five wilder styles collected with real examples, waiting for which ones to draw |
 | 1. Foundation | Ingredient list: first version, 86% of lines matched with confidence, goal 95%. The rest not started |
 | 2 to 7 | Not started |

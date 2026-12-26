@@ -20,9 +20,16 @@ Fridge, cupboard and freezer with clickable food, off-white background, another 
 ## 3. Five art styles (26 December 2026)
 
 Flat, storybook, clay, paper and retro print. Same drawings, other look.
-**Cédric:** has not chosen yet.
+**Cédric:** still likes the original flat style best. Asked for five more styles, much further away, with real examples before anything is drawn.
 
 ![All five styles](03-five-art-styles/00-compare-all.png)
+
+## 4. Five very different ideas (26 December 2026)
+
+Not a mock-up: a page with real examples made by other people. Felt and wool, Delft blue, pixel art, Japanese woodblock print, Dutch old master. Credits are under each picture.
+**Cédric:** has not chosen yet.
+
+![Style ideas](04-style-ideas/00-all-ideas.png)
 
 ## Adding a round
 
