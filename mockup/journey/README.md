@@ -1,0 +1,31 @@
+# The design journey
+
+Every round of mock-ups, oldest first. Each folder has the pictures and the clickable `index.html` of that round. They are never changed afterwards.
+
+## 1. First idea (26 December 2026)
+
+A plain pantry list with coloured blocks, and recipe pages with one big picture.
+**Cédric:** loved the big recipe pictures. Found the pantry cluttered, did not like the font, and found the "Why?" button too aggressive. He asked for a real fridge, cupboard and freezer with the food inside.
+
+![Kitchen](01-first-idea/01-kitchen-laptop.png)
+![Recipe](01-first-idea/03-recipe-laptop.png)
+
+## 2. The drawn kitchen (26 December 2026)
+
+Fridge, cupboard and freezer with clickable food, off-white background, another font, a small arrow instead of "Why?".
+**Cédric:** "way better". Asked to see the same idea in other art styles before settling.
+
+![Kitchen](02-drawn-kitchen/01-kitchen-laptop.png)
+
+## 3. Five art styles (26 December 2026)
+
+Flat, storybook, clay, paper and retro print. Same drawings, other look.
+**Cédric:** has not chosen yet.
+
+![All five styles](03-five-art-styles/00-compare-all.png)
+
+## Adding a round
+
+1. Copy `mockup/index.html` to `mockup/journey/NN-name/index.html` and write a `shots.json` next to it (see an older round).
+2. Run `python3 tools/save_mockup_round.py NN-name`. It makes the pictures and puts a copy of everything in `~/Downloads/sous-chef-mockups/`.
+3. Add the round here, with what Cédric said about it.

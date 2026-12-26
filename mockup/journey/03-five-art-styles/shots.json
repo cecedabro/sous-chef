@@ -1,0 +1,18 @@
+[
+ ["00-compare-all", 1280, 1720, "location.hash='styles'"],
+ ["1-flat-kitchen", 1280, 900, "location.hash='pantry';setTimeout(()=>document.querySelector('#bar [data-style-to=flat]').click(),200)"],
+ ["1-flat-recipe", 1280, 900, "location.hash='pan-seared-salmon';setTimeout(()=>document.querySelector('#bar [data-style-to=flat]').click(),200)"],
+ ["1-flat-phone", 375, 812, "location.hash='pantry';setTimeout(()=>document.querySelector('#bar [data-style-to=flat]').click(),200)"],
+ ["2-storybook-kitchen", 1280, 900, "location.hash='pantry';setTimeout(()=>document.querySelector('#bar [data-style-to=story]').click(),200)"],
+ ["2-storybook-recipe", 1280, 900, "location.hash='pan-seared-salmon';setTimeout(()=>document.querySelector('#bar [data-style-to=story]').click(),200)"],
+ ["2-storybook-phone", 375, 812, "location.hash='pantry';setTimeout(()=>document.querySelector('#bar [data-style-to=story]').click(),200)"],
+ ["3-clay-kitchen", 1280, 900, "location.hash='pantry';setTimeout(()=>document.querySelector('#bar [data-style-to=clay]').click(),200)"],
+ ["3-clay-recipe", 1280, 900, "location.hash='pan-seared-salmon';setTimeout(()=>document.querySelector('#bar [data-style-to=clay]').click(),200)"],
+ ["3-clay-phone", 375, 812, "location.hash='pantry';setTimeout(()=>document.querySelector('#bar [data-style-to=clay]').click(),200)"],
+ ["4-paper-kitchen", 1280, 900, "location.hash='pantry';setTimeout(()=>document.querySelector('#bar [data-style-to=paper]').click(),200)"],
+ ["4-paper-recipe", 1280, 900, "location.hash='pan-seared-salmon';setTimeout(()=>document.querySelector('#bar [data-style-to=paper]').click(),200)"],
+ ["4-paper-phone", 375, 812, "location.hash='pantry';setTimeout(()=>document.querySelector('#bar [data-style-to=paper]').click(),200)"],
+ ["5-retro-print-kitchen", 1280, 900, "location.hash='pantry';setTimeout(()=>document.querySelector('#bar [data-style-to=print]').click(),200)"],
+ ["5-retro-print-recipe", 1280, 900, "location.hash='pan-seared-salmon';setTimeout(()=>document.querySelector('#bar [data-style-to=print]').click(),200)"],
+ ["5-retro-print-phone", 375, 812, "location.hash='pantry';setTimeout(()=>document.querySelector('#bar [data-style-to=print]').click(),200)"]
+]

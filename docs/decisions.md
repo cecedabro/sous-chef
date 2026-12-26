@@ -33,6 +33,7 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 26 | 2026-12-26 | Later, maybe: AI makes the picture for AI recipes, in our art style and with the "AI" label. Refines 15 | His idea, "later" | Idea, not planned |
 | 27 | 2026-12-26 | Choose from five art styles before drawing the full item list: flat, storybook, clay, paper, retro print | He asked to compare first. Recommendation: storybook | Open, his choice |
 | 28 | 2026-12-26 | Keep the drawing of an item apart from its style: one set of drawings, the style adds colours, lines and texture | A later change of style does not mean drawing everything again | Proposed; works in the mock-up for all sample items |
+| 29 | 2026-12-26 | Every mock-up round is kept as HTML and pictures, in the repo and in his Downloads folder | He wants the artistic journey logged | Agreed |
 
 ## Still open
 

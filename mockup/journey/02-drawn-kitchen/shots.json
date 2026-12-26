@@ -1,0 +1,8 @@
+[
+ ["01-kitchen-laptop", 1280, 900, "location.hash='pantry'"],
+ ["02-dishes-laptop", 1280, 900, "location.hash='cook'"],
+ ["03-recipe-laptop", 1280, 900, "location.hash='pan-seared-salmon'"],
+ ["04-kitchen-phone", 375, 812, "location.hash='pantry'"],
+ ["05-recipe-phone", 375, 812, "location.hash='pan-seared-salmon'"],
+ ["06-add-groceries-phone", 375, 812, "location.hash='pantry';setTimeout(()=>document.querySelector('[data-open-add]').click(),200)"]
+]
