@@ -59,6 +59,7 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 52 | 2026-12-26 | A big ingredient list, linked to real sources: nutrition, weight, what it is, allergens | His wish | Agreed, built: 1,726 ingredients |
 | 53 | 2026-12-26 | Nutrition comes from the French table, else the Norwegian, else the British. One profile = one table, never mixed | Tables count some nutrients in different ways; mixed numbers would look exact and be wrong | Proposed |
 | 54 | 2026-12-26 | Volunteers (Open Food Facts, Wikidata) may add a warning, never take one away or call something free from | A label or a person decides, not a wiki | Proposed |
+| 55 | 2026-12-26 | Food item pictures are made with his own image generation, which is ready. Old master style first | He named this style; it was on his shortlist | Noted, not started |
 
 ## Still open
 
