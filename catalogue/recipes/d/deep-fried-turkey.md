@@ -9,7 +9,7 @@ servings: "20–30"
 time: "Thawing: 3 to 5 days; Cooking: 45 minutes to an hour"
 allergens_found: ["peanut"]
 quality: "B"
-check: ["poultry-below-74C"]
+check: ["poultry-below-75C"]
 ---
 
 # Deep Fried Turkey

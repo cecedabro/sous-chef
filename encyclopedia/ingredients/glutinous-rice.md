@@ -1,0 +1,30 @@
+# glutinous rice
+
+*kleefrijst*, grain, pasta and bread. 
+
+## Goes with
+
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
+- **[banana leaf](../ingredients/banana-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
+- **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[water chestnut](../ingredients/water-chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[rice](../ingredients/rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition table.
+
+## Recipes (7)
+
+- [Tapai Ketan (Indonesian Fermented Sticky Rice)](../../catalogue/recipes/t/tapai-ketan-indonesian-fermented-sticky-rice.md)
+- [Tri-Colored Autumn Rice Balls](../../catalogue/recipes/t/tri-colored-autumn-rice-balls.md)
+- [Champorado (Chocolate Rice Porridge)](../../catalogue/recipes/c/champorado-chocolate-rice-porridge.md)
+- [Pulut Durian (Durian with Sticky Rice)](../../catalogue/recipes/p/pulut-durian-durian-with-sticky-rice.md)
+- [Sweet Rice Fritters](../../catalogue/recipes/s/sweet-rice-fritters.md)
+- [Mango Coconut Sticky Rice](../../catalogue/recipes/m/mango-coconut-sticky-rice.md)
+- [Bánh Chưng](../../catalogue/recipes/b/banh-chung.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

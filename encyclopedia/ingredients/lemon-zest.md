@@ -1,0 +1,84 @@
+# lemon zest
+
+*citroenrasp*, fruit. 
+
+## Goes with
+
+- **[hickory smoke powder](../ingredients/hickory-smoke-powder.md)**: 3 of our 87 recipes with lemon zest have it, 21.1 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 3 of our 87 recipes with lemon zest have it, 15.8 times as often as by chance
+- **[poppy seed](../ingredients/poppy-seed.md)**: 3 of our 87 recipes with lemon zest have it, 14.0 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 6 of our 87 recipes with lemon zest have it, 14.0 times as often as by chance
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 4 of our 87 recipes with lemon zest have it, 14.0 times as often as by chance
+- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 5 of our 87 recipes with lemon zest have it, 13.2 times as often as by chance
+- **[brandy](../ingredients/brandy.md)**: 5 of our 87 recipes with lemon zest have it, 11.7 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 17 of our 87 recipes with lemon zest have it, 7.4 times as often as by chance
+- **[rum](../ingredients/rum.md)**: 4 of our 87 recipes with lemon zest have it, 6.0 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 6 of our 87 recipes with lemon zest have it, 5.2 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 10 of our 87 recipes with lemon zest have it, 4.2 times as often as by chance
+- **[allspice](../ingredients/allspice.md)**: 4 of our 87 recipes with lemon zest have it, 3.7 times as often as by chance
+- **[orange zest](../ingredients/orange-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
+- **[cooking spray](../ingredients/cooking-spray.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## In threes
+
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [lemon zest](../ingredients/lemon-zest.md) + [paprika](../ingredients/paprika.md): 10 recipes
+- [lemon zest](../ingredients/lemon-zest.md) + [paprika](../ingredients/paprika.md) + [rosemary](../ingredients/rosemary.md): 9 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [lemon zest](../ingredients/lemon-zest.md) + [rosemary](../ingredients/rosemary.md): 7 recipes
+- [lemon zest](../ingredients/lemon-zest.md) + [rosemary](../ingredients/rosemary.md) + [thyme](../ingredients/thyme.md): 7 recipes
+- [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [lemon zest](../ingredients/lemon-zest.md): 5 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [lemon zest](../ingredients/lemon-zest.md) + [nutmeg](../ingredients/nutmeg.md): 5 recipes
+
+## In spice mixes and flavour bases
+
+[Barbecue Rub](../mixes/b-barbecue-rub.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md), [Chop Rub](../mixes/c-chop-rub.md), [Firecracker Marinade](../mixes/f-firecracker-marinade.md), [Gremolata](../mixes/w-gremolata.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Lemon pepper](../mixes/w-lemon-pepper.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md), [Seafood Marinade](../mixes/s-seafood-marinade.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Seasoned Salt I](../mixes/s-seasoned-salt-i.md), [Spice Rub](../mixes/s-spice-rub.md), [Spice mix](../mixes/w-spice-mix.md)
+
+## Cuisines that use it most
+
+- [italian](../cuisines/italian.md): in 8 of 136 recipes
+- [british](../cuisines/british.md): in 3 of 82 recipes
+
+## Nutrition per 100 g
+
+Lemon zest, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.5 g |
+| Fat | 0.3 g |
+| Saturated fat | 0.039 g |
+| Carbohydrate | 5.4 g |
+| Sugars | 4.17 g |
+| Fibre | 10.6 g |
+| Salt | 0.015 g |
+| Calcium | 134 mg |
+| Iron | 0.8 mg |
+| Magnesium | 15 mg |
+| Potassium | 160 mg |
+| Zinc | 0.25 mg |
+| Selenium | 7 µg |
+| Vitamin A | 0.58 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.25 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 129 mg |
+| Vitamin B1 | 0.06 mg |
+| Vitamin B2 | 0.08 mg |
+| Vitamin B3 | 0.4 mg |
+| Vitamin B6 | 0.17 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13125. A nutrient that is not listed is not known.
+
+## Recipes (87)
+
+- [Latte di Suocera (Lemon Cream Liqueur)](../../catalogue/recipes/l/latte-di-suocera-lemon-cream-liqueur.md)
+- [Baked Chicken Breasts](../../catalogue/recipes/b/baked-chicken-breasts.md)
+- [Garlic and Lemon Dressing](../../catalogue/recipes/g/garlic-and-lemon-dressing.md)
+- [Garlic Lemon Dressing](../../catalogue/recipes/g/garlic-lemon-dressing.md)
+- [Shortcrust Pastry](../../catalogue/recipes/s/shortcrust-pastry.md)
+- [Carbonara Pasta](../../catalogue/recipes/c/carbonara-pasta.md)
+- [Grilled Summer Fruit](../../catalogue/recipes/g/grilled-summer-fruit.md)
+- [Lemon Curd](../../catalogue/recipes/l/lemon-curd.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

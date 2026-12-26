@@ -5,6 +5,7 @@ revision: 4629560
 license: "CC BY-SA 4.0"
 time: "2 hours"
 quality: "B"
+check: ["poultry-below-75C"]
 ---
 
 # 40 Cloves in a Roast Chicken

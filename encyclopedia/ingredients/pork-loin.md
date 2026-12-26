@@ -1,0 +1,65 @@
+# pork loin
+
+*varkenslende*, meat. Family: pork loin → pork.
+
+## Safety
+
+- heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+
+## Goes with
+
+- **[ice](../ingredients/ice.md)**: 6 of our 17 recipes with pork loin have it, 31.6 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 9 of our 17 recipes with pork loin have it, 25.2 times as often as by chance
+- **[dijon mustard](../ingredients/dijon-mustard.md)**: 5 of our 17 recipes with pork loin have it, 22.5 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 17 recipes with pork loin have it, 18.8 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 17 recipes with pork loin have it, 13.2 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 8 of our 17 recipes with pork loin have it, 12.6 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 17 recipes with pork loin have it, 6.4 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 5 of our 17 recipes with pork loin have it, 4.9 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 17 recipes with pork loin have it, 4.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 17 recipes with pork loin have it, 2.3 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[jam](../ingredients/jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
+
+## Nutrition per 100 g
+
+Pork, loin, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 17.1 g |
+| Fat | 18.8 g |
+| Saturated fat | 5.4 g |
+| Carbohydrate | 0.1 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.18 g |
+| Calcium | 7.64 mg |
+| Iron | 1.08 mg |
+| Magnesium | 19.6 mg |
+| Potassium | 250 mg |
+| Zinc | 1.76 mg |
+| Iodine | 3.13 µg |
+| Selenium | 17.9 µg |
+| Vitamin D | 0.24 µg |
+| Vitamin B1 | 0.89 mg |
+| Vitamin B2 | 0.22 mg |
+| Vitamin B3 | 4.5 mg |
+| Vitamin B12 | 0.56 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 28302. A nutrient that is not listed is not known.
+
+## Recipes (17)
+
+- [Apple Stuffed Pork Loin](../../catalogue/recipes/a/apple-stuffed-pork-loin.md)
+- [Grilled Pork Loin](../../catalogue/recipes/g/grilled-pork-loin.md)
+- [Rosemary Garlic Pork Roast](../../catalogue/recipes/r/rosemary-garlic-pork-roast.md)
+- [Wine-Roasted Pork Roast](../../catalogue/recipes/w/wine-roasted-pork-roast.md)
+- [Pork Roast with Cayenne Apple Glaze](../../catalogue/recipes/p/pork-roast-with-cayenne-apple-glaze.md)
+- [Roast Pork Loin with Gravy](../../catalogue/recipes/r/roast-pork-loin-with-gravy.md)
+- [Smoked Pork Roast](../../catalogue/recipes/s/smoked-pork-roast.md)
+- [Stuffed Pork Roast](../../catalogue/recipes/s/stuffed-pork-roast.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

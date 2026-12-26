@@ -1,0 +1,83 @@
+# molasses
+
+*melasse*, baking and sweet. 
+
+## Goes with
+
+- **[pork ribs](../ingredients/pork-ribs.md)**: 3 of our 39 recipes with molasses have it, 25.6 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 12 of our 39 recipes with molasses have it, 14.7 times as often as by chance
+- **[ground ginger](../ingredients/ground-ginger.md)**: 7 of our 39 recipes with molasses have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[ketchup](../ingredients/ketchup.md)**: 5 of our 39 recipes with molasses have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[chili powder](../ingredients/chili-powder.md)**: 5 of our 39 recipes with molasses have it, 9.8 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 8 of our 39 recipes with molasses have it, 9.5 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 3 of our 39 recipes with molasses have it, 8.3 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 9 of our 39 recipes with molasses have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 39 recipes with molasses have it, 6.1 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 13 of our 39 recipes with molasses have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 7 of our 39 recipes with molasses have it, 4.8 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 39 recipes with molasses have it, 4.6 times as often as by chance
+- **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
+- **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
+- **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[cane sugar](../ingredients/cane-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
+- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 11 of our own recipes
+- **[raisin](../ingredients/raisin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
+- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[white bean](../ingredients/white-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+
+## In spice mixes and flavour bases
+
+[Fred Steak Marinade](../mixes/f-fred-steak-marinade.md)
+
+## Cuisines that use it most
+
+- [american](../cuisines/american.md): in 16 of 491 recipes
+
+## Nutrition per 100 g
+
+Cane molasses (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0 g |
+| Fat | 0.1 g |
+| Saturated fat | 0.018 g |
+| Carbohydrate | 74.7 g |
+| Sugars | 74.7 g |
+| Fibre | 0 g |
+| Salt | 0.093 g |
+| Calcium | 205 mg |
+| Iron | 4.72 mg |
+| Magnesium | 242 mg |
+| Potassium | 1460 mg |
+| Zinc | 0.29 mg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.041 mg |
+| Vitamin B2 | 0.002 mg |
+| Vitamin B3 | 0.93 mg |
+| Vitamin B6 | 0.67 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 31067. A nutrient that is not listed is not known.
+
+## Recipes (39)
+
+- [Barbecue Sauce II](../../catalogue/recipes/b/barbecue-sauce-ii.md)
+- [Chipotle BBQ Ribs](../../catalogue/recipes/c/chipotle-bbq-ribs.md)
+- [Baked Beans](../../catalogue/recipes/b/baked-beans.md)
+- [Butterscotch Sauce](../../catalogue/recipes/b/butterscotch-sauce.md)
+- [Apple BBQ Sauce](../../catalogue/recipes/a/apple-bbq-sauce.md)
+- [Barbecue Ribs](../../catalogue/recipes/b/barbecue-ribs.md)
+- [Eastern North Carolina Barbecue Sauce](../../catalogue/recipes/e/eastern-north-carolina-barbecue-sauce.md)
+- [Kansas City Barbecue Sauce](../../catalogue/recipes/k/kansas-city-barbecue-sauce.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

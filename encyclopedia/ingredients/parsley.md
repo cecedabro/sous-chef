@@ -1,0 +1,92 @@
+# parsley
+
+*peterselie*, herb. 
+
+## Goes with
+
+- **[berbere](../ingredients/berbere.md)**: 17 of our 306 recipes with parsley have it, 9.3 times as often as by chance
+- **[bulgur](../ingredients/bulgur.md)**: 6 of our 306 recipes with parsley have it, 9.0 times as often as by chance
+- **[injera](../ingredients/injera.md)**: 4 of our 306 recipes with parsley have it, 8.0 times as often as by chance
+- **[kalamata olive](../ingredients/kalamata-olive.md)**: 3 of our 306 recipes with parsley have it, 7.2 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 8 of our 306 recipes with parsley have it, 6.0 times as often as by chance
+- **[feta](../ingredients/feta.md)**: 8 of our 306 recipes with parsley have it, 5.6 times as often as by chance
+- **[celery seed](../ingredients/celery-seed.md)**: 5 of our 306 recipes with parsley have it, 5.4 times as often as by chance
+- **[marjoram](../ingredients/marjoram.md)**: 9 of our 306 recipes with parsley have it, 5.1 times as often as by chance
+- **[chives](../ingredients/chives.md)**: 11 of our 306 recipes with parsley have it, 5.1 times as often as by chance
+- **[veal](../ingredients/veal.md)**: 4 of our 306 recipes with parsley have it, 4.8 times as often as by chance
+- **[fish stock](../ingredients/fish-stock.md)**: 4 of our 306 recipes with parsley have it, 4.8 times as often as by chance
+- **[cauliflower](../ingredients/cauliflower.md)**: 6 of our 306 recipes with parsley have it, 4.8 times as often as by chance
+- **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[pecorino](../ingredients/pecorino.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
+- **[chestnut](../ingredients/chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## In threes
+
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 44 recipes
+- [cilantro](../ingredients/cilantro.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 42 recipes
+- [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 38 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [cilantro](../ingredients/cilantro.md) + [parsley](../ingredients/parsley.md): 33 recipes
+- [cilantro](../ingredients/cilantro.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 31 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 29 recipes
+
+## In spice mixes and flavour bases
+
+[Bouquet garni](../mixes/w-bouquet-garni.md), [Chermoula](../mixes/w-chermoula.md), [Chimichurri](../mixes/w-chimichurri.md), [Epis](../mixes/w-epis.md), [Fines herbes](../mixes/w-fines-herbes.md), [Gremolata](../mixes/w-gremolata.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Homemade Fines Herbes](../mixes/h-homemade-fines-herbes.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Khmeli suneli](../mixes/w-khmeli-suneli.md), [Mirepoix](../mixes/w-mirepoix.md), [Persillade](../mixes/w-persillade.md), [Seafood Marinade](../mixes/s-seafood-marinade.md), [Seasoned Salt I](../mixes/s-seasoned-salt-i.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sofrito](../mixes/w-sofrito.md), [Spice mix](../mixes/w-spice-mix.md), [Tatbila](../mixes/w-tatbila.md), [Vegeta (condiment)](../mixes/w-vegeta-condiment.md), [Zhug](../mixes/w-zhug.md)
+
+## Cuisines that use it most
+
+- [ethiopian](../cuisines/ethiopian.md): in 24 of 36 recipes
+- [egyptian](../cuisines/egyptian.md): in 11 of 26 recipes
+- [italian](../cuisines/italian.md): in 25 of 136 recipes
+- [french](../cuisines/french.md): in 12 of 76 recipes
+- [spanish](../cuisines/spanish.md): in 4 of 26 recipes
+
+## Nutrition per 100 g
+
+Parsley, fresh (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 2.97 g |
+| Fat | 0.63 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 4.1 g |
+| Sugars | 0.85 g |
+| Fibre | 4.3 g |
+| Salt | 0.59 g |
+| Calcium | 138 mg |
+| Iron | 6.2 mg |
+| Magnesium | 50 mg |
+| Potassium | 554 mg |
+| Zinc | 1.07 mg |
+| Iodine | below 5 µg |
+| Selenium | 0.66 µg |
+| Vitamin A | 422 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.75 mg |
+| Vitamin K1 | 1640 µg |
+| Vitamin C | 133 mg |
+| Vitamin B1 | 0.086 mg |
+| Vitamin B2 | 0.098 mg |
+| Vitamin B3 | 1.31 mg |
+| Vitamin B6 | 0.09 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11014. A nutrient that is not listed is not known.
+
+## Recipes (306)
+
+- [Chicken Broth II](../../catalogue/recipes/c/chicken-broth-ii.md)
+- [Fried Potato Wedges](../../catalogue/recipes/f/fried-potato-wedges.md)
+- [Agnolotti Pasta Soup (Agnolotti in Brodo)](../../catalogue/recipes/a/agnolotti-pasta-soup-agnolotti-in-brodo.md)
+- [Cappelletti Pasta Soup (Cappelletti in Brodo)](../../catalogue/recipes/c/cappelletti-pasta-soup-cappelletti-in-brodo.md)
+- [English Pea Salad](../../catalogue/recipes/e/english-pea-salad.md)
+- [Homemade Fines Herbes](../../catalogue/recipes/h/homemade-fines-herbes.md)
+- [Kashkaval Pane (Bulgarian Fried Cheese)](../../catalogue/recipes/k/kashkaval-pane-bulgarian-fried-cheese.md)
+- [Garlic Parsley Dressing](../../catalogue/recipes/g/garlic-parsley-dressing.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

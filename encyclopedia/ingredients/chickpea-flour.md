@@ -1,0 +1,78 @@
+# chickpea flour
+
+*kikkererwtenmeel*, grain, pasta and bread. 
+
+## Goes with
+
+- **[curry leaf](../ingredients/curry-leaf.md)**: 5 of our 24 recipes with chickpea flour have it, 23.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[asafoetida](../ingredients/asafoetida.md)**: 4 of our 24 recipes with chickpea flour have it, 22.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 24 recipes with chickpea flour have it, 14.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[chile powder](../ingredients/chile-powder.md)**: 5 of our 24 recipes with chickpea flour have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[ghee](../ingredients/ghee.md)**: 4 of our 24 recipes with chickpea flour have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[turmeric](../ingredients/turmeric.md)**: 8 of our 24 recipes with chickpea flour have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 4 of our 24 recipes with chickpea flour have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cilantro](../ingredients/cilantro.md)**: 7 of our 24 recipes with chickpea flour have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cumin](../ingredients/cumin.md)**: 6 of our 24 recipes with chickpea flour have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[ginger](../ingredients/ginger.md)**: 3 of our 24 recipes with chickpea flour have it, 2.8 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 24 recipes with chickpea flour have it, 2.4 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 3 of our 24 recipes with chickpea flour have it, 2.2 times as often as by chance
+- **[ajwain](../ingredients/ajwain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); not in our own recipes
+- **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[rice flour](../ingredients/rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[nutritional yeast](../ingredients/nutritional-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+
+## Cuisines that use it most
+
+- [indian](../cuisines/indian.md): in 12 of 179 recipes
+
+## Nutrition per 100 g
+
+Chick pea flour (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 22.4 g |
+| Fat | 6.69 g |
+| Saturated fat | 0.69 g |
+| Carbohydrate | 47 g |
+| Sugars | 10.9 g |
+| Fibre | 10.8 g |
+| Salt | 0.16 g |
+| Calcium | 45 mg |
+| Iron | 4.86 mg |
+| Magnesium | 166 mg |
+| Potassium | 846 mg |
+| Zinc | 2.81 mg |
+| Vitamin A | 2.08 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.83 mg |
+| Vitamin K1 | 9.1 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.49 mg |
+| Vitamin B2 | 0.11 mg |
+| Vitamin B3 | 1.76 mg |
+| Vitamin B6 | 0.49 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9580. A nutrient that is not listed is not known.
+
+## Recipes (24)
+
+- [Mandoca (Fried Breaded Pepper)](../../catalogue/recipes/m/mandoca-fried-breaded-pepper.md)
+- [Calentita (Gibraltarian Chickpea Bread)](../../catalogue/recipes/c/calentita-gibraltarian-chickpea-bread.md)
+- [Chickpea Flour Dessert (Mysore Pak)](../../catalogue/recipes/c/chickpea-flour-dessert-mysore-pak.md)
+- [Faina (Chickpea Flatbread)](../../catalogue/recipes/f/faina-chickpea-flatbread.md)
+- [Socca (Italian Chickpea Flatbread)](../../catalogue/recipes/s/socca-italian-chickpea-flatbread.md)
+- [Deep Fried Chickpea Dough with Lemon (Panissa)](../../catalogue/recipes/d/deep-fried-chickpea-dough-with-lemon-panissa.md)
+- [Deep Fried Wheat and Chickpea Flour Dough Balls (Muthiya)](../../catalogue/recipes/d/deep-fried-wheat-and-chickpea-flour-dough-balls-muthiya.md)
+- [Sindhi Chickpea Confection](../../catalogue/recipes/s/sindhi-chickpea-confection.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

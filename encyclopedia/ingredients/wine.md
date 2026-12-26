@@ -1,0 +1,65 @@
+# wine
+
+*wijn*, drink and liquid. 
+
+## Safety
+
+- allergen: contains sulphite
+
+## Goes with
+
+- **[cider](../ingredients/cider.md)**: 3 of our 7 recipes with wine have it, 261.9 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 7 recipes with wine have it, 112.3 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 7 recipes with wine have it, 87.3 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 7 recipes with wine have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 7 recipes with wine have it, 11.6 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 7 recipes with wine have it, 11.5 times as often as by chance
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## Nutrition per 100 g
+
+Wine (average) (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.16 g |
+| Fat | below 0.3 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 0.96 g |
+| Sugars | 0.83 g |
+| Fibre | below 0.61 g |
+| Salt | 0.61 g |
+| Calcium | 7.71 mg |
+| Iron | 0.47 mg |
+| Magnesium | 9.22 mg |
+| Potassium | 101 mg |
+| Zinc | 0.17 mg |
+| Iodine | 1.59 µg |
+| Selenium | 1.31 µg |
+| Vitamin A | 0.94 µg |
+| Vitamin D | below 0.061 µg |
+| Vitamin E | below 0.061 mg |
+| Vitamin K1 | below 0.14 µg |
+| Vitamin C | below 1.27 mg |
+| Vitamin B1 | 0.015 mg |
+| Vitamin B2 | 0.016 mg |
+| Vitamin B3 | 0.098 mg |
+| Vitamin B6 | 0.036 mg |
+| Vitamin B12 | trace |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 5210. A nutrient that is not listed is not known.
+
+## Recipes (7)
+
+- [Egg Noodles I](../../catalogue/recipes/e/egg-noodles-i.md)
+- [Soy Sauce Chicken](../../catalogue/recipes/s/soy-sauce-chicken.md)
+- [Mince Pie with Meat I](../../catalogue/recipes/m/mince-pie-with-meat-i.md)
+- [Classic Mince Pies](../../catalogue/recipes/c/classic-mince-pies.md)
+- [Mince Pie Tartlets with Pork](../../catalogue/recipes/m/mince-pie-tartlets-with-pork.md)
+- [Tonkotsu Ramen](../../catalogue/recipes/t/tonkotsu-ramen.md)
+- [Hallaca (Venezuelan Stuffed Corn Dough)](../../catalogue/recipes/h/hallaca-venezuelan-stuffed-corn-dough.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -6,6 +6,7 @@ license: "CC BY-SA 4.0"
 category: "Chicken recipes"
 allergens_found: ["milk", "fish"]
 quality: "B"
+check: ["poultry-below-75C"]
 ---
 
 # Maple Glazed Chicken Breasts

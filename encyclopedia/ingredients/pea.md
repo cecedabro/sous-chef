@@ -1,0 +1,101 @@
+# pea
+
+*doperwt*, vegetable. 
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| boiled | 15 | 2 | 1 | 5 | 4 | 8 |
+| tinned | 15 | 2 | 1 | 6 | 11 | 9 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[tuna](../ingredients/tuna.md)**: 3 of our 48 recipes with pea have it, 32.7 times as often as by chance
+- **[corn](../ingredients/corn.md)**: 9 of our 48 recipes with pea have it, 14.0 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 48 recipes with pea have it, 12.7 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 3 of our 48 recipes with pea have it, 8.8 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 25 of our 48 recipes with pea have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[chickpea](../ingredients/chickpea.md)**: 3 of our 48 recipes with pea have it, 7.4 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 4 of our 48 recipes with pea have it, 6.4 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 10 of our 48 recipes with pea have it, 6.3 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 5 of our 48 recipes with pea have it, 5.5 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 48 recipes with pea have it, 5.2 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 48 recipes with pea have it, 5.0 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 3 of our 48 recipes with pea have it, 4.9 times as often as by chance
+- **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[risotto rice](../ingredients/risotto-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[cashew](../ingredients/cashew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[bell pepper](../ingredients/bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[asparagus](../ingredients/asparagus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
+
+## In threes
+
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [pea](../ingredients/pea.md): 9 recipes
+- [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md) + [potato](../ingredients/potato.md): 9 recipes
+- [carrot](../ingredients/carrot.md) + [corn](../ingredients/corn.md) + [pea](../ingredients/pea.md): 5 recipes
+- [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md) + [tomato](../ingredients/tomato.md): 5 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md): 4 recipes
+- [carrot](../ingredients/carrot.md) + [cumin](../ingredients/cumin.md) + [pea](../ingredients/pea.md): 4 recipes
+
+## Cuisines that use it most
+
+- [indian](../cuisines/indian.md): in 5 of 179 recipes
+- [american](../cuisines/american.md): in 12 of 491 recipes
+- [italian](../cuisines/italian.md): in 3 of 136 recipes
+
+## Nutrition per 100 g
+
+Garden peas, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 5.42 g |
+| Fat | 0.4 g |
+| Saturated fat | 0.071 g |
+| Carbohydrate | 11.4 g |
+| Sugars | 5.67 g |
+| Fibre | 5.1 g |
+| Salt | 0.013 g |
+| Calcium | 25 mg |
+| Iron | 1.47 mg |
+| Magnesium | 33 mg |
+| Potassium | 244 mg |
+| Zinc | 1.24 mg |
+| Iodine | 1.05 µg |
+| Selenium | 0.74 µg |
+| Vitamin A | 37.4 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.13 mg |
+| Vitamin K1 | 24.8 µg |
+| Vitamin C | 40 mg |
+| Vitamin B1 | 0.27 mg |
+| Vitamin B2 | 0.13 mg |
+| Vitamin B3 | 2.09 mg |
+| Vitamin B6 | 0.17 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20072. A nutrient that is not listed is not known.
+
+## Recipes (48)
+
+- [Soup alla Lombarda](../../catalogue/recipes/s/soup-alla-lombarda.md)
+- [Tuna Rice Casserole](../../catalogue/recipes/t/tuna-rice-casserole.md)
+- [Neapolitan Soup](../../catalogue/recipes/n/neapolitan-soup.md)
+- [Ensalada Rusa (Uruguayan Potato Salad)](../../catalogue/recipes/e/ensalada-rusa-uruguayan-potato-salad.md)
+- [Irio (Kenyan Mashed Potatoes with Veggies)](../../catalogue/recipes/i/irio-kenyan-mashed-potatoes-with-veggies.md)
+- [Russian Salad](../../catalogue/recipes/r/russian-salad.md)
+- [Cazuela Gallega (Egg, Ham, and Cheese Casserole)](../../catalogue/recipes/c/cazuela-gallega-egg-ham-and-cheese-casserole.md)
+- [Double Pea Soup](../../catalogue/recipes/d/double-pea-soup.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

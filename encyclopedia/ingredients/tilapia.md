@@ -1,0 +1,67 @@
+# tilapia
+
+*tilapia*, fish. Family: tilapia → fish.
+
+## Safety
+
+- heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- allergen: contains fish
+- eaten raw: frozen first, 24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish ([European Union](https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx))
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| fried | 6 | 5 | 1 | 15 | 12 | 21 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[old bay seasoning](../ingredients/old-bay-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+
+## Nutrition per 100 g
+
+Tilapia, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 18.1 g |
+| Fat | 2.13 g |
+| Saturated fat | 0.56 g |
+| Carbohydrate | trace |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.071 g |
+| Calcium | 8.16 mg |
+| Iron | 0.27 mg |
+| Magnesium | 25.4 mg |
+| Potassium | 282 mg |
+| Zinc | 0.32 mg |
+| Iodine | 6.38 µg |
+| Selenium | 17.8 µg |
+| Vitamin A | 1 µg |
+| Vitamin D | 19.6 µg |
+| Vitamin E | 0.93 mg |
+| Vitamin K1 | 1.3 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | below 0.04 mg |
+| Vitamin B2 | 0.051 mg |
+| Vitamin B3 | 3.28 mg |
+| Vitamin B6 | 0.23 mg |
+| Folate (B9) | 24 µg |
+| Vitamin B12 | 1.07 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 27019. A nutrient that is not listed is not known.
+
+## Recipes (5)
+
+- [Parmesan Encrusted Tilapia](../../catalogue/recipes/p/parmesan-encrusted-tilapia.md)
+- [Baked Tilapia with White Wine](../../catalogue/recipes/b/baked-tilapia-with-white-wine.md)
+- [Chipotle Fish n' Chips](../../catalogue/recipes/c/chipotle-fish-n-chips.md)
+- [Palaver Sauce](../../catalogue/recipes/p/palaver-sauce.md)
+- [Cioppino (Italian Seafood Stew)](../../catalogue/recipes/c/cioppino-italian-seafood-stew.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

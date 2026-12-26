@@ -7,7 +7,7 @@ cuisines: ["american"]
 category: "Duck recipes"
 servings: "3–4"
 quality: "A"
-check: ["washing-raw-poultry"]
+check: ["washing-raw-poultry", "poultry-below-75C"]
 ---
 
 # Long Island Roast Duckling with Citrus

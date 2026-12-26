@@ -15,6 +15,7 @@ drain:     {heat: none, words: [drain, strain, squeeze, sift, sieve]}
 soak:      {heat: none, words: [soak]}
 marinate:  {heat: none, words: [marinate, brine]}
 coat:      {heat: none, words: [dredge, dip, brush, baste]}
+dry:       {heat: none, words: [pat]}
 rest:      {heat: none, words: [rest, stand, rise, prove, proof]}
 chill:     {heat: none, words: [chill, refrigerate, freeze]}
 boil:      {heat: wet, words: [boil, blanch, parboil]}

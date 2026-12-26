@@ -50,6 +50,12 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 43 | 2026-12-26 | The AI may play with the whole sandbox, from safe to crazy, and gives personal nudges | His idea | Agreed, design in [07](07-sandbox.md) |
 | 44 | 2026-12-26 | No calculated "how salty is this dish" number | Tested: bread with honey is 65 sweet, the calculation says 24 | Proposed |
 | 45 | 2026-12-26 | In a nudge the engine decides what is true, the AI only words it. Historical dishes need a real source, or say "inspired by" | Otherwise it becomes nice-sounding nonsense | Proposed |
+| 46 | 2026-12-26 | Safety gets its own folder, [safety/](../safety/README.md), with official sources only: Dutch first, then EU. No USDA | His words: "use real confirmed sources, I prefer dutch and european regulatory things" | Agreed |
+| 47 | 2026-12-26 | No more work on scores and percentages for recipes. What exists of 42 stays | His words: "we dont need to nerd out on random scores" | Agreed, narrows 42 |
+| 48 | 2026-12-26 | The encyclopedia of spice combinations and flavour mixes comes first, to learn from and for the AI | His wish | Agreed, first version built |
+| 49 | 2026-12-26 | Every ingredient has a nutrient profile in the data model. No match = "not known" | His wish | Agreed. 420 of 776 filled, from the French CIQUAL table |
+| 50 | 2026-12-26 | Wild herbs and weeds ("onkruid") are part of the ingredient list | His wish | Agreed, 54 plants |
+| 51 | 2026-12-26 | The app never tells you a wild plant is the right one, and never suggests comfrey, borage, cow parsley or hogweed | Mistakes can kill; NVIC and BfR warn for it | Proposed |
 
 ## Still open
 
@@ -67,5 +73,5 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 |---|---|
 | 0. Mock-up | Version 3 in [mockup/](../mockup/README.md): the drawn kitchen in five art styles. After five wilder styles with real examples his shortlist is old master, woodblock print or realistic |
 | 1. Foundation | Ingredient list: first version, 86% of lines matched with confidence, goal 95%. The rest not started |
-| Engine | Outline agreed. Built: data layout, taste database, analysis and ideas in the terminal. Next: rules and safety, the salmon evening |
+| Engine | Built: data layout, taste, nutrition, safety rules, the salmon evening (step B), ideas, [encyclopedia](../encyclopedia/README.md). Next: bread as the second test (step C) |
 | 2 to 7 | Not started |

@@ -1,0 +1,59 @@
+# panko
+
+*panko*, grain, pasta and bread. Family: panko → breadcrumbs.
+
+## Safety
+
+- allergen: contains gluten
+
+## Goes with
+
+- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 6 recipes with panko have it, 4.3 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 3 of our 6 recipes with panko have it, 2.6 times as often as by chance
+- **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## Nutrition per 100 g
+
+Breadcrumbs (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Protein | 9.41 g |
+| Fat | 1.6 g |
+| Saturated fat | 0.46 g |
+| Carbohydrate | 74.3 g |
+| Sugars | 4.29 g |
+| Fibre | 5.4 g |
+| Salt | 0.72 g |
+| Calcium | 26.8 mg |
+| Iron | 1.1 mg |
+| Magnesium | 31.3 mg |
+| Potassium | 208 mg |
+| Zinc | 0.81 mg |
+| Iodine | below 2.5 µg |
+| Selenium | 2 µg |
+| Vitamin A | 9.25 µg |
+| Vitamin D | trace |
+| Vitamin E | below 0.1 mg |
+| Vitamin K1 | 0.28 µg |
+| Vitamin C | below 2 mg |
+| Vitamin B1 | 0.18 mg |
+| Vitamin B2 | below 0.1 mg |
+| Vitamin B3 | 0.2 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (B9) | 4.3 µg |
+| Vitamin B12 | below 0.1 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 7500. A nutrient that is not listed is not known.
+
+## Recipes (6)
+
+- [Crispy Salmon](../../catalogue/recipes/c/crispy-salmon.md)
+- [Crispy Breaded Burgers](../../catalogue/recipes/c/crispy-breaded-burgers.md)
+- [Salmon Cakes](../../catalogue/recipes/s/salmon-cakes.md)
+- [Tonkatsu](../../catalogue/recipes/t/tonkatsu.md)
+- [Grilled Mesquite Meatloaf](../../catalogue/recipes/g/grilled-mesquite-meatloaf.md)
+- [Spicy Crab Cakes](../../catalogue/recipes/s/spicy-crab-cakes.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

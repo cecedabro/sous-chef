@@ -1,0 +1,72 @@
+# cheese
+
+*kaas*, dairy and egg. 
+
+## Safety
+
+- allergen: contains milk
+
+## Goes with
+
+- **[macaroni](../ingredients/macaroni.md)**: 3 of our 60 recipes with cheese have it, 18.3 times as often as by chance
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 60 recipes with cheese have it, 9.7 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 60 recipes with cheese have it, 8.7 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 3 of our 60 recipes with cheese have it, 7.1 times as often as by chance
+- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 3 of our 60 recipes with cheese have it, 7.1 times as often as by chance
+- **[black olive](../ingredients/black-olive.md)**: 3 of our 60 recipes with cheese have it, 7.1 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 7 of our 60 recipes with cheese have it, 5.9 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 3 of our 60 recipes with cheese have it, 5.6 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 6 of our 60 recipes with cheese have it, 5.2 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 7 of our 60 recipes with cheese have it, 5.2 times as often as by chance
+- **[bread](../ingredients/bread.md)**: 3 of our 60 recipes with cheese have it, 4.4 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 5 of our 60 recipes with cheese have it, 4.2 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+
+## Cuisines that use it most
+
+- [british](../cuisines/british.md): in 3 of 82 recipes
+
+## Nutrition per 100 g
+
+Cheese (average) (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 21.1 g |
+| Fat | 26.3 g |
+| Saturated fat | 18 g |
+| Carbohydrate | 0.71 g |
+| Sugars | 0.42 g |
+| Fibre | 0.015 g |
+| Salt | 1.44 g |
+| Calcium | 553 mg |
+| Iron | 0.23 mg |
+| Magnesium | 25.3 mg |
+| Potassium | 129 mg |
+| Zinc | 2.63 mg |
+| Iodine | 24 µg |
+| Selenium | 7.44 µg |
+| Vitamin D | 0.35 µg |
+| Vitamin E | 0.55 mg |
+| Vitamin B1 | 0.032 mg |
+| Vitamin B2 | 0.43 mg |
+| Vitamin B3 | 1.56 mg |
+| Vitamin B6 | 0.14 mg |
+| Folate (B9) | 53.7 µg |
+| Vitamin B12 | 1.32 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 12999. A nutrient that is not listed is not known.
+
+## Recipes (60)
+
+- [Cheese and Crackers](../../catalogue/recipes/c/cheese-and-crackers.md)
+- [Fruity Cheese Dogs](../../catalogue/recipes/f/fruity-cheese-dogs.md)
+- [Gyuveche (Bulgarian Casserole) II](../../catalogue/recipes/g/gyuveche-bulgarian-casserole-ii.md)
+- [Nigerian Cheesy Sausage Masa](../../catalogue/recipes/n/nigerian-cheesy-sausage-masa.md)
+- [Nuked Nachos](../../catalogue/recipes/n/nuked-nachos.md)
+- [Cornmeal Pancakes (Arepa)](../../catalogue/recipes/c/cornmeal-pancakes-arepa.md)
+- [Crab and Corn Salad](../../catalogue/recipes/c/crab-and-corn-salad.md)
+- [Eton Mess Easter Sharing Eggs](../../catalogue/recipes/e/eton-mess-easter-sharing-eggs.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

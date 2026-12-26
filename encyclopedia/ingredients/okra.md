@@ -1,0 +1,79 @@
+# okra
+
+*okra*, vegetable. 
+
+## Goes with
+
+- **[eggplant](../ingredients/eggplant.md)**: 6 of our 27 recipes with okra have it, 24.0 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 27 recipes with okra have it, 22.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[palm oil](../ingredients/palm-oil.md)**: 7 of our 27 recipes with okra have it, 13.4 times as often as by chance
+- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 27 recipes with okra have it, 12.7 times as often as by chance
+- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 27 recipes with okra have it, 12.3 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 5 of our 27 recipes with okra have it, 10.1 times as often as by chance
+- **[ground ginger](../ingredients/ground-ginger.md)**: 4 of our 27 recipes with okra have it, 9.1 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 3 of our 27 recipes with okra have it, 8.0 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 5 of our 27 recipes with okra have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 7 of our 27 recipes with okra have it, 7.0 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 27 recipes with okra have it, 6.9 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 27 recipes with okra have it, 6.1 times as often as by chance
+- **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[black eyed pea](../ingredients/black-eyed-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[cajun seasoning](../ingredients/cajun-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[bean](../ingredients/bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[smoked sausage](../ingredients/smoked-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+
+## In threes
+
+- [canned tomato](../ingredients/canned-tomato.md) + [carrot](../ingredients/carrot.md) + [okra](../ingredients/okra.md): 4 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [okra](../ingredients/okra.md) + [tomato paste](../ingredients/tomato-paste.md): 4 recipes
+- [eggplant](../ingredients/eggplant.md) + [okra](../ingredients/okra.md) + [tomato](../ingredients/tomato.md): 4 recipes
+- [ground ginger](../ingredients/ground-ginger.md) + [okra](../ingredients/okra.md) + [tomato](../ingredients/tomato.md): 4 recipes
+- [ground ginger](../ingredients/ground-ginger.md) + [okra](../ingredients/okra.md) + [tomato paste](../ingredients/tomato-paste.md): 4 recipes
+- [okra](../ingredients/okra.md) + [paprika](../ingredients/paprika.md) + [tomato](../ingredients/tomato.md): 4 recipes
+
+## Nutrition per 100 g
+
+Okra, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.93 g |
+| Fat | 0.19 g |
+| Saturated fat | 0.026 g |
+| Carbohydrate | 3.8 g |
+| Sugars | 1.48 g |
+| Fibre | 3.2 g |
+| Salt | 0.018 g |
+| Calcium | 82 mg |
+| Iron | 0.62 mg |
+| Magnesium | 57 mg |
+| Potassium | 299 mg |
+| Zinc | 0.58 mg |
+| Vitamin A | 34.7 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.27 mg |
+| Vitamin K1 | 31.3 µg |
+| Vitamin C | 23 mg |
+| Vitamin B1 | 0.2 mg |
+| Vitamin B2 | 0.06 mg |
+| Vitamin B3 | 1 mg |
+| Vitamin B6 | 0.22 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 58100. A nutrient that is not listed is not known.
+
+## Recipes (27)
+
+- [Fried Okra](../../catalogue/recipes/f/fried-okra.md)
+- [Superkanja (Gambian Okra Stew)](../../catalogue/recipes/s/superkanja-gambian-okra-stew.md)
+- [Dumboy and Pepper Soup](../../catalogue/recipes/d/dumboy-and-pepper-soup.md)
+- [Lamb and Okra Stew (Khoresht Bamiye)](../../catalogue/recipes/l/lamb-and-okra-stew-khoresht-bamiye.md)
+- [Spicy Fried Okra](../../catalogue/recipes/s/spicy-fried-okra.md)
+- [Okra Plantain Porridge](../../catalogue/recipes/o/okra-plantain-porridge.md)
+- [Otong Soup](../../catalogue/recipes/o/otong-soup.md)
+- [Egyptian Okra](../../catalogue/recipes/e/egyptian-okra.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

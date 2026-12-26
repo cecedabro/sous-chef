@@ -11,7 +11,9 @@ converted by a script, not written by an AI. Only the README pages, [safety.md](
 | Ingredients | 661 pages |
 | Techniques and theory | 122 pages |
 | Guides and equipment | 269 pages |
-| Classic cookbooks | 12 full texts |
+| Classic cookbooks | 14 full texts, two of them medieval |
+| Spice mixes and flavour bases | [mixes/](mixes/README.md) |
+| Wild herbs and weeds | [wild/](wild/README.md) |
 
 ## Where to start
 
@@ -25,7 +27,8 @@ converted by a script, not written by an AI. Only the README pages, [safety.md](
 | Classic French sauces and stocks | [Escoffier](books/a-guide-to-modern-cookery.txt) |
 | Indonesian and Dutch East Indies cooking | [Catenius-van der Meijden](books/nieuw-volledig-oost-indisch-kookboek.txt), in Dutch |
 | Substitutions and units | [guides/substitutions.md](guides/substitutions.md), [guides/units-of-measurement.md](guides/units-of-measurement.md) |
-| Safe temperatures | [safety.md](safety.md) |
+| Safe temperatures | [safety/](../safety/README.md) |
+| Medieval English and French court cooking | [The Forme of Cury](books/the-forme-of-cury.txt), [Le Viandier](books/le-viandier-de-taillevent.txt) |
 
 ## How good is it?
 

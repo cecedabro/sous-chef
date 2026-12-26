@@ -1,0 +1,65 @@
+# garlic paste
+
+*knoflookpasta*, vegetable. 
+
+## Goes with
+
+- **[ginger paste](../ingredients/ginger-paste.md)**: 11 of our 15 recipes with garlic paste have it, 168.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.85)
+- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 15 recipes with garlic paste have it, 53.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[chile powder](../ingredients/chile-powder.md)**: 8 of our 15 recipes with garlic paste have it, 25.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 15 recipes with garlic paste have it, 23.3 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 11 of our 15 recipes with garlic paste have it, 19.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[ghee](../ingredients/ghee.md)**: 4 of our 15 recipes with garlic paste have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cardamom](../ingredients/cardamom.md)**: 4 of our 15 recipes with garlic paste have it, 13.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 15 recipes with garlic paste have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[cumin](../ingredients/cumin.md)**: 10 of our 15 recipes with garlic paste have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 15 recipes with garlic paste have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cilantro](../ingredients/cilantro.md)**: 8 of our 15 recipes with garlic paste have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[chicken](../ingredients/chicken.md)**: 4 of our 15 recipes with garlic paste have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
+- **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
+- **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
+- **[cream](../ingredients/cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[lamb](../ingredients/lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[urad dal](../ingredients/urad-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[bell pepper](../ingredients/bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+
+## In threes
+
+- [chile powder](../ingredients/chile-powder.md) + [garlic paste](../ingredients/garlic-paste.md) + [turmeric](../ingredients/turmeric.md): 8 recipes
+- [cumin](../ingredients/cumin.md) + [garlic paste](../ingredients/garlic-paste.md) + [ginger paste](../ingredients/ginger-paste.md): 8 recipes
+- [cumin](../ingredients/cumin.md) + [garlic paste](../ingredients/garlic-paste.md) + [turmeric](../ingredients/turmeric.md): 8 recipes
+- [garlic paste](../ingredients/garlic-paste.md) + [ginger paste](../ingredients/ginger-paste.md) + [turmeric](../ingredients/turmeric.md): 8 recipes
+- [garam masala](../ingredients/garam-masala.md) + [garlic paste](../ingredients/garlic-paste.md) + [turmeric](../ingredients/turmeric.md): 7 recipes
+- [chile powder](../ingredients/chile-powder.md) + [garam masala](../ingredients/garam-masala.md) + [garlic paste](../ingredients/garlic-paste.md): 6 recipes
+
+## In spice mixes and flavour bases
+
+[Harissa](../mixes/w-harissa.md), [Pilpelchuma](../mixes/w-pilpelchuma.md)
+
+## Cuisines that use it most
+
+- [indian](../cuisines/indian.md): in 9 of 179 recipes
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition table.
+
+## Recipes (15)
+
+- [Pickled Green Mango (Aavakaaya)](../../catalogue/recipes/p/pickled-green-mango-aavakaaya.md)
+- [Egg Rice](../../catalogue/recipes/e/egg-rice.md)
+- [Chicken Karahi (Pakistani Chicken with Tomato and Peppers)](../../catalogue/recipes/c/chicken-karahi-pakistani-chicken-with-tomato-and-peppers.md)
+- [Chickpea Curry (Masaledaar Chole)](../../catalogue/recipes/c/chickpea-curry-masaledaar-chole.md)
+- [Khatti Dal (Spiced Tamarind Pigeon Peas)](../../catalogue/recipes/k/khatti-dal-spiced-tamarind-pigeon-peas.md)
+- [Malvani Chicken Curry](../../catalogue/recipes/m/malvani-chicken-curry.md)
+- [Mango and Yellow Split Pea Curry](../../catalogue/recipes/m/mango-and-yellow-split-pea-curry.md)
+- [Behari Kabab](../../catalogue/recipes/b/behari-kabab.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

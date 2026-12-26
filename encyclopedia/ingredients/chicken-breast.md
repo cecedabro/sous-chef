@@ -1,0 +1,88 @@
+# chicken breast
+
+*kipfilet*, meat. Family: chicken breast → chicken.
+
+## Safety
+
+- heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| fried | 6 | 7 | 1 | 13 | 18 | 29 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[croutons](../ingredients/croutons.md)**: 3 of our 76 recipes with chicken breast have it, 14.5 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 3 of our 76 recipes with chicken breast have it, 8.5 times as often as by chance
+- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 76 recipes with chicken breast have it, 6.9 times as often as by chance
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 76 recipes with chicken breast have it, 6.0 times as often as by chance
+- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 76 recipes with chicken breast have it, 4.5 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 12 of our 76 recipes with chicken breast have it, 4.3 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 76 recipes with chicken breast have it, 4.2 times as often as by chance
+- **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 76 recipes with chicken breast have it, 3.4 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 7 of our 76 recipes with chicken breast have it, 3.3 times as often as by chance
+- **[tomato sauce](../ingredients/tomato-sauce.md)**: 4 of our 76 recipes with chicken breast have it, 3.3 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 9 of our 76 recipes with chicken breast have it, 3.2 times as often as by chance
+- **[dijon mustard](../ingredients/dijon-mustard.md)**: 3 of our 76 recipes with chicken breast have it, 3.0 times as often as by chance
+- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
+## Cuisines that use it most
+
+- [italian](../cuisines/italian.md): in 7 of 136 recipes
+- [american](../cuisines/american.md): in 19 of 491 recipes
+
+## Nutrition per 100 g
+
+Chicken, breast, without skin, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 23.4 g |
+| Fat | 1.5 g |
+| Saturated fat | 0.44 g |
+| Carbohydrate | 0 g |
+| Sugars | trace |
+| Fibre | 0 g |
+| Salt | 0.11 g |
+| Calcium | 3.3 mg |
+| Iron | 0.33 mg |
+| Magnesium | 32 mg |
+| Potassium | 390 mg |
+| Zinc | 0.52 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 10.5 µg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | 0.36 mg |
+| Vitamin K1 | 1.3 µg |
+| Vitamin C | 4.89 mg |
+| Vitamin B1 | 0.12 mg |
+| Vitamin B2 | 0.052 mg |
+| Vitamin B3 | 10.7 mg |
+| Vitamin B6 | 0.41 mg |
+| Folate (B9) | 14.6 µg |
+| Vitamin B12 | 0.17 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 36017. A nutrient that is not listed is not known.
+
+## Recipes (76)
+
+- [Cola BBQ Chicken](../../catalogue/recipes/c/cola-bbq-chicken.md)
+- [Easy Onion Chicken](../../catalogue/recipes/e/easy-onion-chicken.md)
+- [Stuffed Grilled Chicken Breasts](../../catalogue/recipes/s/stuffed-grilled-chicken-breasts.md)
+- [Crunchy Baked Chicken](../../catalogue/recipes/c/crunchy-baked-chicken.md)
+- [French Onioned Chicken](../../catalogue/recipes/f/french-onioned-chicken.md)
+- [Kid-Friendly Pizza](../../catalogue/recipes/k/kid-friendly-pizza.md)
+- [Chicken Alfredo Pizza](../../catalogue/recipes/c/chicken-alfredo-pizza.md)
+- [Chicken with Paprika and Cream](../../catalogue/recipes/c/chicken-with-paprika-and-cream.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

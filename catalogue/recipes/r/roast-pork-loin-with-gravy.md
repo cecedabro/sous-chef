@@ -6,7 +6,7 @@ license: "CC BY-SA 4.0"
 category: "Meat recipes"
 allergens_found: ["gluten"]
 quality: "B"
-check: ["poultry-below-74C"]
+check: ["poultry-below-75C"]
 ---
 
 # Roast Pork Loin with Gravy

@@ -6,6 +6,7 @@ license: "CC BY-SA 4.0"
 cuisines: ["rwandan"]
 allergens_found: ["gluten"]
 quality: "A"
+check: ["poultry-below-75C"]
 ---
 
 # Akabenz (Rwandan Fried Chicken)

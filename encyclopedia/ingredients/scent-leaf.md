@@ -1,0 +1,29 @@
+# scent leaf
+
+*scentblad*, herb. 
+
+## Goes with
+
+- **[habanero](../ingredients/habanero.md)**: 3 of our 5 recipes with scent leaf have it, 71.0 times as often as by chance
+- **[crayfish](../ingredients/crayfish.md)**: 3 of our 5 recipes with scent leaf have it, 46.8 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 5 recipes with scent leaf have it, 41.3 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 5 recipes with scent leaf have it, 26.2 times as often as by chance
+
+## Cuisines that use it most
+
+- [nigerian](../cuisines/nigerian.md): in 5 of 152 recipes
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition table.
+
+## Recipes (5)
+
+- [Banga Rice](../../catalogue/recipes/b/banga-rice.md)
+- [Ator mboro](../../catalogue/recipes/a/ator-mboro.md)
+- [Native Jollof Spaghetti](../../catalogue/recipes/n/native-jollof-spaghetti.md)
+- [Obe Eja Kika (Nigerian Smoked Fish Stew)](../../catalogue/recipes/o/obe-eja-kika-nigerian-smoked-fish-stew.md)
+- [Native Jollof Rice](../../catalogue/recipes/n/native-jollof-rice.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

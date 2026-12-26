@@ -1,0 +1,57 @@
+# Wild herbs and weeds ("onkruid") that people eat. DRAFT by the AI: which plant, whether gardeners call it a weed, and which part is usual.
+# The article comes from Wikipedia and is in catalogue/wild. Danger, look-alikes and rules are NOT here but in safety/rules.yaml.
+# article: the Wikipedia page. weed: comes up by itself in Dutch gardens. part: what people usually use.
+stinging-nettle: {article: Urtica dioica, weed: true, part: "young tops, cooked"}
+dandelion: {article: Taraxacum officinale, weed: true, part: "young leaves, flowers, roasted root"}
+ground-elder: {article: Aegopodium podagraria, weed: true, part: "young leaves"}
+chickweed: {article: Stellaria media, weed: true, part: "tops"}
+ground-ivy: {article: Glechoma hederacea, weed: true, part: "a few leaves as seasoning"}
+garlic-mustard: {article: Alliaria petiolata, weed: true, part: "leaves"}
+wild-garlic: {article: Allium ursinum, weed: false, part: "leaves, flowers"}
+crow-garlic: {article: Allium vineale, weed: true, part: "leaves, small bulbs"}
+few-flowered-garlic: {article: Allium paradoxum, weed: true, part: "leaves"}
+ribwort-plantain: {article: Plantago lanceolata, weed: true, part: "young leaves, buds"}
+broadleaf-plantain: {article: Plantago major, weed: true, part: "young leaves"}
+purslane: {article: Portulaca oleracea, weed: true, part: "leaves and stems"}
+winter-purslane: {article: Claytonia perfoliata, weed: true, part: "leaves"}
+fat-hen: {article: Chenopodium album, weed: true, part: "young leaves, cooked"}
+gallant-soldier: {article: Galinsoga parviflora, weed: true, part: "leaves"}
+sorrel: {article: Rumex acetosa, weed: false, part: "leaves"}
+sheep-s-sorrel: {article: Rumex acetosella, weed: true, part: "a few leaves"}
+wood-sorrel: {article: Oxalis acetosella, weed: false, part: "a few leaves"}
+daisy: {article: Bellis perennis, weed: true, part: "flowers, young leaves"}
+yarrow: {article: Achillea millefolium, weed: true, part: "a few young leaves"}
+mugwort: {article: Artemisia vulgaris, weed: true, part: "buds as seasoning"}
+hairy-bittercress: {article: Cardamine hirsuta, weed: true, part: "leaves"}
+cuckooflower: {article: Cardamine pratensis, weed: false, part: "leaves, flowers"}
+shepherd-s-purse: {article: Capsella bursa-pastoris, weed: true, part: "young leaves"}
+white-dead-nettle: {article: Lamium album, weed: true, part: "flowers, young leaves"}
+red-dead-nettle: {article: Lamium purpureum, weed: true, part: "tops"}
+cleavers: {article: Galium aparine, weed: true, part: "young tops, cooked"}
+sweet-woodruff: {article: Galium odoratum, weed: false, part: "a little, dried, as flavouring"}
+red-clover: {article: Trifolium pratense, weed: true, part: "flowers"}
+common-mallow: {article: Malva sylvestris, weed: true, part: "leaves, flowers"}
+fireweed: {article: Epilobium angustifolium, weed: true, part: "young shoots, leaves for tea"}
+meadowsweet: {article: Filipendula ulmaria, weed: false, part: "flowers as flavouring"}
+elderflower: {article: Sambucus nigra, weed: false, part: "flowers"}
+elderberry: {article: Sambucus nigra, weed: false, part: "ripe berries, always cooked"}
+rose-hip: {article: Rosa canina, weed: false, part: "flesh without the hairy seeds"}
+blackberry: {article: Rubus fruticosus, weed: true, part: "berries"}
+sloe: {article: Prunus spinosa, weed: false, part: "berries"}
+hawthorn-berry: {article: Crataegus monogyna, weed: false, part: "flesh of the berries"}
+sea-buckthorn: {article: Hippophae rhamnoides, weed: false, part: "berries"}
+rowan-berry: {article: Sorbus aucuparia, weed: false, part: "berries, cooked"}
+chestnut: {article: Castanea sativa, weed: false, part: "nuts, cooked"}
+hazelnut: {article: Corylus avellana, weed: false, part: "nuts"}
+linden-blossom: {article: Tilia, weed: false, part: "blossom, young leaves"}
+glasswort: {article: Salicornia europaea, weed: false, part: "young tops"}
+sea-kale: {article: Crambe maritima, weed: false, part: "young shoots"}
+sea-beet: {article: Beta vulgaris subsp. maritima, weed: false, part: "leaves"}
+sea-aster: {article: Tripolium pannonicum, weed: false, part: "leaves"}
+hop-shoot: {article: Humulus lupulus, weed: true, part: "young shoots"}
+burdock: {article: Arctium lappa, weed: true, part: "root of the first year"}
+water-mint: {article: Mentha aquatica, weed: false, part: "leaves"}
+common-sow-thistle: {article: Sonchus oleraceus, weed: true, part: "young leaves"}
+nipplewort: {article: Lapsana communis, weed: true, part: "young leaves"}
+salad-burnet: {article: Sanguisorba minor, weed: false, part: "young leaves"}
+sweet-violet: {article: Viola odorata, weed: false, part: "flowers"}

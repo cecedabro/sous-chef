@@ -1,0 +1,66 @@
+# herring
+
+*haring*, fish. Family: herring → fish.
+
+## Safety
+
+- heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- allergen: contains fish
+- eaten raw: frozen first, 24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish ([European Union](https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx))
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| pickled | 4 | 73 | 3 | 18 | 36 | 39 |
+| salted | 3 | 11 | 2 | 40 | 50 | 58 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[beetroot](../ingredients/beetroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
+## Nutrition per 100 g
+
+Atlantic herring, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 17.7 g |
+| Fat | 11.7 g |
+| Saturated fat | 2.82 g |
+| Carbohydrate | 0 g |
+| Sugars | trace |
+| Fibre | 0 g |
+| Salt | 0.22 g |
+| Calcium | 61.6 mg |
+| Iron | 1.21 mg |
+| Magnesium | 27 mg |
+| Potassium | 342 mg |
+| Zinc | 0.79 mg |
+| Iodine | 54.1 µg |
+| Selenium | 31.2 µg |
+| Vitamin A | 38.1 µg |
+| Vitamin D | 10.7 µg |
+| Vitamin E | 1.21 mg |
+| Vitamin K1 | 0.45 µg |
+| Vitamin C | 0.75 mg |
+| Vitamin B1 | 0.035 mg |
+| Vitamin B2 | 0.24 mg |
+| Vitamin B3 | 3.95 mg |
+| Vitamin B6 | 0.38 mg |
+| Folate (B9) | 9.4 µg |
+| Vitamin B12 | 11.5 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 26011. A nutrient that is not listed is not known.
+
+## Recipes (2)
+
+- [Herring Soup](../../catalogue/recipes/h/herring-soup.md)
+- [Pickled Herring](../../catalogue/recipes/p/pickled-herring.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

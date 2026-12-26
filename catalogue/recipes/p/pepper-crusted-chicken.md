@@ -5,6 +5,7 @@ revision: 4510209
 license: "CC BY-SA 4.0"
 category: "Chicken recipes"
 quality: "B"
+check: ["poultry-below-75C"]
 ---
 
 # Pepper-Crusted Chicken

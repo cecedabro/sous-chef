@@ -6,7 +6,7 @@ license: "CC BY-SA 4.0"
 category: "Meat recipes"
 allergens_found: ["gluten", "milk", "egg"]
 quality: "B"
-check: ["poultry-below-74C"]
+check: ["poultry-below-75C"]
 ---
 
 # Meatballs with Honey Lime Sauce

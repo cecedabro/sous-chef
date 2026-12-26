@@ -1,0 +1,67 @@
+# kiwi
+
+*kiwi*, fruit. 
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| raw | 19 | 51 | 4 | 0 | 1 | 7 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[passion fruit](../ingredients/passion-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[papaya](../ingredients/papaya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[melon](../ingredients/melon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[nectarine](../ingredients/nectarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
+## Nutrition per 100 g
+
+Kiwi fruit, flesh without skin, with seeds, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.88 g |
+| Fat | 0.6 g |
+| Saturated fat | 0.13 g |
+| Carbohydrate | 11 g |
+| Sugars | 8.9 g |
+| Fibre | 2.4 g |
+| Salt | below 0.013 g |
+| Calcium | 29 mg |
+| Iron | 0.16 mg |
+| Magnesium | 12 mg |
+| Potassium | 290 mg |
+| Zinc | 0.12 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 3.17 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.96 mg |
+| Vitamin K1 | 16.6 µg |
+| Vitamin C | 81.9 mg |
+| Vitamin B1 | below 0.015 mg |
+| Vitamin B2 | 0.021 mg |
+| Vitamin B3 | 0.23 mg |
+| Vitamin B6 | 0.036 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 13021. A nutrient that is not listed is not known.
+
+## Recipes (2)
+
+- [Kiwi and Asian Pear in Lemon Dressing](../../catalogue/recipes/k/kiwi-and-asian-pear-in-lemon-dressing.md)
+- [Fruit Cake](../../catalogue/recipes/f/fruit-cake.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

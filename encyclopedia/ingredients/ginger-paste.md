@@ -1,0 +1,61 @@
+# ginger paste
+
+*gemberpasta*, vegetable. 
+
+## Goes with
+
+- **[garlic paste](../ingredients/garlic-paste.md)**: 11 of our 16 recipes with ginger paste have it, 168.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.85)
+- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 16 recipes with ginger paste have it, 50.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 16 recipes with ginger paste have it, 21.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[chile powder](../ingredients/chile-powder.md)**: 7 of our 16 recipes with ginger paste have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[coconut](../ingredients/coconut.md)**: 3 of our 16 recipes with ginger paste have it, 19.6 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 9 of our 16 recipes with ginger paste have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[ghee](../ingredients/ghee.md)**: 4 of our 16 recipes with ginger paste have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 16 recipes with ginger paste have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 16 recipes with ginger paste have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[yogurt](../ingredients/yogurt.md)**: 3 of our 16 recipes with ginger paste have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 16 recipes with ginger paste have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[cumin](../ingredients/cumin.md)**: 9 of our 16 recipes with ginger paste have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
+- **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
+- **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[cream](../ingredients/cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
+- **[lamb](../ingredients/lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
+- **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[chickpea flour](../ingredients/chickpea-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+
+## In threes
+
+- [cumin](../ingredients/cumin.md) + [garlic paste](../ingredients/garlic-paste.md) + [ginger paste](../ingredients/ginger-paste.md): 8 recipes
+- [garlic paste](../ingredients/garlic-paste.md) + [ginger paste](../ingredients/ginger-paste.md) + [turmeric](../ingredients/turmeric.md): 8 recipes
+- [chile powder](../ingredients/chile-powder.md) + [ginger paste](../ingredients/ginger-paste.md) + [turmeric](../ingredients/turmeric.md): 7 recipes
+- [cumin](../ingredients/cumin.md) + [ginger paste](../ingredients/ginger-paste.md) + [turmeric](../ingredients/turmeric.md): 7 recipes
+- [chile powder](../ingredients/chile-powder.md) + [garlic paste](../ingredients/garlic-paste.md) + [ginger paste](../ingredients/ginger-paste.md): 6 recipes
+- [cilantro](../ingredients/cilantro.md) + [garlic paste](../ingredients/garlic-paste.md) + [ginger paste](../ingredients/ginger-paste.md): 6 recipes
+
+## Cuisines that use it most
+
+- [indian](../cuisines/indian.md): in 10 of 179 recipes
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition table.
+
+## Recipes (16)
+
+- [Pudina Hilsa (Bengali Fish with Mint)](../../catalogue/recipes/p/pudina-hilsa-bengali-fish-with-mint.md)
+- [Egg Rice](../../catalogue/recipes/e/egg-rice.md)
+- [Dum ka Qimah (Spiced Minced Meat)](../../catalogue/recipes/d/dum-ka-qimah-spiced-minced-meat.md)
+- [Basic Indian Tomato Gravy](../../catalogue/recipes/b/basic-indian-tomato-gravy.md)
+- [Coconut Chutney (South Indian)](../../catalogue/recipes/c/coconut-chutney-south-indian.md)
+- [Chickpea Curry (Masaledaar Chole)](../../catalogue/recipes/c/chickpea-curry-masaledaar-chole.md)
+- [Khatti Dal (Spiced Tamarind Pigeon Peas)](../../catalogue/recipes/k/khatti-dal-spiced-tamarind-pigeon-peas.md)
+- [Malvani Chicken Curry](../../catalogue/recipes/m/malvani-chicken-curry.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

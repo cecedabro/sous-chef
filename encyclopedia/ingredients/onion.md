@@ -1,0 +1,93 @@
+# onion
+
+*ui*, vegetable. 
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| raw | 9 | 8 | 31 | 3 | 3 | 3 |
+| boiled | 9 | 4 | 4 | 5 | 2 | 12 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[watercress](../ingredients/watercress.md)**: 3 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[scent leaf](../ingredients/scent-leaf.md)**: 5 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[salt pork](../ingredients/salt-pork.md)**: 5 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[lima bean](../ingredients/lima-bean.md)**: 5 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[lentil](../ingredients/lentil.md)**: 10 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[goat](../ingredients/goat.md)**: 7 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[culantro](../ingredients/culantro.md)**: 4 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[chicken carcass](../ingredients/chicken-carcass.md)**: 3 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[catfish](../ingredients/catfish.md)**: 3 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[black cardamom](../ingredients/black-cardamom.md)**: 4 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
+- **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 20 of our own recipes
+- **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[dill seed](../ingredients/dill-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 104 of our own recipes
+- **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+
+## In spice mixes and flavour bases
+
+[Awaze](../mixes/w-awaze.md), [Bouquet garni](../mixes/w-bouquet-garni.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Epis](../mixes/w-epis.md), [Hawaij](../mixes/w-hawaij.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mirepoix](../mixes/w-mirepoix.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Seasoned Pepper](../mixes/s-seasoned-pepper.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Sofrito](../mixes/w-sofrito.md), [Spice mix](../mixes/w-spice-mix.md), [Tandoori masala](../mixes/w-tandoori-masala.md), [Vadouvan](../mixes/w-vadouvan.md), [Vegeta (condiment)](../mixes/w-vegeta-condiment.md)
+
+## Cuisines that use it most
+
+- [ethiopian](../cuisines/ethiopian.md): in 28 of 36 recipes
+- [egyptian](../cuisines/egyptian.md): in 12 of 26 recipes
+- [spanish](../cuisines/spanish.md): in 11 of 26 recipes
+- [austrian](../cuisines/austrian.md): in 13 of 32 recipes
+- [nigerian](../cuisines/nigerian.md): in 58 of 152 recipes
+
+## Nutrition per 100 g
+
+Onion, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.1 g |
+| Fat | 0.62 g |
+| Saturated fat | 0.2 g |
+| Carbohydrate | 6.25 g |
+| Sugars | 4.8 g |
+| Fibre | 1.7 g |
+| Salt | 0.098 g |
+| Calcium | 25 mg |
+| Iron | 0.00019 mg |
+| Magnesium | 9 mg |
+| Potassium | 190 mg |
+| Zinc | 0.23 mg |
+| Iodine | below 10 µg |
+| Selenium | 2.3 µg |
+| Vitamin A | 2.08 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.02 mg |
+| Vitamin K1 | 0.35 µg |
+| Vitamin C | 3.9 mg |
+| Vitamin B1 | below 0.05 mg |
+| Vitamin B2 | below 0.05 mg |
+| Vitamin B3 | below 0.05 mg |
+| Vitamin B6 | 0.1 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20034. A nutrient that is not listed is not known.
+
+## Recipes (886)
+
+- [Sausage Sizzle](../../catalogue/recipes/s/sausage-sizzle.md)
+- [Gravy Cakes (Hartshorne)](../../catalogue/recipes/g/gravy-cakes-hartshorne.md)
+- [Browned Rice](../../catalogue/recipes/b/browned-rice.md)
+- [Bubble and Squeak](../../catalogue/recipes/b/bubble-and-squeak.md)
+- [Hash Browns](../../catalogue/recipes/h/hash-browns.md)
+- [Quick and Easy Queso Dip](../../catalogue/recipes/q/quick-and-easy-queso-dip.md)
+- [Quick Tomato Noodle Soup](../../catalogue/recipes/q/quick-tomato-noodle-soup.md)
+- [Salsa Fresca](../../catalogue/recipes/s/salsa-fresca.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -1,7 +1,7 @@
 # The engine: a proposal
 
 *26 December 2026. Status: outline agreed ("it looks solid"); state, goal and amounts added at his request; the taste layer in section 5 is
-being built, see [07](07-sandbox.md). The rules and safety checks are not built yet.*
+built, see [07](07-sandbox.md). Step B, the salmon evening, is **built**: `python3 -m engine check crispy-salmon`.*
 
 The engine is the part that knows ingredients, cooking methods, rules and recipes, and can reason with them. It has no
 screen and no AI. The app and the AI are both users of it.
@@ -47,7 +47,7 @@ The example was: *onion: type vegetable, max temperature x, synergy with x, y, z
 programming work, and the AI or a person cannot easily check it.
 
 **Maximum temperature depends on the situation.** An onion that should turn soft, brown or crisp needs three different heats. So it
-belongs to *ingredient + method + goal*. For safety it is a *minimum*, and it belongs to the family: fish, at least 63 °C inside.
+belongs to *ingredient + method + goal*. For safety it is a *minimum*, and it belongs to the family: fish, at least 60 °C inside.
 
 **Synergy is a link between two things, with evidence.** "Salmon goes with dill" can come from counting recipes, from a book or
 from your own cooking. Those are different kinds of proof and stay apart. One mixed score would be a black box.
@@ -61,7 +61,7 @@ how a nice-looking mess starts.
 |---|---|---|
 | **Ingredient** | What is it, and what family is it in? | salmon → oily fish → fish |
 | **Method** | What can you do to food, and what does that need? | fry: needs a pan and heat, usually fat |
-| **Fact** | What is true about it, according to whom? | fish: at least 63 °C inside, source: safety sheet |
+| **Fact** | What is true about it, according to whom? | fish: at least 60 °C inside, source: Voedingscentrum |
 | **Rule** | When this, then that | *if* you want browning, *then* dry it first |
 | **Link** | How do two things relate? | goes with, can replace, made from |
 | **Recipe** | What do you do, in which order? | steps that use ingredients or the result of earlier steps |
@@ -73,7 +73,7 @@ how a nice-looking mess starts.
 | **Amount** | The original words always stay. Grams are an estimate and say so | "half an onion", about 60 g, *estimate* |
 | **State** | Raw, dried, tinned, frozen, cooked; whole or sliced. It decides which facts count, and a method can change it | Dried kidney beans must be boiled, tinned ones are already cooked |
 | **Goal** | What you want to reach. It decides which rules count | soft, brown, crisp |
-| **Done when** | What you see, feel or measure | "flakes easily", 63 °C inside |
+| **Done when** | What you see, feel or measure | "flakes easily", 60 °C inside |
 
 An ingredient does not have a state by itself: *this* onion in *this* step does. A fact may say for which state it counts
 (`when: {state: dried}`). If a step does not say the state, a fact that needs one gives *unknown*, not "fine".
@@ -97,7 +97,7 @@ them as input. That way the knowledge can be rebuilt without touching anything o
 
 - Every fact has a source and a grade (A to D, as in [the research](01-what-makes-a-great-cook.md)).
 - A fact counts for the whole family below it. A more exact fact wins: "tuna" goes before "fish".
-- **Safety is the exception: the strictest one wins**, and an allergen can never disappear because of a more exact entry.
+- **Safety is the exception: the strictest one wins.** Something milder only counts if the source itself makes the exception (rosé steak), and then it is marked. An allergen can never disappear because of a more exact entry.
 - Missing means *unknown*. The engine never fills it in.
 
 ## 4. What it looks like
@@ -112,7 +112,7 @@ ingredients:
   lemon:      {name: {en: lemon, nl: citroen}}
 
 facts:
-  - {about: fish, what: safe_core_temp_c, value: 63, source: catalogue/safety.md, grade: A}
+  - {about: fish, what: safe_core_temp_c, value: 60, source: safety/rules.yaml, grade: A}
 
 recipe:
   id: pan-fried-salmon
@@ -184,14 +184,14 @@ def check_core_temperature(step, steps, ingredients, facts):
 And the answer explains itself:
 
 ```
-NOT OK  salmon: 55 °C planned, at least 63 °C needed
+NOT OK  salmon: 55 °C planned, at least 60 °C needed
         because: salmon is a kind of oily-fish is a kind of fish
-        because: fish: 63 °C
-        because: source: catalogue/safety.md, grade A
+        because: fish: 60 °C
+        because: source: safety/rules.yaml, grade A
 ```
 
 This example was run and gives exactly this answer. It is a sketch: the real version also reports "unknown" when no fact is found.
-Many people like salmon below 63 °C. The engine then says what the safety source says, and you choose. It does not hide it.
+Many people like salmon below 60 °C. The engine then says what the safety source says, and you choose. It does not hide it.
 
 ## 5. What tastes good together
 
@@ -301,7 +301,7 @@ For level 3 the AI makes a draft from the text, the code checks it, and you see 
 | Step | What | Done when |
 |---|---|---|
 | A | Word list and model on paper: this file, adjusted with you | You say yes |
-| B | **Salmon evening:** about 25 ingredients, 10 methods, 12 rules, 3 recipes | Questions 1, 3, 5, 6, 7, 8 and 9 answered with reasons |
+| B | **Salmon evening: done.** 3 recipes as exact steps, 7 cooking rules, the safety rules in [safety/](../safety/README.md) | Questions 1, 3, 5, 6, 7, 8 and 9 answered with reasons, in `tests/test_evening.py` |
 | C | **Something very different:** a stew or bread | It fits without rebuilding the model. If not, we repair the model now, while it is small |
 | D | Move over all 726 ingredients, plus links and swaps | The other questions work |
 | E | Tools for the AI, then the app | As in the [build plan](05-build-plan.md) |

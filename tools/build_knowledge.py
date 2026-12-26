@@ -10,6 +10,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from engine.matching import Matcher, ingredient_lines, key, load_list      # noqa: E402
+from engine import mixes                                                  # noqa: E402
 from engine.methods import Methods                                         # noqa: E402
 
 SCHEMA, DB = ROOT/'data/schema.sql', ROOT/'data/knowledge.db'
@@ -43,6 +44,45 @@ def add_taste(db):
         db.executemany('INSERT INTO taste_score VALUES (?,?,?,?,?)', [(r['Food_code'], s, float(r['m_'+s]), float(r['sd_'+s]) if r['sd_'+s] else None, int(r['no_'+s]) if r['no_'+s] else None) for s in SENSES if r['m_'+s] != ''])
     rows = csv.DictReader(l for l in (ROOT/f'data/links/{src}.csv').open(encoding='utf-8') if not l.startswith('#'))
     db.executemany('INSERT INTO taste_link VALUES (?,?,?)', [(r['ingredient'], r['state'], r['food_code']) for r in rows])
+
+def add_nutrition(db):
+    """The French CIQUAL table: all foods and nutrients, and the link to our ingredients."""
+    import openpyxl, warnings
+    warnings.simplefilter('ignore')         # openpyxl complains about the header of the original file
+    rows = list(openpyxl.load_workbook(SOURCES/'ciqual/ciqual-2025-en.xlsx', read_only=True).worksheets[0].iter_rows(values_only=True)); head = rows[0]
+    cols = {}
+    for n in range(9, 83):
+        text = ' '.join(head[n].replace('(vitamine E)(', '(').split()); m = re.match(r'(.*?) ?\((kJ|kcal|g|mg|µg) 100 ?m?g\)$', text)
+        if not m: sys.exit(f'CIQUAL: I cannot read the heading "{text}"')
+        cols[n] = (re.sub(r'[^a-z0-9]+', '-', f'{m[1]} {m[2] if m[2] in ("kJ", "kcal") else ""}'.lower()).strip('-'), m[1].rstrip(','), m[2])
+    db.executemany('INSERT INTO nutrient VALUES (?,?,?,?)', [(*c, n) for n, c in cols.items()])
+    for r in rows[1:]:
+        db.execute('INSERT INTO nutrition_food VALUES (?,?,?,?)', (str(r[6]), r[7], r[3], 'ciqual'))
+        for n, (i, _, _) in cols.items():
+            v = str(r[n] if r[n] is not None else '-').strip().replace(',', '.')
+            if v in ('-', ''): continue
+            note = 'trace' if v == 'traces' else 'below' if v.startswith('<') else None
+            db.execute('INSERT INTO nutrition_value VALUES (?,?,?,?)', (str(r[6]), i, 0 if note == 'trace' else float(v.lstrip('< ')), note))
+    links = csv.DictReader(l for l in (ROOT/'data/links/ciqual.csv').open(encoding='utf-8') if not l.startswith('#'))
+    db.executemany('INSERT INTO nutrition_link VALUES (?,?,?,?)', [(r['ingredient'], r['state'], r['food_code'], r['match']) for r in links])
+
+def add_mixes(db, alias):
+    """From our recipes (with amounts) and from the Wikipedia articles in catalogue/mixes (names only)."""
+    n = 0
+    for rid, title, file in db.execute("SELECT id, title, file FROM recipe WHERE category IN ('Spice mix recipes', 'Marinade recipes')").fetchall():
+        lines = db.execute("SELECT ingredient_id, text FROM recipe_line JOIN recipe_line_ingredient USING (recipe_id, pos) WHERE recipe_id = ? AND match = 'sure'", (rid,)).fetchall()
+        items = list(dict.fromkeys(i for i, _ in lines)); share = mixes.shares(lines); all_known = len({t for _, t in lines}) == db.execute('SELECT count(*) FROM recipe_line WHERE recipe_id = ?', (rid,)).fetchone()[0]
+        if len(items) < 2: continue
+        db.execute("INSERT INTO mix VALUES (?,?,'recipe',?,'wikibooks')", (rid, title, 'catalogue/' + file)); n += 1
+        db.executemany('INSERT INTO mix_ingredient VALUES (?,?,?)', [(rid, i, round(share[i], 4) if all_known and i in share else None) for i in items])
+    names, group = {a: i for (a, l), i in alias.items() if l == 'en'}, dict(db.execute('SELECT id, grp FROM ingredient'))
+    for f in sorted((ROOT/'catalogue/mixes').glob('*.md')):
+        if f.stem == 'README': continue
+        text = f.read_text(encoding='utf-8'); items = mixes.named_in(text, names, group)
+        if len(items) < 2: continue
+        db.execute("INSERT INTO mix VALUES (?,?,'article',?,'wikipedia-food')", ('w/' + f.stem, re.search(r'^# (.+)$', text, re.M)[1], f'catalogue/mixes/{f.name}')); n += 1
+        db.executemany('INSERT INTO mix_ingredient VALUES (?,?,NULL)', [('w/' + f.stem, i) for i in items])
+    print(f'{n} mixes')
 
 def main():
     cards = load_sources(); ing, alias, rel, allerg = load_list(); methods = Methods()
@@ -87,7 +127,7 @@ def main():
             k = (min(a, b), max(a, b)); best[k] = max(best.get(k, 0), float(e['score']))
     db.executemany("INSERT INTO pairing VALUES (?,?,'flavorgraph',?,NULL)", [(a, b, round(v, 4)) for (a, b), v in best.items()])
     print(f'FlavorGraph: {len(node)} of its names map to {len(set(node.values()))} ingredients, {len(best)} links')
-    add_taste(db)
+    add_taste(db); add_nutrition(db); add_mixes(db, alias)
     db.commit(); bad = db.execute('PRAGMA foreign_key_check').fetchall()
     if bad: sys.exit(f'broken links: {bad[:5]}')
     tot = sum(stat.values())

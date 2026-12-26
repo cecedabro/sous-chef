@@ -1,0 +1,74 @@
+# balsamic vinegar
+
+*balsamicoazijn*, sauce and condiment. Family: balsamic vinegar → vinegar.
+
+## Safety
+
+- allergen: may contain sulphite
+
+## Goes with
+
+- **[red wine](../ingredients/red-wine.md)**: 3 of our 20 recipes with balsamic vinegar have it, 12.0 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 20 recipes with balsamic vinegar have it, 10.2 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 4 of our 20 recipes with balsamic vinegar have it, 7.3 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 3 of our 20 recipes with balsamic vinegar have it, 6.1 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 3 of our 20 recipes with balsamic vinegar have it, 5.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 14 of our 20 recipes with balsamic vinegar have it, 4.5 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 20 recipes with balsamic vinegar have it, 3.3 times as often as by chance
+- **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[radicchio](../ingredients/radicchio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## In spice mixes and flavour bases
+
+[Balsamic Marinade](../mixes/b-balsamic-marinade.md), [Fred Steak Marinade](../mixes/f-fred-steak-marinade.md)
+
+## Cuisines that use it most
+
+- [italian](../cuisines/italian.md): in 4 of 136 recipes
+- [american](../cuisines/american.md): in 5 of 491 recipes
+
+## Nutrition per 100 g
+
+Vinegar, balsamic (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.69 g |
+| Fat | below 0.6 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 18 g |
+| Sugars | 18 g |
+| Fibre | 0.75 g |
+| Salt | 0.068 g |
+| Calcium | 18 mg |
+| Iron | 0.95 mg |
+| Magnesium | 12 mg |
+| Potassium | 160 mg |
+| Zinc | 0.12 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 0.21 µg |
+| Vitamin D | below 0.25 µg |
+| Vitamin K1 | below 0.8 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin B1 | below 0.015 mg |
+| Vitamin B2 | below 0.01 mg |
+| Vitamin B3 | below 0.1 mg |
+| Vitamin B6 | 1.71 mg |
+| Folate (B9) | 5.5 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11091. A nutrient that is not listed is not known.
+
+## Recipes (20)
+
+- [Balsamic Vinaigrette Salad Dressing](../../catalogue/recipes/b/balsamic-vinaigrette-salad-dressing.md)
+- [Balsamic Marinade](../../catalogue/recipes/b/balsamic-marinade.md)
+- [Caramelized Sweet and Sour Onion Marmalade](../../catalogue/recipes/c/caramelized-sweet-and-sour-onion-marmalade.md)
+- [Balsamic Steak and Brie Paninis](../../catalogue/recipes/b/balsamic-steak-and-brie-paninis.md)
+- [Mediterranean Grilled Tuna](../../catalogue/recipes/m/mediterranean-grilled-tuna.md)
+- [Caprese Salad](../../catalogue/recipes/c/caprese-salad.md)
+- [San Francisco style Scallop Ceviche](../../catalogue/recipes/s/san-francisco-style-scallop-ceviche.md)
+- [Balsamic Glaze](../../catalogue/recipes/b/balsamic-glaze.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

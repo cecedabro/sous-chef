@@ -1,0 +1,38 @@
+# Where the safety rules come from. Order of trust: law, then Dutch official advice, then other European agencies.
+# We store the link, the date and our own summary, not the text: the rights to the texts stay with the makers.
+eu-parasites:
+  {who: European Union, title: "Regulation (EU) 1276/2011, changing Regulation (EC) 853/2004", kind: law, read: 2026-12-26, url: "https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng"}
+eu-allergens:
+  {who: European Union, title: "Regulation (EU) 1169/2011, Annex II", kind: law, read: 2026-12-26, url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169"}
+vc-core-temperature:
+  {who: Voedingscentrum, title: "Hoe braad ik? (table with core temperatures)", kind: official advice, read: 2026-12-26, url: "https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx"}
+vc-heating:
+  {who: Voedingscentrum, title: "Veilig verhitten", kind: official advice, read: 2026-12-26, url: "https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx"}
+vc-fish:
+  {who: Voedingscentrum, title: "Vis en schaal- en schelpdieren", kind: official advice, read: 2026-12-26, url: "https://www.voedingscentrum.nl/encyclopedie/vis.aspx"}
+vc-parasites:
+  {who: Voedingscentrum, title: "Parasieten", kind: official advice, read: 2026-12-26, url: "https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx"}
+vc-eggs:
+  {who: Voedingscentrum, title: "Eieren", kind: official advice, read: 2026-12-26, url: "https://www.voedingscentrum.nl/encyclopedie/eieren.aspx"}
+vc-grains:
+  {who: Voedingscentrum, title: "Granen en graanproducten", kind: official advice, read: 2026-12-26, url: "https://www.voedingscentrum.nl/encyclopedie/granen-en-graanproducten.aspx"}
+vc-pulses:
+  {who: Voedingscentrum, title: "Peulvruchten", kind: official advice, read: 2026-12-26, url: "https://www.voedingscentrum.nl/encyclopedie/peulvruchten.aspx"}
+efsa-lectins:
+  {who: EFSA, title: "Lectins in food: undercooked beans pose health risk", kind: official advice, read: 2026-12-26, url: "https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa"}
+efsa-handling:
+  {who: EFSA, title: "Proper food handling (Safe2Eat)", kind: official advice, read: 2026-12-26, url: "https://www.efsa.europa.eu/en/safe2eat/proper-food-handling"}
+nvic-wild-garlic:
+  {who: NVIC, title: "Lekker pesto met wildgeplukte daslook, of was het toch iets anders?", kind: official advice, read: 2026-12-26, url: "https://nvic.umcutrecht.nl/nl/nieuws/lekker-pesto-met-wildgeplukte-daslook-of-was-het-toch-iets-anders"}
+rivm-fox-tapeworm:
+  {who: RIVM, title: "Vossenlintworm (Echinococcus multilocularis)", kind: official advice, read: 2026-12-26, url: "https://www.rivm.nl/echinokokkose/echinococcus-multilocularis"}
+vc-mushrooms:
+  {who: Voedingscentrum, title: "Eetbare paddenstoelen", kind: official advice, read: 2026-12-26, url: "https://www.voedingscentrum.nl/encyclopedie/paddenstoelen.aspx"}
+sbb-picking:
+  {who: Staatsbosbeheer, title: "Wildplukken in de gebieden van Staatsbosbeheer", kind: official advice, read: 2026-12-26, url: "https://www.staatsbosbeheer.nl/contact/toegangsregels/wildplukken"}
+bfr-poisonous-plants:
+  {who: BfR, title: "Poisonous plants: how to protect yourself (FAQ)", kind: official advice, read: 2026-12-26, url: "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/poisonous-plants-how-to-protect-yourself-and-what-to-do-in-case-of-poisoning/"}
+bfr-pa-herbs:
+  {who: BfR, title: "Opinion 017/2019, pyrrolizidine alkaloids in spices and herbs", kind: official advice, read: 2026-12-26, url: "https://www.bfr.bund.de/cm/349/pyrrolizidine-alkaloid-levels-in-dried-and-deep-frozen-spices-and-herbs-too-high.pdf"}
+ages-pa:
+  {who: AGES, title: "Pyrrolizidine alkaloids", kind: official advice, read: 2026-12-26, url: "https://www.ages.at/en/human/nutrition-food/residues-contaminants-from-a-to-z/pyrrolizidine-alkaloids"}

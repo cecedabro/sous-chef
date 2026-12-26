@@ -7,6 +7,7 @@ cuisines: ["american"]
 category: "Chicken recipes"
 allergens_found: ["milk"]
 quality: "B"
+check: ["poultry-below-75C"]
 ---
 
 # Crispy Santa Fe Chicken

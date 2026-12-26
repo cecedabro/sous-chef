@@ -1,0 +1,63 @@
+# grapefruit juice
+
+*grapefruitsap*, fruit. 
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| drink |  |  | 57 |  |  |  |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[cranberry juice](../ingredients/cranberry-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[ginger ale](../ingredients/ginger-ale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[sparkling water](../ingredients/sparkling-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[orange juice](../ingredients/orange-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## Nutrition per 100 g
+
+Grapefruit juice, fresh (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.5 g |
+| Fat | 0.1 g |
+| Saturated fat | 0.014 g |
+| Carbohydrate | 9.1 g |
+| Sugars | 9.1 g |
+| Fibre | 0.1 g |
+| Salt | 0.0025 g |
+| Calcium | 9 mg |
+| Iron | 0.2 mg |
+| Magnesium | 12 mg |
+| Potassium | 162 mg |
+| Zinc | 0.05 mg |
+| Iodine | 0.6 µg |
+| Vitamin A | 0.33 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.22 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 38 mg |
+| Vitamin B1 | 0.04 mg |
+| Vitamin B2 | 0.02 mg |
+| Vitamin B3 | 0.2 mg |
+| Vitamin B6 | 0.044 mg |
+| Folate (B9) | 10 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 2025. A nutrient that is not listed is not known.
+
+## Recipes (1)
+
+- [Apple Bars](../../catalogue/recipes/a/apple-bars.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

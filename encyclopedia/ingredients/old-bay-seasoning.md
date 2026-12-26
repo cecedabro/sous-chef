@@ -1,0 +1,33 @@
+# old bay seasoning
+
+*old bay-kruiden*, spice. 
+
+## Safety
+
+- allergen: contains celery
+- allergen: contains mustard
+
+## Goes with
+
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 4 recipes with old bay seasoning have it, 12.4 times as often as by chance
+- **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
+- **[tilapia](../ingredients/tilapia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[shrimp](../ingredients/shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## In spice mixes and flavour bases
+
+[Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md)
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition table.
+
+## Recipes (4)
+
+- [Fry Seasoning for Chicken](../../catalogue/recipes/f/fry-seasoning-for-chicken.md)
+- [Chipotle Fish n' Chips](../../catalogue/recipes/c/chipotle-fish-n-chips.md)
+- [Spicy Crab Cakes](../../catalogue/recipes/s/spicy-crab-cakes.md)
+- [Texas Style Barbecue Ribs](../../catalogue/recipes/t/texas-style-barbecue-ribs.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

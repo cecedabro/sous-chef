@@ -1,0 +1,51 @@
+# berbere
+
+*berbere*, spice. 
+
+## Goes with
+
+- **[injera](../ingredients/injera.md)**: 5 of our 22 recipes with berbere have it, 138.9 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 13 of our 22 recipes with berbere have it, 15.7 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 19 of our 22 recipes with berbere have it, 14.2 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 5 of our 22 recipes with berbere have it, 12.4 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 22 recipes with berbere have it, 11.9 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 14 of our 22 recipes with berbere have it, 11.3 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 15 of our 22 recipes with berbere have it, 9.7 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 3 of our 22 recipes with berbere have it, 9.6 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 17 of our 22 recipes with berbere have it, 9.3 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 11 of our 22 recipes with berbere have it, 8.3 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 7 of our 22 recipes with berbere have it, 7.2 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 22 recipes with berbere have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
+- **[red wine](../ingredients/red-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## In threes
+
+- [berbere](../ingredients/berbere.md) + [cilantro](../ingredients/cilantro.md) + [parsley](../ingredients/parsley.md): 17 recipes
+- [berbere](../ingredients/berbere.md) + [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md): 13 recipes
+- [berbere](../ingredients/berbere.md) + [cilantro](../ingredients/cilantro.md) + [paprika](../ingredients/paprika.md): 13 recipes
+- [berbere](../ingredients/berbere.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 13 recipes
+- [berbere](../ingredients/berbere.md) + [cilantro](../ingredients/cilantro.md) + [turmeric](../ingredients/turmeric.md): 12 recipes
+- [berbere](../ingredients/berbere.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 12 recipes
+
+## Cuisines that use it most
+
+- [ethiopian](../cuisines/ethiopian.md): in 22 of 36 recipes
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition table.
+
+## Recipes (22)
+
+- [Fit-fit (Ethiopian Bread Salad)](../../catalogue/recipes/f/fit-fit-ethiopian-bread-salad.md)
+- [Kitfo (Ethiopian Minced Raw Meat)](../../catalogue/recipes/k/kitfo-ethiopian-minced-raw-meat.md)
+- [Gored Gored (Ethiopian Raw Beef)](../../catalogue/recipes/g/gored-gored-ethiopian-raw-beef.md)
+- [Dabo Kolo (Ethiopian Spiced Bread Snacks)](../../catalogue/recipes/d/dabo-kolo-ethiopian-spiced-bread-snacks.md)
+- [Dorowot Fitfit (Ethiopian Chicken Stew Salad)](../../catalogue/recipes/d/dorowot-fitfit-ethiopian-chicken-stew-salad.md)
+- [Firfir (Ethiopian Spicy Scrambled Eggs with Injera)](../../catalogue/recipes/f/firfir-ethiopian-spicy-scrambled-eggs-with-injera.md)
+- [Shiro (Ethiopian Spiced Chickpea or Lentil Stew)](../../catalogue/recipes/s/shiro-ethiopian-spiced-chickpea-or-lentil-stew.md)
+- [Tegabino Shiro (Ethiopian Spiced Chickpea Dip)](../../catalogue/recipes/t/tegabino-shiro-ethiopian-spiced-chickpea-dip.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

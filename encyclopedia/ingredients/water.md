@@ -1,0 +1,86 @@
+# water
+
+*water*, drink and liquid. 
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| drink | 1 | 1 | 2 | 1 | 1 | 5 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[periwinkle](../ingredients/periwinkle.md)**: 4 of our 972 recipes with water have it, 3.8 times as often as by chance
+- **[millet flour](../ingredients/millet-flour.md)**: 4 of our 972 recipes with water have it, 3.8 times as often as by chance
+- **[cassava flour](../ingredients/cassava-flour.md)**: 8 of our 972 recipes with water have it, 3.8 times as often as by chance
+- **[black cumin](../ingredients/black-cumin.md)**: 4 of our 972 recipes with water have it, 3.8 times as often as by chance
+- **[wheat gluten](../ingredients/wheat-gluten.md)**: 3 of our 972 recipes with water have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[red lentil](../ingredients/red-lentil.md)**: 7 of our 972 recipes with water have it, 3.3 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 63 of our 972 recipes with water have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
+- **[squash](../ingredients/squash.md)**: 6 of our 972 recipes with water have it, 3.2 times as often as by chance
+- **[barley](../ingredients/barley.md)**: 6 of our 972 recipes with water have it, 3.2 times as often as by chance
+- **[soybean](../ingredients/soybean.md)**: 4 of our 972 recipes with water have it, 3.0 times as often as by chance
+- **[sourdough starter](../ingredients/sourdough-starter.md)**: 4 of our 972 recipes with water have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[citric acid](../ingredients/citric-acid.md)**: 8 of our 972 recipes with water have it, 3.0 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 20 of our own recipes
+- **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 7 of our own recipes
+- **[bulgur](../ingredients/bulgur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 3 of our own recipes
+- **[textured vegetable protein](../ingredients/textured-vegetable-protein.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[green tea](../ingredients/green-tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 223 of our own recipes
+
+## Cuisines that use it most
+
+- [nigerian](../cuisines/nigerian.md): in 79 of 152 recipes
+- [japanese](../cuisines/japanese.md): in 18 of 38 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 15 of 36 recipes
+
+## Nutrition per 100 g
+
+Water, mineral (average) (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 0.0061 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.0043 g |
+| Calcium | 19.2 mg |
+| Iron | 0.0012 mg |
+| Magnesium | 3.97 mg |
+| Potassium | 0.58 mg |
+| Zinc | 0.0071 mg |
+| Iodine | below 0 µg |
+| Selenium | below 5.47 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 18044. A nutrient that is not listed is not known.
+
+## Recipes (972)
+
+- [Amala Ọgẹdẹ (Nigerian Plantain Fufu)](../../catalogue/recipes/a/amala-ogede-nigerian-plantain-fufu.md)
+- [Amala (Yoruba Yam Swallow)](../../catalogue/recipes/a/amala-yoruba-yam-swallow.md)
+- [Eba (Cassava Flake Swallow)](../../catalogue/recipes/e/eba-cassava-flake-swallow.md)
+- [Hlib Tmer (Algerian Date Milk)](../../catalogue/recipes/h/hlib-tmer-algerian-date-milk.md)
+- [Homemade Seitan](../../catalogue/recipes/h/homemade-seitan.md)
+- [Indian Ice Cream](../../catalogue/recipes/i/indian-ice-cream.md)
+- [Liberian Fufu](../../catalogue/recipes/l/liberian-fufu.md)
+- [Mint Tea](../../catalogue/recipes/m/mint-tea.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

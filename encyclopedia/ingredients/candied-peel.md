@@ -1,0 +1,55 @@
+# candied peel
+
+*sukade*, fruit. 
+
+## Goes with
+
+- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 1 of our own recipes
+- **[raisin](../ingredients/raisin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 2 of our own recipes
+- **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes
+- **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 2 of our own recipes
+- **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
+- **[cloves](../ingredients/cloves.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[cane sugar](../ingredients/cane-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[brown sugar](../ingredients/brown-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
+- **[baking soda](../ingredients/baking-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[almond](../ingredients/almond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+
+## Nutrition per 100 g
+
+Candied orange peel (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.59 g |
+| Fat | 0.083 g |
+| Saturated fat | 0.033 g |
+| Carbohydrate | 75.6 g |
+| Sugars | 65.2 g |
+| Fibre | 1.1 g |
+| Salt | 0.1 g |
+| Calcium | 65 mg |
+| Iron | 1.5 mg |
+| Potassium | 24 mg |
+| Zinc | 0.1 mg |
+| Vitamin A | 10 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin C | 3 mg |
+| Vitamin B1 | 0.07 mg |
+| Vitamin B2 | 0.05 mg |
+| Vitamin B3 | 0.2 mg |
+| Vitamin B6 | 0 mg |
+| Folate (B9) | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 31021. A nutrient that is not listed is not known.
+
+## Recipes (2)
+
+- [Christmas Cake](../../catalogue/recipes/c/christmas-cake.md)
+- [Mincemeat Tart](../../catalogue/recipes/m/mincemeat-tart.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

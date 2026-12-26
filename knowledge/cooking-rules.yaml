@@ -1,0 +1,18 @@
+# Cooking rules: advice, never "forbidden". The code is in engine/cooking.py, one function per rule with the same name.
+# grade: A tested well, B some evidence, C craft. source: the rule number in docs/01-what-makes-a-great-cook.md.
+dry_before_browning: {grade: C, source: R22, text: "Pat it dry before you brown it. Water has to boil away first, and until then nothing browns"}
+browning_needs_dry_heat: {grade: B, source: R21, text: "Brown and crisp need a hot, dry surface. In water or steam it does not happen"}
+fragile_flavours_last: {grade: B, source: R16, text: "Add fresh soft herbs and citrus at the end. Long heat takes their flavour away"}
+crisp_stays_dry: {grade: C, source: R20, text: "Keep something crisp away from water and steam afterwards"}
+tough_cuts_need_time: {grade: B, source: R23 and R24, text: "Tough meat needs long, moist heat. Collagen only dissolves after hours"}
+say_when_done: {grade: C, source: R26, text: "Every hot step needs a sign that it is done, not only minutes"}
+salt_fat_acid: {grade: B, source: R8, text: "A savoury dish usually needs a source of salt, fat and acid"}
+
+# Words the rules need. DRAFT, craft knowledge.
+lists:
+  fragile: [basil, thai-basil, cilantro, parsley, dill, chives, mint, tarragon, chervil, lemon-juice, lime-juice, lemon-zest, lime-zest]
+  dry_coating: [flour, panko, breadcrumbs, cornstarch, cornmeal]
+  tough: [stewing-beef, beef-brisket, oxtail, pork-shoulder, ham-hock]
+  salty: [salt, soy-sauce, fish-sauce, miso, capers, anchovy, olive, feta, parmesan, bacon, stock]
+  fat: [butter, ghee, cream, heavy-cream, creme-fraiche, coconut-milk, mayonnaise, lard]
+  acid: [lemon, lime, lemon-juice, lime-juice, vinegar, white-wine-vinegar, red-wine-vinegar, apple-cider-vinegar, rice-vinegar, balsamic-vinegar, white-wine, red-wine, tomato, tomato-paste, yogurt, buttermilk, sour-cream, creme-fraiche, tamarind, capers]

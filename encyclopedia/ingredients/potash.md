@@ -1,0 +1,34 @@
+# potash
+
+*potas*, baking and sweet. 
+
+## Goes with
+
+- **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 9 recipes with potash have it, 31.3 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 6 of our 9 recipes with potash have it, 29.1 times as often as by chance
+- **[crayfish](../ingredients/crayfish.md)**: 3 of our 9 recipes with potash have it, 26.0 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 9 recipes with potash have it, 23.0 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 9 recipes with potash have it, 13.9 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 9 recipes with potash have it, 1.7 times as often as by chance
+
+## Cuisines that use it most
+
+- [nigerian](../cuisines/nigerian.md): in 9 of 152 recipes
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition table.
+
+## Recipes (9)
+
+- [Tuwon Dawa (Nigerian Sorghum Swallow)](../../catalogue/recipes/t/tuwon-dawa-nigerian-sorghum-swallow.md)
+- [Danwake](../../catalogue/recipes/d/danwake.md)
+- [Miyan Karkashi (Nigerian Sesame Leaf Soup)](../../catalogue/recipes/m/miyan-karkashi-nigerian-sesame-leaf-soup.md)
+- [Miyan Lalo (Hausa Jute Leaf Soup)](../../catalogue/recipes/m/miyan-lalo-hausa-jute-leaf-soup.md)
+- [Tubani (Nigerian Corn and Soybean Fritter)](../../catalogue/recipes/t/tubani-nigerian-corn-and-soybean-fritter.md)
+- [Nkwobi (Nigerian Spicy Cow Foot)](../../catalogue/recipes/n/nkwobi-nigerian-spicy-cow-foot.md)
+- [Owo Soup](../../catalogue/recipes/o/owo-soup.md)
+- [Abula (Nigerian Three Stews)](../../catalogue/recipes/a/abula-nigerian-three-stews.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

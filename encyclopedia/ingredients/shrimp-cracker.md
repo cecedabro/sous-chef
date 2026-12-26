@@ -1,0 +1,61 @@
+# shrimp cracker
+
+*kroepoek*, grain, pasta and bread. 
+
+## Safety
+
+- allergen: contains crustacean
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| fried | 12 | 1 | 0 | 26 | 29 | 33 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[pickle](../ingredients/pickle.md)**: 3 of our 3 recipes with shrimp cracker have it, 203.7 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 3 recipes with shrimp cracker have it, 22.5 times as often as by chance
+
+## Nutrition per 100 g
+
+Prawn crackers (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 3.1 g |
+| Fat | 26.6 g |
+| Saturated fat | 2.4 g |
+| Carbohydrate | 63.7 g |
+| Sugars | 7.1 g |
+| Fibre | 1 g |
+| Salt | 1.53 g |
+| Calcium | 46 mg |
+| Iron | 1.4 mg |
+| Magnesium | 15.5 mg |
+| Potassium | 41.5 mg |
+| Zinc | below 1 mg |
+| Iodine | 194 µg |
+| Selenium | below 3 µg |
+| Vitamin A | 3.08 µg |
+| Vitamin D | below 0.2 µg |
+| Vitamin E | 5.8 mg |
+| Vitamin B1 | below 0.05 mg |
+| Vitamin B2 | below 0.05 mg |
+| Vitamin B3 | below 0.05 mg |
+| Vitamin B6 | below 0.05 mg |
+| Folate (B9) | 5.1 µg |
+| Vitamin B12 | 0.22 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 38104. A nutrient that is not listed is not known.
+
+## Recipes (3)
+
+- [Indonesian-style Fried Rice](../../catalogue/recipes/i/indonesian-style-fried-rice.md)
+- [Barbecue Fried Rice](../../catalogue/recipes/b/barbecue-fried-rice.md)
+- [Mushroom Fried Rice](../../catalogue/recipes/m/mushroom-fried-rice.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

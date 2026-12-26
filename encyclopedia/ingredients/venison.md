@@ -1,0 +1,54 @@
+# venison
+
+*hertenvlees*, meat. 
+
+## Safety
+
+- heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+
+## Goes with
+
+- **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[ground pork](../ingredients/ground-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## Nutrition per 100 g
+
+Venison, hart, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 23 g |
+| Fat | 2.42 g |
+| Saturated fat | 0.95 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.13 g |
+| Calcium | 5 mg |
+| Iron | 3.4 mg |
+| Magnesium | 23 mg |
+| Potassium | 318 mg |
+| Zinc | 2.09 mg |
+| Vitamin A | 0 µg |
+| Vitamin E | 0.2 mg |
+| Vitamin K1 | 1.1 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.22 mg |
+| Vitamin B2 | 0.48 mg |
+| Vitamin B3 | 6.37 mg |
+| Vitamin B6 | 0.37 mg |
+| Folate (B9) | 4 µg |
+| Vitamin B12 | 6.31 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 14006. A nutrient that is not listed is not known.
+
+## Recipes (2)
+
+- [Bigos (Polish Cabbage Meat Stew)](../../catalogue/recipes/b/bigos-polish-cabbage-meat-stew.md)
+- [Venison Pie](../../catalogue/recipes/v/venison-pie.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

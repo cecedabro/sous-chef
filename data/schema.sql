@@ -87,3 +87,18 @@ CREATE TABLE taste_score (
 CREATE TABLE taste_link (
   ingredient_id TEXT NOT NULL REFERENCES ingredient(id), state TEXT NOT NULL, code TEXT NOT NULL REFERENCES taste_food(code),
   PRIMARY KEY (ingredient_id, state, code));
+
+-- Nutrition per 100 g. A missing row means NOT KNOWN, never zero. "trace" and "below" are kept as the source says it.
+CREATE TABLE nutrient (id TEXT PRIMARY KEY, name TEXT NOT NULL, unit TEXT NOT NULL, pos INTEGER NOT NULL);
+CREATE TABLE nutrition_food (code TEXT PRIMARY KEY, name_en TEXT NOT NULL, grp TEXT, source_id TEXT NOT NULL REFERENCES source(id));
+CREATE TABLE nutrition_value (
+  code TEXT NOT NULL REFERENCES nutrition_food(code), nutrient TEXT NOT NULL REFERENCES nutrient(id),
+  amount REAL NOT NULL CHECK (amount >= 0), note TEXT CHECK (note IN ('trace','below')),
+  PRIMARY KEY (code, nutrient));
+CREATE TABLE nutrition_link (
+  ingredient_id TEXT NOT NULL REFERENCES ingredient(id), state TEXT NOT NULL, code TEXT NOT NULL REFERENCES nutrition_food(code),
+  match TEXT NOT NULL CHECK (match IN ('same','close')), PRIMARY KEY (ingredient_id, state));
+
+-- Spice mixtures, marinades and flavour bases. A share only when the source gives amounts we can compare; otherwise the source only names the ingredient.
+CREATE TABLE mix (id TEXT PRIMARY KEY, title TEXT NOT NULL, kind TEXT NOT NULL CHECK (kind IN ('recipe','article')), file TEXT NOT NULL, source_id TEXT NOT NULL REFERENCES source(id));
+CREATE TABLE mix_ingredient (mix_id TEXT NOT NULL REFERENCES mix(id), ingredient_id TEXT NOT NULL REFERENCES ingredient(id), share REAL, PRIMARY KEY (mix_id, ingredient_id));

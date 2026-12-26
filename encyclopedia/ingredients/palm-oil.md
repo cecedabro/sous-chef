@@ -1,0 +1,66 @@
+# palm oil
+
+*palmolie*, oil and fat. 
+
+## Goes with
+
+- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 71 recipes with palm oil have it, 51.6 times as often as by chance
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 71 recipes with palm oil have it, 51.6 times as often as by chance
+- **[catfish](../ingredients/catfish.md)**: 3 of our 71 recipes with palm oil have it, 51.6 times as often as by chance
+- **[dried fish](../ingredients/dried-fish.md)**: 8 of our 71 recipes with palm oil have it, 45.9 times as often as by chance
+- **[locust bean](../ingredients/locust-bean.md)**: 9 of our 71 recipes with palm oil have it, 42.3 times as often as by chance
+- **[scent leaf](../ingredients/scent-leaf.md)**: 4 of our 71 recipes with palm oil have it, 41.3 times as often as by chance
+- **[bitterleaf](../ingredients/bitterleaf.md)**: 4 of our 71 recipes with palm oil have it, 41.3 times as often as by chance
+- **[crayfish](../ingredients/crayfish.md)**: 33 of our 71 recipes with palm oil have it, 36.3 times as often as by chance
+- **[stockfish](../ingredients/stockfish.md)**: 4 of our 71 recipes with palm oil have it, 34.4 times as often as by chance
+- **[smoked fish](../ingredients/smoked-fish.md)**: 6 of our 71 recipes with palm oil have it, 34.4 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 15 of our 71 recipes with palm oil have it, 32.3 times as often as by chance
+- **[goat](../ingredients/goat.md)**: 4 of our 71 recipes with palm oil have it, 29.5 times as often as by chance
+- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
+
+## Cuisines that use it most
+
+- [nigerian](../cuisines/nigerian.md): in 44 of 152 recipes
+
+## Nutrition per 100 g
+
+Palm oil, refined (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0 g |
+| Fat | 100 g |
+| Saturated fat | 49.3 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0 g |
+| Calcium | 0 mg |
+| Iron | 0.01 mg |
+| Magnesium | 0 mg |
+| Potassium | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 15.9 mg |
+| Vitamin K1 | 8 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 16150. A nutrient that is not listed is not known.
+
+## Recipes (71)
+
+- [Nigerian Cauliflower Fufu](../../catalogue/recipes/n/nigerian-cauliflower-fufu.md)
+- [Aadun (Nigerian Corn Flour with Palm Oil)](../../catalogue/recipes/a/aadun-nigerian-corn-flour-with-palm-oil.md)
+- [Atyever Soup](../../catalogue/recipes/a/atyever-soup.md)
+- [Eba with Efo Gbure (Cassava Flake Swallow with Waterleaf Soup)](../../catalogue/recipes/e/eba-with-efo-gbure-cassava-flake-swallow-with-waterleaf-soup.md)
+- [Ogolale (Mashed Yam and Plantain)](../../catalogue/recipes/o/ogolale-mashed-yam-and-plantain.md)
+- [Bean Balls](../../catalogue/recipes/b/bean-balls.md)
+- [Okpa (Boiled Bambara Bean Pudding)](../../catalogue/recipes/o/okpa-boiled-bambara-bean-pudding.md)
+- [Okpo Ogede (Plantain Moi-Moi)](../../catalogue/recipes/o/okpo-ogede-plantain-moi-moi.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

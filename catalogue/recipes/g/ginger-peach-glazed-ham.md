@@ -6,7 +6,7 @@ license: "CC BY-SA 4.0"
 category: "Pork recipes"
 allergens_found: ["fish"]
 quality: "B"
-check: ["poultry-below-74C"]
+check: ["poultry-below-75C"]
 ---
 
 # Ginger Peach Glazed Ham

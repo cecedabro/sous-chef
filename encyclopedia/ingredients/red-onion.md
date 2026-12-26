@@ -1,0 +1,82 @@
+# red onion
+
+*rode ui*, vegetable. Family: red onion → onion.
+
+## Goes with
+
+- **[mango](../ingredients/mango.md)**: 4 of our 56 recipes with red onion have it, 16.4 times as often as by chance
+- **[avocado](../ingredients/avocado.md)**: 4 of our 56 recipes with red onion have it, 11.9 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 3 of our 56 recipes with red onion have it, 11.6 times as often as by chance
+- **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 56 recipes with red onion have it, 8.7 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 5 of our 56 recipes with red onion have it, 6.2 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 6 of our 56 recipes with red onion have it, 6.0 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 7 of our 56 recipes with red onion have it, 5.5 times as often as by chance
+- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 56 recipes with red onion have it, 5.5 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 5 of our 56 recipes with red onion have it, 4.8 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 56 recipes with red onion have it, 4.7 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 56 recipes with red onion have it, 4.5 times as often as by chance
+- **[corn](../ingredients/corn.md)**: 3 of our 56 recipes with red onion have it, 4.0 times as often as by chance
+- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+
+## In threes
+
+- [cilantro](../ingredients/cilantro.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 5 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [red onion](../ingredients/red-onion.md): 5 recipes
+- [cucumber](../ingredients/cucumber.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 5 recipes
+- [parsley](../ingredients/parsley.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 5 recipes
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [red onion](../ingredients/red-onion.md): 4 recipes
+- [cilantro](../ingredients/cilantro.md) + [lime juice](../ingredients/lime-juice.md) + [red onion](../ingredients/red-onion.md): 4 recipes
+
+## In spice mixes and flavour bases
+
+[Sofrito](../mixes/w-sofrito.md)
+
+## Cuisines that use it most
+
+- [mexican](../cuisines/mexican.md): in 3 of 52 recipes
+- [american](../cuisines/american.md): in 12 of 491 recipes
+
+## Nutrition per 100 g
+
+Red onion, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.31 g |
+| Fat | 0.4 g |
+| Saturated fat | 0.14 g |
+| Carbohydrate | 5.63 g |
+| Sugars | 5.2 g |
+| Fibre | 2.5 g |
+| Salt | below 0.013 g |
+| Calcium | 22 mg |
+| Iron | 0.19 mg |
+| Magnesium | 9 mg |
+| Potassium | 190 mg |
+| Zinc | 0.21 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 0.21 µg |
+| Vitamin E | 0.12 mg |
+| Vitamin K1 | below 0.8 µg |
+| Vitamin C | 4.09 mg |
+| Vitamin B1 | 0.029 mg |
+| Vitamin B2 | below 0.01 mg |
+| Vitamin B3 | 0.18 mg |
+| Vitamin B6 | 0.049 mg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20238. A nutrient that is not listed is not known.
+
+## Recipes (56)
+
+- [Acevichada Sauce](../../catalogue/recipes/a/acevichada-sauce.md)
+- [Coleslaw I](../../catalogue/recipes/c/coleslaw-i.md)
+- [Wine-Roasted Pork Roast](../../catalogue/recipes/w/wine-roasted-pork-roast.md)
+- [Southwestern Scramble](../../catalogue/recipes/s/southwestern-scramble.md)
+- [Guacamole (Chile-Free)](../../catalogue/recipes/g/guacamole-chile-free.md)
+- [Guacamole III](../../catalogue/recipes/g/guacamole-iii.md)
+- [Mango Avocado Salsa](../../catalogue/recipes/m/mango-avocado-salsa.md)
+- [Nigerian Turmeric Rice](../../catalogue/recipes/n/nigerian-turmeric-rice.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

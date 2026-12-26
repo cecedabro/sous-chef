@@ -9,7 +9,7 @@
  "recipes_with_cuisine": 1968,
  "flags": {
   "alcohol": 372,
-  "poultry-below-74C": 8,
+  "poultry-below-75C": 45,
   "dry-kidney-beans": 9,
   "foraged": 7,
   "home-curing-or-fermenting": 52,
@@ -25,11 +25,13 @@
  "dishes_with_cuisine": 3544,
  "cuisines": 135,
  "cuisines_with_text": 128,
- "books": 12,
+ "books": 14,
  "left_out": 164,
  "guides": 173,
  "ingredients": 661,
  "skipped small or admin pages": 213,
  "techniques": 122,
- "equipment": 96
+ "equipment": 96,
+ "mixes": 89,
+ "wild": 23
 }

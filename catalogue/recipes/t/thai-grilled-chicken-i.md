@@ -8,7 +8,7 @@ category: "Thai recipes"
 servings: "4"
 allergens_found: ["gluten", "fish", "soy", "sulphites"]
 quality: "A"
-check: ["alcohol"]
+check: ["alcohol", "poultry-below-75C"]
 ---
 
 # Thai Grilled Chicken I

@@ -6,7 +6,7 @@ license: "CC BY-SA 4.0"
 category: "Chicken recipes"
 allergens_found: ["milk"]
 quality: "B"
-check: ["alcohol"]
+check: ["alcohol", "poultry-below-75C"]
 ---
 
 # Seared Chicken Breast with Brandy Cream Sauce

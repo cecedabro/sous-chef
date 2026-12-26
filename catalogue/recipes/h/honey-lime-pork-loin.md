@@ -6,7 +6,7 @@ license: "CC BY-SA 4.0"
 category: "Pork recipes"
 allergens_found: ["gluten", "milk", "fish", "sulphites"]
 quality: "B"
-check: ["alcohol", "poultry-below-74C"]
+check: ["alcohol", "poultry-below-75C"]
 ---
 
 # Honey Lime Pork Loin

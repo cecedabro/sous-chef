@@ -8,8 +8,9 @@ library of checked rules, code that guards amounts and safety, and a person who 
 
 | Document | What |
 |---|---|
-| [Cooking catalogue](catalogue/README.md) | The knowledge library: 3,699 recipes, 5,138 dishes, 135 cuisines, techniques, ingredients and 12 classic cookbooks |
-| [Safety sheet](catalogue/safety.md) | Core temperatures and what the warning flags mean |
+| [Cooking catalogue](catalogue/README.md) | The knowledge library: 3,699 recipes, 5,138 dishes, 135 cuisines, techniques, ingredients and 14 classic cookbooks, two of them medieval |
+| [**Encyclopedia**](encyclopedia/README.md) | Spice mixes, combinations, ingredients, wild herbs, cuisines, methods, taste and nutrition, built from the data |
+| [Safety sheet](safety/README.md) | Temperatures, beans, raw fish and wild plants, from Dutch and European official sources |
 | [What makes a great cook](docs/01-what-makes-a-great-cook.md) | Research report: how chefs think, how flavours combine, a graded rulebook, myths |
 | [Building it into a local model](docs/02-building-it-into-a-local-model.md) | Twelve approaches compared, the recommended design, models, data, test plan |
 | [The plan: one kitchen app](docs/03-plan-kitchen-app.md) | Features, AI tools, data foundation, nutrition check, order of work |
@@ -21,11 +22,11 @@ library of checked rules, code that guards amounts and safety, and a person who 
 | [The sandbox](docs/07-sandbox.md) | Encyclopedia, recipe analysis, crazy ideas and nudges: what is built and what is next |
 | [Data](data/README.md) | The datasets, their limits, and how to add one |
 | [Mock-up](mockup/README.md) | Clickable drawing of the salmon evening |
-| [Ingredient list](data/ingredients.txt) | 726 ingredients in English and Dutch, how they relate, draft allergens |
+| [Ingredient list](data/ingredients.txt) | 776 ingredients in English and Dutch, how they relate, draft allergens |
 | [Sources](docs/sources.md) | Every source, and how thoroughly it was read |
 | [Thinking log](docs/thinking-log.md) | What changed my mind, rejected options, doubts, open questions |
 
-Now: the engine. Next step: rules and safety, see [The engine](docs/06-engine.md).
+Now: the engine. The salmon evening works; next is bread as the second test, see [The engine](docs/06-engine.md).
 
 Build and try it (everything it needs is in this repo, see [data/](data/README.md)):
 
@@ -35,6 +36,9 @@ python3 tools/build_knowledge.py                       # build the database
 python3 -m unittest discover -s tests -t .             # test it
 python3 -m engine analyse m/mesquite-bbq-salmon        # take a recipe apart
 python3 -m engine surprise salmon                      # an unusual idea
+python3 -m engine check crispy-salmon                  # is it safe, does it make sense
+python3 -m engine about "wild garlic"                  # what it is and what goes with it
+python3 tools/build_encyclopedia.py                    # write the encyclopedia again
 ```
 
 The allergens in the ingredient list are an unchecked draft. Do not rely on them.

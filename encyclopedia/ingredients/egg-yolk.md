@@ -1,0 +1,79 @@
+# egg yolk
+
+*eidooier*, dairy and egg. 
+
+## Safety
+
+- allergen: contains egg
+- no longer runny ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+
+## Goes with
+
+- **[mascarpone](../ingredients/mascarpone.md)**: 7 of our 101 recipes with egg yolk have it, 14.9 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 4 of our 101 recipes with egg yolk have it, 14.5 times as often as by chance
+- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 6 of our 101 recipes with egg yolk have it, 13.6 times as often as by chance
+- **[graham cracker](../ingredients/graham-cracker.md)**: 3 of our 101 recipes with egg yolk have it, 12.1 times as often as by chance
+- **[chocolate](../ingredients/chocolate.md)**: 5 of our 101 recipes with egg yolk have it, 8.3 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 24 of our 101 recipes with egg yolk have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[condensed milk](../ingredients/condensed-milk.md)**: 4 of our 101 recipes with egg yolk have it, 5.0 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 8 of our 101 recipes with egg yolk have it, 4.6 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 9 of our 101 recipes with egg yolk have it, 4.5 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 10 of our 101 recipes with egg yolk have it, 4.3 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 10 of our 101 recipes with egg yolk have it, 4.2 times as often as by chance
+- **[jam](../ingredients/jam.md)**: 4 of our 101 recipes with egg yolk have it, 4.1 times as often as by chance
+- **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
+- **[cake flour](../ingredients/cake-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+
+## Cuisines that use it most
+
+- [austrian](../cuisines/austrian.md): in 3 of 32 recipes
+- [french](../cuisines/french.md): in 6 of 76 recipes
+- [italian](../cuisines/italian.md): in 6 of 136 recipes
+
+## Nutrition per 100 g
+
+Egg yolk, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 15.5 g |
+| Fat | 26.7 g |
+| Saturated fat | 9.55 g |
+| Carbohydrate | 1.09 g |
+| Sugars | 0.56 g |
+| Fibre | 0 g |
+| Salt | 0.048 g |
+| Calcium | 50.2 mg |
+| Iron | 0.7 mg |
+| Magnesium | 1.5 mg |
+| Potassium | 43 mg |
+| Zinc | 1.1 mg |
+| Iodine | 175 µg |
+| Selenium | 83.5 µg |
+| Vitamin A | 343 µg |
+| Vitamin D | 2 µg |
+| Vitamin E | 2.58 mg |
+| Vitamin K1 | 0.7 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.17 mg |
+| Vitamin B2 | 0.38 mg |
+| Vitamin B3 | below 0.16 mg |
+| Vitamin B6 | 0.29 mg |
+| Folate (B9) | 159 µg |
+| Vitamin B12 | 3.03 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 22002. A nutrient that is not listed is not known.
+
+## Recipes (101)
+
+- [Crème Anglaise](../../catalogue/recipes/c/creme-anglaise.md)
+- [Crème Brûlée III](../../catalogue/recipes/c/creme-brulee-iii.md)
+- [Soup alla Lombarda](../../catalogue/recipes/s/soup-alla-lombarda.md)
+- [Albanian Meat with Walnuts](../../catalogue/recipes/a/albanian-meat-with-walnuts.md)
+- [Coconut Cream and Pound Cake with Moscatel (Bienmesabe)](../../catalogue/recipes/c/coconut-cream-and-pound-cake-with-moscatel-bienmesabe.md)
+- [Crème Brûlée I](../../catalogue/recipes/c/creme-brulee-i.md)
+- [Egg Soda](../../catalogue/recipes/e/egg-soda.md)
+- [Key Lime Meringue Pie](../../catalogue/recipes/k/key-lime-meringue-pie.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

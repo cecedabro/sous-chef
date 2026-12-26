@@ -1,0 +1,56 @@
+# yam
+
+*yam*, vegetable. 
+
+## Goes with
+
+- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 13 recipes with yam have it, 26.4 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 13 recipes with yam have it, 19.9 times as often as by chance
+- **[crayfish](../ingredients/crayfish.md)**: 3 of our 13 recipes with yam have it, 18.0 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 13 recipes with yam have it, 10.1 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 13 recipes with yam have it, 2.8 times as often as by chance
+
+## Cuisines that use it most
+
+- [nigerian](../cuisines/nigerian.md): in 10 of 152 recipes
+
+## Nutrition per 100 g
+
+Yam, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.25 g |
+| Fat | 0.2 g |
+| Saturated fat | 0.038 g |
+| Carbohydrate | 23.9 g |
+| Fibre | 4.1 g |
+| Salt | 0.023 g |
+| Calcium | 17 mg |
+| Iron | 0.54 mg |
+| Magnesium | 21 mg |
+| Potassium | 816 mg |
+| Zinc | 0.24 mg |
+| Vitamin D | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.11 mg |
+| Vitamin B2 | 0.032 mg |
+| Vitamin B3 | 0.55 mg |
+| Vitamin B6 | 0.29 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 53672. A nutrient that is not listed is not known.
+
+## Recipes (13)
+
+- [Nigerian Fried Yam](../../catalogue/recipes/n/nigerian-fried-yam.md)
+- [Nigerian Roasted Yam](../../catalogue/recipes/n/nigerian-roasted-yam.md)
+- [Camotes Enmielados (Mexican Sweet Yams)](../../catalogue/recipes/c/camotes-enmielados-mexican-sweet-yams.md)
+- [Ogolale (Mashed Yam and Plantain)](../../catalogue/recipes/o/ogolale-mashed-yam-and-plantain.md)
+- [Ove (Nigerian Yam Moi Moi)](../../catalogue/recipes/o/ove-nigerian-yam-moi-moi.md)
+- [Nigerian Palm Oil Boiled Yam (Ji Mmanu)](../../catalogue/recipes/n/nigerian-palm-oil-boiled-yam-ji-mmanu.md)
+- [Yam and Egg Sauce](../../catalogue/recipes/y/yam-and-egg-sauce.md)
+- [Yam and Spicy Egg Sauce](../../catalogue/recipes/y/yam-and-spicy-egg-sauce.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -1,0 +1,93 @@
+# green bell pepper
+
+*groene paprika*, vegetable. Family: green bell pepper → bell pepper.
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| boiled | 7 | 5 | 19 | 4 | 3 | 15 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 111 recipes with green bell pepper have it, 8.3 times as often as by chance
+- **[zucchini](../ingredients/zucchini.md)**: 5 of our 111 recipes with green bell pepper have it, 7.9 times as often as by chance
+- **[brown rice](../ingredients/brown-rice.md)**: 3 of our 111 recipes with green bell pepper have it, 7.6 times as often as by chance
+- **[black bean](../ingredients/black-bean.md)**: 5 of our 111 recipes with green bell pepper have it, 7.2 times as often as by chance
+- **[bean](../ingredients/bean.md)**: 6 of our 111 recipes with green bell pepper have it, 6.8 times as often as by chance
+- **[black olive](../ingredients/black-olive.md)**: 5 of our 111 recipes with green bell pepper have it, 6.4 times as often as by chance
+- **[white bean](../ingredients/white-bean.md)**: 3 of our 111 recipes with green bell pepper have it, 6.2 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 5 of our 111 recipes with green bell pepper have it, 6.1 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 8 of our 111 recipes with green bell pepper have it, 5.6 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 8 of our 111 recipes with green bell pepper have it, 5.5 times as often as by chance
+- **[fish](../ingredients/fish.md)**: 6 of our 111 recipes with green bell pepper have it, 5.4 times as often as by chance
+- **[chickpea](../ingredients/chickpea.md)**: 5 of our 111 recipes with green bell pepper have it, 5.3 times as often as by chance
+- **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+
+## In threes
+
+- [green bell pepper](../ingredients/green-bell-pepper.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 16 recipes
+- [green bell pepper](../ingredients/green-bell-pepper.md) + [paprika](../ingredients/paprika.md) + [tomato](../ingredients/tomato.md): 15 recipes
+- [carrot](../ingredients/carrot.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 13 recipes
+- [cilantro](../ingredients/cilantro.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 13 recipes
+- [cumin](../ingredients/cumin.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 11 recipes
+- [carrot](../ingredients/carrot.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [potato](../ingredients/potato.md): 10 recipes
+
+## In spice mixes and flavour bases
+
+[Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Zhug](../mixes/w-zhug.md)
+
+## Cuisines that use it most
+
+- [spanish](../cuisines/spanish.md): in 4 of 26 recipes
+- [american](../cuisines/american.md): in 24 of 491 recipes
+
+## Nutrition per 100 g
+
+Sweet pepper, green, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.81 g |
+| Fat | below 0.5 g |
+| Saturated fat | below 0.01 g |
+| Carbohydrate | 3.43 g |
+| Sugars | 3 g |
+| Fibre | 3.2 g |
+| Salt | below 0.013 g |
+| Calcium | 6.2 mg |
+| Iron | 0.22 mg |
+| Magnesium | 7.7 mg |
+| Potassium | 160 mg |
+| Zinc | 0.11 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 12.8 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.28 mg |
+| Vitamin K1 | below 0.8 µg |
+| Vitamin C | 26.9 mg |
+| Vitamin B1 | below 0.015 mg |
+| Vitamin B2 | below 0.01 mg |
+| Vitamin B3 | 0.3 mg |
+| Vitamin B6 | 0.21 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20085. A nutrient that is not listed is not known.
+
+## Recipes (111)
+
+- [Ratatouille II](../../catalogue/recipes/r/ratatouille-ii.md)
+- [Recaíto (Puerto Rican Culantro Sauce)](../../catalogue/recipes/r/recaito-puerto-rican-culantro-sauce.md)
+- [Meatless Sloppy Joes](../../catalogue/recipes/m/meatless-sloppy-joes.md)
+- [Pizza-Flavored Omelet](../../catalogue/recipes/p/pizza-flavored-omelet.md)
+- [Skillet Lasagna](../../catalogue/recipes/s/skillet-lasagna.md)
+- [Southwestern Scramble](../../catalogue/recipes/s/southwestern-scramble.md)
+- [Chicken Bog I](../../catalogue/recipes/c/chicken-bog-i.md)
+- [Chicken Fajitas](../../catalogue/recipes/c/chicken-fajitas.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

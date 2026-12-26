@@ -6,7 +6,7 @@ license: "CC BY-SA 4.0"
 category: "Meat recipes"
 allergens_found: ["gluten", "egg", "soy", "sulphites"]
 quality: "B"
-check: ["alcohol"]
+check: ["alcohol", "poultry-below-75C"]
 ---
 
 # Sweet and Spicy Asian Chicken

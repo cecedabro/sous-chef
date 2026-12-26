@@ -1,0 +1,86 @@
+# flour
+
+*bloem*, grain, pasta and bread. 
+
+## Safety
+
+- allergen: contains gluten
+
+## Goes with
+
+- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 720 recipes with flour have it, 4.5 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 51 of our 720 recipes with flour have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[blueberry](../ingredients/blueberry.md)**: 5 of our 720 recipes with flour have it, 4.2 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 109 of our 720 recipes with flour have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[quark](../ingredients/quark.md)**: 4 of our 720 recipes with flour have it, 4.1 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 58 of our 720 recipes with flour have it, 4.0 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 174 of our 720 recipes with flour have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[marzipan](../ingredients/marzipan.md)**: 3 of our 720 recipes with flour have it, 3.8 times as often as by chance
+- **[black cumin](../ingredients/black-cumin.md)**: 3 of our 720 recipes with flour have it, 3.8 times as often as by chance
+- **[buttermilk](../ingredients/buttermilk.md)**: 31 of our 720 recipes with flour have it, 3.8 times as often as by chance
+- **[lard](../ingredients/lard.md)**: 13 of our 720 recipes with flour have it, 3.5 times as often as by chance
+- **[almond extract](../ingredients/almond-extract.md)**: 7 of our 720 recipes with flour have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 16 of our own recipes
+- **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 11 of our own recipes
+- **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[raisin](../ingredients/raisin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 25 of our own recipes
+- **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[seasoned salt](../ingredients/seasoned-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 3 of our own recipes
+- **[milk powder](../ingredients/milk-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 34 of our own recipes
+- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 9 of our own recipes
+- **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 6 of our own recipes
+- **[pork belly](../ingredients/pork-belly.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+
+## Cuisines that use it most
+
+- [austrian](../cuisines/austrian.md): in 21 of 32 recipes
+- [french](../cuisines/french.md): in 26 of 76 recipes
+
+## Nutrition per 100 g
+
+Wheat flour, type 55 (for bread) (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 9.03 g |
+| Fat | 1 g |
+| Saturated fat | 0.19 g |
+| Carbohydrate | 73.7 g |
+| Sugars | 1.5 g |
+| Fibre | 3.2 g |
+| Salt | below 0.13 g |
+| Calcium | 23 mg |
+| Iron | 1 mg |
+| Magnesium | 27 mg |
+| Potassium | 180 mg |
+| Zinc | 0.81 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 0.083 µg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | 0.4 mg |
+| Vitamin K1 | below 0.8 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin B1 | 0.15 mg |
+| Vitamin B2 | below 0.01 mg |
+| Vitamin B3 | below 0.1 mg |
+| Vitamin B6 | 0.054 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9436. A nutrient that is not listed is not known.
+
+## Recipes (720)
+
+- [Beurre Manié](../../catalogue/recipes/b/beurre-manie.md)
+- [Cake Pan Goop](../../catalogue/recipes/c/cake-pan-goop.md)
+- [Communion Wafers](../../catalogue/recipes/c/communion-wafers.md)
+- [Egg Noodles IV](../../catalogue/recipes/e/egg-noodles-iv.md)
+- [Nigerian Wheat Swallow](../../catalogue/recipes/n/nigerian-wheat-swallow.md)
+- [Noodles for Soup](../../catalogue/recipes/n/noodles-for-soup.md)
+- [Sourdough Starter (recipe)](../../catalogue/recipes/s/sourdough-starter-recipe.md)
+- [Cheese Pierogi Filling](../../catalogue/recipes/c/cheese-pierogi-filling.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

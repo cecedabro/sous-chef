@@ -1,0 +1,70 @@
+# quark
+
+*kwark*, dairy and egg. 
+
+## Safety
+
+- allergen: contains milk
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| as-sold | 2 | 51 | 1 | 1 | 0 | 35 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 5 recipes with quark have it, 25.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 4 of our 5 recipes with quark have it, 4.1 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 4 of our 5 recipes with quark have it, 4.1 times as often as by chance
+- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
+
+## Cuisines that use it most
+
+- [austrian](../cuisines/austrian.md): in 4 of 32 recipes
+
+## Nutrition per 100 g
+
+Quark, plain, 2-3% fat (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 7.28 g |
+| Fat | 3.23 g |
+| Saturated fat | 2.07 g |
+| Carbohydrate | 3.86 g |
+| Sugars | 3.86 g |
+| Fibre | 0.019 g |
+| Salt | 0.088 g |
+| Calcium | 131 mg |
+| Iron | below 0.25 mg |
+| Magnesium | 11.9 mg |
+| Potassium | 162 mg |
+| Zinc | 0.54 mg |
+| Iodine | 27.7 µg |
+| Selenium | 5.4 µg |
+| Vitamin A | 28.2 µg |
+| Vitamin D | trace |
+| Vitamin E | 0.54 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | below 2 mg |
+| Vitamin B1 | 0.02 mg |
+| Vitamin B2 | 0.25 mg |
+| Vitamin B3 | below 0.1 mg |
+| Vitamin B6 | 0.04 mg |
+| Vitamin B12 | 0.25 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 19646. A nutrient that is not listed is not known.
+
+## Recipes (5)
+
+- [Pastries Filled with Jam (Marmeladetascherl)](../../catalogue/recipes/p/pastries-filled-with-jam-marmeladetascherl.md)
+- [Strawberry Dumplings](../../catalogue/recipes/s/strawberry-dumplings.md)
+- [Austrian Apricot Dumplings (Marillenknödel)](../../catalogue/recipes/a/austrian-apricot-dumplings-marillenknodel.md)
+- [Holzknechtnocken with Strawberry Curd au Gratin](../../catalogue/recipes/h/holzknechtnocken-with-strawberry-curd-au-gratin.md)
+- [Prekmurska Gibanica (Slovenian Layered Strudel Cake)](../../catalogue/recipes/p/prekmurska-gibanica-slovenian-layered-strudel-cake.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

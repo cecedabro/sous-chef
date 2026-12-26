@@ -1,0 +1,8 @@
+title: Grilled Salmon with Lemon Butter Sauce
+source: g/grilled-salmon-with-lemon-butter-sauce
+steps:
+  - {id: seasoned, method: coat, from: 1, uses: [{item: salmon, state: raw, amount: "4 ea. (24 ounces)", grams: 680}, {item: olive-oil}, {item: salt}, {item: black-pepper}]}
+  - {id: grilled, method: grill, from: 3, uses: [{item: seasoned}], done_when: pink throughout and flakes easily with a fork}
+  - {id: lemon-butter, method: mix, from: 5, uses: [{item: butter, amount: 1 stick}, {item: lemon-juice, amount: "½ lemon, juiced"}]}
+  - {id: sauce, method: melt, from: 5, uses: [{item: lemon-butter}], done_when: melted}
+  - {id: served, method: coat, from: 6, uses: [{item: grilled}, {item: sauce}]}

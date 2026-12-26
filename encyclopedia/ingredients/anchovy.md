@@ -1,0 +1,71 @@
+# anchovy
+
+*ansjovis*, fish. 
+
+## Safety
+
+- pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- allergen: contains fish
+
+## Goes with
+
+- **[capers](../ingredients/capers.md)**: 3 of our 11 recipes with anchovy have it, 45.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[parsley](../ingredients/parsley.md)**: 3 of our 11 recipes with anchovy have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 11 recipes with anchovy have it, 2.3 times as often as by chance
+- **[sardine](../ingredients/sardine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[black olive](../ingredients/black-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
+- **[croutons](../ingredients/croutons.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## Cuisines that use it most
+
+- [italian](../cuisines/italian.md): in 4 of 136 recipes
+
+## Nutrition per 100 g
+
+Anchovy, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 18.6 g |
+| Fat | 6.07 g |
+| Saturated fat | 1.64 g |
+| Carbohydrate | trace |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.18 g |
+| Calcium | 86.5 mg |
+| Iron | 2.63 mg |
+| Magnesium | 22.3 mg |
+| Potassium | 294 mg |
+| Zinc | 1.86 mg |
+| Iodine | 55 µg |
+| Selenium | 21.3 µg |
+| Vitamin A | 65.7 µg |
+| Vitamin D | 11 µg |
+| Vitamin E | 0.57 mg |
+| Vitamin K1 | 0.1 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.061 mg |
+| Vitamin B2 | 0.32 mg |
+| Vitamin B3 | 12.7 mg |
+| Vitamin B6 | 0.14 mg |
+| Folate (B9) | 9 µg |
+| Vitamin B12 | 0.62 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 26079. A nutrient that is not listed is not known.
+
+## Recipes (11)
+
+- [Dashi (Japanese Soup Stock)](../../catalogue/recipes/d/dashi-japanese-soup-stock.md)
+- [Minestrone alla Capucina](../../catalogue/recipes/m/minestrone-alla-capucina.md)
+- [Nonpareil Sauce (Hartshorne)](../../catalogue/recipes/n/nonpareil-sauce-hartshorne.md)
+- [Vorschmack (Finnish Ground Meat)](../../catalogue/recipes/v/vorschmack-finnish-ground-meat.md)
+- [Hartshorne Catsup for Sea-stores II](../../catalogue/recipes/h/hartshorne-catsup-for-sea-stores-ii.md)
+- [Neapolitan Anchovy Sauce](../../catalogue/recipes/n/neapolitan-anchovy-sauce.md)
+- [Xató (Catalan Endives and Fish)](../../catalogue/recipes/x/xato-catalan-endives-and-fish.md)
+- [Spaghetti alla Puttanesca](../../catalogue/recipes/s/spaghetti-alla-puttanesca.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

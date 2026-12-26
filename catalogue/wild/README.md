@@ -1,0 +1,27 @@
+# Wild herbs and weeds
+
+Texts from Wikipedia, CC BY-SA 4.0. **Never eat a plant because of this page**: read [the safety rules](../../safety/README.md) first.
+
+- [Achillea millefolium](achillea-millefolium.md)
+- [Aegopodium podagraria](aegopodium-podagraria.md)
+- [Alliaria petiolata](alliaria-petiolata.md)
+- [Allium paradoxum](allium-paradoxum.md)
+- [Allium ursinum](allium-ursinum.md)
+- [Allium vineale](allium-vineale.md)
+- [Artemisia vulgaris](artemisia-vulgaris.md)
+- [Bellis perennis](bellis-perennis.md)
+- [Cardamine hirsuta](cardamine-hirsuta.md)
+- [Chenopodium album](chenopodium-album.md)
+- [Claytonia perfoliata](claytonia-perfoliata.md)
+- [Galinsoga parviflora](galinsoga-parviflora.md)
+- [Glechoma hederacea](glechoma-hederacea.md)
+- [Oxalis acetosella](oxalis-acetosella.md)
+- [Plantago lanceolata](plantago-lanceolata.md)
+- [Plantago major](plantago-major.md)
+- [Portulaca oleracea](portulaca-oleracea.md)
+- [Rumex acetosella](rumex-acetosella.md)
+- [Sorrel](sorrel.md)
+- [Stellaria media](stellaria-media.md)
+- [Tansy](tansy.md)
+- [Taraxacum officinale](taraxacum-officinale.md)
+- [Urtica dioica](urtica-dioica.md)

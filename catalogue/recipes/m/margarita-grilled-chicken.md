@@ -6,6 +6,7 @@ license: "CC BY-SA 4.0"
 cuisines: ["american", "mexican"]
 category: "Chicken recipes"
 quality: "B"
+check: ["poultry-below-75C"]
 ---
 
 # Margarita Grilled Chicken

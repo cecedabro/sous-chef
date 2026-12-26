@@ -1,0 +1,81 @@
+# salt
+
+*zout*, spice. 
+
+## Goes with
+
+- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 2161 recipes with salt have it, 1.7 times as often as by chance
+- **[tripe](../ingredients/tripe.md)**: 3 of our 2161 recipes with salt have it, 1.7 times as often as by chance
+- **[tomatillo](../ingredients/tomatillo.md)**: 3 of our 2161 recipes with salt have it, 1.7 times as often as by chance
+- **[tilapia](../ingredients/tilapia.md)**: 5 of our 2161 recipes with salt have it, 1.7 times as often as by chance
+- **[spelt flour](../ingredients/spelt-flour.md)**: 4 of our 2161 recipes with salt have it, 1.7 times as often as by chance
+- **[sourdough starter](../ingredients/sourdough-starter.md)**: 5 of our 2161 recipes with salt have it, 1.7 times as often as by chance
+- **[snail](../ingredients/snail.md)**: 4 of our 2161 recipes with salt have it, 1.7 times as often as by chance
+- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 3 of our 2161 recipes with salt have it, 1.7 times as often as by chance
+- **[scent leaf](../ingredients/scent-leaf.md)**: 5 of our 2161 recipes with salt have it, 1.7 times as often as by chance
+- **[salt pork](../ingredients/salt-pork.md)**: 5 of our 2161 recipes with salt have it, 1.7 times as often as by chance
+- **[salam leaf](../ingredients/salam-leaf.md)**: 3 of our 2161 recipes with salt have it, 1.7 times as often as by chance
+- **[rye flour](../ingredients/rye-flour.md)**: 3 of our 2161 recipes with salt have it, 1.7 times as often as by chance
+- **[oyster](../ingredients/oyster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 5 of our own recipes
+- **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 38 of our own recipes
+- **[egg](../ingredients/egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 476 of our own recipes
+- **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 5 of our own recipes
+- **[coconut oil](../ingredients/coconut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 9 of our own recipes
+- **[semolina](../ingredients/semolina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 17 of our own recipes
+
+## In spice mixes and flavour bases
+
+[Adobo](../mixes/w-adobo.md), [Balsamic Marinade](../mixes/b-balsamic-marinade.md), [Barbecue Chicken Rub](../mixes/b-barbecue-chicken-rub.md), [Barbecue Rub](../mixes/b-barbecue-rub.md), [Buknu](../mixes/w-buknu.md), [Chaat masala](../mixes/w-chaat-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chile Lime Marinade](../mixes/c-chile-lime-marinade.md), [Chili Mix](../mixes/c-chili-mix.md), [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md), [Chop Rub](../mixes/c-chop-rub.md), [Country Roast Chicken Seasoning](../mixes/c-country-roast-chicken-seasoning.md), [Doubanjiang](../mixes/w-doubanjiang.md), [Dry Rub](../mixes/d-dry-rub.md), [Duqqa](../mixes/w-duqqa.md), [Firecracker Marinade](../mixes/f-firecracker-marinade.md), [Firecracker Rub](../mixes/f-firecracker-rub.md), [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md), [Garlic salt](../mixes/w-garlic-salt.md), [Garum](../mixes/w-garum.md), [Gochujang](../mixes/w-gochujang.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Honey Apple Marinade](../mixes/h-honey-apple-marinade.md), [Honey Bourbon Marinade](../mixes/h-honey-bourbon-marinade.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Lunumiris](../mixes/w-lunumiris.md), [Merkén](../mixes/w-merken.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mexican Tequila Marinade](../mixes/m-mexican-tequila-marinade.md), [Mitmita](../mixes/w-mitmita.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md), [Mrs. Dash](../mixes/w-mrs-dash.md)
+
+## Cuisines that use it most
+
+- [ethiopian](../cuisines/ethiopian.md): in 36 of 36 recipes
+
+## Nutrition per 100 g
+
+Salt, white (sea, igneous or rock), no fortification (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 97.8 g |
+| Calcium | 13.3 mg |
+| Iron | 0.33 mg |
+| Magnesium | 3.15 mg |
+| Potassium | 16.9 mg |
+| Zinc | 0.1 mg |
+| Iodine | 1.8 µg |
+| Selenium | 1.1 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11017. A nutrient that is not listed is not known.
+
+## Recipes (2161)
+
+- [Eastern North Carolina Barbecued Pig](../../catalogue/recipes/e/eastern-north-carolina-barbecued-pig.md)
+- [Homemade Tomato Paste](../../catalogue/recipes/h/homemade-tomato-paste.md)
+- [Japanese Pickled Plums (Umeboshi)](../../catalogue/recipes/j/japanese-pickled-plums-umeboshi.md)
+- [Nigerian Smoked Fish](../../catalogue/recipes/n/nigerian-smoked-fish.md)
+- [Onion Salt](../../catalogue/recipes/o/onion-salt.md)
+- [Smoked Eulachons](../../catalogue/recipes/s/smoked-eulachons.md)
+- [Tempoyak (Fermented Durian)](../../catalogue/recipes/t/tempoyak-fermented-durian.md)
+- [Baked Potato Halves](../../catalogue/recipes/b/baked-potato-halves.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -1,0 +1,69 @@
+# evaporated milk
+
+*koffiemelk*, dairy and egg. 
+
+## Safety
+
+- allergen: contains milk
+
+## Goes with
+
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 30 recipes with evaporated milk have it, 8.3 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 3 of our 30 recipes with evaporated milk have it, 6.8 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 10 of our 30 recipes with evaporated milk have it, 4.5 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 30 recipes with evaporated milk have it, 2.7 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 4 of our 30 recipes with evaporated milk have it, 2.1 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 30 recipes with evaporated milk have it, 2.0 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 11 of our 30 recipes with evaporated milk have it, 1.9 times as often as by chance
+- **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
+- **[wild rice](../ingredients/wild-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[pumpkin](../ingredients/pumpkin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
+
+## Cuisines that use it most
+
+- [nigerian](../cuisines/nigerian.md): in 3 of 152 recipes
+
+## Nutrition per 100 g
+
+Condensed milk, no added sugars, whole (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 6.44 g |
+| Fat | 5.9 g |
+| Saturated fat | 3.96 g |
+| Carbohydrate | 9.91 g |
+| Sugars | 9.47 g |
+| Fibre | below 3 g |
+| Salt | 0.24 g |
+| Calcium | 292 mg |
+| Iron | 0.019 mg |
+| Magnesium | 27.5 mg |
+| Potassium | 371 mg |
+| Iodine | 28 µg |
+| Selenium | 2.3 µg |
+| Vitamin C | 1.9 mg |
+| Vitamin B1 | 0.05 mg |
+| Vitamin B2 | 0.32 mg |
+| Vitamin B3 | 0.19 mg |
+| Vitamin B6 | 0.05 mg |
+| Folate (B9) | 30.7 µg |
+| Vitamin B12 | 0.16 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 19026. A nutrient that is not listed is not known.
+
+## Recipes (30)
+
+- [Halo-Halo (Filipino Layered Dessert)](../../catalogue/recipes/h/halo-halo-filipino-layered-dessert.md)
+- [Nigerian Tea (Hot Chocolate)](../../catalogue/recipes/n/nigerian-tea-hot-chocolate.md)
+- [Akamu (Nigerian Pudding)](../../catalogue/recipes/a/akamu-nigerian-pudding.md)
+- [Spanish Flan](../../catalogue/recipes/s/spanish-flan.md)
+- [Tres Leches Cake II](../../catalogue/recipes/t/tres-leches-cake-ii.md)
+- [Champorado (Chocolate Rice Porridge)](../../catalogue/recipes/c/champorado-chocolate-rice-porridge.md)
+- [Flan de Queso (Cream Cheese Flan)](../../catalogue/recipes/f/flan-de-queso-cream-cheese-flan.md)
+- [Vanilla Fudge II](../../catalogue/recipes/v/vanilla-fudge-ii.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

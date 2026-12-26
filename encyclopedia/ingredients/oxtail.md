@@ -1,0 +1,46 @@
+# oxtail
+
+*ossenstaart*, meat. Family: oxtail → beef.
+
+## Safety
+
+- heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+
+## Goes with
+
+- **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[red wine](../ingredients/red-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[bay leaf](../ingredients/bay-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## Nutrition per 100 g
+
+Beef, oxtail, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 21.5 g |
+| Fat | 12.9 g |
+| Saturated fat | 4.41 g |
+| Carbohydrate | 0.23 g |
+| Sugars | below 0.5 g |
+| Fibre | 0 g |
+| Salt | 0.28 g |
+| Iron | 2.55 mg |
+| Zinc | 4.52 mg |
+| Selenium | 5.45 µg |
+| Vitamin B12 | 1.47 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 6311. A nutrient that is not listed is not known.
+
+## Recipes (1)
+
+- [Kare-Kare (Oxtail and Vegetables in Peanut Sauce)](../../catalogue/recipes/k/kare-kare-oxtail-and-vegetables-in-peanut-sauce.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

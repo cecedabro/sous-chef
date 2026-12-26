@@ -1,0 +1,20 @@
+# sheep's sorrel
+
+*schapenzuring*, wild plant. 
+
+## In the wild
+
+[Rumex acetosella](../../catalogue/wild/rumex-acetosella.md), a common garden weed. Usually eaten: a few leaves. *(draft)*
+
+**Only eat it when you are completely sure which plant it is.** See [picking wild plants](../wild/README.md).
+
+## Safety
+
+- mistaken for arum (lords-and-ladies), poisonous.  ([BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/poisonous-plants-how-to-protect-yourself-and-what-to-do-in-case-of-poisoning/))
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition table.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

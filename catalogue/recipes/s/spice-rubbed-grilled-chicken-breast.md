@@ -6,6 +6,7 @@ license: "CC BY-SA 4.0"
 category: "Chicken recipes"
 allergens_found: ["mustard"]
 quality: "B"
+check: ["poultry-below-75C"]
 ---
 
 # Spice Rubbed Grilled Chicken Breast

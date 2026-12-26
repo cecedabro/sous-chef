@@ -9,7 +9,7 @@ servings: "4"
 time: "1⅛-2 hours"
 allergens_found: ["gluten"]
 quality: "A"
-check: ["alcohol"]
+check: ["alcohol", "poultry-below-75C"]
 ---
 
 # Beer-can Chicken

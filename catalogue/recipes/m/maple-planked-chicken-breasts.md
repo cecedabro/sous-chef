@@ -5,6 +5,7 @@ revision: 4507531
 license: "CC BY-SA 4.0"
 category: "Chicken recipes"
 quality: "B"
+check: ["poultry-below-75C"]
 ---
 
 # Maple Planked Chicken Breasts

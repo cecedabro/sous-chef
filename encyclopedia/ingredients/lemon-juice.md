@@ -1,0 +1,93 @@
+# lemon juice
+
+*citroensap*, fruit. 
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| raw |  | 97 |  |  |  |  |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[arugula](../ingredients/arugula.md)**: 3 of our 277 recipes with lemon juice have it, 7.9 times as often as by chance
+- **[tapioca starch](../ingredients/tapioca-starch.md)**: 3 of our 277 recipes with lemon juice have it, 6.6 times as often as by chance
+- **[bulgur](../ingredients/bulgur.md)**: 4 of our 277 recipes with lemon juice have it, 6.6 times as often as by chance
+- **[phyllo dough](../ingredients/phyllo-dough.md)**: 3 of our 277 recipes with lemon juice have it, 5.0 times as often as by chance
+- **[horseradish](../ingredients/horseradish.md)**: 3 of our 277 recipes with lemon juice have it, 5.0 times as often as by chance
+- **[tahini](../ingredients/tahini.md)**: 4 of our 277 recipes with lemon juice have it, 4.4 times as often as by chance
+- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 277 recipes with lemon juice have it, 4.0 times as often as by chance
+- **[feta](../ingredients/feta.md)**: 5 of our 277 recipes with lemon juice have it, 3.9 times as often as by chance
+- **[garam masala](../ingredients/garam-masala.md)**: 9 of our 277 recipes with lemon juice have it, 3.7 times as often as by chance
+- **[raspberry](../ingredients/raspberry.md)**: 3 of our 277 recipes with lemon juice have it, 3.6 times as often as by chance
+- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 277 recipes with lemon juice have it, 3.6 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 14 of our 277 recipes with lemon juice have it, 3.5 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 5 of our own recipes
+
+## In threes
+
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [lemon juice](../ingredients/lemon-juice.md): 21 recipes
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [lemon juice](../ingredients/lemon-juice.md): 19 recipes
+- [cumin](../ingredients/cumin.md) + [lemon juice](../ingredients/lemon-juice.md) + [paprika](../ingredients/paprika.md): 19 recipes
+- [cilantro](../ingredients/cilantro.md) + [lemon juice](../ingredients/lemon-juice.md) + [parsley](../ingredients/parsley.md): 17 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [lemon juice](../ingredients/lemon-juice.md) + [paprika](../ingredients/paprika.md): 15 recipes
+- [cumin](../ingredients/cumin.md) + [lemon juice](../ingredients/lemon-juice.md) + [parsley](../ingredients/parsley.md): 15 recipes
+
+## In spice mixes and flavour bases
+
+[Chermoula](../mixes/w-chermoula.md), [Chimichurri](../mixes/w-chimichurri.md), [Firecracker Marinade](../mixes/f-firecracker-marinade.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md), [Seafood Marinade](../mixes/s-seafood-marinade.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tatbila](../mixes/w-tatbila.md), [Zhug](../mixes/w-zhug.md)
+
+## Cuisines that use it most
+
+- [egyptian](../cuisines/egyptian.md): in 11 of 26 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 10 of 36 recipes
+
+## Nutrition per 100 g
+
+Lemon juice, homemade (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.35 g |
+| Fat | 0.24 g |
+| Saturated fat | 0.04 g |
+| Carbohydrate | 2.52 g |
+| Sugars | 2.52 g |
+| Fibre | 0.3 g |
+| Salt | 0.0065 g |
+| Calcium | 12.4 mg |
+| Iron | 0.08 mg |
+| Magnesium | 5.99 mg |
+| Potassium | 103 mg |
+| Zinc | 0.049 mg |
+| Iodine | 0.9 µg |
+| Selenium | below 2.2 µg |
+| Vitamin A | 0.083 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.15 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 38.7 mg |
+| Vitamin B1 | 0.024 mg |
+| Vitamin B2 | 0.015 mg |
+| Vitamin B3 | 0.091 mg |
+| Vitamin B6 | 0.046 mg |
+| Folate (B9) | 20 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 2007. A nutrient that is not listed is not known.
+
+## Recipes (277)
+
+- [Beer and Rye Bread Porridge (Øllebrød)](../../catalogue/recipes/b/beer-and-rye-bread-porridge-llebrd.md)
+- [Lemon Popsicle](../../catalogue/recipes/l/lemon-popsicle.md)
+- [Lemonade](../../catalogue/recipes/l/lemonade.md)
+- [Mazagran (Algerian Iced Coffee)](../../catalogue/recipes/m/mazagran-algerian-iced-coffee.md)
+- [Pimento Cheese Spread II](../../catalogue/recipes/p/pimento-cheese-spread-ii.md)
+- [Apple Stuffed Pork Chops](../../catalogue/recipes/a/apple-stuffed-pork-chops.md)
+- [Corn Bread Fish](../../catalogue/recipes/c/corn-bread-fish.md)
+- [Crème Saint-Honoré](../../catalogue/recipes/c/creme-saint-honore.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

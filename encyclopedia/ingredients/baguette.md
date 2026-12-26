@@ -1,0 +1,68 @@
+# baguette
+
+*stokbrood*, grain, pasta and bread. Family: baguette → bread.
+
+## Safety
+
+- allergen: contains gluten
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| as-sold | 8 | 3 | 1 | 0 | 18 | 12 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[brie](../ingredients/brie.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[whisky](../ingredients/whisky.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[gruyère](../ingredients/gruyere.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[goat cheese](../ingredients/goat-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## Nutrition per 100 g
+
+Bread, French bread, baguette (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 8.27 g |
+| Fat | 1.4 g |
+| Saturated fat | 0.45 g |
+| Carbohydrate | 58.3 g |
+| Sugars | 2.3 g |
+| Fibre | 2.7 g |
+| Salt | 1.25 g |
+| Calcium | 22 mg |
+| Iron | 1.2 mg |
+| Magnesium | 23 mg |
+| Potassium | 180 mg |
+| Zinc | 0.73 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | 0.32 mg |
+| Vitamin K1 | below 0.8 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin B1 | 0.17 mg |
+| Vitamin B2 | below 0.01 mg |
+| Vitamin B3 | 2.88 mg |
+| Vitamin B6 | below 0.01 mg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 7001. A nutrient that is not listed is not known.
+
+## Recipes (10)
+
+- [Garlic Bread](../../catalogue/recipes/g/garlic-bread.md)
+- [Po' Boy](../../catalogue/recipes/p/po-boy.md)
+- [Cinnamon Croutons](../../catalogue/recipes/c/cinnamon-croutons.md)
+- [Garlic Croutons I](../../catalogue/recipes/g/garlic-croutons-i.md)
+- [Seafood Bruschetta](../../catalogue/recipes/s/seafood-bruschetta.md)
+- [Fondue Neuchateloise](../../catalogue/recipes/f/fondue-neuchateloise.md)
+- [Cheese Spread on French Bread](../../catalogue/recipes/c/cheese-spread-on-french-bread.md)
+- [Beef Skewers with Baguette Slices](../../catalogue/recipes/b/beef-skewers-with-baguette-slices.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

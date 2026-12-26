@@ -1,0 +1,60 @@
+# Safety rules. These win over every recipe, book and AI idea.
+# applies_to: [ingredients], a family (fish = everything that is a kind of fish) or group:<name> from the ingredient list.
+# If more than one entry fits, the STRICTEST counts. Only an entry with `exception: true` may be milder, and only if the source itself says so.
+# Every rule names its official source, see sources.yaml. Changing a number? Read the source again and change its date.
+
+core_temperature:           # measured in the middle of the thickest part, not against the bone
+  - {applies_to: ["group:meat"], min_c: 75, sources: [vc-core-temperature]}
+  - {applies_to: [fish], min_c: 60, sources: [vc-core-temperature]}
+  # One whole piece of beef or pork may be rosé. Cooked through is the safest choice, and the only one for vulnerable people.
+  - {applies_to: [beef-steak, flank-steak, beef-tenderloin, pork-tenderloin], min_c: 55, exception: true, vulnerable_min_c: 75, sources: [vc-core-temperature, vc-heating]}
+
+follow_the_label: [ham, prosciutto, salami, pepperoni, corned-beef, smoked-sausage, hot-dog, chorizo, smoked-salmon, smoked-fish, smoked-haddock]   # cured, smoked or already cooked: the table above is not about these
+
+cook_through:               # no official number found: heat it, and look at the sign
+  - {applies_to: [mussel], sign: "the shell opens; throw closed ones away", sources: [vc-heating]}
+  - {applies_to: [clam], sign: "the shell opens; throw closed ones away", sources: [vc-heating]}
+  - {applies_to: [oyster, shrimp, crayfish, crab, lobster, scallop, squid, octopus, snail, periwinkle], sign: "cooked through", sources: [vc-heating, vc-fish]}
+  - {applies_to: [egg], sign: "white and yolk are no longer runny; most important for vulnerable people", sources: [vc-eggs, vc-heating]}
+  - {applies_to: [egg-yolk], sign: "no longer runny", sources: [vc-eggs, vc-heating]}
+  - {applies_to: [egg-white], sign: "set", sources: [vc-eggs, vc-heating]}
+  - {applies_to: [bean-sprout], sign: "dipped in boiling water or stir-fried well", sources: [vc-heating]}
+  - {applies_to: [mushroom], sign: "heated; natural toxins partly break down", sources: [vc-heating]}
+  - {applies_to: [green-bean], sign: "cooked; natural toxins partly break down", sources: [vc-heating, vc-pulses]}
+
+boil_dried:                 # soak, throw the water away, boil in fresh water
+  - {applies_to: [bean, black-bean, kidney-bean, white-bean, pinto-bean, lima-bean, soybean], soak_hours: 6, boil_minutes: 30, sources: [efsa-lectins], note: "Then cook until soft. Steaming, roasting or a microwave work less well. Beans from a tin are ready."}
+
+raw_fish:
+  - {applies_to: [fish], freeze: "24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish", sources: [eu-parasites, vc-parasites], note: "This is what the law asks of sellers, with exceptions such as some farmed fish. Acid (ceviche) and cold smoking do not kill the parasite. Freezing does not kill all bacteria."}
+
+vulnerable:                 # pregnant, young children, older people, people with low resistance
+  - {applies_to: ["group:meat"], avoid: raw or rosé, sources: [vc-heating]}
+  - {applies_to: ["group:fish"], avoid: "raw, or smoked and not heated through", sources: [vc-fish]}
+  - {applies_to: [egg], avoid: runny or raw, sources: [vc-eggs]}
+
+storage:                    # shown with every recipe
+  - {text: "In the fridge within 2 hours, at 4 °C", sources: [vc-grains, efsa-handling]}
+  - {text: "Eat leftovers within 2 days", sources: [vc-grains]}
+  - {text: "Reheat leftovers until steaming hot, once", sources: [vc-heating]}
+  - {text: "Cool rice and pasta quickly: a bacterium can grow in it", sources: [vc-grains]}
+
+wild:                       # picked yourself
+  - {text: "Eat it only when you are completely sure which plant it is. An app, photo or smell is not enough", sources: [nvic-wild-garlic, bfr-poisonous-plants]}
+  - {text: "Wash it well, and heat berries, leaves and mushrooms from places where foxes live. The fox tapeworm is found in Zuid-Limburg and Oost-Groningen", sources: [vc-parasites, rivm-fox-tapeworm]}
+  - {text: "Do not pick mushrooms yourself", sources: [vc-mushrooms]}
+  - {text: "Staatsbosbeheer allows about 250 g for your own use. Other owners and towns have their own rules; protected plants stay where they are", sources: [sbb-picking]}
+  - {text: "Do not pick beside roads and sprayed fields", sources: [sbb-picking]}
+
+look_alike:                 # confusing these has poisoned people, or the source warns that it can
+  - {applies_to: [wild-garlic], danger: "lily of the valley and autumn crocus, both poisonous and possibly fatal", tell: "Rubbed wild garlic smells of garlic. After the first leaf your hands smell too, so this is no proof", sources: [nvic-wild-garlic, bfr-poisonous-plants]}
+  - {applies_to: [sorrel, sheep-s-sorrel], danger: "arum (lords-and-ladies), poisonous", sources: [bfr-poisonous-plants]}
+
+needs_heat:
+  - {applies_to: [elderberry], text: "Never raw or unripe: that causes stomach pain and vomiting", sources: [bfr-poisonous-plants]}
+
+never_suggest:              # some people do eat these. The app never proposes them
+  - {name: comfrey (smeerwortel), latin: Symphytum officinale, why: "contains pyrrolizidine alkaloids, which damage the liver; also mistaken for poisonous foxglove", sources: [ages-pa, bfr-poisonous-plants]}
+  - {name: borage (komkommerkruid), latin: Borago officinalis, why: "makes pyrrolizidine alkaloids, which damage the liver", sources: [ages-pa, bfr-pa-herbs]}
+  - {name: cow parsley (fluitenkruid), latin: Anthriscus sylvestris, why: "looks like poison hemlock, which kills", sources: [bfr-poisonous-plants]}
+  - {name: hogweed (berenklauw), latin: Heracleum, why: "giant hogweed burns the skin in sunlight, and the family is easy to mix up", sources: [bfr-poisonous-plants]}

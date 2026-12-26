@@ -1,0 +1,64 @@
+# oyster
+
+*oester*, fish. 
+
+## Safety
+
+- pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- allergen: contains mollusc
+- cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+
+## Goes with
+
+- **[mace](../ingredients/mace.md)**: 5 of our 9 recipes with oyster have it, 113.2 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 9 recipes with oyster have it, 11.3 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 9 recipes with oyster have it, 7.3 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+
+## Nutrition per 100 g
+
+Oyster, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 8.64 g |
+| Fat | 1.91 g |
+| Saturated fat | 0.34 g |
+| Carbohydrate | 3.86 g |
+| Sugars | trace |
+| Fibre | 0 g |
+| Salt | 1.45 g |
+| Calcium | 92.7 mg |
+| Iron | 2.18 mg |
+| Magnesium | 90.2 mg |
+| Potassium | 175 mg |
+| Zinc | 22.5 mg |
+| Iodine | 101 µg |
+| Selenium | 23.5 µg |
+| Vitamin D | below 0.5 µg |
+| Vitamin E | 1.21 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 5.13 mg |
+| Vitamin B1 | 0.037 mg |
+| Vitamin B2 | 0.15 mg |
+| Vitamin B3 | 1.95 mg |
+| Vitamin B6 | 0.095 mg |
+| Folate (B9) | 12.5 µg |
+| Vitamin B12 | 28.6 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 10011. A nutrient that is not listed is not known.
+
+## Recipes (9)
+
+- [Stewed Oysters II](../../catalogue/recipes/s/stewed-oysters-ii.md)
+- [Oysters Kilpatrick](../../catalogue/recipes/o/oysters-kilpatrick.md)
+- [Pickled Oysters](../../catalogue/recipes/p/pickled-oysters.md)
+- [Stewed Oysters I](../../catalogue/recipes/s/stewed-oysters-i.md)
+- [Scalloped Oysters](../../catalogue/recipes/s/scalloped-oysters.md)
+- [Spiced Oysters](../../catalogue/recipes/s/spiced-oysters.md)
+- [Carpetbag Steak](../../catalogue/recipes/c/carpetbag-steak.md)
+- [Daniel Webster's Chowder](../../catalogue/recipes/d/daniel-webster-s-chowder.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

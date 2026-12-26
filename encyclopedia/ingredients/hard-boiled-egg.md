@@ -1,0 +1,80 @@
+# hard boiled egg
+
+*hardgekookt ei*, dairy and egg. 
+
+## Safety
+
+- allergen: contains egg
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| boiled | 5 | 2 | 1 | 8 | 10 | 26 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[black olive](../ingredients/black-olive.md)**: 8 of our 44 recipes with hard boiled egg have it, 25.6 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 44 recipes with hard boiled egg have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[mace](../ingredients/mace.md)**: 3 of our 44 recipes with hard boiled egg have it, 13.9 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 5 of our 44 recipes with hard boiled egg have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[lettuce](../ingredients/lettuce.md)**: 4 of our 44 recipes with hard boiled egg have it, 10.1 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 7 of our 44 recipes with hard boiled egg have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[evaporated milk](../ingredients/evaporated-milk.md)**: 3 of our 44 recipes with hard boiled egg have it, 8.3 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 4 of our 44 recipes with hard boiled egg have it, 7.1 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 4 of our 44 recipes with hard boiled egg have it, 6.3 times as often as by chance
+- **[bread](../ingredients/bread.md)**: 3 of our 44 recipes with hard boiled egg have it, 6.0 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 15 of our 44 recipes with hard boiled egg have it, 5.5 times as often as by chance
+- **[pea](../ingredients/pea.md)**: 3 of our 44 recipes with hard boiled egg have it, 5.2 times as often as by chance
+- **[smoked haddock](../ingredients/smoked-haddock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+
+## Nutrition per 100 g
+
+Egg, hard-boiled (cooked; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 13.5 g |
+| Fat | 8.62 g |
+| Saturated fat | 3.22 g |
+| Carbohydrate | 0.52 g |
+| Sugars | 0.52 g |
+| Fibre | 0 g |
+| Salt | 0.31 g |
+| Calcium | 41 mg |
+| Iron | 1.72 mg |
+| Magnesium | 14 mg |
+| Potassium | 120 mg |
+| Zinc | 1.27 mg |
+| Iodine | 49.7 µg |
+| Selenium | 7.01 µg |
+| Vitamin A | 62.4 µg |
+| Vitamin D | 1.12 µg |
+| Vitamin E | 1.03 mg |
+| Vitamin K1 | 0.3 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.066 mg |
+| Vitamin B2 | 0.51 mg |
+| Vitamin B3 | 0.064 mg |
+| Vitamin B6 | 0.12 mg |
+| Folate (B9) | 44 µg |
+| Vitamin B12 | 1.11 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 22010. A nutrient that is not listed is not known.
+
+## Recipes (44)
+
+- [Caesar Salad](../../catalogue/recipes/c/caesar-salad.md)
+- [Potato Casserole (Rakott Krumpli)](../../catalogue/recipes/p/potato-casserole-rakott-krumpli.md)
+- [Prepared White Mustard](../../catalogue/recipes/p/prepared-white-mustard.md)
+- [Jahnun (Yemenite Layered Pastry)](../../catalogue/recipes/j/jahnun-yemenite-layered-pastry.md)
+- [Potatoes with Green Sauce](../../catalogue/recipes/p/potatoes-with-green-sauce.md)
+- [Scalloped Oysters](../../catalogue/recipes/s/scalloped-oysters.md)
+- [Sydney Smith's Salad Dressing](../../catalogue/recipes/s/sydney-smith-s-salad-dressing.md)
+- [Deviled Eggs](../../catalogue/recipes/d/deviled-eggs.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

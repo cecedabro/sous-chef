@@ -1,0 +1,73 @@
+# dijon mustard
+
+*dijonmosterd*, sauce and condiment. Family: dijon mustard → mustard.
+
+## Safety
+
+- allergen: contains mustard
+
+## Goes with
+
+- **[pork loin](../ingredients/pork-loin.md)**: 5 of our 48 recipes with dijon mustard have it, 22.5 times as often as by chance
+- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 3 of our 48 recipes with dijon mustard have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: 3 of our 48 recipes with dijon mustard have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 48 recipes with dijon mustard have it, 12.1 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 6 of our 48 recipes with dijon mustard have it, 9.4 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 48 recipes with dijon mustard have it, 6.6 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 6 of our 48 recipes with dijon mustard have it, 5.8 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 5 of our 48 recipes with dijon mustard have it, 5.8 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 3 of our 48 recipes with dijon mustard have it, 5.6 times as often as by chance
+- **[cheddar](../ingredients/cheddar.md)**: 4 of our 48 recipes with dijon mustard have it, 5.3 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 48 recipes with dijon mustard have it, 5.0 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 7 of our 48 recipes with dijon mustard have it, 3.9 times as often as by chance
+
+## In threes
+
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [dijon mustard](../ingredients/dijon-mustard.md) + [smoked paprika](../ingredients/smoked-paprika.md): 5 recipes
+- [dijon mustard](../ingredients/dijon-mustard.md) + [lemon juice](../ingredients/lemon-juice.md) + [parsley](../ingredients/parsley.md): 5 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [dijon mustard](../ingredients/dijon-mustard.md) + [lemon juice](../ingredients/lemon-juice.md): 3 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [dijon mustard](../ingredients/dijon-mustard.md) + [rosemary](../ingredients/rosemary.md): 3 recipes
+
+## Nutrition per 100 g
+
+Mustard (as-sold; borrowed from mustard).
+
+| What | Amount |
+|---|---|
+| Protein | 6.92 g |
+| Fat | 11.2 g |
+| Saturated fat | 1.1 g |
+| Carbohydrate | 4.33 g |
+| Sugars | 1.73 g |
+| Fibre | below 1 g |
+| Salt | 6.3 g |
+| Calcium | 207 mg |
+| Iron | 2.64 mg |
+| Magnesium | 98.8 mg |
+| Potassium | 205 mg |
+| Zinc | 1.12 mg |
+| Iodine | 10.7 µg |
+| Selenium | 21 µg |
+| Vitamin D | 0 µg |
+| Vitamin B1 | 0.076 mg |
+| Vitamin B2 | 0.11 mg |
+| Vitamin B3 | 0.8 mg |
+| Vitamin B6 | 0.071 mg |
+| Folate (B9) | 13 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11013. A nutrient that is not listed is not known.
+
+## Recipes (48)
+
+- [Mustard Dip](../../catalogue/recipes/m/mustard-dip.md)
+- [Stuffed Grilled Chicken Breasts](../../catalogue/recipes/s/stuffed-grilled-chicken-breasts.md)
+- [Dry Rub Grilled Ribeye](../../catalogue/recipes/d/dry-rub-grilled-ribeye.md)
+- [Apple Stuffed Pork Loin](../../catalogue/recipes/a/apple-stuffed-pork-loin.md)
+- [Grilled Filet Mignon with a Cognac Reduction](../../catalogue/recipes/g/grilled-filet-mignon-with-a-cognac-reduction.md)
+- [Grilled Pork Loin](../../catalogue/recipes/g/grilled-pork-loin.md)
+- [Basic Vinaigrette](../../catalogue/recipes/b/basic-vinaigrette.md)
+- [Grilled Chicken and Arugula Salad](../../catalogue/recipes/g/grilled-chicken-and-arugula-salad.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

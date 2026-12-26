@@ -5,6 +5,7 @@ revision: 4506690
 license: "CC BY-SA 4.0"
 category: "Chicken recipes"
 quality: "B"
+check: ["poultry-below-75C"]
 ---
 
 # Hickory Smoked Chicken Breasts

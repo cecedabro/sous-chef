@@ -1,0 +1,64 @@
+# basmati rice
+
+*basmatirijst*, grain, pasta and bread. Family: basmati rice → rice.
+
+## Goes with
+
+- **[cashew](../ingredients/cashew.md)**: 4 of our 18 recipes with basmati rice have it, 34.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[saffron](../ingredients/saffron.md)**: 3 of our 18 recipes with basmati rice have it, 23.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[chickpea](../ingredients/chickpea.md)**: 3 of our 18 recipes with basmati rice have it, 19.7 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 5 of our 18 recipes with basmati rice have it, 13.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 18 recipes with basmati rice have it, 13.0 times as often as by chance
+- **[ghee](../ingredients/ghee.md)**: 3 of our 18 recipes with basmati rice have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 18 recipes with basmati rice have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 18 recipes with basmati rice have it, 7.5 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 3 of our 18 recipes with basmati rice have it, 6.9 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 18 recipes with basmati rice have it, 6.7 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 4 of our 18 recipes with basmati rice have it, 6.2 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 18 recipes with basmati rice have it, 5.7 times as often as by chance
+- **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[lime](../ingredients/lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
+- **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
+- **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
+- **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
+- **[curry paste](../ingredients/curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[smoked haddock](../ingredients/smoked-haddock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
+## Cuisines that use it most
+
+- [indian](../cuisines/indian.md): in 6 of 179 recipes
+
+## Nutrition per 100 g
+
+Rice, basmati, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 7.08 g |
+| Fat | 0.63 g |
+| Saturated fat | 0.18 g |
+| Carbohydrate | 78.4 g |
+| Sugars | 0 g |
+| Fibre | 1.06 g |
+| Salt | 0.032 g |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9119. A nutrient that is not listed is not known.
+
+## Recipes (18)
+
+- [Microwaved Basmati Rice](../../catalogue/recipes/m/microwaved-basmati-rice.md)
+- [Coconut Rice (Nasi Lemak)](../../catalogue/recipes/c/coconut-rice-nasi-lemak.md)
+- [Tahdiq (Crisped Persian Rice)](../../catalogue/recipes/t/tahdiq-crisped-persian-rice.md)
+- [Indian Rice](../../catalogue/recipes/i/indian-rice.md)
+- [Zereshk Palau (Iranian Rice with Barberries) I](../../catalogue/recipes/z/zereshk-palau-iranian-rice-with-barberries-i.md)
+- [Bean and Rice Bake](../../catalogue/recipes/b/bean-and-rice-bake.md)
+- [Koshary (Egyptian Pasta Salad with Rice and Lentils)](../../catalogue/recipes/k/koshary-egyptian-pasta-salad-with-rice-and-lentils.md)
+- [Simple Biryani](../../catalogue/recipes/s/simple-biryani.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

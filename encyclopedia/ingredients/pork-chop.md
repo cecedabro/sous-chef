@@ -1,0 +1,71 @@
+# pork chop
+
+*karbonade*, meat. Family: pork chop → pork.
+
+## Safety
+
+- heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| fried | 4 | 10 | 1 | 18 | 16 | 25 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 4 of our 8 recipes with pork chop have it, 23.8 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 8 recipes with pork chop have it, 10.0 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 8 recipes with pork chop have it, 8.3 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 8 recipes with pork chop have it, 2.4 times as often as by chance
+
+## Nutrition per 100 g
+
+Pork, chop, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 19.8 g |
+| Fat | 9.3 g |
+| Saturated fat | 3.75 g |
+| Carbohydrate | 0.38 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.12 g |
+| Calcium | 7.05 mg |
+| Iron | 0.66 mg |
+| Magnesium | 22.2 mg |
+| Potassium | 350 mg |
+| Zinc | 2.31 mg |
+| Iodine | 3.4 µg |
+| Selenium | below 40 µg |
+| Vitamin A | 3 µg |
+| Vitamin D | 0.6 µg |
+| Vitamin E | 0.17 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.71 mg |
+| Vitamin B2 | 0.18 mg |
+| Vitamin B3 | 4.99 mg |
+| Vitamin B6 | 0.41 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0.35 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 28100. A nutrient that is not listed is not known.
+
+## Recipes (8)
+
+- [Pashofa (Chickasaw Pork and Corn)](../../catalogue/recipes/p/pashofa-chickasaw-pork-and-corn.md)
+- [Garlic Pork Chops with Black Mushrooms](../../catalogue/recipes/g/garlic-pork-chops-with-black-mushrooms.md)
+- [Pork Chops Cacciatore](../../catalogue/recipes/p/pork-chops-cacciatore.md)
+- [Slow Cooker Pork Chops](../../catalogue/recipes/s/slow-cooker-pork-chops.md)
+- [Hickory Smoked Pork Chops](../../catalogue/recipes/h/hickory-smoked-pork-chops.md)
+- [Molasses-Glazed Pork Chops](../../catalogue/recipes/m/molasses-glazed-pork-chops.md)
+- [Grilled Pork Chops](../../catalogue/recipes/g/grilled-pork-chops.md)
+- [Inyama y'Isugi (Rwandan Grilled Pork)](../../catalogue/recipes/i/inyama-y-isugi-rwandan-grilled-pork.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

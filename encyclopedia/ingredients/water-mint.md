@@ -1,0 +1,43 @@
+# water mint
+
+*watermunt*, wild plant. Family: water mint → mint.
+
+## In the wild
+
+*Mentha aquatica*. Usually eaten: leaves. *(draft)*
+
+**Only eat it when you are completely sure which plant it is.** See [picking wild plants](../wild/README.md).
+
+## Nutrition per 100 g
+
+Mint, fresh (raw; borrowed from mint).
+
+| What | Amount |
+|---|---|
+| Protein | 3.52 g |
+| Fat | 0.84 g |
+| Saturated fat | 0.22 g |
+| Carbohydrate | 5.3 g |
+| Sugars | 5.3 g |
+| Fibre | 7.4 g |
+| Salt | 0.076 g |
+| Calcium | 221 mg |
+| Iron | 8.48 mg |
+| Magnesium | 71.5 mg |
+| Potassium | 514 mg |
+| Zinc | 1.1 mg |
+| Selenium | 0.5 µg |
+| Vitamin A | 61.7 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 5 mg |
+| Vitamin C | 22.6 mg |
+| Vitamin B1 | 0.08 mg |
+| Vitamin B2 | 0.22 mg |
+| Vitamin B3 | 1.33 mg |
+| Vitamin B6 | 0.14 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11027. A nutrient that is not listed is not known.
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -1,0 +1,53 @@
+# tripe
+
+*pens*, meat. 
+
+## Safety
+
+- heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
+- pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+
+## Goes with
+
+- **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+
+## Nutrition per 100 g
+
+Tripe, beef, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 12.1 g |
+| Fat | 3.69 g |
+| Saturated fat | 1.29 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.24 g |
+| Calcium | 69 mg |
+| Iron | 0.59 mg |
+| Magnesium | 13 mg |
+| Potassium | 67 mg |
+| Zinc | 1.42 mg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.09 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 3 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0.064 mg |
+| Vitamin B3 | 0.88 mg |
+| Vitamin B6 | 0.014 mg |
+| Folate (B9) | 5 µg |
+| Vitamin B12 | 1.39 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 40502. A nutrient that is not listed is not known.
+
+## Recipes (3)
+
+- [Tripes à la mode de Caen (Norman Stewed Tripe)](../../catalogue/recipes/t/tripes-a-la-mode-de-caen-norman-stewed-tripe.md)
+- [Bulgarian Tripe Soup (Shkembe Chorba)](../../catalogue/recipes/b/bulgarian-tripe-soup-shkembe-chorba.md)
+- [Bánh Mì](../../catalogue/recipes/b/banh-mi.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

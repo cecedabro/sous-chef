@@ -1,0 +1,60 @@
+# jasmine rice
+
+*jasmijnrijst*, grain, pasta and bread. Family: jasmine rice → rice.
+
+## Goes with
+
+- **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[green curry paste](../ingredients/green-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[chili sauce](../ingredients/chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
+## Nutrition per 100 g
+
+Rice, white, raw (raw; borrowed from rice).
+
+| What | Amount |
+|---|---|
+| Protein | 7.02 g |
+| Fat | 0.79 g |
+| Saturated fat | 0.16 g |
+| Carbohydrate | 77.5 g |
+| Sugars | 0.12 g |
+| Fibre | 1.53 g |
+| Salt | 0.0079 g |
+| Calcium | 13.3 mg |
+| Iron | 1.94 mg |
+| Magnesium | 27.7 mg |
+| Potassium | 92.3 mg |
+| Zinc | 1.12 mg |
+| Iodine | 6.54 µg |
+| Selenium | 9.42 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.11 mg |
+| Vitamin K1 | 0.1 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.24 mg |
+| Vitamin B2 | 0.048 mg |
+| Vitamin B3 | 2.44 mg |
+| Vitamin B6 | 0.16 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9100. A nutrient that is not listed is not known.
+
+## Recipes (5)
+
+- [Waakyne (Ghanaian Rice and Beans)](../../catalogue/recipes/w/waakyne-ghanaian-rice-and-beans.md)
+- [Salmon with Rice and Sauce](../../catalogue/recipes/s/salmon-with-rice-and-sauce.md)
+- [Stuffed Kabocha Squash](../../catalogue/recipes/s/stuffed-kabocha-squash.md)
+- [Salted Fish Fried Rice](../../catalogue/recipes/s/salted-fish-fried-rice.md)
+- [Yeung Chow Fried Rice](../../catalogue/recipes/y/yeung-chow-fried-rice.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

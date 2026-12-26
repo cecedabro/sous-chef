@@ -7,6 +7,7 @@ cuisines: ["italian"]
 category: "Chicken recipes"
 allergens_found: ["milk"]
 quality: "B"
+check: ["poultry-below-75C"]
 ---
 
 # Italian Chicken Rolls

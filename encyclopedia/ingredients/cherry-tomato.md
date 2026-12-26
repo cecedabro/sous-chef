@@ -1,0 +1,57 @@
+# cherry tomato
+
+*kerstomaat*, vegetable. Family: cherry tomato → tomato.
+
+## Goes with
+
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 8 recipes with cherry tomato have it, 2.4 times as often as by chance
+- **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
+
+## Nutrition per 100 g
+
+Tomato, cherry, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.31 g |
+| Fat | below 0.5 g |
+| Saturated fat | below 0.01 g |
+| Carbohydrate | 5.62 g |
+| Sugars | 4.8 g |
+| Fibre | 1.2 g |
+| Salt | below 0.013 g |
+| Calcium | 6.6 mg |
+| Iron | 0.37 mg |
+| Magnesium | 11 mg |
+| Potassium | 330 mg |
+| Zinc | 0.18 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 113 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.4 mg |
+| Vitamin K1 | 2.83 µg |
+| Vitamin C | 21.8 mg |
+| Vitamin B1 | 0.048 mg |
+| Vitamin B2 | 0.018 mg |
+| Vitamin B3 | 0.92 mg |
+| Vitamin B6 | 0.096 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20172. A nutrient that is not listed is not known.
+
+## Recipes (8)
+
+- [Lamb Sausages and Grilled Potatoes](../../catalogue/recipes/l/lamb-sausages-and-grilled-potatoes.md)
+- [Zucchini Salad](../../catalogue/recipes/z/zucchini-salad.md)
+- [Cheese Stuffed Tomatoes](../../catalogue/recipes/c/cheese-stuffed-tomatoes.md)
+- [Chicken with Orange, Spinach and Cherry Tomatoes](../../catalogue/recipes/c/chicken-with-orange-spinach-and-cherry-tomatoes.md)
+- [Tom Yum Gai](../../catalogue/recipes/t/tom-yum-gai.md)
+- [Firire (Senegalese Fried Fish with Sauce)](../../catalogue/recipes/f/firire-senegalese-fried-fish-with-sauce.md)
+- [Roasted Chicken Nachos With Green Chili-Cheese Sauce](../../catalogue/recipes/r/roasted-chicken-nachos-with-green-chili-cheese-sauce.md)
+- [Curry and Honey Chicken](../../catalogue/recipes/c/curry-and-honey-chicken.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

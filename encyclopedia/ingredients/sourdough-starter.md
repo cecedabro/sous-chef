@@ -1,0 +1,30 @@
+# sourdough starter
+
+*zuurdesemstarter*, baking and sweet. 
+
+## Safety
+
+- allergen: contains gluten
+
+## Goes with
+
+- **[flour](../ingredients/flour.md)**: 3 of our 5 recipes with sourdough starter have it, 3.1 times as often as by chance
+- **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
+- **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[dry yeast](../ingredients/dry-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[yeast](../ingredients/yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition table.
+
+## Recipes (5)
+
+- [Rye Bread](../../catalogue/recipes/r/rye-bread.md)
+- [Corn Bread (Lombardy)](../../catalogue/recipes/c/corn-bread-lombardy.md)
+- [San Francisco Sourdough Bread](../../catalogue/recipes/s/san-francisco-sourdough-bread.md)
+- [Amish Friendship Bread](../../catalogue/recipes/a/amish-friendship-bread.md)
+- [Kyselo (Czech Sourdough Mushroom Soup)](../../catalogue/recipes/k/kyselo-czech-sourdough-mushroom-soup.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

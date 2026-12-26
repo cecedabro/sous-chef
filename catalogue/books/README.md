@@ -19,3 +19,5 @@ babies or sick people. Some also use the language and views of their time.
 | [La Cuisine Creole](la-cuisine-creole.txt) | Lafcadio Hearn | 1885 | New Orleans Creole cooking | [75027](https://www.gutenberg.org/ebooks/75027) |
 | [Chinese recipes](chinese-recipes.txt) | Nellie C. Wong | early 20th century | Chinese home cooking | [76573](https://www.gutenberg.org/ebooks/76573) |
 | [The Khaki Kook Book](the-khaki-kook-book.txt) | Mary Kennedy Core | 1917 | Indian cooking for a Western kitchen | [25914](https://www.gutenberg.org/ebooks/25914) |
+| [The Forme of Cury](the-forme-of-cury.txt) | The master-cooks of King Richard II, edited by Samuel Pegge | about 1390, printed 1780 | English court cooking of the Middle Ages, in Middle English | [8102](https://www.gutenberg.org/ebooks/8102) |
+| [Le Viandier de Taillevent](le-viandier-de-taillevent.txt) | Guillaume Tirel, called Taillevent | 14th century, old print | French court cooking of the Middle Ages, in old French | [26567](https://www.gutenberg.org/ebooks/26567) |

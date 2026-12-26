@@ -1,0 +1,56 @@
+# smoked sausage
+
+*rookworst*, meat. 
+
+## Safety
+
+- pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+- allergen: may contain celery
+- allergen: may contain gluten
+- allergen: may contain milk
+- allergen: may contain mustard
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| cooked | 9 | 21 | 1 | 32 | 57 | 72 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[rice](../ingredients/rice.md)**: 3 of our 4 recipes with smoked sausage have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[cajun seasoning](../ingredients/cajun-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[okra](../ingredients/okra.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[crayfish](../ingredients/crayfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[kale](../ingredients/kale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## Nutrition per 100 g
+
+Smoked sausage, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 15.6 g |
+| Fat | 30.4 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 2.04 g |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 30102. A nutrient that is not listed is not known.
+
+## Recipes (4)
+
+- [Chicken Bog (Grand Strand)](../../catalogue/recipes/c/chicken-bog-grand-strand.md)
+- [Chicken Bog II](../../catalogue/recipes/c/chicken-bog-ii.md)
+- [Tropical Sausage Combo](../../catalogue/recipes/t/tropical-sausage-combo.md)
+- [Brazilian Feijoada](../../catalogue/recipes/b/brazilian-feijoada.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

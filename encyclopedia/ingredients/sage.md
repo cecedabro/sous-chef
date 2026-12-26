@@ -1,0 +1,80 @@
+# sage
+
+*salie*, herb. 
+
+## Goes with
+
+- **[rosemary](../ingredients/rosemary.md)**: 5 of our 16 recipes with sage have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[celery](../ingredients/celery.md)**: 4 of our 16 recipes with sage have it, 7.5 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 3 of our 16 recipes with sage have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[garlic powder](../ingredients/garlic-powder.md)**: 3 of our 16 recipes with sage have it, 6.1 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 4 of our 16 recipes with sage have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[carrot](../ingredients/carrot.md)**: 4 of our 16 recipes with sage have it, 4.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 16 recipes with sage have it, 2.0 times as often as by chance
+- **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
+- **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
+- **[cornbread](../ingredients/cornbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
+- **[turkey](../ingredients/turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[parsley](../ingredients/parsley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[bread](../ingredients/bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[butternut squash](../ingredients/butternut-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[poultry seasoning](../ingredients/poultry-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[chestnut](../ingredients/chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[prosciutto](../ingredients/prosciutto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[pancetta](../ingredients/pancetta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[celery salt](../ingredients/celery-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+
+## In threes
+
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [sage](../ingredients/sage.md): 3 recipes
+- [rosemary](../ingredients/rosemary.md) + [sage](../ingredients/sage.md) + [thyme](../ingredients/thyme.md): 3 recipes
+
+## In spice mixes and flavour bases
+
+[Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Spice mix](../mixes/w-spice-mix.md)
+
+## Nutrition per 100 g
+
+Sage, fresh (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 4 g |
+| Fat | below 0.5 g |
+| Saturated fat | below 0.01 g |
+| Carbohydrate | 0.97 g |
+| Sugars | 0.3 g |
+| Fibre | 7 g |
+| Salt | 0.028 g |
+| Calcium | 230 mg |
+| Iron | 4.6 mg |
+| Magnesium | 54 mg |
+| Potassium | 510 mg |
+| Zinc | 0.28 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 54.3 µg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | 1.46 mg |
+| Vitamin K1 | 44.9 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin B1 | 0.14 mg |
+| Vitamin B2 | 0.09 mg |
+| Vitamin B3 | below 0.1 mg |
+| Vitamin B6 | 0.14 mg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11069. A nutrient that is not listed is not known.
+
+## Recipes (16)
+
+- [Hawthorn Tea](../../catalogue/recipes/h/hawthorn-tea.md)
+- [Stuffing](../../catalogue/recipes/s/stuffing.md)
+- [Cheese Spread on French Bread](../../catalogue/recipes/c/cheese-spread-on-french-bread.md)
+- [Cheesy Mascarpone Cornbread Stuffing](../../catalogue/recipes/c/cheesy-mascarpone-cornbread-stuffing.md)
+- [Bulk Sausage](../../catalogue/recipes/b/bulk-sausage.md)
+- [Holiday Stuffing](../../catalogue/recipes/h/holiday-stuffing.md)
+- [Honey Apple Glazed Pork](../../catalogue/recipes/h/honey-apple-glazed-pork.md)
+- [Italian Seasoning](../../catalogue/recipes/i/italian-seasoning.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -8,7 +8,7 @@ category: "Chicken recipes"
 servings: "4"
 allergens_found: ["mustard"]
 quality: "B"
-check: ["alcohol"]
+check: ["alcohol", "poultry-below-75C"]
 ---
 
 # Jamaican Jerk Chicken

@@ -348,7 +348,7 @@ def assess(t, meta):
     flag('alcohol', r'\b(?:wine|beer|rum|brandy|whisk[e]?y|vodka|sherry|cognac|liqueur|bourbon|port|marsala|sake|stout)\b')
     if re.search(r'chicken|turkey|duck|poultry', low):
         for m in re.finditer(r'(\d{2,3})\s*°?\s*F\b', pro):
-            if 120 <= int(m[1]) < 165 and re.search(r'internal|inside|thickest|thermometer|core', pro[max(0, m.start() - 120):m.end() + 60], re.I): f.append('poultry-below-74C'); break
+            if 120 <= int(m[1]) < 167 and re.search(r'internal|inside|thickest|thermometer|core', pro[max(0, m.start() - 120):m.end() + 60], re.I): f.append('poultry-below-75C'); break
     g = 'C'
     if len(il) >= 2 and steps >= 2 and share >= .7 and not meta.get('unclear') and not meta['lost']: g = 'A' if metric and steps >= 3 else 'B'
     al = [k for k, p in ALL.items() if re.search(p, ing.lower())]
@@ -386,7 +386,7 @@ def write(p, s): p.parent.mkdir(parents=True, exist_ok=True); p.write_text(s.rst
 def demote(t): return re.sub(r'(?m)^(#+) ', r'#\1 ', t)
 
 def main():
-    for d in ('recipes', 'cuisines', 'techniques', 'ingredients', 'equipment', 'guides', 'books', 'dishes'):
+    for d in ('recipes', 'cuisines', 'techniques', 'ingredients', 'equipment', 'guides', 'books', 'dishes', 'mixes', 'wild'):
         if (OUT / d).exists(): shutil.rmtree(OUT / d)
     pages = json.loads((CACHE / 'wb.json').read_text())['p']
     temps, rec, bad, cwb, used = [], [], [], collections.defaultdict(list), collections.Counter()
@@ -441,6 +441,14 @@ def main():
             n = k[:-8].replace('_', ' '); c = DEM.get(n.lower()) or {'Dominican Republic': 'dominican', 'Trinidad and Tobago': 'trinidadian', 'Hunan': 'chinese', 'Shandong': 'chinese', 'Fujian': 'chinese', 'Hong Kong': 'chinese'}.get(n)
             if c: cwp[c].append((a, b)); continue
         write(OUT / 'techniques' / (uniq('techniques', a['title'] + ' wikipedia') + '.md'), front({'title': a['title'], 'source': wpurl(a['title']), 'revision': a['rev'], 'license': LIC}) + f"# {a['title']}\n\n{b}"); counts['techniques'] += 1
+    # spice mixtures, flavour bases and wild plants: one Wikipedia article per page
+    for name, about in (('mixes', 'Spice mixtures and flavour bases'), ('wild', 'Wild herbs and weeds')):
+        f, rows = CACHE / f'wp/{name}.json', []
+        for asked, a in (json.loads(f.read_text()).items() if f.exists() else ()):
+            if a['title'] in {t for t, _ in rows}: continue
+            s = uniq(name, a['title']); rows.append((a['title'], s)); counts[name] += 1
+            write(OUT / name / f'{s}.md', front({'title': a['title'], 'asked_for': asked.replace('_', ' '), 'source': wpurl(a['title']), 'revision': a['rev'], 'license': LIC}) + f"# {a['title']}\n\n{wpbody(a)}")
+        write(OUT / name / 'README.md', f'# {about}\n\nTexts from Wikipedia, CC BY-SA 4.0.' + (' **Never eat a plant because of this page**: read [the safety rules](../../safety/README.md) first.' if name == 'wild' else '') + '\n\n' + '\n'.join(f'- [{t}]({s}.md)' for t, s in sorted(rows, key=lambda x: x[0].lower())))
     # dishes
     lab = json.loads((CACHE / 'wd/labels.json').read_text()); intro = json.loads((CACHE / 'wp/dishes.json').read_text())
     load = lambda n: json.loads((CACHE / f'wd/{n}.json').read_text()) if (CACHE / f'wd/{n}.json').exists() else []
@@ -489,7 +497,9 @@ def main():
          9937: ("Woman's Institute Library of Cookery, vol. 3", "Woman's Institute", '1918 to 1923', 'Soup, meat, poultry, fish'), 9938: ("Woman's Institute Library of Cookery, vol. 4", "Woman's Institute", '1918 to 1923', 'Salads, cold desserts, cakes, pastry'),
          9939: ("Woman's Institute Library of Cookery, vol. 5", "Woman's Institute", '1918 to 1923', 'Fruit, drinks, meal planning'), 69370: ('Leaves from our Tuscan Kitchen', 'Janet Ross', '1899', 'Vegetables the Tuscan way'),
          64339: ('Nieuw volledig Oost-Indisch kookboek', 'J. M. J. Catenius-van der Meijden', '1902', 'Indonesian and Dutch East Indies cooking, in Dutch'), 75027: ('La Cuisine Creole', 'Lafcadio Hearn', '1885', 'New Orleans Creole cooking'),
-         76573: ('Chinese recipes', 'Nellie C. Wong', 'early 20th century', 'Chinese home cooking'), 25914: ('The Khaki Kook Book', 'Mary Kennedy Core', '1917', 'Indian cooking for a Western kitchen')}
+         76573: ('Chinese recipes', 'Nellie C. Wong', 'early 20th century', 'Chinese home cooking'), 25914: ('The Khaki Kook Book', 'Mary Kennedy Core', '1917', 'Indian cooking for a Western kitchen'),
+         8102: ('The Forme of Cury', 'The master-cooks of King Richard II, edited by Samuel Pegge', 'about 1390, printed 1780', 'English court cooking of the Middle Ages, in Middle English'),
+         26567: ('Le Viandier de Taillevent', 'Guillaume Tirel, called Taillevent', '14th century, old print', 'French court cooking of the Middle Ages, in old French')}
     br = []
     for i, (ti, au, yr, wh) in B.items():
         t = (CACHE / f'pg/{i}.txt').read_text(encoding='utf-8-sig').replace('\r', '')

@@ -1,0 +1,34 @@
+# nigella
+
+*nigellazaad*, spice. 
+
+## Goes with
+
+- **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
+- **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[cumin](../ingredients/cumin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
+- **[fennel seed](../ingredients/fennel-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[chile powder](../ingredients/chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
+- **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
+
+## In spice mixes and flavour bases
+
+[Berbere](../mixes/w-berbere.md), [Panch phoron](../mixes/w-panch-phoron.md), [Spice mix](../mixes/w-spice-mix.md)
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition table.
+
+## Recipes (4)
+
+- [Genfo (Ethiopian Porridge)](../../catalogue/recipes/g/genfo-ethiopian-porridge.md)
+- [Ghavoot (Iranian Nut and Seed Powder)](../../catalogue/recipes/g/ghavoot-iranian-nut-and-seed-powder.md)
+- [Cholley (Chickpea Curry)](../../catalogue/recipes/c/cholley-chickpea-curry.md)
+- [Curried Chiles (Mirchi ka Salan)](../../catalogue/recipes/c/curried-chiles-mirchi-ka-salan.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

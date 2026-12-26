@@ -1,0 +1,82 @@
+# rolled oats
+
+*havermout*, grain, pasta and bread. 
+
+## Safety
+
+- allergen: contains gluten
+
+## Goes with
+
+- **[golden syrup](../ingredients/golden-syrup.md)**: 3 of our 53 recipes with rolled oats have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 6 of our 53 recipes with rolled oats have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 53 recipes with rolled oats have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 22 of our 53 recipes with rolled oats have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[baking soda](../ingredients/baking-soda.md)**: 14 of our 53 recipes with rolled oats have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[margarine](../ingredients/margarine.md)**: 10 of our 53 recipes with rolled oats have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[apple](../ingredients/apple.md)**: 5 of our 53 recipes with rolled oats have it, 4.9 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 4 of our 53 recipes with rolled oats have it, 4.8 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 6 of our 53 recipes with rolled oats have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[walnut](../ingredients/walnut.md)**: 3 of our 53 recipes with rolled oats have it, 3.8 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 3 of our 53 recipes with rolled oats have it, 3.4 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 12 of our 53 recipes with rolled oats have it, 3.1 times as often as by chance
+- **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[sunflower seed](../ingredients/sunflower-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[chia seed](../ingredients/chia-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
+- **[pumpkin seed](../ingredients/pumpkin-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[dried cranberry](../ingredients/dried-cranberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[maple syrup](../ingredients/maple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[wheat bran](../ingredients/wheat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
+## Cuisines that use it most
+
+- [british](../cuisines/british.md): in 3 of 82 recipes
+
+## Nutrition per 100 g
+
+Oat, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 16.9 g |
+| Fat | 6.9 g |
+| Saturated fat | 1.22 g |
+| Carbohydrate | 55.7 g |
+| Sugars | 1.2 g |
+| Fibre | 10.6 g |
+| Salt | 0.005 g |
+| Calcium | 54 mg |
+| Iron | 4.72 mg |
+| Magnesium | 177 mg |
+| Potassium | 429 mg |
+| Zinc | 3.97 mg |
+| Selenium | 9 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.09 mg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.76 mg |
+| Vitamin B2 | 0.14 mg |
+| Vitamin B3 | 0.96 mg |
+| Vitamin B6 | 0.12 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 9310. A nutrient that is not listed is not known.
+
+## Recipes (53)
+
+- [Oat Fufu](../../catalogue/recipes/o/oat-fufu.md)
+- [Oat Milk (Homemade)](../../catalogue/recipes/o/oat-milk-homemade.md)
+- [Quaker Oat Swallow](../../catalogue/recipes/q/quaker-oat-swallow.md)
+- [Basic Flapjacks](../../catalogue/recipes/b/basic-flapjacks.md)
+- [Microwave Oat Porridge](../../catalogue/recipes/m/microwave-oat-porridge.md)
+- [Sriracha Oatmeal and Lentils](../../catalogue/recipes/s/sriracha-oatmeal-and-lentils.md)
+- [Beanburger](../../catalogue/recipes/b/beanburger.md)
+- [Flapjacks (Lower-sugar)](../../catalogue/recipes/f/flapjacks-lower-sugar.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

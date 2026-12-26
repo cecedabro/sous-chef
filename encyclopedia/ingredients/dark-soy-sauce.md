@@ -1,0 +1,53 @@
+# dark soy sauce
+
+*donkere sojasaus*, sauce and condiment. Family: dark soy sauce → soy sauce.
+
+## Safety
+
+- allergen: contains gluten
+- allergen: contains soy
+
+## Goes with
+
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 10 recipes with dark soy sauce have it, 73.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[ginger](../ingredients/ginger.md)**: 5 of our 10 recipes with dark soy sauce have it, 11.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 10 recipes with dark soy sauce have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[egg](../ingredients/egg.md)**: 3 of our 10 recipes with dark soy sauce have it, 1.5 times as often as by chance
+- **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 2 of our own recipes
+- **[egg noodle](../ingredients/egg-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
+- **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
+- **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[peanut oil](../ingredients/peanut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[pork tenderloin](../ingredients/pork-tenderloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
+- **[wine](../ingredients/wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[honey](../ingredients/honey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+
+## In threes
+
+- [dark soy sauce](../ingredients/dark-soy-sauce.md) + [ginger](../ingredients/ginger.md) + [spring onion](../ingredients/spring-onion.md): 3 recipes
+
+## Cuisines that use it most
+
+- [chinese](../cuisines/chinese.md): in 4 of 28 recipes
+
+## Nutrition per 100 g
+
+Not known: no clear match in our nutrition table.
+
+## Recipes (10)
+
+- [Pan-Fried Shanghai Noodles](../../catalogue/recipes/p/pan-fried-shanghai-noodles.md)
+- [Tea Eggs](../../catalogue/recipes/t/tea-eggs.md)
+- [Cantonese Roast Duck](../../catalogue/recipes/c/cantonese-roast-duck.md)
+- [Char Siu (Chinese BBQ pork)](../../catalogue/recipes/c/char-siu-chinese-bbq-pork.md)
+- [Chicken Wings Asian Style](../../catalogue/recipes/c/chicken-wings-asian-style.md)
+- [Hongshao Rou (Red Braised Pork Belly)](../../catalogue/recipes/h/hongshao-rou-red-braised-pork-belly.md)
+- [Pork Spare Rib Soup (Bah Kut Teh)](../../catalogue/recipes/p/pork-spare-rib-soup-bah-kut-teh.md)
+- [Burmese Pork Curry](../../catalogue/recipes/b/burmese-pork-curry.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

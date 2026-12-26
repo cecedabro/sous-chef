@@ -1,0 +1,95 @@
+# leek
+
+*prei*, vegetable. 
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| raw | 5 | 4 | 17 | 2 | 2 | 3 |
+| boiled | 9 | 4 | 11 | 6 | 4 | 13 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[celeriac](../ingredients/celeriac.md)**: 3 of our 32 recipes with leek have it, 85.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[turnip](../ingredients/turnip.md)**: 3 of our 32 recipes with leek have it, 24.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[white pepper](../ingredients/white-pepper.md)**: 3 of our 32 recipes with leek have it, 8.8 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 15 of our 32 recipes with leek have it, 7.8 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 32 recipes with leek have it, 6.9 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 9 of our 32 recipes with leek have it, 6.8 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 4 of our 32 recipes with leek have it, 6.4 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 32 recipes with leek have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[celery](../ingredients/celery.md)**: 6 of our 32 recipes with leek have it, 5.6 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 6 of our 32 recipes with leek have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[potato](../ingredients/potato.md)**: 7 of our 32 recipes with leek have it, 3.5 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 8 of our 32 recipes with leek have it, 3.0 times as often as by chance
+- **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## In threes
+
+- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md): 7 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [leek](../ingredients/leek.md): 5 recipes
+- [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md) + [potato](../ingredients/potato.md): 5 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [leek](../ingredients/leek.md) + [parsley](../ingredients/parsley.md): 4 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [leek](../ingredients/leek.md) + [thyme](../ingredients/thyme.md): 4 recipes
+- [leek](../ingredients/leek.md) + [parsley](../ingredients/parsley.md) + [thyme](../ingredients/thyme.md): 4 recipes
+
+## In spice mixes and flavour bases
+
+[Bouquet garni](../mixes/w-bouquet-garni.md), [Mirepoix](../mixes/w-mirepoix.md), [Sofrito](../mixes/w-sofrito.md)
+
+## Cuisines that use it most
+
+- [french](../cuisines/french.md): in 3 of 76 recipes
+
+## Nutrition per 100 g
+
+Leek, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.5 g |
+| Fat | 0.3 g |
+| Saturated fat | 0.04 g |
+| Carbohydrate | 4.55 g |
+| Sugars | 3.9 g |
+| Fibre | 1.8 g |
+| Salt | 0.05 g |
+| Calcium | 59 mg |
+| Iron | 2.1 mg |
+| Magnesium | 28 mg |
+| Potassium | 180 mg |
+| Zinc | 0.12 mg |
+| Iodine | 0.74 µg |
+| Selenium | 0.75 µg |
+| Vitamin A | 83.3 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.92 mg |
+| Vitamin K1 | 47 µg |
+| Vitamin C | 12 mg |
+| Vitamin B1 | 0.06 mg |
+| Vitamin B2 | 0.03 mg |
+| Vitamin B3 | 0.4 mg |
+| Vitamin B6 | 0.23 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20039. A nutrient that is not listed is not known.
+
+## Recipes (32)
+
+- [Leek, Parsley, and Cheddar Mash](../../catalogue/recipes/l/leek-parsley-and-cheddar-mash.md)
+- [Potato and Leek Soup II](../../catalogue/recipes/p/potato-and-leek-soup-ii.md)
+- [Spelt Burger](../../catalogue/recipes/s/spelt-burger.md)
+- [Baked Leeks](../../catalogue/recipes/b/baked-leeks.md)
+- [Beef Stock](../../catalogue/recipes/b/beef-stock.md)
+- [Erwtensoep (Split Pea Soup)](../../catalogue/recipes/e/erwtensoep-split-pea-soup.md)
+- [Hilbah (Fenugreek Condiment)](../../catalogue/recipes/h/hilbah-fenugreek-condiment.md)
+- [Pasta with Hot Dogs](../../catalogue/recipes/p/pasta-with-hot-dogs.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -6,7 +6,7 @@ license: "CC BY-SA 4.0"
 servings: "6–8"
 allergens_found: ["gluten"]
 quality: "B"
-check: ["poultry-below-74C"]
+check: ["poultry-below-75C"]
 ---
 
 # One-Hour Thanksgiving Dinner

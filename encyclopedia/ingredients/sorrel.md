@@ -1,0 +1,56 @@
+# sorrel
+
+*zuring*, herb. 
+
+## In the wild
+
+[Rumex acetosa](../../catalogue/wild/sorrel.md). Usually eaten: leaves. *(draft)*
+
+**Only eat it when you are completely sure which plant it is.** See [picking wild plants](../wild/README.md).
+
+## Safety
+
+- mistaken for arum (lords-and-ladies), poisonous.  ([BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/poisonous-plants-how-to-protect-yourself-and-what-to-do-in-case-of-poisoning/))
+
+## Goes with
+
+- **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[potato](../ingredients/potato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+
+## Nutrition per 100 g
+
+Sorrel, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.89 g |
+| Fat | 0.65 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 1.6 g |
+| Sugars | 1.54 g |
+| Fibre | 1.8 g |
+| Salt | 0.0094 g |
+| Calcium | 44 mg |
+| Iron | 2.4 mg |
+| Magnesium | 103 mg |
+| Potassium | 390 mg |
+| Zinc | 0.2 mg |
+| Iodine | 0.4 µg |
+| Selenium | 0.9 µg |
+| Vitamin D | 0 µg |
+| Vitamin C | 48 mg |
+| Vitamin B1 | 0.04 mg |
+| Vitamin B2 | 0.1 mg |
+| Vitamin B3 | 0.5 mg |
+| Vitamin B6 | 0.12 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20111. A nutrient that is not listed is not known.
+
+## Recipes (2)
+
+- [Rassolnik (Russian Barley and Kidney Soup)](../../catalogue/recipes/r/rassolnik-russian-barley-and-kidney-soup.md)
+- [Lettuce Soup](../../catalogue/recipes/l/lettuce-soup.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -1,0 +1,91 @@
+# rice vinegar
+
+*rijstazijn*, sauce and condiment. Family: rice vinegar → vinegar.
+
+## Goes with
+
+- **[thai chili](../ingredients/thai-chili.md)**: 3 of our 24 recipes with rice vinegar have it, 76.4 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 7 of our 24 recipes with rice vinegar have it, 28.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 17 of our 24 recipes with rice vinegar have it, 20.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[sesame seed](../ingredients/sesame-seed.md)**: 4 of our 24 recipes with rice vinegar have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[peanut oil](../ingredients/peanut-oil.md)**: 3 of our 24 recipes with rice vinegar have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 24 recipes with rice vinegar have it, 10.7 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 3 of our 24 recipes with rice vinegar have it, 9.8 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 5 of our 24 recipes with rice vinegar have it, 9.1 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 8 of our 24 recipes with rice vinegar have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 24 recipes with rice vinegar have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[honey](../ingredients/honey.md)**: 6 of our 24 recipes with rice vinegar have it, 6.7 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 24 recipes with rice vinegar have it, 6.0 times as often as by chance
+- **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[chili sauce](../ingredients/chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
+- **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[chili oil](../ingredients/chili-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[miso](../ingredients/miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
+- **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+
+## In threes
+
+- [ginger](../ingredients/ginger.md) + [rice vinegar](../ingredients/rice-vinegar.md) + [soy sauce](../ingredients/soy-sauce.md): 6 recipes
+- [chile flakes](../ingredients/chile-flakes.md) + [rice vinegar](../ingredients/rice-vinegar.md) + [soy sauce](../ingredients/soy-sauce.md): 3 recipes
+- [cilantro](../ingredients/cilantro.md) + [rice vinegar](../ingredients/rice-vinegar.md) + [soy sauce](../ingredients/soy-sauce.md): 3 recipes
+- [ketchup](../ingredients/ketchup.md) + [rice vinegar](../ingredients/rice-vinegar.md) + [soy sauce](../ingredients/soy-sauce.md): 3 recipes
+- [red bell pepper](../ingredients/red-bell-pepper.md) + [rice vinegar](../ingredients/rice-vinegar.md) + [soy sauce](../ingredients/soy-sauce.md): 3 recipes
+- [rice vinegar](../ingredients/rice-vinegar.md) + [sesame seed](../ingredients/sesame-seed.md) + [soy sauce](../ingredients/soy-sauce.md): 3 recipes
+
+## Cuisines that use it most
+
+- [chinese](../cuisines/chinese.md): in 3 of 28 recipes
+
+## Nutrition per 100 g
+
+Vinegar (as-sold; borrowed from vinegar).
+
+| What | Amount |
+|---|---|
+| Protein | 0.04 g |
+| Fat | 0.1 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 0.95 g |
+| Sugars | 0.04 g |
+| Fibre | 0 g |
+| Salt | 0.013 g |
+| Calcium | 6 mg |
+| Iron | 0.24 mg |
+| Magnesium | 2.5 mg |
+| Potassium | 20.5 mg |
+| Zinc | 0.02 mg |
+| Iodine | below 5 µg |
+| Selenium | 0.1 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0.5 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11018. A nutrient that is not listed is not known.
+
+## Recipes (24)
+
+- [Fireweed Vinegar](../../catalogue/recipes/f/fireweed-vinegar.md)
+- [Sweet and Sour Grilled Tuna](../../catalogue/recipes/s/sweet-and-sour-grilled-tuna.md)
+- [Soy Ginger Barbecue Sauce](../../catalogue/recipes/s/soy-ginger-barbecue-sauce.md)
+- [Garlic Pork Chops with Black Mushrooms](../../catalogue/recipes/g/garlic-pork-chops-with-black-mushrooms.md)
+- [Honey Teriyaki Spareribs](../../catalogue/recipes/h/honey-teriyaki-spareribs.md)
+- [Spicy Black Beans](../../catalogue/recipes/s/spicy-black-beans.md)
+- [Thai Grilled Chicken I](../../catalogue/recipes/t/thai-grilled-chicken-i.md)
+- [Seaweed Salad](../../catalogue/recipes/s/seaweed-salad.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -1,0 +1,63 @@
+# endive
+
+*witlof*, vegetable. 
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| raw | 4 | 1 | 10 | 1 | 1 | 2 |
+| boiled | 3 | 1 | 8 | 2 | 1 | 6 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[radicchio](../ingredients/radicchio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
+- **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[walnut oil](../ingredients/walnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[watercress](../ingredients/watercress.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[duck](../ingredients/duck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[salad dressing](../ingredients/salad-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
+## Nutrition per 100 g
+
+Chicory, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 1.19 g |
+| Fat | below 0.5 g |
+| Saturated fat | below 0.01 g |
+| Carbohydrate | 2.83 g |
+| Sugars | 2.4 g |
+| Fibre | 1.1 g |
+| Salt | below 0.013 g |
+| Calcium | 20 mg |
+| Iron | 0.12 mg |
+| Magnesium | 8.3 mg |
+| Potassium | 150 mg |
+| Zinc | 0.13 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 0.21 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | below 0.08 mg |
+| Vitamin K1 | below 0.8 µg |
+| Vitamin C | 2.12 mg |
+| Vitamin B1 | 0.067 mg |
+| Vitamin B2 | below 0.01 mg |
+| Vitamin B3 | 0.21 mg |
+| Vitamin B6 | 0.026 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20026. A nutrient that is not listed is not known.
+
+## Recipes (1)
+
+- [Lettuce Soup](../../catalogue/recipes/l/lettuce-soup.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

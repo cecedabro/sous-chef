@@ -1,0 +1,77 @@
+# smoked salmon
+
+*gerookte zalm*, fish. 
+
+## Safety
+
+- pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- allergen: contains fish
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| smoked | 3 | 10 | 1 | 36 | 53 | 57 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[egg](../ingredients/egg.md)**: 3 of our 7 recipes with smoked salmon have it, 2.2 times as often as by chance
+- **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
+- **[crème fraîche](../ingredients/creme-fraiche.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[capers](../ingredients/capers.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[chives](../ingredients/chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
+## Cuisines that use it most
+
+- [american](../cuisines/american.md): in 3 of 491 recipes
+
+## Nutrition per 100 g
+
+Salmon, smoked (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 22.2 g |
+| Fat | 10.5 g |
+| Saturated fat | 1.81 g |
+| Carbohydrate | 0.13 g |
+| Sugars | 0.13 g |
+| Fibre | 0.26 g |
+| Salt | 2.86 g |
+| Calcium | 5.97 mg |
+| Iron | 0.16 mg |
+| Magnesium | 38.3 mg |
+| Potassium | 551 mg |
+| Zinc | 0.24 mg |
+| Iodine | 40 µg |
+| Selenium | below 10 µg |
+| Vitamin A | 15.3 µg |
+| Vitamin D | 5.45 µg |
+| Vitamin E | 2.85 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.18 mg |
+| Vitamin B2 | 0.15 mg |
+| Vitamin B3 | 9.2 mg |
+| Vitamin B6 | 0.52 mg |
+| Folate (B9) | 10 µg |
+| Vitamin B12 | 3.35 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 26037. A nutrient that is not listed is not known.
+
+## Recipes (7)
+
+- [Manx Smoked Salmon](../../catalogue/recipes/m/manx-smoked-salmon.md)
+- [Portable Eggs Benedict](../../catalogue/recipes/p/portable-eggs-benedict.md)
+- [Smoked Salmon Dip](../../catalogue/recipes/s/smoked-salmon-dip.md)
+- [Basic Omelet](../../catalogue/recipes/b/basic-omelet.md)
+- [Smoked Salmon Ravioli Filling](../../catalogue/recipes/s/smoked-salmon-ravioli-filling.md)
+- [Smoked Salmon Chowder](../../catalogue/recipes/s/smoked-salmon-chowder.md)
+- [Bánh Mì](../../catalogue/recipes/b/banh-mi.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

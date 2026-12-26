@@ -1,0 +1,10 @@
+id: wikipedia-food
+name: Wikipedia articles on spice mixtures, flavour bases and wild plants
+makers: Wikipedia authors
+url: https://en.wikipedia.org/wiki/Category:Herb_and_spice_mixtures
+licence: CC BY-SA 4.0
+retrieved: 2026-12-26
+kind: written
+gives: What a mixture is, where it comes from and which ingredients the article names; background on wild plants
+limits: Written by volunteers. A script finds the ingredient names, so one can be missing or belong to a variant. No amounts. Never proof that a plant is safe to eat.
+files: {}                 # the texts are in catalogue/mixes and catalogue/wild

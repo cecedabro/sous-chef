@@ -1,0 +1,68 @@
+# kale
+
+*boerenkool*, vegetable. 
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| boiled | 3 | 1 | 7 | 2 | 2 | 4 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[collard greens](../ingredients/collard-greens.md)**: 3 of our 11 recipes with kale have it, 76.9 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 11 recipes with kale have it, 14.5 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 11 recipes with kale have it, 4.5 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 11 recipes with kale have it, 4.1 times as often as by chance
+- **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[white bean](../ingredients/white-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[smoked sausage](../ingredients/smoked-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## Nutrition per 100 g
+
+Curly kale, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 4.28 g |
+| Fat | 0.93 g |
+| Saturated fat | 0.091 g |
+| Carbohydrate | 4.2 g |
+| Sugars | 2.26 g |
+| Fibre | 3.6 g |
+| Salt | 0.095 g |
+| Calcium | 150 mg |
+| Iron | 1.47 mg |
+| Magnesium | 47 mg |
+| Potassium | 491 mg |
+| Zinc | 0.56 mg |
+| Iodine | 1.4 µg |
+| Selenium | 2.1 µg |
+| Vitamin A | 494 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.54 mg |
+| Vitamin K1 | 705 µg |
+| Vitamin C | 120 mg |
+| Vitamin B1 | 0.11 mg |
+| Vitamin B2 | 0.13 mg |
+| Vitamin B3 | 1 mg |
+| Vitamin B6 | 0.27 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20218. A nutrient that is not listed is not known.
+
+## Recipes (11)
+
+- [Kale and Garlic Pasta](../../catalogue/recipes/k/kale-and-garlic-pasta.md)
+- [Fribourg Omelet](../../catalogue/recipes/f/fribourg-omelet.md)
+- [Black-Eyed Peas and Kale](../../catalogue/recipes/b/black-eyed-peas-and-kale.md)
+- [Sese Plaintains (Cameroonian Plantain Stew)](../../catalogue/recipes/s/sese-plaintains-cameroonian-plantain-stew.md)
+- [Zuppa Toscana](../../catalogue/recipes/z/zuppa-toscana.md)
+- [Brown Rice with Other Starches and Vegetables (Pandora's Feast)](../../catalogue/recipes/b/brown-rice-with-other-starches-and-vegetables-pandora-s-feast.md)
+- [Warm Black Bean Salad with Kale and Tomatoes](../../catalogue/recipes/w/warm-black-bean-salad-with-kale-and-tomatoes.md)
+- [Sukuma Wiki (East African Greens)](../../catalogue/recipes/s/sukuma-wiki-east-african-greens.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

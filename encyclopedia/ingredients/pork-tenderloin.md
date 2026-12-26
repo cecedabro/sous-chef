@@ -1,0 +1,72 @@
+# pork tenderloin
+
+*varkenshaas*, meat. Family: pork tenderloin → pork.
+
+## Safety
+
+- heat it to 55 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+- pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| fried | 4 | 9 | 1 | 14 | 17 | 34 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 5 recipes with pork tenderloin have it, 3.1 times as often as by chance
+- **[honey](../ingredients/honey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[spring onion](../ingredients/spring-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## Nutrition per 100 g
+
+Pork, filet mignon, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 21.2 g |
+| Fat | 4.09 g |
+| Saturated fat | 1.69 g |
+| Carbohydrate | 0.4 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.11 g |
+| Calcium | 8.99 mg |
+| Iron | 0.82 mg |
+| Magnesium | 27.6 mg |
+| Potassium | 395 mg |
+| Zinc | 1.68 mg |
+| Selenium | below 0.4 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0.3 µg |
+| Vitamin E | 0.22 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin B1 | 0.95 mg |
+| Vitamin B2 | 0.21 mg |
+| Vitamin B3 | 6.6 mg |
+| Vitamin B6 | 0.5 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0.31 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 28204. A nutrient that is not listed is not known.
+
+## Recipes (5)
+
+- [Steamed Pork With Mustard Greens](../../catalogue/recipes/s/steamed-pork-with-mustard-greens.md)
+- [Chipotle Maple Glazed Pork Tenderloin](../../catalogue/recipes/c/chipotle-maple-glazed-pork-tenderloin.md)
+- [Pork Tenderloin with Asparagus and Prosciutto](../../catalogue/recipes/p/pork-tenderloin-with-asparagus-and-prosciutto.md)
+- [Lemon Rosemary Pork Tenderloin](../../catalogue/recipes/l/lemon-rosemary-pork-tenderloin.md)
+- [Grilled Pork Tenderloin](../../catalogue/recipes/g/grilled-pork-tenderloin.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

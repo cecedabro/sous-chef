@@ -1,7 +1,7 @@
 # The sandbox: encyclopedia, analysis, ideas and nudges
 
-*26 December 2026. The data layout, the analysis and the idea tool are **built** (first version, in the terminal). The encyclopedia, the AI and
-the nudges are **designed, not built**.*
+*26 December 2026. **Built:** the data layout, the [encyclopedia](../encyclopedia/README.md) as pages, the idea tool and the analysis in the terminal, the safety
+rules. **Designed, not built:** the tab in the app, the AI and the nudges. The analysis stays as it is: no more scores for now.*
 
 His idea in one line: one big sandbox of real knowledge. You can read it, throw a recipe at it, and let the AI play in it.
 
@@ -16,7 +16,9 @@ His idea in one line: one big sandbox of real knowledge. You can read it, throw 
                                      AI          chooses, combines, tells the story
 ```
 
-## 1. Encyclopedia (a tab in the app)
+## 1. Encyclopedia (built as pages, later a tab in the app)
+
+Read it here: **[encyclopedia/](../encyclopedia/README.md)**. The AI gets the same pages through `engine/encyclopedia.py`.
 
 Every page is **built from the data**, not written by the AI. So it grows when a dataset is added.
 
@@ -27,6 +29,8 @@ Every page is **built from the data**, not written by the AI. So it grows when a
 | **Combination** | Proof per source, side by side, with example recipes | Pairs |
 | **Cuisine** | Signature combinations, favourite methods, dishes, history | `catalogue/cuisines`, counts |
 | **Taste** | The six tastes, the strongest foods, what balances what, where the science disagrees | Taste database, `docs/01` |
+| **Spice mix** | What is in it, in what share if the source gives amounts, and which mixes look like it | Recipes, Wikipedia |
+| **Wild plant** | What it is, which part, what it is mistaken for | `knowledge/wild-plants.yaml`, `safety/` |
 | **Source** | What a dataset is, who made it, what it **cannot** tell | `source.yaml` |
 
 Every number has a small arrow to its origin: the row in the dataset, the recipe, or the page in the book. Everything links to everything,
@@ -107,15 +111,15 @@ not calculated.
 
 | Missing | For | Option |
 |---|---|---|
-| Nutrition | B12 and weekly goals | USDA FoodData Central (American, free to use) or NEVO (Dutch, fits the taste database, but he has to accept the conditions) |
-| Weight of "1 onion" or "1 cup" | Portions and nutrition | The USDA tables have these too. Our recipes give it well for only 47 ingredients |
-| Medieval cookery | Old French dishes | Free historical books. Our oldest books are from around 1900 |
+| Nutrition for the other ingredients | B12 and weekly goals | **In:** the French CIQUAL table, 420 of 776 ingredients. The Dutch NEVO table could fill gaps, but he has to accept its conditions himself |
+| Weight of "1 onion" or "1 cup" | Portions and nutrition | RIVM Portie-online (Dutch), same kind of conditions as NEVO. Our recipes give it well for only 47 ingredients |
+| Medieval cookery that a modern cook can follow | Old French dishes | **In:** The Forme of Cury (about 1390) and Le Viandier, but in Middle English and old French. They need a translation with the original next to it |
 | More recipes per cuisine | Better cuisine guesses and fewer false "new" combinations | See the datasets in [06](06-engine.md) |
 | A check by a person | The taste links and method list are AI drafts | Go through [the link table](../data/links/dutch-taste-database.csv) |
 
 ## 7. Order
 
-1. **Rules and safety:** the salmon evening from [06](06-engine.md). The AI may not play before this exists.
-2. **Nutrition and weights.**
-3. **Encyclopedia:** first as a mock-up, then as the first real tab, because it needs nothing personal.
+1. **Rules and safety:** done for the salmon evening.
+2. **Nutrition:** done for 420 ingredients. Weights are missing.
+3. **Encyclopedia:** done as pages. Next a mock-up in his style, then the first real tab, because it needs nothing personal.
 4. **AI with tools**, then pantry and nudges.

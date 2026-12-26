@@ -1,0 +1,84 @@
+# vinegar
+
+*azijn*, sauce and condiment. 
+
+## Goes with
+
+- **[mustard](../ingredients/mustard.md)**: 6 of our 83 recipes with vinegar have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cucumber](../ingredients/cucumber.md)**: 7 of our 83 recipes with vinegar have it, 5.8 times as often as by chance
+- **[pork](../ingredients/pork.md)**: 3 of our 83 recipes with vinegar have it, 4.0 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 4 of our 83 recipes with vinegar have it, 4.0 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 4 of our 83 recipes with vinegar have it, 3.3 times as often as by chance
+- **[allspice](../ingredients/allspice.md)**: 3 of our 83 recipes with vinegar have it, 2.9 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 83 recipes with vinegar have it, 2.9 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 3 of our 83 recipes with vinegar have it, 2.6 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 3 of our 83 recipes with vinegar have it, 2.5 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 15 of our 83 recipes with vinegar have it, 2.2 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 3 of our 83 recipes with vinegar have it, 2.2 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 13 of our 83 recipes with vinegar have it, 2.1 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 20 of our own recipes
+- **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[mustard powder](../ingredients/mustard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
+
+## In threes
+
+- [lemon juice](../ingredients/lemon-juice.md) + [tomato](../ingredients/tomato.md) + [vinegar](../ingredients/vinegar.md): 6 recipes
+- [cucumber](../ingredients/cucumber.md) + [lemon juice](../ingredients/lemon-juice.md) + [vinegar](../ingredients/vinegar.md): 4 recipes
+- [allspice](../ingredients/allspice.md) + [cloves](../ingredients/cloves.md) + [vinegar](../ingredients/vinegar.md): 3 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [cloves](../ingredients/cloves.md) + [vinegar](../ingredients/vinegar.md): 3 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [vinegar](../ingredients/vinegar.md): 3 recipes
+- [cilantro](../ingredients/cilantro.md) + [soy sauce](../ingredients/soy-sauce.md) + [vinegar](../ingredients/vinegar.md): 3 recipes
+
+## In spice mixes and flavour bases
+
+[Adobo](../mixes/w-adobo.md), [Chermoula](../mixes/w-chermoula.md), [Epis](../mixes/w-epis.md), [Garum](../mixes/w-garum.md), [Persillade](../mixes/w-persillade.md), [Powder-forte](../mixes/w-powder-forte.md), [Recado rojo](../mixes/w-recado-rojo.md), [Sofrito](../mixes/w-sofrito.md), [Spice mix](../mixes/w-spice-mix.md)
+
+## Nutrition per 100 g
+
+Vinegar (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.04 g |
+| Fat | 0.1 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 0.95 g |
+| Sugars | 0.04 g |
+| Fibre | 0 g |
+| Salt | 0.013 g |
+| Calcium | 6 mg |
+| Iron | 0.24 mg |
+| Magnesium | 2.5 mg |
+| Potassium | 20.5 mg |
+| Zinc | 0.02 mg |
+| Iodine | below 5 µg |
+| Selenium | 0.1 µg |
+| Vitamin A | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 0.5 mg |
+| Vitamin B1 | 0 mg |
+| Vitamin B2 | 0 mg |
+| Vitamin B3 | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (B9) | 0 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11018. A nutrient that is not listed is not known.
+
+## Recipes (83)
+
+- [Poached Egg](../../catalogue/recipes/p/poached-egg.md)
+- [Duck Stock](../../catalogue/recipes/d/duck-stock.md)
+- [Ham Sauce (Historic)](../../catalogue/recipes/h/ham-sauce-historic.md)
+- [Homemade Paneer](../../catalogue/recipes/h/homemade-paneer.md)
+- [Raspberry Vinegar](../../catalogue/recipes/r/raspberry-vinegar.md)
+- [Ayib (Ethiopian Fresh Cheese)](../../catalogue/recipes/a/ayib-ethiopian-fresh-cheese.md)
+- [Cauliflower Rice](../../catalogue/recipes/c/cauliflower-rice.md)
+- [Roman Sauce I](../../catalogue/recipes/r/roman-sauce-i.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

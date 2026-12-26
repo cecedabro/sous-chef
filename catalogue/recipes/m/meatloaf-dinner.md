@@ -7,7 +7,7 @@ cuisines: ["american"]
 category: "Meat recipes"
 allergens_found: ["milk", "egg", "fish"]
 quality: "B"
-check: ["poultry-below-74C"]
+check: ["poultry-below-75C"]
 ---
 
 # Meatloaf Dinner

@@ -6,6 +6,7 @@ license: "CC BY-SA 4.0"
 category: "Chicken recipes"
 allergens_found: ["gluten", "peanut"]
 quality: "C"
+check: ["poultry-below-75C"]
 ---
 
 # Crispy Chicken Burgers

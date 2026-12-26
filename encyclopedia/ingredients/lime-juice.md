@@ -1,0 +1,95 @@
+# lime juice
+
+*limoensap*, fruit. 
+
+## Goes with
+
+- **[simple syrup](../ingredients/simple-syrup.md)**: 3 of our 68 recipes with lime juice have it, 53.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[tequila](../ingredients/tequila.md)**: 4 of our 68 recipes with lime juice have it, 24.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[adobo sauce](../ingredients/adobo-sauce.md)**: 3 of our 68 recipes with lime juice have it, 18.0 times as often as by chance
+- **[avocado](../ingredients/avocado.md)**: 7 of our 68 recipes with lime juice have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 68 recipes with lime juice have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[mango](../ingredients/mango.md)**: 4 of our 68 recipes with lime juice have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[food coloring](../ingredients/food-coloring.md)**: 3 of our 68 recipes with lime juice have it, 10.1 times as often as by chance
+- **[chicken wing](../ingredients/chicken-wing.md)**: 3 of our 68 recipes with lime juice have it, 9.0 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 6 of our 68 recipes with lime juice have it, 6.6 times as often as by chance
+- **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 68 recipes with lime juice have it, 5.8 times as often as by chance
+- **[red onion](../ingredients/red-onion.md)**: 5 of our 68 recipes with lime juice have it, 4.8 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 3 of our 68 recipes with lime juice have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[orange juice](../ingredients/orange-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
+- **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
+- **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[flour tortilla](../ingredients/flour-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
+- **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
+- **[serrano chili](../ingredients/serrano-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
+- **[jalapeño](../ingredients/jalapeno.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[jicama](../ingredients/jicama.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[lemon juice](../ingredients/lemon-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 5 of our own recipes
+
+## In threes
+
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [lime juice](../ingredients/lime-juice.md): 4 recipes
+- [cilantro](../ingredients/cilantro.md) + [lime juice](../ingredients/lime-juice.md) + [red onion](../ingredients/red-onion.md): 4 recipes
+- [cilantro](../ingredients/cilantro.md) + [lime juice](../ingredients/lime-juice.md) + [tomato](../ingredients/tomato.md): 4 recipes
+- [avocado](../ingredients/avocado.md) + [lime juice](../ingredients/lime-juice.md) + [red onion](../ingredients/red-onion.md): 3 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [cilantro](../ingredients/cilantro.md) + [lime juice](../ingredients/lime-juice.md): 3 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [lime juice](../ingredients/lime-juice.md): 3 recipes
+
+## In spice mixes and flavour bases
+
+[Baharat](../mixes/w-baharat.md), [Chile Lime Marinade](../mixes/c-chile-lime-marinade.md), [Lunumiris](../mixes/w-lunumiris.md), [Mexican Tequila Marinade](../mixes/m-mexican-tequila-marinade.md), [Nam phrik](../mixes/w-nam-phrik.md), [Pork Marinade](../mixes/p-pork-marinade.md), [Sambal](../mixes/w-sambal.md), [Spice mix](../mixes/w-spice-mix.md)
+
+## Cuisines that use it most
+
+- [mexican](../cuisines/mexican.md): in 9 of 52 recipes
+- [thai](../cuisines/thai.md): in 3 of 36 recipes
+- [american](../cuisines/american.md): in 17 of 491 recipes
+
+## Nutrition per 100 g
+
+Lime juice, fresh (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.42 g |
+| Fat | 0.07 g |
+| Saturated fat | 0.008 g |
+| Carbohydrate | 1.69 g |
+| Sugars | 1.69 g |
+| Fibre | 0.4 g |
+| Salt | 0.005 g |
+| Calcium | 14 mg |
+| Iron | 0.09 mg |
+| Magnesium | 8 mg |
+| Potassium | 117 mg |
+| Zinc | 0.08 mg |
+| Vitamin A | 2.5 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.22 mg |
+| Vitamin K1 | 0.6 µg |
+| Vitamin C | 30 mg |
+| Vitamin B1 | 0.025 mg |
+| Vitamin B2 | 0.015 mg |
+| Vitamin B3 | 0.14 mg |
+| Vitamin B6 | 0.038 mg |
+| Folate (B9) | 10 µg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 2030. A nutrient that is not listed is not known.
+
+## Recipes (68)
+
+- [Chunky Guacamole](../../catalogue/recipes/c/chunky-guacamole.md)
+- [Nigerian Fried Cheese Curds (Wara)](../../catalogue/recipes/n/nigerian-fried-cheese-curds-wara.md)
+- [Orange Sherbet Smoothie](../../catalogue/recipes/o/orange-sherbet-smoothie.md)
+- [Quick Guacamole I](../../catalogue/recipes/q/quick-guacamole-i.md)
+- [Ginger Ale](../../catalogue/recipes/g/ginger-ale.md)
+- [Jerk Lobster](../../catalogue/recipes/j/jerk-lobster.md)
+- [Sour Mix (Vegan)](../../catalogue/recipes/s/sour-mix-vegan.md)
+- [South Side Cocktail](../../catalogue/recipes/s/south-side-cocktail.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

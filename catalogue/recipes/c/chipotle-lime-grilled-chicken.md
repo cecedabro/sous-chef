@@ -6,6 +6,7 @@ license: "CC BY-SA 4.0"
 cuisines: ["american"]
 category: "Chicken recipes"
 quality: "B"
+check: ["poultry-below-75C"]
 ---
 
 # Chipotle Lime Grilled Chicken

@@ -1,0 +1,64 @@
+"""Nutrition, spice mixes, wild plants and the pages built from them. Values were read by hand in the original files."""
+import re, unittest
+from pathlib import Path
+import yaml
+from engine import mixes
+from engine.encyclopedia import Encyclopedia
+from engine.knowledge import Knowledge
+from engine.methods import Methods
+from engine.recipe import Recipe
+from engine.safety import Safety
+
+ROOT = Path(__file__).resolve().parent.parent
+K = Knowledge(); S = Safety(K); E = Encyclopedia(K, S, Methods())
+
+class Nutrition(unittest.TestCase):
+    def test_import(self):
+        self.assertEqual(K.db.execute('SELECT count(*) FROM nutrition_food').fetchone()[0], 3484)
+        self.assertEqual(K.nutrition('salmon').values['vitamin-b12'][1:], (3.95, 'µg', None))        # food 26036
+        self.assertEqual(K.nutrition('salmon', 'raw').values['protein'][1], 20.5)
+    def test_unknown_is_not_zero(self):
+        self.assertIsNone(K.nutrition('stinging-nettle'))
+        self.assertEqual(K.db.execute("SELECT count(*) FROM nutrition_value JOIN nutrition_food USING (code) WHERE name_en = 'Lamb, cutlet, raw' AND nutrient = 'chloride'").fetchone()[0], 0)      # "-" in the original
+    def test_trace_and_below_are_kept(self):
+        v = K.nutrition('salmon').values
+        self.assertEqual((v['sugars'][3], v['fibres'][3]), ('trace', 'below'))
+    def test_borrowed_says_so(self): self.assertIn('borrowed from', K.nutrition('plum-tomato').note)
+    def test_a_state_that_we_do_not_have_is_unknown(self): self.assertIsNone(K.nutrition('salmon', 'dried'))
+
+class Mixes(unittest.TestCase):
+    def test_amounts(self):
+        for line, want in (('1½ tbsp cumin', ('spoons', 4.5)), ('1/2 tsp salt', ('spoons', .5)), ('15 grams bay leaves', ('grams', 15)), ('2 cloves garlic', None)): self.assertEqual(mixes.amount(line), want, line)
+    def test_shares(self):
+        m = K.mixes['h/homemade-baharat']; self.assertAlmostEqual(sum(m.items.values()), 1, 2); self.assertAlmostEqual(m.items['allspice'], 6 / 22.5, 3)
+    def test_no_shares_when_units_do_not_match(self): self.assertEqual(mixes.shares([('a', '1 tsp a'), ('b', '3 cloves b'), ('c', '10 g c')]), {})
+    def test_article(self): self.assertEqual(set(K.mixes['w/pesto'].items), {'basil', 'olive-oil', 'pine-nut', 'garlic'})
+    def test_similar(self): self.assertIn('Advieh', [o.title for _, o in E.like(K.mixes['h/homemade-baharat'])])
+
+class Wild(unittest.TestCase):
+    def check(self, item, method='mix', **use): return S.check(Recipe({'title': 'T', 'steps': [{'id': 's', 'method': method, 'uses': [{'item': item, **use}]}]}, K.names, Methods()))
+    def test_wild_is_never_called_safe(self):
+        for i in E.wild:
+            if K.group[i] == 'wild plant': self.assertTrue(self.check(i, 'boil'), i); self.assertIn('unknown', {f.status for f in self.check(i, 'boil')} | ({'unknown'} if i == 'elderberry' else set()), i)
+    def test_wild_garlic_look_alike(self): self.assertIn('lily of the valley', self.check('wild-garlic')[0].text)
+    def test_elderberry(self): self.assertEqual((self.check('elderberry')[0].status, self.check('elderberry', 'boil')[0].status), ('problem', 'ok'))
+    def test_never_suggested_is_no_ingredient(self):
+        names = {n for n, _ in K.aliases}
+        for r in S.rules['never_suggest']:
+            for n in re.findall(r'[\w ]+', r['name']): self.assertNotIn(n.strip(), names)
+
+class Pages(unittest.TestCase):
+    def test_every_link_works(self):
+        bad = []
+        for f in [*(ROOT/'encyclopedia').rglob('*.md'), ROOT/'safety/README.md']:
+            for link in re.findall(r'\]\(([^)#]+)[^)]*\)', f.read_text(encoding='utf-8')):
+                if not link.startswith('http') and not (f.parent/link).exists(): bad.append(f'{f.relative_to(ROOT)}: {link}')
+        self.assertEqual(bad[:5], [])
+    def test_pages_are_up_to_date(self):
+        for i in ('salmon', 'cumin', 'wild-garlic'): self.assertIn(E.ingredient(i), (ROOT/f'encyclopedia/ingredients/{i}.md').read_text(encoding='utf-8'), 'run tools/build_encyclopedia.py')
+    def test_look_up(self):
+        for name, title in (('daslook', 'wild garlic'), ('Pesto', 'pesto'), ('Homemade Baharat', 'Homemade Baharat'), ('ethiopian', 'Ethiopian cuisine'), ('poaching', 'simmer')): self.assertEqual(E.look_up(name).split('\n')[0], f'# {title}')
+        self.assertIsNone(E.look_up('unobtainium'))
+    def test_wild_page_warns(self): self.assertIn('completely sure', E.ingredient('stinging-nettle'))
+
+if __name__ == '__main__': unittest.main()

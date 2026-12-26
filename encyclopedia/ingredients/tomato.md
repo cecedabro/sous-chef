@@ -1,0 +1,91 @@
+# tomato
+
+*tomaat*, vegetable. 
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| raw | 10 | 26 | 3 | 14 | 3 | 10 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 303 recipes with tomato have it, 12.1 times as often as by chance
+- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 303 recipes with tomato have it, 7.3 times as often as by chance
+- **[chorizo](../ingredients/chorizo.md)**: 3 of our 303 recipes with tomato have it, 7.3 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 28 of our 303 recipes with tomato have it, 6.4 times as often as by chance
+- **[bean](../ingredients/bean.md)**: 15 of our 303 recipes with tomato have it, 6.3 times as often as by chance
+- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: 3 of our 303 recipes with tomato have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[injera](../ingredients/injera.md)**: 3 of our 303 recipes with tomato have it, 6.1 times as often as by chance
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 303 recipes with tomato have it, 6.1 times as often as by chance
+- **[bulgur](../ingredients/bulgur.md)**: 4 of our 303 recipes with tomato have it, 6.1 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 16 of our 303 recipes with tomato have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[bell pepper](../ingredients/bell-pepper.md)**: 28 of our 303 recipes with tomato have it, 5.7 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 11 of our 303 recipes with tomato have it, 5.5 times as often as by chance
+
+## In threes
+
+- [cilantro](../ingredients/cilantro.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 31 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md): 31 recipes
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md): 29 recipes
+- [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md) + [turmeric](../ingredients/turmeric.md): 29 recipes
+- [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 27 recipes
+- [cilantro](../ingredients/cilantro.md) + [coriander seed](../ingredients/coriander-seed.md) + [tomato](../ingredients/tomato.md): 22 recipes
+
+## In spice mixes and flavour bases
+
+[Chana masala](../mixes/w-chana-masala.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Mirepoix](../mixes/w-mirepoix.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Sofrito](../mixes/w-sofrito.md), [Spice mix](../mixes/w-spice-mix.md), [Zhug](../mixes/w-zhug.md)
+
+## Cuisines that use it most
+
+- [spanish](../cuisines/spanish.md): in 7 of 26 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 7 of 36 recipes
+- [mexican](../cuisines/mexican.md): in 9 of 52 recipes
+- [indian](../cuisines/indian.md): in 28 of 179 recipes
+- [nigerian](../cuisines/nigerian.md): in 21 of 152 recipes
+
+## Nutrition per 100 g
+
+Tomato, raw (average) (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 0.6 g |
+| Fat | below 0.5 g |
+| Saturated fat | below 0.01 g |
+| Carbohydrate | 3.69 g |
+| Sugars | 3.22 g |
+| Fibre | 1.02 g |
+| Salt | below 0.013 g |
+| Calcium | 6.78 mg |
+| Iron | 0.19 mg |
+| Magnesium | 7.49 mg |
+| Potassium | 225 mg |
+| Zinc | 0.092 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 72.9 µg |
+| Vitamin E | 0.52 mg |
+| Vitamin K1 | 1.34 µg |
+| Vitamin C | 20.1 mg |
+| Vitamin B2 | 0.0065 mg |
+| Vitamin B3 | 0.51 mg |
+| Vitamin B6 | 0.073 mg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 20385. A nutrient that is not listed is not known.
+
+## Recipes (303)
+
+- [Tomato Concassé](../../catalogue/recipes/t/tomato-concasse.md)
+- [Friggione (Onion and Tomato Relish)](../../catalogue/recipes/f/friggione-onion-and-tomato-relish.md)
+- [Choripán (Argentine Chorizo Sandwich)](../../catalogue/recipes/c/choripan-argentine-chorizo-sandwich.md)
+- [Falafel Salad](../../catalogue/recipes/f/falafel-salad.md)
+- [Italian Tricolor Soup](../../catalogue/recipes/i/italian-tricolor-soup.md)
+- [Quick Tomato Noodle Soup](../../catalogue/recipes/q/quick-tomato-noodle-soup.md)
+- [Tomato Paste and Ham Sandwiches (Pan Tomaca)](../../catalogue/recipes/t/tomato-paste-and-ham-sandwiches-pan-tomaca.md)
+- [Bachelor Fish Stew](../../catalogue/recipes/b/bachelor-fish-stew.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

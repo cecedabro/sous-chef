@@ -1,0 +1,73 @@
+# salami
+
+*salami*, meat. 
+
+## Safety
+
+- pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+- allergen: may contain milk
+
+## Taste
+
+| How | sweet | sour | bitter | umami | salt | fat |
+|---|---|---|---|---|---|---|
+| as-sold | 3 | 19 | 1 | 21 | 51 | 56 |
+
+0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[provolone](../ingredients/provolone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); in 1 of our own recipes
+- **[pepperoncini](../ingredients/pepperoncini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
+- **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
+- **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[prosciutto](../ingredients/prosciutto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[green olive](../ingredients/green-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[iceberg lettuce](../ingredients/iceberg-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[mozzarella](../ingredients/mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[black olive](../ingredients/black-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## Nutrition per 100 g
+
+Salami (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 17.7 g |
+| Fat | 41.8 g |
+| Saturated fat | 16.2 g |
+| Carbohydrate | 2.59 g |
+| Sugars | below 0.2 g |
+| Fibre | trace |
+| Salt | 4.05 g |
+| Calcium | 7.2 mg |
+| Iron | 1 mg |
+| Magnesium | 15 mg |
+| Potassium | 300 mg |
+| Zinc | 1.9 mg |
+| Iodine | 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 10.5 µg |
+| Vitamin D | 0.68 µg |
+| Vitamin E | 1.26 mg |
+| Vitamin K1 | below 0.8 µg |
+| Vitamin C | 3.61 mg |
+| Vitamin B1 | 0.3 mg |
+| Vitamin B2 | 0.17 mg |
+| Vitamin B3 | 3.52 mg |
+| Vitamin B6 | 0.24 mg |
+| Folate (B9) | 8.54 µg |
+| Vitamin B12 | 1.58 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 30350. A nutrient that is not listed is not known.
+
+## Recipes (2)
+
+- [Cuban Sandwich II](../../catalogue/recipes/c/cuban-sandwich-ii.md)
+- [Muffuletta Sandwich](../../catalogue/recipes/m/muffuletta-sandwich.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

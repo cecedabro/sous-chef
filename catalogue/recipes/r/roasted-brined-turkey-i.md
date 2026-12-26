@@ -9,7 +9,7 @@ servings: "6–12"
 time: "4 hours"
 allergens_found: ["milk"]
 quality: "A"
-check: ["poultry-below-74C"]
+check: ["poultry-below-75C"]
 ---
 
 # Roasted Brined Turkey I

@@ -1,0 +1,77 @@
+# clam
+
+*venusschelp*, fish. 
+
+## Safety
+
+- pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- allergen: contains mollusc
+- the shell opens; throw closed ones away ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+
+## Goes with
+
+- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 7 recipes with clam have it, 314.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[celery](../ingredients/celery.md)**: 3 of our 7 recipes with clam have it, 12.9 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 5 of our 7 recipes with clam have it, 11.5 times as often as by chance
+- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
+- **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
+- **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[white wine](../ingredients/white-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[linguine](../ingredients/linguine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[chorizo](../ingredients/chorizo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[plum tomato](../ingredients/plum-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[shrimp](../ingredients/shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[parsley](../ingredients/parsley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
+
+## Cuisines that use it most
+
+- [american](../cuisines/american.md): in 3 of 491 recipes
+
+## Nutrition per 100 g
+
+Clam, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 11.5 g |
+| Fat | 2.65 g |
+| Saturated fat | 0.21 g |
+| Carbohydrate | 2.66 g |
+| Sugars | trace |
+| Fibre | 0 g |
+| Salt | 0.82 g |
+| Calcium | 46 mg |
+| Iron | 7.81 mg |
+| Magnesium | 19 mg |
+| Potassium | 180 mg |
+| Zinc | 0.96 mg |
+| Iodine | 80 µg |
+| Vitamin A | 53 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.68 mg |
+| Vitamin K1 | 0.2 µg |
+| Vitamin C | 13 mg |
+| Vitamin B1 | 0.048 mg |
+| Vitamin B2 | 0.13 mg |
+| Vitamin B3 | 1.08 mg |
+| Vitamin B6 | 0.035 mg |
+| Folate (B9) | 10.5 µg |
+| Vitamin B12 | 11.3 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 10017. A nutrient that is not listed is not known.
+
+## Recipes (7)
+
+- [Manhattan Clam Chowder I](../../catalogue/recipes/m/manhattan-clam-chowder-i.md)
+- [Dashi (Japanese Soup Stock)](../../catalogue/recipes/d/dashi-japanese-soup-stock.md)
+- [Southern Clam Chowder](../../catalogue/recipes/s/southern-clam-chowder.md)
+- [Clams Steamed in Aluminum Foil](../../catalogue/recipes/c/clams-steamed-in-aluminum-foil.md)
+- [Miso Soup (Traditional)](../../catalogue/recipes/m/miso-soup-traditional.md)
+- [New England Clam Chowder](../../catalogue/recipes/n/new-england-clam-chowder.md)
+- [Manhattan Clam Chowder II](../../catalogue/recipes/m/manhattan-clam-chowder-ii.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

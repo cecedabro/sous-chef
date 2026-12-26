@@ -1,0 +1,13 @@
+id: ciqual
+name: Ciqual French food composition table 2025
+makers: Anses, the French agency for food, environmental and occupational health and safety
+url: https://ciqual.anses.fr/#/cms/download/node/20
+licence: Licence Ouverte (Open Licence, Etalab)
+retrieved: 2026-12-26
+kind: measured
+gives: Energy, protein, fats, fibre, salt, minerals and vitamins (B12 too) per 100 g for 3,484 foods
+limits: >
+  Foods as sold in France. An average of samples or calculated, so your own carrot differs. A dash means not known, never zero.
+  Has no weights such as "one onion". Must be shown with source and version, and not be changed.
+files:
+  ciqual-2025-en.xlsx: 021d80f202fa184d7d1e6c6283da7d94a408fef0fbca0c28293243673c0778b0

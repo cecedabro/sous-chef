@@ -1,0 +1,11 @@
+# The steps of a catalogue recipe, made exact. `from` = step number in the source. Nothing is added: what the source does not say is missing here.
+title: Crispy Salmon
+source: c/crispy-salmon
+steps:
+  - {id: seasoned-flour, method: mix, from: 1, uses: [{item: flour, amount: 1 cup}, {item: salt, amount: 1 tbsp}, {item: black-pepper, amount: 1 tbsp}]}
+  - id: breaded
+    method: coat
+    from: 2
+    uses: [{item: salmon, state: raw, amount: "4 ea. (24 ounces)", grams: 680}, {item: seasoned-flour}, {item: lemon-juice}, {item: panko, amount: 1 cup}, {item: olive-oil}]
+  - {id: baked, method: bake, from: 3, uses: [{item: breaded}], heat_c: 190, minutes: 27, done_when: slightly underdone}
+  - {id: browned, method: grill, from: 4, goal: brown, uses: [{item: baked}], done_when: deeply browned}

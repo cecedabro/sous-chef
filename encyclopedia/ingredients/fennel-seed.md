@@ -1,0 +1,86 @@
+# fennel seed
+
+*venkelzaad*, spice. 
+
+## Goes with
+
+- **[star anise](../ingredients/star-anise.md)**: 4 of our 11 recipes with fennel seed have it, 121.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 11 recipes with fennel seed have it, 31.3 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 5 of our 11 recipes with fennel seed have it, 15.4 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 4 of our 11 recipes with fennel seed have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 11 recipes with fennel seed have it, 8.8 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 11 recipes with fennel seed have it, 7.6 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 11 recipes with fennel seed have it, 7.2 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 11 recipes with fennel seed have it, 6.6 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 5 of our 11 recipes with fennel seed have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 11 recipes with fennel seed have it, 3.6 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 11 recipes with fennel seed have it, 3.3 times as often as by chance
+- **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
+- **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[nigella](../ingredients/nigella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
+- **[anise](../ingredients/anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
+## In threes
+
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [fennel seed](../ingredients/fennel-seed.md): 5 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [fennel seed](../ingredients/fennel-seed.md) + [star anise](../ingredients/star-anise.md): 4 recipes
+- [cloves](../ingredients/cloves.md) + [fennel seed](../ingredients/fennel-seed.md) + [star anise](../ingredients/star-anise.md): 4 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [cumin](../ingredients/cumin.md) + [fennel seed](../ingredients/fennel-seed.md): 3 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [fennel seed](../ingredients/fennel-seed.md): 3 recipes
+- [cumin](../ingredients/cumin.md) + [fennel seed](../ingredients/fennel-seed.md) + [garam masala](../ingredients/garam-masala.md): 3 recipes
+
+## In spice mixes and flavour bases
+
+[Five-spice powder](../mixes/w-five-spice-powder.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Five-Spice Powder](../mixes/h-homemade-five-spice-powder.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Panch phoron](../mixes/w-panch-phoron.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Spice mix](../mixes/w-spice-mix.md), [Thuna paha](../mixes/w-thuna-paha.md)
+
+## Nutrition per 100 g
+
+Fennel, seed (dried; same food).
+
+| What | Amount |
+|---|---|
+| Protein | 15.8 g |
+| Fat | 14.9 g |
+| Saturated fat | 0.48 g |
+| Carbohydrate | 12.5 g |
+| Sugars | 12.5 g |
+| Fibre | 39.8 g |
+| Salt | 0.22 g |
+| Calcium | 1200 mg |
+| Iron | 18.5 mg |
+| Magnesium | 385 mg |
+| Potassium | 1690 mg |
+| Zinc | 3.7 mg |
+| Vitamin A | 6.75 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 2.72 mg |
+| Vitamin K1 | 0 µg |
+| Vitamin C | 21 mg |
+| Vitamin B1 | 0.41 mg |
+| Vitamin B2 | 0.35 mg |
+| Vitamin B3 | 6.05 mg |
+| Vitamin B6 | 0.47 mg |
+| Vitamin B12 | 0 µg |
+
+Source: [Anses, CIQUAL 2025](../../data/sources/ciqual/source.yaml), food 11066. A nutrient that is not listed is not known.
+
+## Recipes (11)
+
+- [Homemade Five-Spice Powder](../../catalogue/recipes/h/homemade-five-spice-powder.md)
+- [Italian Dressing I](../../catalogue/recipes/i/italian-dressing-i.md)
+- [Homemade Garam Masala](../../catalogue/recipes/h/homemade-garam-masala.md)
+- [Marinated Green Olives](../../catalogue/recipes/m/marinated-green-olives.md)
+- [Chicken Stock](../../catalogue/recipes/c/chicken-stock.md)
+- [Behari Kabab](../../catalogue/recipes/b/behari-kabab.md)
+- [Italian Mulled Wine](../../catalogue/recipes/i/italian-mulled-wine.md)
+- [Ricotta Lasagne](../../catalogue/recipes/r/ricotta-lasagne.md)
+
+---
+*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

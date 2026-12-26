@@ -6,6 +6,7 @@ license: "CC BY-SA 4.0"
 category: "Salad recipes"
 allergens_found: ["milk", "mustard"]
 quality: "B"
+check: ["poultry-below-75C"]
 ---
 
 # Grilled Chicken and Arugula Salad
