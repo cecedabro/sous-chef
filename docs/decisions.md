@@ -43,7 +43,13 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 36 | 2026-12-26 | Build the salmon evening first, then one very different dish (advice: bread), then all ingredients | Shows early whether the model holds | Proposed |
 | 37 | 2026-12-26 | A step also knows amount (original words plus estimated grams), state (raw, dried, tinned, sliced) and goal (soft, brown, crisp) | Without them safety, heat and bread cannot be right | Agreed |
 | 38 | 2026-12-26 | Taste: panel scores as facts, "goes with" per kind of proof, balance as advice. No total tastiness score | Real recipes predict more than shared molecules; taste stays personal | Proposed |
-| 39 | 2026-12-26 | Use the Dutch taste database (Wageningen, CC BY-SA 4.0) | 627 foods scored by a trained panel, linked to NEVO | Proposed, not downloaded |
+| 39 | 2026-12-26 | Use the Dutch taste database (Wageningen, CC BY-SA 4.0) | 627 foods scored by a trained panel, linked to NEVO | Agreed, in the repo |
+| 40 | 2026-12-26 | Every dataset gets its own folder with the untouched original, a card with its limits, and a separate link table | His words: "structure the repo in such a way that it fits these type of databases" | Agreed |
+| 41 | 2026-12-26 | The app gets an encyclopedia tab: ingredients, methods, combinations, cuisines and the science, built from the data with lineage | His idea | Agreed, design in [07](07-sandbox.md) |
+| 42 | 2026-12-26 | A tool analyses a recipe with labels and percentages, for fun and insight, not as a rating | His idea | Agreed, first version built |
+| 43 | 2026-12-26 | The AI may play with the whole sandbox, from safe to crazy, and gives personal nudges | His idea | Agreed, design in [07](07-sandbox.md) |
+| 44 | 2026-12-26 | No calculated "how salty is this dish" number | Tested: bread with honey is 65 sweet, the calculation says 24 | Proposed |
+| 45 | 2026-12-26 | In a nudge the engine decides what is true, the AI only words it. Historical dishes need a real source, or say "inspired by" | Otherwise it becomes nice-sounding nonsense | Proposed |
 
 ## Still open
 
@@ -61,5 +67,5 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 |---|---|
 | 0. Mock-up | Version 3 in [mockup/](../mockup/README.md): the drawn kitchen in five art styles. After five wilder styles with real examples his shortlist is old master, woodblock print or realistic |
 | 1. Foundation | Ingredient list: first version, 86% of lines matched with confidence, goal 95%. The rest not started |
-| Engine | Proposal in [06-engine.md](06-engine.md), waiting for his choice. Comes before the other steps |
+| Engine | Outline agreed. Built: data layout, taste database, analysis and ideas in the terminal. Next: rules and safety, the salmon evening |
 | 2 to 7 | Not started |

@@ -1,0 +1,13 @@
+id: flavorgraph
+name: FlavorGraph
+makers: D. Park, K. Kim, S. Kim, M. Spranger, J. Kang
+url: https://github.com/lamypark/FlavorGraph
+licence: Apache-2.0
+retrieved: 2026-12-25
+kind: counted
+gives: Which ingredients are used together, from about a million recipes
+limits: Says what people combine, not what tastes good. Does not say which cuisine. Its molecule links are not used.
+files:
+  nodes_191120.csv: ea59d1858ae3a41de14aeabda32e6274693ea7897eb6ae1a3b7262bac5526d5a
+  edges_191120.csv: af2c2324f34fc44493ecf2711787a50f16cc8c61c474dfae64194517a3f51399
+  LICENSE: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4

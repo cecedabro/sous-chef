@@ -1,0 +1,16 @@
+id: dutch-taste-database
+name: Taste, Fat and Texture Database (Smaak, Vet en Textuur), version 4
+makers: M. Mars, C. de Graaf, P.S. Teo, A.W.B. van Langeveld (Wageningen University)
+url: https://doi.org/10.17026/dans-xst-ughm
+licence: CC BY-SA 4.0
+retrieved: 2026-12-26
+kind: measured            # measured | counted | written
+gives: Scores from 0 to 100 for sweet, sour, bitter, umami, salt and fat of 627 foods, by a trained panel
+limits: >
+  Not in it: pure salt and sugar, garlic, herbs and most spices. One brand and one way of preparing per food.
+  Reference foods were scored on their main taste only. Scores cannot be averaged by weight, see docs/07-sandbox.md.
+files:
+  database.csv: 2970765b4f90667650d4c92a795c323b7d0a2a5fc91a6c92be7738dafce924ae
+  codebook.csv: cc955d5b5632bc45b2e6a86fb70a8d67b6b031aafe6268a4d4fe89c6abc410ad
+  explanation.pdf: f8ddefc80f4c96b4dfddb0d6c65f4102e8757fa4e8ba959f15759b0fd41dcbf9
+  README.txt: de489d1a3d4e1b92984a4dae543d62bcde774c570280f97a1cf4678f3321cafc

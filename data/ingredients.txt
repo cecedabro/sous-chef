@@ -377,7 +377,7 @@ suet = niervet ; beef suet
 
 # fish | fresh
 fish = vis ; white fish, fish fillet ; !fish
-salmon = zalm ; salmon fillet ; <fish !fish
+salmon = zalm ; salmon fillet, coho salmon, sockeye salmon, atlantic salmon, silver salmon ; <fish !fish
 smoked salmon = gerookte zalm ; ; ~salmon !fish
 tuna = tonijn ; canned tuna ; <fish !fish
 cod = kabeljauw ; ; <fish !fish

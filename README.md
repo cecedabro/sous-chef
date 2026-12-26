@@ -17,7 +17,9 @@ library of checked rules, code that guards amounts and safety, and a person who 
 | [Use case](docs/use-case.md) | **Start here.** What it must do, in the owner's words |
 | [Decisions](docs/decisions.md) | What is decided and why, what is open, where we are |
 | [Build plan](docs/05-build-plan.md) | One evening worked out from groceries to dinner, the foundation, lineage, order of work |
-| [The engine](docs/06-engine.md) | Proposal: the data model and rules behind everything, and what others built |
+| [The engine](docs/06-engine.md) | The data model and rules behind everything, and what others built |
+| [The sandbox](docs/07-sandbox.md) | Encyclopedia, recipe analysis, crazy ideas and nudges: what is built and what is next |
+| [Data](data/README.md) | The datasets, their limits, and how to add one |
 | [Mock-up](mockup/README.md) | Clickable drawing of the salmon evening |
 | [Ingredient list](data/ingredients.txt) | 726 ingredients in English and Dutch, how they relate, draft allergens |
 | [Sources](docs/sources.md) | Every source, and how thoroughly it was read |
@@ -28,7 +30,11 @@ Next step: a clickable mock-up, then the foundation. See the build plan.
 Build the knowledge database (no extra packages; the [FlavorGraph](https://github.com/lamypark/FlavorGraph) folder is optional and adds flavour pairs):
 
 ```bash
-python3 tools/test_matcher.py && python3 tools/build_knowledge.py path/to/flavorgraph
+pip install -r requirements.txt
+python3 tools/build_knowledge.py                       # build the database
+python3 -m unittest discover -s tests -t .             # test it
+python3 -m engine analyse m/mesquite-bbq-salmon        # take a recipe apart
+python3 -m engine surprise salmon                      # an unusual idea
 ```
 
 The allergens in the ingredient list are an unchecked draft. Do not rely on them.

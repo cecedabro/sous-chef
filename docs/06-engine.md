@@ -1,7 +1,7 @@
 # The engine: a proposal
 
 *26 December 2026. Status: outline agreed ("it looks solid"); state, goal and amounts added at his request; the taste layer in section 5 is
-**proposed**. Nothing of this is built.*
+being built, see [07](07-sandbox.md). The rules and safety checks are not built yet.*
 
 The engine is the part that knows ingredients, cooking methods, rules and recipes, and can reason with them. It has no
 screen and no AI. The app and the AI are both users of it.
@@ -211,7 +211,7 @@ People have studied this a lot. The short version: **what cooks really do predic
 
 16 cuisines in our own open recipes with at least 25 recipes each. Counted: pairs used together more often than chance *within* a cuisine.
 
-- **60 pairs return in four or more cuisines.** With the ingredients dealt out at random (10 tries) it is 0 to 3.
+- **60 pairs return in four or more cuisines.** With the ingredients dealt out at random it is 0 to 4.
 - Garlic + onion in 12 of 16. Garlic + ginger in 7: American, Nigerian, Japanese, Ethiopian, Indian, Indonesian, Thai.
 - Most pairs (1,751) stand out in only one cuisine. Those carry its character, but many of them are chance: random dealing also gives about 1,100.
 
@@ -223,7 +223,7 @@ Script: [check_pairs_across_cuisines.py](../tools/check_pairs_across_cuisines.py
 
 | Data | What | Use? |
 |---|---|---|
-| [Dutch taste database](https://doi.org/10.17026/dans-xst-ughm), Wageningen | 627 foods scored 0 to 100 by a trained panel: sweet, sour, salt, bitter, umami, fat. Linked to NEVO | **Yes, best find.** Open, CC BY-SA 4.0. Not downloaded yet |
+| [Dutch taste database](https://doi.org/10.17026/dans-xst-ughm), Wageningen | 627 foods scored 0 to 100 by a trained panel: sweet, sour, salt, bitter, umami, fat. Linked to NEVO | **Yes, best find.** Open, CC BY-SA 4.0. **In the repo**, 134 ingredients linked |
 | FlavorGraph | Pairs from about a million recipes | Already in |
 | Our open recipes | Pairs per cuisine | Already in |
 | [Food.com set](https://cseweb.ucsd.edu/~jmcauley/datasets.html) | 231,637 recipes, 1.1 million reviews | Perhaps for ratings. Licence not found |
@@ -236,7 +236,7 @@ This corrects [the plan](03-plan-kitchen-app.md), which said that open taste pro
 
 No new block is needed.
 
-- **Taste profile = Facts** on an ingredient, per state, with the panel as source.
+- **Taste profile = Facts** on an ingredient, per state, with the panel as source. They cannot be averaged into the taste of a dish: tested, see [07](07-sandbox.md).
 - **Goes with = Link**, one per kind of proof: *shared base*, *signature of a cuisine*, *in a book*, *you liked it*.
 - **Balance = Rules**: "rich and salty, nothing sour: try lemon". This is advice, never "wrong".
 - **Your rating** goes on top. It is the only proof for *your* taste.

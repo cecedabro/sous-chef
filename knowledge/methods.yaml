@@ -1,0 +1,28 @@
+# The cooking methods the engine knows, and the words that point to them in a recipe text.
+# heat: dry (pan, oven, grill), wet (water, steam) or none. A word search: it finds that a method is named, not that it is understood.
+# DRAFT list, made from the action words in our own recipes (docs/06-engine.md, section 6).
+cut:       {heat: none, words: [cut, chop, slice, dice, mince, halve, quarter, julienne, shred, trim, carve]}
+grate:     {heat: none, words: [grate, zest]}
+peel:      {heat: none, words: [peel, hull, deseed, devein]}
+crush:     {heat: none, words: [crush, mash, grind, pound, smash]}
+blend:     {heat: none, words: [blend, puree, purée, liquidize, blitz]}
+mix:       {heat: none, words: [mix, stir, combine, toss, incorporate, fold]}
+whisk:     {heat: none, words: [whisk, beat, whip]}
+knead:     {heat: none, words: [knead]}
+shape:     {heat: none, words: [shape, flatten]}
+wash:      {heat: none, words: [wash, rinse]}
+drain:     {heat: none, words: [drain, strain, squeeze, sift, sieve]}
+soak:      {heat: none, words: [soak]}
+marinate:  {heat: none, words: [marinate, brine]}
+coat:      {heat: none, words: [dredge, dip, brush, baste]}
+rest:      {heat: none, words: [rest, stand, rise, prove, proof]}
+chill:     {heat: none, words: [chill, refrigerate, freeze]}
+boil:      {heat: wet, words: [boil, blanch, parboil]}
+simmer:    {heat: wet, words: [simmer, braise, poach]}
+steam:     {heat: wet, words: [steam]}
+fry:       {heat: dry, words: [fry, saute, sauté, sear]}
+bake:      {heat: dry, words: [bake, roast]}
+grill:     {heat: dry, words: [grill, broil, toast, barbecue]}
+caramelise: {heat: dry, words: [caramelise, caramelize]}
+reduce:    {heat: wet, words: [reduce, thicken]}
+melt:      {heat: dry, words: [melt]}

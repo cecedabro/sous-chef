@@ -1,0 +1,10 @@
+id: wikibooks
+name: Wikibooks Cookbook
+makers: Wikibooks authors
+url: https://en.wikibooks.org/wiki/Cookbook
+licence: CC BY-SA 4.0
+retrieved: 2026-12-25
+kind: written
+gives: 3,699 recipes with cuisine and steps, and counts made from them
+limits: Written by volunteers. Mostly American and European; small numbers for most cuisines.
+files: {}                 # the texts are in catalogue/recipes

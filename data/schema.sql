@@ -3,7 +3,8 @@
 PRAGMA foreign_keys = ON;
 
 CREATE TABLE source (
-  id TEXT PRIMARY KEY, name TEXT NOT NULL, url TEXT, licence TEXT NOT NULL, note TEXT);
+  id TEXT PRIMARY KEY, name TEXT NOT NULL, makers TEXT NOT NULL, url TEXT NOT NULL, licence TEXT NOT NULL,
+  kind TEXT NOT NULL CHECK (kind IN ('measured','counted','written')), gives TEXT NOT NULL, limits TEXT NOT NULL);
 
 CREATE TABLE ingredient (
   id TEXT PRIMARY KEY,                      -- 'spring-onion'; never reused for something else
@@ -68,3 +69,21 @@ CREATE TABLE pairing (
   score REAL NOT NULL,                      -- only comparable within one source
   recipes INTEGER,                          -- how many recipes have both, where known
   PRIMARY KEY (a_id, b_id, source_id), CHECK (a_id < b_id));
+
+-- Which cooking methods a recipe names. Found by word, see knowledge/methods.yaml.
+CREATE TABLE recipe_method (
+  recipe_id TEXT NOT NULL REFERENCES recipe(id), method TEXT NOT NULL, PRIMARY KEY (recipe_id, method));
+
+-- Taste, measured by a panel: 0 to 100. A missing row means NOT MEASURED, never zero.
+CREATE TABLE taste_food (
+  code TEXT PRIMARY KEY, name_en TEXT NOT NULL, name_nl TEXT NOT NULL, product TEXT, grp TEXT, preparation TEXT,
+  source_id TEXT NOT NULL REFERENCES source(id));
+CREATE TABLE taste_score (
+  code TEXT NOT NULL REFERENCES taste_food(code),
+  sense TEXT NOT NULL CHECK (sense IN ('sweet','sour','bitter','umami','salt','fat')),
+  score REAL NOT NULL CHECK (score BETWEEN 0 AND 100), sd REAL, panellists INTEGER,
+  PRIMARY KEY (code, sense));
+-- Which tasted food is which ingredient, and in what state (raw, boiled, fried, tinned, as-sold ...).
+CREATE TABLE taste_link (
+  ingredient_id TEXT NOT NULL REFERENCES ingredient(id), state TEXT NOT NULL, code TEXT NOT NULL REFERENCES taste_food(code),
+  PRIMARY KEY (ingredient_id, state, code));
