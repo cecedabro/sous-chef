@@ -27,7 +27,7 @@ Flat, storybook, clay, paper and retro print. Same drawings, other look.
 ## 4. Five very different ideas (26 December 2026)
 
 Not a mock-up: a page with real examples made by other people. Felt and wool, Delft blue, pixel art, Japanese woodblock print, Dutch old master. Credits are under each picture.
-**Cédric:** has not chosen yet.
+**Cédric:** "really cool". Wants the Dutch old master, the Japanese print, or realistic small versions of each item, perhaps with a switch. The pictures will come from image generation on his own PC.
 
 ![Style ideas](04-style-ideas/00-all-ideas.png)
 
