@@ -25,9 +25,9 @@ library of checked rules, code that guards amounts and safety, and a person who 
 | [Sources](docs/sources.md) | Every source, and how thoroughly it was read |
 | [Thinking log](docs/thinking-log.md) | What changed my mind, rejected options, doubts, open questions |
 
-Next step: a clickable mock-up, then the foundation. See the build plan.
+Now: the engine. Next step: rules and safety, see [The engine](docs/06-engine.md).
 
-Build the knowledge database (no extra packages; the [FlavorGraph](https://github.com/lamypark/FlavorGraph) folder is optional and adds flavour pairs):
+Build and try it (everything it needs is in this repo, see [data/](data/README.md)):
 
 ```bash
 pip install -r requirements.txt
