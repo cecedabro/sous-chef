@@ -60,11 +60,15 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 53 | 2026-12-26 | Nutrition comes from the French table, else the Norwegian, else the British. One profile = one table, never mixed | Tables count some nutrients in different ways; mixed numbers would look exact and be wrong | Proposed |
 | 54 | 2026-12-26 | Volunteers (Open Food Facts, Wikidata) may add a warning, never take one away or call something free from | A label or a person decides, not a wiki | Proposed |
 | 55 | 2026-12-26 | Food item pictures are made with his own image generation, which is ready. Old master style first | He named this style; it was on his shortlist | Noted, not started |
+| 56 | 2026-12-26 | Build a first version of all five points: test pictures, encyclopedia pages, stock, AI helper, bread with nudges and nutrients | "You can do all five points" | Agreed |
+| 57 | 2026-12-26 | The app opens on one computer only and refuses other websites. Phone or hosting is a separate decision | It holds personal data and has no login | Proposed |
+| 58 | 2026-12-26 | The week in nutrients uses the EU label amounts, counts only logged meals, and advises from five meals | One official number for everybody; with fewer meals it is a guess | Proposed |
+| 59 | 2026-12-26 | A weight comes from the recipe or the Norwegian table, otherwise it is unknown | A guessed weight makes a wrong nutrition look exact | Proposed |
 
 ## Still open
 
 - How to show a very full fridge: group similar items, or let a shelf scroll.
-- Pictures for all 726 ingredients: a few base shapes (jar, can, bottle, bag, tray, tub) with other colours cover the packed items; fruit and vegetables need their own.
+- Pictures for all ingredients: a few base shapes (jar, can, bottle, bag, tray, tub) with other colours cover the packed items; fruit and vegetables need their own.
 
 - Ten dishes he loves, as links or names (for step 3).
 - Which cookbooks, and in what form (for step 6).
@@ -76,6 +80,6 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | Step | State |
 |---|---|
 | 0. Mock-up | Version 3 in [mockup/](../mockup/README.md): the drawn kitchen in five art styles. After five wilder styles with real examples his shortlist is old master, woodblock print or realistic |
-| 1. Foundation | Ingredient list: second version, 88% of lines matched with confidence, goal 95%. The rest not started |
-| Engine | Built: data layout, taste, nutrition, safety rules, the salmon evening (step B), ideas, [encyclopedia](../encyclopedia/README.md). Next: bread as the second test (step C) |
-| 2 to 7 | Not started |
+| 1. Foundation | Ingredient list: 1,726 linked to real sources, 88% of lines matched with confidence, goal 95% |
+| Engine | Built: data layout, taste, nutrition, safety rules, the salmon evening (step B), ideas, [encyclopedia](../encyclopedia/README.md). Bread as the second test (step C): two breads, same percentages as the source |
+| 2 to 7 | First version of [the app](08-app.md): kitchen, find, recipe, learn, week, daily push. The AI helper is built and tested with a pretend AI, not yet with a real one |

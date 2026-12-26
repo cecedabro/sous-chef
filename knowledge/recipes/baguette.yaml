@@ -1,0 +1,18 @@
+# `from` = the number of the step in the source, counted through all its parts. Grams are the ones in the source.
+title: Baguette
+source: b/baguette
+steps:
+  - {id: yeast-water, method: mix, from: 1, uses: [{item: dry-yeast, state: dried, amount: 1¼ teaspoons, grams: 5}, {item: water, amount: "¼ cup, very warm", grams: 59.25}]}
+  - {id: yeast-awake, method: rest, from: 1, minutes: 3, uses: [{item: yeast-water}]}
+  - {id: salted-flour, method: mix, from: 2, uses: [{item: flour, amount: 4 cups, grams: 500}, {item: salt, amount: 2¼ teaspoons, grams: 13.5}]}
+  - {id: mass, method: mix, from: 3, uses: [{item: yeast-awake}, {item: salted-flour}, {item: water, amount: "1¼ cups, cool", grams: 296.25}]}
+  - {id: first-knead, method: knead, from: 4, minutes: 5, uses: [{item: mass}], done_when: supple and resilient}
+  - {id: autolyse, method: rest, from: 6, minutes: 25, uses: [{item: first-knead}]}
+  - {id: second-knead, method: knead, from: 7, minutes: 6, minutes_to: 8, uses: [{item: autolyse}], done_when: smooth and stretchy}
+  - {id: first-rise, method: rest, from: 9, minutes: 90, minutes_to: 120, uses: [{item: second-knead}], done_when: the volume doubles}
+  - {id: second-rise, method: rest, from: 11, minutes: 75, uses: [{item: first-rise}], done_when: it doubles again}
+  - {id: third-rise, method: rest, from: 12, minutes: 60, uses: [{item: second-rise}]}
+  - {id: loaves, method: shape, from: 13, uses: [{item: third-rise}]}
+  - {id: last-rise, method: rest, from: 22, minutes: 30, minutes_to: 40, uses: [{item: loaves}], done_when: slightly plump but not doubled}
+  - {id: hot-start, method: bake, from: 29, heat_c: 260, minutes: 12, uses: [{item: last-rise}], done_when: 12 minutes have passed}
+  - {id: baked, method: bake, from: 29, heat_c: 204, minutes: 25, minutes_to: 30, uses: [{item: hot-start}], done_when: golden brown and crisp}

@@ -21,6 +21,7 @@ class Step:
     heat_c: float | None = None         # of the oven or the liquid
     core_c: float | None = None         # inside the food
     minutes: float | None = None
+    minutes_to: float | None = None     # "30 to 40 minutes": 30 and 40
     done_when: str | None = None
 
 @dataclass(frozen=True)

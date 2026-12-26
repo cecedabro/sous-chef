@@ -66,7 +66,7 @@ class Mix:
 class Knowledge:
     def __init__(self, path=DB):
         if not Path(path).exists(): raise SystemExit('data/knowledge.db is missing. Run: python3 tools/build_knowledge.py')
-        self.db = sqlite3.connect(f'file:{path}?mode=ro', uri=True)
+        self.db = sqlite3.connect(f'file:{path}?mode=ro', uri=True, check_same_thread=False)        # read only, so threads cannot spoil it
 
     @cached_property
     def names(self): return dict(self.db.execute('SELECT id, name_en FROM ingredient'))
@@ -129,6 +129,24 @@ class Knowledge:
         out = collections.defaultdict(list)
         for a, b in self.db.execute("SELECT from_id, to_id FROM relation WHERE type = 'kind_of' ORDER BY rowid"): out[a].append(b)
         return out
+
+    def recipe_lines(self):
+        """(recipe, position, original text, sure?, ingredients). Several ingredients = or."""
+        got = collections.defaultdict(list)
+        for r, p, i in self.db.execute('SELECT recipe_id, pos, ingredient_id FROM recipe_line_ingredient ORDER BY rowid'): got[r, p].append(i)
+        return [(r, p, text, match == 'sure', tuple(got[r, p])) for r, p, text, match in self.db.execute('SELECT recipe_id, pos, text, match FROM recipe_line ORDER BY recipe_id, pos')]
+    def recipe_info(self):
+        head = ('id', 'title', 'file', 'category', 'servings', 'time', 'quality', 'url')
+        return {r[0]: dict(zip(head, r)) for r in self.db.execute('SELECT id, title, file, category, servings, time, quality, source_url FROM recipe')}
+    @cached_property
+    def storage(self): return dict(self.db.execute('SELECT id, storage FROM ingredient'))
+
+    @cached_property
+    def made_from(self):
+        """lemon juice -> [lemon]. A hint to show, never an automatic match."""
+        out = collections.defaultdict(list)
+        for a, b in self.db.execute("SELECT from_id, to_id FROM relation WHERE type = 'made_from' ORDER BY rowid"): out[a].append(b)
+        return dict(out)
 
     def family(self, ingredient):
         """salmon -> [salmon, fish]"""

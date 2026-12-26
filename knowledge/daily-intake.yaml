@@ -1,0 +1,33 @@
+# Daily reference intakes for adults, from the law on food labels: Regulation (EU) No 1169/2011, Annex XIII.
+# Read on 2026-12-26 in the official copy at https://www.legislation.gov.uk/eur/2011/1169/annex/XIII (the EU site itself did not answer).
+# These are for food labels: one number for all adults. Not personal advice; what you need depends on age, sex and health.
+source: "Regulation (EU) No 1169/2011, Annex XIII"
+url: https://www.legislation.gov.uk/eur/2011/1169/annex/XIII
+limits: [fat, fa-saturated, sugars, salt]            # more is not better
+amounts:
+  energy-regulation-eu-no-1169-2011-kcal: [2000, kcal, Energy]
+  protein: [50, g, Protein]
+  carbohydrate: [260, g, Carbohydrate]
+  fat: [70, g, Fat]
+  fa-saturated: [20, g, Saturated fat]
+  sugars: [90, g, Sugars]
+  salt: [6, g, Salt]
+  vitamin-a-activity-retinol-equivalent: [800, µg, Vitamin A]
+  vitamin-d: [5, µg, Vitamin D]
+  vitamin-e: [12, mg, Vitamin E]
+  vitamin-k1: [75, µg, Vitamin K]
+  vitamin-c: [80, mg, Vitamin C]
+  vitamin-b1-or-thiamin: [1.1, mg, Vitamin B1]
+  vitamin-b2-or-riboflavin: [1.4, mg, Vitamin B2]
+  vitamin-b3-or-niacin: [16, mg, Vitamin B3]
+  vitamin-b6: [1.4, mg, Vitamin B6]
+  vitamin-b9-or-total-folates: [200, µg, Folate]
+  vitamin-b12: [2.5, µg, Vitamin B12]
+  potassium: [2000, mg, Potassium]
+  calcium: [800, mg, Calcium]
+  phosphorus: [700, mg, Phosphorus]
+  magnesium: [375, mg, Magnesium]
+  iron: [14, mg, Iron]
+  zinc: [10, mg, Zinc]
+  selenium: [55, µg, Selenium]
+  iodine: [150, µg, Iodine]

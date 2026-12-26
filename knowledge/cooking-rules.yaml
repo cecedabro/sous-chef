@@ -7,6 +7,8 @@ crisp_stays_dry: {grade: C, source: R20, text: "Keep something crisp away from w
 tough_cuts_need_time: {grade: B, source: R23 and R24, text: "Tough meat needs long, moist heat. Collagen only dissolves after hours"}
 say_when_done: {grade: C, source: R26, text: "Every hot step needs a sign that it is done, not only minutes"}
 salt_fat_acid: {grade: B, source: R8, text: "A savoury dish usually needs a source of salt, fat and acid"}
+yeast_dough_must_rise: {grade: C, source: Wikipedia, file: catalogue/techniques/bread-wikipedia.md, text: "A yeast dough needs time to rise before it is baked"}
+water_in_dough: {grade: C, source: Wikipedia, file: catalogue/techniques/bread-wikipedia.md, text: "Most artisan breads have 60 to 75% water, counted on the flour. Wetter gives a coarser crumb; softer flours take up less"}
 
 # Words the rules need. DRAFT, craft knowledge.
 lists:

@@ -1,6 +1,7 @@
 """Cooking rules: advice, never "forbidden". One function per rule in knowledge/cooking-rules.yaml, with the same name."""
 from pathlib import Path
 import yaml
+from .baking import WET, dough, is_flour
 from .recipe import Finding
 
 RULES = yaml.safe_load((Path(__file__).resolve().parent.parent/'knowledge/cooking-rules.yaml').read_text(encoding='utf-8'))
@@ -52,8 +53,18 @@ def salt_fat_acid(k, r):
     for what, name in (('salty', 'salt'), ('fat', 'fat'), ('acid', 'acid')):
         if not have & LISTS[what] and not (what == 'fat' and any('oil' in i for i in have)): yield f'nothing gives {name}. On purpose?'
 
+def yeast_dough_must_rise(k, r):
+    if not any('yeast' in k.family(i) or i == 'sourdough-starter' for i in r.ingredients): return
+    for s in r.steps.values():
+        if s.method == 'bake' and any(is_flour(k, u.item) for u in r.raw(s.id)) and not any(r.steps[x].method in ('rest', 'chill') for x in r.before(s.id)): yield f'step "{s.id}": the dough never rises before it is baked'
+
+def water_in_dough(k, r):
+    d = dough(k, r)
+    if not d or d.missing and any(k.group[i] in WET for i in d.missing) or not any('yeast' in k.family(i) or i == 'sourdough-starter' for i in r.ingredients): return
+    if not 60 <= d.all_water <= 75: yield f'{d.all_water:.0f}% water. {"Expect a firm dough and a fine crumb" if d.all_water < 60 else "Expect a sticky dough and big holes"}'
+
 def check(k, recipe):
     out = []
     for name, rule in RULES.items():
-        out += [Finding('advice', text, (rule['text'], f"rule {rule['source']}, grade {rule['grade']}, docs/01-what-makes-a-great-cook.md")) for text in globals()[name](k, recipe)]
+        out += [Finding('advice', text, (rule['text'], f"rule {rule['source']}, grade {rule['grade']}, {rule.get('file', 'docs/01-what-makes-a-great-cook.md')}")) for text in globals()[name](k, recipe)]
     return out

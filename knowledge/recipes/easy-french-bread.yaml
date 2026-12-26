@@ -1,0 +1,13 @@
+title: Easy French Bread
+source: e/easy-french-bread
+steps:
+  - {id: scalded-milk, method: boil, from: 1, heat_c: 82, uses: [{item: milk, amount: 2 cups, grams: 488}, {item: butter, amount: 2 tablespoons, grams: 28.4}], done_when: at least 82 °C}
+  - {id: cooled-milk, method: rest, from: 1, uses: [{item: scalded-milk}], done_when: at least down to 41 °C}
+  - {id: yeast-water, method: mix, from: 2, uses: [{item: dry-yeast, state: dried, amount: 2 packages, grams: 14.4}, {item: water, amount: "¼ cup, warm", grams: 59}]}
+  - {id: yeast-awake, method: rest, from: 2, minutes: 5, uses: [{item: yeast-water}]}
+  - {id: rough-dough, method: mix, from: 4, uses: [{item: yeast-awake}, {item: cooled-milk}, {item: salt, amount: 1 teaspoon, grams: 6}, {item: flour, amount: 7½–8 cups, grams: 969}], done_when: thick and pulls off the spoon like gum}
+  - {id: kneaded, method: knead, from: 5, minutes: 10, uses: [{item: rough-dough}], done_when: springy and smooth}
+  - {id: risen, method: rest, from: 7, minutes: 60, uses: [{item: kneaded}], done_when: doubled; a finger impression stays}
+  - {id: loaves, method: shape, from: 11, uses: [{item: risen}]}
+  - {id: hot-start, method: bake, from: 15, heat_c: 220, minutes: 10, uses: [{item: loaves}], done_when: 10 minutes have passed}
+  - {id: baked, method: bake, from: 15, heat_c: 190, minutes: 20, minutes_to: 25, uses: [{item: hot-start}], done_when: golden brown}

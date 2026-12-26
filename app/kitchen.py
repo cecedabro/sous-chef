@@ -1,0 +1,75 @@
+"""What is personal: stock, meals, ratings, allergies. Everything is in private/kitchen.db on this computer, never in git.
+
+Stock is a list of events. The newest one per ingredient says what you have, so everything can be undone.
+"""
+import datetime as dt, json, sqlite3
+from dataclasses import dataclass
+from pathlib import Path
+
+DB = Path(__file__).resolve().parent.parent/'private/kitchen.db'
+LEVELS = ('have', 'low', 'gone')
+PLACES = ('fridge', 'cupboard', 'freezer')
+SCHEMA = '''
+CREATE TABLE IF NOT EXISTS event (id INTEGER PRIMARY KEY, at TEXT NOT NULL, batch INTEGER NOT NULL, ingredient TEXT NOT NULL,
+  level TEXT NOT NULL CHECK (level IN ('have','low','gone')), place TEXT NOT NULL CHECK (place IN ('fridge','cupboard','freezer')),
+  date TEXT, date_kind TEXT CHECK (date_kind IN ('use_by','best_before')), undone INTEGER NOT NULL DEFAULT 0);
+CREATE TABLE IF NOT EXISTS meal (id INTEGER PRIMARY KEY, day TEXT NOT NULL, recipe TEXT NOT NULL, title TEXT NOT NULL, eaten REAL NOT NULL, servings REAL, rating INTEGER, note TEXT, batch INTEGER);
+CREATE TABLE IF NOT EXISTS meal_item (meal INTEGER NOT NULL REFERENCES meal(id) ON DELETE CASCADE, ingredient TEXT NOT NULL, grams REAL);
+CREATE TABLE IF NOT EXISTS idea (id INTEGER PRIMARY KEY, at TEXT NOT NULL, question TEXT NOT NULL, data TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS setting (key TEXT PRIMARY KEY, value TEXT NOT NULL);'''
+
+@dataclass(frozen=True)
+class Item:
+    ingredient: str
+    level: str
+    place: str
+    date: str | None
+    date_kind: str | None
+    def days(self, today): return (dt.date.fromisoformat(self.date) - today).days if self.date and self.place != 'freezer' else None
+
+class Kitchen:
+    def __init__(self, path=DB):
+        if path != ':memory:': Path(path).parent.mkdir(exist_ok=True)
+        self.db = sqlite3.connect(path, check_same_thread=False); self.db.executescript(SCHEMA); self.db.execute('PRAGMA foreign_keys = ON')
+
+    def today(self): return dt.date.today()
+    def stock(self):
+        """ingredient -> Item, without what is gone"""
+        q = 'SELECT ingredient, level, place, date, date_kind FROM event WHERE id IN (SELECT max(id) FROM event WHERE undone = 0 GROUP BY ingredient) ORDER BY id'
+        return {r[0]: Item(*r) for r in self.db.execute(q) if r[1] != 'gone'}
+    def _batch(self): return self.db.execute('SELECT coalesce(max(batch), 0) + 1 FROM event').fetchone()[0]
+    def put(self, ingredient, level='have', place='cupboard', date=None, date_kind=None, batch=None):
+        if date: dt.date.fromisoformat(date)
+        batch = batch or self._batch()
+        with self.db: self.db.execute('INSERT INTO event (at, batch, ingredient, level, place, date, date_kind) VALUES (?,?,?,?,?,?,?)', (dt.datetime.now().isoformat(timespec='seconds'), batch, ingredient, level, place, date or None, (date_kind or 'best_before') if date else None))
+        return batch
+    def undo(self, batch):
+        """Takes back everything that was done at once. Also the meal that caused it."""
+        with self.db: self.db.execute('UPDATE event SET undone = 1 WHERE batch = ?', (batch,)); self.db.execute('DELETE FROM meal WHERE batch = ?', (batch,))
+
+    def cooked(self, recipe, title, items, used, eaten=1, servings=None):
+        """items: [(ingredient, grams or None)] of the whole dish. used: the ingredients that go one level down in the kitchen."""
+        batch, stock = self._batch(), self.stock()
+        with self.db:
+            meal = self.db.execute('INSERT INTO meal (day, recipe, title, eaten, servings, batch) VALUES (?,?,?,?,?,?)', (self.today().isoformat(), recipe, title, eaten, servings, batch)).lastrowid
+            self.db.executemany('INSERT INTO meal_item VALUES (?,?,?)', [(meal, i, g) for i, g in items])
+        for i in dict.fromkeys(used):
+            x = stock.get(i)
+            if x: self.put(i, 'low' if x.level == 'have' else 'gone', x.place, x.date, x.date_kind, batch)
+        return batch, meal
+    def rate(self, meal, rating):
+        with self.db: self.db.execute('UPDATE meal SET rating = ? WHERE id = ?', (max(1, min(5, rating)), meal))
+    def meals(self, days=None):
+        since = (self.today() - dt.timedelta(days=days - 1)).isoformat() if days else ''
+        return [dict(zip(('id', 'day', 'recipe', 'title', 'eaten', 'servings', 'rating', 'batch'), r)) for r in self.db.execute('SELECT id, day, recipe, title, eaten, servings, rating, batch FROM meal WHERE day >= ? ORDER BY id DESC', (since,))]
+    def eaten(self, meal): return self.db.execute('SELECT ingredient, grams FROM meal_item WHERE meal = ?', (meal,)).fetchall()
+
+    def save_idea(self, question, data):
+        with self.db: return self.db.execute('INSERT INTO idea (at, question, data) VALUES (?,?,?)', (dt.datetime.now().isoformat(timespec='seconds'), question, json.dumps(data))).lastrowid
+    def idea(self, n):
+        r = self.db.execute('SELECT data FROM idea WHERE id = ?', (n,)).fetchone(); return json.loads(r[0]) if r else None
+
+    def get(self, key, default=None):
+        r = self.db.execute('SELECT value FROM setting WHERE key = ?', (key,)).fetchone(); return json.loads(r[0]) if r else default
+    def set(self, key, value):
+        with self.db: self.db.execute('INSERT INTO setting VALUES (?,?) ON CONFLICT (key) DO UPDATE SET value = excluded.value', (key, json.dumps(value)))
