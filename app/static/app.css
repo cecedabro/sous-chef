@@ -39,6 +39,19 @@
   --brass: #cfa15a;
   --soon: #f3c56f;
 
+  /* The filter: a quiet dark side with the names, a lighter pane with the choices. Cream = on now, clay = left out, brass = a choice */
+  --deep: #120d0a;
+  --pane: #2b2018;
+  --lit: #463424;
+  --edge: #957543;
+  --cream: #e8dabb;
+  --on-cream: #2a1f14;
+  --leave-edge: #c06a54;
+  --sort: #4a83c0;
+  --sort-edge: #7fb0e0;
+  --cold-land: #33271d;
+  --warm-land: #e79a3c;
+
   /* Letters */
   --serif: ui-serif, "New York", "Iowan Old Style", Georgia, serif;
   --sans: ui-rounded, system-ui, sans-serif;
@@ -50,6 +63,7 @@
   --t-h1: 36px;
 
   /* Corners, shadows, speed */
+  --r-tiny: 3px;
   --r-small: 8px;
   --r: 12px;
   --r-big: 18px;
@@ -57,6 +71,7 @@
   --shadow: 0 1px 2px #0006, 0 8px 24px #0005;
   --shadow-high: 0 10px 34px #0007;
   --quick: .18s;
+  --soft-move: .32s cubic-bezier(.2, .8, .2, 1);
 }
 @media (max-width: 780px) { :root { --t-h1: 29px; --t-h2: 21px; } }
 @media print { :root { color-scheme: light; --bg: #fff; --card: #fff; --fill: #eee; --ink: #000; --soft: #444; --line: #ccc; } }
@@ -247,16 +262,10 @@ button.main, .btn.main {
 button:disabled {
   opacity: .5;
 }
-.btn.small {
+.btn.small, button.small {
   min-width: 44px;
-  padding: 6px 10px;
-}
-.filters {
-  margin-top: 9px;
-}
-.filters select {
-  flex: 1 1 150px;
-  min-width: 0;
+  padding: 6px 12px;
+  font-size: var(--t-small);
 }
 button.plain {
   border: 0;
@@ -335,9 +344,6 @@ label.row {
 }
 .never form {
   display: block;
-}
-#cooked[open] ~ .float {
-  display: none;
 }
 .chip.on {
   background: var(--ink);
@@ -727,9 +733,45 @@ dialog h2 {
   background: var(--clay);
   color: var(--on-clay);
 }
-.much {
+/* How much there is: three blocks or one, green or yellow, and the word when it is low */
+.amount {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  font-style: normal;
+}
+.amount i {
+  width: 5px;
+  height: 14px;
+  border-radius: var(--r-tiny);
+  background: var(--ok);
+}
+.amount.low i {
+  background: var(--soon);
+}
+.amount.low i + i, .amount.gone i {
+  background: none;
+  box-shadow: inset 0 0 0 1px var(--soft);
+}
+.amount span {
+  margin-left: 3px;
+}
+.is-amount {
   margin-left: auto;
-  padding: 0 4px;
+}
+.levels {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.levels button {
+  padding: 9px 4px;
+}
+[data-hide~=days] .is-days, [data-hide~=amount] .is-amount, [data-hide~=added] .is-added, [data-hide~=used] .is-used {
+  display: none;
+}
+[data-hide~=added][data-hide~=used] .dates {
+  display: none;
 }
 .icon {
   flex: none;
@@ -762,7 +804,590 @@ dialog h2 {
   color: var(--brass);
 }
 
-/* 9. A recipe and its steps */
+/* 9. The filter. On Cook a big page from the top (dialog.cabinet), in the kitchen a small box (.box) */
+.switch {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--share), 1fr);
+  max-width: 460px;
+  margin: 12px 0 0;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-small);
+  background: var(--deep);
+}
+.switch > i {
+  position: absolute;
+  inset: 2px auto 2px 2px;
+  width: calc((100% - 4px) / var(--share));
+  border-radius: var(--r-small);
+  background: var(--lit);
+  transition: transform var(--soft-move);
+}
+.switch:has(label:nth-of-type(2) input:checked) > i {
+  transform: translateX(100%);
+}
+.switch:has(label:nth-of-type(3) input:checked) > i {
+  transform: translateX(200%);
+}
+.switch label {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  color: var(--soft);
+  font-size: var(--t-small);
+  cursor: pointer;
+  transition: color var(--quick);
+}
+.switch label:has(input:checked) {
+  color: var(--ink);
+  font-weight: 600;
+}
+.switch input, .art input {
+  position: absolute;
+  opacity: 0;
+}
+.switch label:has(:focus-visible), .art label:has(:focus-visible) {
+  outline: 3px solid var(--focus);
+  border-radius: var(--r-small);
+}
+.labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+button.opens {
+  border-color: var(--edge);
+  background: none;
+  color: var(--cream);
+  border-radius: var(--r-small);
+  padding: 0 14px 0 11px;
+}
+.opens .icon, .names .icon {
+  width: 21px;
+  height: 21px;
+}
+button.opens[aria-expanded=true] {
+  background: var(--brass);
+  color: var(--on-ink);
+}
+.label {
+  display: flex;
+  border-radius: var(--r-small);
+  background: var(--cream);
+  color: var(--on-cream);
+}
+.label button {
+  border: 0;
+  background: none;
+  color: inherit;
+  padding: 0 6px 0 12px;
+  font-size: var(--t-small);
+}
+.label a {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  font-size: var(--t-lead);
+  text-decoration: none;
+}
+.label.leaves {
+  background: var(--clay);
+  color: var(--on-clay);
+}
+.label.leaves button {
+  padding-right: 12px;
+}
+html:has(.cabinet[open]) {
+  overflow: hidden;
+}
+.cabinet {
+  width: min(560px, 100vw);
+  max-width: none;
+  height: min(780px, calc(100dvh - 34px));
+  max-height: none;
+  margin: 0 auto auto;
+  padding: env(safe-area-inset-top) 0 0;
+  border-radius: 0 0 var(--r-big) var(--r-big);
+  overflow: hidden;
+  transform: translateY(-105%);
+  transition: transform var(--soft-move), overlay .32s allow-discrete, display .32s allow-discrete;
+}
+.cabinet[open] {
+  display: grid;
+  grid-template: auto minmax(0, 1fr) auto / 124px minmax(0, 1fr);
+  transform: none;
+}
+@starting-style {
+  .cabinet[open] {
+    transform: translateY(-105%);
+  }
+}
+.cabinet::backdrop {
+  background: var(--veil);
+}
+.cabinet > header, .foot {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 16px;
+  border-bottom: 1px solid var(--line);
+}
+.cabinet > header .plain {
+  font-size: var(--t-h2);
+  text-decoration: none;
+  min-width: 44px;
+  margin-right: -10px;
+}
+.foot {
+  padding: 8px 14px max(8px, env(safe-area-inset-bottom));
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+.foot a {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  color: var(--soft);
+  font-size: var(--t-small);
+}
+.foot .main {
+  background: var(--cream);
+  border-color: var(--cream);
+  color: var(--on-cream);
+  font-variant-numeric: tabular-nums;
+}
+.names {
+  background: var(--deep);
+  overflow-y: auto;
+}
+.names button {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: 21px minmax(0, 1fr);
+  gap: 9px;
+  width: 100%;
+  min-height: 62px;
+  padding: 8px 5px 8px 12px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--soft);
+  font-size: var(--t-small);
+  font-weight: 400;
+  line-height: 1.2;
+  text-align: left;
+  transition: color var(--quick);
+}
+/* The lit block behind the name. app.js lets it slide */
+.names button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--pane);
+  border-left: 3px solid var(--brass);
+  opacity: 0;
+}
+.names button[aria-current] {
+  color: var(--ink);
+}
+.names button[aria-current]::before {
+  opacity: 1;
+}
+.names button[aria-current] .icon, .names small {
+  color: var(--brass);
+}
+.names small {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--t-tiny);
+}
+.panes {
+  background: var(--pane);
+  padding: 12px 14px 24px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.panes h3 {
+  margin: 0 0 8px;
+  font: 600 var(--t-lead) var(--serif);
+}
+.panes * + h3 {
+  margin-top: 20px;
+}
+.panes .row {
+  justify-content: space-between;
+}
+.panes .plain {
+  color: var(--brass);
+  padding: 9px 0;
+}
+.hint {
+  color: var(--soft);
+  font-size: var(--t-small);
+  line-height: 1.4;
+  margin: 6px 0;
+}
+.hint.warn {
+  color: var(--hot);
+}
+.who {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+/* A choice: square = as many as you like, round = one of these */
+.tickline {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.tickline small {
+  flex: none;
+  max-width: 45%;
+  margin-left: auto;
+  color: var(--soft);
+  font-size: var(--t-tiny);
+  text-align: right;
+}
+.tickline input {
+  appearance: none;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1.5px solid var(--edge);
+  border-radius: var(--r-tiny);
+  background: var(--deep);
+  transition: background var(--quick), border-color var(--quick);
+}
+.tickline input[type=radio] {
+  border-radius: 50%;
+}
+.tickline input::after {
+  content: "";
+  width: 10px;
+  height: 5px;
+  border: solid var(--on-ink);
+  border-width: 0 0 2px 2px;
+  transform: rotate(-45deg) translate(1px, -1px) scale(0);
+  transition: transform .22s cubic-bezier(.3, 1.6, .5, 1);
+}
+.tickline input[type=radio]::after {
+  width: 8px;
+  height: 8px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--on-ink);
+  transform: scale(0);
+}
+.tickline input:checked, .tickline input:indeterminate:not([type=radio]) {
+  background: var(--brass);
+  border-color: var(--brass);
+}
+.tickline input:checked::after {
+  transform: rotate(-45deg) translate(1px, -1px) scale(1);
+}
+.tickline input[type=radio]:checked::after {
+  transform: none;
+}
+.tickline input:indeterminate:not([type=radio])::after {
+  height: 0;
+  border-width: 0 0 2px;
+  transform: none;
+}
+.leave .tickline input {
+  border-color: var(--leave-edge);
+}
+.leave .tickline input:checked {
+  background: var(--clay);
+}
+.leave .tickline input::after {
+  content: "×";
+  width: auto;
+  height: auto;
+  border: 0;
+  color: var(--on-clay);
+  font: 700 var(--t-lead)/1 var(--sans);
+  transform: scale(0);
+}
+.leave .tickline input:checked::after {
+  transform: none;
+}
+.order .tickline input {
+  border-color: var(--sort);
+}
+.order .tickline input:checked {
+  background: var(--sort);
+  border-color: var(--sort-edge);
+}
+.order .tickline input:checked::after {
+  background: var(--on-clay);
+}
+.branch {
+  display: flex;
+  align-items: center;
+}
+.branch > .tickline, .branch > .hint {
+  flex: 1;
+}
+button.unfold {
+  width: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--soft);
+}
+.unfold .icon {
+  transition: transform var(--soft-move);
+}
+.unfold[aria-expanded=true] .icon {
+  transform: rotate(180deg);
+}
+.fold {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--soft-move);
+}
+.fold > div {
+  min-height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  transition: visibility .32s;
+}
+.fold[data-open-now] {
+  grid-template-rows: 1fr;
+}
+.fold[data-open-now] > div {
+  visibility: visible;
+}
+.kids {
+  margin-left: 10px;
+  padding-left: 10px;
+  border-left: 1px solid var(--line);
+}
+/* Quick picks: small paintings */
+.picks {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  gap: 12px;
+}
+.pick > a:first-child, .pick .plus {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: var(--r-small);
+  background: var(--deep);
+  overflow: hidden;
+  text-decoration: none;
+  font-size: var(--t-small);
+  line-height: 1.25;
+  transition: border-color var(--quick);
+}
+.pick .pic {
+  border-radius: 0;
+}
+.pick b, .pick small {
+  display: block;
+  padding: 7px 8px;
+  font-weight: 500;
+}
+.pick > a[aria-current] {
+  border-color: var(--brass);
+}
+.pick > a:first-child::after {
+  content: "✓";
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 23px;
+  height: 23px;
+  border-radius: var(--r-small);
+  background: var(--brass);
+  color: var(--on-ink);
+  font-weight: 700;
+  text-align: center;
+  transform: scale(0);
+  transition: transform .22s cubic-bezier(.3, 1.6, .5, 1);
+}
+.pick > a[aria-current]::after {
+  transform: none;
+}
+.pick .edit {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  color: var(--brass);
+  font-size: var(--t-small);
+}
+.pick .plus {
+  min-height: 150px;
+  border: 1.5px dashed var(--edge);
+  background: none;
+  color: var(--brass);
+}
+.plus i {
+  display: block;
+  font: 400 var(--t-h1)/1 var(--serif);
+}
+.art {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin: 4px 0 12px;
+}
+.art label {
+  position: relative;
+  min-height: 44px;
+  border: 2px solid transparent;
+  border-radius: var(--r-small);
+  overflow: hidden;
+}
+.art .pic {
+  border-radius: 0;
+}
+.art label:has(input:checked) {
+  border-color: var(--brass);
+}
+/* An amount: a slider with a box to type in. All the way to the left or right is "any", the words above it say so */
+.slide b {
+  font: 600 var(--t-lead) var(--serif);
+}
+.number {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--soft);
+  font-size: var(--t-small);
+}
+.number input {
+  width: 64px;
+  min-height: 44px;
+  padding: 4px;
+  text-align: center;
+  font-size: var(--t-body);
+  background: var(--deep);
+}
+input[type=range] {
+  appearance: none;
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+input[type=range]::-webkit-slider-runnable-track {
+  height: 5px;
+  border-radius: var(--r-small);
+  background: linear-gradient(90deg, var(--brass) var(--share), var(--line) var(--share));
+}
+input[type=range]::-webkit-slider-thumb {
+  appearance: none;
+  width: 26px;
+  height: 26px;
+  margin-top: -11px;
+  border-radius: 50%;
+  background: var(--cream);
+  box-shadow: var(--shadow);
+}
+input[type=range]::-moz-range-track {
+  height: 5px;
+  border-radius: var(--r-small);
+  background: linear-gradient(90deg, var(--brass) var(--share), var(--line) var(--share));
+}
+input[type=range]::-moz-range-thumb {
+  width: 26px;
+  height: 26px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--cream);
+}
+.stops {
+  display: flex;
+  justify-content: space-between;
+}
+.stops button {
+  min-width: 34px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--soft);
+  font-size: var(--t-small);
+  font-weight: 400;
+}
+.stops button[aria-current] {
+  color: var(--brass);
+  font-weight: 700;
+}
+/* The world in blocks, each about where it is on a map */
+.world {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-auto-rows: minmax(62px, auto);
+  gap: 4px;
+  margin: 10px 0;
+}
+.cabinet:has([data-pane=map]:not([hidden])) .names {
+  display: none;
+}
+.cabinet:has([data-pane=map]:not([hidden])) .panes {
+  grid-column: 1 / -1;
+}
+.land {
+  grid-area: var(--at);
+  padding: 5px 1px;
+  border-radius: var(--r-small);
+  background: color-mix(in oklab, var(--warm-land) var(--warm), var(--cold-land));
+  font-size: var(--t-tiny);
+  line-height: 1.15;
+  letter-spacing: -.03em;
+  text-align: center;
+  cursor: pointer;
+}
+.land b {
+  display: block;
+  font-size: var(--t-small);
+}
+.land.strong {
+  color: var(--on-ink);
+}
+.land.on {
+  box-shadow: inset 0 0 0 3px var(--ink);
+}
+/* The small box in the kitchen */
+.box {
+  display: grid;
+  grid-template-columns: 118px minmax(0, 1fr);
+  max-width: 460px;
+  margin-bottom: 14px;
+  border-radius: var(--r);
+  overflow: hidden;
+}
+.box .names {
+  display: grid;
+}
+.box .panes {
+  padding: 4px 12px;
+}
+.tickline .icon {
+  width: 19px;
+  height: 19px;
+  margin-right: 9px;
+  vertical-align: -4px;
+  color: var(--soft);
+}
+
+/* 10. A recipe and its steps */
 .steps {
   padding-left: 0;
   list-style: none;
@@ -950,14 +1575,8 @@ textarea[rows='1'] {
   margin-top: auto !important;
   padding-top: 9px;
 }
-.more-filters {
-  flex: 1 1 100%;
-}
-.more-filters[open] {
-  display: block;
-}
 
-/* 10. An ingredient */
+/* 11. An ingredient */
 .top {
   display: grid;
   grid-template-columns: 300px 1fr;
@@ -1081,7 +1700,7 @@ table.facts {
   line-height: 1.35;
 }
 
-/* 11. Long text */
+/* 12. Long text */
 .text {
   max-width: 740px;
 }
@@ -1113,7 +1732,7 @@ table.facts {
   gap: 4px 16px;
 }
 
-/* 12. Small helpers */
+/* 13. Small helpers */
 .gap {
   margin-top: 14px;
 }
@@ -1152,7 +1771,7 @@ input.short {
   grid-template-columns: repeat(3, minmax(0, 220px));
 }
 
-/* 13. The page with all elements. .sample keeps what floats, like a timer, in its own box */
+/* 14. The page with all elements. .sample keeps what floats, like a timer, in its own box */
 .sample {
   position: relative;
   transform: translate(0);
@@ -1188,7 +1807,7 @@ input.short {
   background: var(--show);
 }
 
-/* 14. A phone */
+/* 15. A phone */
 @media (max-width: 780px) {
   body {
     padding-bottom: calc(66px + env(safe-area-inset-bottom));

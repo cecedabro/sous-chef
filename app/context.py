@@ -17,6 +17,7 @@ from engine.methods import Methods
 from engine.safety import Safety
 from engine.scale import nice
 from engine.units import metric
+from .logic.filters import Filters
 from .logic.find import FREE, Finder
 from .logic.helper import config
 from .logic.kitchen import Kitchen
@@ -81,6 +82,7 @@ class Context:
         self.methods = Methods()
         self.safety = Safety(self.k)
         self.finder = Finder(self.k, self.safety)
+        self.filters = Filters(self.finder)
         self.kitchen = kitchen or Kitchen()
         self.book = Encyclopedia(self.k, self.safety, self.methods)
         self.pictures = Pictures()
