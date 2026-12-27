@@ -31,8 +31,8 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 
 | # | What | State |
 |---|---|---|
-| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, first for the kitchen, later the same one on Cook | Busy: [mock-up round 11](../../mockup/journey/11-the-quiet-cabinet/index.html), the cabinet without wood, is version 1. The [list of what it needs](#what-version-1-of-the-filter-needs) is with the other chats |
-| 2 | **A kitchen that feels real** (5, 7): fridge, freezer, pantry, spice rack with the food in them, your food first, ideas at the bottom | After 1. Mock-up first |
+| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, first for the kitchen, later the same one on Cook | Busy: [mock-up round 11](../../mockup/journey/11-the-quiet-cabinet/index.html), the cabinet without wood, is version 1. Waits for its data: the state is in [filter-data.md](filter-data.md) |
+| 2 | **A kitchen that feels real** (5, 7): fridge, freezer, pantry, spice rack with the food in them, your food first, ideas at the bottom | Built like [round 11](../../mockup/journey/11-the-quiet-cabinet/index.html): places, four facts, your food first. [Pictures](../../mockup/journey/12-the-kitchen-in-the-app/after.png). The button "Show, sort" comes with the filter |
 | 3 | Timer that covers the Ingredients button (12), tables that break words on a phone (13) | Done, in the pull request of this chat |
 | 4 | Smooth (14): pages loaded ahead, soft changes | Nothing needed first |
 | 5 | Me: "I must not have" without the long list (3), no save button (4) | Mock-up first |
@@ -216,3 +216,5 @@ What it needs from the other chats: see [the list above](#what-version-1-of-the-
 | U8 | 2026-12-27 | No wood or other texture for now. Only if the picture generator makes it | Agreed |
 | U9 | 2026-12-27 | The profile is at the top right, the filter button below the row of places or the switch | Agreed |
 | U10 | 2026-12-27 | Round 11 is the first version of the filter | Agreed |
+| U11 | 2026-12-27 | On the kitchen page the strip "Use first" is gone: in each place, what must go first stands in front, red at 2 days or less, yellow at 5 or less | Proposed |
+| U12 | 2026-12-27 | Spices are the herbs and spices in the cupboard, the pantry is the rest of it. In the data both stay "cupboard" | Proposed |

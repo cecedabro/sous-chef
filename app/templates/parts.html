@@ -27,7 +27,7 @@
 <div class="tonight">{% for p in picks %}{% call dish(p.id, p.title) %}<p class="kind">{{ p.kind }}</p><p class="first">{{ p.because }}.</p>
 <p class="soft">{% if p.hit.missing %}Missing: {{ p.hit.missing[:3]|join(', ') }}{{ ' and ' ~ (p.hit.missing|length - 3) ~ ' more' if p.hit.missing|length > 3 }}{% else %}You have what we recognise{% endif %}{% if p.kind != 'Quick' %} · about {{ (p.minutes / 5)|round|int * 5 or 5 }} min{{ ' (our estimate)' if p.guess }}{% endif %}</p>
 {% if p.thaw %}<p class="warn">Still frozen: {{ p.thaw|join(', ') }}. Move it to the fridge a day before.</p>{% endif %}{% if p.lesson %}<p class="soft learnt">You learn: <b>{{ p.lesson[2].title }}</b></p>{% endif %}{% endcall %}{% endfor %}</div>
-<div class="row"><form method="post" action="/others"><input type="hidden" name="back" value="{{ here }}">{% for p in picks %}<input type="hidden" name="dish" value="{{ p.id }}">{% endfor %}<button>Three others</button></form>
+<div class="row gap"><form method="post" action="/others"><input type="hidden" name="back" value="{{ here }}">{% for p in picks %}<input type="hidden" name="dish" value="{{ p.id }}">{% endfor %}<button>Three others</button></form>
 <details class="never"><summary class="soft">Never show me one of these</summary>{% for p in picks %}<form method="post" action="/others"><input type="hidden" name="back" value="{{ here }}"><button class="plain" name="never" value="{{ p.id }}">{{ p.title }}</button></form>{% endfor %}</details></div>
 {% endmacro %}
 
@@ -41,15 +41,26 @@
 <aside class="lesson"><b>{{ x.title }}</b>{% if tag %} <span class="tag">{{ tag }}</span>{% endif %}<br>{{ x.do }} <span class="soft">{{ x.why }} <a href="/read/{{ x.source }}">Where we read this</a></span></aside>
 {% endmacro %}
 
-{% macro due(days) %}{{ 'date passed' if days < 0 else 'today' if days == 0 else 'tomorrow' if days == 1 else days ~ ' days' }}{% endmacro %}
+{% macro icon(name) %}
+{# A small sign that says what a fact is. The same ones come back in the filter #}
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="{{ {
+  'added': 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M12 12.500v5M9.500 15h5',
+  'used': 'M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM2 11h20M9 7c0-2 2-2 2-4M14 7c0-2 2-2 2-4',
+  'have': 'M8 3h8M9 3v4l-3 4v10h12V11l-3-4V3M8.500 12.500h7M8.500 14.500h7M8.500 16.500h7M8.500 18.500h7',
+  'low': 'M8 3h8M9 3v4l-3 4v10h12V11l-3-4V3M8.500 18.500h7'}[name] }}"/></svg>
+{% endmacro %}
 
-{% macro place(name, shelves) %}
-{# A fridge, freezer or cupboard. shelves: [(title, [(stock item, days left or None)])]. Tapping a thing opens the dialog d-<ingredient> #}
-<section class="unit {{ name }}"><h2>{{ name|capitalize }}</h2><div class="in">
-{% for shelf, items in shelves %}
-<div class="shelf"><h3>{{ shelf }}</h3><div class="things">
-{% for x, days in items %}<button class="it" data-open="d-{{ x.ingredient }}">{% if days is not none and days <= 7 %}<span class="due{{ ' later' if days > 3 }}">{{ due(days) }}</span>{% endif %}{{ pic(x.ingredient) }}<span class="nm {{ x.level }}">{{ names[x.ingredient] }}</span></button>{% endfor %}
-</div></div>
-{% else %}<p class="empty">Nothing here yet.</p>{% endfor %}
-</div></section>
+{% macro food(x) %}
+{# One thing in the kitchen with its four facts. On the picture: days left and the amount. Below the name: when it came, and when you last cooked with it. Opens the dialog d-<ingredient> #}
+{% set i, low = x.item.ingredient, x.item.level == 'low' %}
+<button class="food" data-open="d-{{ i }}" aria-label="{{ names[i] }}{% if x.days is not none %}, {{ 'date passed' if x.days < 0 else 'until today' if x.days == 0 else x.days|span ~ ' left' }}{% endif %}, {{ 'running low' if low else 'enough' }}{% if x.added is not none %}, added {{ x.added|ago }}, {{ 'last cooked with ' ~ x.used|ago if x.used is not none else 'not cooked with yet' }}{% endif %}">
+<span class="face">{{ pic(i) }}<span class="marks">{% if x.days is not none %}<span class="mark{{ ' now' if x.days <= 2 else ' soon' if x.days <= 5 }}">{{ 'passed' if x.days < 0 else 'today' if x.days == 0 else x.days|span }}</span>{% endif %}<span class="mark much{{ ' soon' if low }}">{{ icon('low' if low else 'have') }}{{ 'low' if low }}</span></span></span>
+<b>{{ names[i] }}</b>{% if x.added is not none %}<span class="dates"><span>{{ icon('added') }}{{ x.added|ago }}</span><span>{{ icon('used') }}{{ x.used|ago if x.used is not none else 'not yet' }}</span></span>{% endif %}</button>
+{% endmacro %}
+
+{% macro place(name, things, hidden=False) %}
+{# The fridge, the freezer, the pantry or the spices, with all that is in it #}
+<section data-place="{{ name }}"{{ ' hidden' if hidden }}><div class="place-top"><h2>{{ name|capitalize }}</h2><span class="soft">{{ things|length }} thing{{ 's' if things|length != 1 }}</span></div>
+{% if things %}<div class="foods">{% for x in things %}{{ food(x) }}{% endfor %}</div>{% else %}<p class="soft">Nothing here yet.</p>{% endif %}
+</section>
 {% endmacro %}

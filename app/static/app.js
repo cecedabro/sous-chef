@@ -29,6 +29,13 @@ $$('[data-suggest]').forEach(input => {
 $$('[data-open]').forEach(b => b.addEventListener('click', () => $('#' + b.dataset.open).showModal()));
 $$('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-close]')) d.close() }));
 
+// another place in the kitchen, softly and without a new page. A change you make then brings you back to that place
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+$$('[data-in]').forEach(a => a.addEventListener('click', e => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); const to = a.dataset.in;
+  const go = () => { $$('[data-in]').forEach(b => b === a ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
+    $$('[data-place]').forEach(p => p.hidden = to ? p.dataset.place !== to : !$('.food', p)); $$('[data-stay]').forEach(i => i.value = a.getAttribute('href')); history.replaceState(null, '', a.href) };
+  document.startViewTransition && !calm.matches ? document.startViewTransition(go).ready.catch(() => {}) : go() }));
+
 // the line about what just happened is for once: not again when you go back
 if (/[?&](said|undo|again)=/.test(location.search)) { const u = new URL(location); ['said', 'undo', 'again'].forEach(x => u.searchParams.delete(x)); history.replaceState(null, '', u) }
 

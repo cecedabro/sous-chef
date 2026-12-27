@@ -10,6 +10,7 @@ from fastapi import Request
 
 from ..context import HERE
 from ..logic.tonight import LESSONS
+from .kitchen import Food
 
 SETTING = re.compile(r'^  (--[\w-]+): ([^;]+);', re.M)
 
@@ -28,10 +29,9 @@ def add(app, c):
         dishes = [r for r in c.finder.info if c.finder.meal[r] == 'dinner' and len(c.faces(r)) == 3][:3]
         def pick(r, kind, missing, thaw=()):
             return Pretend(id=r, title=c.k.titles[r], kind=kind, because='it uses the salmon in time', hit=Pretend(missing=missing), minutes=25, guess=True, thaw=thaw, lesson=(0, *lesson))
-        thing = lambda i, level='have': Pretend(ingredient=i, level=level)
+        thing = lambda i, days, added, used=None, level='have': Food(Pretend(ingredient=i, level=level), days, added, used)
         return c.show(
             request, 'elements', settings=settings(), dishes=dishes, a_lesson=lesson[1],
             picks=[pick(dishes[0], 'Safe', []), pick(dishes[1], 'New', ['fennel', 'dill']), pick(dishes[2], 'Quick', [], ['peas'])],
-            places={'fridge': [('Fish and dairy', [(thing('salmon'), 0), (thing('milk', 'low'), 2), (thing('cheddar'), 6), (thing('egg'), None)]), ('Vegetables', [(thing('leek'), 4), (thing('carrot'), None)])],
-                    'freezer': [('In the freezer', [(thing('pea'), None)])], 'cupboard': []},
+            things=[thing('salmon', 1, 1), thing('milk', 3, 6, 0, 'low'), thing('leek', 5, 3), thing('cheddar', 21, 9, 3), thing('ham', -1, 12, 8), thing('butter', None, 40, 1, 'low')],
             findings=[Pretend(status=s, text=t, because='why we say so') for s, t in (('ok', 'The core gets hot enough.'), ('advice', 'Let it rest.'), ('problem', 'Not hot enough.'), ('unknown', 'We have no rule for this.'))])

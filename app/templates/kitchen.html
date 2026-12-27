@@ -1,9 +1,10 @@
-{% extends 'base.html' %}{% from 'parts.html' import due, out, pic, place, three with context %}
+{% extends 'base.html' %}{% from 'parts.html' import icon, out, pic, place, three with context %}
 {% block main %}
-<h1>Your kitchen</h1>
+{% set stay %}<input type="hidden" name="back" value="/{{ '?in=' ~ chosen if chosen }}" data-stay>{% endset %}
+<h1>My kitchen</h1>
 {% if not stock %}<p>Tell me what you have at home. Then you get three dinners every day, with the reason, and one thing to learn.</p>{% endif %}
-<form class="row" method="post" action="/stock"><div class="grow"><textarea name="name" rows="1" data-suggest autocomplete="off" aria-label="Add food" placeholder="zalm tot 29-12, eggs">{{ again }}</textarea></div><button class="main">Add</button></form>
-{% if meant %}<div class="chips" role="group" aria-label="Did you mean">{% for w, g in meant.items() %}<form method="post" action="/stock"><input type="hidden" name="name" value="{{ g }}"><input type="hidden" name="rest" value="{{ meant|reject('equalto', w)|join(', ') }}"><button class="chip" title="{{ w }}">+ {{ g }}</button></form>{% endfor %}</div>{% endif %}
+<form class="row" method="post" action="/stock">{{ stay }}<div class="grow"><textarea name="name" rows="1" data-suggest autocomplete="off" aria-label="Add food" placeholder="zalm tot 29-12, eggs">{{ again }}</textarea></div><button class="main">Add</button></form>
+{% if meant %}<div class="chips" role="group" aria-label="Did you mean">{% for w, g in meant.items() %}<form method="post" action="/stock">{{ stay }}<input type="hidden" name="name" value="{{ g }}"><input type="hidden" name="rest" value="{{ meant|reject('equalto', w)|join(', ') }}"><button class="chip" title="{{ w }}">+ {{ g }}</button></form>{% endfor %}</div>{% endif %}
 
 {% if not stock %}
 <section class="card"><h2>Start with what you always have</h2><p class="soft">Tap what you do not have, so it goes off. Is there something you must not eat, or do you cook for more people? <a href="/me">Say it in Me first</a>.</p>
@@ -15,20 +16,21 @@
 {% for x, old in left %}<section class="card"><p class="first"><b>Left over: {{ x.portions|number }} portion{{ 's' if x.portions != 1 }} of {{ x.title }}</b></p><p class="soft">{% if old > 2 %}Made {{ old }} days ago. That is too long for the fridge, the advice is 2 days. Only eat it if you froze it.{% else %}Made {{ ['today', 'yesterday', '2 days ago'][old] }}. Eat it within 2 days, steaming hot.{% endif %}</p>
 <form class="row" method="post" action="/leftover"><input type="hidden" name="meal" value="{{ x.meal }}"><button name="eaten" value="{{ [x.portions, 1]|min }}">I ate {{ [x.portions, 1]|min|number }}</button><button class="plain" name="eaten" value="0">It is gone</button></form></section>{% endfor %}
 
+{% if stock %}
+<nav class="places" aria-label="Places in the kitchen">{% for p in [''] + parts|list %}<a href="/{{ '?in=' ~ p if p }}" data-in="{{ p }}"{% if p == chosen %} aria-current="true"{% endif %}>{{ p|capitalize or 'All' }}</a>{% endfor %}</nav>
+{# The button "Show, sort" of mock-up round 11 comes here, below the places, when its data is ready: docs/areas/filter-data.md #}
+{% for p, things in parts.items() %}{{ place(p, things, hidden=(chosen != p if chosen else not things)) }}{% endfor %}
+{% endif %}
+
+{% if low %}
+<form class="row gap" method="post" action="/shopping">{{ stay }}<span class="soft">Running low: {% for i in low %}{{ names[i] }}{{ ', ' if not loop.last }}<input type="hidden" name="ingredient" value="{{ i }}">{% endfor %}</span><button>Put on the shopping list</button></form>
+{% endif %}
+
 {% if tonight %}<h2>{{ 'For tomorrow' if cooked_today else "Tonight, and one thing you'll learn" }}</h2>
 {{ three(tonight) }}
 {% endif %}
 
-{% if first %}
-<h2>Use first</h2>
-<div class="strip">{% for days, i in first %}<a class="tile" href="/learn/ingredients/{{ i }}">{{ pic(i) }}<b>{{ names[i] }}</b><small class="{{ 'missing' if days <= 0 }}">{{ due(days) }}</small></a>{% endfor %}</div>
-{% endif %}
-
 {% if long_frozen %}<p class="card soft">More than 3 months in the freezer: {% for i in long_frozen %}<a href="/cook?q={{ names[i]|urlencode }}">{{ names[i] }}</a>{{ ', ' if not loop.last }}{% endfor %}. Still safe at -18 °C, but the taste goes. {{ out(frozen_source, 'Voedingscentrum') }}</p>{% endif %}
-
-{% if low %}
-<form class="row" method="post" action="/shopping"><input type="hidden" name="back" value="/"><span class="soft">Running low: {% for i in low %}{{ names[i] }}{{ ', ' if not loop.last }}<input type="hidden" name="ingredient" value="{{ i }}">{% endfor %}</span><button>Put on the shopping list</button></form>
-{% endif %}
 
 {% if nudge %}
 <section class="card hero"><div>
@@ -40,21 +42,14 @@
 
 {% if mix %}{% set m, id, miss = mix %}<a class="card hero" href="/learn/mixes/{{ id }}"><div><p class="soft">Mix it from your own jars</p><p class="display">{{ m.title }}</p><p class="soft">{{ m.items|map('name_of')|join(', ') }}</p><p>{% if miss %}You only miss {{ names[miss[0]] }}{% else %}<span class="have">You have everything</span>{% endif %}</p></div></a>{% endif %}
 
-{% if stock %}
-<div class="kitchen">
-{% for part in (('fridge', 'freezer'), ('cupboard',)) %}<div>
-{% for p in part %}{{ place(p, shelves[p]) }}{% endfor %}
-</div>{% endfor %}
-</div>
-{% endif %}
-
-{% for p in shelves %}{% for _, items in shelves[p] %}{% for x, days in items %}
+{% for things in parts.values() %}{% for food in things %}{% set x, days = food.item, food.days %}
 <dialog id="d-{{ x.ingredient }}" aria-label="{{ names[x.ingredient] }}"><h2 class="first">{{ names[x.ingredient] }}</h2>
 {% if x.date_kind == 'use_by' and days is not none and days < 0 %}<p class="warn">The use-by date has passed. Do not eat it.</p>{% endif %}
-<form method="post" action="/stock"><input type="hidden" name="ingredient" value="{{ x.ingredient }}">
+{% if food.added is not none %}<p class="soft fact">{{ icon('added') }} Added {{ food.added|ago }}</p><p class="soft fact">{{ icon('used') }} {{ 'Last cooked with ' ~ food.used|ago if food.used is not none else 'Not cooked with yet' }}</p>{% endif %}
+<form method="post" action="/stock">{{ stay }}<input type="hidden" name="ingredient" value="{{ x.ingredient }}">
 <p class="soft">How much is left?</p><div class="row">{% for l in ('have', 'low', 'gone') %}<button name="level" value="{{ l }}"{% if l == x.level %} class="main"{% endif %}>{{ {'have': 'Enough', 'low': 'Low', 'gone': 'Gone'}[l] }}</button>{% endfor %}</div></form>
-<details><summary>Place and date</summary><form method="post" action="/stock"><input type="hidden" name="ingredient" value="{{ x.ingredient }}"><input type="hidden" name="level" value="{{ x.level }}">
-<div class="row"><select name="place" aria-label="Where is it">{% for q in shelves %}<option{{ ' selected' if q == p }}>{{ q }}</option>{% endfor %}</select><select name="date_kind" aria-label="Which date"><option value="best_before"{{ ' selected' if x.date_kind != 'use_by' }}>best before</option><option value="use_by"{{ ' selected' if x.date_kind == 'use_by' }}>use by</option></select><input type="date" name="date" value="{{ x.date or '' }}" aria-label="Date on the pack"><button>Save</button></div></form></details>
+<details><summary>Place and date</summary><form method="post" action="/stock">{{ stay }}<input type="hidden" name="ingredient" value="{{ x.ingredient }}"><input type="hidden" name="level" value="{{ x.level }}">
+<div class="row"><select name="place" aria-label="Where is it">{% for q in ('fridge', 'freezer', 'cupboard') %}<option value="{{ q }}"{{ ' selected' if q == x.place }}>{{ q if q != 'cupboard' else 'pantry' }}</option>{% endfor %}</select><select name="date_kind" aria-label="Which date"><option value="best_before"{{ ' selected' if x.date_kind != 'use_by' }}>best before</option><option value="use_by"{{ ' selected' if x.date_kind == 'use_by' }}>use by</option></select><input type="date" name="date" value="{{ x.date or '' }}" aria-label="Date on the pack"><button>Save</button></div></form></details>
 <div class="row"><a class="btn" href="/cook?q={{ names[x.ingredient]|urlencode }}">Cook with it</a><a class="btn" href="/learn/ingredients/{{ x.ingredient }}">About it</a><button class="plain" data-close>Close</button></div></dialog>
-{% endfor %}{% endfor %}{% endfor %}
+{% endfor %}{% endfor %}
 {% endblock %}

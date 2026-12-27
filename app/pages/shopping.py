@@ -8,7 +8,19 @@ from engine.recipe_text import servings
 from engine.scale import scale
 from engine.words import pieces
 from ..logic.find import FREE
-from .kitchen import MOST, SHELF, SHELVES, place_of
+from .kitchen import MOST, place_of
+
+SHELVES = {
+    'Meat and fish': ('meat', 'fish'),
+    'Dairy and egg': ('dairy and egg',),
+    'Vegetables and fruit': ('vegetable', 'fruit', 'wild plant'),
+    'Herbs and spices': ('herb', 'spice'),
+    'Pasta, rice, bread, beans': ('grain, pasta and bread', 'plant protein and pulse', 'nut and seed'),
+    'Sauces, oil, stock': ('oil and fat', 'sauce and condiment', 'stock and soup'),
+    'Baking and sweet': ('baking and sweet',),
+    'Drinks': ('drink and liquid',),
+}
+SHELF = {group: shelf for shelf, groups in SHELVES.items() for group in groups}
 
 
 def add(app, c):
