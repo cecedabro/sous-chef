@@ -128,6 +128,8 @@ Cédric chose [round 11](../../mockup/journey/11-the-quiet-cabinet/index.html) a
 
 **Already there, thank you:** days left and amount in the kitchen; at home, time, effort, diet, tools and one cuisine in `app/logic/filters.py`; allergies in the kitchen settings; continent and region per cuisine.
 
+The state of each point is kept in [filter-data.md](filter-data.md), the shared list.
+
 ### Engine and data model
 
 | # | First | What | What the page needs back |

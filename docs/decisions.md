@@ -123,6 +123,8 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 107 | 2026-12-27 | The work is split over chats: UX and UI, engine and data model, sources and lineage, and a main chat that plans, checks and releases. Each has its own files, see [areas](areas/README.md) | Cédric: "experts" on the different aspects | Agreed |
 | 108 | 2026-12-27 | One stylesheet with all settings on top, and a page with every element that follows by itself; a test guards both | Cédric asked for both | Agreed |
 | 109 | 2026-12-27 | Only the main chat makes pictures; UX asks for them in words | One computer makes them, one list at a time. Cédric leaves open that UX may do it too | Proposed |
+| 110 | 2026-12-27 | First the data behind the filter, then the filter itself. The [shared list](areas/filter-data.md) says what is needed, who makes it and what is ready | Cédric | Agreed |
+| 111 | 2026-12-27 | We keep our own copy of every source. In git only where the licence allows it, otherwise on his Mac with a fingerprint in git | Cédric wants references that stay true; the repo is public | Agreed |
 
 ## Where we are
 
