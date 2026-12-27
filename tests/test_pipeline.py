@@ -99,5 +99,14 @@ class Fetching(unittest.TestCase):
             self.assertTrue(fetch.sound('ciqual', folder))
 
 
+class LineBreaks(unittest.TestCase):
+    """The French table got line breaks inside names, and cooked quinoa lost its numbers."""
+    def test_no_food_name_has_one(self):
+        from pipeline import tables
+        for name in ('ciqual', 'swiss-food-table', 'cofid'):
+            for food in tables._ALL[name]():
+                self.assertNotIn('\n', food.name)
+
+
 if __name__ == '__main__':
     unittest.main()

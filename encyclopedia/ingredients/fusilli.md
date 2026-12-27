@@ -17,7 +17,7 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Nutrition per 100 g
 
-Pasta, white,  twists, fusilli, dried, boiled in unsalted water (cooked; same food).
+Pasta, white, twists, fusilli, dried, boiled in unsalted water (cooked; same food).
 
 | What | Amount |
 |---|---|

@@ -42,7 +42,7 @@ A profile always comes from one table. The first table that has the food wins; w
 | Source | Kind | Version | Our copy | Licence |
 |---|---|---|---|---|
 | Agribalyse 3.1, synthesis | calculated | 3.1 | 2026-12-27 | Licence Ouverte (Open Licence, Etalab) |
-| Ciqual French food composition table 2025 | measured | 2025 | 2026-12-26 | Licence Ouverte (Open Licence, Etalab) |
+| Ciqual French food composition table 2025 | measured | 2025 | 2026-12-27 | Licence Ouverte (Open Licence, Etalab) |
 | McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID) | measured | 2021 | 2026-12-26 | Open Government Licence v3.0 |
 | Wikibooks Kookboek (Dutch) | written |  | 2026-12-27 | CC BY-SA 4.0 |
 | Taste, Fat and Texture Database (Smaak, Vet en Textuur), version 4 | measured | 4 | 2026-12-26 | CC BY-SA 4.0 |

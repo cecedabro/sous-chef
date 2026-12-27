@@ -58,7 +58,8 @@ def fill_in(food):
 def sheet(path, name=0):
     import openpyxl
     book = openpyxl.load_workbook(path, read_only=True)
-    return list((book.worksheets[name] if isinstance(name, int) else book[name]).iter_rows(values_only=True))
+    rows = (book.worksheets[name] if isinstance(name, int) else book[name]).iter_rows(values_only=True)
+    return [tuple(' '.join(v.split()) if isinstance(v, str) else v for v in row) for row in rows]      # a line break inside a name is only for the eye
 
 
 def ciqual():
