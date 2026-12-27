@@ -2,6 +2,7 @@
 """Step 1 of a picture for every dish: collect a few real photos of it. No AI.
 
     python3 art/dish_photos.py FOLDER 10          10 dishes, a fixed random choice (100 has the same first 10)
+    python3 art/dish_photos.py FOLDER 11-20       number 11 to 20 of that same order
     python3 art/dish_photos.py FOLDER name ...    these recipes, by their id: p/pupusas nl/borsjtsj
 
 First the photos on the recipe's own page on Wikibooks, then the main photo of its page on Wikipedia, the Commons category
@@ -88,7 +89,7 @@ def photos(title, source_url):
     return out[:MOST], searched
 
 
-def recipes(db, names, n):
+def recipes(db, names, first, last):
     """The same random order each time, so 100 dishes begin with the 10 of the trial"""
     rows = {r[0]: r for r in db.execute(f"SELECT id, title, category, language, source_url, file FROM recipe WHERE source_url LIKE '%wikibooks.org/wiki/%'")}
     if names:
@@ -97,13 +98,13 @@ def recipes(db, names, n):
         return [rows[x] for x in names]
     good = sorted(x for x, r in rows.items() if r[2] not in NOT_A_DISH)
     random.Random(7).shuffle(good)
-    return [rows[x] for x in good[:n]]
+    return [rows[x] for x in good[first - 1:last]]
 
 
 def main(folder, *what):
-    n = int(what[0]) if len(what) == 1 and what[0].isdigit() else 0
+    span = re.fullmatch(r'(?:(\d+)-)?(\d+)', what[0]) if len(what) == 1 else None
     db, late, ran = sqlite3.connect(f'file:{ROOT/"data/knowledge.db"}?mode=ro', uri=True), [], []
-    for id, title, category, language, url, file in recipes(db, () if n else what, n):
+    for id, title, category, language, url, file in recipes(db, () if span else what, int(span[1] or 1) if span else 0, int(span[2]) if span else 0):
         to = Path(folder)/id.replace('/', '--')
         if (to/'dish.json').exists():
             had = json.loads((to/'dish.json').read_text(encoding='utf-8'))

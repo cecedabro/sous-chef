@@ -14,19 +14,20 @@ except ImportError:
     Image = None
 
 LOOK = {'photos': [{'shows': 'a stew', 'this_dish': 'yes'}], 'best': 'A', 'looks': 'A brown stew in a bowl.', 'must': ['stew', 'bowl']}
-GOOD = {'foods': ['stew'], 'seen': ['clear', 'clear'], 'strange': [], 'people': False, 'letters': False, 'dishes': 1}
+GOOD = {'foods': ['stew'], 'seen': ['clear', 'clear'], 'strange': [], 'people': False, 'letters': False, 'dishes': 1, 'handles': 0}
 
 
 class Pretend(BaseHTTPRequestHandler):
     answers, asked = [], []
     blind, fits = {'details': 'brown', 'what': 'a stew', 'real': True}, {'fits': 'yes'}
     made = {'made': 'a stew', 'visible': ['stew']}
-    ours = {'not_ours': [], 'forgotten': [], 'finished': True, 'looks': 'A brown stew in a bowl.', 'must': ['stew', 'bowl']}
+    ours = {'not_ours': [], 'forgotten': [], 'finished': True, 'looks': 'A brown stew in a bowl.', 'must': ['stew', 'bowl'], 'served': 'in a bowl'}
+    form = {'photo_form': 'a stew', 'painting_form': 'a stew', 'shape': 'yes', 'served': 'yes', 'pan': 'yes'}
     def do_POST(self):
         form = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
         asks = form['response_format']['json_schema']['schema']['properties']
-        a = Pretend.blind if 'real' in asks else Pretend.fits if 'fits' in asks else Pretend.ours if 'not_ours' in asks else Pretend.made if 'made' in asks else Pretend.answers.pop(0)
-        if a not in (Pretend.blind, Pretend.fits, Pretend.ours, Pretend.made): Pretend.asked.append(form)
+        a = Pretend.blind if 'real' in asks else Pretend.fits if 'fits' in asks else Pretend.ours if 'not_ours' in asks else Pretend.made if 'made' in asks else Pretend.form if 'photo_form' in asks else Pretend.answers.pop(0)
+        if a not in (Pretend.blind, Pretend.fits, Pretend.ours, Pretend.made, Pretend.form): Pretend.asked.append(form)
         self.send_response(a if isinstance(a, int) else 200)
         self.send_header('Retry-After', '0')
         self.end_headers()
@@ -97,7 +98,7 @@ for line in open(sys.argv[2]): Image.new('RGB', (64, 64), 'brown').save(to/(line
 
     def test_the_script_decides(self):
         for change, good in (({}, True), ({'seen': ['clear', 'maybe']}, True), ({'seen': ['maybe', 'clear']}, False), ({'strange': ['a hand of soup']}, False),
-                             ({'people': True}, False), ({'letters': True}, False), ({'dishes': 5}, False)):
+                             ({'people': True}, False), ({'letters': True}, False), ({'dishes': 5}, False), ({'handles': 2}, False), ({'handles': 1}, True)):
             Pretend.answers = [{**GOOD, **change}]
             self.assertEqual(d.judge(self.f/'stew/photo-1.jpg', ['stew', 'bowl'])['good'], good, change)
 
@@ -106,6 +107,13 @@ for line in open(sys.argv[2]): Image.new('RGB', (64, 64), 'brown').save(to/(line
             with mock.patch.object(Pretend, name, value):
                 Pretend.answers = [GOOD]
                 self.assertFalse(d.judge(self.f/'stew/photo-1.jpg', ['stew', 'bowl'])['good'], name)
+
+    def test_the_form_comes_from_the_photo(self):
+        photo = self.f/'stew/photo-1.jpg'
+        for change, good in (({}, True), ({'shape': 'no'}, False), ({'served': 'no'}, False), ({'pan': 'no'}, True), ({'served': 'partly'}, True), ({'served': 'partly', 'shape': 'partly'}, False)):
+            with mock.patch.object(Pretend, 'form', {**Pretend.form, **change}):
+                Pretend.answers = [GOOD]
+                self.assertEqual(d.judge(photo, ['stew', 'bowl'], photo, {})['good'], good, change)
 
     def test_off_stops_and_a_bad_answer_skips(self):
         Pretend.answers = [502, 503, 502]
