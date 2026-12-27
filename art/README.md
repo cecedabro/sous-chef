@@ -24,7 +24,12 @@ export SOUS_CHEF_PAINTER=<command>              # a program that takes: make LIS
 .venv/bin/python art/pictures.py shrink ~/Pictures/sous-chef
 ```
 
-It skips what is there already, so you can stop and go on. One picture is not good: change its description, delete the big and the small file, and run it again.
+It skips what is there already, so you can stop and go on. Look at every picture before you shrink it. One is not good: change its description, run
+`art/pictures.py reject ~/Pictures/sous-chef dutch/fennel` and make it again.
+
+**No pictures of wild plants**, nor of sorrel and bilberry, which are mistaken for poisonous plants. The model painted a wrong plant and called
+it wild garlic. `pictures.py` never makes or shrinks these, and a test checks the app.
+
 A picture that does not exist yet is no problem: the app shows a small drawing instead (`app/static/drawings.js`).
 
 The big originals (about 1.5 MB each) are not in git.

@@ -4,6 +4,7 @@
     python3 art/pictures.py list               `name: description`, most used ingredient first
     python3 art/pictures.py make FOLDER [n]    make the pictures that are not there yet, n items at a time per style (needs SOUS_CHEF_PAINTER, see art/README.md)
     python3 art/pictures.py shrink FOLDER      FOLDER/<style>/<name>.png -> app/static/art/<style>/<name>.webp
+    python3 art/pictures.py reject FOLDER <style>/<name> ...    looked at and wrong: out of the app, and `make` makes a new one
 
 The making itself is done by an image model on our own computer (Apache 2.0 models), with the text of the style around each description.
 Styles and models: art/styles.yaml. What is in each picture: art/what-to-draw.txt. Every picture is made by AI and the app says so.
@@ -13,6 +14,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SMALL = 400                                                      # pixels; the app never shows them larger
+
+
+def no_picture():
+    """Wild plants, and what poisonous plants are mistaken for. An image model draws any leaf it likes, and somebody may use the picture to pick one."""
+    import yaml
+    rules = yaml.safe_load((ROOT/'safety/rules.yaml').read_text(encoding='utf-8'))
+    db = sqlite3.connect(f'file:{ROOT/"data/knowledge.db"}?mode=ro', uri=True)
+    return {i for i, in db.execute("SELECT id FROM ingredient WHERE grp = 'wild plant'")} | {i for r in rules['look_alike'] for i in r['applies_to']}
 
 
 def descriptions():
@@ -29,12 +38,12 @@ def descriptions():
             own[m[1]] = shape.replace('{x}', m[2])
         else:
             sys.exit(f'art/what-to-draw.txt line {n}: I expect name=description')
-    db = sqlite3.connect(f'file:{ROOT/"data/knowledge.db"}?mode=ro', uri=True)
+    never, db = no_picture(), sqlite3.connect(f'file:{ROOT/"data/knowledge.db"}?mode=ro', uri=True)
     rows = db.execute('''SELECT i.id, i.name_en, i.grp FROM ingredient i LEFT JOIN (SELECT ingredient_id, count(DISTINCT recipe_id) AS used
         FROM recipe_line_ingredient GROUP BY ingredient_id) u ON u.ingredient_id = i.id ORDER BY used DESC, i.id''').fetchall()
     if unknown := set(own) - {i for i, _, _ in rows}:
         print('not an ingredient of ours:', ', '.join(sorted(unknown)), file=sys.stderr)
-    return {i: own.get(i) or group[g].replace('{x}', name) for i, name, g in rows}
+    return {i: own.get(i) or group[g].replace('{x}', name) for i, name, g in rows if i not in never}
 
 
 def make(folder, step=200):
@@ -58,10 +67,26 @@ def make(folder, step=200):
                 sys.exit('The picture computer is off or busy. Run this again later, it goes on from here.')
 
 
+def reject(folder, names):
+    """Kept in FOLDER/not-good, so it is never lost. `make` sees that it is missing and makes a new one: change the description or the seed first."""
+    for name in names:
+        big, small = Path(folder)/f'{name}.png', ROOT/f'app/static/art/{name}.webp'
+        if not big.exists() and not small.exists():
+            sys.exit(f'There is no picture {name}')
+        if big.exists():
+            away = Path(folder)/'not-good'/f'{name}.png'
+            away.parent.mkdir(parents=True, exist_ok=True)
+            big.replace(away)
+        small.unlink(missing_ok=True)
+    print(f'{len(names)} pictures put aside')
+
+
 def shrink(folder):
     from PIL import Image
-    n = 0
+    n, never = 0, no_picture()
     for f in sorted(Path(folder).glob('*/*.png')):
+        if f.stem in never:
+            continue
         small = ROOT/'app/static/art'/f.parent.name/f'{f.stem}.webp'
         if small.exists() and small.stat().st_mtime > f.stat().st_mtime:
             continue
@@ -77,4 +102,5 @@ if __name__ == '__main__':
         case ['make', folder]: make(folder)
         case ['make', folder, step]: make(folder, int(step))
         case ['shrink', folder]: shrink(folder)
+        case ['reject', folder, *names] if names: reject(folder, names)
         case _: print(__doc__)
