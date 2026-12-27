@@ -8,6 +8,7 @@ from .mixes import FRACTIONS, GRAMS
 
 # How many decilitres. American cup and spoons, as in our open recipes.
 VOLUME = {'cup': 2.366, 'tablespoon': .148, 'tbsp': .148, 'teaspoon': .0493, 'tsp': .0493, 'ml': .01, 'cl': .1, 'dl': 1, 'l': 10, 'liter': 10, 'litre': 10, 'pint': 4.73, 'quart': 9.46}
+ONES = ('stick', 'head', 'cube', 'sprig')                       # "1 stick of butter": only where a table weighs one
 THINGS = {'clove': 'clove', 'slice': 'slice', 'stalk': 'stalk', 'fillet': 'fillet', 'leaf': 'leaf'}
 NUMBER = r'(?:(\d+)\s+(\d)\s*/\s*(\d)|(\d+)\s*/\s*(\d+)|(\d+(?:[.,]\d+)?)?\s*([½¼¾⅓⅔⅛])|(\d+(?:[.,]\d+)?))'
 RANGE = r'(?:\s*(?:-|–|to)\s*' + NUMBER.replace('(\\', '(?:\\').replace('([', '(?:[') + ')?'
@@ -52,6 +53,9 @@ def grams(k, ingredient, line):
     written, line = line, dutch.amount(tidy(line))
     said = said_weight(line)
     if said: return None if said is UNSURE else said
+    if ingredient == 'bacon':
+        if state_of(line) == 'cooked': return None                               # a slice is weighed raw, and gets lighter in the pan
+        line = re.sub(r'(?i)\bstrip(s?)\b', r'slice\1', line)
     if ingredient in BIRDS and re.search(PARTS, line): return None               # a chicken breast does not weigh a chicken
     first = re.match(r'\s*' + NUMBER + RANGE + r'\s*([a-zA-Z]+)?', line)
     if not first: return None
@@ -59,6 +63,8 @@ def grams(k, ingredient, line):
     known = {u: (g, f'"{food}", {k.sources[source][0]}') for u, g, food, source in k.portions(ingredient)}
     unit = word.lower() if word.lower() in VOLUME else word.lower().rstrip('s')
     if unit in VOLUME: return by_volume(ingredient, n, word, unit, known, line)
+    if unit in ONES and unit in known: return times(n, word, known[unit])
+    if 'cube' in known and re.search(r'(?i)\bcubes?\b', line): return times(n, 'cubes', known['cube'])               # "2 chicken stock cubes"
     if unit in ('can', 'tin'): return times(n, word, known.get('can drained') or known.get('can') or can_size(k, ingredient, written))
     part = re.search(PART, re.split(r'[,(]', line)[0].lower())
     if part: return by_part(n, part[1], known)
@@ -113,9 +119,13 @@ def said_weight(line):
 def by_volume(ingredient, n, word, unit, known, line):
     """Cups and spoons, with what a decilitre or a spoon of this food weighs. Chopped onion weighs another amount than whole."""
     if ingredient == 'water': return Weight(n * VOLUME[unit] * 100, f'{n:g} {word} of water, 100 g per decilitre')
+    if 'teaspoon' in known and unit in ('teaspoon', 'tsp'): return times(n, word, known['teaspoon'])
     if 'tablespoon' in known and 'decilitre' not in known and unit in ('tablespoon', 'tbsp', 'teaspoon', 'tsp'):
         g, food = known['tablespoon']
         return Weight(n * g * (1 if unit in ('tablespoon', 'tbsp') else 1/3), f'{n:g} {word}; a tablespoon is {g:g} g ({food})')
+    if 'teaspoon' in known and 'decilitre' not in known and unit in ('tablespoon', 'tbsp'):
+        g, food = known['teaspoon']
+        return Weight(n * 3 * g, f'{n:g} {word}; three teaspoons of {g:g} g ({food})')
     cut = re.search(rf'(?i)\b({CUT})\b', line)
     measure = next((u for u in (cut and f'decilitre {cut[1].lower()}', 'decilitre') if u in known), None)
     if not measure: return None

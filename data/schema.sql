@@ -160,6 +160,11 @@ CREATE TABLE outlier (
   ingredient_id TEXT NOT NULL REFERENCES ingredient(id), state TEXT NOT NULL, code TEXT NOT NULL REFERENCES nutrition_food(code), nutrient TEXT NOT NULL REFERENCES nutrient(id),
   amount REAL NOT NULL, middle REAL NOT NULL, others INTEGER NOT NULL,       -- what this table says, the middle of the others, and how many others
   PRIMARY KEY (ingredient_id, code, nutrient));
+-- An empty place in a profile, filled with the number of the same food in another table (data/fill/fill.csv). Only used where the profile has no number, and always named.
+CREATE TABLE nutrition_fill (
+  ingredient_id TEXT NOT NULL REFERENCES ingredient(id), state TEXT NOT NULL, nutrient TEXT NOT NULL REFERENCES nutrient(id),
+  code TEXT NOT NULL REFERENCES nutrition_food(code), match TEXT NOT NULL CHECK (match IN ('same','close')),
+  PRIMARY KEY (ingredient_id, state, nutrient), FOREIGN KEY (code, nutrient) REFERENCES nutrition_value(code, nutrient));
 -- What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 CREATE TABLE portion (
   ingredient_id TEXT NOT NULL REFERENCES ingredient(id), unit TEXT NOT NULL, grams REAL NOT NULL CHECK (grams > 0), code TEXT NOT NULL REFERENCES nutrition_food(code),

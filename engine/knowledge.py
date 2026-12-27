@@ -1,6 +1,6 @@
 """Read data/knowledge.db. The rest of the engine asks its questions here and never writes SQL itself."""
 import collections, itertools, json, sqlite3, threading
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from functools import cached_property
 from pathlib import Path
 
@@ -39,6 +39,15 @@ class Pair:
         return 'new' if self.in_flavorgraph or self.expected >= 1 else 'unknown'
 
 @dataclass(frozen=True)
+class Filled:
+    """Where a number comes from that the table of the profile does not have"""
+    source: str         # which table
+    food: str           # the food in that table
+    code: str
+    url: str | None
+    match: str          # same or close
+
+@dataclass(frozen=True)
 class Nutrition:
     """The nutrition of an ingredient per 100 g. A nutrient that is not in `values` is not known."""
     food: str           # the food in the table
@@ -47,6 +56,7 @@ class Nutrition:
     note: str           # same food, close, or the name of the family it was borrowed from
     values: dict        # nutrient id -> (name, amount, unit, None | 'trace' | 'below')
     source: str         # which table
+    filled: dict = field(default_factory=dict)          # nutrient -> Filled: these numbers come from another table. Always say so
 
 @dataclass(frozen=True)
 class Identity:
@@ -385,6 +395,14 @@ class Knowledge:
         for i, code, n in self.db.execute('SELECT ingredient_id, code, nutrient FROM outlier'): out[i, code].append(n)
         return dict(out)
 
+    @cached_property
+    def _fills(self):
+        """(ingredient, state) -> [(nutrient, (name, amount, unit, note), Filled)]"""
+        out = collections.defaultdict(list)
+        for i, state, n, name, amount, unit, note, *rest in self.db.execute('''SELECT ingredient_id, state, nutrient, nutrient.name, amount, unit, note, source_id, name_en, code, url, match
+            FROM nutrition_fill JOIN nutrition_value USING (code, nutrient) JOIN nutrition_food USING (code) JOIN nutrient ON nutrient.id = nutrient'''): out[i, state].append((n, (name, amount, unit, note), Filled(*rest)))
+        return dict(out)
+
     def nutrition(self, ingredient, state=None):
         """The profile in this state. Without a state: raw, else as it is sold; one with calories before one without. Nothing of its own: that of its family, and it says so. None = not known."""
         if (ingredient, state) not in self._nutrition: self._nutrition[ingredient, state] = self._find_nutrition(ingredient, state)
@@ -397,4 +415,7 @@ class Knowledge:
             note = f'borrowed from {self.names[i]}' if i != ingredient else 'the closest food in the table' if match == 'close' else 'same food'
             values = {n: (name, a, unit, q) for n, name, a, unit, q in self.db.execute('SELECT id, name, amount, unit, note FROM nutrition_value JOIN nutrient ON nutrient = id WHERE code = ? ORDER BY pos', (code,))}
             for n in self._outliers.get((i, code), ()): values.pop(n, None)               # not to be believed, so not known
-            return Nutrition(food, code, s, note, values, source)
+            filled = {}
+            for n, value, where in self._fills.get((i, s), ()):                           # only an empty place: a number that is there always wins
+                if n not in values: values[n], filled[n] = value, where
+            return Nutrition(food, code, s, note, {n: values[n] for n in self.nutrients if n in values}, source, filled)

@@ -108,7 +108,7 @@ What is in one serving, counted before cooking by engine/portion.py. One row for
 
 The numbers of the recipes that have them.
 
-37,476 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
+38,232 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
 
 ## taste_food
 
@@ -149,6 +149,12 @@ Nutrition per 100 g. A missing row means NOT KNOWN, never zero. "trace" and "bel
 One number of a table that stands alone against the other tables (pipeline/outliers.py). The app leaves it out: not known.
 
 1,054 rows. Columns: `ingredient_id`, `state`, `code`, `nutrient`, `amount`, `middle`, `others`.
+
+## nutrition_fill
+
+An empty place in a profile, filled with the number of the same food in another table (data/fill/fill.csv). Only used where the profile has no number, and always named.
+
+0 rows. Columns: `ingredient_id`, `state`, `nutrient`, `code`, `match`.
 
 ## portion
 
