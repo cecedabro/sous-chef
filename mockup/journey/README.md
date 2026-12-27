@@ -109,3 +109,11 @@ No mock-up but the real page, with pretend food: the kitchen of round 11, still 
 1. Copy `mockup/index.html` to `mockup/journey/NN-name/index.html` and write a `shots.json` next to it (see an older round).
 2. Run `python3 tools/save_mockup_round.py NN-name`. It makes the pictures and puts a copy of everything in `~/Downloads/sous-chef-mockups/`.
 3. Add the round here, with what Cédric said about it.
+
+## 13. The filter in the app (27 December 2026)
+
+Not a mock-up: round 11 built, with pretend food and the real recipes. Also the new sign for the amount and the small "I cooked this". Nutrition follows.
+
+![Before: Cook, Kitchen, a recipe](13-the-filter-in-the-app/before.png)
+![Cook with the filter](13-the-filter-in-the-app/after-cook.png)
+![Kitchen and a recipe](13-the-filter-in-the-app/after-kitchen-and-recipe.png)

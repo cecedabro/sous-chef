@@ -111,7 +111,7 @@ const settle = () => $$('.branch input').forEach(i => { const inside = $$('input
 
 const chosen = $('#choose');
 if (chosen) {
-  const cab = $('#filter'), openNow = () => cab.open ? $('[data-pane]:not([hidden])', cab)?.dataset.pane : '';
+  const cab = $('#filter'), unfold = () => { cab.showModal(); cab.focus() }, openNow = () => cab.open ? $('[data-pane]:not([hidden])', cab)?.dataset.pane : '';
   const said = () => { const d = new FormData(chosen), q = new URLSearchParams(); const off = $$('[name=tool]').filter(t => !t.checked).map(t => t.value);
     for (const [k, v] of d) if (!k.startsWith('pick-') && k !== 'tool' && (v || k === 'diet' || k === 'meal')) q.append(k, v);
     off.forEach(t => q.append('lack', t)); if (openNow()) q.set('open', openNow()); return q };
@@ -135,9 +135,9 @@ if (chosen) {
   chosen.addEventListener('click', e => { const b = e.target.closest('button[data-section]'), a = e.target.closest('a[data-soft]'), set = e.target.closest('[data-set]'), fold = e.target.closest('[data-unfold]');
     if (set) { const slide = set.closest('.slide'); $('.number input', slide).value = set.dataset.set; show(slide, +set.dataset.set); send() }
     if (fold) { const box = $('#' + fold.dataset.unfold), on = !box.hasAttribute('data-open-now'); box.toggleAttribute('data-open-now', on); fold.setAttribute('aria-expanded', on) }
-    if (b) { const from = openNow(), to = b.dataset.section; if (!cab.open) cab.showModal(); section(to, cab); if (to === 'new' && from) send() }
+    if (b) { const from = openNow(), to = b.dataset.section; if (!cab.open) unfold(); section(to, cab); if (to === 'new' && from) send() }
     if (a && !(e.metaKey || e.ctrlKey || e.shiftKey)) { e.preventDefault(); visit(withOpen(a.getAttribute('href'))) } });
-  if (cab.hasAttribute('data-show')) { cab.showModal(); history.replaceState(null, '', chosen.dataset.here) }
+  if (cab.hasAttribute('data-show')) { unfold(); history.replaceState(null, '', chosen.dataset.here) }
   settle();
 }
 

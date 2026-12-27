@@ -925,6 +925,9 @@ html:has(.cabinet[open]) {
     transform: translateY(-105%);
   }
 }
+.cabinet:focus-visible {
+  outline: none;
+}
 .cabinet::backdrop {
   background: var(--veil);
 }

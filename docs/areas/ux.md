@@ -10,6 +10,7 @@ You decide how the app looks and feels. Cédric decides about you: **show him a 
 | How one element looks, everywhere | The rest of the same file. There is no other stylesheet |
 | What an element consists of | [parts.html](../../app/templates/parts.html), one macro for each |
 | Which elements a page has, and in which order | `app/templates/<page>.html` |
+| The filter on Cook: its address, words and lists | [filter.py](../../app/pages/filter.py) and [filter.html](../../app/templates/filter.html). What fits is decided in `app/logic/filters.py` |
 | What a page gets to show | `app/pages/<page>.py`. It asks `app/logic/` and does not calculate itself |
 | Timers, suggestions, ticking steps | [app.js](../../app/static/app.js) |
 
@@ -31,13 +32,13 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 
 | # | What | State |
 |---|---|---|
-| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, first for the kitchen, later the same one on Cook | Busy: [mock-up round 11](../../mockup/journey/11-the-quiet-cabinet/index.html), the cabinet without wood, is version 1. Waits for its data: the state is in [filter-data.md](filter-data.md) |
+| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, on Cook and in the kitchen | Built like round 11: [pictures](../../mockup/journey/13-the-filter-in-the-app/after-cook.png). Not in it yet: nutrition, "also show the ones we do not know" and the number of dishes on a quick pick, all three from the next pull request of engine |
 | 2 | **A kitchen that feels real** (5, 7): fridge, freezer, pantry, spice rack with the food in them, your food first, ideas at the bottom | Built like [round 11](../../mockup/journey/11-the-quiet-cabinet/index.html): places, four facts, your food first. [Pictures](../../mockup/journey/12-the-kitchen-in-the-app/after.png). The button "Show, sort" comes with the filter |
 | 3 | Timer that covers the Ingredients button (12), tables that break words on a phone (13) | Done, in the pull request of this chat |
 | 4 | Smooth (14): pages loaded ahead, soft changes | Nothing needed first |
 | 5 | Me: "I must not have" without the long list (3), no save button (4) | Mock-up first |
-| 6 | Cook: the filter of 1 with cuisine, at home, time, effort, diet, tools (8, 10) | Engine has tools, effort and filters since pull request 2. The rest is in the plan below |
-| 7 | Cook: the map (9) | The numbers are there. Thinking about it comes later, the button is in the filter |
+| 6 | Cook: the filter of 1 with cuisine, at home, time, effort, diet, tools (8, 10) | Done with 1 |
+| 7 | Cook: the map (9) | The blocks of round 11 are in the filter, with the real numbers. A real map comes later |
 | 8 | Me: weekly goals that fill themselves in (2). Recipe: share of your week (11) | Needs engine: weekly goals |
 
 ## What Cédric said
@@ -218,3 +219,8 @@ What it needs from the other chats: see [the list above](#what-version-1-of-the-
 | U10 | 2026-12-27 | Round 11 is the first version of the filter | Agreed |
 | U11 | 2026-12-27 | On the kitchen page the strip "Use first" is gone: in each place, what must go first stands in front, red at 2 days or less, yellow at 5 or less | Proposed |
 | U12 | 2026-12-27 | Spices are the herbs and spices in the cupboard, the pantry is the rest of it. In the data both stay "cupboard" | Proposed |
+| U13 | 2026-12-27 | How much there is of a food: three blocks, all green = enough, one yellow and the word "low" = low. The same sign for every food | Proposed |
+| U14 | 2026-12-27 | "I cooked this" is a small button, below the title and after the last step. The questions come in a window | Proposed |
+| U15 | 2026-12-27 | "What kind" (dinner, breakfast, bread) is a part of the filter too. Round 11 did not have it, and the old list next to the search box went away | Proposed |
+| U16 | 2026-12-27 | An allergy that is off for now always shows above the dishes, and the web address holds only what differs from Me, so an old link never hides a new allergy | Proposed |
+| U17 | 2026-12-27 | "Sort by" in the kitchen sorts inside each place. Round 11 made one long list, but the places are what makes it a kitchen | Proposed |

@@ -9,7 +9,7 @@
 <div class="branch">{{ tick('cuisine', g.name, f.nice(g.name), f.chosen(g), g.dishes, id=id) }}{% if g.inside %}<button type="button" class="unfold" data-unfold="{{ id }}-in" aria-expanded="false" aria-label="More of {{ f.nice(g.name) }}">{{ icon('more') }}</button>{% endif %}</div>
 {% if g.inside %}<div class="fold" id="{{ id }}-in"><div class="kids">{% for x in g.inside %}{{ branch(x) }}{% endfor %}</div></div>{% endif %}
 {% endmacro %}
-<dialog class="cabinet" id="filter" aria-label="Filter"{% if f.open %} data-show{% endif %}>
+<dialog class="cabinet" id="filter" tabindex="-1" aria-label="Filter"{% if f.open %} data-show{% endif %}>
 <header><h2>Filter</h2><button type="button" class="plain" data-close aria-label="Close">×</button></header>
 {{ names_of(f.sections, f.says, f.at or 'quick') }}
 <div class="panes">
