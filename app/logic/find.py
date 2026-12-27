@@ -3,11 +3,12 @@ import collections
 import re
 from dataclasses import dataclass
 
-from engine import amounts, dutch
+from engine import dutch
 from engine.allergens import ANIMAL
 from engine.answer import NO, UNKNOWN, YES, Answer
 from engine.knowledge import DB
 from engine.matching import words
+from engine.portion import Line, weigh
 from engine.recipe_text import MEALS, meal_of, read_recipe, read_warnings, total_minutes
 from engine.safety import Safety
 from engine.words import Words
@@ -16,19 +17,10 @@ FREE = {'water', 'ice', 'salt', 'black-pepper'}          # everybody has these: 
 EASY = re.compile(r'-(?:juice|zest|crumbs?|paste|yolk|white)$|^(?:ground|grated|minced|chopped|sliced|crushed|toasted|cooked|boiled|mashed)-')      # what you make at the counter from the whole thing
 QUALITY = {'A': 0, 'B': 1, 'C': 2}                      # how well we could read the recipe
 NOISE = set(MEALS['words that say nothing'])
-HOT_OIL = re.compile(r'(?i)\bheat (?:the |some )?(?:\w+ )?oil\b|\boil .{0,30}(?:skillet|frying pan|deep)')
 WITHOUT = re.compile(r'(?i)\b(?:zonder|without|geen|no)\s+(.+?)(?=\s+(?:met|with|maar|but)\s|$)|\b(\S+)(?:vrije?|[- ]free)\b')          # "kip zonder ui", "glutenvrij"
 ANY_MEAT = {'raw-meat', 'mixed-meat'}                    # what "vlees" and "meat" are in our list
 PORK = re.compile(r'(?i)(?<!turkey )(?<!beef )(?<!chicken )(?<!lamb )\b(?:pork|varkens?\w*|sausages?|\w*worst(?:jes)?|bacon|lard|ham|hamblokjes|spek\w*|chorizo|pancetta|prosciutto|guanciale|salami|pepperoni|bratwurst|hot ?dogs?|gehakt)\b')      # a sausage that does not say which meat may be pork
 EITHER = re.compile(r'\b(?:or|of)\b', re.I)             # "kip of zalm"
-
-
-@dataclass(frozen=True)
-class Line:
-    """One ingredient line of a recipe"""
-    text: str
-    sure: bool                                          # did we understand it?
-    options: tuple                                      # ingredients. More than one = or
 
 
 @dataclass(frozen=True)
@@ -278,13 +270,5 @@ class Finder:
         info = self.info[recipe]
         text = (DB.parent.parent/'catalogue'/info['file']).read_text(encoding='utf-8')
         intro, steps = read_recipe(text)
-        lines = [(l, amounts.grams(self.k, l.options[0], l.text) if l.sure and l.options else None) for l in self.lines[recipe]]
-        in_the_pan = any(HOT_OIL.search(s) for _, s in steps)
-        frying = [l.text for l, w in lines if self.stays_in_the_pan(recipe, l, w, in_the_pan)]
-        return {**info, 'intro': intro, 'steps': steps, 'warnings': read_warnings(text), 'lines': [(l, None if l.text in frying else w) for l, w in lines], 'frying': frying}
-
-    def stays_in_the_pan(self, recipe, line, weight, in_the_pan=False):
-        """Oil to fry in: most of it is not eaten, so it does not count"""
-        if not (line.sure and line.options and self.k.group[line.options[0]] == 'oil and fat'):
-            return False
-        return bool(re.search(r'(?i)\bfor (?:deep[- ]|shallow[- ])?(?:fat )?frying|to fry|deep[- ]fry', line.text)) or bool(weight and weight.grams >= 200 and (in_the_pan or 'fry' in self.k.recipe_methods.get(recipe, ())))
+        lines, frying = weigh(self.k, recipe, self.lines[recipe], steps)
+        return {**info, 'intro': intro, 'steps': steps, 'warnings': read_warnings(text), 'lines': lines, 'frying': frying}

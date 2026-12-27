@@ -22,6 +22,7 @@
 | recipes | 4,267 |  |
 | recipes with steps we can read | 4,260 |  |
 | recipes that name a kitchen tool | 2,332 |  |
+| recipes with nutrition in one serving | 694 |  |
 | cuisines on the map | 132 |  |
 | claims with a source | 13,319 |  |
 

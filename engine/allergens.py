@@ -16,6 +16,8 @@ NOT_ENGLISH = re.compile(rf"\b(?:{'|'.join(map(re.escape, LISTS['not in english'
 NOT_DUTCH = re.compile('|'.join(map(re.escape, LISTS['not in dutch'])) + r'|\bvis(?=\b[^.]*uit\b)')              # "vis de laurier eruit" is no fish
 MEAT = {'en': re.compile(r'\b(?:meat|beef|pork|chicken|bacon|ham|sausage|lamb|veal|turkey|duck|gelatine?|lard)s?\b'),
         'nl': re.compile(r'vlees(?!tomaa)|spek(?!ulaas)|worst|\bham(?:blok|reep|men)?|gehakt\b|\bkip(?:filet|pen)?\b|gelatine|reuzel')}
+CHECKS = yaml.safe_load((Path(__file__).resolve().parent.parent/'knowledge/allergen-checks.yaml').read_text(encoding='utf-8'))      # read in official sources by AI, not by a person
+LABEL, UNLISTED, KNOWN = set(CHECKS['check_the_label']), set(CHECKS['not_on_the_list']), set(CHECKS['contains'])
 ANIMAL = {'milk', 'egg', 'fish', 'crustacean', 'mollusc', 'meat'}
 
 
@@ -41,3 +43,13 @@ def named(text, language='en'):
         text = NOT_ENGLISH.sub(' ', text)
         out |= {a for a, words in ENGLISH.items() if words.search(text)}
     return out | ({'meat'} if MEAT[language].search(text) else set())
+
+
+def compared(k, ingredient):
+    """What the official sources say of this food: 'label' (made in a factory, it differs per brand), 'known' or 'not on the list'. None = nobody looked, it is only in our own draft.
+
+    A kind of bread is bread, so it is 'label' too. The other two only hold for the food itself: a kind of chicken may be breaded.
+    """
+    if ingredient in UNLISTED | KNOWN:
+        return 'not on the list' if ingredient in UNLISTED else 'known'
+    return 'label' if LABEL & set(k.family(ingredient)) else None

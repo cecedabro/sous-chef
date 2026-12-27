@@ -92,6 +92,18 @@ Which kitchen tools a recipe asks for, with the sentence that proves it. Found b
 
 3,676 rows. Columns: `recipe_id`, `tool`, `need`, `one_of`, `how`, `place`, `sentence`.
 
+## recipe_serving
+
+What is in one serving, counted before cooking by engine/portion.py. One row for every recipe; `why` says why there are no numbers, NULL = there are.
+
+4,267 rows. Columns: `recipe_id`, `servings`, `why`, `lines`, `left_out`.
+
+## recipe_nutrition
+
+The numbers of the recipes that have them.
+
+37,476 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
+
 ## taste_food
 
 Taste, measured by a panel: 0 to 100. A missing row means NOT MEASURED, never zero.
