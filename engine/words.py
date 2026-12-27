@@ -2,7 +2,7 @@
 import difflib
 import re
 
-from engine.matching import key
+from .matching import key
 
 AMOUNT = re.compile(r'''^\s*(?:(?:\d+(?:[.,/]\d+)?\s*[½¼¾]?|[½¼¾]|half|halve|een|a|an|wat|some|few|paar)\s+|\d+(?=\s*[a-z]))*
                         (?:(?:g|gr|gram|grams|kg|kilo|ml|cl|dl|l|liter|litre|el|tl|x|stuks?|pak(?:jes?|ken)?|zak(?:jes?|ken)?|blik(?:jes?|ken)?|pot(?:jes?|ten)?|fles(?:jes?|sen)?|bos(?:jes?)?|teen|tenen|pack(?:s|et)?|cans?|tins?|jars?|bottles?|bunch|bags?)\b\s*)?(?:of\s+|a\s+|an\s+|een\s+)?''', re.I | re.X)
