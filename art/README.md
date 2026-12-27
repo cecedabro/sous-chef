@@ -1,4 +1,8 @@
-# Pictures of the ingredients
+# Pictures
+
+Two kinds: the [ingredients](#pictures-of-the-ingredients), and the [dishes](#pictures-of-the-dishes), which is still a test.
+
+## Pictures of the ingredients
 
 Every ingredient gets a picture in one look: Dutch master ([decision 106](../docs/decisions.md)). **All of them are made by AI**, on our own computer, from our own descriptions. The app says so.
 
@@ -38,3 +42,30 @@ These have no good picture yet, the most used first. The ones that were wrong fi
 ground-crayfish, mace, scotch-bonnet, celeriac, raw-meat, fennel, pointed-cabbage, injera, shrimp-cracker, pearl-onion, provolone, tripe, baby-potato, dried-shiitake, iceberg-lettuce, monkfish, pork-trotter, roe-deer, tortellini, canned-tuna, dried-porcini, great-northern-bean, hare, hyssop, salmon-roe, alligator, barnacle, black-garlic, bottarga, boysenberry, breadfruit, cachaca, chestnut-puree, cloudberry, crosne, drumstick-pod, finger-lime, garlic-scape, gianduja, halloumi, hanger-steak, heart-of-palm, hedgehog-mushroom, huitlacoche, kangaroo, lemon-sole, long-pepper, longan, medlar, oaxaca-cheese, oca, pale-ale, saffron-milk-cap, sapodilla, smoked-cheese, soba, tatsoi, turkey-leg, vietnamese-coriander, wild-boar.
 
 The big originals (about 1.5 MB each) are not in git.
+
+## Pictures of the dishes
+
+A test, not in the app yet. Two scripts, no pictures in git:
+
+| Script | What |
+|---|---|
+| [dish_photos.py](dish_photos.py) | Collects a few real photos for each recipe, from its own page, Wikipedia and Wikimedia Commons, with the maker and the licence. No AI |
+| [dish_pictures.py](dish_pictures.py) | The loop with two models on our own computer: one that sees and one that paints |
+
+The rules of the loop:
+
+1. **Our recipe says which foods are in it, the photo only how they are served.** A photo of another dish is refused. Pizza dough gives no pizza.
+2. The painting is made from words, never from somebody's photo. The photos are only to look at and stay out of git and out of the app.
+3. The model says what it sees, first without a hint. The script decides if that is good.
+4. The painting is held next to the photo: the same shape, served in the same way?
+5. What fails gets a better description and one more try. After that: no picture. No photo: no picture either.
+
+All dishes go through one step before the next begins, so the two models change about four times in a run and not for every dish. It saves after each dish: stop it, and the same command goes on.
+
+```bash
+export SOUS_CHEF_SEER=<address>        # the model that sees, OpenAI form, ends in /v1/chat/completions
+export SOUS_CHEF_SEER_KEY=<name>       # the NAME of its key in the keychain of this Mac, never the key
+export SOUS_CHEF_PAINTER=<command>     # the same as for the ingredients
+.venv/bin/python art/dish_photos.py ~/Pictures/dishes 10
+.venv/bin/python art/dish_pictures.py all ~/Pictures/dishes      # then open ~/Pictures/dishes/index.html
+```
