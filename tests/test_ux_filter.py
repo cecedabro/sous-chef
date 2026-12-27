@@ -17,7 +17,7 @@ class Filter(unittest.TestCase):
     def setUp(self):
         for i in ('salmon', 'leek', 'potato', 'butter', 'rice', 'egg', 'onion', 'lemon'):
             self.k.put(i)
-        for key, value in (('allergies', ['peanut']), ('dislikes', ['olive']), ('diet', ''), ('tools', {}), ('picks', {}), ('look', {}), ('per_serving', {})):
+        for key, value in (('allergies', ['peanut']), ('dislikes', ['olive']), ('diet', ''), ('tools', {}), ('picks', {}), ('kitchen_view', {}), ('per_serving', {})):
             self.k.set(key, value)
 
     def get(self, **query):
