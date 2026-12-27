@@ -8,7 +8,7 @@ Spice mix, used in Pakistani and Indian Cuisine. [Wikipedia](https://en.wikipedi
 
 ## Goes with
 
-- **[potato](../ingredients/potato.md)**: 3 of our 3 recipes with chaat masala have it, 16.1 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 4 of our 4 recipes with chaat masala have it, 14.7 times as often as by chance
 
 ## Choosing and keeping
 
@@ -16,12 +16,17 @@ Like all spices, chaat masala is best when stored in an airtight container away 
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chaat_Masala), CC BY-SA 4.0.
 
+## Cuisines that use it most
+
+- [indian](../cuisines/indian.md): in 3 of 186 recipes
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
 
-## Recipes (3)
+## Recipes (4)
 
+- [Aloo chaat (Indiase aardappelsalade)](../../catalogue/recipes/nl/aloo-chaat-indiase-aardappelsalade.md)
 - [Deep Fried Chiles Stuffed with Potato (Mirchi Bada)](../../catalogue/recipes/d/deep-fried-chiles-stuffed-with-potato-mirchi-bada.md)
 - [Bread Filled with Potato Curry (Pani Puri)](../../catalogue/recipes/b/bread-filled-with-potato-curry-pani-puri.md)
 - [Papri Chaat (Crispy Indian Snack with Potato)](../../catalogue/recipes/p/papri-chaat-crispy-indian-snack-with-potato.md)

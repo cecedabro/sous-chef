@@ -25,15 +25,18 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[stock](../ingredients/stock.md)**: 5 of our 26 recipes with ham have it, 13.9 times as often as by chance
-- **[mustard](../ingredients/mustard.md)**: 3 of our 26 recipes with ham have it, 12.5 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 4 of our 26 recipes with ham have it, 12.0 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 26 recipes with ham have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 26 recipes with ham have it, 5.9 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 4 of our 26 recipes with ham have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 26 recipes with ham have it, 4.2 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 26 recipes with ham have it, 2.8 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 26 recipes with ham have it, 2.6 times as often as by chance
+- **[endive](../ingredients/endive.md)**: 3 of our 42 recipes with ham have it, 30.3 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 42 recipes with ham have it, 10.8 times as often as by chance
+- **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 42 recipes with ham have it, 10.8 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 7 of our 42 recipes with ham have it, 10.5 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 42 recipes with ham have it, 9.2 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 9 of our 42 recipes with ham have it, 8.2 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 8 of our 42 recipes with ham have it, 7.1 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 4 of our 42 recipes with ham have it, 6.7 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 6 of our 42 recipes with ham have it, 6.2 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 3 of our 42 recipes with ham have it, 5.5 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 42 recipes with ham have it, 5.3 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 7 of our 42 recipes with ham have it, 4.7 times as often as by chance
 - **[emmental](../ingredients/emmental.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[tomato soup](../ingredients/tomato-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
@@ -56,7 +59,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ham), CC BY
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 5 of 138 recipes
+- [italian](../cuisines/italian.md): in 5 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -104,16 +107,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/ham-meat](https://www.britannica.com/topic/ham-meat)
 
-## Recipes (26)
+## Recipes (42)
 
+- [Banaan met ardennerham](../../catalogue/recipes/nl/banaan-met-ardennerham.md)
 - [Christmas Ham](../../catalogue/recipes/c/christmas-ham.md)
 - [Ham Sauce (Historic)](../../catalogue/recipes/h/ham-sauce-historic.md)
+- [Tosti](../../catalogue/recipes/nl/tosti.md)
 - [Hutspot (Dutch Mashed Vegetables)](../../catalogue/recipes/h/hutspot-dutch-mashed-vegetables.md)
 - [Habas con Jamon (Broad Beans with Ham)](../../catalogue/recipes/h/habas-con-jamon-broad-beans-with-ham.md)
 - [Muffuletta Sandwich](../../catalogue/recipes/m/muffuletta-sandwich.md)
-- [Rice and Cabbage Minestrone](../../catalogue/recipes/r/rice-and-cabbage-minestrone.md)
-- [Ham Sauce (Modern)](../../catalogue/recipes/h/ham-sauce-modern.md)
-- [Instant Pot Beans](../../catalogue/recipes/i/instant-pot-beans.md)
+- [Witlof uit de oven](../../catalogue/recipes/nl/witlof-uit-de-oven.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

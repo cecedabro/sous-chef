@@ -4,8 +4,8 @@
 
 ## Goes with
 
-- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 6 recipes with hickory smoke powder have it, 21.1 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 3 of our 6 recipes with hickory smoke powder have it, 16.4 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 6 recipes with hickory smoke powder have it, 23.8 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 3 of our 6 recipes with hickory smoke powder have it, 18.8 times as often as by chance
 
 ## In spice mixes and flavour bases
 
@@ -13,7 +13,7 @@
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 

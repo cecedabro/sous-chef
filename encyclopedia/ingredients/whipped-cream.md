@@ -20,18 +20,18 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[raspberry jam](../ingredients/raspberry-jam.md)**: 3 of our 22 recipes with whipped cream have it, 62.6 times as often as by chance
-- **[chocolate syrup](../ingredients/chocolate-syrup.md)**: 3 of our 22 recipes with whipped cream have it, 62.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[ice cream](../ingredients/ice-cream.md)**: 5 of our 22 recipes with whipped cream have it, 55.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 22 recipes with whipped cream have it, 55.7 times as often as by chance
-- **[strawberry](../ingredients/strawberry.md)**: 5 of our 22 recipes with whipped cream have it, 33.4 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 4 of our 22 recipes with whipped cream have it, 11.3 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 22 recipes with whipped cream have it, 5.7 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 22 recipes with whipped cream have it, 3.7 times as often as by chance
+- **[raspberry jam](../ingredients/raspberry-jam.md)**: 3 of our 22 recipes with whipped cream have it, 72.3 times as often as by chance
+- **[chocolate syrup](../ingredients/chocolate-syrup.md)**: 3 of our 22 recipes with whipped cream have it, 72.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[ice cream](../ingredients/ice-cream.md)**: 5 of our 22 recipes with whipped cream have it, 53.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 22 recipes with whipped cream have it, 48.2 times as often as by chance
+- **[strawberry](../ingredients/strawberry.md)**: 5 of our 22 recipes with whipped cream have it, 29.2 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 4 of our 22 recipes with whipped cream have it, 11.9 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 22 recipes with whipped cream have it, 5.9 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 22 recipes with whipped cream have it, 3.4 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 5 of our 22 recipes with whipped cream have it, 2.0 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 22 recipes with whipped cream have it, 1.8 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 22 recipes with whipped cream have it, 1.6 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 7 of our 22 recipes with whipped cream have it, 1.6 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 22 recipes with whipped cream have it, 1.7 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 7 of our 22 recipes with whipped cream have it, 1.6 times as often as by chance
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[coffee](../ingredients/coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

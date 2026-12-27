@@ -12,13 +12,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[rosemary](../ingredients/rosemary.md)**: 5 of our 16 recipes with sage have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[celery](../ingredients/celery.md)**: 4 of our 16 recipes with sage have it, 7.5 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 3 of our 16 recipes with sage have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[garlic powder](../ingredients/garlic-powder.md)**: 3 of our 16 recipes with sage have it, 6.2 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 4 of our 16 recipes with sage have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[carrot](../ingredients/carrot.md)**: 4 of our 16 recipes with sage have it, 4.2 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 16 recipes with sage have it, 2.0 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 7 of our 18 recipes with sage have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[cream cheese](../ingredients/cream-cheese.md)**: 3 of our 18 recipes with sage have it, 10.9 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 4 of our 18 recipes with sage have it, 6.3 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 3 of our 18 recipes with sage have it, 6.3 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 3 of our 18 recipes with sage have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[thyme](../ingredients/thyme.md)**: 4 of our 18 recipes with sage have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[carrot](../ingredients/carrot.md)**: 4 of our 18 recipes with sage have it, 3.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 18 recipes with sage have it, 1.9 times as often as by chance
 - **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[cornbread](../ingredients/cornbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
@@ -88,16 +89,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_33867](http://aims.fao.org/aos/agrovoc/c_33867) · [Britannica plant/sage-plant](https://www.britannica.com/plant/sage-plant) · [GBIF 2927004](https://www.gbif.org/species/2927004) · [NCBI taxonomy 38868](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=38868) · [World Flora Online wfo-0000301765](https://www.worldfloraonline.org/taxon/wfo-0000301765)
 
-## Recipes (16)
+## Recipes (18)
 
 - [Hawthorn Tea](../../catalogue/recipes/h/hawthorn-tea.md)
+- [Herinnering aan het bos](../../catalogue/recipes/nl/herinnering-aan-het-bos.md)
 - [Stuffing](../../catalogue/recipes/s/stuffing.md)
 - [Cheese Spread on French Bread](../../catalogue/recipes/c/cheese-spread-on-french-bread.md)
 - [Cheesy Mascarpone Cornbread Stuffing](../../catalogue/recipes/c/cheesy-mascarpone-cornbread-stuffing.md)
 - [Bulk Sausage](../../catalogue/recipes/b/bulk-sausage.md)
 - [Holiday Stuffing](../../catalogue/recipes/h/holiday-stuffing.md)
 - [Honey Apple Glazed Pork](../../catalogue/recipes/h/honey-apple-glazed-pork.md)
-- [Italian Seasoning](../../catalogue/recipes/i/italian-seasoning.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

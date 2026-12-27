@@ -16,39 +16,40 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 5 of our 136 recipes with nutmeg have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[suet](../ingredients/suet.md)**: 4 of our 136 recipes with nutmeg have it, 13.5 times as often as by chance
-- **[coffee](../ingredients/coffee.md)**: 3 of our 136 recipes with nutmeg have it, 13.5 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 7 of our 136 recipes with nutmeg have it, 13.5 times as often as by chance
-- **[wine](../ingredients/wine.md)**: 3 of our 136 recipes with nutmeg have it, 11.6 times as often as by chance
-- **[veal](../ingredients/veal.md)**: 3 of our 136 recipes with nutmeg have it, 11.6 times as often as by chance
-- **[cider](../ingredients/cider.md)**: 3 of our 136 recipes with nutmeg have it, 11.6 times as often as by chance
-- **[allspice](../ingredients/allspice.md)**: 16 of our 136 recipes with nutmeg have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[orange zest](../ingredients/orange-zest.md)**: 8 of our 136 recipes with nutmeg have it, 8.6 times as often as by chance
-- **[brandy](../ingredients/brandy.md)**: 5 of our 136 recipes with nutmeg have it, 7.1 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 26 of our 136 recipes with nutmeg have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[mace](../ingredients/mace.md)**: 4 of our 136 recipes with nutmeg have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 5 of our 172 recipes with nutmeg have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[suet](../ingredients/suet.md)**: 4 of our 172 recipes with nutmeg have it, 12.3 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 7 of our 172 recipes with nutmeg have it, 12.3 times as often as by chance
+- **[coffee](../ingredients/coffee.md)**: 3 of our 172 recipes with nutmeg have it, 12.3 times as often as by chance
+- **[gruyère](../ingredients/gruyere.md)**: 5 of our 172 recipes with nutmeg have it, 11.2 times as often as by chance
+- **[cider](../ingredients/cider.md)**: 3 of our 172 recipes with nutmeg have it, 10.6 times as often as by chance
+- **[beef bone](../ingredients/beef-bone.md)**: 3 of our 172 recipes with nutmeg have it, 9.2 times as often as by chance
+- **[allspice](../ingredients/allspice.md)**: 17 of our 172 recipes with nutmeg have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[veal](../ingredients/veal.md)**: 3 of our 172 recipes with nutmeg have it, 8.2 times as often as by chance
+- **[bouquet garni](../ingredients/bouquet-garni.md)**: 3 of our 172 recipes with nutmeg have it, 8.2 times as often as by chance
+- **[applesauce](../ingredients/applesauce.md)**: 3 of our 172 recipes with nutmeg have it, 8.2 times as often as by chance
+- **[orange zest](../ingredients/orange-zest.md)**: 8 of our 172 recipes with nutmeg have it, 7.9 times as often as by chance
 - **[pumpkin](../ingredients/pumpkin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
-- **[bay leaf](../ingredients/bay-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 8 of our own recipes
+- **[bay leaf](../ingredients/bay-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 9 of our own recipes
 - **[apple cider](../ingredients/apple-cider.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[cake flour](../ingredients/cake-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
-- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [nutmeg](../ingredients/nutmeg.md): 19 recipes
-- [allspice](../ingredients/allspice.md) + [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md): 14 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [nutmeg](../ingredients/nutmeg.md): 21 recipes
+- [allspice](../ingredients/allspice.md) + [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md): 15 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md) + [vanilla extract](../ingredients/vanilla-extract.md): 13 recipes
-- [allspice](../ingredients/allspice.md) + [cloves](../ingredients/cloves.md) + [nutmeg](../ingredients/nutmeg.md): 8 recipes
-- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md): 7 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [lemon juice](../ingredients/lemon-juice.md) + [nutmeg](../ingredients/nutmeg.md): 7 recipes
+- [allspice](../ingredients/allspice.md) + [cloves](../ingredients/cloves.md) + [nutmeg](../ingredients/nutmeg.md): 9 recipes
+- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md): 9 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [ground ginger](../ingredients/ground-ginger.md) + [nutmeg](../ingredients/nutmeg.md): 7 recipes
 
 ## In spice mixes and flavour bases
 
-[Advieh](../mixes/w-advieh.md), [Baharat](../mixes/w-baharat.md), [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md), [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Curry paste](../mixes/w-curry-paste.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Mixed spice](../mixes/w-mixed-spice.md), [Mulling spices](../mixes/w-mulling-spices.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Powder-douce](../mixes/w-powder-douce.md), [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md), [Quatre épices](../mixes/w-quatre-epices.md), [Qâlat daqqa](../mixes/w-qalat-daqqa.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Sweetened Mulling Spice Mix](../mixes/s-sweetened-mulling-spice-mix.md)
+[Advieh](../mixes/w-advieh.md), [Baharat](../mixes/w-baharat.md), [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md), [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Curry paste](../mixes/w-curry-paste.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Mixed spice](../mixes/w-mixed-spice.md), [Mulling spices](../mixes/w-mulling-spices.md), [Niter kibbeh](../mixes/nl-niter-kibbeh.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Powder-douce](../mixes/w-powder-douce.md), [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md), [Quatre épices](../mixes/w-quatre-epices.md), [Qâlat daqqa](../mixes/w-qalat-daqqa.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Speculaaskruiden](../mixes/nl-speculaaskruiden.md), [Sweetened Mulling Spice Mix](../mixes/s-sweetened-mulling-spice-mix.md)
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 7 of 77 recipes
+- [dutch](../cuisines/dutch.md): in 7 of 50 recipes
+- [french](../cuisines/french.md): in 10 of 94 recipes
 
 ## Nutrition per 100 g
 
@@ -93,16 +94,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_23169](http://aims.fao.org/aos/agrovoc/c_23169) · [Britannica topic/nutmeg](https://www.britannica.com/topic/nutmeg)
 
-## Recipes (136)
+## Recipes (172)
 
 - [Eggnog Milkshake (Vegan)](../../catalogue/recipes/e/eggnog-milkshake-vegan.md)
 - [Cream of Duck and Mushroom Soup](../../catalogue/recipes/c/cream-of-duck-and-mushroom-soup.md)
 - [Gurudi (Nigerian Coconut Biscuit)](../../catalogue/recipes/g/gurudi-nigerian-coconut-biscuit.md)
+- [Gekookte broccoli](../../catalogue/recipes/nl/gekookte-broccoli.md)
+- [Gekookte spruitjes](../../catalogue/recipes/nl/gekookte-spruitjes.md)
+- [Soepbal](../../catalogue/recipes/nl/soepbal.md)
 - [Mashed Potatoes](../../catalogue/recipes/m/mashed-potatoes.md)
-- [Sweet Elderflower Kefir](../../catalogue/recipes/s/sweet-elderflower-kefir.md)
-- [Swiss Pudding](../../catalogue/recipes/s/swiss-pudding.md)
-- [American Alfredo Sauce](../../catalogue/recipes/a/american-alfredo-sauce.md)
-- [Basic Mulling Spice](../../catalogue/recipes/b/basic-mulling-spice.md)
+- [Andijvierolletjes met rookspek](../../catalogue/recipes/nl/andijvierolletjes-met-rookspek.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

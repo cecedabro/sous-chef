@@ -12,7 +12,7 @@ Food. [Wikipedia](https://en.wikipedia.org/wiki/Cracker_%28food%29) · [Nederlan
 
 ## Goes with
 
-- **[potato](../ingredients/potato.md)**: 3 of our 10 recipes with cracker have it, 4.8 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 3 of our 10 recipes with cracker have it, 4.4 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 3 of our 10 recipes with cracker have it, 1.5 times as often as by chance
 - **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -27,7 +27,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cracker), C
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 5 of 463 recipes
+- [american](../cuisines/american.md): in 5 of 473 recipes
 
 ## Nutrition per 100 g
 

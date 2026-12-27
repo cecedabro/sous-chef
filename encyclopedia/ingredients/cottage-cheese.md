@@ -20,9 +20,9 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Goes with
 
-- **[ricotta](../ingredients/ricotta.md)**: 5 of our 15 recipes with cottage cheese have it, 43.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 15 recipes with cottage cheese have it, 19.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[parmesan](../ingredients/parmesan.md)**: 6 of our 15 recipes with cottage cheese have it, 14.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[ricotta](../ingredients/ricotta.md)**: 5 of our 15 recipes with cottage cheese have it, 48.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 15 recipes with cottage cheese have it, 19.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[parmesan](../ingredients/parmesan.md)**: 6 of our 15 recipes with cottage cheese have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[sour cream](../ingredients/sour-cream.md)**: 3 of our 15 recipes with cottage cheese have it, 10.1 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 10 of our 15 recipes with cottage cheese have it, 3.4 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 3 of our 15 recipes with cottage cheese have it, 2.4 times as often as by chance
@@ -48,7 +48,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cottage_Che
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 4 of 138 recipes
+- [italian](../cuisines/italian.md): in 4 of 163 recipes
 
 ## Nutrition per 100 g
 

@@ -12,13 +12,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[fennel seed](../ingredients/fennel-seed.md)**: 4 of our 11 recipes with star anise have it, 121.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cloves](../ingredients/cloves.md)**: 7 of our 11 recipes with star anise have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 11 recipes with star anise have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[cinnamon](../ingredients/cinnamon.md)**: 8 of our 11 recipes with star anise have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[ginger](../ingredients/ginger.md)**: 4 of our 11 recipes with star anise have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 11 recipes with star anise have it, 7.3 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 11 recipes with star anise have it, 4.5 times as often as by chance
+- **[fennel seed](../ingredients/fennel-seed.md)**: 4 of our 12 recipes with star anise have it, 128.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cloves](../ingredients/cloves.md)**: 7 of our 12 recipes with star anise have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 12 recipes with star anise have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[cinnamon](../ingredients/cinnamon.md)**: 9 of our 12 recipes with star anise have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[ginger](../ingredients/ginger.md)**: 4 of our 12 recipes with star anise have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 12 recipes with star anise have it, 7.3 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 3 of our 12 recipes with star anise have it, 6.3 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 3 of our 12 recipes with star anise have it, 4.4 times as often as by chance
 - **[fennel](../ingredients/fennel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[rock sugar](../ingredients/rock-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -47,7 +48,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 180 recipes
+- [indian](../cuisines/indian.md): in 3 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -57,16 +58,16 @@ Not known: no clear match in our nutrition tables.
 
 [GBIF 2889756](https://www.gbif.org/species/2889756) · [NCBI taxonomy 124778](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=124778) · [Plants For A Future Illicium verum](https://pfaf.org/user/Plant.aspx?LatinName=Illicium%20verum) · [World Flora Online wfo-0000730107](https://www.worldfloraonline.org/taxon/wfo-0000730107)
 
-## Recipes (11)
+## Recipes (12)
 
 - [Homemade Five-Spice Powder](../../catalogue/recipes/h/homemade-five-spice-powder.md)
+- [Appelmoes](../../catalogue/recipes/nl/appelmoes.md)
 - [Lemon Pickle II](../../catalogue/recipes/l/lemon-pickle-ii.md)
 - [Hongshao Rou (Red Braised Pork Belly)](../../catalogue/recipes/h/hongshao-rou-red-braised-pork-belly.md)
 - [Pork Spare Rib Soup (Bah Kut Teh)](../../catalogue/recipes/p/pork-spare-rib-soup-bah-kut-teh.md)
 - [Indian Baked Yoghurt with Saffron and Cardamom](../../catalogue/recipes/i/indian-baked-yoghurt-with-saffron-and-cardamom.md)
 - [Asian Grilled Duck Breasts](../../catalogue/recipes/a/asian-grilled-duck-breasts.md)
 - [Pepper Soda](../../catalogue/recipes/p/pepper-soda.md)
-- [Italian Mulled Wine](../../catalogue/recipes/i/italian-mulled-wine.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

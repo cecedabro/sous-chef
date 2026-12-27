@@ -28,22 +28,22 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[ketchup](../ingredients/ketchup.md)**: 6 of our 34 recipes with mustard have it, 13.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[lettuce](../ingredients/lettuce.md)**: 4 of our 34 recipes with mustard have it, 13.1 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 3 of our 34 recipes with mustard have it, 12.5 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 5 of our 34 recipes with mustard have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[bread](../ingredients/bread.md)**: 4 of our 34 recipes with mustard have it, 10.8 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 3 of our 34 recipes with mustard have it, 8.3 times as often as by chance
-- **[vinegar](../ingredients/vinegar.md)**: 6 of our 34 recipes with mustard have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 4 of our 34 recipes with mustard have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[cheddar](../ingredients/cheddar.md)**: 3 of our 34 recipes with mustard have it, 5.6 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 4 of our 34 recipes with mustard have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 34 recipes with mustard have it, 4.9 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 34 recipes with mustard have it, 4.6 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[ketchup](../ingredients/ketchup.md)**: 9 of our 55 recipes with mustard have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 13 of our 55 recipes with mustard have it, 11.3 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 5 of our 55 recipes with mustard have it, 9.9 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 4 of our 55 recipes with mustard have it, 9.3 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 5 of our 55 recipes with mustard have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[bread](../ingredients/bread.md)**: 5 of our 55 recipes with mustard have it, 8.2 times as often as by chance
+- **[vinegar](../ingredients/vinegar.md)**: 11 of our 55 recipes with mustard have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[ham](../ingredients/ham.md)**: 3 of our 55 recipes with mustard have it, 5.5 times as often as by chance
+- **[molasses](../ingredients/molasses.md)**: 3 of our 55 recipes with mustard have it, 5.1 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 55 recipes with mustard have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[cheddar](../ingredients/cheddar.md)**: 3 of our 55 recipes with mustard have it, 4.0 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 4 of our 55 recipes with mustard have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[bread roll](../ingredients/bread-roll.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[hot dog](../ingredients/hot-dog.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[bread roll](../ingredients/bread-roll.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[hot dog](../ingredients/hot-dog.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[pickle juice](../ingredients/pickle-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[barbecue rub](../ingredients/barbecue-rub.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
@@ -54,7 +54,10 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 ## In threes
 
 - [apple cider vinegar](../ingredients/apple-cider-vinegar.md) + [garlic powder](../ingredients/garlic-powder.md) + [mustard](../ingredients/mustard.md): 3 recipes
+- [carrot](../ingredients/carrot.md) + [mayonnaise](../ingredients/mayonnaise.md) + [mustard](../ingredients/mustard.md): 3 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [mustard](../ingredients/mustard.md): 3 recipes
+- [lemon juice](../ingredients/lemon-juice.md) + [mustard](../ingredients/mustard.md) + [vinegar](../ingredients/vinegar.md): 3 recipes
+- [lettuce](../ingredients/lettuce.md) + [mayonnaise](../ingredients/mayonnaise.md) + [mustard](../ingredients/mustard.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -65,10 +68,6 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 If you want to ensure maximum pungency and flavor when buying prepared mustard, look for an expiration date far in the future. After being opened or freshly prepared, mustard should be stored, covered, in the fridge. That said, mustard doesn't typically spoil, *per se*. It can turn brown and lose its flavor, and sometimes go rancid or otherwise oxidize, but it is very stable. If liquid separates out, just stir it back in.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mustard), CC BY-SA 4.0.
-
-## Cuisines that use it most
-
-- [american](../cuisines/american.md): in 7 of 463 recipes
 
 ## Nutrition per 100 g
 
@@ -111,16 +110,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/mustard](https://www.britannica.com/topic/mustard)
 
-## Recipes (34)
+## Recipes (55)
 
 - [Christmas Ham](../../catalogue/recipes/c/christmas-ham.md)
+- [Hotdog](../../catalogue/recipes/nl/hotdog.md)
 - [Brown Sauce (Hartshorne)](../../catalogue/recipes/b/brown-sauce-hartshorne.md)
-- [Rabbit with Abbey Beer (Konijn met Paterbier)](../../catalogue/recipes/r/rabbit-with-abbey-beer-konijn-met-paterbier.md)
-- [Shashlik (Russian Skewered Meat)](../../catalogue/recipes/s/shashlik-russian-skewered-meat.md)
-- [Tartar Sauce](../../catalogue/recipes/t/tartar-sauce.md)
-- [Grilled Ribeye Steak](../../catalogue/recipes/g/grilled-ribeye-steak.md)
-- [Sydney Smith's Salad Dressing](../../catalogue/recipes/s/sydney-smith-s-salad-dressing.md)
-- [Deviled Eggs](../../catalogue/recipes/d/deviled-eggs.md)
+- [Aardappelsalade](../../catalogue/recipes/nl/aardappelsalade.md)
+- [Eiersalade](../../catalogue/recipes/nl/eiersalade.md)
+- [Groninger mosterdsoep](../../catalogue/recipes/nl/groninger-mosterdsoep.md)
+- [Mayonaise](../../catalogue/recipes/nl/mayonaise.md)
+- [Patatas bravas](../../catalogue/recipes/nl/patatas-bravas.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

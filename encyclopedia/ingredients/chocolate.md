@@ -17,23 +17,23 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 22 recipes with chocolate have it, 14.6 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 22 recipes with chocolate have it, 10.9 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 22 recipes with chocolate have it, 9.3 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 5 of our 22 recipes with chocolate have it, 8.3 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 22 recipes with chocolate have it, 6.9 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 22 recipes with chocolate have it, 5.6 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 22 recipes with chocolate have it, 4.3 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 22 recipes with chocolate have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 22 recipes with chocolate have it, 4.1 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 9 of our 22 recipes with chocolate have it, 2.1 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 22 recipes with chocolate have it, 1.6 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 4 of our 22 recipes with chocolate have it, 1.6 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 33 recipes with chocolate have it, 17.5 times as often as by chance
+- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 33 recipes with chocolate have it, 9.9 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 33 recipes with chocolate have it, 7.1 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 33 recipes with chocolate have it, 7.0 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 5 of our 33 recipes with chocolate have it, 5.9 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 33 recipes with chocolate have it, 5.9 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 10 of our 33 recipes with chocolate have it, 4.8 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 33 recipes with chocolate have it, 4.6 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 3 of our 33 recipes with chocolate have it, 4.5 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 33 recipes with chocolate have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 33 recipes with chocolate have it, 3.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 15 of our 33 recipes with chocolate have it, 2.3 times as often as by chance
 - **[cocoa mass](../ingredients/cocoa-mass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[glucose syrup](../ingredients/glucose-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[hazelnut paste](../ingredients/hazelnut-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[corn syrup](../ingredients/corn-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
@@ -92,16 +92,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_1582](http://aims.fao.org/aos/agrovoc/c_1582) · [Britannica topic/chocolate](https://www.britannica.com/topic/chocolate) · [FoodOn 03307240](http://purl.obolibrary.org/obo/FOODON_03307240)
 
-## Recipes (22)
+## Recipes (33)
 
 - [Tofu Chocolate Mousse](../../catalogue/recipes/t/tofu-chocolate-mousse.md)
 - [Chocolate Milk](../../catalogue/recipes/c/chocolate-milk.md)
 - [Chocolate Milkshake](../../catalogue/recipes/c/chocolate-milkshake.md)
+- [Chocolademousse](../../catalogue/recipes/nl/chocolademousse.md)
 - [Chocolate Sauce](../../catalogue/recipes/c/chocolate-sauce.md)
 - [Crème Fraîche Chocolate Sauce](../../catalogue/recipes/c/creme-fraiche-chocolate-sauce.md)
 - [Flourless Chocolate Cake](../../catalogue/recipes/f/flourless-chocolate-cake.md)
 - [Modeling Chocolate](../../catalogue/recipes/m/modeling-chocolate.md)
-- [Chocolate and Nut Covered Strawberries](../../catalogue/recipes/c/chocolate-and-nut-covered-strawberries.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

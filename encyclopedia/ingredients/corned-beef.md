@@ -24,8 +24,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 8 recipes with corned beef have it, 10.1 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 3 of our 8 recipes with corned beef have it, 6.0 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 8 recipes with corned beef have it, 10.9 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 3 of our 8 recipes with corned beef have it, 5.5 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 3 of our 8 recipes with corned beef have it, 1.9 times as often as by chance
 - **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.65); not in our own recipes
 - **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); in 1 of our own recipes

@@ -24,18 +24,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 33 recipes with lettuce have it, 66.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[black olive](../ingredients/black-olive.md)**: 5 of our 33 recipes with lettuce have it, 21.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 11 of our 33 recipes with lettuce have it, 18.6 times as often as by chance
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 33 recipes with lettuce have it, 17.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[cucumber](../ingredients/cucumber.md)**: 8 of our 33 recipes with lettuce have it, 16.8 times as often as by chance
-- **[mustard](../ingredients/mustard.md)**: 4 of our 33 recipes with lettuce have it, 13.1 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 4 of our 33 recipes with lettuce have it, 10.1 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 4 of our 33 recipes with lettuce have it, 9.7 times as often as by chance
-- **[bread](../ingredients/bread.md)**: 3 of our 33 recipes with lettuce have it, 8.3 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 4 of our 33 recipes with lettuce have it, 6.2 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 16 of our 33 recipes with lettuce have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cheddar](../ingredients/cheddar.md)**: 3 of our 33 recipes with lettuce have it, 5.8 times as often as by chance
+- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 39 recipes with lettuce have it, 65.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[black olive](../ingredients/black-olive.md)**: 6 of our 39 recipes with lettuce have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 39 recipes with lettuce have it, 19.2 times as often as by chance
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 39 recipes with lettuce have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 14 of our 39 recipes with lettuce have it, 17.1 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 39 recipes with lettuce have it, 13.0 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 8 of our 39 recipes with lettuce have it, 13.0 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 5 of our 39 recipes with lettuce have it, 9.9 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 4 of our 39 recipes with lettuce have it, 9.9 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 4 of our 39 recipes with lettuce have it, 9.5 times as often as by chance
+- **[bread](../ingredients/bread.md)**: 4 of our 39 recipes with lettuce have it, 9.3 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 4 of our 39 recipes with lettuce have it, 7.2 times as often as by chance
 - **[taco shell](../ingredients/taco-shell.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -43,7 +43,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[tortilla chips](../ingredients/tortilla-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[salsa](../ingredients/salsa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[turkey breast](../ingredients/turkey-breast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[rice vermicelli](../ingredients/rice-vermicelli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[rice vermicelli](../ingredients/rice-vermicelli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[croissant](../ingredients/croissant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[veggie burger](../ingredients/veggie-burger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[flour tortilla](../ingredients/flour-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
@@ -51,12 +51,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
+- [black olive](../ingredients/black-olive.md) + [lettuce](../ingredients/lettuce.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [cucumber](../ingredients/cucumber.md) + [lettuce](../ingredients/lettuce.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [lettuce](../ingredients/lettuce.md) + [mayonnaise](../ingredients/mayonnaise.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [lettuce](../ingredients/lettuce.md) + [mushroom](../ingredients/mushroom.md) + [tomato](../ingredients/tomato.md): 4 recipes
-- [black olive](../ingredients/black-olive.md) + [lettuce](../ingredients/lettuce.md) + [tomato](../ingredients/tomato.md): 3 recipes
+- [black olive](../ingredients/black-olive.md) + [cilantro](../ingredients/cilantro.md) + [lettuce](../ingredients/lettuce.md): 3 recipes
 - [cabbage](../ingredients/cabbage.md) + [cucumber](../ingredients/cucumber.md) + [lettuce](../ingredients/lettuce.md): 3 recipes
-- [cabbage](../ingredients/cabbage.md) + [lettuce](../ingredients/lettuce.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
 ## Choosing and keeping
 
@@ -68,8 +68,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lettuce), C
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 57 recipes
-- [american](../cuisines/american.md): in 7 of 463 recipes
+- [mexican](../cuisines/mexican.md): in 4 of 68 recipes
+- [american](../cuisines/american.md): in 7 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -116,7 +116,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/lettuce](https://www.britannica.com/plant/lettuce) · [GBIF 7403263](https://www.gbif.org/species/7403263) · [NCBI taxonomy 4236](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4236) · [Plants For A Future Lactuca sativa](https://pfaf.org/user/Plant.aspx?LatinName=Lactuca%20sativa) · [World Flora Online wfo-0000128816](https://www.worldfloraonline.org/taxon/wfo-0000128816)
 
-## Recipes (33)
+## Recipes (39)
 
 - [Choripán (Argentine Chorizo Sandwich)](../../catalogue/recipes/c/choripan-argentine-chorizo-sandwich.md)
 - [BLT Sandwich](../../catalogue/recipes/b/blt-sandwich.md)

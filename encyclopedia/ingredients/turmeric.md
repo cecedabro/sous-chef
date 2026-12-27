@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[split pea](../ingredients/split-pea.md)**: 4 of our 137 recipes with turmeric have it, 21.5 times as often as by chance
-- **[galangal](../ingredients/galangal.md)**: 3 of our 137 recipes with turmeric have it, 20.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[garlic paste](../ingredients/garlic-paste.md)**: 11 of our 137 recipes with turmeric have it, 19.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 10 of our 137 recipes with turmeric have it, 19.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 4 of our 137 recipes with turmeric have it, 17.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[berbere](../ingredients/berbere.md)**: 13 of our 137 recipes with turmeric have it, 15.8 times as often as by chance
-- **[ginger paste](../ingredients/ginger-paste.md)**: 9 of our 137 recipes with turmeric have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[garam masala](../ingredients/garam-masala.md)**: 18 of our 137 recipes with turmeric have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 18 of our 137 recipes with turmeric have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 23 of our 137 recipes with turmeric have it, 14.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[chile powder](../ingredients/chile-powder.md)**: 40 of our 137 recipes with turmeric have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
-- **[asafoetida](../ingredients/asafoetida.md)**: 14 of our 137 recipes with turmeric have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[garlic paste](../ingredients/garlic-paste.md)**: 11 of our 146 recipes with turmeric have it, 21.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 10 of our 146 recipes with turmeric have it, 20.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[galangal](../ingredients/galangal.md)**: 5 of our 146 recipes with turmeric have it, 20.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 4 of our 146 recipes with turmeric have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[berbere](../ingredients/berbere.md)**: 13 of our 146 recipes with turmeric have it, 17.2 times as often as by chance
+- **[split pea](../ingredients/split-pea.md)**: 4 of our 146 recipes with turmeric have it, 16.6 times as often as by chance
+- **[ginger paste](../ingredients/ginger-paste.md)**: 9 of our 146 recipes with turmeric have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 18 of our 146 recipes with turmeric have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[garam masala](../ingredients/garam-masala.md)**: 19 of our 146 recipes with turmeric have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 25 of our 146 recipes with turmeric have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[asafoetida](../ingredients/asafoetida.md)**: 14 of our 146 recipes with turmeric have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[chile powder](../ingredients/chile-powder.md)**: 41 of our 146 recipes with turmeric have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
@@ -43,22 +43,22 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
-- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 41 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 38 recipes
-- [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md) + [turmeric](../ingredients/turmeric.md): 29 recipes
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 42 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 40 recipes
+- [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md) + [turmeric](../ingredients/turmeric.md): 31 recipes
+- [cilantro](../ingredients/cilantro.md) + [coriander seed](../ingredients/coriander-seed.md) + [turmeric](../ingredients/turmeric.md): 27 recipes
 - [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md) + [turmeric](../ingredients/turmeric.md): 27 recipes
-- [cilantro](../ingredients/cilantro.md) + [coriander seed](../ingredients/coriander-seed.md) + [turmeric](../ingredients/turmeric.md): 26 recipes
 - [cilantro](../ingredients/cilantro.md) + [parsley](../ingredients/parsley.md) + [turmeric](../ingredients/turmeric.md): 26 recipes
 
 ## In spice mixes and flavour bases
 
-[Advieh](../mixes/w-advieh.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Buknu](../mixes/w-buknu.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Chana masala](../mixes/w-chana-masala.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Hawaij](../mixes/w-hawaij.md), [Kroeung](../mixes/w-kroeung.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Meat Masala](../mixes/m-meat-masala.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Tamil Spice Mix (Milagai Podi)](../mixes/t-tamil-spice-mix-milagai-podi.md), [Xawaash](../mixes/w-xawaash.md)
+[Advieh](../mixes/w-advieh.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Buknu](../mixes/w-buknu.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Chana masala](../mixes/w-chana-masala.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Hawaij](../mixes/w-hawaij.md), [Kroeung](../mixes/w-kroeung.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Meat Masala](../mixes/m-meat-masala.md), [Niter kibbeh](../mixes/nl-niter-kibbeh.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Tamil Spice Mix (Milagai Podi)](../mixes/t-tamil-spice-mix-milagai-podi.md), [Tex Mex kruidenmix](../mixes/nl-tex-mex-kruidenmix.md), [Xawaash](../mixes/w-xawaash.md)
 
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 19 of 36 recipes
-- [indian](../cuisines/indian.md): in 55 of 180 recipes
-- [indonesian](../cuisines/indonesian.md): in 3 of 26 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 20 of 39 recipes
+- [indian](../cuisines/indian.md): in 57 of 186 recipes
+- [indonesian](../cuisines/indonesian.md): in 5 of 36 recipes
 
 ## Nutrition per 100 g
 
@@ -104,7 +104,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_2034](http://aims.fao.org/aos/agrovoc/c_2034) · [Britannica plant/turmeric](https://www.britannica.com/plant/turmeric) · [GBIF 2757624](https://www.gbif.org/species/2757624) · [NCBI taxonomy 136217](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=136217) · [World Flora Online wfo-0000365771](https://www.worldfloraonline.org/taxon/wfo-0000365771)
 
-## Recipes (137)
+## Recipes (146)
 
 - [Khichdi (South Asian Rice and Lentils)](../../catalogue/recipes/k/khichdi-south-asian-rice-and-lentils.md)
 - [Langar Dal](../../catalogue/recipes/l/langar-dal.md)

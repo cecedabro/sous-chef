@@ -20,25 +20,25 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[bourbon](../ingredients/bourbon.md)**: 4 of our 27 recipes with pecan have it, 90.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 27 recipes with pecan have it, 34.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 27 recipes with pecan have it, 17.0 times as often as by chance
-- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 27 recipes with pecan have it, 11.9 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 10 of our 27 recipes with pecan have it, 6.7 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 11 of our 27 recipes with pecan have it, 5.6 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 5 of our 27 recipes with pecan have it, 5.0 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 3 of our 27 recipes with pecan have it, 4.8 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 6 of our 27 recipes with pecan have it, 3.7 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 27 recipes with pecan have it, 3.5 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 27 recipes with pecan have it, 3.4 times as often as by chance
-- **[baking soda](../ingredients/baking-soda.md)**: 3 of our 27 recipes with pecan have it, 3.1 times as often as by chance
+- **[bourbon](../ingredients/bourbon.md)**: 4 of our 27 recipes with pecan have it, 104.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 27 recipes with pecan have it, 39.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 27 recipes with pecan have it, 19.6 times as often as by chance
+- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 27 recipes with pecan have it, 12.1 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 10 of our 27 recipes with pecan have it, 7.6 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 11 of our 27 recipes with pecan have it, 6.4 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 5 of our 27 recipes with pecan have it, 5.2 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 3 of our 27 recipes with pecan have it, 4.4 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 6 of our 27 recipes with pecan have it, 4.1 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 27 recipes with pecan have it, 3.6 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 3 of our 27 recipes with pecan have it, 3.6 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 27 recipes with pecan have it, 3.2 times as often as by chance
 - **[mace](../ingredients/mace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[caramel sauce](../ingredients/caramel-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 14 of 463 recipes
+- [american](../cuisines/american.md): in 14 of 473 recipes
 
 ## Nutrition per 100 g
 

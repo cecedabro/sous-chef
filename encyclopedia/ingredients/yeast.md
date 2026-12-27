@@ -12,30 +12,29 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[black cumin](../ingredients/black-cumin.md)**: 3 of our 38 recipes with yeast have it, 72.5 times as often as by chance
-- **[semolina](../ingredients/semolina.md)**: 3 of our 38 recipes with yeast have it, 11.2 times as often as by chance
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 38 recipes with yeast have it, 9.4 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 4 of our 38 recipes with yeast have it, 4.5 times as often as by chance
-- **[egg white](../ingredients/egg-white.md)**: 3 of our 38 recipes with yeast have it, 4.1 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 5 of our 38 recipes with yeast have it, 3.6 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 38 recipes with yeast have it, 3.3 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 14 of our 38 recipes with yeast have it, 3.3 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 22 of our 38 recipes with yeast have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[baking powder](../ingredients/baking-powder.md)**: 5 of our 38 recipes with yeast have it, 2.2 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 38 recipes with yeast have it, 1.9 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 38 recipes with yeast have it, 1.6 times as often as by chance
-- **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
+- **[black cumin](../ingredients/black-cumin.md)**: 3 of our 54 recipes with yeast have it, 58.9 times as often as by chance
+- **[bread flour](../ingredients/bread-flour.md)**: 3 of our 54 recipes with yeast have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 54 recipes with yeast have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[semolina](../ingredients/semolina.md)**: 3 of our 54 recipes with yeast have it, 9.1 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 54 recipes with yeast have it, 6.7 times as often as by chance
+- **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 54 recipes with yeast have it, 5.7 times as often as by chance
+- **[molasses](../ingredients/molasses.md)**: 3 of our 54 recipes with yeast have it, 5.2 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 6 of our 54 recipes with yeast have it, 4.4 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 25 of our 54 recipes with yeast have it, 4.1 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 7 of our 54 recipes with yeast have it, 3.6 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 37 of our 54 recipes with yeast have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[egg white](../ingredients/egg-white.md)**: 3 of our 54 recipes with yeast have it, 3.1 times as often as by chance
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[irish moss](../ingredients/irish-moss.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[malt extract](../ingredients/malt-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[milk powder](../ingredients/milk-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[buttermilk](../ingredients/buttermilk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[sourdough starter](../ingredients/sourdough-starter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[millet flour](../ingredients/millet-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ascorbic acid](../ingredients/ascorbic-acid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[barley flour](../ingredients/barley-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -76,16 +75,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica science/yeast-fungus](https://www.britannica.com/science/yeast-fungus)
 
-## Recipes (38)
+## Recipes (54)
 
 - [Preparing Yeast](../../catalogue/recipes/p/preparing-yeast.md)
 - [Duonos Gira (Lithuanian Rye Drink)](../../catalogue/recipes/d/duonos-gira-lithuanian-rye-drink.md)
 - [No-Knead Bread](../../catalogue/recipes/n/no-knead-bread.md)
+- [Bruinbrood](../../catalogue/recipes/nl/bruinbrood.md)
 - [Saj Bread III](../../catalogue/recipes/s/saj-bread-iii.md)
 - [Taboon Bread](../../catalogue/recipes/t/taboon-bread.md)
 - [Cheese and Bacon Rolls](../../catalogue/recipes/c/cheese-and-bacon-rolls.md)
 - [Chocolate and Banana Bread](../../catalogue/recipes/c/chocolate-and-banana-bread.md)
-- [Kubaneh (Yemenite Pull-Apart Bread)](../../catalogue/recipes/k/kubaneh-yemenite-pull-apart-bread.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

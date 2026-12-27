@@ -5,7 +5,8 @@ converted by a script, not written by an AI. Only the README pages, [safety.md](
 
 | Part | How many |
 |---|---|
-| Recipes | 3,699: 1,500 quality A, 1,736 B, 463 C |
+| Recipes in Dutch | 570, in [recipes/nl/](recipes/nl/). Made by `python3 -m pipeline build` from [the Dutch cookbook](../data/sources/dutch-cookbook/source.yaml); never edit them by hand |
+| Recipes in English | 3,699: 1,500 quality A, 1,736 B, 463 C |
 | Dishes | 5,138 described, 2,207 of them with a longer text |
 | Cuisines | 135, 128 with background text |
 | Ingredients | 661 pages |

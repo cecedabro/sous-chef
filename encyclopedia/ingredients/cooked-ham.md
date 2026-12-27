@@ -16,6 +16,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
+- **[egg](../ingredients/egg.md)**: 3 of our 6 recipes with cooked ham have it, 2.5 times as often as by chance
 - **[emmental](../ingredients/emmental.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -66,12 +67,13 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (5)
+## Recipes (6)
 
 - [Sincronizada (Fried Ham and Cheese Tortilla Sandwich)](../../catalogue/recipes/s/sincronizada-fried-ham-and-cheese-tortilla-sandwich.md)
 - [Crotopo Soup](../../catalogue/recipes/c/crotopo-soup.md)
 - [Baked Brunch Omelet](../../catalogue/recipes/b/baked-brunch-omelet.md)
 - [Denver Omelet](../../catalogue/recipes/d/denver-omelet.md)
+- [Ovenschotel van fusili en kaas](../../catalogue/recipes/nl/ovenschotel-van-fusili-en-kaas.md)
 - [Jambalaya II](../../catalogue/recipes/j/jambalaya-ii.md)
 
 ---

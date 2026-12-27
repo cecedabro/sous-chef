@@ -70,9 +70,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/Gorgonzola-cheese](https://www.britannica.com/topic/Gorgonzola-cheese) · [FoodOn 03303502](http://purl.obolibrary.org/obo/FOODON_03303502)
 
-## Recipes (1)
+## Recipes (2)
 
 - [Four Cheese Pizza](../../catalogue/recipes/f/four-cheese-pizza.md)
+- [Roze pasta](../../catalogue/recipes/nl/roze-pasta.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

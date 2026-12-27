@@ -16,13 +16,13 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 30 recipes with evaporated milk have it, 8.3 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 3 of our 30 recipes with evaporated milk have it, 6.7 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 10 of our 30 recipes with evaporated milk have it, 4.6 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 30 recipes with evaporated milk have it, 2.7 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 4 of our 30 recipes with evaporated milk have it, 2.1 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 30 recipes with evaporated milk have it, 2.0 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 11 of our 30 recipes with evaporated milk have it, 1.9 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 31 recipes with evaporated milk have it, 9.3 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 3 of our 31 recipes with evaporated milk have it, 7.1 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 10 of our 31 recipes with evaporated milk have it, 5.1 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 31 recipes with evaporated milk have it, 2.4 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 31 recipes with evaporated milk have it, 2.0 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 4 of our 31 recipes with evaporated milk have it, 1.9 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 11 of our 31 recipes with evaporated milk have it, 1.8 times as often as by chance
 - **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[whole wheat pasta](../ingredients/whole-wheat-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -74,16 +74,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/evaporated-milk](https://www.britannica.com/topic/evaporated-milk)
 
-## Recipes (30)
+## Recipes (31)
 
 - [Halo-Halo (Filipino Layered Dessert)](../../catalogue/recipes/h/halo-halo-filipino-layered-dessert.md)
 - [Nigerian Tea (Hot Chocolate)](../../catalogue/recipes/n/nigerian-tea-hot-chocolate.md)
 - [Akamu (Nigerian Pudding)](../../catalogue/recipes/a/akamu-nigerian-pudding.md)
+- [Chocolademelk](../../catalogue/recipes/nl/chocolademelk.md)
 - [Spanish Flan](../../catalogue/recipes/s/spanish-flan.md)
 - [Tres Leches Cake II](../../catalogue/recipes/t/tres-leches-cake-ii.md)
 - [Champorado (Chocolate Rice Porridge)](../../catalogue/recipes/c/champorado-chocolate-rice-porridge.md)
 - [Flan de Queso (Cream Cheese Flan)](../../catalogue/recipes/f/flan-de-queso-cream-cheese-flan.md)
-- [Vanilla Fudge II](../../catalogue/recipes/v/vanilla-fudge-ii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

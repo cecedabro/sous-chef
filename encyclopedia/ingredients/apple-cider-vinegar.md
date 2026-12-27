@@ -16,21 +16,21 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[pork ribs](../ingredients/pork-ribs.md)**: 7 of our 77 recipes with apple cider vinegar have it, 30.4 times as often as by chance
-- **[apple cider](../ingredients/apple-cider.md)**: 6 of our 77 recipes with apple cider vinegar have it, 28.6 times as often as by chance
-- **[pork loin](../ingredients/pork-loin.md)**: 9 of our 77 recipes with apple cider vinegar have it, 25.3 times as often as by chance
-- **[pork chop](../ingredients/pork-chop.md)**: 4 of our 77 recipes with apple cider vinegar have it, 23.9 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 16 of our 77 recipes with apple cider vinegar have it, 18.2 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 12 of our 77 recipes with apple cider vinegar have it, 14.7 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 23 of our 77 recipes with apple cider vinegar have it, 13.7 times as often as by chance
-- **[ice](../ingredients/ice.md)**: 10 of our 77 recipes with apple cider vinegar have it, 11.6 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 11 of our 77 recipes with apple cider vinegar have it, 10.7 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 26 of our 77 recipes with apple cider vinegar have it, 9.0 times as often as by chance
-- **[maple syrup](../ingredients/maple-syrup.md)**: 5 of our 77 recipes with apple cider vinegar have it, 8.5 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 7 of our 77 recipes with apple cider vinegar have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[pork ribs](../ingredients/pork-ribs.md)**: 7 of our 81 recipes with apple cider vinegar have it, 33.3 times as often as by chance
+- **[apple cider](../ingredients/apple-cider.md)**: 6 of our 81 recipes with apple cider vinegar have it, 31.4 times as often as by chance
+- **[pork loin](../ingredients/pork-loin.md)**: 9 of our 81 recipes with apple cider vinegar have it, 26.2 times as often as by chance
+- **[pork chop](../ingredients/pork-chop.md)**: 4 of our 81 recipes with apple cider vinegar have it, 26.2 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 16 of our 81 recipes with apple cider vinegar have it, 19.9 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 23 of our 81 recipes with apple cider vinegar have it, 14.5 times as often as by chance
+- **[molasses](../ingredients/molasses.md)**: 12 of our 81 recipes with apple cider vinegar have it, 14.0 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 11 of our 81 recipes with apple cider vinegar have it, 11.7 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 10 of our 81 recipes with apple cider vinegar have it, 10.5 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 27 of our 81 recipes with apple cider vinegar have it, 9.9 times as often as by chance
+- **[maple syrup](../ingredients/maple-syrup.md)**: 5 of our 81 recipes with apple cider vinegar have it, 9.3 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 4 of our 81 recipes with apple cider vinegar have it, 6.2 times as often as by chance
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[red cabbage](../ingredients/red-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[red cabbage](../ingredients/red-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
 ## In threes
 
@@ -85,7 +85,7 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (77)
+## Recipes (81)
 
 - [Homemade Tempeh](../../catalogue/recipes/h/homemade-tempeh.md)
 - [Pan-Seared Pork Chops](../../catalogue/recipes/p/pan-seared-pork-chops.md)

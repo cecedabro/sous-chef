@@ -10,8 +10,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Chimarrão](../../catalogue/recipes/nl/chimarrao.md)
 - [Supercharger Tea](../../catalogue/recipes/s/supercharger-tea.md)
 
 ---

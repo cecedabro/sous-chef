@@ -12,12 +12,13 @@ Tomato sauce with herbs. [Wikipedia](https://en.wikipedia.org/wiki/Marinara_sauc
 
 ## Goes with
 
-- **[spaghetti](../ingredients/spaghetti.md)**: 4 of our 13 recipes with marinara sauce have it, 45.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[mozzarella](../ingredients/mozzarella.md)**: 5 of our 13 recipes with marinara sauce have it, 27.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[parmesan](../ingredients/parmesan.md)**: 6 of our 13 recipes with marinara sauce have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 13 recipes with marinara sauce have it, 12.1 times as often as by chance
+- **[spaghetti](../ingredients/spaghetti.md)**: 4 of our 13 recipes with marinara sauce have it, 46.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[mozzarella](../ingredients/mozzarella.md)**: 5 of our 13 recipes with marinara sauce have it, 28.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[parmesan](../ingredients/parmesan.md)**: 6 of our 13 recipes with marinara sauce have it, 18.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 13 recipes with marinara sauce have it, 11.1 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 13 recipes with marinara sauce have it, 2.1 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 4 of our 13 recipes with marinara sauce have it, 1.6 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 13 recipes with marinara sauce have it, 1.5 times as often as by chance
 - **[cannelloni](../ingredients/cannelloni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[shell pasta](../ingredients/shell-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
@@ -33,7 +34,7 @@ Tomato sauce with herbs. [Wikipedia](https://en.wikipedia.org/wiki/Marinara_sauc
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 6 of 138 recipes
+- [italian](../cuisines/italian.md): in 6 of 163 recipes
 
 ## Nutrition per 100 g
 

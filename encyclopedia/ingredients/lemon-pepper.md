@@ -12,17 +12,17 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 5 of our 17 recipes with lemon pepper have it, 22.1 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 8 of our 17 recipes with lemon pepper have it, 17.8 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 3 of our 17 recipes with lemon pepper have it, 13.5 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 7 of our 17 recipes with lemon pepper have it, 13.5 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 12 of our 17 recipes with lemon pepper have it, 11.7 times as often as by chance
-- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 17 recipes with lemon pepper have it, 8.5 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 8 of our 17 recipes with lemon pepper have it, 8.4 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 17 recipes with lemon pepper have it, 8.1 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 17 recipes with lemon pepper have it, 6.4 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 5 of our 17 recipes with lemon pepper have it, 25.4 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 8 of our 17 recipes with lemon pepper have it, 18.5 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 3 of our 17 recipes with lemon pepper have it, 15.6 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 7 of our 17 recipes with lemon pepper have it, 15.4 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 12 of our 17 recipes with lemon pepper have it, 13.1 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 17 recipes with lemon pepper have it, 9.0 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 8 of our 17 recipes with lemon pepper have it, 8.7 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 17 recipes with lemon pepper have it, 8.0 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 17 recipes with lemon pepper have it, 7.0 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 4 of our 17 recipes with lemon pepper have it, 5.8 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 3 of our 17 recipes with lemon pepper have it, 4.7 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 17 recipes with lemon pepper have it, 5.2 times as often as by chance
 - **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
@@ -46,7 +46,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lemon_Peppe
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 463 recipes
+- [american](../cuisines/american.md): in 4 of 473 recipes
 
 ## Nutrition per 100 g
 

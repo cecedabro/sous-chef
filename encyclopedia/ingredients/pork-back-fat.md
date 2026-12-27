@@ -62,8 +62,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (3)
+## Recipes (4)
 
+- [Vlaai](../../catalogue/recipes/nl/vlaai.md)
 - [Mực Nhồi Thịt (Vietnamese Stuffed Squid)](../../catalogue/recipes/m/muc-nhoi-thit-vietnamese-stuffed-squid.md)
 - [Madeira Honey Cake](../../catalogue/recipes/m/madeira-honey-cake.md)
 - [Ukrainian Borscht](../../catalogue/recipes/u/ukrainian-borscht.md)

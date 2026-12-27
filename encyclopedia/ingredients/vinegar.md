@@ -16,33 +16,33 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[mustard](../ingredients/mustard.md)**: 6 of our 83 recipes with vinegar have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cucumber](../ingredients/cucumber.md)**: 7 of our 83 recipes with vinegar have it, 5.8 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 4 of our 83 recipes with vinegar have it, 4.0 times as often as by chance
-- **[pork](../ingredients/pork.md)**: 3 of our 83 recipes with vinegar have it, 4.0 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 4 of our 83 recipes with vinegar have it, 3.2 times as often as by chance
-- **[allspice](../ingredients/allspice.md)**: 3 of our 83 recipes with vinegar have it, 3.0 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 83 recipes with vinegar have it, 2.9 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 3 of our 83 recipes with vinegar have it, 2.6 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: 3 of our 83 recipes with vinegar have it, 2.5 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 15 of our 83 recipes with vinegar have it, 2.2 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 3 of our 83 recipes with vinegar have it, 2.2 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 13 of our 83 recipes with vinegar have it, 2.1 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[pickle](../ingredients/pickle.md)**: 5 of our 104 recipes with vinegar have it, 8.2 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 11 of our 104 recipes with vinegar have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cucumber](../ingredients/cucumber.md)**: 8 of our 104 recipes with vinegar have it, 4.9 times as often as by chance
+- **[sambal](../ingredients/sambal.md)**: 3 of our 104 recipes with vinegar have it, 3.9 times as often as by chance
+- **[pork](../ingredients/pork.md)**: 4 of our 104 recipes with vinegar have it, 3.9 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 4 of our 104 recipes with vinegar have it, 3.7 times as often as by chance
+- **[allspice](../ingredients/allspice.md)**: 4 of our 104 recipes with vinegar have it, 3.3 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 4 of our 104 recipes with vinegar have it, 2.8 times as often as by chance
+- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 104 recipes with vinegar have it, 2.7 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 104 recipes with vinegar have it, 2.7 times as often as by chance
+- **[bread](../ingredients/bread.md)**: 3 of our 104 recipes with vinegar have it, 2.6 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 19 of our 104 recipes with vinegar have it, 2.5 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 19 of our own recipes
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 24 of our own recipes
 - **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[mustard powder](../ingredients/mustard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## In threes
 
-- [lemon juice](../ingredients/lemon-juice.md) + [tomato](../ingredients/tomato.md) + [vinegar](../ingredients/vinegar.md): 6 recipes
-- [cucumber](../ingredients/cucumber.md) + [lemon juice](../ingredients/lemon-juice.md) + [vinegar](../ingredients/vinegar.md): 4 recipes
+- [lemon juice](../ingredients/lemon-juice.md) + [tomato](../ingredients/tomato.md) + [vinegar](../ingredients/vinegar.md): 7 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [cloves](../ingredients/cloves.md) + [vinegar](../ingredients/vinegar.md): 5 recipes
+- [cucumber](../ingredients/cucumber.md) + [lemon juice](../ingredients/lemon-juice.md) + [vinegar](../ingredients/vinegar.md): 5 recipes
+- [cucumber](../ingredients/cucumber.md) + [tomato](../ingredients/tomato.md) + [vinegar](../ingredients/vinegar.md): 4 recipes
 - [allspice](../ingredients/allspice.md) + [cloves](../ingredients/cloves.md) + [vinegar](../ingredients/vinegar.md): 3 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [cloves](../ingredients/cloves.md) + [vinegar](../ingredients/vinegar.md): 3 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [vinegar](../ingredients/vinegar.md): 3 recipes
-- [cilantro](../ingredients/cilantro.md) + [soy sauce](../ingredients/soy-sauce.md) + [vinegar](../ingredients/vinegar.md): 3 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [thyme](../ingredients/thyme.md) + [vinegar](../ingredients/vinegar.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -93,16 +93,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/vinegar](https://www.britannica.com/topic/vinegar)
 
-## Recipes (83)
+## Recipes (104)
 
 - [Poached Egg](../../catalogue/recipes/p/poached-egg.md)
 - [Duck Stock](../../catalogue/recipes/d/duck-stock.md)
 - [Ham Sauce (Historic)](../../catalogue/recipes/h/ham-sauce-historic.md)
 - [Homemade Paneer](../../catalogue/recipes/h/homemade-paneer.md)
+- [Gepocheerd ei](../../catalogue/recipes/nl/gepocheerd-ei.md)
 - [Raspberry Vinegar](../../catalogue/recipes/r/raspberry-vinegar.md)
 - [Ayib (Ethiopian Fresh Cheese)](../../catalogue/recipes/a/ayib-ethiopian-fresh-cheese.md)
 - [Cauliflower Rice](../../catalogue/recipes/c/cauliflower-rice.md)
-- [Roman Sauce I](../../catalogue/recipes/r/roman-sauce-i.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

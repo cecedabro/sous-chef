@@ -24,10 +24,10 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[milk](../ingredients/milk.md)**: 3 of our 9 recipes with hot dog have it, 3.0 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 3 of our 9 recipes with hot dog have it, 1.7 times as often as by chance
-- **[bread roll](../ingredients/bread-roll.md)**: a strong pair in FlavorGraph, from about a million recipes (0.68); in 1 of our own recipes
-- **[mustard](../ingredients/mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[milk](../ingredients/milk.md)**: 3 of our 10 recipes with hot dog have it, 2.7 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 3 of our 10 recipes with hot dog have it, 1.5 times as often as by chance
+- **[bread roll](../ingredients/bread-roll.md)**: a strong pair in FlavorGraph, from about a million recipes (0.68); in 2 of our own recipes
+- **[mustard](../ingredients/mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
@@ -70,16 +70,16 @@ Frankfurter, beef, heated (as-sold; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174614. A nutrient that is not listed is not known.
 
-## Recipes (9)
+## Recipes (10)
 
 - [Fruity Cheese Dogs](../../catalogue/recipes/f/fruity-cheese-dogs.md)
+- [Hotdog](../../catalogue/recipes/nl/hotdog.md)
 - [Silog](../../catalogue/recipes/s/silog.md)
 - [Pizza Hot Dogs](../../catalogue/recipes/p/pizza-hot-dogs.md)
 - [Corn Dogs](../../catalogue/recipes/c/corn-dogs.md)
 - [Pasta with Hot Dogs](../../catalogue/recipes/p/pasta-with-hot-dogs.md)
 - [Glorified Mac and Cheese](../../catalogue/recipes/g/glorified-mac-and-cheese.md)
 - [Filipino-style Spaghetti](../../catalogue/recipes/f/filipino-style-spaghetti.md)
-- [Tuna Salad](../../catalogue/recipes/t/tuna-salad.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

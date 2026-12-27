@@ -29,7 +29,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[ramen noodle](../ingredients/ramen-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[millet](../ingredients/millet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[oat bran](../ingredients/oat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
@@ -82,13 +82,14 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_25507](http://aims.fao.org/aos/agrovoc/c_25507) · [Britannica topic/sunflower-seed](https://www.britannica.com/topic/sunflower-seed)
 
-## Recipes (5)
+## Recipes (6)
 
 - [Choco-Crunch Bites](../../catalogue/recipes/c/choco-crunch-bites.md)
 - [Broccoli Salad](../../catalogue/recipes/b/broccoli-salad.md)
 - [Simple Ayurvedic Sprout Salad](../../catalogue/recipes/s/simple-ayurvedic-sprout-salad.md)
 - [Müsli](../../catalogue/recipes/m/musli.md)
 - [Chicken Cabbage Salad](../../catalogue/recipes/c/chicken-cabbage-salad.md)
+- [Zaadjestaart](../../catalogue/recipes/nl/zaadjestaart.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

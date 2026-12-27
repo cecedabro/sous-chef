@@ -86,6 +86,7 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 79 | 2026-12-27 | Tonight only proposes dishes whose main thing (meat, fish, beans, else a vegetable) is at home, with at most four things to buy and two hours of work | "You have the salt and the pepper" is no reason to propose a steak | Proposed |
 | 80 | 2026-12-27 | No total for a dish when we do not know the weight of something heavy in it | 17 kcal for a curry is worse than no number | Proposed |
 | 81 | 2026-12-27 | A profile with calories goes before one without; a cup or spoon may be weighed with the closest food, a piece may not | Half an answer hid a whole one | Proposed |
+| 82 | 2026-12-27 | The Dutch cookbook of Wikibooks is in: 570 recipes, kept in Dutch, never translated. For allergies the app also looks inside Dutch words ("roomboter" has milk), too strict on purpose | Hardly any Dutch dish was in the app; a translation would be a text that nobody wrote | Proposed |
 
 ## Still open
 

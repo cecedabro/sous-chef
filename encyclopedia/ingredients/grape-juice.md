@@ -64,8 +64,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_25533](http://aims.fao.org/aos/agrovoc/c_25533)
 
-## Recipes (1)
+## Recipes (3)
 
+- [16e-eeuwse gelatinepudding](../../catalogue/recipes/nl/16e-eeuwse-gelatinepudding.md)
+- [Peertjes met aardappelkoekjes en biefstuk](../../catalogue/recipes/nl/peertjes-met-aardappelkoekjes-en-biefstuk.md)
 - [Lane Cake](../../catalogue/recipes/l/lane-cake.md)
 
 ---

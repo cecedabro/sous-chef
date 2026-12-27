@@ -15,6 +15,11 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 
+## Goes with
+
+- **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[shortening](../ingredients/shortening.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
 ## Nutrition per 100 g
 
 Pheasant, meat, raw (raw; same food).
@@ -56,6 +61,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## The same in other databases
 
 [Britannica animal/pheasant](https://www.britannica.com/animal/pheasant)
+
+## Recipes (1)
+
+- [Fazant à la Brabançonne](../../catalogue/recipes/nl/fazant-a-la-brabanconne.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

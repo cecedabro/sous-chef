@@ -8,13 +8,16 @@ Mexican avocado-based dip, spread, or salad. [Wikipedia](https://en.wikipedia.or
 
 ## Goes with
 
-- **[sour cream](../ingredients/sour-cream.md)**: 4 of our 4 recipes with guacamole have it, 50.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 4 recipes with guacamole have it, 12.4 times as often as by chance
+- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 6 recipes with guacamole have it, 57.3 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 6 of our 6 recipes with guacamole have it, 50.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 6 recipes with guacamole have it, 21.6 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 3 of our 6 recipes with guacamole have it, 19.1 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 4 of our 6 recipes with guacamole have it, 11.8 times as often as by chance
 - **[salsa](../ingredients/salsa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[flour tortilla](../ingredients/flour-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[lettuce](../ingredients/lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[tortilla chips](../ingredients/tortilla-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[tortilla chips](../ingredients/tortilla-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[monterey jack](../ingredients/monterey-jack.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
@@ -25,7 +28,8 @@ Mexican avocado-based dip, spread, or salad. [Wikipedia](https://en.wikipedia.or
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 463 recipes
+- [mexican](../cuisines/mexican.md): in 4 of 68 recipes
+- [american](../cuisines/american.md): in 5 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -70,10 +74,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/guacamole](https://www.britannica.com/topic/guacamole)
 
-## Recipes (4)
+## Recipes (6)
 
 - [Macho Nachos](../../catalogue/recipes/m/macho-nachos.md)
 - [Microwave Quesadilla](../../catalogue/recipes/m/microwave-quesadilla.md)
+- [Burrito](../../catalogue/recipes/nl/burrito.md)
+- [Nachos](../../catalogue/recipes/nl/nachos.md)
 - [Roasted Chicken Nachos With Green Chili-Cheese Sauce](../../catalogue/recipes/r/roasted-chicken-nachos-with-green-chili-cheese-sauce.md)
 - [Burrito](../../catalogue/recipes/b/burrito.md)
 

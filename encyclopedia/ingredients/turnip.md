@@ -16,13 +16,13 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[white cabbage](../ingredients/white-cabbage.md)**: 3 of our 14 recipes with turnip have it, 65.6 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 3 of our 14 recipes with turnip have it, 24.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[carrot](../ingredients/carrot.md)**: 8 of our 14 recipes with turnip have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 14 recipes with turnip have it, 8.6 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 5 of our 14 recipes with turnip have it, 5.8 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 3 of our 14 recipes with turnip have it, 2.6 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 14 recipes with turnip have it, 2.3 times as often as by chance
+- **[white cabbage](../ingredients/white-cabbage.md)**: 3 of our 15 recipes with turnip have it, 53.0 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 4 of our 15 recipes with turnip have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[carrot](../ingredients/carrot.md)**: 9 of our 15 recipes with turnip have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 15 recipes with turnip have it, 8.8 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 6 of our 15 recipes with turnip have it, 5.9 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 3 of our 15 recipes with turnip have it, 2.4 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 15 recipes with turnip have it, 2.2 times as often as by chance
 - **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -38,9 +38,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
-- [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md) + [turnip](../ingredients/turnip.md): 4 recipes
-- [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md) + [turnip](../ingredients/turnip.md): 3 recipes
+- [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md) + [turnip](../ingredients/turnip.md): 5 recipes
+- [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md) + [turnip](../ingredients/turnip.md): 4 recipes
 - [carrot](../ingredients/carrot.md) + [turnip](../ingredients/turnip.md) + [white cabbage](../ingredients/white-cabbage.md): 3 recipes
+- [leek](../ingredients/leek.md) + [potato](../ingredients/potato.md) + [turnip](../ingredients/turnip.md): 3 recipes
 
 ## Nutrition per 100 g
 
@@ -86,7 +87,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/turnip](https://www.britannica.com/plant/turnip)
 
-## Recipes (14)
+## Recipes (15)
 
 - [Mutton Broth](../../catalogue/recipes/m/mutton-broth.md)
 - [Rice and Turnip Minestrone](../../catalogue/recipes/r/rice-and-turnip-minestrone.md)

@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cucumber](../ingredients/cucumber.md)**: 5 of our 32 recipes with white vinegar have it, 10.8 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 4 of our 32 recipes with white vinegar have it, 9.8 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 32 recipes with white vinegar have it, 5.2 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 32 recipes with white vinegar have it, 4.1 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 5 of our 32 recipes with white vinegar have it, 9.9 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 4 of our 32 recipes with white vinegar have it, 8.8 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 32 recipes with white vinegar have it, 4.7 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 32 recipes with white vinegar have it, 4.5 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 32 recipes with white vinegar have it, 3.4 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 4 of our 32 recipes with white vinegar have it, 3.1 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 6 of our 32 recipes with white vinegar have it, 2.7 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 32 recipes with white vinegar have it, 2.5 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 32 recipes with white vinegar have it, 2.3 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 4 of our 32 recipes with white vinegar have it, 2.2 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 5 of our 32 recipes with white vinegar have it, 1.9 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 32 recipes with white vinegar have it, 1.7 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 6 of our 32 recipes with white vinegar have it, 2.9 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 32 recipes with white vinegar have it, 2.7 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 4 of our 32 recipes with white vinegar have it, 2.3 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 32 recipes with white vinegar have it, 2.1 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 32 recipes with white vinegar have it, 1.9 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 5 of our 32 recipes with white vinegar have it, 1.8 times as often as by chance
 - **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -39,7 +39,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 9 of 463 recipes
+- [american](../cuisines/american.md): in 9 of 473 recipes
 
 ## Nutrition per 100 g
 

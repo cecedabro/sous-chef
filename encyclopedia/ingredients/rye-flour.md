@@ -16,15 +16,16 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
+- **[milk](../ingredients/milk.md)**: 3 of our 4 recipes with rye flour have it, 6.7 times as often as by chance
 - **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[sourdough starter](../ingredients/sourdough-starter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
-- **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[dry yeast](../ingredients/dry-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[yeast](../ingredients/yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[fresh yeast](../ingredients/fresh-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[barley flour](../ingredients/barley-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[anise](../ingredients/anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[fennel seed](../ingredients/fennel-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -68,10 +69,11 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (3)
+## Recipes (4)
 
 - [Rye Bread](../../catalogue/recipes/r/rye-bread.md)
 - [Karelian Pasties (Karjalanpiirakat)](../../catalogue/recipes/k/karelian-pasties-karjalanpiirakat.md)
+- [Spekdik](../../catalogue/recipes/nl/spekdik.md)
 - [Fleischkrapfen (Austrian Meat Pasties)](../../catalogue/recipes/f/fleischkrapfen-austrian-meat-pasties.md)
 
 ---

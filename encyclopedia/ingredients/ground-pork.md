@@ -17,13 +17,13 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 17 recipes with ground pork have it, 216.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 17 recipes with ground pork have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 17 recipes with ground pork have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 17 recipes with ground pork have it, 5.0 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 17 recipes with ground pork have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[rice](../ingredients/rice.md)**: 3 of our 17 recipes with ground pork have it, 4.4 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 5 of our 17 recipes with ground pork have it, 3.5 times as often as by chance
+- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 17 recipes with ground pork have it, 249.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 17 recipes with ground pork have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 17 recipes with ground pork have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 17 recipes with ground pork have it, 5.8 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 17 recipes with ground pork have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[rice](../ingredients/rice.md)**: 3 of our 17 recipes with ground pork have it, 4.2 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 5 of our 17 recipes with ground pork have it, 3.6 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 7 of our 17 recipes with ground pork have it, 2.1 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 3 of our 17 recipes with ground pork have it, 1.6 times as often as by chance
 - **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes

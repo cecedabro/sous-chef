@@ -20,7 +20,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 4 recipes with mustard oil have it, 12.4 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 3 of our 4 recipes with mustard oil have it, 13.3 times as often as by chance
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
 - **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
@@ -36,7 +36,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 180 recipes
+- [indian](../cuisines/indian.md): in 3 of 186 recipes
 
 ## Nutrition per 100 g
 

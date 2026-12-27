@@ -20,18 +20,18 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[pork loin](../ingredients/pork-loin.md)**: 5 of our 48 recipes with dijon mustard have it, 22.5 times as often as by chance
-- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 3 of our 48 recipes with dijon mustard have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 48 recipes with dijon mustard have it, 12.1 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 6 of our 48 recipes with dijon mustard have it, 9.4 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 48 recipes with dijon mustard have it, 7.3 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 5 of our 48 recipes with dijon mustard have it, 5.8 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 6 of our 48 recipes with dijon mustard have it, 5.7 times as often as by chance
-- **[ice](../ingredients/ice.md)**: 3 of our 48 recipes with dijon mustard have it, 5.6 times as often as by chance
-- **[cheddar](../ingredients/cheddar.md)**: 4 of our 48 recipes with dijon mustard have it, 5.3 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 48 recipes with dijon mustard have it, 5.0 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 7 of our 48 recipes with dijon mustard have it, 3.9 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 4 of our 48 recipes with dijon mustard have it, 3.2 times as often as by chance
+- **[pork loin](../ingredients/pork-loin.md)**: 5 of our 49 recipes with dijon mustard have it, 24.0 times as often as by chance
+- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 3 of our 49 recipes with dijon mustard have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 49 recipes with dijon mustard have it, 13.7 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 6 of our 49 recipes with dijon mustard have it, 10.6 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 49 recipes with dijon mustard have it, 8.2 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 6 of our 49 recipes with dijon mustard have it, 6.3 times as often as by chance
+- **[cheddar](../ingredients/cheddar.md)**: 4 of our 49 recipes with dijon mustard have it, 6.0 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 49 recipes with dijon mustard have it, 5.3 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 3 of our 49 recipes with dijon mustard have it, 5.2 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 5 of our 49 recipes with dijon mustard have it, 4.9 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 7 of our 49 recipes with dijon mustard have it, 4.2 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 9 of our 49 recipes with dijon mustard have it, 3.4 times as often as by chance
 - **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
@@ -73,7 +73,7 @@ Mustard (as-sold; borrowed from mustard).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11013. A nutrient that is not listed is not known.
 
-## Recipes (48)
+## Recipes (49)
 
 - [Mustard Dip](../../catalogue/recipes/m/mustard-dip.md)
 - [Stuffed Grilled Chicken Breasts](../../catalogue/recipes/s/stuffed-grilled-chicken-breasts.md)

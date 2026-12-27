@@ -25,10 +25,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[orange](../ingredients/orange.md)**: 3 of our 17 recipes with pineapple have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[banana](../ingredients/banana.md)**: 3 of our 17 recipes with pineapple have it, 11.0 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 17 recipes with pineapple have it, 3.2 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 17 recipes with pineapple have it, 2.9 times as often as by chance
+- **[orange](../ingredients/orange.md)**: 4 of our 23 recipes with pineapple have it, 17.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 23 recipes with pineapple have it, 16.8 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 4 of our 23 recipes with pineapple have it, 11.3 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 23 recipes with pineapple have it, 7.3 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 23 recipes with pineapple have it, 5.4 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 4 of our 23 recipes with pineapple have it, 4.1 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 23 recipes with pineapple have it, 2.7 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 3 of our 23 recipes with pineapple have it, 2.3 times as often as by chance
 - **[dried mango](../ingredients/dried-mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes
 - **[banana chips](../ingredients/banana-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
@@ -47,6 +51,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 Pineapples have their peak season near the end of spring. In some locations, like Hawaii, they are available all year round.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Pineapple), CC BY-SA 4.0.
+
+## Cuisines that use it most
+
+- [thai](../cuisines/thai.md): in 3 of 40 recipes
 
 ## Nutrition per 100 g
 
@@ -93,7 +101,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/pineapple](https://www.britannica.com/plant/pineapple) · [GBIF 5288819](https://www.gbif.org/species/5288819) · [NCBI taxonomy 4615](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4615) · [Plants For A Future Ananas comosus](https://pfaf.org/user/Plant.aspx?LatinName=Ananas%20comosus) · [World Flora Online wfo-0000339432](https://www.worldfloraonline.org/taxon/wfo-0000339432)
 
-## Recipes (17)
+## Recipes (23)
 
 - [Pineapple Juice](../../catalogue/recipes/p/pineapple-juice.md)
 - [Adoyo (Nigerian Ogi Beverage)](../../catalogue/recipes/a/adoyo-nigerian-ogi-beverage.md)
@@ -102,7 +110,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Nigerian Fruit Skewer](../../catalogue/recipes/n/nigerian-fruit-skewer.md)
 - [Ambrosia Fruit Salad](../../catalogue/recipes/a/ambrosia-fruit-salad.md)
 - [Green Leaf Juice](../../catalogue/recipes/g/green-leaf-juice.md)
-- [Pineapple Curry](../../catalogue/recipes/p/pineapple-curry.md)
+- [Tandoorikip](../../catalogue/recipes/nl/tandoorikip.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

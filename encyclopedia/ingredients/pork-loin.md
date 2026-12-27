@@ -17,16 +17,16 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[ice](../ingredients/ice.md)**: 6 of our 17 recipes with pork loin have it, 31.6 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 9 of our 17 recipes with pork loin have it, 25.3 times as often as by chance
-- **[dijon mustard](../ingredients/dijon-mustard.md)**: 5 of our 17 recipes with pork loin have it, 22.5 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 17 recipes with pork loin have it, 15.4 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 17 recipes with pork loin have it, 13.2 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 8 of our 17 recipes with pork loin have it, 12.5 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 17 recipes with pork loin have it, 6.4 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 5 of our 17 recipes with pork loin have it, 4.9 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 3 of our 17 recipes with pork loin have it, 4.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 17 recipes with pork loin have it, 2.3 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 6 of our 18 recipes with pork loin have it, 28.3 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 9 of our 18 recipes with pork loin have it, 26.2 times as often as by chance
+- **[dijon mustard](../ingredients/dijon-mustard.md)**: 5 of our 18 recipes with pork loin have it, 24.0 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 18 recipes with pork loin have it, 16.8 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 18 recipes with pork loin have it, 14.4 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 8 of our 18 recipes with pork loin have it, 13.2 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 18 recipes with pork loin have it, 6.8 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 5 of our 18 recipes with pork loin have it, 5.1 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 18 recipes with pork loin have it, 3.8 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 18 recipes with pork loin have it, 2.2 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[jam](../ingredients/jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
@@ -65,16 +65,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (17)
+## Recipes (18)
 
 - [Apple Stuffed Pork Loin](../../catalogue/recipes/a/apple-stuffed-pork-loin.md)
 - [Grilled Pork Loin](../../catalogue/recipes/g/grilled-pork-loin.md)
 - [Rosemary Garlic Pork Roast](../../catalogue/recipes/r/rosemary-garlic-pork-roast.md)
 - [Wine-Roasted Pork Roast](../../catalogue/recipes/w/wine-roasted-pork-roast.md)
+- [Varkenslende met mascarponesaus](../../catalogue/recipes/nl/varkenslende-met-mascarponesaus.md)
 - [Pork Roast with Cayenne Apple Glaze](../../catalogue/recipes/p/pork-roast-with-cayenne-apple-glaze.md)
 - [Roast Pork Loin with Gravy](../../catalogue/recipes/r/roast-pork-loin-with-gravy.md)
 - [Smoked Pork Roast](../../catalogue/recipes/s/smoked-pork-roast.md)
-- [Stuffed Pork Roast](../../catalogue/recipes/s/stuffed-pork-roast.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

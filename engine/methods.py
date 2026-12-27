@@ -2,6 +2,7 @@
 import re
 from pathlib import Path
 import yaml
+from . import dutch
 
 FILE = Path(__file__).resolve().parent.parent/'knowledge/methods.yaml'
 
@@ -24,8 +25,9 @@ class Methods:
         text = re.sub(r'\bthe rest\b', ' ', text.lower())
         return {self.by_word[w] for w in re.findall(r'[a-zé]+', text) if w in self.by_word}
 
-    def in_recipe(self, markdown):
+    def in_recipe(self, markdown, language=None):
         """Only the numbered steps count, so 'grated cheese' in the ingredient list is not a step."""
-        return self.in_text('\n'.join(re.findall(r'^\s*\d+\.\s+(.+)$', markdown, re.M)))
+        steps = '\n'.join(re.findall(r'^\s*\d+\.\s+(.+)$', markdown, re.M))
+        return dutch.methods(steps) if language == 'nl' else self.in_text(steps)
 
     def heat(self, name): return self.all[name]['heat']

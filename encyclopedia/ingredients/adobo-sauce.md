@@ -4,11 +4,11 @@
 
 ## Goes with
 
-- **[chipotle in adobo](../ingredients/chipotle-in-adobo.md)**: 6 of our 9 recipes with adobo sauce have it, 306.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
-- **[malt vinegar](../ingredients/malt-vinegar.md)**: 3 of our 9 recipes with adobo sauce have it, 122.5 times as often as by chance
-- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 9 recipes with adobo sauce have it, 18.0 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 3 of our 9 recipes with adobo sauce have it, 4.7 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 9 recipes with adobo sauce have it, 2.1 times as often as by chance
+- **[chipotle in adobo](../ingredients/chipotle-in-adobo.md)**: 6 of our 9 recipes with adobo sauce have it, 353.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[malt vinegar](../ingredients/malt-vinegar.md)**: 3 of our 9 recipes with adobo sauce have it, 141.3 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 9 recipes with adobo sauce have it, 18.6 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 3 of our 9 recipes with adobo sauce have it, 5.1 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 9 recipes with adobo sauce have it, 2.2 times as often as by chance
 - **[chipotle](../ingredients/chipotle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[poblano](../ingredients/poblano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -20,7 +20,7 @@
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 6 of 463 recipes
+- [american](../cuisines/american.md): in 6 of 473 recipes
 
 ## Nutrition per 100 g
 

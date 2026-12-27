@@ -70,8 +70,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 3042850](https://www.gbif.org/species/3042850) · [NCBI taxonomy 109379](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=109379) · [World Flora Online wfo-0000571396](https://www.worldfloraonline.org/taxon/wfo-0000571396)
 
-## Recipes (2)
+## Recipes (4)
 
+- [Koolrabi](../../catalogue/recipes/nl/koolrabi.md)
+- [Koolrabi met boekweit](../../catalogue/recipes/nl/koolrabi-met-boekweit.md)
 - [Minestra](../../catalogue/recipes/m/minestra.md)
 - [Kawlata (Maltese Vegetable and Pork Soup)](../../catalogue/recipes/k/kawlata-maltese-vegetable-and-pork-soup.md)
 

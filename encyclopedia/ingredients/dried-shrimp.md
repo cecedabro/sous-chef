@@ -17,10 +17,10 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 4 recipes with dried shrimp have it, 70.7 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 4 recipes with dried shrimp have it, 68.9 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 4 recipes with dried shrimp have it, 51.7 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 4 of our 4 recipes with dried shrimp have it, 12.1 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 4 recipes with dried shrimp have it, 81.5 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 4 recipes with dried shrimp have it, 79.5 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 4 recipes with dried shrimp have it, 58.9 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 4 of our 4 recipes with dried shrimp have it, 11.4 times as often as by chance
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[chinese sausage](../ingredients/chinese-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[glutinous rice](../ingredients/glutinous-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes

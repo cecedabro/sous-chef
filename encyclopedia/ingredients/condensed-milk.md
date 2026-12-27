@@ -28,14 +28,14 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 3 of our 29 recipes with condensed milk have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[egg white](../ingredients/egg-white.md)**: 4 of our 29 recipes with condensed milk have it, 7.2 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 29 recipes with condensed milk have it, 7.0 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 29 recipes with condensed milk have it, 5.0 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 3 of our 29 recipes with condensed milk have it, 4.5 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 29 recipes with condensed milk have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cloves](../ingredients/cloves.md)**: 3 of our 29 recipes with condensed milk have it, 3.5 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 29 recipes with condensed milk have it, 2.9 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 3 of our 30 recipes with condensed milk have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 30 recipes with condensed milk have it, 7.7 times as often as by chance
+- **[egg white](../ingredients/egg-white.md)**: 4 of our 30 recipes with condensed milk have it, 7.5 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 30 recipes with condensed milk have it, 5.2 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 30 recipes with condensed milk have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[raisin](../ingredients/raisin.md)**: 3 of our 30 recipes with condensed milk have it, 4.0 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 30 recipes with condensed milk have it, 3.3 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 30 recipes with condensed milk have it, 2.9 times as often as by chance
 - **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[graham cracker](../ingredients/graham-cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
@@ -104,7 +104,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_10054](http://aims.fao.org/aos/agrovoc/c_10054) · [Britannica topic/condensed-milk](https://www.britannica.com/topic/condensed-milk)
 
-## Recipes (29)
+## Recipes (30)
 
 - [Simple Chocolate Fudge](../../catalogue/recipes/s/simple-chocolate-fudge.md)
 - [Brigadeiro (Brazilian Chocolate Fudge)](../../catalogue/recipes/b/brigadeiro-brazilian-chocolate-fudge.md)

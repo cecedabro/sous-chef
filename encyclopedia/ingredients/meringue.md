@@ -69,10 +69,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/meringue](https://www.britannica.com/topic/meringue)
 
-## Recipes (2)
+## Recipes (3)
 
 - [Meringata di Frutta in Coppa (Meringue with Fruit and Cream)](../../catalogue/recipes/m/meringata-di-frutta-in-coppa-meringue-with-fruit-and-cream.md)
 - [Strawberry and Yogurt Eton Mess](../../catalogue/recipes/s/strawberry-and-yogurt-eton-mess.md)
+- [Aardbeienijs](../../catalogue/recipes/nl/aardbeienijs.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

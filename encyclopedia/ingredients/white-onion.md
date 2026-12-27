@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[capers](../ingredients/capers.md)**: 3 of our 25 recipes with white onion have it, 20.0 times as often as by chance
-- **[green bean](../ingredients/green-bean.md)**: 3 of our 25 recipes with white onion have it, 17.6 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 3 of our 25 recipes with white onion have it, 8.3 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 25 recipes with white onion have it, 6.1 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 25 recipes with white onion have it, 5.4 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 3 of our 25 recipes with white onion have it, 18.2 times as often as by chance
+- **[green bean](../ingredients/green-bean.md)**: 3 of our 25 recipes with white onion have it, 15.4 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 25 recipes with white onion have it, 7.6 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 25 recipes with white onion have it, 5.8 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 25 recipes with white onion have it, 5.2 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 5 of our 25 recipes with white onion have it, 4.9 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 25 recipes with white onion have it, 3.4 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 5 of our 25 recipes with white onion have it, 3.2 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 25 recipes with white onion have it, 3.9 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 5 of our 25 recipes with white onion have it, 2.9 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 3 of our 25 recipes with white onion have it, 2.7 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 4 of our 25 recipes with white onion have it, 2.5 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 5 of our 25 recipes with white onion have it, 2.4 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 9 of our 25 recipes with white onion have it, 2.3 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 4 of our 25 recipes with white onion have it, 2.3 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 9 of our 25 recipes with white onion have it, 2.4 times as often as by chance
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[guajillo chile](../ingredients/guajillo-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes

@@ -17,18 +17,18 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[bean](../ingredients/bean.md)**: 4 of our 33 recipes with pork have it, 15.4 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 33 recipes with pork have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[shrimp](../ingredients/shrimp.md)**: 4 of our 33 recipes with pork have it, 9.7 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 3 of our 33 recipes with pork have it, 6.5 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 4 of our 33 recipes with pork have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[chili pepper](../ingredients/chili-pepper.md)**: 5 of our 33 recipes with pork have it, 6.3 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 7 of our 33 recipes with pork have it, 6.0 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 33 recipes with pork have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[chicken](../ingredients/chicken.md)**: 6 of our 33 recipes with pork have it, 5.3 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 33 recipes with pork have it, 4.6 times as often as by chance
-- **[vinegar](../ingredients/vinegar.md)**: 3 of our 33 recipes with pork have it, 4.0 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 5 of our 33 recipes with pork have it, 3.8 times as often as by chance
+- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 3 of our 42 recipes with pork have it, 50.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[bean](../ingredients/bean.md)**: 4 of our 42 recipes with pork have it, 13.5 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 42 recipes with pork have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[shrimp](../ingredients/shrimp.md)**: 5 of our 42 recipes with pork have it, 9.7 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 5 of our 42 recipes with pork have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 7 of our 42 recipes with pork have it, 5.4 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 7 of our 42 recipes with pork have it, 5.2 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 5 of our 42 recipes with pork have it, 5.1 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 4 of our 42 recipes with pork have it, 4.1 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 42 recipes with pork have it, 4.0 times as often as by chance
+- **[vinegar](../ingredients/vinegar.md)**: 4 of our 42 recipes with pork have it, 3.9 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 42 recipes with pork have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); not in our own recipes
 - **[veal](../ingredients/veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 2 of our own recipes
 - **[sausage casing](../ingredients/sausage-casing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
@@ -36,16 +36,15 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[hominy](../ingredients/hominy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[sherry](../ingredients/sherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 4 of 29 recipes
-- [american](../cuisines/american.md): in 7 of 463 recipes
+- [chinese](../cuisines/chinese.md): in 5 of 35 recipes
 
 ## Nutrition per 100 g
 
@@ -90,16 +89,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_6120](http://aims.fao.org/aos/agrovoc/c_6120) · [Britannica topic/pork](https://www.britannica.com/topic/pork)
 
-## Recipes (33)
+## Recipes (42)
 
+- [Varkenshaas](../../catalogue/recipes/nl/varkenshaas.md)
+- [Varkenslapje](../../catalogue/recipes/nl/varkenslapje.md)
+- [Sieuw mai](../../catalogue/recipes/nl/sieuw-mai.md)
 - [Komle (Norwegian Potato Dumplings)](../../catalogue/recipes/k/komle-norwegian-potato-dumplings.md)
+- [Balkenbrij](../../catalogue/recipes/nl/balkenbrij.md)
 - [Roasted Pork with Potatoes and Onions (Schweinsbraten)](../../catalogue/recipes/r/roasted-pork-with-potatoes-and-onions-schweinsbraten.md)
 - [Pork Aachi](../../catalogue/recipes/p/pork-aachi.md)
 - [Pork Braised with Garlic and Onions of Indonesia (Babi Kecap)](../../catalogue/recipes/p/pork-braised-with-garlic-and-onions-of-indonesia-babi-kecap.md)
-- [Bigos (Polish Cabbage Meat Stew)](../../catalogue/recipes/b/bigos-polish-cabbage-meat-stew.md)
-- [Binagoongan (Sautéed Pork with Shrimp Paste)](../../catalogue/recipes/b/binagoongan-sauteed-pork-with-shrimp-paste.md)
-- [Pork Pot Pie](../../catalogue/recipes/p/pork-pot-pie.md)
-- [Wiejska (Polish Pork and Veal Sausage)](../../catalogue/recipes/w/wiejska-polish-pork-and-veal-sausage.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

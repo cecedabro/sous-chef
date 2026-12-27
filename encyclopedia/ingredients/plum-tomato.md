@@ -12,15 +12,15 @@ piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[basil](../ingredients/basil.md)**: 7 of our 21 recipes with plum tomato have it, 13.6 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 21 recipes with plum tomato have it, 10.7 times as often as by chance
-- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 21 recipes with plum tomato have it, 10.3 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 5 of our 21 recipes with plum tomato have it, 8.7 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 7 of our 21 recipes with plum tomato have it, 5.5 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 13 of our 21 recipes with plum tomato have it, 4.0 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 21 recipes with plum tomato have it, 3.6 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 21 recipes with plum tomato have it, 3.5 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 4 of our 21 recipes with plum tomato have it, 2.7 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 7 of our 21 recipes with plum tomato have it, 12.6 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 21 recipes with plum tomato have it, 12.0 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 21 recipes with plum tomato have it, 10.6 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 5 of our 21 recipes with plum tomato have it, 9.3 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 7 of our 21 recipes with plum tomato have it, 5.9 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 13 of our 21 recipes with plum tomato have it, 4.1 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 21 recipes with plum tomato have it, 3.4 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 21 recipes with plum tomato have it, 3.3 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 4 of our 21 recipes with plum tomato have it, 2.9 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 4 of our 21 recipes with plum tomato have it, 2.3 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 21 recipes with plum tomato have it, 1.6 times as often as by chance
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -33,7 +33,7 @@ piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 7 of 138 recipes
+- [italian](../cuisines/italian.md): in 7 of 163 recipes
 
 ## Nutrition per 100 g
 

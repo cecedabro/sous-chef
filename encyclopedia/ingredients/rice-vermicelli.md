@@ -58,10 +58,11 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (2)
+## Recipes (3)
 
 - [Summer Rolls](../../catalogue/recipes/s/summer-rolls.md)
 - [Mohingha (Burmese Fish Noodle Soup)](../../catalogue/recipes/m/mohingha-burmese-fish-noodle-soup.md)
+- [Chinese fondue](../../catalogue/recipes/nl/chinese-fondue.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

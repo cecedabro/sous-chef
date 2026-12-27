@@ -12,8 +12,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[ice](../ingredients/ice.md)**: 3 of our 9 recipes with instant coffee have it, 29.9 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 6 of our 9 recipes with instant coffee have it, 6.0 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 3 of our 11 recipes with instant coffee have it, 23.1 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 6 of our 11 recipes with instant coffee have it, 4.8 times as often as by chance
 - **[coffee creamer](../ingredients/coffee-creamer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[hot chocolate mix](../ingredients/hot-chocolate-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -59,16 +59,16 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [Britannica topic/instant-coffee](https://www.britannica.com/topic/instant-coffee)
 
-## Recipes (9)
+## Recipes (11)
 
+- [Chocoladeletter](../../catalogue/recipes/nl/chocoladeletter.md)
 - [Banana Coffee Frappe](../../catalogue/recipes/b/banana-coffee-frappe.md)
 - [Chocolate-Jalapeno Truffles](../../catalogue/recipes/c/chocolate-jalapeno-truffles.md)
 - [Frappé Coffee](../../catalogue/recipes/f/frappe-coffee.md)
+- [Crème au beurre-taart](../../catalogue/recipes/nl/creme-au-beurre-taart.md)
 - [Breakfast Sludge](../../catalogue/recipes/b/breakfast-sludge.md)
 - [Dalgona Coffee](../../catalogue/recipes/d/dalgona-coffee.md)
 - [Hazelnut Torte](../../catalogue/recipes/h/hazelnut-torte.md)
-- [Coffee Mousse](../../catalogue/recipes/c/coffee-mousse.md)
-- [Swedish Meatballs II](../../catalogue/recipes/s/swedish-meatballs-ii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

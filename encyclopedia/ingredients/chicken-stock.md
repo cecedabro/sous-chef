@@ -20,18 +20,18 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 4 of our 136 recipes with chicken stock have it, 21.6 times as often as by chance
-- **[risotto rice](../ingredients/risotto-rice.md)**: 5 of our 136 recipes with chicken stock have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[bacon fat](../ingredients/bacon-fat.md)**: 5 of our 136 recipes with chicken stock have it, 11.3 times as often as by chance
-- **[long grain rice](../ingredients/long-grain-rice.md)**: 6 of our 136 recipes with chicken stock have it, 8.5 times as often as by chance
-- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 136 recipes with chicken stock have it, 8.1 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 4 of our 136 recipes with chicken stock have it, 6.4 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 28 of our 136 recipes with chicken stock have it, 6.0 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 136 recipes with chicken stock have it, 5.6 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 5 of our 136 recipes with chicken stock have it, 5.0 times as often as by chance
-- **[pea](../ingredients/pea.md)**: 8 of our 136 recipes with chicken stock have it, 4.5 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 11 of our 136 recipes with chicken stock have it, 4.4 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 20 of our 136 recipes with chicken stock have it, 4.4 times as often as by chance
+- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 4 of our 142 recipes with chicken stock have it, 19.9 times as often as by chance
+- **[risotto rice](../ingredients/risotto-rice.md)**: 5 of our 142 recipes with chicken stock have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[bacon fat](../ingredients/bacon-fat.md)**: 5 of our 142 recipes with chicken stock have it, 11.5 times as often as by chance
+- **[long grain rice](../ingredients/long-grain-rice.md)**: 6 of our 142 recipes with chicken stock have it, 9.4 times as often as by chance
+- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 142 recipes with chicken stock have it, 9.0 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 4 of our 142 recipes with chicken stock have it, 7.0 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 142 recipes with chicken stock have it, 6.2 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 28 of our 142 recipes with chicken stock have it, 6.1 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 5 of our 142 recipes with chicken stock have it, 5.5 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 15 of our 142 recipes with chicken stock have it, 4.8 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 5 of our 142 recipes with chicken stock have it, 4.5 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 22 of our 142 recipes with chicken stock have it, 4.4 times as often as by chance
 - **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 3 of our own recipes
 - **[parboiled rice](../ingredients/parboiled-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[half and half](../ingredients/half-and-half.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -49,10 +49,10 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 6 of 29 recipes
-- [italian](../cuisines/italian.md): in 21 of 138 recipes
-- [thai](../cuisines/thai.md): in 3 of 36 recipes
-- [american](../cuisines/american.md): in 30 of 463 recipes
+- [chinese](../cuisines/chinese.md): in 7 of 35 recipes
+- [italian](../cuisines/italian.md): in 21 of 163 recipes
+- [thai](../cuisines/thai.md): in 3 of 40 recipes
+- [american](../cuisines/american.md): in 31 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -85,7 +85,7 @@ Chicken stock (as-sold; same food).
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food X411243. A nutrient that is not listed is not known.
 
-## Recipes (136)
+## Recipes (142)
 
 - [Easy Wedding Soup](../../catalogue/recipes/e/easy-wedding-soup.md)
 - [Black Bean Soup and Salsa Verde](../../catalogue/recipes/b/black-bean-soup-and-salsa-verde.md)

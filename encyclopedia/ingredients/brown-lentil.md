@@ -12,7 +12,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 4 recipes with brown lentil have it, 20.3 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 4 recipes with brown lentil have it, 20.2 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Nutrition per 100 g

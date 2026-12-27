@@ -18,9 +18,9 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 7 recipes with clam have it, 314.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[celery](../ingredients/celery.md)**: 3 of our 7 recipes with clam have it, 12.9 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 5 of our 7 recipes with clam have it, 11.5 times as often as by chance
+- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 7 recipes with clam have it, 363.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[celery](../ingredients/celery.md)**: 3 of our 7 recipes with clam have it, 12.2 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 5 of our 7 recipes with clam have it, 10.5 times as often as by chance
 - **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -44,7 +44,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Clam), CC B
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 

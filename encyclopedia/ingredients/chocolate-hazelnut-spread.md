@@ -14,7 +14,7 @@ vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.y
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 3 of our 3 recipes with chocolate hazelnut spread have it, 5.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 3 of our 4 recipes with chocolate hazelnut spread have it, 3.8 times as often as by chance
 - **[hazelnut](../ingredients/hazelnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 
 ## Nutrition per 100 g
@@ -57,9 +57,10 @@ Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-tabl
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (3)
+## Recipes (4)
 
 - [Two-Ingredient Brownies](../../catalogue/recipes/t/two-ingredient-brownies.md)
+- [Snickerbroodje](../../catalogue/recipes/nl/snickerbroodje.md)
 - [Nutella Crepes](../../catalogue/recipes/n/nutella-crepes.md)
 - [Crêpes I](../../catalogue/recipes/c/crepes-i.md)
 

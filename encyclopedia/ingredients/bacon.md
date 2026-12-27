@@ -26,18 +26,18 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[sausage](../ingredients/sausage.md)**: 3 of our 71 recipes with bacon have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[jalapeño](../ingredients/jalapeno.md)**: 5 of our 71 recipes with bacon have it, 7.2 times as often as by chance
-- **[chives](../ingredients/chives.md)**: 3 of our 71 recipes with bacon have it, 6.0 times as often as by chance
-- **[cheddar](../ingredients/cheddar.md)**: 6 of our 71 recipes with bacon have it, 5.4 times as often as by chance
-- **[bean](../ingredients/bean.md)**: 3 of our 71 recipes with bacon have it, 5.4 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 3 of our 71 recipes with bacon have it, 4.7 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 5 of our 71 recipes with bacon have it, 4.3 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 3 of our 71 recipes with bacon have it, 4.0 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 5 of our 71 recipes with bacon have it, 3.6 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 15 of our 71 recipes with bacon have it, 3.4 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 71 recipes with bacon have it, 3.4 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 71 recipes with bacon have it, 3.1 times as often as by chance
+- **[pearl onion](../ingredients/pearl-onion.md)**: 3 of our 100 recipes with bacon have it, 31.8 times as often as by chance
+- **[smoked sausage](../ingredients/smoked-sausage.md)**: 3 of our 100 recipes with bacon have it, 14.1 times as often as by chance
+- **[sausage](../ingredients/sausage.md)**: 3 of our 100 recipes with bacon have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[white cabbage](../ingredients/white-cabbage.md)**: 3 of our 100 recipes with bacon have it, 7.9 times as often as by chance
+- **[jalapeño](../ingredients/jalapeno.md)**: 5 of our 100 recipes with bacon have it, 5.7 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 4 of our 100 recipes with bacon have it, 5.1 times as often as by chance
+- **[molasses](../ingredients/molasses.md)**: 5 of our 100 recipes with bacon have it, 4.7 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 7 of our 100 recipes with bacon have it, 4.4 times as often as by chance
+- **[cheddar](../ingredients/cheddar.md)**: 6 of our 100 recipes with bacon have it, 4.4 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 4 of our 100 recipes with bacon have it, 4.3 times as often as by chance
+- **[chives](../ingredients/chives.md)**: 3 of our 100 recipes with bacon have it, 4.2 times as often as by chance
+- **[bean](../ingredients/bean.md)**: 3 of our 100 recipes with bacon have it, 4.2 times as often as by chance
 - **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[chicken stock](../ingredients/chicken-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 3 of our own recipes
 - **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
@@ -53,8 +53,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bacon), CC 
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 3 of 77 recipes
-- [american](../cuisines/american.md): in 17 of 463 recipes
+- [dutch](../cuisines/dutch.md): in 3 of 50 recipes
+- [french](../cuisines/french.md): in 5 of 94 recipes
+- [american](../cuisines/american.md): in 17 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -100,16 +101,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/bacon](https://www.britannica.com/topic/bacon)
 
-## Recipes (71)
+## Recipes (100)
 
 - [Breakfast Burrito](../../catalogue/recipes/b/breakfast-burrito.md)
 - [Jersey Breakfast Dog](../../catalogue/recipes/j/jersey-breakfast-dog.md)
+- [Stoofperen met spek](../../catalogue/recipes/nl/stoofperen-met-spek.md)
 - [Fool's Gold Loaf](../../catalogue/recipes/f/fool-s-gold-loaf.md)
 - [Fried Bacon and Egg Sandwich (Homemade Egg McMuffin)](../../catalogue/recipes/f/fried-bacon-and-egg-sandwich-homemade-egg-mcmuffin.md)
 - [Jalapeno Sausage and Bacon Appetizers (Atomic Buffalo Turds)](../../catalogue/recipes/j/jalapeno-sausage-and-bacon-appetizers-atomic-buffalo-turds.md)
 - [Bacon Cheese Omelet](../../catalogue/recipes/b/bacon-cheese-omelet.md)
 - [Baked Beans](../../catalogue/recipes/b/baked-beans.md)
-- [BLT Sandwich](../../catalogue/recipes/b/blt-sandwich.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

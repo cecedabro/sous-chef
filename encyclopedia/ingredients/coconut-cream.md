@@ -16,8 +16,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[rice flour](../ingredients/rice-flour.md)**: 3 of our 8 recipes with coconut cream have it, 59.9 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 8 recipes with coconut cream have it, 4.5 times as often as by chance
+- **[rice flour](../ingredients/rice-flour.md)**: 3 of our 8 recipes with coconut cream have it, 69.1 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 8 recipes with coconut cream have it, 4.6 times as often as by chance
 
 ## Nutrition per 100 g
 

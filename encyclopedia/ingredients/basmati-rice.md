@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cashew](../ingredients/cashew.md)**: 4 of our 18 recipes with basmati rice have it, 34.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[saffron](../ingredients/saffron.md)**: 3 of our 18 recipes with basmati rice have it, 23.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[chickpea](../ingredients/chickpea.md)**: 3 of our 18 recipes with basmati rice have it, 19.8 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 5 of our 18 recipes with basmati rice have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 18 recipes with basmati rice have it, 13.0 times as often as by chance
-- **[ghee](../ingredients/ghee.md)**: 3 of our 18 recipes with basmati rice have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 18 recipes with basmati rice have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 18 recipes with basmati rice have it, 7.6 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 3 of our 18 recipes with basmati rice have it, 7.2 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 18 recipes with basmati rice have it, 6.7 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 4 of our 18 recipes with basmati rice have it, 6.5 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 18 recipes with basmati rice have it, 5.7 times as often as by chance
+- **[cashew](../ingredients/cashew.md)**: 4 of our 19 recipes with basmati rice have it, 37.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[saffron](../ingredients/saffron.md)**: 3 of our 19 recipes with basmati rice have it, 23.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[chickpea](../ingredients/chickpea.md)**: 3 of our 19 recipes with basmati rice have it, 19.7 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 5 of our 19 recipes with basmati rice have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ghee](../ingredients/ghee.md)**: 3 of our 19 recipes with basmati rice have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 19 recipes with basmati rice have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 19 recipes with basmati rice have it, 8.3 times as often as by chance
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 19 recipes with basmati rice have it, 8.2 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 4 of our 19 recipes with basmati rice have it, 6.6 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 3 of our 19 recipes with basmati rice have it, 6.3 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 19 recipes with basmati rice have it, 6.0 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 19 recipes with basmati rice have it, 5.1 times as often as by chance
 - **[barberry](../ingredients/barberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[dried lime](../ingredients/dried-lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
@@ -43,7 +43,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 6 of 180 recipes
+- [indian](../cuisines/indian.md): in 6 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -68,16 +68,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (18)
+## Recipes (19)
 
 - [Microwaved Basmati Rice](../../catalogue/recipes/m/microwaved-basmati-rice.md)
 - [Coconut Rice (Nasi Lemak)](../../catalogue/recipes/c/coconut-rice-nasi-lemak.md)
 - [Tahdiq (Crisped Persian Rice)](../../catalogue/recipes/t/tahdiq-crisped-persian-rice.md)
 - [Indian Rice](../../catalogue/recipes/i/indian-rice.md)
+- [Surinaamse nasi](../../catalogue/recipes/nl/surinaamse-nasi.md)
 - [Zereshk Palau (Iranian Rice with Barberries) I](../../catalogue/recipes/z/zereshk-palau-iranian-rice-with-barberries-i.md)
 - [Bean and Rice Bake](../../catalogue/recipes/b/bean-and-rice-bake.md)
 - [Koshary (Egyptian Pasta Salad with Rice and Lentils)](../../catalogue/recipes/k/koshary-egyptian-pasta-salad-with-rice-and-lentils.md)
-- [Simple Biryani](../../catalogue/recipes/s/simple-biryani.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

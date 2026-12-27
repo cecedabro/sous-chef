@@ -38,5 +38,9 @@ Chili pepper, raw (raw; borrowed from chili pepper).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
 
+## Recipes (1)
+
+- [Okersoep](../../catalogue/recipes/nl/okersoep.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

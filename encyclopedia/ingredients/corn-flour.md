@@ -8,7 +8,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 11 recipes with corn flour have it, 3.0 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 12 recipes with corn flour have it, 2.8 times as often as by chance
 
 ## Choosing and keeping
 
@@ -53,7 +53,7 @@ Flour, corn (as-sold; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-1045. A nutrient that is not listed is not known.
 
-## Recipes (11)
+## Recipes (12)
 
 - [Nsima (Cornmeal Swallow)](../../catalogue/recipes/n/nsima-cornmeal-swallow.md)
 - [Tuwo Masara (Nigerian Corn Fufu)](../../catalogue/recipes/t/tuwo-masara-nigerian-corn-fufu.md)

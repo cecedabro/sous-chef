@@ -17,9 +17,9 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[capers](../ingredients/capers.md)**: 4 of our 12 recipes with anchovy have it, 55.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[parsley](../ingredients/parsley.md)**: 4 of our 12 recipes with anchovy have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 12 recipes with anchovy have it, 2.7 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 5 of our 13 recipes with anchovy have it, 58.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[parsley](../ingredients/parsley.md)**: 4 of our 13 recipes with anchovy have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with anchovy have it, 3.1 times as often as by chance
 - **[sardine](../ingredients/sardine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[piquillo pepper](../ingredients/piquillo-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -38,7 +38,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Anchovy), C
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 4 of 138 recipes
+- [italian](../cuisines/italian.md): in 4 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -85,7 +85,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/anchovy](https://www.britannica.com/animal/anchovy) · [GBIF 7334](https://www.gbif.org/species/7334) · [NCBI taxonomy 43062](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=43062)
 
-## Recipes (12)
+## Recipes (13)
 
 - [Dashi (Japanese Soup Stock)](../../catalogue/recipes/d/dashi-japanese-soup-stock.md)
 - [Minestrone alla Capucina](../../catalogue/recipes/m/minestrone-alla-capucina.md)

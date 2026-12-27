@@ -24,22 +24,23 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[long grain rice](../ingredients/long-grain-rice.md)**: 5 of our 111 recipes with green bell pepper have it, 8.7 times as often as by chance
-- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 111 recipes with green bell pepper have it, 8.3 times as often as by chance
-- **[zucchini](../ingredients/zucchini.md)**: 5 of our 111 recipes with green bell pepper have it, 7.9 times as often as by chance
-- **[brown rice](../ingredients/brown-rice.md)**: 3 of our 111 recipes with green bell pepper have it, 7.6 times as often as by chance
-- **[black bean](../ingredients/black-bean.md)**: 5 of our 111 recipes with green bell pepper have it, 7.2 times as often as by chance
-- **[bean](../ingredients/bean.md)**: 6 of our 111 recipes with green bell pepper have it, 6.8 times as often as by chance
-- **[black olive](../ingredients/black-olive.md)**: 5 of our 111 recipes with green bell pepper have it, 6.4 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 5 of our 111 recipes with green bell pepper have it, 6.1 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 8 of our 111 recipes with green bell pepper have it, 5.6 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 8 of our 111 recipes with green bell pepper have it, 5.5 times as often as by chance
-- **[fish](../ingredients/fish.md)**: 6 of our 111 recipes with green bell pepper have it, 5.4 times as often as by chance
-- **[chickpea](../ingredients/chickpea.md)**: 5 of our 111 recipes with green bell pepper have it, 5.3 times as often as by chance
+- **[long grain rice](../ingredients/long-grain-rice.md)**: 5 of our 114 recipes with green bell pepper have it, 9.8 times as often as by chance
+- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 114 recipes with green bell pepper have it, 9.3 times as often as by chance
+- **[black olive](../ingredients/black-olive.md)**: 6 of our 114 recipes with green bell pepper have it, 8.0 times as often as by chance
+- **[black bean](../ingredients/black-bean.md)**: 5 of our 114 recipes with green bell pepper have it, 7.7 times as often as by chance
+- **[bean](../ingredients/bean.md)**: 6 of our 114 recipes with green bell pepper have it, 7.4 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 5 of our 114 recipes with green bell pepper have it, 6.9 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 8 of our 114 recipes with green bell pepper have it, 6.2 times as often as by chance
+- **[brown rice](../ingredients/brown-rice.md)**: 3 of our 114 recipes with green bell pepper have it, 6.2 times as often as by chance
+- **[zucchini](../ingredients/zucchini.md)**: 5 of our 114 recipes with green bell pepper have it, 5.8 times as often as by chance
+- **[chickpea](../ingredients/chickpea.md)**: 5 of our 114 recipes with green bell pepper have it, 5.5 times as often as by chance
+- **[fish](../ingredients/fish.md)**: 6 of our 114 recipes with green bell pepper have it, 5.2 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 29 of our 114 recipes with green bell pepper have it, 4.7 times as often as by chance
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[pizza base](../ingredients/pizza-base.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 4 of our own recipes
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[pizza sauce](../ingredients/pizza-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
@@ -50,8 +51,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [green bell pepper](../ingredients/green-bell-pepper.md) + [paprika](../ingredients/paprika.md) + [tomato](../ingredients/tomato.md): 15 recipes
 - [carrot](../ingredients/carrot.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 13 recipes
 - [cilantro](../ingredients/cilantro.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 13 recipes
+- [cilantro](../ingredients/cilantro.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [parsley](../ingredients/parsley.md): 11 recipes
 - [cumin](../ingredients/cumin.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 11 recipes
-- [carrot](../ingredients/carrot.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [potato](../ingredients/potato.md): 10 recipes
 
 ## In spice mixes and flavour bases
 
@@ -59,8 +60,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [spanish](../cuisines/spanish.md): in 4 of 26 recipes
-- [american](../cuisines/american.md): in 22 of 463 recipes
+- [spanish](../cuisines/spanish.md): in 4 of 34 recipes
+- [american](../cuisines/american.md): in 22 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -102,16 +103,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (111)
+## Recipes (114)
 
 - [Recaíto (Puerto Rican Culantro Sauce)](../../catalogue/recipes/r/recaito-puerto-rican-culantro-sauce.md)
 - [Meatless Sloppy Joes](../../catalogue/recipes/m/meatless-sloppy-joes.md)
+- [Rode biet-paprikasalade](../../catalogue/recipes/nl/rode-biet-paprikasalade.md)
 - [Pizza-Flavored Omelet](../../catalogue/recipes/p/pizza-flavored-omelet.md)
 - [Ratatouille II](../../catalogue/recipes/r/ratatouille-ii.md)
 - [Southwestern Scramble](../../catalogue/recipes/s/southwestern-scramble.md)
 - [Chicken Fajitas](../../catalogue/recipes/c/chicken-fajitas.md)
 - [Deep Fried Chiles Filled with Chickpea Flour (Mirchi Bhajji)](../../catalogue/recipes/d/deep-fried-chiles-filled-with-chickpea-flour-mirchi-bhajji.md)
-- [Skillet Lasagna](../../catalogue/recipes/s/skillet-lasagna.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

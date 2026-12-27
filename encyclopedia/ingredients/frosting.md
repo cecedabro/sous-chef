@@ -59,8 +59,9 @@ Frosting (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 09.004. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Cupcakes met Rozenwater](../../catalogue/recipes/nl/cupcakes-met-rozenwater.md)
 - [Cannoli](../../catalogue/recipes/c/cannoli.md)
 
 ---

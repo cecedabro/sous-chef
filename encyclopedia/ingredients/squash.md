@@ -4,11 +4,11 @@
 
 ## Goes with
 
-- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 7 recipes with squash have it, 98.4 times as often as by chance
-- **[eggplant](../ingredients/eggplant.md)**: 3 of our 7 recipes with squash have it, 46.3 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 4 of our 7 recipes with squash have it, 41.2 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 7 recipes with squash have it, 75.7 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 3 of our 7 recipes with squash have it, 43.3 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 4 of our 7 recipes with squash have it, 21.4 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 7 recipes with squash have it, 11.6 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 7 recipes with squash have it, 5.2 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 7 recipes with squash have it, 4.9 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 7 recipes with squash have it, 2.4 times as often as by chance
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 

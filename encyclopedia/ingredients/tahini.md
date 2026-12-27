@@ -20,12 +20,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[chickpea](../ingredients/chickpea.md)**: 3 of our 12 recipes with tahini have it, 29.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[eggplant](../ingredients/eggplant.md)**: 3 of our 12 recipes with tahini have it, 27.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 12 recipes with tahini have it, 7.1 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 12 recipes with tahini have it, 4.4 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 3 of our 12 recipes with tahini have it, 3.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 12 recipes with tahini have it, 2.7 times as often as by chance
+- **[chickpea](../ingredients/chickpea.md)**: 4 of our 13 recipes with tahini have it, 38.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[eggplant](../ingredients/eggplant.md)**: 3 of our 13 recipes with tahini have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 13 recipes with tahini have it, 7.5 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 5 of our 13 recipes with tahini have it, 5.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with tahini have it, 3.1 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 3 of our 13 recipes with tahini have it, 2.8 times as often as by chance
 - **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[tamari](../ingredients/tamari.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[nutritional yeast](../ingredients/nutritional-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -76,7 +76,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/tahini](https://www.britannica.com/topic/tahini)
 
-## Recipes (12)
+## Recipes (13)
 
 - [Sesame Milk](../../catalogue/recipes/s/sesame-milk.md)
 - [Tahini Yogurt Sauce](../../catalogue/recipes/t/tahini-yogurt-sauce.md)

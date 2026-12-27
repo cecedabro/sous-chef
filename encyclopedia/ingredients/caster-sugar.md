@@ -16,18 +16,18 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 20 of our 72 recipes with caster sugar have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[cake flour](../ingredients/cake-flour.md)**: 4 of our 72 recipes with caster sugar have it, 20.4 times as often as by chance
-- **[golden syrup](../ingredients/golden-syrup.md)**: 4 of our 72 recipes with caster sugar have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[gelatin](../ingredients/gelatin.md)**: 3 of our 72 recipes with caster sugar have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[raspberry](../ingredients/raspberry.md)**: 3 of our 72 recipes with caster sugar have it, 13.9 times as often as by chance
-- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 72 recipes with caster sugar have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[egg white](../ingredients/egg-white.md)**: 14 of our 72 recipes with caster sugar have it, 10.2 times as often as by chance
-- **[chocolate](../ingredients/chocolate.md)**: 4 of our 72 recipes with caster sugar have it, 9.3 times as often as by chance
-- **[condensed milk](../ingredients/condensed-milk.md)**: 4 of our 72 recipes with caster sugar have it, 7.0 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 16 of our 72 recipes with caster sugar have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[jam](../ingredients/jam.md)**: 3 of our 72 recipes with caster sugar have it, 6.4 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 12 of our 72 recipes with caster sugar have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[cake flour](../ingredients/cake-flour.md)**: 4 of our 73 recipes with caster sugar have it, 23.2 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 20 of our 73 recipes with caster sugar have it, 21.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
+- **[golden syrup](../ingredients/golden-syrup.md)**: 4 of our 73 recipes with caster sugar have it, 21.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[raspberry](../ingredients/raspberry.md)**: 3 of our 73 recipes with caster sugar have it, 13.4 times as often as by chance
+- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 73 recipes with caster sugar have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[egg white](../ingredients/egg-white.md)**: 14 of our 73 recipes with caster sugar have it, 10.8 times as often as by chance
+- **[gelatin](../ingredients/gelatin.md)**: 3 of our 73 recipes with caster sugar have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[condensed milk](../ingredients/condensed-milk.md)**: 4 of our 73 recipes with caster sugar have it, 7.7 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 16 of our 73 recipes with caster sugar have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[chocolate](../ingredients/chocolate.md)**: 4 of our 73 recipes with caster sugar have it, 7.0 times as often as by chance
+- **[jam](../ingredients/jam.md)**: 3 of our 73 recipes with caster sugar have it, 6.7 times as often as by chance
+- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: 3 of our 73 recipes with caster sugar have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 16 of our own recipes
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[passion fruit juice](../ingredients/passion-fruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -85,7 +85,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (72)
+## Recipes (73)
 
 - [Crystallised Orange Peel](../../catalogue/recipes/c/crystallised-orange-peel.md)
 - [Swiss Meringue](../../catalogue/recipes/s/swiss-meringue.md)

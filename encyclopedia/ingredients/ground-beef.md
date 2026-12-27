@@ -25,35 +25,38 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[pepper jack](../ingredients/pepper-jack.md)**: 3 of our 82 recipes with ground beef have it, 19.2 times as often as by chance
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 7 of our 82 recipes with ground beef have it, 16.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[lamb](../ingredients/lamb.md)**: 6 of our 82 recipes with ground beef have it, 15.8 times as often as by chance
-- **[garlic salt](../ingredients/garlic-salt.md)**: 3 of our 82 recipes with ground beef have it, 12.2 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 12 of our 82 recipes with ground beef have it, 11.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[ground pork](../ingredients/ground-pork.md)**: 4 of our 82 recipes with ground beef have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 82 recipes with ground beef have it, 9.0 times as often as by chance
-- **[cooking spray](../ingredients/cooking-spray.md)**: 3 of our 82 recipes with ground beef have it, 8.4 times as often as by chance
-- **[sirloin](../ingredients/sirloin.md)**: 3 of our 82 recipes with ground beef have it, 7.9 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 7 of our 82 recipes with ground beef have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 82 recipes with ground beef have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 13 of our 82 recipes with ground beef have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[lasagna sheet](../ingredients/lasagna-sheet.md)**: 3 of our 112 recipes with ground beef have it, 22.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[pepper jack](../ingredients/pepper-jack.md)**: 3 of our 112 recipes with ground beef have it, 16.2 times as often as by chance
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 7 of our 112 recipes with ground beef have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[lamb](../ingredients/lamb.md)**: 6 of our 112 recipes with ground beef have it, 11.4 times as often as by chance
+- **[brown bean](../ingredients/brown-bean.md)**: 3 of our 112 recipes with ground beef have it, 11.4 times as often as by chance
+- **[garlic salt](../ingredients/garlic-salt.md)**: 3 of our 112 recipes with ground beef have it, 10.3 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 12 of our 112 recipes with ground beef have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[ground pork](../ingredients/ground-pork.md)**: 4 of our 112 recipes with ground beef have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 4 of our 112 recipes with ground beef have it, 8.9 times as often as by chance
+- **[cooking spray](../ingredients/cooking-spray.md)**: 3 of our 112 recipes with ground beef have it, 7.1 times as often as by chance
+- **[sirloin](../ingredients/sirloin.md)**: 3 of our 112 recipes with ground beef have it, 6.7 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 5 of our 112 recipes with ground beef have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
-- **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
-- **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[breakfast sausage](../ingredients/breakfast-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[tomato soup](../ingredients/tomato-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
-- **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 4 of 26 recipes
-- [american](../cuisines/american.md): in 29 of 463 recipes
+- [mexican](../cuisines/mexican.md): in 5 of 68 recipes
+- [american](../cuisines/american.md): in 31 of 473 recipes
+- [dutch](../cuisines/dutch.md): in 3 of 50 recipes
+- [italian](../cuisines/italian.md): in 8 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -101,16 +104,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/ground-beef](https://www.britannica.com/topic/ground-beef)
 
-## Recipes (82)
+## Recipes (112)
 
 - [Hamburger Skillet Dinner](../../catalogue/recipes/h/hamburger-skillet-dinner.md)
 - [Shepherd's Pie II](../../catalogue/recipes/s/shepherd-s-pie-ii.md)
+- [Soepbal](../../catalogue/recipes/nl/soepbal.md)
 - [Simple Nachos](../../catalogue/recipes/s/simple-nachos.md)
 - [Tater Tot Casserole](../../catalogue/recipes/t/tater-tot-casserole.md)
 - [Double Hamburgers](../../catalogue/recipes/d/double-hamburgers.md)
 - [Hamburger](../../catalogue/recipes/h/hamburger.md)
-- [Cajun Burger](../../catalogue/recipes/c/cajun-burger.md)
-- [Meatloaf III](../../catalogue/recipes/m/meatloaf-iii.md)
+- [Gehakttaart](../../catalogue/recipes/nl/gehakttaart.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

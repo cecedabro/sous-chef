@@ -20,23 +20,24 @@ Flavored liquid that can be served as a drink or used in cooking. [Wikipedia](ht
 
 ## Goes with
 
-- **[squash](../ingredients/squash.md)**: 4 of our 51 recipes with stock have it, 41.2 times as often as by chance
-- **[risotto rice](../ingredients/risotto-rice.md)**: 3 of our 51 recipes with stock have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[ham](../ingredients/ham.md)**: 5 of our 51 recipes with stock have it, 13.9 times as often as by chance
-- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 51 recipes with stock have it, 13.5 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 51 recipes with stock have it, 12.0 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 8 of our 51 recipes with stock have it, 8.1 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 3 of our 51 recipes with stock have it, 8.0 times as often as by chance
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: 4 of our 51 recipes with stock have it, 6.9 times as often as by chance
-- **[pork](../ingredients/pork.md)**: 3 of our 51 recipes with stock have it, 6.5 times as often as by chance
-- **[ground ginger](../ingredients/ground-ginger.md)**: 5 of our 51 recipes with stock have it, 6.0 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 51 recipes with stock have it, 5.5 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 51 recipes with stock have it, 5.4 times as often as by chance
+- **[squash](../ingredients/squash.md)**: 4 of our 113 recipes with stock have it, 21.4 times as often as by chance
+- **[juniper berry](../ingredients/juniper-berry.md)**: 4 of our 113 recipes with stock have it, 21.4 times as often as by chance
+- **[risotto rice](../ingredients/risotto-rice.md)**: 3 of our 113 recipes with stock have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[endive](../ingredients/endive.md)**: 3 of our 113 recipes with stock have it, 11.3 times as often as by chance
+- **[caraway](../ingredients/caraway.md)**: 6 of our 113 recipes with stock have it, 9.8 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 6 of our 113 recipes with stock have it, 9.4 times as often as by chance
+- **[baguette](../ingredients/baguette.md)**: 4 of our 113 recipes with stock have it, 8.3 times as often as by chance
+- **[sliced almond](../ingredients/sliced-almond.md)**: 3 of our 113 recipes with stock have it, 7.5 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 8 of our 113 recipes with stock have it, 7.1 times as often as by chance
+- **[savory](../ingredients/savory.md)**: 3 of our 113 recipes with stock have it, 6.6 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 113 recipes with stock have it, 6.3 times as often as by chance
+- **[pine nut](../ingredients/pine-nut.md)**: 3 of our 113 recipes with stock have it, 6.3 times as often as by chance
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 11 of 138 recipes
-- [nigerian](../cuisines/nigerian.md): in 5 of 152 recipes
+- [italian](../cuisines/italian.md): in 15 of 163 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 35 recipes
+- [french](../cuisines/french.md): in 6 of 94 recipes
 
 ## Nutrition per 100 g
 
@@ -67,16 +68,16 @@ Broth or stock, meat and vegetables, dehydrated and reconstituted (as-sold; same
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25909. A nutrient that is not listed is not known.
 
-## Recipes (51)
+## Recipes (113)
 
+- [Polenta](../../catalogue/recipes/nl/polenta.md)
+- [Vleesfondue](../../catalogue/recipes/nl/vleesfondue.md)
+- [Tomatensoep](../../catalogue/recipes/nl/tomatensoep.md)
+- [Veloutésaus](../../catalogue/recipes/nl/veloutesaus.md)
 - [Stracciatella II](../../catalogue/recipes/s/stracciatella-ii.md)
 - [Italian Tricolor Soup](../../catalogue/recipes/i/italian-tricolor-soup.md)
-- [Quick Risotto](../../catalogue/recipes/q/quick-risotto.md)
-- [Semolina Minestrone](../../catalogue/recipes/s/semolina-minestrone.md)
-- [Roman Sauce I](../../catalogue/recipes/r/roman-sauce-i.md)
-- [Minestrone alla Capucina](../../catalogue/recipes/m/minestrone-alla-capucina.md)
-- [Minestrone alla Casalinga](../../catalogue/recipes/m/minestrone-alla-casalinga.md)
-- [Rice and Cabbage Minestrone](../../catalogue/recipes/r/rice-and-cabbage-minestrone.md)
+- [Brodo](../../catalogue/recipes/nl/brodo.md)
+- [Groentesoep](../../catalogue/recipes/nl/groentesoep.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

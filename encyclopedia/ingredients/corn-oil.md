@@ -56,12 +56,13 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/corn-oil](https://www.britannica.com/topic/corn-oil)
 
-## Recipes (5)
+## Recipes (6)
 
 - [Afghan Bread](../../catalogue/recipes/a/afghan-bread.md)
 - [Yeung Chow Fried Rice](../../catalogue/recipes/y/yeung-chow-fried-rice.md)
 - [Fried Rice (Vegetarian)](../../catalogue/recipes/f/fried-rice-vegetarian.md)
 - [Rice Tamale (Pastel de Arroz)](../../catalogue/recipes/r/rice-tamale-pastel-de-arroz.md)
+- [Pasta met rijst en gehakt](../../catalogue/recipes/nl/pasta-met-rijst-en-gehakt.md)
 - [Mixed Pickled Vegetables (Acar Campur)](../../catalogue/recipes/m/mixed-pickled-vegetables-acar-campur.md)
 
 ---

@@ -61,5 +61,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_6066](http://aims.fao.org/aos/agrovoc/c_6066) · [Britannica animal/pollock-fish](https://www.britannica.com/animal/pollock-fish) · [GBIF 2415861](https://www.gbif.org/species/2415861) · [NCBI taxonomy 8060](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8060)
 
+## Recipes (1)
+
+- [Koolvis à la Suisse](../../catalogue/recipes/nl/koolvis-a-la-suisse.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -17,20 +17,20 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[hot sauce](../ingredients/hot-sauce.md)**: 8 of our 18 recipes with chicken wing have it, 48.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cornmeal](../ingredients/cornmeal.md)**: 6 of our 18 recipes with chicken wing have it, 23.6 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 18 recipes with chicken wing have it, 14.6 times as often as by chance
-- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 18 recipes with chicken wing have it, 9.0 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 18 recipes with chicken wing have it, 6.3 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 18 recipes with chicken wing have it, 4.5 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 4 of our 18 recipes with chicken wing have it, 3.9 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 18 recipes with chicken wing have it, 3.7 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 10 of our 18 recipes with chicken wing have it, 3.1 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 8 of our 19 recipes with chicken wing have it, 52.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cornmeal](../ingredients/cornmeal.md)**: 6 of our 19 recipes with chicken wing have it, 25.7 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 19 recipes with chicken wing have it, 15.9 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 19 recipes with chicken wing have it, 8.8 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 19 recipes with chicken wing have it, 6.9 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 19 recipes with chicken wing have it, 4.3 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 4 of our 19 recipes with chicken wing have it, 3.9 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 19 recipes with chicken wing have it, 3.9 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 19 recipes with chicken wing have it, 3.2 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 463 recipes
+- [american](../cuisines/american.md): in 4 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -73,16 +73,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (18)
+## Recipes (19)
 
 - [Hickory BBQ Chicken Wings](../../catalogue/recipes/h/hickory-bbq-chicken-wings.md)
 - [Midwestern Chicken Wings](../../catalogue/recipes/m/midwestern-chicken-wings.md)
 - [Smoky Chipotle Glazed Hot Wings](../../catalogue/recipes/s/smoky-chipotle-glazed-hot-wings.md)
 - [Barbecue Wings](../../catalogue/recipes/b/barbecue-wings.md)
 - [Nigerian Barbecued Chicken Wings](../../catalogue/recipes/n/nigerian-barbecued-chicken-wings.md)
+- [Kippenvleugels met sesamzaad](../../catalogue/recipes/nl/kippenvleugels-met-sesamzaad.md)
 - [Tequila Lime Hot Wings](../../catalogue/recipes/t/tequila-lime-hot-wings.md)
 - [Buffalo Wings](../../catalogue/recipes/b/buffalo-wings.md)
-- [Chipotle Lime Hot Wings](../../catalogue/recipes/c/chipotle-lime-hot-wings.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

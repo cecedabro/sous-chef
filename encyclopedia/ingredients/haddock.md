@@ -75,8 +75,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/haddock](https://www.britannica.com/animal/haddock) · [GBIF 2415822](https://www.gbif.org/species/2415822) · [NCBI taxonomy 8056](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8056)
 
-## Recipes (1)
+## Recipes (2)
 
+- [Stoofpot met schelvis](../../catalogue/recipes/nl/stoofpot-met-schelvis.md)
 - [Fish and Chips](../../catalogue/recipes/f/fish-and-chips.md)
 
 ---

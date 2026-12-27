@@ -20,19 +20,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[lima bean](../ingredients/lima-bean.md)**: 3 of our 122 recipes with celery have it, 18.1 times as often as by chance
-- **[fennel](../ingredients/fennel.md)**: 3 of our 122 recipes with celery have it, 18.1 times as often as by chance
-- **[clam](../ingredients/clam.md)**: 3 of our 122 recipes with celery have it, 12.9 times as often as by chance
-- **[beetroot](../ingredients/beetroot.md)**: 3 of our 122 recipes with celery have it, 11.3 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 67 of our 122 recipes with celery have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[turkey](../ingredients/turkey.md)**: 3 of our 122 recipes with celery have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[garlic salt](../ingredients/garlic-salt.md)**: 3 of our 122 recipes with celery have it, 8.2 times as often as by chance
-- **[sage](../ingredients/sage.md)**: 4 of our 122 recipes with celery have it, 7.5 times as often as by chance
-- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 122 recipes with celery have it, 7.5 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 36 of our 122 recipes with celery have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[beef stock](../ingredients/beef-stock.md)**: 12 of our 122 recipes with celery have it, 6.8 times as often as by chance
-- **[tomato purée](../ingredients/tomato-puree.md)**: 5 of our 122 recipes with celery have it, 6.5 times as often as by chance
-- **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[lima bean](../ingredients/lima-bean.md)**: 3 of our 149 recipes with celery have it, 17.1 times as often as by chance
+- **[split pea](../ingredients/split-pea.md)**: 3 of our 149 recipes with celery have it, 12.2 times as often as by chance
+- **[clam](../ingredients/clam.md)**: 3 of our 149 recipes with celery have it, 12.2 times as often as by chance
+- **[tomato juice](../ingredients/tomato-juice.md)**: 3 of our 149 recipes with celery have it, 10.7 times as often as by chance
+- **[beef bone](../ingredients/beef-bone.md)**: 3 of our 149 recipes with celery have it, 10.7 times as often as by chance
+- **[fennel](../ingredients/fennel.md)**: 4 of our 149 recipes with celery have it, 10.3 times as often as by chance
+- **[smoked sausage](../ingredients/smoked-sausage.md)**: 3 of our 149 recipes with celery have it, 9.5 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 78 of our 149 recipes with celery have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[turkey](../ingredients/turkey.md)**: 3 of our 149 recipes with celery have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[garlic salt](../ingredients/garlic-salt.md)**: 3 of our 149 recipes with celery have it, 7.8 times as often as by chance
+- **[celeriac](../ingredients/celeriac.md)**: 3 of our 149 recipes with celery have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[leek](../ingredients/leek.md)**: 18 of our 149 recipes with celery have it, 7.6 times as often as by chance
 - **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
@@ -42,12 +41,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
-- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md): 24 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [parsley](../ingredients/parsley.md): 22 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 18 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 17 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [potato](../ingredients/potato.md): 17 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [tomato](../ingredients/tomato.md): 13 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md): 27 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [parsley](../ingredients/parsley.md): 25 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [potato](../ingredients/potato.md): 20 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 19 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 18 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [tomato](../ingredients/tomato.md): 17 recipes
 
 ## In spice mixes and flavour bases
 
@@ -61,10 +60,11 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Celery), CC
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 29 recipes
-- [italian](../cuisines/italian.md): in 11 of 138 recipes
-- [american](../cuisines/american.md): in 31 of 463 recipes
-- [french](../cuisines/french.md): in 5 of 77 recipes
+- [chinese](../cuisines/chinese.md): in 5 of 35 recipes
+- [indonesian](../cuisines/indonesian.md): in 3 of 36 recipes
+- [italian](../cuisines/italian.md): in 13 of 163 recipes
+- [french](../cuisines/french.md): in 7 of 94 recipes
+- [american](../cuisines/american.md): in 32 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -106,16 +106,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (122)
+## Recipes (149)
 
 - [Simple Boiled Chickpeas](../../catalogue/recipes/s/simple-boiled-chickpeas.md)
 - [Ants on a Log](../../catalogue/recipes/a/ants-on-a-log.md)
 - [Manhattan Clam Chowder I](../../catalogue/recipes/m/manhattan-clam-chowder-i.md)
+- [Okersoep](../../catalogue/recipes/nl/okersoep.md)
 - [Sprout Salad](../../catalogue/recipes/s/sprout-salad.md)
 - [Cajun Red Beans and Rice](../../catalogue/recipes/c/cajun-red-beans-and-rice.md)
 - [Chicken Soup I](../../catalogue/recipes/c/chicken-soup-i.md)
 - [Hot Wing Dip](../../catalogue/recipes/h/hot-wing-dip.md)
-- [Apricot Chicken Salad](../../catalogue/recipes/a/apricot-chicken-salad.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

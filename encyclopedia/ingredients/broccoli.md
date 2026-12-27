@@ -25,30 +25,29 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 16 recipes with broccoli have it, 45.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 16 recipes with broccoli have it, 30.0 times as often as by chance
-- **[green bean](../ingredients/green-bean.md)**: 3 of our 16 recipes with broccoli have it, 27.6 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 16 recipes with broccoli have it, 13.9 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 16 recipes with broccoli have it, 12.3 times as often as by chance
-- **[red onion](../ingredients/red-onion.md)**: 3 of our 16 recipes with broccoli have it, 12.3 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 16 recipes with broccoli have it, 9.6 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 16 recipes with broccoli have it, 6.7 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 4 of our 16 recipes with broccoli have it, 5.6 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 16 recipes with broccoli have it, 4.2 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 5 of our 16 recipes with broccoli have it, 3.8 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 3 of our 16 recipes with broccoli have it, 3.3 times as often as by chance
+- **[cauliflower](../ingredients/cauliflower.md)**: 4 of our 23 recipes with broccoli have it, 32.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[green bean](../ingredients/green-bean.md)**: 4 of our 23 recipes with broccoli have it, 22.3 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 23 recipes with broccoli have it, 19.1 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 5 of our 23 recipes with broccoli have it, 9.4 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 23 recipes with broccoli have it, 9.2 times as often as by chance
+- **[red onion](../ingredients/red-onion.md)**: 3 of our 23 recipes with broccoli have it, 8.8 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 23 recipes with broccoli have it, 8.3 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 23 recipes with broccoli have it, 6.8 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 23 recipes with broccoli have it, 5.7 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 23 recipes with broccoli have it, 5.0 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 7 of our 23 recipes with broccoli have it, 5.0 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 23 recipes with broccoli have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[chicken](../ingredients/chicken.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
+- [broccoli](../ingredients/broccoli.md) + [carrot](../ingredients/carrot.md) + [cauliflower](../ingredients/cauliflower.md): 4 recipes
+- [broccoli](../ingredients/broccoli.md) + [carrot](../ingredients/carrot.md) + [green bean](../ingredients/green-bean.md): 4 recipes
+- [broccoli](../ingredients/broccoli.md) + [carrot](../ingredients/carrot.md) + [parsley](../ingredients/parsley.md): 4 recipes
+- [broccoli](../ingredients/broccoli.md) + [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md): 4 recipes
+- [broccoli](../ingredients/broccoli.md) + [cauliflower](../ingredients/cauliflower.md) + [potato](../ingredients/potato.md): 4 recipes
 - [broccoli](../ingredients/broccoli.md) + [ginger](../ingredients/ginger.md) + [turmeric](../ingredients/turmeric.md): 4 recipes
-- [broccoli](../ingredients/broccoli.md) + [carrot](../ingredients/carrot.md) + [cauliflower](../ingredients/cauliflower.md): 3 recipes
-- [broccoli](../ingredients/broccoli.md) + [carrot](../ingredients/carrot.md) + [cilantro](../ingredients/cilantro.md): 3 recipes
-- [broccoli](../ingredients/broccoli.md) + [carrot](../ingredients/carrot.md) + [cumin](../ingredients/cumin.md): 3 recipes
-- [broccoli](../ingredients/broccoli.md) + [carrot](../ingredients/carrot.md) + [ginger](../ingredients/ginger.md): 3 recipes
-- [broccoli](../ingredients/broccoli.md) + [carrot](../ingredients/carrot.md) + [green bean](../ingredients/green-bean.md): 3 recipes
 
 ## Choosing and keeping
 
@@ -68,7 +67,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Broccoli), 
 
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 3 of 36 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 3 of 39 recipes
 
 ## Nutrition per 100 g
 
@@ -115,16 +114,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/broccoli](https://www.britannica.com/plant/broccoli) · [GBIF 3042863](https://www.gbif.org/species/3042863) · [NCBI taxonomy 36774](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=36774) · [World Flora Online wfo-0000571404](https://www.worldfloraonline.org/taxon/wfo-0000571404)
 
-## Recipes (16)
+## Recipes (23)
 
+- [Gekookte broccoli](../../catalogue/recipes/nl/gekookte-broccoli.md)
 - [Chicken and Broccoli Casserole](../../catalogue/recipes/c/chicken-and-broccoli-casserole.md)
+- [Mexicaanse bonenschotel](../../catalogue/recipes/nl/mexicaanse-bonenschotel.md)
 - [Stir-Fried Shrimp with Broccoli](../../catalogue/recipes/s/stir-fried-shrimp-with-broccoli.md)
 - [Broccoli Burgers](../../catalogue/recipes/b/broccoli-burgers.md)
 - [Broccoli Kugel](../../catalogue/recipes/b/broccoli-kugel.md)
 - [Broccoli Salad](../../catalogue/recipes/b/broccoli-salad.md)
 - [Cheddar and Broccoli Bread Roll](../../catalogue/recipes/c/cheddar-and-broccoli-bread-roll.md)
-- [Eggplant and Chickpea Skillet](../../catalogue/recipes/e/eggplant-and-chickpea-skillet.md)
-- [Chicken Bacon Broccoli Alfredo Spaghetti](../../catalogue/recipes/c/chicken-bacon-broccoli-alfredo-spaghetti.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

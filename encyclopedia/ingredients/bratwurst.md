@@ -19,6 +19,18 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - allergen: may contain milk
 - allergen: may contain mustard
 
+## Goes with
+
+- **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
+- **[beer](../ingredients/beer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[bread roll](../ingredients/bread-roll.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[stout](../ingredients/stout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[lager](../ingredients/lager.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[cabbage](../ingredients/cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
 ## Nutrition per 100 g
 
 Sausages, pork, raw (raw; borrowed from sausage).
@@ -52,6 +64,10 @@ Sausages, pork, raw (raw; borrowed from sausage).
 | Vitamin E | 0.93 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 19-510. A nutrient that is not listed is not known.
+
+## Recipes (1)
+
+- [Curryworst op de barbecue](../../catalogue/recipes/nl/curryworst-op-de-barbecue.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

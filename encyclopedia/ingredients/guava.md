@@ -14,6 +14,10 @@ piece: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Goes with
+
+- **[papaya](../ingredients/papaya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+
 ## Choosing and keeping
 
 Guava is native to South America but is now commonly grown in California, Florida, Hawaii and most parts of Africa and tropical Asia. Since they do not travel well, fresh guavas are often only available in the region near where they are grown. Canned or otherwise processed guava products may be available throughout the year.
@@ -67,6 +71,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## The same in other databases
 
 [AGROVOC c_11392](http://aims.fao.org/aos/agrovoc/c_11392)
+
+## Recipes (1)
+
+- [Zombie](../../catalogue/recipes/nl/zombie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

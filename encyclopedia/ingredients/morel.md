@@ -72,10 +72,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica science/Morchella](https://www.britannica.com/science/Morchella) · [GBIF 2594601](https://www.gbif.org/species/2594601) · [NCBI taxonomy 5193](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5193)
 
-## Recipes (2)
+## Recipes (3)
 
 - [Cornmeal Fried Morels](../../catalogue/recipes/c/cornmeal-fried-morels.md)
 - [Sauteed Morels](../../catalogue/recipes/s/sauteed-morels.md)
+- [Herinnering aan het bos](../../catalogue/recipes/nl/herinnering-aan-het-bos.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

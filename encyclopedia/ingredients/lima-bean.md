@@ -20,7 +20,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[celery](../ingredients/celery.md)**: 3 of our 5 recipes with lima bean have it, 18.1 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 5 recipes with lima bean have it, 17.1 times as often as by chance
 - **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes

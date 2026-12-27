@@ -28,18 +28,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[puffed rice](../ingredients/puffed-rice.md)**: 3 of our 44 recipes with peanut butter have it, 50.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[corn syrup](../ingredients/corn-syrup.md)**: 3 of our 44 recipes with peanut butter have it, 12.5 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 4 of our 44 recipes with peanut butter have it, 12.4 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 44 recipes with peanut butter have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 44 recipes with peanut butter have it, 7.8 times as often as by chance
-- **[bread](../ingredients/bread.md)**: 3 of our 44 recipes with peanut butter have it, 6.3 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 4 of our 44 recipes with peanut butter have it, 5.7 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 44 recipes with peanut butter have it, 5.4 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 4 of our 44 recipes with peanut butter have it, 4.8 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: 3 of our 44 recipes with peanut butter have it, 4.7 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 44 recipes with peanut butter have it, 4.7 times as often as by chance
-- **[spinach](../ingredients/spinach.md)**: 3 of our 44 recipes with peanut butter have it, 4.5 times as often as by chance
+- **[puffed rice](../ingredients/puffed-rice.md)**: 3 of our 50 recipes with peanut butter have it, 50.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[sambal](../ingredients/sambal.md)**: 5 of our 50 recipes with peanut butter have it, 13.7 times as often as by chance
+- **[corn syrup](../ingredients/corn-syrup.md)**: 3 of our 50 recipes with peanut butter have it, 12.7 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 4 of our 50 recipes with peanut butter have it, 12.6 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 50 recipes with peanut butter have it, 12.1 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 50 recipes with peanut butter have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 50 recipes with peanut butter have it, 7.5 times as often as by chance
+- **[bread](../ingredients/bread.md)**: 4 of our 50 recipes with peanut butter have it, 7.2 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 50 recipes with peanut butter have it, 5.5 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 4 of our 50 recipes with peanut butter have it, 5.2 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 50 recipes with peanut butter have it, 4.7 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 3 of our 50 recipes with peanut butter have it, 4.4 times as often as by chance
 - **[wheat berry](../ingredients/wheat-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[ice cream](../ingredients/ice-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -102,16 +102,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/peanut-butter](https://www.britannica.com/topic/peanut-butter)
 
-## Recipes (44)
+## Recipes (50)
 
 - [Monkey Butter](../../catalogue/recipes/m/monkey-butter.md)
 - [Ants on a Log](../../catalogue/recipes/a/ants-on-a-log.md)
 - [Chocolate Chip Peanut Butter Toast](../../catalogue/recipes/c/chocolate-chip-peanut-butter-toast.md)
 - [Dek Ngoo (Pigeon Peas with Peanut Butter)](../../catalogue/recipes/d/dek-ngoo-pigeon-peas-with-peanut-butter.md)
 - [Fool's Gold Loaf](../../catalogue/recipes/f/fool-s-gold-loaf.md)
+- [Snickerbroodje](../../catalogue/recipes/nl/snickerbroodje.md)
 - [Peanut Butter and Jelly Sandwich](../../catalogue/recipes/p/peanut-butter-and-jelly-sandwich.md)
 - [Peanut Butter Pie](../../catalogue/recipes/p/peanut-butter-pie.md)
-- [Grilled Peanut Butter Sandwiches](../../catalogue/recipes/g/grilled-peanut-butter-sandwiches.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

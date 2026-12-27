@@ -2,7 +2,7 @@
 {% block main %}
 <div class="faces" style="grid-template-columns:repeat(4,1fr);border-radius:20px;overflow:hidden;max-width:640px">{% for i in faces(p.id, 4) %}{{ pic(i, lazy=False) }}{% endfor %}</div>
 <h1 style="margin-top:18px">{{ p.title }}</h1>
-<p class="soft">{% if cuisines %}{{ cuisines|map('title')|join(', ') }}. {% endif %}{% if p.time %}{{ p.time }}. {% endif %}{% for d in fits %}<span class="tag">{{ d }}</span> {% endfor %}{{ out(p.url, 'Wikibooks Cookbook') }}, CC BY-SA 4.0</p>
+<p class="soft">{% if cuisines %}{{ cuisines|map('title')|join(', ') }}. {% endif %}{% if p.time %}{{ p.time }}. {% endif %}{% for d in fits %}<span class="tag">{{ d }}</span> {% endfor %}{{ out(p.url, 'Wikibooks Kookboek, in Dutch' if p.language == 'nl' else 'Wikibooks Cookbook') }}, CC BY-SA 4.0</p>
 {% if p.intro %}<p class="text">{{ p.intro|metric }}</p>{% endif %}
 {% if bad %}<p class="card warn">Not for you: {% for i, a in bad %}{{ i }} has or may have {{ a }}{{ '; ' if not loop.last }}{% endfor %}.</p>{% elif mine %}<p class="soft">We did not see {{ mine|join(' or ') }} in the ingredients. That is no proof: we may have missed it, and we do not read the steps. Always read the labels.</p>{% endif %}
 {% if exact %}<p><a class="btn" href="/exact/{{ exact }}">Plan it by the clock: when must it be ready?</a></p>{% endif %}

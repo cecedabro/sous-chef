@@ -17,11 +17,11 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[periwinkle](../ingredients/periwinkle.md)**: 3 of our 9 recipes with smoked fish have it, 306.2 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 9 recipes with smoked fish have it, 52.3 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 9 recipes with smoked fish have it, 40.8 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 6 of our 9 recipes with smoked fish have it, 34.5 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 5 of our 9 recipes with smoked fish have it, 24.3 times as often as by chance
+- **[periwinkle](../ingredients/periwinkle.md)**: 3 of our 9 recipes with smoked fish have it, 353.2 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 9 recipes with smoked fish have it, 60.4 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 9 recipes with smoked fish have it, 47.1 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 6 of our 9 recipes with smoked fish have it, 39.2 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 5 of our 9 recipes with smoked fish have it, 23.3 times as often as by chance
 
 ## Cuisines that use it most
 

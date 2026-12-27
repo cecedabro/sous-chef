@@ -20,9 +20,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 3 of our 11 recipes with white bean have it, 4.6 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 3 of our 11 recipes with white bean have it, 3.3 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 11 recipes with white bean have it, 2.9 times as often as by chance
+- **[savory](../ingredients/savory.md)**: 3 of our 18 recipes with white bean have it, 41.6 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 18 recipes with white bean have it, 8.9 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 4 of our 18 recipes with white bean have it, 3.7 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 5 of our 18 recipes with white bean have it, 3.4 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 4 of our 18 recipes with white bean have it, 2.5 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 18 recipes with white bean have it, 2.2 times as often as by chance
 - **[salt pork](../ingredients/salt-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 
@@ -66,16 +69,16 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (11)
+## Recipes (18)
 
 - [Ekuru (White Bean Pudding)](../../catalogue/recipes/e/ekuru-white-bean-pudding.md)
 - [Bruschetta](../../catalogue/recipes/b/bruschetta.md)
+- [Hutspot met pastinaak](../../catalogue/recipes/nl/hutspot-met-pastinaak.md)
+- [Witte bonensoep](../../catalogue/recipes/nl/witte-bonensoep.md)
 - [Pasta and Bean Soup (Pasta e Fagioli)](../../catalogue/recipes/p/pasta-and-bean-soup-pasta-e-fagioli.md)
 - [White Bean Soup (Bob Chorba)](../../catalogue/recipes/w/white-bean-soup-bob-chorba.md)
 - [Bean Jahni Soup](../../catalogue/recipes/b/bean-jahni-soup.md)
 - [Fabes con Almejas (Spanish Beans with Clams)](../../catalogue/recipes/f/fabes-con-almejas-spanish-beans-with-clams.md)
-- [Maple Beans](../../catalogue/recipes/m/maple-beans.md)
-- [Mushroom Barley Bean Soup](../../catalogue/recipes/m/mushroom-barley-bean-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

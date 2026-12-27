@@ -12,11 +12,11 @@ Confection consisting primarily of sugar or honey and almond meal (ground almond
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 3 of our 4 recipes with marzipan have it, 3.8 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 5 recipes with marzipan have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[flour](../ingredients/flour.md)**: 3 of our 5 recipes with marzipan have it, 3.1 times as often as by chance
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[frosting](../ingredients/frosting.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[apricot jam](../ingredients/apricot-jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
@@ -63,8 +63,9 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 [Britannica topic/marzipan](https://www.britannica.com/topic/marzipan)
 
-## Recipes (4)
+## Recipes (5)
 
+- [Aardbeientaart zonder oven](../../catalogue/recipes/nl/aardbeientaart-zonder-oven.md)
 - [Chocolate-coated Marshmallow Treats (Flødeboller)](../../catalogue/recipes/c/chocolate-coated-marshmallow-treats-fldeboller.md)
 - [Marzipan Muffins](../../catalogue/recipes/m/marzipan-muffins.md)
 - [Marzipan Cake](../../catalogue/recipes/m/marzipan-cake.md)

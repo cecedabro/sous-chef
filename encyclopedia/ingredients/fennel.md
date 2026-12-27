@@ -16,11 +16,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[celery](../ingredients/celery.md)**: 3 of our 5 recipes with fennel have it, 18.1 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 5 recipes with fennel have it, 14.5 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 5 recipes with fennel have it, 3.8 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 4 of our 11 recipes with fennel have it, 10.3 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 11 recipes with fennel have it, 6.2 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 4 of our 11 recipes with fennel have it, 6.0 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 3 of our 11 recipes with fennel have it, 4.0 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 11 recipes with fennel have it, 3.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 11 recipes with fennel have it, 3.7 times as often as by chance
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
-- **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -35,6 +38,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## In threes
 
 - [bay leaf](../ingredients/bay-leaf.md) + [celery](../ingredients/celery.md) + [fennel](../ingredients/fennel.md): 3 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [fennel](../ingredients/fennel.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -98,13 +102,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_3004](http://aims.fao.org/aos/agrovoc/c_3004) · [Britannica plant/fennel](https://www.britannica.com/plant/fennel) · [GBIF 3034922](https://www.gbif.org/species/3034922) · [NCBI taxonomy 2849586](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2849586) · [Plants For A Future Foeniculum vulgare](https://pfaf.org/user/Plant.aspx?LatinName=Foeniculum%20vulgare) · [World Flora Online wfo-0000691487](https://www.worldfloraonline.org/taxon/wfo-0000691487)
 
-## Recipes (5)
+## Recipes (11)
 
+- [Venkel-appelsalade](../../catalogue/recipes/nl/venkel-appelsalade.md)
+- [Venkelsoep](../../catalogue/recipes/nl/venkelsoep.md)
+- [Stamppot wortel en venkel](../../catalogue/recipes/nl/stamppot-wortel-en-venkel.md)
+- [Venkel uit de oven](../../catalogue/recipes/nl/venkel-uit-de-oven.md)
 - [Neapolitan Anchovy Sauce](../../catalogue/recipes/n/neapolitan-anchovy-sauce.md)
+- [Pasta met venkel](../../catalogue/recipes/nl/pasta-met-venkel.md)
 - [Bouillabaisse](../../catalogue/recipes/b/bouillabaisse.md)
 - [Bison à la Grecque](../../catalogue/recipes/b/bison-a-la-grecque.md)
-- [Cioppino (Italian Seafood Stew)](../../catalogue/recipes/c/cioppino-italian-seafood-stew.md)
-- [Spaghetti with Bolognese Meat Sauce](../../catalogue/recipes/s/spaghetti-with-bolognese-meat-sauce.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

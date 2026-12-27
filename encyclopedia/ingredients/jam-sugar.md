@@ -10,5 +10,11 @@ Sugar product used to produce preserves. [Wikipedia](https://en.wikipedia.org/wi
 
 Not known: no clear match in our nutrition tables.
 
+## Recipes (3)
+
+- [Kweeperengelei](../../catalogue/recipes/nl/kweeperengelei.md)
+- [Confituur](../../catalogue/recipes/nl/confituur.md)
+- [Jam](../../catalogue/recipes/nl/jam.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

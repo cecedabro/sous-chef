@@ -22,7 +22,7 @@ from .kitchen import Kitchen
 from .links import links
 from .tonight import Tonight
 from .looks import DEFAULT, LOOKS, Pictures
-from .words import Words
+from engine.words import Words
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent

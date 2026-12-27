@@ -29,10 +29,15 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[thyme](../ingredients/thyme.md)**: 5 of our 15 recipes with puff pastry have it, 8.2 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 5 of our 15 recipes with puff pastry have it, 4.0 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 8 of our 15 recipes with puff pastry have it, 2.7 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 3 of our 15 recipes with puff pastry have it, 1.8 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 25 recipes with puff pastry have it, 7.7 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 4 of our 25 recipes with puff pastry have it, 6.1 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 5 of our 25 recipes with puff pastry have it, 4.9 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 3 of our 25 recipes with puff pastry have it, 4.7 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 25 recipes with puff pastry have it, 3.5 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 25 recipes with puff pastry have it, 3.0 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 13 of our 25 recipes with puff pastry have it, 2.6 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 5 of our 25 recipes with puff pastry have it, 2.4 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 6 of our 25 recipes with puff pastry have it, 2.1 times as often as by chance
 - **[liver pâté](../ingredients/liver-pate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[beef tallow](../ingredients/beef-tallow.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -40,7 +45,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 3 of 77 recipes
+- [french](../cuisines/french.md): in 3 of 94 recipes
 
 ## Nutrition per 100 g
 
@@ -80,16 +85,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/puff-pastry](https://www.britannica.com/topic/puff-pastry)
 
-## Recipes (15)
+## Recipes (25)
 
+- [Frikandelbroodjes](../../catalogue/recipes/nl/frikandelbroodjes.md)
+- [Appelflap](../../catalogue/recipes/nl/appelflap.md)
+- [Gehakttaart](../../catalogue/recipes/nl/gehakttaart.md)
 - [Baked Brie in Puff Pastry](../../catalogue/recipes/b/baked-brie-in-puff-pastry.md)
+- [Appelbol](../../catalogue/recipes/nl/appelbol.md)
+- [Zoete pompoentaart](../../catalogue/recipes/nl/zoete-pompoentaart.md)
 - [Pineapple Tarts](../../catalogue/recipes/p/pineapple-tarts.md)
 - [Wisconsin Ackawi Cheese Triangles](../../catalogue/recipes/w/wisconsin-ackawi-cheese-triangles.md)
-- [Fresh Tomato Galette](../../catalogue/recipes/f/fresh-tomato-galette.md)
-- [Potato Pie](../../catalogue/recipes/p/potato-pie.md)
-- [Flan Patissier](../../catalogue/recipes/f/flan-patissier.md)
-- [Jambons](../../catalogue/recipes/j/jambons.md)
-- [Lemon Custard Pastry Cups (Pastel de Nada)](../../catalogue/recipes/l/lemon-custard-pastry-cups-pastel-de-nada.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

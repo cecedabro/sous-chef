@@ -16,28 +16,29 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[buttermilk](../ingredients/buttermilk.md)**: 3 of our 24 recipes with whole wheat flour have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[rolled oats](../ingredients/rolled-oats.md)**: 3 of our 24 recipes with whole wheat flour have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[baking powder](../ingredients/baking-powder.md)**: 9 of our 24 recipes with whole wheat flour have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[baking soda](../ingredients/baking-soda.md)**: 5 of our 24 recipes with whole wheat flour have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[margarine](../ingredients/margarine.md)**: 3 of our 24 recipes with whole wheat flour have it, 3.4 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 24 recipes with whole wheat flour have it, 3.0 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 8 of our 24 recipes with whole wheat flour have it, 3.0 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 24 recipes with whole wheat flour have it, 2.6 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 8 of our 24 recipes with whole wheat flour have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 24 recipes with whole wheat flour have it, 1.5 times as often as by chance
+- **[buttermilk](../ingredients/buttermilk.md)**: 3 of our 26 recipes with whole wheat flour have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[rolled oats](../ingredients/rolled-oats.md)**: 3 of our 26 recipes with whole wheat flour have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[yeast](../ingredients/yeast.md)**: 3 of our 26 recipes with whole wheat flour have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[baking powder](../ingredients/baking-powder.md)**: 9 of our 26 recipes with whole wheat flour have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[baking soda](../ingredients/baking-soda.md)**: 5 of our 26 recipes with whole wheat flour have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[milk](../ingredients/milk.md)**: 10 of our 26 recipes with whole wheat flour have it, 3.4 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 3 of our 26 recipes with whole wheat flour have it, 3.2 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 26 recipes with whole wheat flour have it, 3.2 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 26 recipes with whole wheat flour have it, 2.3 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 8 of our 26 recipes with whole wheat flour have it, 1.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[egg](../ingredients/egg.md)**: 8 of our 26 recipes with whole wheat flour have it, 1.6 times as often as by chance
 - **[wheat bran](../ingredients/wheat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[oat bran](../ingredients/oat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[yeast](../ingredients/yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
+- **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[dry yeast](../ingredients/dry-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[whey powder](../ingredients/whey-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[soy flour](../ingredients/soy-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[barley flour](../ingredients/barley-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -77,7 +78,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/whole-wheat-flour](https://www.britannica.com/topic/whole-wheat-flour)
 
-## Recipes (24)
+## Recipes (26)
 
 - [Tuwo Alkama (Wheat Swallow)](../../catalogue/recipes/t/tuwo-alkama-wheat-swallow.md)
 - [Chapati](../../catalogue/recipes/c/chapati.md)
@@ -86,7 +87,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Puri (Indian Fried Flatbread)](../../catalogue/recipes/p/puri-indian-fried-flatbread.md)
 - [Taboon Bread](../../catalogue/recipes/t/taboon-bread.md)
 - [Deep Fried Wheat and Chickpea Flour Dough Balls (Muthiya)](../../catalogue/recipes/d/deep-fried-wheat-and-chickpea-flour-dough-balls-muthiya.md)
-- [Scottish Wheat Bannock Bread](../../catalogue/recipes/s/scottish-wheat-bannock-bread.md)
+- [Volkorenbrood](../../catalogue/recipes/nl/volkorenbrood.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

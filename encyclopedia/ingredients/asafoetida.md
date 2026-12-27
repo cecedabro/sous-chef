@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 27 recipes with asafoetida have it, 77.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 12 of our 27 recipes with asafoetida have it, 51.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 15 of our 27 recipes with asafoetida have it, 48.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[fenugreek](../ingredients/fenugreek.md)**: 5 of our 27 recipes with asafoetida have it, 48.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[urad dal](../ingredients/urad-dal.md)**: 3 of our 27 recipes with asafoetida have it, 45.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
-- **[peanut](../ingredients/peanut.md)**: 6 of our 27 recipes with asafoetida have it, 27.2 times as often as by chance
-- **[chickpea flour](../ingredients/chickpea-flour.md)**: 4 of our 27 recipes with asafoetida have it, 22.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[chile powder](../ingredients/chile-powder.md)**: 9 of our 27 recipes with asafoetida have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 5 of our 27 recipes with asafoetida have it, 14.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[ghee](../ingredients/ghee.md)**: 7 of our 27 recipes with asafoetida have it, 14.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[turmeric](../ingredients/turmeric.md)**: 14 of our 27 recipes with asafoetida have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
-- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 27 recipes with asafoetida have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 27 recipes with asafoetida have it, 89.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 12 of our 27 recipes with asafoetida have it, 58.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
+- **[urad dal](../ingredients/urad-dal.md)**: 3 of our 27 recipes with asafoetida have it, 52.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 15 of our 27 recipes with asafoetida have it, 52.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[fenugreek](../ingredients/fenugreek.md)**: 5 of our 27 recipes with asafoetida have it, 52.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[peanut](../ingredients/peanut.md)**: 6 of our 27 recipes with asafoetida have it, 29.4 times as often as by chance
+- **[chickpea flour](../ingredients/chickpea-flour.md)**: 4 of our 27 recipes with asafoetida have it, 26.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[chile powder](../ingredients/chile-powder.md)**: 9 of our 27 recipes with asafoetida have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[ghee](../ingredients/ghee.md)**: 7 of our 27 recipes with asafoetida have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 5 of our 27 recipes with asafoetida have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[turmeric](../ingredients/turmeric.md)**: 14 of our 27 recipes with asafoetida have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: 3 of our 27 recipes with asafoetida have it, 14.3 times as often as by chance
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.65); in 2 of our own recipes
 - **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 2 of our own recipes
 - **[jaggery](../ingredients/jaggery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
@@ -56,7 +56,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 19 of 180 recipes
+- [indian](../cuisines/indian.md): in 19 of 186 recipes
 
 ## Nutrition per 100 g
 

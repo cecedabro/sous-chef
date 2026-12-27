@@ -16,11 +16,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[currant](../ingredients/currant.md)**: 3 of our 14 recipes with sliced almond have it, 43.7 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 14 recipes with sliced almond have it, 11.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[raisin](../ingredients/raisin.md)**: 3 of our 14 recipes with sliced almond have it, 9.3 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 14 recipes with sliced almond have it, 5.2 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 14 recipes with sliced almond have it, 2.6 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 3 of our 15 recipes with sliced almond have it, 36.9 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 15 recipes with sliced almond have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[raisin](../ingredients/raisin.md)**: 3 of our 15 recipes with sliced almond have it, 8.0 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 3 of our 15 recipes with sliced almond have it, 7.5 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 15 recipes with sliced almond have it, 4.6 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 15 recipes with sliced almond have it, 2.5 times as often as by chance
 - **[amaretto](../ingredients/amaretto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[ramen noodle](../ingredients/ramen-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
@@ -28,7 +29,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 463 recipes
+- [american](../cuisines/american.md): in 4 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -63,7 +64,7 @@ Almonds, flaked and ground (as-sold; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-870. A nutrient that is not listed is not known.
 
-## Recipes (14)
+## Recipes (15)
 
 - [Pralin](../../catalogue/recipes/p/pralin.md)
 - [Roman Sauce I](../../catalogue/recipes/r/roman-sauce-i.md)

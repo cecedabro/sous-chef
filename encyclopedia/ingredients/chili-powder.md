@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 48 recipes with chili powder have it, 21.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 4 of our 48 recipes with chili powder have it, 20.4 times as often as by chance
-- **[black bean](../ingredients/black-bean.md)**: 5 of our 48 recipes with chili powder have it, 16.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 3 of our 48 recipes with chili powder have it, 13.5 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 12 of our 48 recipes with chili powder have it, 11.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 48 recipes with chili powder have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 4 of our 48 recipes with chili powder have it, 20.8 times as often as by chance
+- **[black bean](../ingredients/black-bean.md)**: 5 of our 48 recipes with chili powder have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 3 of our 48 recipes with chili powder have it, 15.6 times as often as by chance
 - **[molasses](../ingredients/molasses.md)**: 5 of our 48 recipes with chili powder have it, 9.8 times as often as by chance
-- **[cheddar](../ingredients/cheddar.md)**: 6 of our 48 recipes with chili powder have it, 7.9 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 10 of our 48 recipes with chili powder have it, 7.6 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 9 of our 48 recipes with chili powder have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[garlic powder](../ingredients/garlic-powder.md)**: 10 of our 48 recipes with chili powder have it, 6.8 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 19 of our 48 recipes with chili powder have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 8 of our 48 recipes with chili powder have it, 5.5 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 12 of our 48 recipes with chili powder have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cheddar](../ingredients/cheddar.md)**: 6 of our 48 recipes with chili powder have it, 9.1 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 9 of our 48 recipes with chili powder have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[garlic powder](../ingredients/garlic-powder.md)**: 10 of our 48 recipes with chili powder have it, 7.8 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 10 of our 48 recipes with chili powder have it, 7.2 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 8 of our 48 recipes with chili powder have it, 6.2 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 19 of our 48 recipes with chili powder have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[tomato sauce](../ingredients/tomato-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
@@ -57,8 +57,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chili_Powde
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 6 of 57 recipes
-- [american](../cuisines/american.md): in 30 of 463 recipes
+- [mexican](../cuisines/mexican.md): in 6 of 68 recipes
+- [american](../cuisines/american.md): in 30 of 473 recipes
 
 ## Nutrition per 100 g
 

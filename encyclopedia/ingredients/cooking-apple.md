@@ -16,7 +16,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 4 of our 4 recipes with cooking apple have it, 5.1 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 9 recipes with cooking apple have it, 26.2 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 9 recipes with cooking apple have it, 4.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 6 of our 9 recipes with cooking apple have it, 3.4 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 9 recipes with cooking apple have it, 1.8 times as often as by chance
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[demerara sugar](../ingredients/demerara-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -58,11 +61,15 @@ Apples, cooking, raw, flesh only, peeled (raw; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-362. A nutrient that is not listed is not known.
 
-## Recipes (4)
+## Recipes (9)
 
 - [Friar's Omelette](../../catalogue/recipes/f/friar-s-omelette.md)
 - [Apple and Almond Cake](../../catalogue/recipes/a/apple-and-almond-cake.md)
+- [Appelbeignets](../../catalogue/recipes/nl/appelbeignets.md)
+- [Gestoofde rode kool](../../catalogue/recipes/nl/gestoofde-rode-kool.md)
 - [Carrot Kugel](../../catalogue/recipes/c/carrot-kugel.md)
+- [Rodekool met appel](../../catalogue/recipes/nl/rodekool-met-appel.md)
+- [Zuurkool met fruit en kip](../../catalogue/recipes/nl/zuurkool-met-fruit-en-kip.md)
 - [Christmas Pudding I](../../catalogue/recipes/c/christmas-pudding-i.md)
 
 ---

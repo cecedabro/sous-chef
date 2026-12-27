@@ -21,24 +21,24 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[marinara sauce](../ingredients/marinara-sauce.md)**: 4 of our 25 recipes with spaghetti have it, 45.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[capers](../ingredients/capers.md)**: 3 of our 25 recipes with spaghetti have it, 20.0 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 8 of our 25 recipes with spaghetti have it, 11.6 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 3 of our 25 recipes with spaghetti have it, 9.4 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 5 of our 25 recipes with spaghetti have it, 8.2 times as often as by chance
-- **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 25 recipes with spaghetti have it, 7.7 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 25 recipes with spaghetti have it, 6.3 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 25 recipes with spaghetti have it, 5.4 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 9 of our 25 recipes with spaghetti have it, 4.3 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 11 of our 25 recipes with spaghetti have it, 2.8 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 25 recipes with spaghetti have it, 1.8 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 25 recipes with spaghetti have it, 1.6 times as often as by chance
+- **[marinara sauce](../ingredients/marinara-sauce.md)**: 4 of our 28 recipes with spaghetti have it, 46.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[capers](../ingredients/capers.md)**: 3 of our 28 recipes with spaghetti have it, 16.2 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 10 of our 28 recipes with spaghetti have it, 14.0 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 3 of our 28 recipes with spaghetti have it, 10.8 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 6 of our 28 recipes with spaghetti have it, 8.1 times as often as by chance
+- **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 28 recipes with spaghetti have it, 7.7 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 3 of our 28 recipes with spaghetti have it, 7.6 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 28 recipes with spaghetti have it, 5.2 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 28 recipes with spaghetti have it, 4.6 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 3 of our 28 recipes with spaghetti have it, 4.1 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 28 recipes with spaghetti have it, 4.1 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 9 of our 28 recipes with spaghetti have it, 3.9 times as often as by chance
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[meatball](../ingredients/meatball.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 6 of 138 recipes
+- [italian](../cuisines/italian.md): in 6 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -77,8 +77,9 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 [Britannica topic/spaghetti](https://www.britannica.com/topic/spaghetti)
 
-## Recipes (25)
+## Recipes (28)
 
+- [Spaghetti met herfstpaddenstoelen](../../catalogue/recipes/nl/spaghetti-met-herfstpaddenstoelen.md)
 - [Simple Spaghetti](../../catalogue/recipes/s/simple-spaghetti.md)
 - [Spaghetti Aglio e Olio](../../catalogue/recipes/s/spaghetti-aglio-e-olio.md)
 - [Buttery Noodles with Cheese](../../catalogue/recipes/b/buttery-noodles-with-cheese.md)
@@ -86,7 +87,6 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 - [Spaghetti with Clams](../../catalogue/recipes/s/spaghetti-with-clams.md)
 - [Tanzanian Sweet Fried Spaghetti](../../catalogue/recipes/t/tanzanian-sweet-fried-spaghetti.md)
 - [Tomato Pasta with Bacon, Onions, and Cheese](../../catalogue/recipes/t/tomato-pasta-with-bacon-onions-and-cheese.md)
-- [Native Jollof Spaghetti](../../catalogue/recipes/n/native-jollof-spaghetti.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

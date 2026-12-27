@@ -29,38 +29,37 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Goes with
 
-- **[beef chuck](../ingredients/beef-chuck.md)**: 4 of our 66 recipes with mayonnaise have it, 27.8 times as often as by chance
-- **[chipotle in adobo](../ingredients/chipotle-in-adobo.md)**: 3 of our 66 recipes with mayonnaise have it, 20.9 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 11 of our 66 recipes with mayonnaise have it, 18.6 times as often as by chance
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 6 of our 66 recipes with mayonnaise have it, 17.6 times as often as by chance
-- **[garlic salt](../ingredients/garlic-salt.md)**: 3 of our 66 recipes with mayonnaise have it, 15.2 times as often as by chance
-- **[celery seed](../ingredients/celery-seed.md)**: 3 of our 66 recipes with mayonnaise have it, 15.2 times as often as by chance
-- **[broccoli](../ingredients/broccoli.md)**: 4 of our 66 recipes with mayonnaise have it, 13.9 times as often as by chance
-- **[crab](../ingredients/crab.md)**: 3 of our 66 recipes with mayonnaise have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[mustard powder](../ingredients/mustard-powder.md)**: 6 of our 66 recipes with mayonnaise have it, 11.1 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 7 of our 66 recipes with mayonnaise have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[ketchup](../ingredients/ketchup.md)**: 6 of our 66 recipes with mayonnaise have it, 7.1 times as often as by chance
-- **[black olive](../ingredients/black-olive.md)**: 3 of our 66 recipes with mayonnaise have it, 6.4 times as often as by chance
+- **[beef chuck](../ingredients/beef-chuck.md)**: 4 of our 89 recipes with mayonnaise have it, 23.8 times as often as by chance
+- **[chipotle in adobo](../ingredients/chipotle-in-adobo.md)**: 3 of our 89 recipes with mayonnaise have it, 17.9 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 14 of our 89 recipes with mayonnaise have it, 17.1 times as often as by chance
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 6 of our 89 recipes with mayonnaise have it, 15.0 times as often as by chance
+- **[tuna](../ingredients/tuna.md)**: 3 of our 89 recipes with mayonnaise have it, 14.3 times as often as by chance
+- **[garlic salt](../ingredients/garlic-salt.md)**: 3 of our 89 recipes with mayonnaise have it, 13.0 times as often as by chance
+- **[celery seed](../ingredients/celery-seed.md)**: 3 of our 89 recipes with mayonnaise have it, 13.0 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 13 of our 89 recipes with mayonnaise have it, 11.3 times as often as by chance
+- **[crab](../ingredients/crab.md)**: 3 of our 89 recipes with mayonnaise have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[mustard powder](../ingredients/mustard-powder.md)**: 6 of our 89 recipes with mayonnaise have it, 9.2 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 4 of our 89 recipes with mayonnaise have it, 8.3 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 10 of our 89 recipes with mayonnaise have it, 7.9 times as often as by chance
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
-- **[white cabbage](../ingredients/white-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
+- **[white cabbage](../ingredients/white-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[oregano](../ingredients/oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
-- **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[red cabbage](../ingredients/red-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[cream cheese](../ingredients/cream-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pickle juice](../ingredients/pickle-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 7 of our own recipes
 - **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
 - [celery](../ingredients/celery.md) + [lemon juice](../ingredients/lemon-juice.md) + [mayonnaise](../ingredients/mayonnaise.md): 4 recipes
+- [lemon juice](../ingredients/lemon-juice.md) + [mayonnaise](../ingredients/mayonnaise.md) + [paprika](../ingredients/paprika.md): 4 recipes
+- [lemon juice](../ingredients/lemon-juice.md) + [mayonnaise](../ingredients/mayonnaise.md) + [parsley](../ingredients/parsley.md): 4 recipes
 - [lettuce](../ingredients/lettuce.md) + [mayonnaise](../ingredients/mayonnaise.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [apple](../ingredients/apple.md) + [lemon juice](../ingredients/lemon-juice.md) + [mayonnaise](../ingredients/mayonnaise.md): 3 recipes
 - [apple cider vinegar](../ingredients/apple-cider-vinegar.md) + [mayonnaise](../ingredients/mayonnaise.md) + [red onion](../ingredients/red-onion.md): 3 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [mayonnaise](../ingredients/mayonnaise.md): 3 recipes
-- [carrot](../ingredients/carrot.md) + [mayonnaise](../ingredients/mayonnaise.md) + [pea](../ingredients/pea.md): 3 recipes
 
 ## Choosing and keeping
 
@@ -70,7 +69,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mayonnaise)
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 22 of 463 recipes
+- [american](../cuisines/american.md): in 23 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -118,7 +117,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_12442](http://aims.fao.org/aos/agrovoc/c_12442) · [Britannica topic/mayonnaise](https://www.britannica.com/topic/mayonnaise)
 
-## Recipes (66)
+## Recipes (89)
 
 - [Fry Sauce](../../catalogue/recipes/f/fry-sauce.md)
 - [Mustard Dip](../../catalogue/recipes/m/mustard-dip.md)
@@ -126,8 +125,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Choripán (Argentine Chorizo Sandwich)](../../catalogue/recipes/c/choripan-argentine-chorizo-sandwich.md)
 - [Crab and Corn Salad](../../catalogue/recipes/c/crab-and-corn-salad.md)
 - [Nigerian Coleslaw](../../catalogue/recipes/n/nigerian-coleslaw.md)
-- [English Pea Salad](../../catalogue/recipes/e/english-pea-salad.md)
-- [Romanian Roasted Eggplant Spread II](../../catalogue/recipes/r/romanian-roasted-eggplant-spread-ii.md)
+- [Tonijnsalade](../../catalogue/recipes/nl/tonijnsalade.md)
+- [Vliegenzwammen](../../catalogue/recipes/nl/vliegenzwammen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

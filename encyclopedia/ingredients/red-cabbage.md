@@ -16,10 +16,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[cloves](../ingredients/cloves.md)**: 3 of our 10 recipes with red cabbage have it, 9.8 times as often as by chance
+- **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[jicama](../ingredients/jicama.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
@@ -66,12 +67,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_b9d885f6](http://aims.fao.org/aos/agrovoc/c_b9d885f6)
 
-## Recipes (4)
+## Recipes (10)
 
 - [Danish Braised Cabbage (Rødkål)](../../catalogue/recipes/d/danish-braised-cabbage-rdkal.md)
 - [Food Coloring from Cabbage](../../catalogue/recipes/f/food-coloring-from-cabbage.md)
+- [Rodekool-gehakttaart](../../catalogue/recipes/nl/rodekool-gehakttaart.md)
+- [Gestoofde rode kool](../../catalogue/recipes/nl/gestoofde-rode-kool.md)
 - [Śląsko Modro Kapusta (Red Cabbage with Onion and Bacon)](../../catalogue/recipes/s/slasko-modro-kapusta-red-cabbage-with-onion-and-bacon.md)
+- [Vegetarische rodekoolstamppot](../../catalogue/recipes/nl/vegetarische-rodekoolstamppot.md)
 - [Coleslaw II](../../catalogue/recipes/c/coleslaw-ii.md)
+- [Rodekoolsalade](../../catalogue/recipes/nl/rodekoolsalade.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

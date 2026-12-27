@@ -20,19 +20,19 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[beef](../ingredients/beef.md)**: 13 of our 53 recipes with beef stock have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[red wine](../ingredients/red-wine.md)**: 7 of our 53 recipes with beef stock have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[marjoram](../ingredients/marjoram.md)**: 3 of our 53 recipes with beef stock have it, 9.9 times as often as by chance
-- **[berbere](../ingredients/berbere.md)**: 3 of our 53 recipes with beef stock have it, 9.5 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 6 of our 53 recipes with beef stock have it, 7.2 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 12 of our 53 recipes with beef stock have it, 6.8 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 12 of our 53 recipes with beef stock have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 8 of our 53 recipes with beef stock have it, 6.0 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 17 of our 53 recipes with beef stock have it, 5.4 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 17 of our 53 recipes with beef stock have it, 5.2 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 7 of our 53 recipes with beef stock have it, 4.8 times as often as by chance
-- **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 53 recipes with beef stock have it, 4.7 times as often as by chance
-- **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[beef](../ingredients/beef.md)**: 14 of our 58 recipes with beef stock have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[berbere](../ingredients/berbere.md)**: 3 of our 58 recipes with beef stock have it, 10.0 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 7 of our 58 recipes with beef stock have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[marjoram](../ingredients/marjoram.md)**: 3 of our 58 recipes with beef stock have it, 8.4 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 15 of our 58 recipes with beef stock have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[celery](../ingredients/celery.md)**: 13 of our 58 recipes with beef stock have it, 6.4 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 8 of our 58 recipes with beef stock have it, 6.1 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 19 of our 58 recipes with beef stock have it, 5.4 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 7 of our 58 recipes with beef stock have it, 5.3 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 18 of our 58 recipes with beef stock have it, 4.6 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 5 of our 58 recipes with beef stock have it, 4.4 times as often as by chance
+- **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 58 recipes with beef stock have it, 4.4 times as often as by chance
+- **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[beef brisket](../ingredients/beef-brisket.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
@@ -51,10 +51,10 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 3 of 36 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 3 of 39 recipes
 - [british](../cuisines/british.md): in 5 of 82 recipes
-- [french](../cuisines/french.md): in 3 of 77 recipes
-- [italian](../cuisines/italian.md): in 3 of 138 recipes
+- [french](../cuisines/french.md): in 3 of 94 recipes
+- [italian](../cuisines/italian.md): in 4 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -96,16 +96,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (53)
+## Recipes (58)
 
 - [Beef Gravy Soup](../../catalogue/recipes/b/beef-gravy-soup.md)
 - [Komle (Norwegian Potato Dumplings)](../../catalogue/recipes/k/komle-norwegian-potato-dumplings.md)
 - [Steakhouse Marinade](../../catalogue/recipes/s/steakhouse-marinade.md)
 - [Chipped Beef on Toast](../../catalogue/recipes/c/chipped-beef-on-toast.md)
+- [Borsjtsj](../../catalogue/recipes/nl/borsjtsj.md)
 - [Slow-Roasted Strip Steak](../../catalogue/recipes/s/slow-roasted-strip-steak.md)
 - [Chili Colorado](../../catalogue/recipes/c/chili-colorado.md)
 - [Chips Cheese and Gravy](../../catalogue/recipes/c/chips-cheese-and-gravy.md)
-- [Quick and Easy Beef Stroganoff](../../catalogue/recipes/q/quick-and-easy-beef-stroganoff.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

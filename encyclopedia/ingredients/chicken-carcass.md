@@ -13,8 +13,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 3 recipes with chicken carcass have it, 24.2 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 3 recipes with chicken carcass have it, 16.7 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 3 recipes with chicken carcass have it, 22.8 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 3 recipes with chicken carcass have it, 16.5 times as often as by chance
 
 ## Nutrition per 100 g
 

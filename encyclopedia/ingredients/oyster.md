@@ -18,9 +18,11 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[mace](../ingredients/mace.md)**: 5 of our 9 recipes with oyster have it, 113.4 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 9 recipes with oyster have it, 11.3 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 9 recipes with oyster have it, 7.4 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 5 of our 10 recipes with oyster have it, 88.3 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 3 of our 10 recipes with oyster have it, 15.0 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 10 recipes with oyster have it, 9.8 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 3 of our 10 recipes with oyster have it, 7.6 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 10 recipes with oyster have it, 7.4 times as often as by chance
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[hollandaise](../ingredients/hollandaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -73,16 +75,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/oyster](https://www.britannica.com/animal/oyster)
 
-## Recipes (9)
+## Recipes (10)
 
 - [Stewed Oysters II](../../catalogue/recipes/s/stewed-oysters-ii.md)
 - [Oysters Kilpatrick](../../catalogue/recipes/o/oysters-kilpatrick.md)
 - [Pickled Oysters](../../catalogue/recipes/p/pickled-oysters.md)
 - [Stewed Oysters I](../../catalogue/recipes/s/stewed-oysters-i.md)
+- [Oesterveloutésoep](../../catalogue/recipes/nl/oesterveloutesoep.md)
 - [Scalloped Oysters](../../catalogue/recipes/s/scalloped-oysters.md)
 - [Spiced Oysters](../../catalogue/recipes/s/spiced-oysters.md)
 - [Carpetbag Steak](../../catalogue/recipes/c/carpetbag-steak.md)
-- [Daniel Webster's Chowder](../../catalogue/recipes/d/daniel-webster-s-chowder.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -12,30 +12,30 @@ Flour premixed with chemical leavening agents. [Nederlands](https://nl.wikipedia
 
 ## Goes with
 
-- **[caster sugar](../ingredients/caster-sugar.md)**: 20 of our 46 recipes with self rising flour have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[raspberry](../ingredients/raspberry.md)**: 3 of our 46 recipes with self rising flour have it, 21.8 times as often as by chance
-- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 46 recipes with self rising flour have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[chocolate](../ingredients/chocolate.md)**: 3 of our 46 recipes with self rising flour have it, 10.9 times as often as by chance
-- **[jam](../ingredients/jam.md)**: 3 of our 46 recipes with self rising flour have it, 10.0 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 13 of our 46 recipes with self rising flour have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[margarine](../ingredients/margarine.md)**: 10 of our 46 recipes with self rising flour have it, 5.9 times as often as by chance
-- **[buttermilk](../ingredients/buttermilk.md)**: 3 of our 46 recipes with self rising flour have it, 5.7 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 17 of our 46 recipes with self rising flour have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[baking powder](../ingredients/baking-powder.md)**: 12 of our 46 recipes with self rising flour have it, 4.3 times as often as by chance
-- **[baking soda](../ingredients/baking-soda.md)**: 6 of our 46 recipes with self rising flour have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[egg](../ingredients/egg.md)**: 29 of our 46 recipes with self rising flour have it, 3.2 times as often as by chance
+- **[cooking apple](../ingredients/cooking-apple.md)**: 3 of our 54 recipes with self rising flour have it, 26.2 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 20 of our 54 recipes with self rising flour have it, 21.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
+- **[raspberry](../ingredients/raspberry.md)**: 3 of our 54 recipes with self rising flour have it, 18.1 times as often as by chance
+- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 54 recipes with self rising flour have it, 18.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[currant](../ingredients/currant.md)**: 3 of our 54 recipes with self rising flour have it, 10.2 times as often as by chance
+- **[jam](../ingredients/jam.md)**: 3 of our 54 recipes with self rising flour have it, 9.1 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 13 of our 54 recipes with self rising flour have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[chocolate](../ingredients/chocolate.md)**: 3 of our 54 recipes with self rising flour have it, 7.1 times as often as by chance
+- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 3 of our 54 recipes with self rising flour have it, 6.4 times as often as by chance
+- **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 54 recipes with self rising flour have it, 6.0 times as often as by chance
+- **[molasses](../ingredients/molasses.md)**: 3 of our 54 recipes with self rising flour have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[buttermilk](../ingredients/buttermilk.md)**: 3 of our 54 recipes with self rising flour have it, 5.2 times as often as by chance
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
-- **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[passion fruit juice](../ingredients/passion-fruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 6 of our own recipes
+- **[demerara sugar](../ingredients/demerara-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 
 ## Cuisines that use it most
 
@@ -67,16 +67,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/self-rising-flour](https://www.britannica.com/topic/self-rising-flour)
 
-## Recipes (46)
+## Recipes (54)
 
 - [Fried Bread](../../catalogue/recipes/f/fried-bread.md)
+- [Indzjera](../../catalogue/recipes/nl/indzjera.md)
 - [Damper (Australian Campfire Bread)](../../catalogue/recipes/d/damper-australian-campfire-bread.md)
 - [Brown Butter Biscuits](../../catalogue/recipes/b/brown-butter-biscuits.md)
 - [Cupcakes (Plain)](../../catalogue/recipes/c/cupcakes-plain.md)
 - [Drover's Damper](../../catalogue/recipes/d/drover-s-damper.md)
 - [Bacon and Cheese Puffs](../../catalogue/recipes/b/bacon-and-cheese-puffs.md)
 - [Canjeero (Somali Pancake)](../../catalogue/recipes/c/canjeero-somali-pancake.md)
-- [Caramel Squares](../../catalogue/recipes/c/caramel-squares.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

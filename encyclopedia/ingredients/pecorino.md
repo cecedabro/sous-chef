@@ -20,9 +20,9 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Goes with
 
-- **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 9 recipes with pecorino have it, 21.5 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 9 recipes with pecorino have it, 13.3 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 9 recipes with pecorino have it, 4.3 times as often as by chance
+- **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 9 recipes with pecorino have it, 23.9 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 9 recipes with pecorino have it, 14.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 9 recipes with pecorino have it, 4.5 times as often as by chance
 - **[orecchiette](../ingredients/orecchiette.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[pancetta](../ingredients/pancetta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -43,8 +43,8 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 4 of 138 recipes
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [italian](../cuisines/italian.md): in 4 of 163 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 

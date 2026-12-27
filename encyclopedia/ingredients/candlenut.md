@@ -12,9 +12,9 @@ Species of tree in the family Euphorbiaceae. Latin: *Aleurites moluccanus*. [Wik
 
 ## Goes with
 
-- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 4 recipes with candlenut have it, 172.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[shallot](../ingredients/shallot.md)**: 4 of our 4 recipes with candlenut have it, 60.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[ginger](../ingredients/ginger.md)**: 3 of our 4 recipes with candlenut have it, 16.8 times as often as by chance
+- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 4 recipes with candlenut have it, 187.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[shallot](../ingredients/shallot.md)**: 4 of our 4 recipes with candlenut have it, 52.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[ginger](../ingredients/ginger.md)**: 3 of our 4 recipes with candlenut have it, 16.9 times as often as by chance
 - **[fresh turmeric](../ingredients/fresh-turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.69); in 1 of our own recipes
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.68); not in our own recipes
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.67); in 2 of our own recipes
@@ -40,7 +40,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Candlenut),
 
 ## Cuisines that use it most
 
-- [indonesian](../cuisines/indonesian.md): in 4 of 26 recipes
+- [indonesian](../cuisines/indonesian.md): in 4 of 36 recipes
 
 ## Nutrition per 100 g
 

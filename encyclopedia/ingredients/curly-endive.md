@@ -69,9 +69,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_10596](http://aims.fao.org/aos/agrovoc/c_10596)
 
-## Recipes (3)
+## Recipes (6)
 
 - [Salade Frisee](../../catalogue/recipes/s/salade-frisee.md)
+- [Andijvierolletjes met rookspek](../../catalogue/recipes/nl/andijvierolletjes-met-rookspek.md)
+- [Andijviesalade](../../catalogue/recipes/nl/andijviesalade.md)
+- [Stamppot rauwe andijvie](../../catalogue/recipes/nl/stamppot-rauwe-andijvie.md)
 - [Xató (Catalan Endives and Fish)](../../catalogue/recipes/x/xato-catalan-endives-and-fish.md)
 - [Tuscan Soup (Meatless)](../../catalogue/recipes/t/tuscan-soup-meatless.md)
 

@@ -34,5 +34,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica plant/Seville-orange](https://www.britannica.com/plant/Seville-orange) · [GBIF 8077391](https://www.gbif.org/species/8077391) · [NCBI taxonomy 43166](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=43166) · [World Flora Online wfo-0000607909](https://www.worldfloraonline.org/taxon/wfo-0000607909)
 
+## Recipes (1)
+
+- [Cola](../../catalogue/recipes/nl/cola.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

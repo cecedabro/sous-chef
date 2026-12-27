@@ -13,8 +13,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[ground pork](../ingredients/ground-pork.md)**: 3 of our 3 recipes with ground veal have it, 216.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[parsley](../ingredients/parsley.md)**: 3 of our 3 recipes with ground veal have it, 12.0 times as often as by chance
+- **[ground pork](../ingredients/ground-pork.md)**: 3 of our 3 recipes with ground veal have it, 249.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[parsley](../ingredients/parsley.md)**: 3 of our 3 recipes with ground veal have it, 12.2 times as often as by chance
 - **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); not in our own recipes
 - **[ground beef](../ingredients/ground-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes

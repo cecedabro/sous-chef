@@ -16,13 +16,16 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[salsa](../ingredients/salsa.md)**: 3 of our 20 recipes with avocado have it, 45.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[lime juice](../ingredients/lime-juice.md)**: 7 of our 20 recipes with avocado have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[lime](../ingredients/lime.md)**: 4 of our 20 recipes with avocado have it, 17.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[red onion](../ingredients/red-onion.md)**: 4 of our 20 recipes with avocado have it, 13.1 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 20 recipes with avocado have it, 7.5 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 6 of our 20 recipes with avocado have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[tomato](../ingredients/tomato.md)**: 5 of our 20 recipes with avocado have it, 3.0 times as often as by chance
+- **[salsa](../ingredients/salsa.md)**: 3 of our 24 recipes with avocado have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[lime juice](../ingredients/lime-juice.md)**: 7 of our 24 recipes with avocado have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[lime](../ingredients/lime.md)**: 4 of our 24 recipes with avocado have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[red onion](../ingredients/red-onion.md)**: 4 of our 24 recipes with avocado have it, 11.2 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 4 of our 24 recipes with avocado have it, 8.4 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 24 recipes with avocado have it, 7.2 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 7 of our 24 recipes with avocado have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[rice](../ingredients/rice.md)**: 3 of our 24 recipes with avocado have it, 3.0 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 6 of our 24 recipes with avocado have it, 2.8 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 24 recipes with avocado have it, 1.7 times as often as by chance
 - **[alfalfa](../ingredients/alfalfa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -32,13 +35,15 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[queso fresco](../ingredients/queso-fresco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[tobiko](../ingredients/tobiko.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[jalapeño](../ingredients/jalapeno.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[wasabi](../ingredients/wasabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[wasabi](../ingredients/wasabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[heart of palm](../ingredients/heart-of-palm.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
+- [avocado](../ingredients/avocado.md) + [chili pepper](../ingredients/chili-pepper.md) + [cilantro](../ingredients/cilantro.md): 3 recipes
 - [avocado](../ingredients/avocado.md) + [cilantro](../ingredients/cilantro.md) + [red onion](../ingredients/red-onion.md): 3 recipes
+- [avocado](../ingredients/avocado.md) + [cilantro](../ingredients/cilantro.md) + [tomato](../ingredients/tomato.md): 3 recipes
 - [avocado](../ingredients/avocado.md) + [lime juice](../ingredients/lime-juice.md) + [red onion](../ingredients/red-onion.md): 3 recipes
 
 ## Choosing and keeping
@@ -55,7 +60,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Avocado), C
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 5 of 57 recipes
+- [mexican](../cuisines/mexican.md): in 7 of 68 recipes
 
 ## Nutrition per 100 g
 
@@ -102,7 +107,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 3034046](https://www.gbif.org/species/3034046) · [NCBI taxonomy 3435](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3435) · [World Flora Online wfo-0000465160](https://www.worldfloraonline.org/taxon/wfo-0000465160)
 
-## Recipes (20)
+## Recipes (24)
 
 - [Chunky Guacamole](../../catalogue/recipes/c/chunky-guacamole.md)
 - [Chocolate Mousse (Vegan)](../../catalogue/recipes/c/chocolate-mousse-vegan.md)

@@ -49,8 +49,9 @@ Pork trotters raw (raw; same food).
 
 Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 973. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Hutsepot](../../catalogue/recipes/nl/hutsepot.md)
 - [Kawlata (Maltese Vegetable and Pork Soup)](../../catalogue/recipes/k/kawlata-maltese-vegetable-and-pork-soup.md)
 
 ---

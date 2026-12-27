@@ -37,7 +37,7 @@ class Safety:
 
     def advice(self, ingredient, vulnerable=False, line='', heat=True, raw=True):
         """Every rule about this ingredient as [(what to do, sources)], for a page. line: the words of the recipe, "2 tins of beans". raw: may it be eaten raw here?"""
-        out, name, tinned = [], self.k.names[ingredient], bool(re.search(r'(?i)\b(?:tins?|cans?|canned|tinned|jars?|cooked)\b', line)) or 'canned' in ingredient
+        out, name, tinned = [], self.k.names[ingredient], bool(re.search(r'(?i)\b(?:tins?|cans?|canned|tinned|jars?|cooked|blik(?:jes?)?|potjes?|gekookte?)\b', line)) or 'canned' in ingredient
         if ingredient in self.rules['no_rule_yet']: out.append((f'{name}: there is a risk, but we found no official rule yet. Look it up before you use it', ()))
         core = self.core_temperature(ingredient, vulnerable) if heat else None
         if core: out.append((f'{name}: {core[0]} °C in the middle', self.cite(core[1])))
@@ -47,7 +47,7 @@ class Safety:
         if not tinned:
             for r in self.find('raw_fish', ingredient) if raw else ():
                 if ingredient not in self.rules['follow_the_label']: out.append((f"{name}, if you eat it raw or half raw: freeze it first, {r['freeze']}", self.cite(r)))
-            for r in self.find('boil_dried', ingredient): out.append((f"{'' if re.search(r'(?i)dr(?:y|ied)', line) else 'if they are '}dried {name}: soak {r['soak_hours']} hours, new water, boil {r['boil_minutes']} minutes", self.cite(r)))
+            for r in self.find('boil_dried', ingredient): out.append((f"{'' if re.search(r'(?i)dr(?:y|ied)|gedroogd', line) else 'if they are '}dried {name}: soak {r['soak_hours']} hours, new water, boil {r['boil_minutes']} minutes", self.cite(r)))
         for r in self.find('look_alike', ingredient): out.append((f"{name}, picked yourself: it is mistaken for {r['danger']}. {r.get('tell', '')}".strip(), self.cite(r)))
         if vulnerable:
             for r in self.find('vulnerable', ingredient): out.append((f"{name}: {r['text']}" if 'text' in r else f"{name}: not {r['avoid']}", self.cite(r)))

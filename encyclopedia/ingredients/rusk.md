@@ -57,5 +57,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
+## Recipes (2)
+
+- [Beschuit met muisjes](../../catalogue/recipes/nl/beschuit-met-muisjes.md)
+- [Oost-Vlaamse vlaai](../../catalogue/recipes/nl/oost-vlaamse-vlaai.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

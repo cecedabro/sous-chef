@@ -17,8 +17,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[cloves](../ingredients/cloves.md)**: 3 of our 7 recipes with veal have it, 14.6 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 7 recipes with veal have it, 11.6 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 9 recipes with veal have it, 10.9 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 9 recipes with veal have it, 8.2 times as often as by chance
 - **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 2 of our own recipes
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[pork back fat](../ingredients/pork-back-fat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -56,7 +56,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/veal](https://www.britannica.com/topic/veal)
 
-## Recipes (7)
+## Recipes (9)
 
 - [Crotopo Soup](../../catalogue/recipes/c/crotopo-soup.md)
 - [Vitello Tonnato (Veal with Tuna Sauce)](../../catalogue/recipes/v/vitello-tonnato-veal-with-tuna-sauce.md)
@@ -64,7 +64,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Common Sauce (Hartshorne)](../../catalogue/recipes/c/common-sauce-hartshorne.md)
 - [Wiejska (Polish Pork and Veal Sausage)](../../catalogue/recipes/w/wiejska-polish-pork-and-veal-sausage.md)
 - [Boerewors (South African Sausage)](../../catalogue/recipes/b/boerewors-south-african-sausage.md)
-- [Tourte à la Lorraine](../../catalogue/recipes/t/tourte-a-la-lorraine.md)
+- [Zürcher geschnetzeltes](../../catalogue/recipes/nl/zurcher-geschnetzeltes.md)
+- [Chinese fondue](../../catalogue/recipes/nl/chinese-fondue.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

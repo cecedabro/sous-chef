@@ -8,7 +8,7 @@ Aromatic leaf of Syzygium polyanthum. [Nederlands](https://nl.wikipedia.org/wiki
 
 ## Cuisines that use it most
 
-- [indonesian](../cuisines/indonesian.md): in 3 of 26 recipes
+- [indonesian](../cuisines/indonesian.md): in 3 of 36 recipes
 
 ## Nutrition per 100 g
 

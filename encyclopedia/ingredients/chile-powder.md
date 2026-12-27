@@ -12,18 +12,18 @@ decilitre: about 54.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 4 of our 77 recipes with chile powder have it, 31.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 9 of our 77 recipes with chile powder have it, 30.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[garlic paste](../ingredients/garlic-paste.md)**: 8 of our 77 recipes with chile powder have it, 25.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[garam masala](../ingredients/garam-masala.md)**: 15 of our 77 recipes with chile powder have it, 22.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 7 of our 77 recipes with chile powder have it, 20.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[fenugreek](../ingredients/fenugreek.md)**: 6 of our 77 recipes with chile powder have it, 20.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 13 of our 77 recipes with chile powder have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[toor dal](../ingredients/toor-dal.md)**: 3 of our 77 recipes with chile powder have it, 17.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[asafoetida](../ingredients/asafoetida.md)**: 9 of our 77 recipes with chile powder have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[turmeric](../ingredients/turmeric.md)**: 40 of our 77 recipes with chile powder have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
-- **[basmati rice](../ingredients/basmati-rice.md)**: 5 of our 77 recipes with chile powder have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[tamarind](../ingredients/tamarind.md)**: 3 of our 77 recipes with chile powder have it, 13.0 times as often as by chance
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 4 of our 82 recipes with chile powder have it, 34.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 9 of our 82 recipes with chile powder have it, 33.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[garlic paste](../ingredients/garlic-paste.md)**: 8 of our 82 recipes with chile powder have it, 27.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[fenugreek](../ingredients/fenugreek.md)**: 7 of our 82 recipes with chile powder have it, 24.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[garam masala](../ingredients/garam-masala.md)**: 15 of our 82 recipes with chile powder have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 7 of our 82 recipes with chile powder have it, 22.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 13 of our 82 recipes with chile powder have it, 21.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[toor dal](../ingredients/toor-dal.md)**: 3 of our 82 recipes with chile powder have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[asafoetida](../ingredients/asafoetida.md)**: 9 of our 82 recipes with chile powder have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[turmeric](../ingredients/turmeric.md)**: 41 of our 82 recipes with chile powder have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
+- **[tamarind](../ingredients/tamarind.md)**: 3 of our 82 recipes with chile powder have it, 14.1 times as often as by chance
+- **[basmati rice](../ingredients/basmati-rice.md)**: 5 of our 82 recipes with chile powder have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
 - **[ajwain](../ingredients/ajwain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
@@ -40,19 +40,19 @@ decilitre: about 54.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## In threes
 
 - [chile powder](../ingredients/chile-powder.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 20 recipes
-- [chile powder](../ingredients/chile-powder.md) + [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md): 17 recipes
-- [chile powder](../ingredients/chile-powder.md) + [coriander seed](../ingredients/coriander-seed.md) + [turmeric](../ingredients/turmeric.md): 17 recipes
+- [chile powder](../ingredients/chile-powder.md) + [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md): 18 recipes
+- [chile powder](../ingredients/chile-powder.md) + [coriander seed](../ingredients/coriander-seed.md) + [turmeric](../ingredients/turmeric.md): 18 recipes
 - [chile powder](../ingredients/chile-powder.md) + [tomato](../ingredients/tomato.md) + [turmeric](../ingredients/turmeric.md): 17 recipes
 - [chile powder](../ingredients/chile-powder.md) + [cilantro](../ingredients/cilantro.md) + [turmeric](../ingredients/turmeric.md): 16 recipes
-- [chile powder](../ingredients/chile-powder.md) + [green chili pepper](../ingredients/green-chili-pepper.md) + [turmeric](../ingredients/turmeric.md): 14 recipes
+- [chile powder](../ingredients/chile-powder.md) + [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md): 14 recipes
 
 ## In spice mixes and flavour bases
 
-[Dhana jiru](../mixes/w-dhana-jiru.md), [Gochujang](../mixes/w-gochujang.md), [Tamil Spice Mix (Milagai Podi)](../mixes/t-tamil-spice-mix-milagai-podi.md)
+[Berbere](../mixes/nl-berbere.md), [Dhana jiru](../mixes/w-dhana-jiru.md), [Gochujang](../mixes/w-gochujang.md), [Tamil Spice Mix (Milagai Podi)](../mixes/t-tamil-spice-mix-milagai-podi.md), [Tex Mex kruidenmix](../mixes/nl-tex-mex-kruidenmix.md)
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 47 of 180 recipes
+- [indian](../cuisines/indian.md): in 48 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -88,7 +88,7 @@ Spices, chili powder (dried; the closest food in the table).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171319. A nutrient that is not listed is not known.
 
-## Recipes (77)
+## Recipes (82)
 
 - [Pickled Green Mango (Aavakaaya)](../../catalogue/recipes/p/pickled-green-mango-aavakaaya.md)
 - [Tamil Spice Mix (Milagai Podi)](../../catalogue/recipes/t/tamil-spice-mix-milagai-podi.md)

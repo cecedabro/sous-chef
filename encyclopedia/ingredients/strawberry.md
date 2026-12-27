@@ -24,26 +24,27 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[whipped cream](../ingredients/whipped-cream.md)**: 5 of our 25 recipes with strawberry have it, 33.4 times as often as by chance
-- **[peach](../ingredients/peach.md)**: 3 of our 25 recipes with strawberry have it, 22.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[orange](../ingredients/orange.md)**: 3 of our 25 recipes with strawberry have it, 12.6 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 5 of our 25 recipes with strawberry have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[ice](../ingredients/ice.md)**: 3 of our 25 recipes with strawberry have it, 10.8 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 4 of our 25 recipes with strawberry have it, 7.4 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 25 recipes with strawberry have it, 5.0 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 25 recipes with strawberry have it, 4.9 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 5 of our 25 recipes with strawberry have it, 2.7 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 5 of our 25 recipes with strawberry have it, 1.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 25 recipes with strawberry have it, 1.7 times as often as by chance
+- **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: 3 of our 33 recipes with strawberry have it, 32.1 times as often as by chance
+- **[whipped cream](../ingredients/whipped-cream.md)**: 5 of our 33 recipes with strawberry have it, 29.2 times as often as by chance
+- **[ice cream](../ingredients/ice-cream.md)**: 3 of our 33 recipes with strawberry have it, 21.4 times as often as by chance
+- **[peach](../ingredients/peach.md)**: 3 of our 33 recipes with strawberry have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 4 of our 33 recipes with strawberry have it, 13.9 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 6 of our 33 recipes with strawberry have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[ice](../ingredients/ice.md)**: 4 of our 33 recipes with strawberry have it, 10.3 times as often as by chance
+- **[orange](../ingredients/orange.md)**: 3 of our 33 recipes with strawberry have it, 9.0 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 5 of our 33 recipes with strawberry have it, 6.8 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 4 of our 33 recipes with strawberry have it, 6.0 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 33 recipes with strawberry have it, 5.9 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 33 recipes with strawberry have it, 4.4 times as often as by chance
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
-- **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[raspberry](../ingredients/raspberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[blackberry](../ingredients/blackberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[blackberry](../ingredients/blackberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[rhubarb](../ingredients/rhubarb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[fruit syrup](../ingredients/fruit-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[fruit syrup](../ingredients/fruit-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[cake mix](../ingredients/cake-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
@@ -92,16 +93,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/Fragaria-ananassa](https://www.britannica.com/plant/Fragaria-ananassa) · [GBIF 3029912](https://www.gbif.org/species/3029912) · [Plants For A Future Fragaria x ananassa](https://pfaf.org/user/Plant.aspx?LatinName=Fragaria%20x%20ananassa) · [World Flora Online wfo-0001005541](https://www.worldfloraonline.org/taxon/wfo-0001005541)
 
-## Recipes (25)
+## Recipes (33)
 
+- [Superbeitjes](../../catalogue/recipes/nl/superbeitjes.md)
+- [Bowl zonder alcohol](../../catalogue/recipes/nl/bowl-zonder-alcohol.md)
+- [Confituur](../../catalogue/recipes/nl/confituur.md)
 - [Strawberry Cream Pie](../../catalogue/recipes/s/strawberry-cream-pie.md)
 - [Fruit for the Day Smoothie](../../catalogue/recipes/f/fruit-for-the-day-smoothie.md)
 - [Fruity White Sangria](../../catalogue/recipes/f/fruity-white-sangria.md)
+- [Fraises Wilhelmine](../../catalogue/recipes/nl/fraises-wilhelmine.md)
 - [Peach, Strawberry and Ice Cream Smoothie](../../catalogue/recipes/p/peach-strawberry-and-ice-cream-smoothie.md)
-- [Strawberry Frozen Yogurt](../../catalogue/recipes/s/strawberry-frozen-yogurt.md)
-- [Strawberry Italian Ice](../../catalogue/recipes/s/strawberry-italian-ice.md)
-- [Chocolate and Nut Covered Strawberries](../../catalogue/recipes/c/chocolate-and-nut-covered-strawberries.md)
-- [Fruit Ice Pops](../../catalogue/recipes/f/fruit-ice-pops.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

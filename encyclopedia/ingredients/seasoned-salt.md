@@ -16,11 +16,11 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[onion powder](../ingredients/onion-powder.md)**: 3 of our 25 recipes with seasoned salt have it, 17.6 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 4 of our 25 recipes with seasoned salt have it, 7.0 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 25 recipes with seasoned salt have it, 5.2 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 3 of our 25 recipes with seasoned salt have it, 2.9 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 4 of our 25 recipes with seasoned salt have it, 1.9 times as often as by chance
+- **[onion powder](../ingredients/onion-powder.md)**: 3 of our 25 recipes with seasoned salt have it, 19.6 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 4 of our 25 recipes with seasoned salt have it, 6.7 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 25 recipes with seasoned salt have it, 6.0 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 3 of our 25 recipes with seasoned salt have it, 3.0 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 4 of our 25 recipes with seasoned salt have it, 1.8 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 7 of our 25 recipes with seasoned salt have it, 1.6 times as often as by chance
 - **[rice milk](../ingredients/rice-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[coffee creamer](../ingredients/coffee-creamer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -33,7 +33,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 ## Cuisines that use it most
 
 - [nigerian](../cuisines/nigerian.md): in 3 of 152 recipes
-- [american](../cuisines/american.md): in 5 of 463 recipes
+- [american](../cuisines/american.md): in 5 of 473 recipes
 
 ## Nutrition per 100 g
 

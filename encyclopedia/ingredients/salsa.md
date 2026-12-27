@@ -16,17 +16,17 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 12 recipes with salsa have it, 70.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[avocado](../ingredients/avocado.md)**: 3 of our 12 recipes with salsa have it, 45.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[black bean](../ingredients/black-bean.md)**: 3 of our 12 recipes with salsa have it, 39.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 12 recipes with salsa have it, 38.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[black olive](../ingredients/black-olive.md)**: 3 of our 12 recipes with salsa have it, 35.3 times as often as by chance
-- **[spinach](../ingredients/spinach.md)**: 4 of our 12 recipes with salsa have it, 21.9 times as often as by chance
-- **[cheddar](../ingredients/cheddar.md)**: 3 of our 12 recipes with salsa have it, 15.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 12 recipes with salsa have it, 13.9 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 12 recipes with salsa have it, 13.3 times as often as by chance
+- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 12 recipes with salsa have it, 75.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 12 recipes with salsa have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[black bean](../ingredients/black-bean.md)**: 3 of our 12 recipes with salsa have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[avocado](../ingredients/avocado.md)**: 3 of our 12 recipes with salsa have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[black olive](../ingredients/black-olive.md)**: 3 of our 12 recipes with salsa have it, 37.8 times as often as by chance
+- **[spinach](../ingredients/spinach.md)**: 4 of our 12 recipes with salsa have it, 22.8 times as often as by chance
+- **[cheddar](../ingredients/cheddar.md)**: 3 of our 12 recipes with salsa have it, 18.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 12 recipes with salsa have it, 14.7 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 12 recipes with salsa have it, 14.4 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 3 of our 12 recipes with salsa have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cilantro](../ingredients/cilantro.md)**: 6 of our 12 recipes with salsa have it, 8.2 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 6 of our 12 recipes with salsa have it, 8.9 times as often as by chance
 - **[guacamole](../ingredients/guacamole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
@@ -46,8 +46,8 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 6 of 57 recipes
-- [american](../cuisines/american.md): in 6 of 463 recipes
+- [mexican](../cuisines/mexican.md): in 6 of 68 recipes
+- [american](../cuisines/american.md): in 6 of 473 recipes
 
 ## Nutrition per 100 g
 

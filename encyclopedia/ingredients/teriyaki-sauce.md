@@ -13,7 +13,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 4 recipes with teriyaki sauce have it, 4.2 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 5 recipes with teriyaki sauce have it, 3.3 times as often as by chance
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -52,8 +52,9 @@ Teriyaki sauce, prepacked (as-sold; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11301. A nutrient that is not listed is not known.
 
-## Recipes (4)
+## Recipes (5)
 
+- [Saté Teriyaki op de barbecue](../../catalogue/recipes/nl/sate-teriyaki-op-de-barbecue.md)
 - [Brown Rice with Ground Turkey](../../catalogue/recipes/b/brown-rice-with-ground-turkey.md)
 - [Beef Jerky](../../catalogue/recipes/b/beef-jerky.md)
 - [Pineapple Teriyaki](../../catalogue/recipes/p/pineapple-teriyaki.md)

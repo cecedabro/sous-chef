@@ -25,12 +25,12 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 6 of our 11 recipes with pork ribs have it, 47.7 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 11 recipes with pork ribs have it, 30.4 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 7 of our 11 recipes with pork ribs have it, 29.2 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 6 of our 11 recipes with pork ribs have it, 55.1 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 11 recipes with pork ribs have it, 33.3 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 7 of our 11 recipes with pork ribs have it, 32.5 times as often as by chance
 - **[molasses](../ingredients/molasses.md)**: 3 of our 11 recipes with pork ribs have it, 25.7 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 11 recipes with pork ribs have it, 15.5 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 5 of our 11 recipes with pork ribs have it, 12.1 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 11 recipes with pork ribs have it, 17.8 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 5 of our 11 recipes with pork ribs have it, 13.5 times as often as by chance
 - **[barbecue sauce](../ingredients/barbecue-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

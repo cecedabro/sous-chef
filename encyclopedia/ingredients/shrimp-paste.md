@@ -16,12 +16,17 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 11 recipes with shrimp paste have it, 125.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[shallot](../ingredients/shallot.md)**: 4 of our 11 recipes with shrimp paste have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 11 recipes with shrimp paste have it, 21.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[ginger](../ingredients/ginger.md)**: 4 of our 11 recipes with shrimp paste have it, 8.1 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 11 recipes with shrimp paste have it, 4.5 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 11 recipes with shrimp paste have it, 4.1 times as often as by chance
+- **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 16 recipes with shrimp paste have it, 93.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 16 recipes with shrimp paste have it, 28.4 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 4 of our 16 recipes with shrimp paste have it, 15.8 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 16 recipes with shrimp paste have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[shallot](../ingredients/shallot.md)**: 4 of our 16 recipes with shrimp paste have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[ginger](../ingredients/ginger.md)**: 5 of our 16 recipes with shrimp paste have it, 7.0 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 16 recipes with shrimp paste have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[rice](../ingredients/rice.md)**: 3 of our 16 recipes with shrimp paste have it, 4.4 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 4 of our 16 recipes with shrimp paste have it, 4.4 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 16 recipes with shrimp paste have it, 2.8 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 3 of our 16 recipes with shrimp paste have it, 2.3 times as often as by chance
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.72); in 2 of our own recipes
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.68); not in our own recipes
 - **[fresh turmeric](../ingredients/fresh-turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 1 of our own recipes
@@ -32,12 +37,14 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[tamarind paste](../ingredients/tamarind-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[dried shrimp](../ingredients/dried-shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 
 ## In threes
 
 - [ginger](../ingredients/ginger.md) + [lemongrass](../ingredients/lemongrass.md) + [shrimp paste](../ingredients/shrimp-paste.md): 4 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [ginger](../ingredients/ginger.md) + [shrimp paste](../ingredients/shrimp-paste.md): 3 recipes
+- [leek](../ingredients/leek.md) + [shrimp paste](../ingredients/shrimp-paste.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 3 recipes
 - [red chili pepper](../ingredients/red-chili-pepper.md) + [shallot](../ingredients/shallot.md) + [shrimp paste](../ingredients/shrimp-paste.md): 3 recipes
 
 ## In spice mixes and flavour bases
@@ -46,14 +53,16 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Cuisines that use it most
 
-- [thai](../cuisines/thai.md): in 4 of 36 recipes
+- [indonesian](../cuisines/indonesian.md): in 4 of 36 recipes
+- [thai](../cuisines/thai.md): in 4 of 40 recipes
 
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
 
-## Recipes (11)
+## Recipes (16)
 
+- [Surinaamse nasi](../../catalogue/recipes/nl/surinaamse-nasi.md)
 - [Nam Phrik Ong (Thai Pork and Tomato Dip)](../../catalogue/recipes/n/nam-phrik-ong-thai-pork-and-tomato-dip.md)
 - [Thai Red Curry Paste](../../catalogue/recipes/t/thai-red-curry-paste.md)
 - [Bicol Express](../../catalogue/recipes/b/bicol-express.md)
@@ -61,7 +70,6 @@ Not known: no clear match in our nutrition tables.
 - [Sayur Asem (Indonesian Tamarind Vegetable Soup)](../../catalogue/recipes/s/sayur-asem-indonesian-tamarind-vegetable-soup.md)
 - [Thai Green Curry Paste](../../catalogue/recipes/t/thai-green-curry-paste.md)
 - [Yellow Curry Paste](../../catalogue/recipes/y/yellow-curry-paste.md)
-- [Pinakbet](../../catalogue/recipes/p/pinakbet.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

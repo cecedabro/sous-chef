@@ -14,6 +14,10 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 - allergen: may contain fish
 
+## Goes with
+
+- **[ciabatta](../ingredients/ciabatta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+
 ## Nutrition per 100 g
 
 Tapenade (puree of capers, black olives, anchovy and herbs) (as-sold; same food).
@@ -53,6 +57,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tapenade (a puree of capers, pitted black olives, anchovy and herbs, with olive oil and lemon juice"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## Recipes (1)
+
+- [Couscousschotel](../../catalogue/recipes/nl/couscousschotel.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

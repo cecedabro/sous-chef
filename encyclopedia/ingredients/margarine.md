@@ -28,18 +28,18 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 
 ## Goes with
 
-- **[cane sugar](../ingredients/cane-sugar.md)**: 3 of our 135 recipes with margarine have it, 27.2 times as often as by chance
-- **[cocoa mass](../ingredients/cocoa-mass.md)**: 4 of our 135 recipes with margarine have it, 13.6 times as often as by chance
-- **[pear](../ingredients/pear.md)**: 3 of our 135 recipes with margarine have it, 10.2 times as often as by chance
-- **[mixed spice](../ingredients/mixed-spice.md)**: 4 of our 135 recipes with margarine have it, 8.4 times as often as by chance
-- **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 135 recipes with margarine have it, 6.8 times as often as by chance
-- **[soy milk](../ingredients/soy-milk.md)**: 3 of our 135 recipes with margarine have it, 6.3 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 10 of our 135 recipes with margarine have it, 5.9 times as often as by chance
-- **[lard](../ingredients/lard.md)**: 4 of our 135 recipes with margarine have it, 5.7 times as often as by chance
-- **[rolled oats](../ingredients/rolled-oats.md)**: 10 of our 135 recipes with margarine have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 8 of our 135 recipes with margarine have it, 5.4 times as often as by chance
-- **[pecan](../ingredients/pecan.md)**: 5 of our 135 recipes with margarine have it, 5.0 times as often as by chance
-- **[tofu](../ingredients/tofu.md)**: 3 of our 135 recipes with margarine have it, 4.5 times as often as by chance
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: 4 of our 151 recipes with margarine have it, 14.0 times as often as by chance
+- **[cane sugar](../ingredients/cane-sugar.md)**: 3 of our 151 recipes with margarine have it, 12.0 times as often as by chance
+- **[mixed spice](../ingredients/mixed-spice.md)**: 4 of our 151 recipes with margarine have it, 8.6 times as often as by chance
+- **[pear](../ingredients/pear.md)**: 3 of our 151 recipes with margarine have it, 8.4 times as often as by chance
+- **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 151 recipes with margarine have it, 7.0 times as often as by chance
+- **[soy milk](../ingredients/soy-milk.md)**: 3 of our 151 recipes with margarine have it, 6.5 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 8 of our 151 recipes with margarine have it, 5.6 times as often as by chance
+- **[rolled oats](../ingredients/rolled-oats.md)**: 10 of our 151 recipes with margarine have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[lard](../ingredients/lard.md)**: 4 of our 151 recipes with margarine have it, 5.3 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 10 of our 151 recipes with margarine have it, 5.2 times as often as by chance
+- **[pecan](../ingredients/pecan.md)**: 5 of our 151 recipes with margarine have it, 5.2 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 11 of our 151 recipes with margarine have it, 5.0 times as often as by chance
 - **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
@@ -47,7 +47,7 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 - **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[whole wheat bread](../ingredients/whole-wheat-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[jam](../ingredients/jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
-- **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[cottage cheese](../ingredients/cottage-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -66,6 +66,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Margarine),
 ## Cuisines that use it most
 
 - [british](../cuisines/british.md): in 7 of 82 recipes
+- [dutch](../cuisines/dutch.md): in 3 of 50 recipes
 
 ## Nutrition per 100 g
 
@@ -105,7 +106,7 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/margarine](https://www.britannica.com/topic/margarine) · [FoodOn 03301672](http://purl.obolibrary.org/obo/FOODON_03301672)
 
-## Recipes (135)
+## Recipes (151)
 
 - [Flapjacks](../../catalogue/recipes/f/flapjacks.md)
 - [Browned Rice](../../catalogue/recipes/b/browned-rice.md)

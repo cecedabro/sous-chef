@@ -24,8 +24,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[pickle](../ingredients/pickle.md)**: 3 of our 3 recipes with shrimp cracker have it, 216.1 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 3 recipes with shrimp cracker have it, 25.2 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 4 recipes with shrimp cracker have it, 127.2 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 4 of our 4 recipes with shrimp cracker have it, 23.7 times as often as by chance
 
 ## Nutrition per 100 g
 
@@ -66,8 +66,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (3)
+## Recipes (4)
 
+- [Gado gado](../../catalogue/recipes/nl/gado-gado.md)
 - [Indonesian-style Fried Rice](../../catalogue/recipes/i/indonesian-style-fried-rice.md)
 - [Barbecue Fried Rice](../../catalogue/recipes/b/barbecue-fried-rice.md)
 - [Mushroom Fried Rice](../../catalogue/recipes/m/mushroom-fried-rice.md)

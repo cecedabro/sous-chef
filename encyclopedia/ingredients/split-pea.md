@@ -12,7 +12,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 5 recipes with split pea have it, 21.5 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 7 recipes with split pea have it, 16.6 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 7 recipes with split pea have it, 12.2 times as often as by chance
 - **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[lentil](../ingredients/lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[black eyed pea](../ingredients/black-eyed-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -28,7 +29,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 180 recipes
+- [indian](../cuisines/indian.md): in 3 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -70,11 +71,13 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (5)
+## Recipes (7)
 
 - [Split Peas (Cooked)](../../catalogue/recipes/s/split-peas-cooked.md)
 - [Phulourie (Split Pea Fritters)](../../catalogue/recipes/p/phulourie-split-pea-fritters.md)
 - [Lemon Rice](../../catalogue/recipes/l/lemon-rice.md)
+- [Erwtensoep](../../catalogue/recipes/nl/erwtensoep.md)
+- [Zomerse erwtensoep](../../catalogue/recipes/nl/zomerse-erwtensoep.md)
 - [Puliyodarai (South Indian Tamarind Rice)](../../catalogue/recipes/p/puliyodarai-south-indian-tamarind-rice.md)
 - [Purée Mongole](../../catalogue/recipes/p/puree-mongole.md)
 

@@ -16,24 +16,24 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 306 recipes with parsley have it, 12.0 times as often as by chance
-- **[berbere](../ingredients/berbere.md)**: 17 of our 306 recipes with parsley have it, 9.3 times as often as by chance
-- **[bulgur](../ingredients/bulgur.md)**: 6 of our 306 recipes with parsley have it, 9.0 times as often as by chance
-- **[injera](../ingredients/injera.md)**: 4 of our 306 recipes with parsley have it, 8.0 times as often as by chance
-- **[kalamata olive](../ingredients/kalamata-olive.md)**: 3 of our 306 recipes with parsley have it, 7.2 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 8 of our 306 recipes with parsley have it, 5.7 times as often as by chance
-- **[feta](../ingredients/feta.md)**: 8 of our 306 recipes with parsley have it, 5.7 times as often as by chance
-- **[celery seed](../ingredients/celery-seed.md)**: 5 of our 306 recipes with parsley have it, 5.5 times as often as by chance
-- **[marjoram](../ingredients/marjoram.md)**: 9 of our 306 recipes with parsley have it, 5.1 times as often as by chance
-- **[chives](../ingredients/chives.md)**: 11 of our 306 recipes with parsley have it, 5.1 times as often as by chance
-- **[cauliflower](../ingredients/cauliflower.md)**: 6 of our 306 recipes with parsley have it, 4.8 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 22 of our 306 recipes with parsley have it, 4.7 times as often as by chance
+- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 347 recipes with parsley have it, 12.2 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 17 of our 347 recipes with parsley have it, 9.4 times as often as by chance
+- **[bulgur](../ingredients/bulgur.md)**: 6 of our 347 recipes with parsley have it, 9.2 times as often as by chance
+- **[injera](../ingredients/injera.md)**: 4 of our 347 recipes with parsley have it, 8.1 times as often as by chance
+- **[kalamata olive](../ingredients/kalamata-olive.md)**: 3 of our 347 recipes with parsley have it, 7.3 times as often as by chance
+- **[celery seed](../ingredients/celery-seed.md)**: 5 of our 347 recipes with parsley have it, 5.6 times as often as by chance
+- **[scallop](../ingredients/scallop.md)**: 4 of our 347 recipes with parsley have it, 5.4 times as often as by chance
+- **[marjoram](../ingredients/marjoram.md)**: 11 of our 347 recipes with parsley have it, 5.2 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 8 of our 347 recipes with parsley have it, 4.9 times as often as by chance
+- **[chives](../ingredients/chives.md)**: 12 of our 347 recipes with parsley have it, 4.9 times as often as by chance
+- **[feta](../ingredients/feta.md)**: 8 of our 347 recipes with parsley have it, 4.7 times as often as by chance
+- **[chervil](../ingredients/chervil.md)**: 3 of our 347 recipes with parsley have it, 4.6 times as often as by chance
 - **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[cuttlefish](../ingredients/cuttlefish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[grana padano](../ingredients/grana-padano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[razor clam](../ingredients/razor-clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[beef shank](../ingredients/beef-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[veal shank](../ingredients/veal-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
@@ -43,12 +43,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
-- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 44 recipes
-- [cilantro](../ingredients/cilantro.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 42 recipes
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 45 recipes
+- [cilantro](../ingredients/cilantro.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 43 recipes
 - [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 38 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [cilantro](../ingredients/cilantro.md) + [parsley](../ingredients/parsley.md): 33 recipes
 - [cilantro](../ingredients/cilantro.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 31 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 29 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 31 recipes
 
 ## In spice mixes and flavour bases
 
@@ -56,11 +56,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 24 of 36 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 24 of 39 recipes
 - [egyptian](../cuisines/egyptian.md): in 11 of 26 recipes
-- [italian](../cuisines/italian.md): in 25 of 138 recipes
-- [french](../cuisines/french.md): in 12 of 77 recipes
-- [spanish](../cuisines/spanish.md): in 4 of 26 recipes
+- [greek](../cuisines/greek.md): in 6 of 30 recipes
+- [french](../cuisines/french.md): in 16 of 94 recipes
+- [italian](../cuisines/italian.md): in 25 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -106,7 +106,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/parsley](https://www.britannica.com/plant/parsley) · [GBIF 7828157](https://www.gbif.org/species/7828157) · [NCBI taxonomy 4043](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4043) · [World Flora Online wfo-0000745326](https://www.worldfloraonline.org/taxon/wfo-0000745326)
 
-## Recipes (306)
+## Recipes (347)
 
 - [Chicken Broth II](../../catalogue/recipes/c/chicken-broth-ii.md)
 - [Fried Potato Wedges](../../catalogue/recipes/f/fried-potato-wedges.md)
@@ -115,7 +115,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [English Pea Salad](../../catalogue/recipes/e/english-pea-salad.md)
 - [Homemade Fines Herbes](../../catalogue/recipes/h/homemade-fines-herbes.md)
 - [Kashkaval Pane (Bulgarian Fried Cheese)](../../catalogue/recipes/k/kashkaval-pane-bulgarian-fried-cheese.md)
-- [Garlic Parsley Dressing](../../catalogue/recipes/g/garlic-parsley-dressing.md)
+- [Gepocheerde Sint Jacobsschelp met kaassaus](../../catalogue/recipes/nl/gepocheerde-sint-jacobsschelp-met-kaassaus.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

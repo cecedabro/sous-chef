@@ -16,17 +16,18 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[currant](../ingredients/currant.md)**: 5 of our 19 recipes with brandy have it, 53.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[lemon zest](../ingredients/lemon-zest.md)**: 5 of our 19 recipes with brandy have it, 11.1 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 3 of our 19 recipes with brandy have it, 10.5 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 19 recipes with brandy have it, 9.7 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 19 recipes with brandy have it, 7.1 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 3 of our 19 recipes with brandy have it, 6.8 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 19 recipes with brandy have it, 4.8 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 19 recipes with brandy have it, 4.4 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 19 recipes with brandy have it, 2.9 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 9 of our 19 recipes with brandy have it, 2.4 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 4 of our 19 recipes with brandy have it, 1.9 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 5 of our 23 recipes with brandy have it, 40.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[rum](../ingredients/rum.md)**: 4 of our 23 recipes with brandy have it, 33.5 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 6 of our 23 recipes with brandy have it, 12.4 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 3 of our 23 recipes with brandy have it, 9.7 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 23 recipes with brandy have it, 7.0 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 4 of our 23 recipes with brandy have it, 7.0 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 23 recipes with brandy have it, 5.4 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 23 recipes with brandy have it, 5.3 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 23 recipes with brandy have it, 4.3 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 23 recipes with brandy have it, 3.8 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 23 recipes with brandy have it, 3.6 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 10 of our 23 recipes with brandy have it, 2.2 times as often as by chance
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -76,16 +77,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/brandy](https://www.britannica.com/topic/brandy)
 
-## Recipes (19)
+## Recipes (23)
 
 - [Brandy Butter](../../catalogue/recipes/b/brandy-butter.md)
 - [New World Affogato](../../catalogue/recipes/n/new-world-affogato.md)
+- [Boerenjongens](../../catalogue/recipes/nl/boerenjongens.md)
+- [Boerenmeisjes](../../catalogue/recipes/nl/boerenmeisjes.md)
+- [Alhambra](../../catalogue/recipes/nl/alhambra.md)
 - [Seared Chicken Breast with Brandy Cream Sauce](../../catalogue/recipes/s/seared-chicken-breast-with-brandy-cream-sauce.md)
 - [Cinnamon Glazed Apples](../../catalogue/recipes/c/cinnamon-glazed-apples.md)
 - [Ponche de Crème](../../catalogue/recipes/p/ponche-de-creme.md)
-- [Eggnog](../../catalogue/recipes/e/eggnog.md)
-- [Gorgonzola Stuffed Chateaubriand](../../catalogue/recipes/g/gorgonzola-stuffed-chateaubriand.md)
-- [Grilled Fruit Pouches](../../catalogue/recipes/g/grilled-fruit-pouches.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

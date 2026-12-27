@@ -24,18 +24,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[ice cream](../ingredients/ice-cream.md)**: 4 of our 59 recipes with banana have it, 16.6 times as often as by chance
-- **[strawberry](../ingredients/strawberry.md)**: 5 of our 59 recipes with banana have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[whipped cream](../ingredients/whipped-cream.md)**: 4 of our 59 recipes with banana have it, 11.3 times as often as by chance
-- **[pineapple](../ingredients/pineapple.md)**: 3 of our 59 recipes with banana have it, 11.0 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 59 recipes with banana have it, 7.8 times as often as by chance
-- **[orange](../ingredients/orange.md)**: 4 of our 59 recipes with banana have it, 7.1 times as often as by chance
-- **[maple syrup](../ingredients/maple-syrup.md)**: 3 of our 59 recipes with banana have it, 6.7 times as often as by chance
-- **[ice](../ingredients/ice.md)**: 4 of our 59 recipes with banana have it, 6.1 times as often as by chance
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 59 recipes with banana have it, 6.0 times as often as by chance
-- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 59 recipes with banana have it, 5.7 times as often as by chance
-- **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 59 recipes with banana have it, 5.0 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 16 of our 59 recipes with banana have it, 4.5 times as often as by chance
+- **[ice cream](../ingredients/ice-cream.md)**: 5 of our 65 recipes with banana have it, 18.1 times as often as by chance
+- **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: 3 of our 65 recipes with banana have it, 16.3 times as often as by chance
+- **[whipped cream](../ingredients/whipped-cream.md)**: 4 of our 65 recipes with banana have it, 11.9 times as often as by chance
+- **[strawberry](../ingredients/strawberry.md)**: 6 of our 65 recipes with banana have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[pineapple](../ingredients/pineapple.md)**: 4 of our 65 recipes with banana have it, 11.3 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 65 recipes with banana have it, 8.2 times as often as by chance
+- **[maple syrup](../ingredients/maple-syrup.md)**: 3 of our 65 recipes with banana have it, 7.0 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 5 of our 65 recipes with banana have it, 6.5 times as often as by chance
+- **[orange](../ingredients/orange.md)**: 4 of our 65 recipes with banana have it, 6.1 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 65 recipes with banana have it, 5.6 times as often as by chance
+- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 65 recipes with banana have it, 5.2 times as often as by chance
+- **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 65 recipes with banana have it, 5.0 times as often as by chance
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[almond milk](../ingredients/almond-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
@@ -110,16 +110,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/banana-plant](https://www.britannica.com/plant/banana-plant)
 
-## Recipes (59)
+## Recipes (65)
 
 - [Monkey Butter](../../catalogue/recipes/m/monkey-butter.md)
+- [Banaan met ardennerham](../../catalogue/recipes/nl/banaan-met-ardennerham.md)
+- [Banaan op de barbecue](../../catalogue/recipes/nl/banaan-op-de-barbecue.md)
+- [Ei-banaanpannenkoekjes](../../catalogue/recipes/nl/ei-banaanpannenkoekjes.md)
 - [Accra Cassava (Cameroonian Cassava Fritters)](../../catalogue/recipes/a/accra-cassava-cameroonian-cassava-fritters.md)
 - [Campfire Banana Boat](../../catalogue/recipes/c/campfire-banana-boat.md)
 - [Banana Coffee Frappe](../../catalogue/recipes/b/banana-coffee-frappe.md)
 - [Banana Cream-Crunch Pie](../../catalogue/recipes/b/banana-cream-crunch-pie.md)
-- [Banana Cream I](../../catalogue/recipes/b/banana-cream-i.md)
-- [Banana Split I](../../catalogue/recipes/b/banana-split-i.md)
-- [Banana Split II](../../catalogue/recipes/b/banana-split-ii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

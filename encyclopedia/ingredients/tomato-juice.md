@@ -28,12 +28,13 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[oregano](../ingredients/oregano.md)**: 3 of our 7 recipes with tomato juice have it, 15.6 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 7 recipes with tomato juice have it, 9.5 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 7 recipes with tomato juice have it, 4.6 times as often as by chance
-- **[celery salt](../ingredients/celery-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[tabasco](../ingredients/tabasco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[oregano](../ingredients/oregano.md)**: 3 of our 8 recipes with tomato juice have it, 13.0 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 8 recipes with tomato juice have it, 10.7 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 4 of our 8 recipes with tomato juice have it, 8.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 8 recipes with tomato juice have it, 4.2 times as often as by chance
+- **[celery salt](../ingredients/celery-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[tabasco](../ingredients/tabasco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -69,9 +70,10 @@ Tomato juice (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.071. A nutrient that is not listed is not known.
 
-## Recipes (7)
+## Recipes (8)
 
 - [Beef Stew I](../../catalogue/recipes/b/beef-stew-i.md)
+- [Bloody Mary](../../catalogue/recipes/nl/bloody-mary.md)
 - [Tomato Basil Soup with Garlic Toasts](../../catalogue/recipes/t/tomato-basil-soup-with-garlic-toasts.md)
 - [American Marinara Sauce I](../../catalogue/recipes/a/american-marinara-sauce-i.md)
 - [Three Ginger Soup](../../catalogue/recipes/t/three-ginger-soup.md)

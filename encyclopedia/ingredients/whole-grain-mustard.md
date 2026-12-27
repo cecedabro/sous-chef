@@ -50,12 +50,13 @@ Mustard, wholegrain (as-sold; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-365. A nutrient that is not listed is not known.
 
-## Recipes (4)
+## Recipes (5)
 
 - [New Orleans Style Chicken Wing Dipping Sauce](../../catalogue/recipes/n/new-orleans-style-chicken-wing-dipping-sauce.md)
 - [Tarbes Salad](../../catalogue/recipes/t/tarbes-salad.md)
 - [Steak Tartare](../../catalogue/recipes/s/steak-tartare.md)
 - [Ale, Mustard and Winter Vegetable Pie](../../catalogue/recipes/a/ale-mustard-and-winter-vegetable-pie.md)
+- [Rundvlees in bier](../../catalogue/recipes/nl/rundvlees-in-bier.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

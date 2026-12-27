@@ -12,26 +12,30 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 12 recipes with palm sugar have it, 30.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[coconut milk](../ingredients/coconut-milk.md)**: 4 of our 12 recipes with palm sugar have it, 22.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 12 recipes with palm sugar have it, 1.9 times as often as by chance
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 14 recipes with palm sugar have it, 90.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 14 recipes with palm sugar have it, 53.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 14 recipes with palm sugar have it, 27.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[coconut milk](../ingredients/coconut-milk.md)**: 5 of our 14 recipes with palm sugar have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[shallot](../ingredients/shallot.md)**: 3 of our 14 recipes with palm sugar have it, 11.2 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 14 recipes with palm sugar have it, 4.8 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 14 recipes with palm sugar have it, 1.6 times as often as by chance
 - **[tamarind](../ingredients/tamarind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 2 of our own recipes
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 2 of our own recipes
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
-- **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
+- **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 2 of our own recipes
 - **[pandan leaf](../ingredients/pandan-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[dried shrimp](../ingredients/dried-shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[fresh turmeric](../ingredients/fresh-turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[yardlong bean](../ingredients/yardlong-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
-- **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 2 of our own recipes
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[tamarind paste](../ingredients/tamarind-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
+- **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[glutinous rice](../ingredients/glutinous-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 
 ## Cuisines that use it most
 
-- [indonesian](../cuisines/indonesian.md): in 5 of 26 recipes
-- [thai](../cuisines/thai.md): in 5 of 36 recipes
+- [indonesian](../cuisines/indonesian.md): in 7 of 36 recipes
+- [thai](../cuisines/thai.md): in 5 of 40 recipes
 
 ## Nutrition per 100 g
 
@@ -41,8 +45,9 @@ Not known: no clear match in our nutrition tables.
 
 [Britannica plant/sugar-palm](https://www.britannica.com/plant/sugar-palm)
 
-## Recipes (12)
+## Recipes (14)
 
+- [Kleefrijst met klapper en gula djawa](../../catalogue/recipes/nl/kleefrijst-met-klapper-en-gula-djawa.md)
 - [Klepon (Indonesian Sweet Boiled Rice Cake)](../../catalogue/recipes/k/klepon-indonesian-sweet-boiled-rice-cake.md)
 - [Awug](../../catalogue/recipes/a/awug.md)
 - [Khanom Tian (Thai Coconut Rice Dumplings)](../../catalogue/recipes/k/khanom-tian-thai-coconut-rice-dumplings.md)
@@ -50,7 +55,6 @@ Not known: no clear match in our nutrition tables.
 - [Pineapple Curry](../../catalogue/recipes/p/pineapple-curry.md)
 - [Rujak Cingur (Indonesian Cow Snout Salad)](../../catalogue/recipes/r/rujak-cingur-indonesian-cow-snout-salad.md)
 - [Sweet Pork Condiment](../../catalogue/recipes/s/sweet-pork-condiment.md)
-- [Khanom Mo Keang (Thai Custard)](../../catalogue/recipes/k/khanom-mo-keang-thai-custard.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

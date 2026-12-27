@@ -68,9 +68,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/watercress](https://www.britannica.com/plant/watercress) · [GBIF 7701037](https://www.gbif.org/species/7701037) · [NCBI taxonomy 65948](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=65948) · [Plants For A Future Nasturtium officinale](https://pfaf.org/user/Plant.aspx?LatinName=Nasturtium%20officinale) · [World Flora Online wfo-0000380323](https://www.worldfloraonline.org/taxon/wfo-0000380323)
 
-## Recipes (3)
+## Recipes (5)
 
+- [Waterkers-aardappelsoep](../../catalogue/recipes/nl/waterkers-aardappelsoep.md)
 - [Potage Parmentier](../../catalogue/recipes/p/potage-parmentier.md)
+- [Roquefort-sektsoep](../../catalogue/recipes/nl/roquefort-sektsoep.md)
 - [Eggs Connaught](../../catalogue/recipes/e/eggs-connaught.md)
 - [Coronation Chicken](../../catalogue/recipes/c/coronation-chicken.md)
 

@@ -20,18 +20,22 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 30 recipes with whole milk have it, 4.4 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 8 of our 30 recipes with whole milk have it, 3.7 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 30 recipes with whole milk have it, 3.6 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 30 recipes with whole milk have it, 3.0 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 30 recipes with whole milk have it, 2.7 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 11 of our 30 recipes with whole milk have it, 1.9 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 11 of our 30 recipes with whole milk have it, 1.9 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 30 recipes with whole milk have it, 1.7 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 30 recipes with whole milk have it, 1.6 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 36 recipes with whole milk have it, 4.1 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 36 recipes with whole milk have it, 3.9 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 36 recipes with whole milk have it, 3.5 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 36 recipes with whole milk have it, 3.4 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 36 recipes with whole milk have it, 3.3 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 15 of our 36 recipes with whole milk have it, 2.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 15 of our 36 recipes with whole milk have it, 2.1 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 36 recipes with whole milk have it, 1.9 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 36 recipes with whole milk have it, 1.5 times as often as by chance
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[egg yolk](../ingredients/egg-yolk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[challah](../ingredients/challah.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## Cuisines that use it most
+
+- [french](../cuisines/french.md): in 3 of 94 recipes
 
 ## Nutrition per 100 g
 
@@ -73,7 +77,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (30)
+## Recipes (36)
 
 - [Butter Tea](../../catalogue/recipes/b/butter-tea.md)
 - [Eshabwe (Ugandan Milk Cream)](../../catalogue/recipes/e/eshabwe-ugandan-milk-cream.md)

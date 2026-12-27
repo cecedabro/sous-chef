@@ -22,7 +22,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[potato](../ingredients/potato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 
 ## Nutrition per 100 g
@@ -66,10 +66,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/garden-sorrel](https://www.britannica.com/plant/garden-sorrel) · [GBIF 2888951](https://www.gbif.org/species/2888951) · [NCBI taxonomy 41241](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=41241) · [World Flora Online wfo-0000403595](https://www.worldfloraonline.org/taxon/wfo-0000403595)
 
-## Recipes (2)
+## Recipes (3)
 
 - [Lettuce Soup](../../catalogue/recipes/l/lettuce-soup.md)
 - [Rassolnik (Russian Barley and Kidney Soup)](../../catalogue/recipes/r/rassolnik-russian-barley-and-kidney-soup.md)
+- [Kruudmoes](../../catalogue/recipes/nl/kruudmoes.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -20,18 +20,18 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[jaggery](../ingredients/jaggery.md)**: 6 of our 65 recipes with ghee have it, 33.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[cashew](../ingredients/cashew.md)**: 13 of our 65 recipes with ghee have it, 30.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[toor dal](../ingredients/toor-dal.md)**: 4 of our 65 recipes with ghee have it, 28.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 6 of our 65 recipes with ghee have it, 24.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[cardamom](../ingredients/cardamom.md)**: 22 of our 65 recipes with ghee have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 65 recipes with ghee have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[asafoetida](../ingredients/asafoetida.md)**: 7 of our 65 recipes with ghee have it, 14.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 65 recipes with ghee have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[saffron](../ingredients/saffron.md)**: 6 of our 65 recipes with ghee have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[rosewater](../ingredients/rosewater.md)**: 3 of our 65 recipes with ghee have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[pistachio](../ingredients/pistachio.md)**: 4 of our 65 recipes with ghee have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 7 of our 65 recipes with ghee have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[jaggery](../ingredients/jaggery.md)**: 6 of our 65 recipes with ghee have it, 39.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[cashew](../ingredients/cashew.md)**: 13 of our 65 recipes with ghee have it, 35.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[toor dal](../ingredients/toor-dal.md)**: 4 of our 65 recipes with ghee have it, 32.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 6 of our 65 recipes with ghee have it, 27.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[cardamom](../ingredients/cardamom.md)**: 22 of our 65 recipes with ghee have it, 19.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 65 recipes with ghee have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[asafoetida](../ingredients/asafoetida.md)**: 7 of our 65 recipes with ghee have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 65 recipes with ghee have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 7 of our 65 recipes with ghee have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[rosewater](../ingredients/rosewater.md)**: 3 of our 65 recipes with ghee have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[pistachio](../ingredients/pistachio.md)**: 4 of our 65 recipes with ghee have it, 13.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[saffron](../ingredients/saffron.md)**: 6 of our 65 recipes with ghee have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[khoya](../ingredients/khoya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 1 of our own recipes
 - **[moong dal](../ingredients/moong-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -51,7 +51,7 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 46 of 180 recipes
+- [indian](../cuisines/indian.md): in 46 of 186 recipes
 
 ## Nutrition per 100 g
 

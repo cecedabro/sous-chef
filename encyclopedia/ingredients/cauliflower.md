@@ -25,27 +25,27 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[broccoli](../ingredients/broccoli.md)**: 3 of our 15 recipes with cauliflower have it, 45.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[green bean](../ingredients/green-bean.md)**: 3 of our 15 recipes with cauliflower have it, 29.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 15 recipes with cauliflower have it, 23.0 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 8 of our 15 recipes with cauliflower have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[potato](../ingredients/potato.md)**: 7 of our 15 recipes with cauliflower have it, 7.5 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 15 recipes with cauliflower have it, 7.2 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 4 of our 15 recipes with cauliflower have it, 6.0 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 6 of our 15 recipes with cauliflower have it, 4.8 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 4 of our 15 recipes with cauliflower have it, 4.4 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 4 of our 15 recipes with cauliflower have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[paprika](../ingredients/paprika.md)**: 3 of our 15 recipes with cauliflower have it, 3.5 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 15 recipes with cauliflower have it, 2.4 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 4 of our 23 recipes with cauliflower have it, 32.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 23 recipes with cauliflower have it, 19.7 times as often as by chance
+- **[green bean](../ingredients/green-bean.md)**: 3 of our 23 recipes with cauliflower have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 23 recipes with cauliflower have it, 16.3 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 4 of our 23 recipes with cauliflower have it, 11.0 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 23 recipes with cauliflower have it, 9.2 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 12 of our 23 recipes with cauliflower have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[bell pepper](../ingredients/bell-pepper.md)**: 4 of our 23 recipes with cauliflower have it, 7.6 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 9 of our 23 recipes with cauliflower have it, 5.8 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 3 of our 23 recipes with cauliflower have it, 5.1 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 23 recipes with cauliflower have it, 5.0 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 5 of our 23 recipes with cauliflower have it, 4.9 times as often as by chance
 
 ## In threes
 
 - [carrot](../ingredients/carrot.md) + [cauliflower](../ingredients/cauliflower.md) + [parsley](../ingredients/parsley.md): 6 recipes
-- [carrot](../ingredients/carrot.md) + [cauliflower](../ingredients/cauliflower.md) + [potato](../ingredients/potato.md): 5 recipes
-- [carrot](../ingredients/carrot.md) + [cauliflower](../ingredients/cauliflower.md) + [turmeric](../ingredients/turmeric.md): 4 recipes
-- [cauliflower](../ingredients/cauliflower.md) + [cilantro](../ingredients/cilantro.md) + [ginger](../ingredients/ginger.md): 4 recipes
-- [cauliflower](../ingredients/cauliflower.md) + [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md): 4 recipes
-- [cauliflower](../ingredients/cauliflower.md) + [parsley](../ingredients/parsley.md) + [potato](../ingredients/potato.md): 4 recipes
+- [carrot](../ingredients/carrot.md) + [cauliflower](../ingredients/cauliflower.md) + [potato](../ingredients/potato.md): 6 recipes
+- [cauliflower](../ingredients/cauliflower.md) + [parsley](../ingredients/parsley.md) + [potato](../ingredients/potato.md): 5 recipes
+- [bell pepper](../ingredients/bell-pepper.md) + [carrot](../ingredients/carrot.md) + [cauliflower](../ingredients/cauliflower.md): 4 recipes
+- [broccoli](../ingredients/broccoli.md) + [carrot](../ingredients/carrot.md) + [cauliflower](../ingredients/cauliflower.md): 4 recipes
+- [broccoli](../ingredients/broccoli.md) + [cauliflower](../ingredients/cauliflower.md) + [potato](../ingredients/potato.md): 4 recipes
 
 ## Choosing and keeping
 
@@ -55,8 +55,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cauliflower
 
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 3 of 36 recipes
-- [indian](../cuisines/indian.md): in 3 of 180 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 3 of 39 recipes
+- [indian](../cuisines/indian.md): in 3 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -103,16 +103,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [FoodOn 03411094](http://purl.obolibrary.org/obo/FOODON_03411094) · [GBIF 3042854](https://www.gbif.org/species/3042854) · [NCBI taxonomy 3715](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3715) · [World Flora Online wfo-0000571367](https://www.worldfloraonline.org/taxon/wfo-0000571367)
 
-## Recipes (15)
+## Recipes (23)
 
 - [Polish Cauliflower with Breadcrumbs](../../catalogue/recipes/p/polish-cauliflower-with-breadcrumbs.md)
+- [Couscous met bloemkool](../../catalogue/recipes/nl/couscous-met-bloemkool.md)
 - [Cauliflower Cheese](../../catalogue/recipes/c/cauliflower-cheese.md)
+- [Bloemkool met witte saus](../../catalogue/recipes/nl/bloemkool-met-witte-saus.md)
+- [Bloemkoolsoep met kaas](../../catalogue/recipes/nl/bloemkoolsoep-met-kaas.md)
+- [Tomatengroentesoep](../../catalogue/recipes/nl/tomatengroentesoep.md)
 - [Pasta with Pancetta and Cauliflower](../../catalogue/recipes/p/pasta-with-pancetta-and-cauliflower.md)
 - [Soppa ta' l-Armla (Maltese Widow's Soup)](../../catalogue/recipes/s/soppa-ta-l-armla-maltese-widow-s-soup.md)
-- [Gobi Bhagi (Spiced Cauliflower Stew)](../../catalogue/recipes/g/gobi-bhagi-spiced-cauliflower-stew.md)
-- [Potato and Cauliflower Curry (Aloo Gobi)](../../catalogue/recipes/p/potato-and-cauliflower-curry-aloo-gobi.md)
-- [Soup alla Canavese](../../catalogue/recipes/s/soup-alla-canavese.md)
-- [Kawlata (Maltese Vegetable and Pork Soup)](../../catalogue/recipes/k/kawlata-maltese-vegetable-and-pork-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

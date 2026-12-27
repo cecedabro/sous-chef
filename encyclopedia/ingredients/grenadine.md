@@ -10,6 +10,21 @@ Fruit syrup. [Wikipedia](https://en.wikipedia.org/wiki/Grenadine) · [Nederlands
 
 decilitre: about 135.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Syrups, grenadine").
 
+## Goes with
+
+- **[pineapple juice](../ingredients/pineapple-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
+- **[coconut rum](../ingredients/coconut-rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
+- **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
+- **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[peach schnapps](../ingredients/peach-schnapps.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[orange](../ingredients/orange.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
+- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[passion fruit juice](../ingredients/passion-fruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[calvados](../ingredients/calvados.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[crème de menthe](../ingredients/creme-de-menthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+
 ## Nutrition per 100 g
 
 Syrups, grenadine (as-sold; same food).
@@ -47,6 +62,11 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 ## The same in other databases
 
 [Britannica topic/grenadine-syrup](https://www.britannica.com/topic/grenadine-syrup)
+
+## Recipes (2)
+
+- [Tequila Sunrise](../../catalogue/recipes/nl/tequila-sunrise.md)
+- [Zombie](../../catalogue/recipes/nl/zombie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

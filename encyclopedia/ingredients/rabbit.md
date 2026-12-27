@@ -17,6 +17,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
+- **[chicken](../ingredients/chicken.md)**: 3 of our 8 recipes with rabbit have it, 11.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 8 recipes with rabbit have it, 2.5 times as often as by chance
 - **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[rosemary](../ingredients/rosemary.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
@@ -67,12 +69,15 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/rabbit](https://www.britannica.com/animal/rabbit)
 
-## Recipes (5)
+## Recipes (8)
 
 - [Rabbit with Abbey Beer (Konijn met Paterbier)](../../catalogue/recipes/r/rabbit-with-abbey-beer-konijn-met-paterbier.md)
 - [Roasted Rabbit](../../catalogue/recipes/r/roasted-rabbit.md)
+- [Paella](../../catalogue/recipes/nl/paella.md)
+- [Konijn met pruimen](../../catalogue/recipes/nl/konijn-met-pruimen.md)
 - [Valencian-Inspired Paella](../../catalogue/recipes/v/valencian-inspired-paella.md)
 - [Maltese Rabbit Stew (Stuffat tal-Fenek)](../../catalogue/recipes/m/maltese-rabbit-stew-stuffat-tal-fenek.md)
+- [Stifádo](../../catalogue/recipes/nl/stifado.md)
 - [Paella Valenciana](../../catalogue/recipes/p/paella-valenciana.md)
 
 ---

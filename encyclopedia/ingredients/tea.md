@@ -24,9 +24,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 7 recipes with tea have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[cloves](../ingredients/cloves.md)**: 3 of our 7 recipes with tea have it, 14.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 7 recipes with tea have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 7 recipes with tea have it, 24.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[cloves](../ingredients/cloves.md)**: 3 of our 7 recipes with tea have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 7 recipes with tea have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[orange juice](../ingredients/orange-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

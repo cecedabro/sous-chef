@@ -21,13 +21,15 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[chili powder](../ingredients/chili-powder.md)**: 4 of our 15 recipes with barbecue sauce have it, 20.4 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 3 of our 15 recipes with barbecue sauce have it, 13.9 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 15 recipes with barbecue sauce have it, 9.0 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 15 recipes with barbecue sauce have it, 5.4 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 15 recipes with barbecue sauce have it, 3.6 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 15 recipes with barbecue sauce have it, 3.3 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 15 recipes with barbecue sauce have it, 2.1 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 4 of our 17 recipes with barbecue sauce have it, 20.8 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 3 of our 17 recipes with barbecue sauce have it, 19.2 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 17 recipes with barbecue sauce have it, 11.2 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 17 recipes with barbecue sauce have it, 8.9 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 17 recipes with barbecue sauce have it, 5.1 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 17 recipes with barbecue sauce have it, 3.6 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 17 recipes with barbecue sauce have it, 3.3 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 17 recipes with barbecue sauce have it, 2.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 17 recipes with barbecue sauce have it, 2.0 times as often as by chance
 - **[pork ribs](../ingredients/pork-ribs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[barbecue rub](../ingredients/barbecue-rub.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -41,7 +43,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 8 of 463 recipes
+- [american](../cuisines/american.md): in 8 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -84,7 +86,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (15)
+## Recipes (17)
 
 - [Oven Ribs](../../catalogue/recipes/o/oven-ribs.md)
 - [Hickory BBQ Chicken Wings](../../catalogue/recipes/h/hickory-bbq-chicken-wings.md)

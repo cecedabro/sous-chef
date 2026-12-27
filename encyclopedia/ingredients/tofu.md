@@ -20,11 +20,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 18 recipes with tofu have it, 14.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 18 recipes with tofu have it, 7.4 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 3 of our 18 recipes with tofu have it, 4.5 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 18 recipes with tofu have it, 2.8 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 7 of our 18 recipes with tofu have it, 2.2 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 21 recipes with tofu have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 21 recipes with tofu have it, 8.3 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 3 of our 21 recipes with tofu have it, 4.0 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 4 of our 21 recipes with tofu have it, 3.1 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 9 of our 21 recipes with tofu have it, 2.4 times as often as by chance
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[miso](../ingredients/miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -33,7 +33,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[dried shiitake](../ingredients/dried-shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[red miso](../ingredients/red-miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -83,16 +83,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/tofu](https://www.britannica.com/topic/tofu)
 
-## Recipes (18)
+## Recipes (21)
 
 - [Mayonnaise (Vegan)](../../catalogue/recipes/m/mayonnaise-vegan.md)
 - [Seitan Bratwurst](../../catalogue/recipes/s/seitan-bratwurst.md)
 - [Simmering Tofu Stir-fry](../../catalogue/recipes/s/simmering-tofu-stir-fry.md)
+- [Couscous met bloemkool](../../catalogue/recipes/nl/couscous-met-bloemkool.md)
 - [Ground Tofu](../../catalogue/recipes/g/ground-tofu.md)
 - [Tofu and Couscous](../../catalogue/recipes/t/tofu-and-couscous.md)
 - [Tofu Bacon (Vegan)](../../catalogue/recipes/t/tofu-bacon-vegan.md)
 - [Tofu Scramble II](../../catalogue/recipes/t/tofu-scramble-ii.md)
-- [Pasta Soup for Kids](../../catalogue/recipes/p/pasta-soup-for-kids.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

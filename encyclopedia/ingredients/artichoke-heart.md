@@ -8,7 +8,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 4 recipes with artichoke heart have it, 4.8 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 4 recipes with artichoke heart have it, 5.0 times as often as by chance
 - **[pepperoncini](../ingredients/pepperoncini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[spinach](../ingredients/spinach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[heart of palm](../ingredients/heart-of-palm.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

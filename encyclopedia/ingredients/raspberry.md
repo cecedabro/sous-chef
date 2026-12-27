@@ -16,12 +16,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 11 recipes with raspberry have it, 21.8 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 11 recipes with raspberry have it, 13.9 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 11 recipes with raspberry have it, 8.3 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 11 recipes with raspberry have it, 6.3 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 11 recipes with raspberry have it, 3.6 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 5 of our 11 recipes with raspberry have it, 2.3 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 13 recipes with raspberry have it, 18.1 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 13 recipes with raspberry have it, 13.4 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 13 recipes with raspberry have it, 6.7 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 13 recipes with raspberry have it, 6.0 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 13 recipes with raspberry have it, 4.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 5 of our 13 recipes with raspberry have it, 2.0 times as often as by chance
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
 - **[blackberry](../ingredients/blackberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 2 of our own recipes
 - **[red currant](../ingredients/red-currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -43,7 +43,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Raspberry),
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -85,8 +85,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (11)
+## Recipes (13)
 
+- [Jam](../../catalogue/recipes/nl/jam.md)
 - [Raspberry Vinegar](../../catalogue/recipes/r/raspberry-vinegar.md)
 - [Meringues with Roasted Raspberries and Hazelnut Creme Anglaise](../../catalogue/recipes/m/meringues-with-roasted-raspberries-and-hazelnut-creme-anglaise.md)
 - [Bumbleberry Souffle](../../catalogue/recipes/b/bumbleberry-souffle.md)
@@ -94,7 +95,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Caramelized Raspberry Sauce](../../catalogue/recipes/c/caramelized-raspberry-sauce.md)
 - [Raspberry Ripple Cake](../../catalogue/recipes/r/raspberry-ripple-cake.md)
 - [Microwave Lemon Puddings](../../catalogue/recipes/m/microwave-lemon-puddings.md)
-- [Cherry-Berry Jumble Fruit Pie](../../catalogue/recipes/c/cherry-berry-jumble-fruit-pie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

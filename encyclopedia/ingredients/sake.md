@@ -16,9 +16,9 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[mirin](../ingredients/mirin.md)**: 3 of our 7 recipes with sake have it, 157.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 5 of our 7 recipes with sake have it, 20.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 7 recipes with sake have it, 11.5 times as often as by chance
+- **[mirin](../ingredients/mirin.md)**: 3 of our 8 recipes with sake have it, 144.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 5 of our 8 recipes with sake have it, 20.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 8 recipes with sake have it, 14.5 times as often as by chance
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); in 1 of our own recipes
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
@@ -34,7 +34,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Cuisines that use it most
 
-- [japanese](../cuisines/japanese.md): in 4 of 38 recipes
+- [japanese](../cuisines/japanese.md): in 5 of 40 recipes
 
 ## Nutrition per 100 g
 
@@ -79,7 +79,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/sake](https://www.britannica.com/topic/sake)
 
-## Recipes (7)
+## Recipes (8)
 
 - [Asian Barbecue Ribs](../../catalogue/recipes/a/asian-barbecue-ribs.md)
 - [Inarizushi (Stuffed Sushi)](../../catalogue/recipes/i/inarizushi-stuffed-sushi.md)
@@ -87,6 +87,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Sukiyaki](../../catalogue/recipes/s/sukiyaki.md)
 - [Barbecued Spare Ribs](../../catalogue/recipes/b/barbecued-spare-ribs.md)
 - [Gyudon (Japanese Beef and Rice Bowl)](../../catalogue/recipes/g/gyudon-japanese-beef-and-rice-bowl.md)
+- [Japanse fondue voor een persoon](../../catalogue/recipes/nl/japanse-fondue-voor-een-persoon.md)
 - [Tonkotsu Ramen](../../catalogue/recipes/t/tonkotsu-ramen.md)
 
 ---

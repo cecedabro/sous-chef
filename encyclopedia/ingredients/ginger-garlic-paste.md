@@ -4,18 +4,18 @@
 
 ## Goes with
 
-- **[cashew](../ingredients/cashew.md)**: 3 of our 14 recipes with ginger garlic paste have it, 32.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[chile powder](../ingredients/chile-powder.md)**: 9 of our 14 recipes with ginger garlic paste have it, 30.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 8 of our 14 recipes with ginger garlic paste have it, 25.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 14 recipes with ginger garlic paste have it, 24.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
-- **[ghee](../ingredients/ghee.md)**: 6 of our 14 recipes with ginger garlic paste have it, 24.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[cloves](../ingredients/cloves.md)**: 8 of our 14 recipes with ginger garlic paste have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[turmeric](../ingredients/turmeric.md)**: 10 of our 14 recipes with ginger garlic paste have it, 19.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[cardamom](../ingredients/cardamom.md)**: 5 of our 14 recipes with ginger garlic paste have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[cashew](../ingredients/cashew.md)**: 3 of our 14 recipes with ginger garlic paste have it, 37.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[chile powder](../ingredients/chile-powder.md)**: 9 of our 14 recipes with ginger garlic paste have it, 33.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 8 of our 14 recipes with ginger garlic paste have it, 29.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[ghee](../ingredients/ghee.md)**: 6 of our 14 recipes with ginger garlic paste have it, 27.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 14 recipes with ginger garlic paste have it, 26.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
+- **[turmeric](../ingredients/turmeric.md)**: 10 of our 14 recipes with ginger garlic paste have it, 20.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[cardamom](../ingredients/cardamom.md)**: 5 of our 14 recipes with ginger garlic paste have it, 20.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[cloves](../ingredients/cloves.md)**: 8 of our 14 recipes with ginger garlic paste have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[mint](../ingredients/mint.md)**: 4 of our 14 recipes with ginger garlic paste have it, 16.4 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 8 of our 14 recipes with ginger garlic paste have it, 13.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
-- **[yogurt](../ingredients/yogurt.md)**: 3 of our 14 recipes with ginger garlic paste have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[chicken](../ingredients/chicken.md)**: 4 of our 14 recipes with ginger garlic paste have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 8 of our 14 recipes with ginger garlic paste have it, 14.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
+- **[yogurt](../ingredients/yogurt.md)**: 3 of our 14 recipes with ginger garlic paste have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[chicken](../ingredients/chicken.md)**: 4 of our 14 recipes with ginger garlic paste have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 2 of our own recipes
@@ -46,7 +46,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ginger_Garl
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 10 of 180 recipes
+- [indian](../cuisines/indian.md): in 10 of 186 recipes
 
 ## Nutrition per 100 g
 

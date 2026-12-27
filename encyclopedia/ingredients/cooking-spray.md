@@ -12,9 +12,9 @@ Edible oil delivered as an aerosol. [Wikipedia](https://en.wikipedia.org/wiki/Co
 
 ## Goes with
 
-- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 16 recipes with cooking spray have it, 13.5 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 16 recipes with cooking spray have it, 9.6 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 16 recipes with cooking spray have it, 8.4 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 16 recipes with cooking spray have it, 13.9 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 16 recipes with cooking spray have it, 8.1 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 16 recipes with cooking spray have it, 7.1 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 16 recipes with cooking spray have it, 2.3 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 6 of our 16 recipes with cooking spray have it, 1.9 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 3 of our 16 recipes with cooking spray have it, 1.7 times as often as by chance
@@ -40,8 +40,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cooking_Spr
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 57 recipes
-- [american](../cuisines/american.md): in 10 of 463 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
+- [american](../cuisines/american.md): in 10 of 473 recipes
 
 ## Nutrition per 100 g
 

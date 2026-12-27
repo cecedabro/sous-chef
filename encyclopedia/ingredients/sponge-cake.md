@@ -68,9 +68,10 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/spongecake](https://www.britannica.com/topic/spongecake)
 
-## Recipes (1)
+## Recipes (2)
 
 - [Lamington](../../catalogue/recipes/l/lamington.md)
+- [Chocoladefondue](../../catalogue/recipes/nl/chocoladefondue.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

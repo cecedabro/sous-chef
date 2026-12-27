@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[hickory smoke powder](../ingredients/hickory-smoke-powder.md)**: 3 of our 87 recipes with lemon zest have it, 21.1 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 3 of our 87 recipes with lemon zest have it, 15.8 times as often as by chance
-- **[poppy seed](../ingredients/poppy-seed.md)**: 3 of our 87 recipes with lemon zest have it, 14.1 times as often as by chance
-- **[currant](../ingredients/currant.md)**: 6 of our 87 recipes with lemon zest have it, 14.1 times as often as by chance
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 4 of our 87 recipes with lemon zest have it, 14.1 times as often as by chance
-- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 5 of our 87 recipes with lemon zest have it, 13.2 times as often as by chance
-- **[brandy](../ingredients/brandy.md)**: 5 of our 87 recipes with lemon zest have it, 11.1 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 17 of our 87 recipes with lemon zest have it, 7.4 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 6 of our 87 recipes with lemon zest have it, 5.2 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 6 of our 87 recipes with lemon zest have it, 4.2 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 10 of our 87 recipes with lemon zest have it, 4.2 times as often as by chance
-- **[allspice](../ingredients/allspice.md)**: 4 of our 87 recipes with lemon zest have it, 3.8 times as often as by chance
+- **[hickory smoke powder](../ingredients/hickory-smoke-powder.md)**: 3 of our 89 recipes with lemon zest have it, 23.8 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 3 of our 89 recipes with lemon zest have it, 17.9 times as often as by chance
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 4 of our 89 recipes with lemon zest have it, 15.9 times as often as by chance
+- **[poppy seed](../ingredients/poppy-seed.md)**: 3 of our 89 recipes with lemon zest have it, 15.9 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 7 of our 89 recipes with lemon zest have it, 14.5 times as often as by chance
+- **[brandy](../ingredients/brandy.md)**: 6 of our 89 recipes with lemon zest have it, 12.4 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 17 of our 89 recipes with lemon zest have it, 7.5 times as often as by chance
+- **[rum](../ingredients/rum.md)**: 3 of our 89 recipes with lemon zest have it, 6.5 times as often as by chance
+- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 5 of our 89 recipes with lemon zest have it, 6.4 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 6 of our 89 recipes with lemon zest have it, 5.8 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 10 of our 89 recipes with lemon zest have it, 4.4 times as often as by chance
+- **[allspice](../ingredients/allspice.md)**: 4 of our 89 recipes with lemon zest have it, 3.8 times as often as by chance
 - **[orange zest](../ingredients/orange-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[cooking spray](../ingredients/cooking-spray.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
@@ -38,7 +38,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [lemon zest](../ingredients/lemon-zest.md) + [rosemary](../ingredients/rosemary.md): 7 recipes
 - [lemon zest](../ingredients/lemon-zest.md) + [rosemary](../ingredients/rosemary.md) + [thyme](../ingredients/thyme.md): 7 recipes
 - [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [lemon zest](../ingredients/lemon-zest.md): 5 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [lemon zest](../ingredients/lemon-zest.md) + [nutmeg](../ingredients/nutmeg.md): 5 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [lemon zest](../ingredients/lemon-zest.md): 5 recipes
 
 ## In spice mixes and flavour bases
 
@@ -46,7 +46,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 8 of 138 recipes
+- [italian](../cuisines/italian.md): in 8 of 163 recipes
 - [british](../cuisines/british.md): in 3 of 82 recipes
 
 ## Nutrition per 100 g
@@ -89,7 +89,7 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (87)
+## Recipes (89)
 
 - [Baked Chicken Breasts](../../catalogue/recipes/b/baked-chicken-breasts.md)
 - [Garlic and Lemon Dressing](../../catalogue/recipes/g/garlic-and-lemon-dressing.md)

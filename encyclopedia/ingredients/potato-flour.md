@@ -16,8 +16,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 5 of our 9 recipes with potato flour have it, 2.8 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 3 of our 9 recipes with potato flour have it, 1.7 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 3 of our 10 recipes with potato flour have it, 2.7 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 5 of our 10 recipes with potato flour have it, 2.5 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 4 of our 10 recipes with potato flour have it, 2.0 times as often as by chance
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[rice flour](../ingredients/rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
@@ -63,7 +64,7 @@ Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sou
 
 [Britannica topic/potato-flour](https://www.britannica.com/topic/potato-flour)
 
-## Recipes (9)
+## Recipes (10)
 
 - [Poundo Potato](../../catalogue/recipes/p/poundo-potato.md)
 - [Rosehip Soup](../../catalogue/recipes/r/rosehip-soup.md)

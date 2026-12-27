@@ -26,23 +26,23 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 46 recipes with shrimp have it, 16.0 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 3 of our 46 recipes with shrimp have it, 14.1 times as often as by chance
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 46 recipes with shrimp have it, 14.1 times as often as by chance
-- **[habanero](../ingredients/habanero.md)**: 4 of our 46 recipes with shrimp have it, 10.3 times as often as by chance
-- **[pork](../ingredients/pork.md)**: 4 of our 46 recipes with shrimp have it, 9.7 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 46 recipes with shrimp have it, 7.3 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 46 recipes with shrimp have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[pea](../ingredients/pea.md)**: 4 of our 46 recipes with shrimp have it, 6.7 times as often as by chance
-- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 46 recipes with shrimp have it, 6.7 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 11 of our 46 recipes with shrimp have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[cucumber](../ingredients/cucumber.md)**: 4 of our 46 recipes with shrimp have it, 6.0 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 6 of our 46 recipes with shrimp have it, 5.7 times as often as by chance
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 52 recipes with shrimp have it, 16.3 times as often as by chance
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 52 recipes with shrimp have it, 14.4 times as often as by chance
+- **[habanero](../ingredients/habanero.md)**: 4 of our 52 recipes with shrimp have it, 10.5 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 52 recipes with shrimp have it, 9.8 times as often as by chance
+- **[pork](../ingredients/pork.md)**: 5 of our 52 recipes with shrimp have it, 9.7 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 52 recipes with shrimp have it, 8.7 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 52 recipes with shrimp have it, 7.4 times as often as by chance
+- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 52 recipes with shrimp have it, 6.6 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 52 recipes with shrimp have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[spring onion](../ingredients/spring-onion.md)**: 11 of our 52 recipes with shrimp have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[pea](../ingredients/pea.md)**: 4 of our 52 recipes with shrimp have it, 5.8 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 4 of our 52 recipes with shrimp have it, 4.9 times as often as by chance
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[cocktail sauce](../ingredients/cocktail-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
@@ -53,8 +53,9 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 29 recipes
-- [japanese](../cuisines/japanese.md): in 3 of 38 recipes
+- [chinese](../cuisines/chinese.md): in 5 of 35 recipes
+- [indonesian](../cuisines/indonesian.md): in 3 of 36 recipes
+- [japanese](../cuisines/japanese.md): in 3 of 40 recipes
 
 ## Nutrition per 100 g
 
@@ -95,8 +96,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (46)
+## Recipes (52)
 
+- [Sieuw mai](../../catalogue/recipes/nl/sieuw-mai.md)
 - [Gambas al Ajillo (Garlic Shrimp)](../../catalogue/recipes/g/gambas-al-ajillo-garlic-shrimp.md)
 - [Pineapple Curry](../../catalogue/recipes/p/pineapple-curry.md)
 - [Seafood Bruschetta](../../catalogue/recipes/s/seafood-bruschetta.md)
@@ -104,7 +106,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Dumboy and Pepper Soup](../../catalogue/recipes/d/dumboy-and-pepper-soup.md)
 - [Miso Soup](../../catalogue/recipes/m/miso-soup.md)
 - [Stir-Fried Shrimp with Broccoli](../../catalogue/recipes/s/stir-fried-shrimp-with-broccoli.md)
-- [Beer Marinated Shrimp](../../catalogue/recipes/b/beer-marinated-shrimp.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

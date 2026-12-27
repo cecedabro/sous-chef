@@ -8,18 +8,18 @@ Subtropical tree with leaves used culinarily. Latin: *Murraya koenigii*. [Wikipe
 
 ## Goes with
 
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 32 recipes with curry leaf have it, 65.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 23 of our 32 recipes with curry leaf have it, 62.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[chana dal](../ingredients/chana-dal.md)**: 4 of our 32 recipes with curry leaf have it, 57.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[asafoetida](../ingredients/asafoetida.md)**: 12 of our 32 recipes with curry leaf have it, 51.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
-- **[toor dal](../ingredients/toor-dal.md)**: 3 of our 32 recipes with curry leaf have it, 43.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[urad dal](../ingredients/urad-dal.md)**: 3 of our 32 recipes with curry leaf have it, 38.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
-- **[fenugreek](../ingredients/fenugreek.md)**: 3 of our 32 recipes with curry leaf have it, 24.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[chickpea flour](../ingredients/chickpea-flour.md)**: 5 of our 32 recipes with curry leaf have it, 23.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[chile powder](../ingredients/chile-powder.md)**: 13 of our 32 recipes with curry leaf have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[cashew](../ingredients/cashew.md)**: 4 of our 32 recipes with curry leaf have it, 19.1 times as often as by chance
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 13 of our 32 recipes with curry leaf have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 7 of our 32 recipes with curry leaf have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 32 recipes with curry leaf have it, 75.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 23 of our 32 recipes with curry leaf have it, 67.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[chana dal](../ingredients/chana-dal.md)**: 4 of our 32 recipes with curry leaf have it, 66.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[asafoetida](../ingredients/asafoetida.md)**: 12 of our 32 recipes with curry leaf have it, 58.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
+- **[toor dal](../ingredients/toor-dal.md)**: 3 of our 32 recipes with curry leaf have it, 49.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[urad dal](../ingredients/urad-dal.md)**: 3 of our 32 recipes with curry leaf have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
+- **[chickpea flour](../ingredients/chickpea-flour.md)**: 5 of our 32 recipes with curry leaf have it, 27.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[fenugreek](../ingredients/fenugreek.md)**: 3 of our 32 recipes with curry leaf have it, 26.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
+- **[cashew](../ingredients/cashew.md)**: 4 of our 32 recipes with curry leaf have it, 22.1 times as often as by chance
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 13 of our 32 recipes with curry leaf have it, 21.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[chile powder](../ingredients/chile-powder.md)**: 13 of our 32 recipes with curry leaf have it, 21.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 7 of our 32 recipes with curry leaf have it, 18.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 2 of our own recipes
 - **[black lentil](../ingredients/black-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 2 of our own recipes
@@ -54,7 +54,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Curry_Leaf)
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 26 of 180 recipes
+- [indian](../cuisines/indian.md): in 26 of 186 recipes
 
 ## Nutrition per 100 g
 

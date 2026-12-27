@@ -29,18 +29,18 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[wheat gluten](../ingredients/wheat-gluten.md)**: 3 of our 129 recipes with soy sauce have it, 28.5 times as often as by chance
-- **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: 4 of our 129 recipes with soy sauce have it, 28.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
-- **[black vinegar](../ingredients/black-vinegar.md)**: 3 of our 129 recipes with soy sauce have it, 28.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[mirin](../ingredients/mirin.md)**: 8 of our 129 recipes with soy sauce have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 4 of our 129 recipes with soy sauce have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[rice wine](../ingredients/rice-wine.md)**: 3 of our 129 recipes with soy sauce have it, 21.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[sake](../ingredients/sake.md)**: 5 of our 129 recipes with soy sauce have it, 20.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 17 of our 129 recipes with soy sauce have it, 20.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[thai chili](../ingredients/thai-chili.md)**: 4 of our 129 recipes with soy sauce have it, 19.0 times as often as by chance
-- **[bok choy](../ingredients/bok-choy.md)**: 3 of our 129 recipes with soy sauce have it, 17.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[pork ribs](../ingredients/pork-ribs.md)**: 6 of our 129 recipes with soy sauce have it, 15.5 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 17 of our 129 recipes with soy sauce have it, 14.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[wheat gluten](../ingredients/wheat-gluten.md)**: 3 of our 130 recipes with soy sauce have it, 32.6 times as often as by chance
+- **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: 4 of our 130 recipes with soy sauce have it, 32.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[black vinegar](../ingredients/black-vinegar.md)**: 3 of our 130 recipes with soy sauce have it, 32.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[rice wine](../ingredients/rice-wine.md)**: 3 of our 130 recipes with soy sauce have it, 24.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[mirin](../ingredients/mirin.md)**: 8 of our 130 recipes with soy sauce have it, 23.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[thai chili](../ingredients/thai-chili.md)**: 4 of our 130 recipes with soy sauce have it, 21.7 times as often as by chance
+- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 4 of our 130 recipes with soy sauce have it, 21.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 17 of our 130 recipes with soy sauce have it, 21.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[sake](../ingredients/sake.md)**: 5 of our 130 recipes with soy sauce have it, 20.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[pork ribs](../ingredients/pork-ribs.md)**: 6 of our 130 recipes with soy sauce have it, 17.8 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 17 of our 130 recipes with soy sauce have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[nutritional yeast](../ingredients/nutritional-yeast.md)**: 3 of our 130 recipes with soy sauce have it, 16.3 times as often as by chance
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -69,10 +69,10 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 12 of 29 recipes
-- [japanese](../cuisines/japanese.md): in 11 of 38 recipes
-- [thai](../cuisines/thai.md): in 9 of 36 recipes
-- [indonesian](../cuisines/indonesian.md): in 3 of 26 recipes
+- [chinese](../cuisines/chinese.md): in 12 of 35 recipes
+- [japanese](../cuisines/japanese.md): in 11 of 40 recipes
+- [thai](../cuisines/thai.md): in 9 of 40 recipes
+- [indonesian](../cuisines/indonesian.md): in 3 of 36 recipes
 
 ## Nutrition per 100 g
 
@@ -118,16 +118,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/soy-sauce](https://www.britannica.com/topic/soy-sauce)
 
-## Recipes (129)
+## Recipes (130)
 
 - [Asparagus with Sesame Seeds and Soy Sauce](../../catalogue/recipes/a/asparagus-with-sesame-seeds-and-soy-sauce.md)
+- [Mousse voor zalmtartaar](../../catalogue/recipes/nl/mousse-voor-zalmtartaar.md)
 - [Seitan Bratwurst](../../catalogue/recipes/s/seitan-bratwurst.md)
 - [Sesame Milk](../../catalogue/recipes/s/sesame-milk.md)
 - [Simmering Tofu Stir-fry](../../catalogue/recipes/s/simmering-tofu-stir-fry.md)
 - [Adobo Chicken (Philippine)](../../catalogue/recipes/a/adobo-chicken-philippine.md)
 - [Bacon-Wrapped Scallops](../../catalogue/recipes/b/bacon-wrapped-scallops.md)
 - [Daigakuimo (Japanese Candied Sweet Potato)](../../catalogue/recipes/d/daigakuimo-japanese-candied-sweet-potato.md)
-- [Falafel Seitan Bratwurst](../../catalogue/recipes/f/falafel-seitan-bratwurst.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -53,5 +53,9 @@ Pasta, egg, white, tagliatelle, fresh, boiled in unsalted water (cooked; same fo
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-727. A nutrient that is not listed is not known.
 
+## Recipes (1)
+
+- [Pasta champignons room](../../catalogue/recipes/nl/pasta-champignons-room.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

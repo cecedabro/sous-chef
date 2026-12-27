@@ -25,18 +25,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[tuna](../ingredients/tuna.md)**: 3 of our 48 recipes with pea have it, 32.8 times as often as by chance
-- **[corn](../ingredients/corn.md)**: 9 of our 48 recipes with pea have it, 14.1 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 3 of our 48 recipes with pea have it, 9.2 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 25 of our 48 recipes with pea have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[chickpea](../ingredients/chickpea.md)**: 3 of our 48 recipes with pea have it, 7.4 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 4 of our 48 recipes with pea have it, 6.7 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 10 of our 48 recipes with pea have it, 6.3 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 5 of our 48 recipes with pea have it, 5.5 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 48 recipes with pea have it, 5.2 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 48 recipes with pea have it, 5.0 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 3 of our 48 recipes with pea have it, 4.9 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 8 of our 48 recipes with pea have it, 4.9 times as often as by chance
+- **[tuna](../ingredients/tuna.md)**: 3 of our 56 recipes with pea have it, 22.7 times as often as by chance
+- **[corn](../ingredients/corn.md)**: 9 of our 56 recipes with pea have it, 12.9 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 56 recipes with pea have it, 9.1 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 4 of our 56 recipes with pea have it, 8.0 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 26 of our 56 recipes with pea have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[chickpea](../ingredients/chickpea.md)**: 3 of our 56 recipes with pea have it, 6.7 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 4 of our 56 recipes with pea have it, 5.8 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 11 of our 56 recipes with pea have it, 5.6 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 56 recipes with pea have it, 5.2 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 4 of our 56 recipes with pea have it, 5.0 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 9 of our 56 recipes with pea have it, 5.0 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 5 of our 56 recipes with pea have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
@@ -47,23 +47,23 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[beef bone](../ingredients/beef-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[cashew](../ingredients/cashew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[bell pepper](../ingredients/bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[bell pepper](../ingredients/bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
 
+- [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md) + [potato](../ingredients/potato.md): 10 recipes
 - [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [pea](../ingredients/pea.md): 9 recipes
-- [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md) + [potato](../ingredients/potato.md): 9 recipes
 - [carrot](../ingredients/carrot.md) + [corn](../ingredients/corn.md) + [pea](../ingredients/pea.md): 5 recipes
 - [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md) + [tomato](../ingredients/tomato.md): 5 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md): 4 recipes
-- [carrot](../ingredients/carrot.md) + [cumin](../ingredients/cumin.md) + [pea](../ingredients/pea.md): 4 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [celery](../ingredients/celery.md) + [pea](../ingredients/pea.md): 4 recipes
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 5 of 180 recipes
-- [american](../cuisines/american.md): in 11 of 463 recipes
-- [italian](../cuisines/italian.md): in 3 of 138 recipes
+- [indian](../cuisines/indian.md): in 6 of 186 recipes
+- [italian](../cuisines/italian.md): in 4 of 163 recipes
+- [american](../cuisines/american.md): in 11 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -110,8 +110,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/pea](https://www.britannica.com/plant/pea) · [GBIF 5347845](https://www.gbif.org/species/5347845) · [NCBI taxonomy 3888](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3888) · [World Flora Online wfo-0000212718](https://www.worldfloraonline.org/taxon/wfo-0000212718)
 
-## Recipes (48)
+## Recipes (56)
 
+- [Witlofsalade van de nonnen](../../catalogue/recipes/nl/witlofsalade-van-de-nonnen.md)
 - [Soup alla Lombarda](../../catalogue/recipes/s/soup-alla-lombarda.md)
 - [Tuna Rice Casserole](../../catalogue/recipes/t/tuna-rice-casserole.md)
 - [Ensalada Rusa (Uruguayan Potato Salad)](../../catalogue/recipes/e/ensalada-rusa-uruguayan-potato-salad.md)
@@ -119,7 +120,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Neapolitan Soup](../../catalogue/recipes/n/neapolitan-soup.md)
 - [Russian Salad](../../catalogue/recipes/r/russian-salad.md)
 - [Cazuela Gallega (Egg, Ham, and Cheese Casserole)](../../catalogue/recipes/c/cazuela-gallega-egg-ham-and-cheese-casserole.md)
-- [Double Pea Soup](../../catalogue/recipes/d/double-pea-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

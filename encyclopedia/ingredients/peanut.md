@@ -28,18 +28,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[asafoetida](../ingredients/asafoetida.md)**: 6 of our 30 recipes with peanut have it, 27.2 times as often as by chance
-- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 30 recipes with peanut have it, 15.3 times as often as by chance
-- **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 30 recipes with peanut have it, 10.2 times as often as by chance
-- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 30 recipes with peanut have it, 8.7 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 30 recipes with peanut have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[rice](../ingredients/rice.md)**: 8 of our 30 recipes with peanut have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 30 recipes with peanut have it, 6.6 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 5 of our 30 recipes with peanut have it, 4.5 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 5 of our 30 recipes with peanut have it, 3.7 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 4 of our 30 recipes with peanut have it, 3.2 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 30 recipes with peanut have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 15 of our 30 recipes with peanut have it, 2.8 times as often as by chance
+- **[asafoetida](../ingredients/asafoetida.md)**: 6 of our 32 recipes with peanut have it, 29.4 times as often as by chance
+- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 32 recipes with peanut have it, 16.6 times as often as by chance
+- **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 32 recipes with peanut have it, 9.7 times as often as by chance
+- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 32 recipes with peanut have it, 8.8 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 32 recipes with peanut have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 32 recipes with peanut have it, 6.6 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 8 of our 32 recipes with peanut have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[turmeric](../ingredients/turmeric.md)**: 5 of our 32 recipes with peanut have it, 4.5 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 32 recipes with peanut have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[ginger](../ingredients/ginger.md)**: 5 of our 32 recipes with peanut have it, 3.5 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 4 of our 32 recipes with peanut have it, 3.2 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 32 recipes with peanut have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[thai chili](../ingredients/thai-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
@@ -67,7 +67,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 5 of 180 recipes
+- [indian](../cuisines/indian.md): in 5 of 186 recipes
 - [nigerian](../cuisines/nigerian.md): in 4 of 152 recipes
 
 ## Nutrition per 100 g
@@ -115,7 +115,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/peanut](https://www.britannica.com/plant/peanut) · [GBIF 5353770](https://www.gbif.org/species/5353770) · [NCBI taxonomy 3818](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3818) · [Plants For A Future Arachis hypogaea](https://pfaf.org/user/Plant.aspx?LatinName=Arachis%20hypogaea) · [World Flora Online wfo-0000174378](https://www.worldfloraonline.org/taxon/wfo-0000174378)
 
-## Recipes (30)
+## Recipes (32)
 
 - [Nigerian Toasted Groundnuts](../../catalogue/recipes/n/nigerian-toasted-groundnuts.md)
 - [Abacha Mmiri (Soaked Cassava Flakes)](../../catalogue/recipes/a/abacha-mmiri-soaked-cassava-flakes.md)

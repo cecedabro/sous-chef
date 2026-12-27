@@ -16,10 +16,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 9 recipes with rhubarb have it, 8.0 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 9 recipes with rhubarb have it, 4.6 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 9 recipes with rhubarb have it, 4.0 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 3 of our 9 recipes with rhubarb have it, 1.7 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 10 recipes with rhubarb have it, 8.2 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 10 recipes with rhubarb have it, 4.7 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 10 recipes with rhubarb have it, 3.7 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 3 of our 10 recipes with rhubarb have it, 1.5 times as often as by chance
 - **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[tapioca pearls](../ingredients/tapioca-pearls.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -35,7 +35,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Rhubarb), C
 ## Cuisines that use it most
 
 - [british](../cuisines/british.md): in 3 of 82 recipes
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -75,8 +75,9 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [GBIF 2888867](https://www.gbif.org/species/2888867) · [NCBI taxonomy 3621](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3621) · [World Flora Online wfo-0000404478](https://www.worldfloraonline.org/taxon/wfo-0000404478)
 
-## Recipes (9)
+## Recipes (10)
 
+- [Rabarbermoes](../../catalogue/recipes/nl/rabarbermoes.md)
 - [Rhubarb Juice](../../catalogue/recipes/r/rhubarb-juice.md)
 - [Rhubarb Pudding](../../catalogue/recipes/r/rhubarb-pudding.md)
 - [Rhubarb Marmalade](../../catalogue/recipes/r/rhubarb-marmalade.md)
@@ -84,7 +85,6 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 - [Rhubarb Crumble III](../../catalogue/recipes/r/rhubarb-crumble-iii.md)
 - [Rhubarb Crumble I](../../catalogue/recipes/r/rhubarb-crumble-i.md)
 - [Rhubarb and Custard Bread Pudding](../../catalogue/recipes/r/rhubarb-and-custard-bread-pudding.md)
-- [Rhubarb Crumble II](../../catalogue/recipes/r/rhubarb-crumble-ii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -20,7 +20,7 @@ def scale(text, factor):
     if factor == 1:
         return text
     text = tidy(text)
-    m = re.match(r'(\s*(?:about |ca\.? |approximately )?)' + r'(?P<first>' + NUMBER + r')(?:(?P<to>\s*(?:-|–|to)\s*)(?P<last>' + NUMBER + r'))?', text, re.I)
+    m = re.match(r'(\s*(?:about |ca\.? |approximately )?)' + r'(?P<first>' + NUMBER + r')(?:(?P<to>\s*(?:-|–|to|à|tot)\s*)(?P<last>' + NUMBER + r'))?', text, re.I)
     if not m:
         return text
     grow = lambda part: nice(number(re.fullmatch(NUMBER, part)) * factor)
@@ -41,8 +41,8 @@ def scale_step(text, factor, things=()):
     """
     if factor == 1:
         return text
-    unit = r'(\s*-?\s*)(g|kg|ml|cl|dl|l|grams?|ounces?|oz|pounds?|lbs?|cups?|tablespoons?|tbsp|teaspoons?|tsp|litres?|liters?|pints?|quarts?)\b(?!\s*(?:pan|pot|dish|tin|ramekin|ladle|measure|baking|each))'
+    unit = r'(\s*-?\s*)(g|kg|ml|cl|dl|l|grams?|ounces?|oz|pounds?|lbs?|cups?|tablespoons?|tbsp|teaspoons?|tsp|litres?|liters?|pints?|quarts?|el|tl|eetlepels?|theelepels?)\b(?!\s*(?:pan|pot|dish|tin|ramekin|ladle|measure|baking|each))'
     names = '|'.join(re.escape(t) for t in sorted(things, key=len, reverse=True))
     if names:
-        text = re.sub(rf'(?i)(?<![\d./–-])(?<!of the )\b(\d{{1,2}})( (?:large |medium |small )?(?:{names})(?:e?s)?)\b(?! each)', lambda m: f'{m[0]} [{nice(int(m[1]) * factor)}]', text)
+        text = re.sub(rf'(?i)(?<![\d./–-])(?<!of the )\b(\d{{1,2}})( (?:large |medium |small )?(?:{names})(?:e?s|en)?)\b(?! each)', lambda m: f'{m[0]} [{nice(int(m[1]) * factor)}]', text)
     return re.sub(r'(?<![\d./½¼¾⅓⅔⅛])' + NUMBER + unit, lambda m: f'{m[0]} [{nice(number(m) * factor)} {m[m.lastindex]}]', text)

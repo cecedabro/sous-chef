@@ -6,7 +6,7 @@ import collections, csv, json, re, sqlite3
 import yaml
 from engine import mixes
 from engine.matching import Matcher, key, load_list
-from . import botanicals, cards, check_links, footprint, guides, link, openfoodfacts, recipes, season, tables
+from . import botanicals, cards, check_links, dutchcookbook, footprint, guides, link, openfoodfacts, recipes, season, tables
 from .cards import LINKS, ROOT, SOURCES
 
 SCHEMA, DB = ROOT/'data/schema.sql', ROOT/'data/knowledge.db'
@@ -140,6 +140,7 @@ def build(log=None):
     for t, some in foods.items():
         if not any(f.values for f in some):
             raise SystemExit(f'{t}: not one number came out. Are its names for the nutrients in knowledge/nutrients.yaml, under `called`?')
+    dutchcookbook.convert()
     mistakes = check_links.check(group, foods, [name for name, _ in recipes.all_recipes()], ['w/' + f.stem for f in (ROOT/'catalogue/mixes').glob('*.md')])
     if mistakes:
         raise SystemExit('Nothing is built. First repair this:\n' + '\n'.join(mistakes))
@@ -152,7 +153,7 @@ def build(log=None):
     db.executemany('INSERT INTO alias VALUES (?,?,?)', [(n, l, i) for (n, l), i in alias.items()])
     db.executemany('INSERT INTO relation VALUES (?,?,?)', rel)
     db.executemany('INSERT INTO allergen(ingredient_id, allergen, level) VALUES (?,?,?)', allergens)
-    matcher = recipes.add_recipes(db, alias, log)
+    matcher = recipes.add_recipes(db, alias, {i: en for i, en, *_ in ing}, log)
     recipes.add_flavorgraph(db, matcher, log)
     add_taste(db)
     add_nutrition(db, foods, alias, group, log)

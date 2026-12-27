@@ -83,8 +83,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (2)
+## Recipes (4)
 
+- [Abrikotines](../../catalogue/recipes/nl/abrikotines.md)
+- [Boerenmeisjes](../../catalogue/recipes/nl/boerenmeisjes.md)
 - [Austrian Apricot Dumplings (Marillenknödel)](../../catalogue/recipes/a/austrian-apricot-dumplings-marillenknodel.md)
 - [Coronation Chicken](../../catalogue/recipes/c/coronation-chicken.md)
 

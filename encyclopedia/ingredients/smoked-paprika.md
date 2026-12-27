@@ -12,18 +12,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 49 recipes with smoked paprika have it, 22.5 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 5 of our 49 recipes with smoked paprika have it, 22.1 times as often as by chance
-- **[bacon fat](../ingredients/bacon-fat.md)**: 3 of our 49 recipes with smoked paprika have it, 18.7 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 18 of our 49 recipes with smoked paprika have it, 13.9 times as often as by chance
-- **[pork loin](../ingredients/pork-loin.md)**: 3 of our 49 recipes with smoked paprika have it, 13.2 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 18 of our 49 recipes with smoked paprika have it, 12.1 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 33 of our 49 recipes with smoked paprika have it, 11.1 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 11 of our 49 recipes with smoked paprika have it, 10.7 times as often as by chance
-- **[dijon mustard](../ingredients/dijon-mustard.md)**: 6 of our 49 recipes with smoked paprika have it, 9.4 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 8 of our 49 recipes with smoked paprika have it, 7.5 times as often as by chance
+- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 49 recipes with smoked paprika have it, 26.0 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 5 of our 49 recipes with smoked paprika have it, 25.4 times as often as by chance
+- **[bacon fat](../ingredients/bacon-fat.md)**: 3 of our 49 recipes with smoked paprika have it, 20.0 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 18 of our 49 recipes with smoked paprika have it, 14.4 times as often as by chance
+- **[pork loin](../ingredients/pork-loin.md)**: 3 of our 49 recipes with smoked paprika have it, 14.4 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 18 of our 49 recipes with smoked paprika have it, 13.8 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 33 of our 49 recipes with smoked paprika have it, 12.5 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 11 of our 49 recipes with smoked paprika have it, 11.7 times as often as by chance
+- **[dijon mustard](../ingredients/dijon-mustard.md)**: 6 of our 49 recipes with smoked paprika have it, 10.6 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 8 of our 49 recipes with smoked paprika have it, 8.3 times as often as by chance
+- **[cornmeal](../ingredients/cornmeal.md)**: 4 of our 49 recipes with smoked paprika have it, 6.7 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 12 of our 49 recipes with smoked paprika have it, 6.0 times as often as by chance
-- **[cornmeal](../ingredients/cornmeal.md)**: 4 of our 49 recipes with smoked paprika have it, 5.8 times as often as by chance
 - **[chipotle powder](../ingredients/chipotle-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[manchego](../ingredients/manchego.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes

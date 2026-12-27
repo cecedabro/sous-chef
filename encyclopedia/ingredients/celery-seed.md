@@ -20,13 +20,13 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 11 recipes with celery seed have it, 33.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 11 recipes with celery seed have it, 15.2 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 6 of our 11 recipes with celery seed have it, 9.7 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 3 of our 11 recipes with celery seed have it, 8.9 times as often as by chance
+- **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 11 recipes with celery seed have it, 37.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 11 recipes with celery seed have it, 13.0 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 3 of our 11 recipes with celery seed have it, 10.2 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 6 of our 11 recipes with celery seed have it, 10.1 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 11 recipes with celery seed have it, 7.0 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 3 of our 11 recipes with celery seed have it, 6.7 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 11 recipes with celery seed have it, 6.6 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 5 of our 11 recipes with celery seed have it, 5.5 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 5 of our 11 recipes with celery seed have it, 5.6 times as often as by chance
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[dill seed](../ingredients/dill-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[green tomato](../ingredients/green-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -61,7 +61,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Celery_Seed
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 463 recipes
+- [american](../cuisines/american.md): in 4 of 473 recipes
 
 ## Nutrition per 100 g
 

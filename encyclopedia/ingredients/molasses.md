@@ -16,23 +16,22 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[pork ribs](../ingredients/pork-ribs.md)**: 3 of our 39 recipes with molasses have it, 25.7 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 12 of our 39 recipes with molasses have it, 14.7 times as often as by chance
-- **[ground ginger](../ingredients/ground-ginger.md)**: 7 of our 39 recipes with molasses have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[ketchup](../ingredients/ketchup.md)**: 5 of our 39 recipes with molasses have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[chili powder](../ingredients/chili-powder.md)**: 5 of our 39 recipes with molasses have it, 9.8 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 8 of our 39 recipes with molasses have it, 9.4 times as often as by chance
-- **[mustard](../ingredients/mustard.md)**: 3 of our 39 recipes with molasses have it, 8.3 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 39 recipes with molasses have it, 6.7 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 14 of our 39 recipes with molasses have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[baking soda](../ingredients/baking-soda.md)**: 9 of our 39 recipes with molasses have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[tomato paste](../ingredients/tomato-paste.md)**: 7 of our 39 recipes with molasses have it, 4.8 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 39 recipes with molasses have it, 4.6 times as often as by chance
+- **[pork ribs](../ingredients/pork-ribs.md)**: 3 of our 45 recipes with molasses have it, 25.7 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 12 of our 45 recipes with molasses have it, 14.0 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 5 of our 45 recipes with molasses have it, 9.8 times as often as by chance
+- **[ground ginger](../ingredients/ground-ginger.md)**: 7 of our 45 recipes with molasses have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 8 of our 45 recipes with molasses have it, 9.1 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 5 of our 45 recipes with molasses have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 45 recipes with molasses have it, 6.7 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 9 of our 45 recipes with molasses have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 14 of our 45 recipes with molasses have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[yeast](../ingredients/yeast.md)**: 3 of our 45 recipes with molasses have it, 5.2 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 45 recipes with molasses have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[mustard](../ingredients/mustard.md)**: 3 of our 45 recipes with molasses have it, 5.1 times as often as by chance
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
-- **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[demerara sugar](../ingredients/demerara-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
@@ -40,6 +39,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[salt pork](../ingredients/salt-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[wheat bran](../ingredients/wheat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -47,7 +47,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 16 of 463 recipes
+- [american](../cuisines/american.md): in 16 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -91,7 +91,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/molasses](https://www.britannica.com/topic/molasses)
 
-## Recipes (39)
+## Recipes (45)
 
 - [Barbecue Sauce II](../../catalogue/recipes/b/barbecue-sauce-ii.md)
 - [Chipotle BBQ Ribs](../../catalogue/recipes/c/chipotle-bbq-ribs.md)

@@ -87,16 +87,16 @@ def add(app, c):
         maybe = finder.maybe(line.options, stock)
         return ('maybe', None, maybe) if maybe else ('missing', None, None)
 
-    def heated(ingredient, steps):
+    def heated(ingredient, steps, language):
         """Does one step name it and heat it? In gravlax only the sauce is warm."""
-        return any(named(k, ingredient, text) and any(c.methods.heat(m) != 'none' for m in c.methods.in_recipe('1. ' + text)) for _, text in steps)
+        return any(named(k, ingredient, text) and any(c.methods.heat(m) != 'none' for m in c.methods.in_recipe('1. ' + text, language)) for _, text in steps)
 
-    def safety_of(lines, weak, steps):
+    def safety_of(lines, weak, steps, language):
         """{what to do: why}, by our safety rules. A line that we understand by half counts too: rather one warning too many."""
         out = {}
         for line in lines:
-            for i in line.options[:1] if line.sure else line.options:
-                out.update(safety.advice(i, weak, line.text, raw=not heated(i, steps)))
+            for i in line.options:
+                out.update(safety.advice(i, weak, line.text, raw=not heated(i, steps, language)))
         return out
 
     @app.get('/recipe/{r:path}')
@@ -109,7 +109,7 @@ def add(app, c):
         x = x if 0 < x <= 20 else min(20, people / serves) if serves and people else 1
         ingredients = [l.options[0] for l, _ in page['lines'] if l.sure and l.options]
         lesson = lesson_for(k, page['steps'], ingredients, kitchen.learned())
-        things = {k.names[f] for i in ingredients for f in k.family(i)}
+        things = {n[f] for i in ingredients for f in k.family(i) for n in (k.names, k.dutch)}
         steps = [(h, scale_step(t, x, things)) for h, t in page['steps']]
         home = finder.home(stock)
         lines = []
@@ -119,7 +119,7 @@ def add(app, c):
                               grams=weight and weight.grams * x, estimate=weight and state != 'free' and not re.search(r'\d\s*(?:g|kg|grams?|kilos?)\b', line.text)))
         food, counted, total, heavy = goals.of_recipe(k, page['lines'])
         shown = [(x, food[x]) for x in ('energy-kcal', 'protein', 'carbohydrate', 'fat', 'fat-saturated', 'fibre', 'salt') if x in food]
-        return c.show(request, 'recipe', p=page, steps=steps, lesson=lesson, lines=lines, care=safety_of([l for l, _ in page['lines']], kitchen.get('vulnerable', False), page['steps']),
+        return c.show(request, 'recipe', p=page, steps=steps, lesson=lesson, lines=lines, care=safety_of([l for l, _ in page['lines']], kitchen.get('vulnerable', False), page['steps'], page['language']),
                       bad=finder.allergens(r, c.mine), mine=c.mine, food=shown, heavy=heavy, counted=counted, total=total, sv=serves, x=x, planned=r in {p['recipe'] for p in kitchen.plan()}, today=kitchen.today().isoformat(), minutes=minutes,
                       cuisines=c.cuisines_of.get(r, []), exact=next((n for n, e in c.exact.items() if e.source == r), None), fits=[d for d in ('vegan', 'vegetarian') if finder.fits(r, d)][:1])
 

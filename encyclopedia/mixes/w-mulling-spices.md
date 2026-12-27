@@ -9,8 +9,8 @@ Source: [Mulling spices](../../catalogue/mixes/mulling-spices.md). A script pick
 - [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md): shares cinnamon, cloves, allspice, nutmeg, orange zest
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cinnamon, cloves, allspice, nutmeg, black pepper, cardamom
 - [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md): shares cinnamon, cloves, allspice, nutmeg, orange zest
+- [Speculaaskruiden](../mixes/nl-speculaaskruiden.md): shares cinnamon, cloves, allspice, nutmeg, black pepper, cardamom
 - [Garam masala](../mixes/w-garam-masala.md): shares cinnamon, cloves, star anise, black pepper, cardamom
-- [Mixed spice](../mixes/w-mixed-spice.md): shares cinnamon, cloves, allspice, nutmeg, cardamom
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

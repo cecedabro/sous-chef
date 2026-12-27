@@ -83,8 +83,9 @@ Grape, raw (average) (raw; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13395. A nutrient that is not listed is not known.
 
-## Recipes (3)
+## Recipes (4)
 
+- [Kalfslever met druiven](../../catalogue/recipes/nl/kalfslever-met-druiven.md)
 - [Ambrosia Fruit Salad](../../catalogue/recipes/a/ambrosia-fruit-salad.md)
 - [San Francisco Sourdough Bread](../../catalogue/recipes/s/san-francisco-sourdough-bread.md)
 - [Tuna Salad](../../catalogue/recipes/t/tuna-salad.md)

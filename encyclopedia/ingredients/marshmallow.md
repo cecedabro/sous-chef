@@ -20,9 +20,9 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[graham cracker](../ingredients/graham-cracker.md)**: 3 of our 15 recipes with marshmallow have it, 105.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 15 recipes with marshmallow have it, 6.4 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 4 of our 15 recipes with marshmallow have it, 2.4 times as often as by chance
+- **[graham cracker](../ingredients/graham-cracker.md)**: 3 of our 17 recipes with marshmallow have it, 106.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 17 recipes with marshmallow have it, 6.5 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 4 of our 17 recipes with marshmallow have it, 2.1 times as often as by chance
 - **[puffed rice](../ingredients/puffed-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[liquorice root](../ingredients/liquorice-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[fruit cocktail](../ingredients/fruit-cocktail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -85,7 +85,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/marshmallow](https://www.britannica.com/topic/marshmallow)
 
-## Recipes (15)
+## Recipes (17)
 
 - [Marshmallow Rice Squares I](../../catalogue/recipes/m/marshmallow-rice-squares-i.md)
 - [Campfire S'mores](../../catalogue/recipes/c/campfire-s-mores.md)
@@ -94,7 +94,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Marshmallow Rice Squares II](../../catalogue/recipes/m/marshmallow-rice-squares-ii.md)
 - [Rocky Road Confectionery II](../../catalogue/recipes/r/rocky-road-confectionery-ii.md)
 - [Hot Chocolate with Cayenne](../../catalogue/recipes/h/hot-chocolate-with-cayenne.md)
-- [Rocky Road Confectionery I](../../catalogue/recipes/r/rocky-road-confectionery-i.md)
+- [Chocoladefondue](../../catalogue/recipes/nl/chocoladefondue.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

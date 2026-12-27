@@ -12,18 +12,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[salsa](../ingredients/salsa.md)**: 3 of our 26 recipes with black olive have it, 35.3 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 8 of our 26 recipes with black olive have it, 25.7 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 5 of our 26 recipes with black olive have it, 21.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[capers](../ingredients/capers.md)**: 3 of our 26 recipes with black olive have it, 19.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cheese](../ingredients/cheese.md)**: 3 of our 26 recipes with black olive have it, 7.1 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 26 recipes with black olive have it, 6.4 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 26 recipes with black olive have it, 6.4 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 5 of our 26 recipes with black olive have it, 4.8 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 26 recipes with black olive have it, 4.6 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 9 of our 26 recipes with black olive have it, 4.2 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 26 recipes with black olive have it, 4.2 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 6 of our 26 recipes with black olive have it, 3.7 times as often as by chance
+- **[salsa](../ingredients/salsa.md)**: 3 of our 28 recipes with black olive have it, 37.8 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 8 of our 28 recipes with black olive have it, 27.5 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 6 of our 28 recipes with black olive have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[capers](../ingredients/capers.md)**: 3 of our 28 recipes with black olive have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 28 recipes with black olive have it, 8.0 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 28 recipes with black olive have it, 5.4 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 28 recipes with black olive have it, 5.1 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 28 recipes with black olive have it, 4.7 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 11 of our 28 recipes with black olive have it, 4.5 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 5 of our 28 recipes with black olive have it, 4.2 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 3 of our 28 recipes with black olive have it, 4.2 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 3 of our 28 recipes with black olive have it, 4.1 times as often as by chance
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[tortilla chips](../ingredients/tortilla-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -39,14 +39,17 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
+- [black olive](../ingredients/black-olive.md) + [lettuce](../ingredients/lettuce.md) + [tomato](../ingredients/tomato.md): 4 recipes
+- [basil](../ingredients/basil.md) + [black olive](../ingredients/black-olive.md) + [green bell pepper](../ingredients/green-bell-pepper.md): 3 recipes
+- [black olive](../ingredients/black-olive.md) + [cilantro](../ingredients/cilantro.md) + [lettuce](../ingredients/lettuce.md): 3 recipes
+- [black olive](../ingredients/black-olive.md) + [cilantro](../ingredients/cilantro.md) + [tomato](../ingredients/tomato.md): 3 recipes
+- [black olive](../ingredients/black-olive.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 3 recipes
 - [black olive](../ingredients/black-olive.md) + [lemon juice](../ingredients/lemon-juice.md) + [tomato](../ingredients/tomato.md): 3 recipes
-- [black olive](../ingredients/black-olive.md) + [lettuce](../ingredients/lettuce.md) + [tomato](../ingredients/tomato.md): 3 recipes
-- [black olive](../ingredients/black-olive.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 57 recipes
-- [american](../cuisines/american.md): in 5 of 463 recipes
+- [mexican](../cuisines/mexican.md): in 4 of 68 recipes
+- [american](../cuisines/american.md): in 5 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -83,7 +86,7 @@ Olives, black (average food) (as-sold; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13186. A nutrient that is not listed is not known.
 
-## Recipes (26)
+## Recipes (28)
 
 - [Tapenade](../../catalogue/recipes/t/tapenade.md)
 - [Turkey Wrap](../../catalogue/recipes/t/turkey-wrap.md)

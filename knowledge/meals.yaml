@@ -9,7 +9,7 @@ meals:
   small: [snack, appetizer, side]
 
 # A short title that ends with one of these is not dinner, whatever its category: "Egg Butter", "Vegan Mayonnaise".
-not dinner by name: [butter, mayonnaise, sauce, dip, dressing, rub, marinade, salsa, guacamole, pesto, chutney, relish, gravy, stock, broth, seasoning, paste, ketchup, mustard, vinegar, syrup, spread, glaze, topping, croutons]
+not dinner by name: [butter, mayonnaise, sauce, dip, dressing, rub, marinade, salsa, guacamole, pesto, chutney, relish, gravy, stock, broth, seasoning, paste, ketchup, mustard, vinegar, syrup, spread, glaze, topping, croutons, saus, dressing, jus, mayonaise, boter, siroop, fond, bouillon, deeg, beslag, vulling, stroop, azijn]
 
 # Left out when you type a wish in the search box; every other word must be in the title.
 words that say nothing: [ik, wil, mijn, een, de, het, met, en, of, op, opmaken, maken, koken, eten, iets, wat, vanavond, snel, lekker, makkelijk, recept, voor, van, i, want, my, a, an, the, with, and, or, use, up, make, cook, something, tonight, quick,

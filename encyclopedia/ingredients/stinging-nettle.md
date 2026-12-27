@@ -67,5 +67,10 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [AGROVOC c_35595](http://aims.fao.org/aos/agrovoc/c_35595) · [GBIF 5361816](https://www.gbif.org/species/5361816) · [NCBI taxonomy 3501](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3501) · [Plants For A Future Urtica dioica](https://pfaf.org/user/Plant.aspx?LatinName=Urtica%20dioica) · [World Flora Online wfo-0000416616](https://www.worldfloraonline.org/taxon/wfo-0000416616)
 
+## Recipes (2)
+
+- [Kruudmoes](../../catalogue/recipes/nl/kruudmoes.md)
+- [Brandnetelsoep](../../catalogue/recipes/nl/brandnetelsoep.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -16,24 +16,24 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[marzipan](../ingredients/marzipan.md)**: 4 of our 879 recipes with sugar have it, 4.2 times as often as by chance
-- **[espresso](../ingredients/espresso.md)**: 3 of our 879 recipes with sugar have it, 4.2 times as often as by chance
-- **[blackberry](../ingredients/blackberry.md)**: 4 of our 879 recipes with sugar have it, 4.2 times as often as by chance
-- **[orange blossom water](../ingredients/orange-blossom-water.md)**: 10 of our 879 recipes with sugar have it, 3.8 times as often as by chance
-- **[almond extract](../ingredients/almond-extract.md)**: 10 of our 879 recipes with sugar have it, 3.8 times as often as by chance
-- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 23 of our 879 recipes with sugar have it, 3.6 times as often as by chance
-- **[rosewater](../ingredients/rosewater.md)**: 11 of our 879 recipes with sugar have it, 3.5 times as often as by chance
-- **[blueberry](../ingredients/blueberry.md)**: 5 of our 879 recipes with sugar have it, 3.5 times as often as by chance
-- **[vanilla bean](../ingredients/vanilla-bean.md)**: 9 of our 879 recipes with sugar have it, 3.4 times as often as by chance
-- **[vanilla powder](../ingredients/vanilla-powder.md)**: 4 of our 879 recipes with sugar have it, 3.3 times as often as by chance
-- **[quark](../ingredients/quark.md)**: 4 of our 879 recipes with sugar have it, 3.3 times as often as by chance
-- **[pistachio](../ingredients/pistachio.md)**: 14 of our 879 recipes with sugar have it, 3.3 times as often as by chance
+- **[espresso](../ingredients/espresso.md)**: 3 of our 990 recipes with sugar have it, 4.3 times as often as by chance
+- **[cacao powder](../ingredients/cacao-powder.md)**: 3 of our 990 recipes with sugar have it, 4.3 times as often as by chance
+- **[almond extract](../ingredients/almond-extract.md)**: 11 of our 990 recipes with sugar have it, 3.9 times as often as by chance
+- **[orange blossom water](../ingredients/orange-blossom-water.md)**: 10 of our 990 recipes with sugar have it, 3.9 times as often as by chance
+- **[vanilla bean](../ingredients/vanilla-bean.md)**: 15 of our 990 recipes with sugar have it, 3.8 times as often as by chance
+- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 23 of our 990 recipes with sugar have it, 3.6 times as often as by chance
+- **[blueberry](../ingredients/blueberry.md)**: 5 of our 990 recipes with sugar have it, 3.6 times as often as by chance
+- **[blackberry](../ingredients/blackberry.md)**: 5 of our 990 recipes with sugar have it, 3.6 times as often as by chance
+- **[vanilla powder](../ingredients/vanilla-powder.md)**: 4 of our 990 recipes with sugar have it, 3.4 times as often as by chance
+- **[marzipan](../ingredients/marzipan.md)**: 4 of our 990 recipes with sugar have it, 3.4 times as often as by chance
+- **[rosewater](../ingredients/rosewater.md)**: 11 of our 990 recipes with sugar have it, 3.4 times as often as by chance
+- **[rice wine](../ingredients/rice-wine.md)**: 3 of our 990 recipes with sugar have it, 3.2 times as often as by chance
 - **[absinthe](../ingredients/absinthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[champagne](../ingredients/champagne.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[sparkling wine](../ingredients/sparkling-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cognac](../ingredients/cognac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[brown sugar](../ingredients/brown-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 52 of our own recipes
+- **[brown sugar](../ingredients/brown-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 53 of our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -53,8 +53,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Sugar), CC 
 
 ## Cuisines that use it most
 
-- [thai](../cuisines/thai.md): in 21 of 36 recipes
-- [austrian](../cuisines/austrian.md): in 13 of 32 recipes
+- [thai](../cuisines/thai.md): in 22 of 40 recipes
+- [german](../cuisines/german.md): in 14 of 26 recipes
+- [austrian](../cuisines/austrian.md): in 14 of 35 recipes
 
 ## Nutrition per 100 g
 
@@ -101,7 +102,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/sugar-chemical-compound](https://www.britannica.com/topic/sugar-chemical-compound)
 
-## Recipes (879)
+## Recipes (990)
 
 - [Nigerian Pito](../../catalogue/recipes/n/nigerian-pito.md)
 - [Basic Pizza Sauce](../../catalogue/recipes/b/basic-pizza-sauce.md)

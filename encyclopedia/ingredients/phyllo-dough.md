@@ -20,13 +20,17 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 8 recipes with phyllo dough have it, 6.0 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 8 recipes with phyllo dough have it, 6.1 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 8 recipes with phyllo dough have it, 5.0 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 4 of our 8 recipes with phyllo dough have it, 2.6 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 4 of our 8 recipes with phyllo dough have it, 2.5 times as often as by chance
 - **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[orange blossom water](../ingredients/orange-blossom-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[spinach](../ingredients/spinach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## Cuisines that use it most
+
+- [greek](../cuisines/greek.md): in 3 of 30 recipes
 
 ## Nutrition per 100 g
 

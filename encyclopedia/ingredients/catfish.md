@@ -19,7 +19,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[palm oil](../ingredients/palm-oil.md)**: 3 of our 3 recipes with catfish have it, 51.7 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 3 of our 3 recipes with catfish have it, 58.9 times as often as by chance
 - **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[cornmeal](../ingredients/cornmeal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes

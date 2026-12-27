@@ -17,18 +17,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 31 recipes with mixed nuts have it, 44.4 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 31 recipes with mixed nuts have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[yeast](../ingredients/yeast.md)**: 3 of our 31 recipes with mixed nuts have it, 9.4 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 18 of our 31 recipes with mixed nuts have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[raisin](../ingredients/raisin.md)**: 5 of our 31 recipes with mixed nuts have it, 7.0 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 12 of our 31 recipes with mixed nuts have it, 6.4 times as often as by chance
-- **[baking soda](../ingredients/baking-soda.md)**: 7 of our 31 recipes with mixed nuts have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 31 recipes with mixed nuts have it, 6.1 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 3 of our 31 recipes with mixed nuts have it, 6.0 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 31 recipes with mixed nuts have it, 5.9 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 13 of our 31 recipes with mixed nuts have it, 5.0 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 4 of our 31 recipes with mixed nuts have it, 3.5 times as often as by chance
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 35 recipes with mixed nuts have it, 45.4 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 35 recipes with mixed nuts have it, 12.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 18 of our 35 recipes with mixed nuts have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[raisin](../ingredients/raisin.md)**: 6 of our 35 recipes with mixed nuts have it, 6.9 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 3 of our 35 recipes with mixed nuts have it, 6.7 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 7 of our 35 recipes with mixed nuts have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[baking powder](../ingredients/baking-powder.md)**: 12 of our 35 recipes with mixed nuts have it, 6.4 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 4 of our 35 recipes with mixed nuts have it, 6.1 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 3 of our 35 recipes with mixed nuts have it, 5.6 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 35 recipes with mixed nuts have it, 5.5 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 14 of our 35 recipes with mixed nuts have it, 4.9 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 4 of our 35 recipes with mixed nuts have it, 3.7 times as often as by chance
 - **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -42,11 +42,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md) + [vanilla extract](../ingredients/vanilla-extract.md): 6 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md) + [raisin](../ingredients/raisin.md): 5 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [mixed nuts](../ingredients/mixed-nuts.md): 3 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [mixed nuts](../ingredients/mixed-nuts.md): 4 recipes
+- [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md): 3 recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 10 of 463 recipes
+- [american](../cuisines/american.md): in 10 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -87,16 +88,16 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (31)
+## Recipes (35)
 
+- [Choco-koekjescake](../../catalogue/recipes/nl/choco-koekjescake.md)
 - [Cherry Cobbler in a Crock Pot](../../catalogue/recipes/c/cherry-cobbler-in-a-crock-pot.md)
 - [Chew Bread](../../catalogue/recipes/c/chew-bread.md)
 - [Chocolate and Banana Bread](../../catalogue/recipes/c/chocolate-and-banana-bread.md)
+- [Bietensalade met kaas en noten](../../catalogue/recipes/nl/bietensalade-met-kaas-en-noten.md)
 - [Asida bil Zibda (Libyan Semolina Pudding)](../../catalogue/recipes/a/asida-bil-zibda-libyan-semolina-pudding.md)
 - [Choco-Nutty Pie](../../catalogue/recipes/c/choco-nutty-pie.md)
 - [Chocolate Balls](../../catalogue/recipes/c/chocolate-balls.md)
-- [Chocolate Chip Coffee Cake](../../catalogue/recipes/c/chocolate-chip-coffee-cake.md)
-- [Egyptian Sweet Rice Pudding (Roz Bil Laban)](../../catalogue/recipes/e/egyptian-sweet-rice-pudding-roz-bil-laban.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

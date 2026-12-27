@@ -12,18 +12,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[ginger paste](../ingredients/ginger-paste.md)**: 11 of our 15 recipes with garlic paste have it, 168.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.85)
-- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 15 recipes with garlic paste have it, 53.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[chile powder](../ingredients/chile-powder.md)**: 8 of our 15 recipes with garlic paste have it, 25.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 15 recipes with garlic paste have it, 23.3 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 11 of our 15 recipes with garlic paste have it, 19.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[ghee](../ingredients/ghee.md)**: 4 of our 15 recipes with garlic paste have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cardamom](../ingredients/cardamom.md)**: 4 of our 15 recipes with garlic paste have it, 13.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 15 recipes with garlic paste have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[cumin](../ingredients/cumin.md)**: 10 of our 15 recipes with garlic paste have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 15 recipes with garlic paste have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cilantro](../ingredients/cilantro.md)**: 8 of our 15 recipes with garlic paste have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[chicken](../ingredients/chicken.md)**: 4 of our 15 recipes with garlic paste have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 11 of our 15 recipes with garlic paste have it, 194.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.85)
+- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 15 recipes with garlic paste have it, 58.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[chile powder](../ingredients/chile-powder.md)**: 8 of our 15 recipes with garlic paste have it, 27.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 15 recipes with garlic paste have it, 25.1 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 11 of our 15 recipes with garlic paste have it, 21.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[ghee](../ingredients/ghee.md)**: 4 of our 15 recipes with garlic paste have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cardamom](../ingredients/cardamom.md)**: 4 of our 15 recipes with garlic paste have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 15 recipes with garlic paste have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cumin](../ingredients/cumin.md)**: 10 of our 15 recipes with garlic paste have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 15 recipes with garlic paste have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[cilantro](../ingredients/cilantro.md)**: 8 of our 15 recipes with garlic paste have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[chicken](../ingredients/chicken.md)**: 4 of our 15 recipes with garlic paste have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
@@ -52,7 +52,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 9 of 180 recipes
+- [indian](../cuisines/indian.md): in 9 of 186 recipes
 
 ## Nutrition per 100 g
 

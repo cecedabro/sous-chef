@@ -16,15 +16,17 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 3 of our 5 recipes with kirsch have it, 38.7 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 5 recipes with kirsch have it, 18.2 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 3 of our 5 recipes with kirsch have it, 3.1 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 3 of our 5 recipes with kirsch have it, 3.0 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 3 of our 7 recipes with kirsch have it, 29.3 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 7 recipes with kirsch have it, 17.8 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 7 recipes with kirsch have it, 13.9 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 7 recipes with kirsch have it, 12.5 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 3 of our 7 recipes with kirsch have it, 2.2 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 3 of our 7 recipes with kirsch have it, 2.2 times as often as by chance
 - **[sour cherry](../ingredients/sour-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[dried cherry](../ingredients/dried-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[gruyère](../ingredients/gruyere.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[gruyère](../ingredients/gruyere.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 
 ## Choosing and keeping
 
@@ -42,10 +44,12 @@ Not known: no clear match in our nutrition tables.
 
 [Britannica topic/kirsch](https://www.britannica.com/topic/kirsch)
 
-## Recipes (5)
+## Recipes (7)
 
+- [Fraises Wilhelmine](../../catalogue/recipes/nl/fraises-wilhelmine.md)
 - [Instant Chocolate Mousse](../../catalogue/recipes/i/instant-chocolate-mousse.md)
 - [Fondue Neuchateloise](../../catalogue/recipes/f/fondue-neuchateloise.md)
+- [Kaasfondue](../../catalogue/recipes/nl/kaasfondue.md)
 - [Schwarzwälder Kirschtorte (Black Forest Cake) II](../../catalogue/recipes/s/schwarzwalder-kirschtorte-black-forest-cake-ii.md)
 - [Christmas Cake](../../catalogue/recipes/c/christmas-cake.md)
 - [Schwarzwälder Kirschtorte (Black Forest Cake)](../../catalogue/recipes/s/schwarzwalder-kirschtorte-black-forest-cake.md)

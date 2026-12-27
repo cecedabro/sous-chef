@@ -29,39 +29,39 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 3 of our 17 recipes with pickle have it, 216.1 times as often as by chance
-- **[fried egg](../ingredients/fried-egg.md)**: 3 of our 17 recipes with pickle have it, 162.1 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 17 recipes with pickle have it, 64.8 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 6 of our 17 recipes with pickle have it, 24.5 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 17 recipes with pickle have it, 18.8 times as often as by chance
-- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 17 recipes with pickle have it, 18.0 times as often as by chance
-- **[dill](../ingredients/dill.md)**: 3 of our 17 recipes with pickle have it, 16.6 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 17 recipes with pickle have it, 14.1 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 3 of our 17 recipes with pickle have it, 13.8 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 8 of our 17 recipes with pickle have it, 11.8 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 6 of our 17 recipes with pickle have it, 10.3 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 17 recipes with pickle have it, 8.1 times as often as by chance
-- **[mustard](../ingredients/mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 3 of our 25 recipes with pickle have it, 127.2 times as often as by chance
+- **[fried egg](../ingredients/fried-egg.md)**: 3 of our 25 recipes with pickle have it, 127.2 times as often as by chance
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 25 recipes with pickle have it, 50.9 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 7 of our 25 recipes with pickle have it, 17.7 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 6 of our 25 recipes with pickle have it, 17.0 times as often as by chance
+- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 25 recipes with pickle have it, 13.7 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 25 recipes with pickle have it, 13.3 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 3 of our 25 recipes with pickle have it, 13.0 times as often as by chance
+- **[dill](../ingredients/dill.md)**: 4 of our 25 recipes with pickle have it, 12.8 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 3 of our 25 recipes with pickle have it, 9.8 times as often as by chance
+- **[pea](../ingredients/pea.md)**: 3 of our 25 recipes with pickle have it, 9.1 times as often as by chance
+- **[vinegar](../ingredients/vinegar.md)**: 5 of our 25 recipes with pickle have it, 8.2 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[bread roll](../ingredients/bread-roll.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[american cheese](../ingredients/american-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[cooked ham](../ingredients/cooked-ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[pastrami](../ingredients/pastrami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[ground beef](../ingredients/ground-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[ground beef](../ingredients/ground-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[herring](../ingredients/herring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[iceberg lettuce](../ingredients/iceberg-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
-- [cucumber](../ingredients/cucumber.md) + [pickle](../ingredients/pickle.md) + [tomato](../ingredients/tomato.md): 5 recipes
+- [cucumber](../ingredients/cucumber.md) + [pickle](../ingredients/pickle.md) + [tomato](../ingredients/tomato.md): 6 recipes
 - [cucumber](../ingredients/cucumber.md) + [pickle](../ingredients/pickle.md) + [spring onion](../ingredients/spring-onion.md): 4 recipes
 - [pickle](../ingredients/pickle.md) + [red chili pepper](../ingredients/red-chili-pepper.md) + [spring onion](../ingredients/spring-onion.md): 4 recipes
 - [pickle](../ingredients/pickle.md) + [spring onion](../ingredients/spring-onion.md) + [tomato](../ingredients/tomato.md): 4 recipes
+- [bell pepper](../ingredients/bell-pepper.md) + [ketchup](../ingredients/ketchup.md) + [pickle](../ingredients/pickle.md): 3 recipes
 - [carrot](../ingredients/carrot.md) + [pickle](../ingredients/pickle.md) + [tomato](../ingredients/tomato.md): 3 recipes
-- [cucumber](../ingredients/cucumber.md) + [oyster sauce](../ingredients/oyster-sauce.md) + [pickle](../ingredients/pickle.md): 3 recipes
 
 ## Nutrition per 100 g
 
@@ -97,16 +97,16 @@ Cucumber, pickled (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.076. A nutrient that is not listed is not known.
 
-## Recipes (17)
+## Recipes (25)
 
 - [Cuban Sandwich II](../../catalogue/recipes/c/cuban-sandwich-ii.md)
+- [Smeuïge zalmmousse](../../catalogue/recipes/nl/smeuige-zalmmousse.md)
 - [Nonpareil Sauce (Hartshorne)](../../catalogue/recipes/n/nonpareil-sauce-hartshorne.md)
+- [Augurkenrelish](../../catalogue/recipes/nl/augurkenrelish.md)
 - [Parson's Sauce (Hartshorne)](../../catalogue/recipes/p/parson-s-sauce-hartshorne.md)
+- [Bietenstamppot](../../catalogue/recipes/nl/bietenstamppot.md)
 - [Wow-Wow Sauce](../../catalogue/recipes/w/wow-wow-sauce.md)
-- [Vegetarian Rassolnik](../../catalogue/recipes/v/vegetarian-rassolnik.md)
-- [Fried Pickle](../../catalogue/recipes/f/fried-pickle.md)
-- [Crispy Fish Sandwich](../../catalogue/recipes/c/crispy-fish-sandwich.md)
-- [Rassolnik (Russian Barley and Kidney Soup)](../../catalogue/recipes/r/rassolnik-russian-barley-and-kidney-soup.md)
+- [Smoske](../../catalogue/recipes/nl/smoske.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

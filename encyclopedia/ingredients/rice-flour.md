@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[coconut cream](../ingredients/coconut-cream.md)**: 3 of our 23 recipes with rice flour have it, 59.9 times as often as by chance
-- **[jaggery](../ingredients/jaggery.md)**: 3 of our 23 recipes with rice flour have it, 47.9 times as often as by chance
-- **[coconut](../ingredients/coconut.md)**: 5 of our 23 recipes with rice flour have it, 22.8 times as often as by chance
-- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: 3 of our 23 recipes with rice flour have it, 14.5 times as often as by chance
-- **[coconut milk](../ingredients/coconut-milk.md)**: 5 of our 23 recipes with rice flour have it, 14.5 times as often as by chance
-- **[ghee](../ingredients/ghee.md)**: 4 of our 23 recipes with rice flour have it, 9.8 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 23 recipes with rice flour have it, 7.6 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 23 recipes with rice flour have it, 6.7 times as often as by chance
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 23 recipes with rice flour have it, 5.9 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 23 recipes with rice flour have it, 3.2 times as often as by chance
+- **[coconut cream](../ingredients/coconut-cream.md)**: 3 of our 23 recipes with rice flour have it, 69.1 times as often as by chance
+- **[jaggery](../ingredients/jaggery.md)**: 3 of our 23 recipes with rice flour have it, 55.3 times as often as by chance
+- **[coconut](../ingredients/coconut.md)**: 5 of our 23 recipes with rice flour have it, 26.3 times as often as by chance
+- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: 3 of our 23 recipes with rice flour have it, 16.8 times as often as by chance
+- **[coconut milk](../ingredients/coconut-milk.md)**: 5 of our 23 recipes with rice flour have it, 15.6 times as often as by chance
+- **[ghee](../ingredients/ghee.md)**: 4 of our 23 recipes with rice flour have it, 11.3 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 23 recipes with rice flour have it, 7.4 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 23 recipes with rice flour have it, 7.2 times as often as by chance
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 23 recipes with rice flour have it, 6.7 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 23 recipes with rice flour have it, 3.3 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 10 of our 23 recipes with rice flour have it, 2.4 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 3 of our 23 recipes with rice flour have it, 1.9 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 3 of our 23 recipes with rice flour have it, 2.0 times as often as by chance
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); not in our own recipes
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 1 of our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
@@ -43,7 +43,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 9 of 180 recipes
+- [indian](../cuisines/indian.md): in 9 of 186 recipes
 
 ## Nutrition per 100 g
 

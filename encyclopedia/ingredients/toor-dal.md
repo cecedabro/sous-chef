@@ -16,12 +16,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 8 recipes with toor dal have it, 43.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 8 recipes with toor dal have it, 43.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[ghee](../ingredients/ghee.md)**: 4 of our 8 recipes with toor dal have it, 28.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 8 recipes with toor dal have it, 17.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 8 recipes with toor dal have it, 10.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 8 recipes with toor dal have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 8 recipes with toor dal have it, 49.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 8 recipes with toor dal have it, 47.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[ghee](../ingredients/ghee.md)**: 4 of our 8 recipes with toor dal have it, 32.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 8 recipes with toor dal have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 8 recipes with toor dal have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 8 recipes with toor dal have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 8 recipes with toor dal have it, 2.1 times as often as by chance
 - **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.65); in 2 of our own recipes
 - **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); not in our own recipes
@@ -38,7 +38,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 5 of 180 recipes
+- [indian](../cuisines/indian.md): in 5 of 186 recipes
 
 ## Nutrition per 100 g
 

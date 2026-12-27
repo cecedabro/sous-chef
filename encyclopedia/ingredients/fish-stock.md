@@ -21,9 +21,10 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 3 of our 9 recipes with fish stock have it, 5.6 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 3 of our 9 recipes with fish stock have it, 4.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 9 recipes with fish stock have it, 2.1 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 3 of our 11 recipes with fish stock have it, 6.9 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 11 recipes with fish stock have it, 4.5 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 3 of our 11 recipes with fish stock have it, 3.3 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 11 recipes with fish stock have it, 1.8 times as often as by chance
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[monkfish](../ingredients/monkfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -39,7 +40,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -57,16 +58,16 @@ Fish stock, ready to eat, prepacked (as-sold; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11303. A nutrient that is not listed is not known.
 
-## Recipes (9)
+## Recipes (11)
 
+- [Citroensaus](../../catalogue/recipes/nl/citroensaus.md)
+- [Scholfilet in bouillon](../../catalogue/recipes/nl/scholfilet-in-bouillon.md)
 - [Baked Lemon Thyme Halibut](../../catalogue/recipes/b/baked-lemon-thyme-halibut.md)
 - [Poached Salmon with wild Huckleberries](../../catalogue/recipes/p/poached-salmon-with-wild-huckleberries.md)
 - [Garlic Mayonnaise made with Bread and Fish Stock (Rouille)](../../catalogue/recipes/g/garlic-mayonnaise-made-with-bread-and-fish-stock-rouille.md)
 - [Halibut Cheek Stir-Fry](../../catalogue/recipes/h/halibut-cheek-stir-fry.md)
 - [Waterzooi](../../catalogue/recipes/w/waterzooi.md)
 - [Smoked Salmon Chowder](../../catalogue/recipes/s/smoked-salmon-chowder.md)
-- [Zambian Fish Stew](../../catalogue/recipes/z/zambian-fish-stew.md)
-- [Seafood Risotto](../../catalogue/recipes/s/seafood-risotto.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

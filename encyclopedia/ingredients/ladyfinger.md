@@ -60,8 +60,9 @@ Ladyfingers (as-sold; same food).
 
 Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 7175. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Maitrank](../../catalogue/recipes/nl/maitrank.md)
 - [Banana Pudding](../../catalogue/recipes/b/banana-pudding.md)
 
 ---

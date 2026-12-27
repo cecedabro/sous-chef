@@ -17,9 +17,9 @@ vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.y
 ## Goes with
 
 - **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
-- **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[hummus](../ingredients/hummus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[lamb](../ingredients/lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[lamb](../ingredients/lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[greek yogurt](../ingredients/greek-yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -59,9 +59,11 @@ Tzatziki (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.673. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (3)
 
 - [Chicken Gyros](../../catalogue/recipes/c/chicken-gyros.md)
+- [Shoarma](../../catalogue/recipes/nl/shoarma.md)
+- [Gevulde paprika (mediterraans)](../../catalogue/recipes/nl/gevulde-paprika-mediterraans.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

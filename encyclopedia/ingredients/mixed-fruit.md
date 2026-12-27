@@ -12,11 +12,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 10 recipes with mixed fruit have it, 84.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 10 recipes with mixed fruit have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 10 recipes with mixed fruit have it, 4.1 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 5 of our 10 recipes with mixed fruit have it, 2.6 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 3 of our 10 recipes with mixed fruit have it, 1.5 times as often as by chance
+- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 13 recipes with mixed fruit have it, 75.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 13 recipes with mixed fruit have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 13 recipes with mixed fruit have it, 3.6 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 5 of our 13 recipes with mixed fruit have it, 2.0 times as often as by chance
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[pectin](../ingredients/pectin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -85,16 +84,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (10)
+## Recipes (13)
 
+- [Vruchtensalade](../../catalogue/recipes/nl/vruchtensalade.md)
+- [Sorbetijs](../../catalogue/recipes/nl/sorbetijs.md)
 - [Fruit Crumble](../../catalogue/recipes/f/fruit-crumble.md)
+- [Sangria](../../catalogue/recipes/nl/sangria.md)
 - [Traditional Pound Cake](../../catalogue/recipes/t/traditional-pound-cake.md)
 - [Welsh Fruit Bread (Bara Brith) II](../../catalogue/recipes/w/welsh-fruit-bread-bara-brith-ii.md)
 - [Basic Cobbler](../../catalogue/recipes/b/basic-cobbler.md)
 - [Welsh Fruit Bread (Bara Brith) III](../../catalogue/recipes/w/welsh-fruit-bread-bara-brith-iii.md)
-- [Caramelized Raspberry Sauce](../../catalogue/recipes/c/caramelized-raspberry-sauce.md)
-- [British Christmas Pudding](../../catalogue/recipes/b/british-christmas-pudding.md)
-- [Welsh Fruit Bread (Bara Brith) I](../../catalogue/recipes/w/welsh-fruit-bread-bara-brith-i.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -24,6 +24,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 6 recipes with mashed potato have it, 24.1 times as often as by chance
 - **[gravy](../ingredients/gravy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[stuffing mix](../ingredients/stuffing-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[turkey](../ingredients/turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -66,13 +67,14 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [Britannica topic/mashed-potato](https://www.britannica.com/topic/mashed-potato)
 
-## Recipes (5)
+## Recipes (6)
 
 - [Shepherd's Pie II](../../catalogue/recipes/s/shepherd-s-pie-ii.md)
 - [Cullen Skink (Haddock and Potato Soup)](../../catalogue/recipes/c/cullen-skink-haddock-and-potato-soup.md)
 - [Tuna Fish Cakes](../../catalogue/recipes/t/tuna-fish-cakes.md)
 - [Daniel Webster's Chowder](../../catalogue/recipes/d/daniel-webster-s-chowder.md)
 - [Austrian Meatloaf (Faschierter Braten)](../../catalogue/recipes/a/austrian-meatloaf-faschierter-braten.md)
+- [Jachtschotel](../../catalogue/recipes/nl/jachtschotel.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

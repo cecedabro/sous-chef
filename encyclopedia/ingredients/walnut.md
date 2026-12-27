@@ -28,18 +28,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[dried apple](../ingredients/dried-apple.md)**: 4 of our 55 recipes with walnut have it, 26.7 times as often as by chance
-- **[cornbread](../ingredients/cornbread.md)**: 4 of our 55 recipes with walnut have it, 26.7 times as often as by chance
-- **[pistachio](../ingredients/pistachio.md)**: 3 of our 55 recipes with walnut have it, 11.1 times as often as by chance
-- **[date](../ingredients/date.md)**: 3 of our 55 recipes with walnut have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[jam](../ingredients/jam.md)**: 3 of our 55 recipes with walnut have it, 8.3 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 7 of our 55 recipes with walnut have it, 7.8 times as often as by chance
-- **[evaporated milk](../ingredients/evaporated-milk.md)**: 3 of our 55 recipes with walnut have it, 6.7 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 55 recipes with walnut have it, 6.7 times as often as by chance
-- **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 55 recipes with walnut have it, 5.6 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 7 of our 55 recipes with walnut have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[almond](../ingredients/almond.md)**: 4 of our 55 recipes with walnut have it, 4.9 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 4 of our 55 recipes with walnut have it, 4.4 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 4 of our 58 recipes with walnut have it, 29.2 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 4 of our 58 recipes with walnut have it, 29.2 times as often as by chance
+- **[pistachio](../ingredients/pistachio.md)**: 3 of our 58 recipes with walnut have it, 11.5 times as often as by chance
+- **[date](../ingredients/date.md)**: 3 of our 58 recipes with walnut have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[jam](../ingredients/jam.md)**: 3 of our 58 recipes with walnut have it, 8.4 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 58 recipes with walnut have it, 7.3 times as often as by chance
+- **[evaporated milk](../ingredients/evaporated-milk.md)**: 3 of our 58 recipes with walnut have it, 7.1 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 7 of our 58 recipes with walnut have it, 6.5 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 8 of our 58 recipes with walnut have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 58 recipes with walnut have it, 5.3 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 4 of our 58 recipes with walnut have it, 5.1 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 4 of our 58 recipes with walnut have it, 4.8 times as often as by chance
 - **[walnut oil](../ingredients/walnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[brazil nut](../ingredients/brazil-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
@@ -51,6 +51,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [walnut](../ingredients/walnut.md): 3 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md) + [walnut](../ingredients/walnut.md): 3 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [sesame seed](../ingredients/sesame-seed.md) + [walnut](../ingredients/walnut.md): 3 recipes
+
+## Cuisines that use it most
+
+- [greek](../cuisines/greek.md): in 3 of 30 recipes
 
 ## Nutrition per 100 g
 
@@ -93,16 +97,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (55)
+## Recipes (58)
 
 - [Focaccia with Onion Marmalade, Blue Cheese, and Walnuts](../../catalogue/recipes/f/focaccia-with-onion-marmalade-blue-cheese-and-walnuts.md)
+- [Yoghurt met honing en walnoten](../../catalogue/recipes/nl/yoghurt-met-honing-en-walnoten.md)
 - [Candied Apricots](../../catalogue/recipes/c/candied-apricots.md)
 - [Charoset (Ashkenazi)](../../catalogue/recipes/c/charoset-ashkenazi.md)
 - [Charoset (Iraqi)](../../catalogue/recipes/c/charoset-iraqi.md)
 - [Nutty Brownie Bars](../../catalogue/recipes/n/nutty-brownie-bars.md)
 - [Pesto II](../../catalogue/recipes/p/pesto-ii.md)
-- [Passover Orange Walnut Cake](../../catalogue/recipes/p/passover-orange-walnut-cake.md)
-- [Tahini Cookies](../../catalogue/recipes/t/tahini-cookies.md)
+- [Peersalade met blauwschimmelkaas](../../catalogue/recipes/nl/peersalade-met-blauwschimmelkaas.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

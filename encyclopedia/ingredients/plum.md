@@ -67,13 +67,14 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (5)
+## Recipes (6)
 
 - [Grilled Summer Fruit](../../catalogue/recipes/g/grilled-summer-fruit.md)
 - [Silvash Gombotz (Hungarian Plum Dumplings)](../../catalogue/recipes/s/silvash-gombotz-hungarian-plum-dumplings.md)
 - [Grilled Fruit Pouches](../../catalogue/recipes/g/grilled-fruit-pouches.md)
 - [Fruit Salad with Orange Soda (Ensalada de Fruta)](../../catalogue/recipes/f/fruit-salad-with-orange-soda-ensalada-de-fruta.md)
 - [Purple Plum Pie](../../catalogue/recipes/p/purple-plum-pie.md)
+- [Konijn met pruimen](../../catalogue/recipes/nl/konijn-met-pruimen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

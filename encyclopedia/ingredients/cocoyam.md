@@ -12,7 +12,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[crayfish](../ingredients/crayfish.md)**: 3 of our 7 recipes with cocoyam have it, 196.8 times as often as by chance
+- **[crayfish](../ingredients/crayfish.md)**: 3 of our 7 recipes with cocoyam have it, 227.1 times as often as by chance
 
 ## Cuisines that use it most
 

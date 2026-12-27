@@ -25,30 +25,30 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[plum tomato](../ingredients/plum-tomato.md)**: 5 of our 82 recipes with red bell pepper have it, 10.7 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 82 recipes with red bell pepper have it, 7.5 times as often as by chance
-- **[chickpea](../ingredients/chickpea.md)**: 5 of our 82 recipes with red bell pepper have it, 7.2 times as often as by chance
-- **[long grain rice](../ingredients/long-grain-rice.md)**: 3 of our 82 recipes with red bell pepper have it, 7.1 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 5 of our 82 recipes with red bell pepper have it, 7.0 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 5 of our 82 recipes with red bell pepper have it, 6.8 times as often as by chance
-- **[zucchini](../ingredients/zucchini.md)**: 3 of our 82 recipes with red bell pepper have it, 6.4 times as often as by chance
-- **[black bean](../ingredients/black-bean.md)**: 3 of our 82 recipes with red bell pepper have it, 5.8 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 6 of our 82 recipes with red bell pepper have it, 5.7 times as often as by chance
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 82 recipes with red bell pepper have it, 5.6 times as often as by chance
-- **[plantain](../ingredients/plantain.md)**: 3 of our 82 recipes with red bell pepper have it, 5.6 times as often as by chance
-- **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 82 recipes with red bell pepper have it, 5.6 times as often as by chance
+- **[plum tomato](../ingredients/plum-tomato.md)**: 5 of our 84 recipes with red bell pepper have it, 12.0 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 84 recipes with red bell pepper have it, 8.4 times as often as by chance
+- **[long grain rice](../ingredients/long-grain-rice.md)**: 3 of our 84 recipes with red bell pepper have it, 8.0 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 5 of our 84 recipes with red bell pepper have it, 7.6 times as often as by chance
+- **[chickpea](../ingredients/chickpea.md)**: 5 of our 84 recipes with red bell pepper have it, 7.4 times as often as by chance
+- **[plantain](../ingredients/plantain.md)**: 3 of our 84 recipes with red bell pepper have it, 6.3 times as often as by chance
+- **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 84 recipes with red bell pepper have it, 6.3 times as often as by chance
+- **[black bean](../ingredients/black-bean.md)**: 3 of our 84 recipes with red bell pepper have it, 6.3 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 7 of our 84 recipes with red bell pepper have it, 5.9 times as often as by chance
+- **[tomato sauce](../ingredients/tomato-sauce.md)**: 5 of our 84 recipes with red bell pepper have it, 5.9 times as often as by chance
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 84 recipes with red bell pepper have it, 5.8 times as often as by chance
+- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 3 of our 84 recipes with red bell pepper have it, 5.8 times as often as by chance
 - **[choy sum](../ingredients/choy-sum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[lamb](../ingredients/lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
-- **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
+- **[lamb](../ingredients/lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[cheese](../ingredients/cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[broccolini](../ingredients/broccolini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[rump steak](../ingredients/rump-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## In threes
 
@@ -62,6 +62,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## In spice mixes and flavour bases
 
 [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Sofrito](../mixes/w-sofrito.md)
+
+## Cuisines that use it most
+
+- [nigerian](../cuisines/nigerian.md): in 5 of 152 recipes
 
 ## Nutrition per 100 g
 
@@ -104,7 +108,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (82)
+## Recipes (84)
 
 - [Kid-Friendly Pizza](../../catalogue/recipes/k/kid-friendly-pizza.md)
 - [Creamed Corn](../../catalogue/recipes/c/creamed-corn.md)

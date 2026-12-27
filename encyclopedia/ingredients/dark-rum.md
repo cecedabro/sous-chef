@@ -16,13 +16,13 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[allspice](../ingredients/allspice.md)**: 3 of our 16 recipes with dark rum have it, 15.3 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 16 recipes with dark rum have it, 9.5 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 16 recipes with dark rum have it, 5.9 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 16 recipes with dark rum have it, 5.1 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 4 of our 16 recipes with dark rum have it, 3.4 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 16 recipes with dark rum have it, 3.4 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 16 recipes with dark rum have it, 3.0 times as often as by chance
+- **[allspice](../ingredients/allspice.md)**: 3 of our 16 recipes with dark rum have it, 15.9 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 16 recipes with dark rum have it, 9.1 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 16 recipes with dark rum have it, 6.1 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 16 recipes with dark rum have it, 4.6 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 4 of our 16 recipes with dark rum have it, 3.9 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 16 recipes with dark rum have it, 3.8 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 16 recipes with dark rum have it, 3.1 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 5 of our 16 recipes with dark rum have it, 1.6 times as often as by chance
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[passion fruit juice](../ingredients/passion-fruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

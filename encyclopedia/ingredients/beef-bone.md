@@ -13,9 +13,15 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
+- **[cloves](../ingredients/cloves.md)**: 3 of our 8 recipes with beef bone have it, 12.2 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 8 recipes with beef bone have it, 10.7 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 8 recipes with beef bone have it, 9.2 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 4 of our 8 recipes with beef bone have it, 8.2 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 8 recipes with beef bone have it, 2.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 3 of our 8 recipes with beef bone have it, 1.9 times as often as by chance
 - **[barley](../ingredients/barley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[stock cube](../ingredients/stock-cube.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[stock cube](../ingredients/stock-cube.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[cabbage](../ingredients/cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -26,11 +32,15 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 Not known: no clear match in our nutrition tables.
 
-## Recipes (4)
+## Recipes (8)
 
+- [Mergballetjes](../../catalogue/recipes/nl/mergballetjes.md)
+- [Pot-au-feu](../../catalogue/recipes/nl/pot-au-feu.md)
 - [Roast Beef](../../catalogue/recipes/r/roast-beef.md)
+- [Japanse fondue voor een persoon](../../catalogue/recipes/nl/japanse-fondue-voor-een-persoon.md)
 - [Tripes à la mode de Caen (Norman Stewed Tripe)](../../catalogue/recipes/t/tripes-a-la-mode-de-caen-norman-stewed-tripe.md)
 - [Frittaten Soup](../../catalogue/recipes/f/frittaten-soup.md)
+- [Hollandse tomatensoep](../../catalogue/recipes/nl/hollandse-tomatensoep.md)
 - [Phở Bò (Vietnamese Beef Noodle Soup)](../../catalogue/recipes/p/pho-bo-vietnamese-beef-noodle-soup.md)
 
 ---

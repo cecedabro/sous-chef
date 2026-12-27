@@ -25,8 +25,8 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 11 recipes with beer have it, 2.0 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 4 of our 11 recipes with beer have it, 1.8 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 6 of our 17 recipes with beer have it, 1.8 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 17 recipes with beer have it, 1.6 times as often as by chance
 - **[bratwurst](../ingredients/bratwurst.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[beef brisket](../ingredients/beef-brisket.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
@@ -38,7 +38,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Beer), CC B
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 5 of 463 recipes
+- [american](../cuisines/american.md): in 5 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -85,8 +85,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/beer](https://www.britannica.com/topic/beer)
 
-## Recipes (11)
+## Recipes (17)
 
+- [Øllebrød](../../catalogue/recipes/nl/llebrd.md)
 - [Beer-can Chicken](../../catalogue/recipes/b/beer-can-chicken.md)
 - [Au Jus Sandwich](../../catalogue/recipes/a/au-jus-sandwich.md)
 - [Drunken Shrimp](../../catalogue/recipes/d/drunken-shrimp.md)
@@ -94,7 +95,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Beer Bread](../../catalogue/recipes/b/beer-bread.md)
 - [Beer Batter](../../catalogue/recipes/b/beer-batter.md)
 - [Beer Cheese Risotto](../../catalogue/recipes/b/beer-cheese-risotto.md)
-- [Beer Marinated Shrimp](../../catalogue/recipes/b/beer-marinated-shrimp.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

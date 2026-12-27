@@ -16,28 +16,28 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[yam](../ingredients/yam.md)**: 3 of our 32 recipes with sweet potato have it, 26.5 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 7 of our 32 recipes with sweet potato have it, 14.4 times as often as by chance
-- **[orange juice](../ingredients/orange-juice.md)**: 3 of our 32 recipes with sweet potato have it, 14.4 times as often as by chance
-- **[orange zest](../ingredients/orange-zest.md)**: 3 of our 32 recipes with sweet potato have it, 13.8 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 3 of our 32 recipes with sweet potato have it, 12.8 times as often as by chance
-- **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 32 recipes with sweet potato have it, 7.8 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 32 recipes with sweet potato have it, 7.3 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 32 recipes with sweet potato have it, 3.8 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 32 recipes with sweet potato have it, 3.7 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 32 recipes with sweet potato have it, 3.4 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 32 recipes with sweet potato have it, 3.4 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 32 recipes with sweet potato have it, 3.4 times as often as by chance
-- **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[yam](../ingredients/yam.md)**: 3 of our 34 recipes with sweet potato have it, 28.8 times as often as by chance
+- **[orange zest](../ingredients/orange-zest.md)**: 3 of our 34 recipes with sweet potato have it, 15.0 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 7 of our 34 recipes with sweet potato have it, 14.5 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 3 of our 34 recipes with sweet potato have it, 13.9 times as often as by chance
+- **[orange juice](../ingredients/orange-juice.md)**: 3 of our 34 recipes with sweet potato have it, 12.9 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 3 of our 34 recipes with sweet potato have it, 8.9 times as often as by chance
+- **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 34 recipes with sweet potato have it, 7.5 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 34 recipes with sweet potato have it, 4.6 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 34 recipes with sweet potato have it, 3.9 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 7 of our 34 recipes with sweet potato have it, 3.7 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 34 recipes with sweet potato have it, 3.6 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 34 recipes with sweet potato have it, 3.6 times as often as by chance
+- **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## In threes
 
 - [cilantro](../ingredients/cilantro.md) + [parsley](../ingredients/parsley.md) + [sweet potato](../ingredients/sweet-potato.md): 4 recipes
 - [canned tomato](../ingredients/canned-tomato.md) + [carrot](../ingredients/carrot.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
 - [carrot](../ingredients/carrot.md) + [cayenne pepper](../ingredients/cayenne-pepper.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [orange juice](../ingredients/orange-juice.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
 
 ## Season
 
@@ -47,7 +47,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Sweet_Potat
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 7 of 463 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
+- [american](../cuisines/american.md): in 7 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -94,7 +95,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/sweet-potato](https://www.britannica.com/plant/sweet-potato) · [GBIF 2928551](https://www.gbif.org/species/2928551) · [NCBI taxonomy 4120](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4120) · [Plants For A Future Ipomoea batatas](https://pfaf.org/user/Plant.aspx?LatinName=Ipomoea%20batatas) · [World Flora Online wfo-0001297246](https://www.worldfloraonline.org/taxon/wfo-0001297246)
 
-## Recipes (32)
+## Recipes (34)
 
 - [Asondo (Nigerian Dried Sweet Potatoes)](../../catalogue/recipes/a/asondo-nigerian-dried-sweet-potatoes.md)
 - [Boiled Sweet Potato](../../catalogue/recipes/b/boiled-sweet-potato.md)

@@ -12,9 +12,9 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[pepperoni](../ingredients/pepperoni.md)**: 3 of our 5 recipes with pizza sauce have it, 314.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
-- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 5 recipes with pizza sauce have it, 57.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 5 recipes with pizza sauce have it, 21.8 times as often as by chance
+- **[pepperoni](../ingredients/pepperoni.md)**: 3 of our 5 recipes with pizza sauce have it, 363.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
+- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 5 recipes with pizza sauce have it, 59.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[parmesan](../ingredients/parmesan.md)**: 3 of our 5 recipes with pizza sauce have it, 23.6 times as often as by chance
 - **[pizza base](../ingredients/pizza-base.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[pizza dough](../ingredients/pizza-dough.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[italian sausage](../ingredients/italian-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
@@ -23,7 +23,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 

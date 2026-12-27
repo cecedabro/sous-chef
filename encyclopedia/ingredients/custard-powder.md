@@ -8,14 +8,16 @@ Food powder. [Wikipedia](https://en.wikipedia.org/wiki/Custard_powder) · [Wikid
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
+- **[milk](../ingredients/milk.md)**: 3 of our 4 recipes with custard powder have it, 6.7 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 4 of our 4 recipes with custard powder have it, 5.1 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[cream](../ingredients/cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
 ## Choosing and keeping
 
@@ -56,9 +58,12 @@ Custard powder (as-sold; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-1138. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (4)
 
+- [Vla](../../catalogue/recipes/nl/vla.md)
+- [Banketbakkersroom](../../catalogue/recipes/nl/banketbakkersroom.md)
 - [Rhubarb and Custard Bread Pudding](../../catalogue/recipes/r/rhubarb-and-custard-bread-pudding.md)
+- [Appeltaart met rozijnen](../../catalogue/recipes/nl/appeltaart-met-rozijnen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

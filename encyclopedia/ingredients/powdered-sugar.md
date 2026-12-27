@@ -16,35 +16,37 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[quark](../ingredients/quark.md)**: 4 of our 117 recipes with powdered sugar have it, 25.1 times as often as by chance
-- **[almond flour](../ingredients/almond-flour.md)**: 9 of our 117 recipes with powdered sugar have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 6 of our 117 recipes with powdered sugar have it, 11.8 times as often as by chance
-- **[rum](../ingredients/rum.md)**: 5 of our 117 recipes with powdered sugar have it, 11.2 times as often as by chance
-- **[poppy seed](../ingredients/poppy-seed.md)**: 3 of our 117 recipes with powdered sugar have it, 10.5 times as often as by chance
-- **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 117 recipes with powdered sugar have it, 10.5 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 13 of our 117 recipes with powdered sugar have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[jam](../ingredients/jam.md)**: 6 of our 117 recipes with powdered sugar have it, 7.9 times as often as by chance
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: 3 of our 117 recipes with powdered sugar have it, 7.2 times as often as by chance
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 13 of our 117 recipes with powdered sugar have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[caster sugar](../ingredients/caster-sugar.md)**: 16 of our 117 recipes with powdered sugar have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[corn syrup](../ingredients/corn-syrup.md)**: 4 of our 117 recipes with powdered sugar have it, 6.3 times as often as by chance
+- **[marzipan](../ingredients/marzipan.md)**: 3 of our 131 recipes with powdered sugar have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[almond flour](../ingredients/almond-flour.md)**: 9 of our 131 recipes with powdered sugar have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[quark](../ingredients/quark.md)**: 4 of our 131 recipes with powdered sugar have it, 14.4 times as often as by chance
+- **[kirsch](../ingredients/kirsch.md)**: 3 of our 131 recipes with powdered sugar have it, 13.9 times as often as by chance
+- **[poppy seed](../ingredients/poppy-seed.md)**: 3 of our 131 recipes with powdered sugar have it, 10.8 times as often as by chance
+- **[hazelnut](../ingredients/hazelnut.md)**: 4 of our 131 recipes with powdered sugar have it, 10.8 times as often as by chance
+- **[jam](../ingredients/jam.md)**: 7 of our 131 recipes with powdered sugar have it, 8.7 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 15 of our 131 recipes with powdered sugar have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 13 of our 131 recipes with powdered sugar have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: 3 of our 131 recipes with powdered sugar have it, 7.5 times as often as by chance
+- **[rum](../ingredients/rum.md)**: 5 of our 131 recipes with powdered sugar have it, 7.4 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 16 of our 131 recipes with powdered sugar have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[passion fruit juice](../ingredients/passion-fruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[egg white powder](../ingredients/egg-white-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[cake flour](../ingredients/cake-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[marzipan](../ingredients/marzipan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
-- **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[ground hazelnut](../ingredients/ground-hazelnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[frosting](../ingredients/frosting.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 9 of 32 recipes
-- [french](../cuisines/french.md): in 4 of 77 recipes
+- [austrian](../cuisines/austrian.md): in 10 of 35 recipes
+- [german](../cuisines/german.md): in 5 of 26 recipes
+- [dutch](../cuisines/dutch.md): in 3 of 50 recipes
+- [french](../cuisines/french.md): in 5 of 94 recipes
 - [british](../cuisines/british.md): in 4 of 82 recipes
 
 ## Nutrition per 100 g
@@ -85,7 +87,7 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 [Britannica topic/powdered-sugar](https://www.britannica.com/topic/powdered-sugar)
 
-## Recipes (117)
+## Recipes (131)
 
 - [Chocolate Icing](../../catalogue/recipes/c/chocolate-icing.md)
 - [Chocolate Truffles](../../catalogue/recipes/c/chocolate-truffles.md)

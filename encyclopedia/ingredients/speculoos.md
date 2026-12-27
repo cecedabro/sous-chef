@@ -50,5 +50,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
+## Recipes (2)
+
+- [Oost-Vlaamse vlaai](../../catalogue/recipes/nl/oost-vlaamse-vlaai.md)
+- [Kaastaart met frambozen](../../catalogue/recipes/nl/kaastaart-met-frambozen.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -21,7 +21,7 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 
 ## Goes with
 
-- **[marshmallow](../ingredients/marshmallow.md)**: 3 of our 7 recipes with graham cracker have it, 105.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[marshmallow](../ingredients/marshmallow.md)**: 3 of our 7 recipes with graham cracker have it, 106.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[condensed milk](../ingredients/condensed-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[cream cheese](../ingredients/cream-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

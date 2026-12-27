@@ -25,18 +25,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 25 recipes with green bean have it, 29.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[broccoli](../ingredients/broccoli.md)**: 3 of our 25 recipes with green bean have it, 27.6 times as often as by chance
-- **[white onion](../ingredients/white-onion.md)**: 3 of our 25 recipes with green bean have it, 17.6 times as often as by chance
-- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 25 recipes with green bean have it, 14.7 times as often as by chance
-- **[eggplant](../ingredients/eggplant.md)**: 3 of our 25 recipes with green bean have it, 13.0 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 25 recipes with green bean have it, 9.6 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 25 recipes with green bean have it, 7.9 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 11 of our 25 recipes with green bean have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[turmeric](../ingredients/turmeric.md)**: 6 of our 25 recipes with green bean have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 25 recipes with green bean have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[paprika](../ingredients/paprika.md)**: 7 of our 25 recipes with green bean have it, 5.0 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 7 of our 25 recipes with green bean have it, 4.5 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 4 of our 33 recipes with green bean have it, 22.3 times as often as by chance
+- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 33 recipes with green bean have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[white onion](../ingredients/white-onion.md)**: 3 of our 33 recipes with green bean have it, 15.4 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 3 of our 33 recipes with green bean have it, 13.8 times as often as by chance
+- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 33 recipes with green bean have it, 11.7 times as often as by chance
+- **[chickpea](../ingredients/chickpea.md)**: 3 of our 33 recipes with green bean have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[eggplant](../ingredients/eggplant.md)**: 3 of our 33 recipes with green bean have it, 9.2 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 33 recipes with green bean have it, 8.4 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 33 recipes with green bean have it, 6.4 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 12 of our 33 recipes with green bean have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[turmeric](../ingredients/turmeric.md)**: 6 of our 33 recipes with green bean have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 33 recipes with green bean have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
@@ -73,8 +73,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Green_Bean)
 
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 4 of 36 recipes
-- [american](../cuisines/american.md): in 5 of 463 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 4 of 39 recipes
 
 ## Nutrition per 100 g
 
@@ -117,16 +116,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (25)
+## Recipes (33)
 
 - [Kid-Friendly Pasta](../../catalogue/recipes/k/kid-friendly-pasta.md)
+- [Sperzieboontjes met knoflook](../../catalogue/recipes/nl/sperzieboontjes-met-knoflook.md)
 - [Bean and Bacon Bake](../../catalogue/recipes/b/bean-and-bacon-bake.md)
 - [Green Bean Casserole](../../catalogue/recipes/g/green-bean-casserole.md)
+- [Boranija](../../catalogue/recipes/nl/boranija.md)
+- [Sambal goreng boontjes](../../catalogue/recipes/nl/sambal-goreng-boontjes.md)
 - [Pennsylvania Pot Pie](../../catalogue/recipes/p/pennsylvania-pot-pie.md)
-- [Pad Kra Pao Gai (Thai Basil Chicken Stir Fry)](../../catalogue/recipes/p/pad-kra-pao-gai-thai-basil-chicken-stir-fry.md)
-- [Tod Mun (Thai Fish Cakes)](../../catalogue/recipes/t/tod-mun-thai-fish-cakes.md)
-- [Black Pepper Beef with Green Beans](../../catalogue/recipes/b/black-pepper-beef-with-green-beans.md)
-- [Booyah (Chicken Vegetable Stew)](../../catalogue/recipes/b/booyah-chicken-vegetable-stew.md)
+- [Gado gado](../../catalogue/recipes/nl/gado-gado.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

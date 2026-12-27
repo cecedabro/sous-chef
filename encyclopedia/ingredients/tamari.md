@@ -68,10 +68,11 @@ Soy sauce made from soy (tamari) (as-sold; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174278. A nutrient that is not listed is not known.
 
-## Recipes (2)
+## Recipes (3)
 
 - [Tofu Bacon (Vegan)](../../catalogue/recipes/t/tofu-bacon-vegan.md)
 - [Quinoa Vegetable Slaw With Peanut Dressing (Gluten-Free)](../../catalogue/recipes/q/quinoa-vegetable-slaw-with-peanut-dressing-gluten-free.md)
+- [Zaadjestaart](../../catalogue/recipes/nl/zaadjestaart.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

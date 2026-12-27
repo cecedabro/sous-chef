@@ -20,16 +20,17 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[black bean](../ingredients/black-bean.md)**: 5 of our 18 recipes with kidney bean have it, 44.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[chili powder](../ingredients/chili-powder.md)**: 5 of our 18 recipes with kidney bean have it, 21.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[corn](../ingredients/corn.md)**: 5 of our 18 recipes with kidney bean have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 18 recipes with kidney bean have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[chicken](../ingredients/chicken.md)**: 3 of our 18 recipes with kidney bean have it, 4.9 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 5 of our 18 recipes with kidney bean have it, 4.6 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 18 recipes with kidney bean have it, 4.5 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 4 of our 18 recipes with kidney bean have it, 2.7 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 3 of our 18 recipes with kidney bean have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 18 recipes with kidney bean have it, 1.6 times as often as by chance
+- **[black bean](../ingredients/black-bean.md)**: 5 of our 20 recipes with kidney bean have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[chili powder](../ingredients/chili-powder.md)**: 5 of our 20 recipes with kidney bean have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[corn](../ingredients/corn.md)**: 5 of our 20 recipes with kidney bean have it, 20.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 20 recipes with kidney bean have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 20 recipes with kidney bean have it, 5.4 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 20 recipes with kidney bean have it, 4.7 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 5 of our 20 recipes with kidney bean have it, 4.1 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 20 recipes with kidney bean have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[tomato](../ingredients/tomato.md)**: 5 of our 20 recipes with kidney bean have it, 2.8 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 3 of our 20 recipes with kidney bean have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 7 of our 20 recipes with kidney bean have it, 1.9 times as often as by chance
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 2 of our own recipes
 - **[great northern bean](../ingredients/great-northern-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
 - **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
@@ -45,8 +46,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 180 recipes
-- [american](../cuisines/american.md): in 5 of 463 recipes
+- [indian](../cuisines/indian.md): in 3 of 186 recipes
+- [american](../cuisines/american.md): in 5 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -92,7 +93,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/kidney-bean](https://www.britannica.com/plant/kidney-bean)
 
-## Recipes (18)
+## Recipes (20)
 
 - [Azteca (Aztec-inspired Bean Soup)](../../catalogue/recipes/a/azteca-aztec-inspired-bean-soup.md)
 - [Boston Baked Beans](../../catalogue/recipes/b/boston-baked-beans.md)

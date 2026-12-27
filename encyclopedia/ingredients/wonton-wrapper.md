@@ -55,8 +55,9 @@ Wonton wrappers (includes egg roll wrappers) (as-sold; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172802. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Sieuw mai](../../catalogue/recipes/nl/sieuw-mai.md)
 - [Cream Cheese Wontons](../../catalogue/recipes/c/cream-cheese-wontons.md)
 
 ---

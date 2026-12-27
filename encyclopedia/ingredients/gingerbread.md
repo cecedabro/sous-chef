@@ -49,5 +49,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/gingerbread-cake](https://www.britannica.com/topic/gingerbread-cake)
 
+## Recipes (2)
+
+- [Oost-Vlaamse vlaai](../../catalogue/recipes/nl/oost-vlaamse-vlaai.md)
+- [Zuurvlees](../../catalogue/recipes/nl/zuurvlees.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

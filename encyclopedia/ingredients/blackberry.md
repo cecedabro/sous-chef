@@ -25,7 +25,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
 - **[raspberry](../ingredients/raspberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 2 of our own recipes
 - **[red currant](../ingredients/red-currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[nectarine](../ingredients/nectarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[crème de cassis](../ingredients/creme-de-cassis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[blackcurrant](../ingredients/blackcurrant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -89,10 +89,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 2989764](https://www.gbif.org/species/2989764)
 
-## Recipes (4)
+## Recipes (6)
 
+- [Bramensap](../../catalogue/recipes/nl/bramensap.md)
 - [Blackberry Mush](../../catalogue/recipes/b/blackberry-mush.md)
 - [Bumbleberry Souffle](../../catalogue/recipes/b/bumbleberry-souffle.md)
+- [Vlaflip](../../catalogue/recipes/nl/vlaflip.md)
 - [Blackberry Oat Bars (Gluten-Free)](../../catalogue/recipes/b/blackberry-oat-bars-gluten-free.md)
 - [Cherry-Berry Jumble Fruit Pie](../../catalogue/recipes/c/cherry-berry-jumble-fruit-pie.md)
 

@@ -8,11 +8,17 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cheese](../ingredients/cheese.md)**: 3 of our 21 recipes with mixed herbs have it, 8.7 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 21 recipes with mixed herbs have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[cloves](../ingredients/cloves.md)**: 3 of our 21 recipes with mixed herbs have it, 4.9 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 21 recipes with mixed herbs have it, 3.2 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 21 recipes with mixed herbs have it, 1.8 times as often as by chance
+- **[crème fraîche](../ingredients/creme-fraiche.md)**: 3 of our 33 recipes with mixed herbs have it, 13.8 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 4 of our 33 recipes with mixed herbs have it, 9.3 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 3 of our 33 recipes with mixed herbs have it, 9.2 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 7 of our 33 recipes with mixed herbs have it, 8.1 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 33 recipes with mixed herbs have it, 5.8 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 3 of our 33 recipes with mixed herbs have it, 5.8 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 5 of our 33 recipes with mixed herbs have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[bacon](../ingredients/bacon.md)**: 4 of our 33 recipes with mixed herbs have it, 5.1 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 6 of our 33 recipes with mixed herbs have it, 3.0 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 33 recipes with mixed herbs have it, 3.0 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 33 recipes with mixed herbs have it, 3.0 times as often as by chance
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[breakfast sausage](../ingredients/breakfast-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -56,16 +62,16 @@ Herbs, fresh (average) (raw; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11080. A nutrient that is not listed is not known.
 
-## Recipes (21)
+## Recipes (33)
 
 - [Victorian Butter](../../catalogue/recipes/v/victorian-butter.md)
 - [Double Hamburgers](../../catalogue/recipes/d/double-hamburgers.md)
 - [Hamburger](../../catalogue/recipes/h/hamburger.md)
+- [Barreado](../../catalogue/recipes/nl/barreado.md)
+- [Tomatensalade](../../catalogue/recipes/nl/tomatensalade.md)
 - [Popcorn](../../catalogue/recipes/p/popcorn.md)
 - [Homemade Corned Beef](../../catalogue/recipes/h/homemade-corned-beef.md)
 - [Bacon and Egg Pie](../../catalogue/recipes/b/bacon-and-egg-pie.md)
-- [Buttery Noodles with Cheese](../../catalogue/recipes/b/buttery-noodles-with-cheese.md)
-- [Summer Rolls](../../catalogue/recipes/s/summer-rolls.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

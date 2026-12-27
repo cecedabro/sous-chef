@@ -57,5 +57,9 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
+## Recipes (1)
+
+- [Scholfilet in bouillon](../../catalogue/recipes/nl/scholfilet-in-bouillon.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

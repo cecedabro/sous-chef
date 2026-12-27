@@ -14,6 +14,15 @@ decilitre: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Goes with
+
+- **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[radicchio](../ingredients/radicchio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[endive](../ingredients/endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[walnut oil](../ingredients/walnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[beetroot](../ingredients/beetroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
 ## Nutrition per 100 g
 
 Lamb's lettuce, raw (raw; same food).
@@ -57,6 +66,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## The same in other databases
 
 [Britannica plant/lambs-lettuce](https://www.britannica.com/plant/lambs-lettuce) · [GBIF 2888778](https://www.gbif.org/species/2888778) · [NCBI taxonomy 59166](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=59166) · [Plants For A Future Valerianella locusta](https://pfaf.org/user/Plant.aspx?LatinName=Valerianella%20locusta) · [World Flora Online wfo-0000426378](https://www.worldfloraonline.org/taxon/wfo-0000426378)
+
+## Recipes (1)
+
+- [Witlofsalade van de nonnen](../../catalogue/recipes/nl/witlofsalade-van-de-nonnen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

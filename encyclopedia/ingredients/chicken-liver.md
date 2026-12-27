@@ -16,7 +16,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 - **[chicken gizzard](../ingredients/chicken-gizzard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
 - **[chicken fat](../ingredients/chicken-fat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
-- **[cognac](../ingredients/cognac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[cognac](../ingredients/cognac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[pork back fat](../ingredients/pork-back-fat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[beef liver](../ingredients/beef-liver.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[green peppercorn](../ingredients/green-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -67,9 +67,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (4)
+## Recipes (5)
 
 - [Breaded Chicken Livers](../../catalogue/recipes/b/breaded-chicken-livers.md)
+- [Paté](../../catalogue/recipes/nl/pate.md)
 - [Rumaki (Bacon-wrapped Chicken Liver and Water Chestnut)](../../catalogue/recipes/r/rumaki-bacon-wrapped-chicken-liver-and-water-chestnut.md)
 - [Nasi Goreng (Indonesian Fried Rice)](../../catalogue/recipes/n/nasi-goreng-indonesian-fried-rice.md)
 - [Dirty Rice](../../catalogue/recipes/d/dirty-rice.md)

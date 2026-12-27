@@ -16,13 +16,13 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Goes with
 
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 4 of our 7 recipes with pepper jack have it, 110.5 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 7 recipes with pepper jack have it, 19.2 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 7 recipes with pepper jack have it, 2.7 times as often as by chance
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 4 of our 7 recipes with pepper jack have it, 127.5 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 7 recipes with pepper jack have it, 16.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 7 recipes with pepper jack have it, 2.9 times as often as by chance
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 463 recipes
+- [american](../cuisines/american.md): in 4 of 473 recipes
 
 ## Nutrition per 100 g
 

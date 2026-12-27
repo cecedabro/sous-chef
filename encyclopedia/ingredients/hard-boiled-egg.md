@@ -24,24 +24,28 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[black olive](../ingredients/black-olive.md)**: 8 of our 44 recipes with hard boiled egg have it, 25.7 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 44 recipes with hard boiled egg have it, 13.9 times as often as by chance
-- **[mustard](../ingredients/mustard.md)**: 5 of our 44 recipes with hard boiled egg have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[lettuce](../ingredients/lettuce.md)**: 4 of our 44 recipes with hard boiled egg have it, 10.1 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 7 of our 44 recipes with hard boiled egg have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[evaporated milk](../ingredients/evaporated-milk.md)**: 3 of our 44 recipes with hard boiled egg have it, 8.3 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 4 of our 44 recipes with hard boiled egg have it, 7.1 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 4 of our 44 recipes with hard boiled egg have it, 6.3 times as often as by chance
-- **[bread](../ingredients/bread.md)**: 3 of our 44 recipes with hard boiled egg have it, 6.3 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 15 of our 44 recipes with hard boiled egg have it, 5.5 times as often as by chance
+- **[black olive](../ingredients/black-olive.md)**: 8 of our 44 recipes with hard boiled egg have it, 27.5 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 44 recipes with hard boiled egg have it, 12.0 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 4 of our 44 recipes with hard boiled egg have it, 9.9 times as often as by chance
+- **[evaporated milk](../ingredients/evaporated-milk.md)**: 3 of our 44 recipes with hard boiled egg have it, 9.3 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 5 of our 44 recipes with hard boiled egg have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 7 of our 44 recipes with hard boiled egg have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[ketchup](../ingredients/ketchup.md)**: 4 of our 44 recipes with hard boiled egg have it, 6.4 times as often as by chance
+- **[bread](../ingredients/bread.md)**: 3 of our 44 recipes with hard boiled egg have it, 6.1 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 4 of our 44 recipes with hard boiled egg have it, 5.8 times as often as by chance
+- **[corn](../ingredients/corn.md)**: 3 of our 44 recipes with hard boiled egg have it, 5.5 times as often as by chance
 - **[pea](../ingredients/pea.md)**: 3 of our 44 recipes with hard boiled egg have it, 5.2 times as often as by chance
-- **[corn](../ingredients/corn.md)**: 3 of our 44 recipes with hard boiled egg have it, 5.1 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 15 of our 44 recipes with hard boiled egg have it, 5.0 times as often as by chance
 - **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[pickle juice](../ingredients/pickle-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[smoked haddock](../ingredients/smoked-haddock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[butterhead lettuce](../ingredients/butterhead-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## Cuisines that use it most
+
+- [indian](../cuisines/indian.md): in 3 of 186 recipes
 
 ## Nutrition per 100 g
 

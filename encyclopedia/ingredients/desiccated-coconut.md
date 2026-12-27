@@ -8,18 +8,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cashew](../ingredients/cashew.md)**: 4 of our 33 recipes with desiccated coconut have it, 18.6 times as often as by chance
-- **[rice flour](../ingredients/rice-flour.md)**: 3 of our 33 recipes with desiccated coconut have it, 14.5 times as often as by chance
-- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 33 recipes with desiccated coconut have it, 13.9 times as often as by chance
-- **[mustard seed](../ingredients/mustard-seed.md)**: 5 of our 33 recipes with desiccated coconut have it, 13.3 times as often as by chance
-- **[asafoetida](../ingredients/asafoetida.md)**: 3 of our 33 recipes with desiccated coconut have it, 12.4 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 33 recipes with desiccated coconut have it, 7.3 times as often as by chance
-- **[ghee](../ingredients/ghee.md)**: 4 of our 33 recipes with desiccated coconut have it, 6.9 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 4 of our 33 recipes with desiccated coconut have it, 6.3 times as often as by chance
-- **[egg white](../ingredients/egg-white.md)**: 3 of our 33 recipes with desiccated coconut have it, 4.8 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 33 recipes with desiccated coconut have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[baking powder](../ingredients/baking-powder.md)**: 8 of our 33 recipes with desiccated coconut have it, 4.0 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 33 recipes with desiccated coconut have it, 3.3 times as often as by chance
+- **[cashew](../ingredients/cashew.md)**: 4 of our 33 recipes with desiccated coconut have it, 21.4 times as often as by chance
+- **[rice flour](../ingredients/rice-flour.md)**: 3 of our 33 recipes with desiccated coconut have it, 16.8 times as often as by chance
+- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 33 recipes with desiccated coconut have it, 16.1 times as often as by chance
+- **[mustard seed](../ingredients/mustard-seed.md)**: 5 of our 33 recipes with desiccated coconut have it, 14.3 times as often as by chance
+- **[asafoetida](../ingredients/asafoetida.md)**: 3 of our 33 recipes with desiccated coconut have it, 14.3 times as often as by chance
+- **[ghee](../ingredients/ghee.md)**: 4 of our 33 recipes with desiccated coconut have it, 7.9 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 33 recipes with desiccated coconut have it, 7.6 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 4 of our 33 recipes with desiccated coconut have it, 6.9 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 33 recipes with desiccated coconut have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[egg white](../ingredients/egg-white.md)**: 3 of our 33 recipes with desiccated coconut have it, 5.1 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 8 of our 33 recipes with desiccated coconut have it, 4.5 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 33 recipes with desiccated coconut have it, 3.5 times as often as by chance
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
@@ -40,7 +40,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 6 of 180 recipes
+- [indian](../cuisines/indian.md): in 6 of 186 recipes
 
 ## Nutrition per 100 g
 

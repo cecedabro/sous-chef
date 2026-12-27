@@ -16,16 +16,17 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[tequila](../ingredients/tequila.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 1 of our own recipes
-- **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
-- **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[lemon](../ingredients/lemon.md)**: 3 of our 6 recipes with orange liqueur have it, 12.7 times as often as by chance
+- **[tequila](../ingredients/tequila.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 2 of our own recipes
+- **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
+- **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[cranberry juice](../ingredients/cranberry-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[lime](../ingredients/lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[lime](../ingredients/lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[peach schnapps](../ingredients/peach-schnapps.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[cola](../ingredients/cola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 
@@ -33,9 +34,13 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 Not known: no clear match in our nutrition tables.
 
-## Recipes (2)
+## Recipes (6)
 
+- [Little Red Rooster](../../catalogue/recipes/nl/little-red-rooster.md)
+- [Cosmopolitan](../../catalogue/recipes/nl/cosmopolitan.md)
 - [Strawberry Frozen Yogurt](../../catalogue/recipes/s/strawberry-frozen-yogurt.md)
+- [Crêpe Suzette](../../catalogue/recipes/nl/crepe-suzette.md)
+- [Margarita](../../catalogue/recipes/nl/margarita.md)
 - [Long Island Iced Tea](../../catalogue/recipes/l/long-island-iced-tea.md)
 
 ---

@@ -24,19 +24,22 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[squash](../ingredients/squash.md)**: 3 of our 16 recipes with pumpkin have it, 98.4 times as often as by chance
-- **[ground ginger](../ingredients/ground-ginger.md)**: 4 of our 16 recipes with pumpkin have it, 15.3 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 16 recipes with pumpkin have it, 14.7 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 3 of our 16 recipes with pumpkin have it, 13.5 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 3 of our 16 recipes with pumpkin have it, 9.7 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 4 of our 16 recipes with pumpkin have it, 4.4 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 5 of our 16 recipes with pumpkin have it, 3.8 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 16 recipes with pumpkin have it, 2.8 times as often as by chance
+- **[squash](../ingredients/squash.md)**: 3 of our 24 recipes with pumpkin have it, 75.7 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 3 of our 24 recipes with pumpkin have it, 12.6 times as often as by chance
+- **[ground ginger](../ingredients/ground-ginger.md)**: 5 of our 24 recipes with pumpkin have it, 12.4 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 6 of our 24 recipes with pumpkin have it, 9.4 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 4 of our 24 recipes with pumpkin have it, 8.7 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 3 of our 24 recipes with pumpkin have it, 7.4 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 24 recipes with pumpkin have it, 5.4 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 4 of our 24 recipes with pumpkin have it, 3.1 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 24 recipes with pumpkin have it, 2.8 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 5 of our 24 recipes with pumpkin have it, 2.4 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 9 of our 24 recipes with pumpkin have it, 2.1 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 24 recipes with pumpkin have it, 2.1 times as often as by chance
 - **[pumpkin pie spice](../ingredients/pumpkin-pie-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
-- **[cinnamon](../ingredients/cinnamon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[nutmeg](../ingredients/nutmeg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[evaporated milk](../ingredients/evaporated-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
-- **[cloves](../ingredients/cloves.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
+- **[cloves](../ingredients/cloves.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## In threes
 
@@ -84,16 +87,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/pumpkin](https://www.britannica.com/plant/pumpkin) · [FoodOn 00003486](http://purl.obolibrary.org/obo/FOODON_00003486)
 
-## Recipes (16)
+## Recipes (24)
 
+- [Pompoenpuree](../../catalogue/recipes/nl/pompoenpuree.md)
 - [Mashed Pumpkin](../../catalogue/recipes/m/mashed-pumpkin.md)
+- [Pompoensoep met appel](../../catalogue/recipes/nl/pompoensoep-met-appel.md)
+- [Zoete pompoentaart](../../catalogue/recipes/nl/zoete-pompoentaart.md)
 - [Pumpkin Chips](../../catalogue/recipes/p/pumpkin-chips.md)
+- [Pastinaak gestoofd in pompoen](../../catalogue/recipes/nl/pastinaak-gestoofd-in-pompoen.md)
+- [Volkoren pompoenbrood](../../catalogue/recipes/nl/volkoren-pompoenbrood.md)
 - [Pumpkin Soup](../../catalogue/recipes/p/pumpkin-soup.md)
-- [Ator mboro](../../catalogue/recipes/a/ator-mboro.md)
-- [Isombe na Kariyo (Cassava Leaves with Pumpkin)](../../catalogue/recipes/i/isombe-na-kariyo-cassava-leaves-with-pumpkin.md)
-- [Savory Pumpkin Scones](../../catalogue/recipes/s/savory-pumpkin-scones.md)
-- [Chibwabwa (Zambian Pumpkin Leaves with Groundnut Sauce)](../../catalogue/recipes/c/chibwabwa-zambian-pumpkin-leaves-with-groundnut-sauce.md)
-- [Pumpkin Pie II](../../catalogue/recipes/p/pumpkin-pie-ii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

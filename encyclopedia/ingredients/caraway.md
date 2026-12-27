@@ -16,19 +16,23 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[potato](../ingredients/potato.md)**: 6 of our 15 recipes with caraway have it, 6.4 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 15 recipes with caraway have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[paprika](../ingredients/paprika.md)**: 4 of our 15 recipes with caraway have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cumin](../ingredients/cumin.md)**: 5 of our 15 recipes with caraway have it, 4.7 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 15 recipes with caraway have it, 3.3 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 4 of our 15 recipes with caraway have it, 3.2 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 15 recipes with caraway have it, 2.4 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 15 recipes with caraway have it, 2.1 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 6 of our 23 recipes with caraway have it, 13.7 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 6 of our 23 recipes with caraway have it, 9.8 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 5 of our 23 recipes with caraway have it, 8.3 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 10 of our 23 recipes with caraway have it, 6.4 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 23 recipes with caraway have it, 4.3 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 5 of our 23 recipes with caraway have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 23 recipes with caraway have it, 3.5 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 5 of our 23 recipes with caraway have it, 3.4 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 23 recipes with caraway have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[thyme](../ingredients/thyme.md)**: 3 of our 23 recipes with caraway have it, 3.2 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 23 recipes with caraway have it, 3.0 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 23 recipes with caraway have it, 2.7 times as often as by chance
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes
 - **[bratwurst](../ingredients/bratwurst.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[red cabbage](../ingredients/red-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[red cabbage](../ingredients/red-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[corned beef](../ingredients/corned-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[cabbage](../ingredients/cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -39,6 +43,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
+- [caraway](../ingredients/caraway.md) + [curry powder](../ingredients/curry-powder.md) + [potato](../ingredients/potato.md): 5 recipes
 - [caraway](../ingredients/caraway.md) + [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md): 3 recipes
 - [caraway](../ingredients/caraway.md) + [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md): 3 recipes
 - [caraway](../ingredients/caraway.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 3 recipes
@@ -107,16 +112,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_1347](http://aims.fao.org/aos/agrovoc/c_1347) · [Britannica plant/caraway](https://www.britannica.com/plant/caraway) · [GBIF 3034714](https://www.gbif.org/species/3034714) · [NCBI taxonomy 48032](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=48032) · [Plants For A Future Carum carvi](https://pfaf.org/user/Plant.aspx?LatinName=Carum%20carvi) · [World Flora Online wfo-0000588460](https://www.worldfloraonline.org/taxon/wfo-0000588460)
 
-## Recipes (15)
+## Recipes (23)
 
 - [Baked Pork Chops](../../catalogue/recipes/b/baked-pork-chops.md)
 - [Biscuit Cake](../../catalogue/recipes/b/biscuit-cake.md)
 - [Roasted Pork with Potatoes and Onions (Schweinsbraten)](../../catalogue/recipes/r/roasted-pork-with-potatoes-and-onions-schweinsbraten.md)
 - [Zhug I](../../catalogue/recipes/z/zhug-i.md)
+- [Gestoofde rode kool](../../catalogue/recipes/nl/gestoofde-rode-kool.md)
+- [Spitskoolstoofpot](../../catalogue/recipes/nl/spitskoolstoofpot.md)
 - [Potato Lángos](../../catalogue/recipes/p/potato-langos.md)
 - [Kyselo (Czech Sourdough Mushroom Soup)](../../catalogue/recipes/k/kyselo-czech-sourdough-mushroom-soup.md)
-- [Thai Green Curry Paste](../../catalogue/recipes/t/thai-green-curry-paste.md)
-- [Goulash Soup](../../catalogue/recipes/g/goulash-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

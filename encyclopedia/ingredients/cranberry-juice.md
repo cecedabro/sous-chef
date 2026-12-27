@@ -13,13 +13,13 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[peach schnapps](../ingredients/peach-schnapps.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
-- **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
+- **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[coconut rum](../ingredients/coconut-rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[pineapple juice](../ingredients/pineapple-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[ginger ale](../ingredients/ginger-ale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[lemon lime soda](../ingredients/lemon-lime-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[grapefruit juice](../ingredients/grapefruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[grapefruit juice](../ingredients/grapefruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[champagne](../ingredients/champagne.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[orange](../ingredients/orange.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
@@ -61,8 +61,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [FoodOn 03543173](http://purl.obolibrary.org/obo/FOODON_03543173)
 
-## Recipes (2)
+## Recipes (3)
 
+- [Sea Breeze](../../catalogue/recipes/nl/sea-breeze.md)
 - [Wassel](../../catalogue/recipes/w/wassel.md)
 - [Percolator Punch](../../catalogue/recipes/p/percolator-punch.md)
 

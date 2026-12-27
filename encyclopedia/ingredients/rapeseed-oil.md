@@ -16,23 +16,23 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[plantain](../ingredients/plantain.md)**: 3 of our 47 recipes with rapeseed oil have it, 9.8 times as often as by chance
-- **[chicken breast](../ingredients/chicken-breast.md)**: 6 of our 47 recipes with rapeseed oil have it, 6.2 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 47 recipes with rapeseed oil have it, 5.6 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 47 recipes with rapeseed oil have it, 4.8 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 47 recipes with rapeseed oil have it, 3.9 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 47 recipes with rapeseed oil have it, 3.6 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 47 recipes with rapeseed oil have it, 3.5 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 3 of our 47 recipes with rapeseed oil have it, 3.0 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 3 of our 47 recipes with rapeseed oil have it, 3.0 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 47 recipes with rapeseed oil have it, 2.9 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 47 recipes with rapeseed oil have it, 2.9 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 5 of our 47 recipes with rapeseed oil have it, 2.7 times as often as by chance
+- **[plantain](../ingredients/plantain.md)**: 3 of our 47 recipes with rapeseed oil have it, 11.3 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 47 recipes with rapeseed oil have it, 6.4 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 6 of our 47 recipes with rapeseed oil have it, 5.8 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 47 recipes with rapeseed oil have it, 5.5 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 47 recipes with rapeseed oil have it, 4.2 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 47 recipes with rapeseed oil have it, 4.0 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 47 recipes with rapeseed oil have it, 3.4 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 3 of our 47 recipes with rapeseed oil have it, 3.3 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 47 recipes with rapeseed oil have it, 3.1 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 3 of our 47 recipes with rapeseed oil have it, 2.8 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 47 recipes with rapeseed oil have it, 2.8 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 47 recipes with rapeseed oil have it, 2.5 times as often as by chance
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 13 of 463 recipes
-- [italian](../cuisines/italian.md): in 3 of 138 recipes
+- [american](../cuisines/american.md): in 13 of 473 recipes
+- [italian](../cuisines/italian.md): in 3 of 163 recipes
 
 ## Nutrition per 100 g
 

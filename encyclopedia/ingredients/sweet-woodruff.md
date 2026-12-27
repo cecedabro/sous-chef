@@ -28,5 +28,9 @@ Not known: no clear match in our nutrition tables.
 
 [GBIF 2914642](https://www.gbif.org/species/2914642) · [NCBI taxonomy 35899](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=35899) · [Plants For A Future Galium odoratum](https://pfaf.org/user/Plant.aspx?LatinName=Galium%20odoratum) · [World Flora Online wfo-0000969693](https://www.worldfloraonline.org/taxon/wfo-0000969693)
 
+## Recipes (1)
+
+- [Maitrank](../../catalogue/recipes/nl/maitrank.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

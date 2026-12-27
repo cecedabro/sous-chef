@@ -17,8 +17,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 5 recipes with bonito flakes have it, 47.9 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 5 recipes with bonito flakes have it, 16.1 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 5 recipes with bonito flakes have it, 55.3 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 5 recipes with bonito flakes have it, 17.4 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 4 of our 5 recipes with bonito flakes have it, 4.1 times as often as by chance
 - **[kombu](../ingredients/kombu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
 - **[umeboshi](../ingredients/umeboshi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
@@ -41,7 +41,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bonito_Flak
 
 ## Cuisines that use it most
 
-- [japanese](../cuisines/japanese.md): in 4 of 38 recipes
+- [japanese](../cuisines/japanese.md): in 4 of 40 recipes
 
 ## Nutrition per 100 g
 

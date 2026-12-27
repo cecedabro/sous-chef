@@ -30,13 +30,13 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 
 ## Goes with
 
-- **[dried cranberry](../ingredients/dried-cranberry.md)**: 3 of our 10 recipes with cornbread have it, 183.7 times as often as by chance
-- **[dried apple](../ingredients/dried-apple.md)**: 5 of our 10 recipes with cornbread have it, 183.7 times as often as by chance
-- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 10 recipes with cornbread have it, 61.2 times as often as by chance
-- **[jam](../ingredients/jam.md)**: 4 of our 10 recipes with cornbread have it, 61.2 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 4 of our 10 recipes with cornbread have it, 26.7 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 10 recipes with cornbread have it, 14.6 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with cornbread have it, 8.0 times as often as by chance
+- **[dried cranberry](../ingredients/dried-cranberry.md)**: 3 of our 10 recipes with cornbread have it, 212.0 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 5 of our 10 recipes with cornbread have it, 211.9 times as often as by chance
+- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 10 recipes with cornbread have it, 70.7 times as often as by chance
+- **[jam](../ingredients/jam.md)**: 4 of our 10 recipes with cornbread have it, 65.2 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 4 of our 10 recipes with cornbread have it, 29.2 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 10 recipes with cornbread have it, 15.7 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with cornbread have it, 8.9 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 3 of our 10 recipes with cornbread have it, 1.5 times as often as by chance
 - **[poultry seasoning](../ingredients/poultry-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
@@ -50,7 +50,7 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 463 recipes
+- [american](../cuisines/american.md): in 4 of 473 recipes
 
 ## Nutrition per 100 g
 

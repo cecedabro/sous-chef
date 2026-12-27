@@ -29,7 +29,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[bacon](../ingredients/bacon.md)**: 3 of our 11 recipes with sausage have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[bacon](../ingredients/bacon.md)**: 3 of our 11 recipes with sausage have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 11 recipes with sausage have it, 1.5 times as often as by chance
 - **[black pudding](../ingredients/black-pudding.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

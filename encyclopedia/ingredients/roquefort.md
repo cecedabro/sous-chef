@@ -60,5 +60,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/Roquefort](https://www.britannica.com/topic/Roquefort) · [FoodOn 00002424](http://purl.obolibrary.org/obo/FOODON_00002424)
 
+## Recipes (2)
+
+- [Roquefortsaus](../../catalogue/recipes/nl/roquefortsaus.md)
+- [Roquefort-sektsoep](../../catalogue/recipes/nl/roquefort-sektsoep.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

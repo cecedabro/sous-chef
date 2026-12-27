@@ -20,12 +20,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
+- **[tomato](../ingredients/tomato.md)**: 3 of our 6 recipes with couscous have it, 5.7 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 6 recipes with couscous have it, 2.8 times as often as by chance
 - **[harissa](../ingredients/harissa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[preserved lemon](../ingredients/preserved-lemon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[lamb](../ingredients/lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[lamb](../ingredients/lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Choosing and keeping
@@ -78,9 +80,13 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/couscous](https://www.britannica.com/topic/couscous)
 
-## Recipes (2)
+## Recipes (6)
 
+- [Couscoussalade](../../catalogue/recipes/nl/couscoussalade.md)
+- [Couscous met bloemkool](../../catalogue/recipes/nl/couscous-met-bloemkool.md)
+- [Couscousschotel](../../catalogue/recipes/nl/couscousschotel.md)
 - [Tofu and Couscous](../../catalogue/recipes/t/tofu-and-couscous.md)
+- [Couscous met lam en groenten](../../catalogue/recipes/nl/couscous-met-lam-en-groenten.md)
 - [Couscous bil Khodra (Libyan Vegetable Couscous)](../../catalogue/recipes/c/couscous-bil-khodra-libyan-vegetable-couscous.md)
 
 ---

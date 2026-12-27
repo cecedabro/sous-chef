@@ -6,11 +6,11 @@ from pathlib import Path
 
 import yaml
 
-from engine import amounts
+from engine import amounts, dutch
 from engine.knowledge import DB
 from engine.matching import words
 from engine.safety import Safety
-from .words import Words
+from engine.words import Words
 
 ROOT = Path(__file__).resolve().parent.parent
 FREE = {'water', 'ice'}                                 # everybody has these
@@ -119,10 +119,11 @@ class Finder:
             return ()
         if recipe not in self._named:
             texts = [self.info[recipe]['title'], *(l.text for l in self.lines[recipe])]
-            ids = [o for l in self.lines[recipe] for o in l.options] + [i for t in texts for i in self.read(t, plurals=False)[0]]
+            ids = [o for l in self.lines[recipe] for o in l.options] + [i for t in texts for i in self.read(t, plurals=self.info[recipe]['language'] == 'nl')[0]]
             ids += [i for t in texts for w in words(t) if (i := self.k.aliases.get((w, 'en'))) and w in ALLERGEN_WORDS]
             self._named[recipe] = tuple(dict.fromkeys(ids))
-        return tuple((self.k.names[i], a) for i in self._named[recipe] for a in dict.fromkeys(a for a, _ in self.k.allergens(i)) if a in mine)
+        spoken = {a for l in (self.info[recipe]['title'], *(l.text for l in self.lines[recipe])) for a in dutch.allergens(l)} if self.info[recipe]['language'] == 'nl' else ()
+        return tuple(('a word in the recipe', a) for a in sorted(spoken) if a in mine) + tuple((self.k.names[i], a) for i in self._named[recipe] for a in dict.fromkeys(a for a, _ in self.k.allergens(i)) if a in mine)
 
     def fits(self, recipe, diet):
         """vegan or vegetarian, as far as we can see: every line understood, and every choice known to fit. One doubt = no."""
@@ -211,8 +212,8 @@ def meal_of(category, title=''):
 def total_minutes(text):
     """'Prep: 20 minutes; Baking: 1½ hours' -> 110. None when the recipe does not say. Of 15–20 it takes the 20."""
     total = 0
-    for whole, half, unit in re.findall(r'(\d*)\s*([½¼¾]?)\s*(minutes?|mins?|hours?|hrs?)\b', text or ''):
-        total += ((int(whole or 0)) + {'½': .5, '¼': .25, '¾': .75}.get(half, 0)) * (60 if unit.startswith('h') else 1)
+    for whole, half, unit in re.findall(r'(\d*(?:\.\d+)?)\s*([½¼¾]?)\s*(minutes?|mins?|hours?|hrs?)\b', text or ''):
+        total += ((float(whole or 0)) + {'½': .5, '¼': .25, '¾': .75}.get(half, 0)) * (60 if unit.startswith('h') else 1)
     return total or None
 
 
@@ -233,7 +234,7 @@ def read_recipe(text):
 
 def servings(text):
     """'6–8' -> 6. None when the recipe does not say how many people it is for."""
-    m = re.match(r'\s*(\d+)(?:\s*[–-]\s*\d+)?\s*(?:servings?|persons?|people|portions?)?\s*$', text or '')
+    m = re.match(r'\s*(\d+)(?:\s*(?:[–-]|à|tot|of)\s*\d+)?\s*(?:servings?|persons?|people|portions?|personen|persoon|pers\.?|porties|stuks)?\s*$', text or '')
     return int(m[1]) or None if m else None
 
 
@@ -242,6 +243,7 @@ WORDS_FOR = {'one': '1', 'an': '1', 'a': '1', 'two': '2', 'three': '3', 'four': 
 
 def in_digits(text):
     """'for one hour' -> 'for 1 hour', 'half an hour' -> '30 minutes'"""
+    text = dutch.time(text)
     text = re.sub(r'(?i)\b(?:about )?half an? hour\b|\ba half[- ]hour\b', '30 minutes', text)
     text = re.sub(r'(?i)\b(one|an|two) (?:and a half hours?|hours? and a half)\b', lambda m: {'two': '150'}.get(m[1].lower(), '90') + ' minutes', text)
     return re.sub(rf'(?i)\b({"|".join(WORDS_FOR)})(?: more| full| additional)? (minutes?|hours?)\b', lambda m: f'{WORDS_FOR[m[1].lower()]} {m[2]}', text)

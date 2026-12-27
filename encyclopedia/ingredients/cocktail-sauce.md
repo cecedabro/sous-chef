@@ -16,6 +16,16 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 - allergen: may contain egg
 - allergen: may contain mustard
 
+## Goes with
+
+- **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[shrimp](../ingredients/shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[old bay seasoning](../ingredients/old-bay-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[oyster](../ingredients/oyster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[cracker](../ingredients/cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[horseradish](../ingredients/horseradish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
 ## Nutrition per 100 g
 
 Cocktail style sauce, prepacked (as-sold; same food).
@@ -32,6 +42,10 @@ Cocktail style sauce, prepacked (as-sold; same food).
 | Salt | 1.65 g |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11244. A nutrient that is not listed is not known.
+
+## Recipes (1)
+
+- [Gebakken mosselen](../../catalogue/recipes/nl/gebakken-mosselen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

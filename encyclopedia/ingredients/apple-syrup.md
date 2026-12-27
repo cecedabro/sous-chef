@@ -46,5 +46,9 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
+## Recipes (1)
+
+- [Zuurvlees](../../catalogue/recipes/nl/zuurvlees.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

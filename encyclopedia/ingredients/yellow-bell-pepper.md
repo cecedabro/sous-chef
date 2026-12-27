@@ -58,12 +58,13 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (5)
+## Recipes (6)
 
 - [Pizza with Peppers](../../catalogue/recipes/p/pizza-with-peppers.md)
 - [Shrimp and Cheese Grits](../../catalogue/recipes/s/shrimp-and-cheese-grits.md)
 - [Poisson Braise (Ivorian Grilled Fish)](../../catalogue/recipes/p/poisson-braise-ivorian-grilled-fish.md)
 - [Zambian Vegetable Stir-Fry](../../catalogue/recipes/z/zambian-vegetable-stir-fry.md)
+- [Maïssoep](../../catalogue/recipes/nl/maissoep.md)
 - [American Marinara Sauce II](../../catalogue/recipes/a/american-marinara-sauce-ii.md)
 
 ---

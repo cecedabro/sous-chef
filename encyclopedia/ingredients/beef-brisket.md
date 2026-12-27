@@ -63,9 +63,10 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 [Britannica topic/brisket](https://www.britannica.com/topic/brisket)
 
-## Recipes (3)
+## Recipes (4)
 
 - [Barbecue Beef Brisket Sandwiches](../../catalogue/recipes/b/barbecue-beef-brisket-sandwiches.md)
+- [Hutspot](../../catalogue/recipes/nl/hutspot.md)
 - [Table Point Boiled Beef and Vegetables (Tafelspitz)](../../catalogue/recipes/t/table-point-boiled-beef-and-vegetables-tafelspitz.md)
 - [Spicy Roast Brisket](../../catalogue/recipes/s/spicy-roast-brisket.md)
 

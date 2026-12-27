@@ -15,7 +15,7 @@ Family of Indonesian seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Peanut
 
 - **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
@@ -58,9 +58,11 @@ Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sou
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (1)
+## Recipes (3)
 
+- [Gado gado](../../catalogue/recipes/nl/gado-gado.md)
 - [Pork Gyoza](../../catalogue/recipes/p/pork-gyoza.md)
+- [Vegetarische nasi](../../catalogue/recipes/nl/vegetarische-nasi.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[eggplant](../ingredients/eggplant.md)**: 6 of our 27 recipes with okra have it, 24.0 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 27 recipes with okra have it, 22.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[palm oil](../ingredients/palm-oil.md)**: 7 of our 27 recipes with okra have it, 13.4 times as often as by chance
-- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 27 recipes with okra have it, 12.8 times as often as by chance
-- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 27 recipes with okra have it, 12.4 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 5 of our 27 recipes with okra have it, 9.9 times as often as by chance
-- **[ground ginger](../ingredients/ground-ginger.md)**: 4 of our 27 recipes with okra have it, 9.1 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 3 of our 27 recipes with okra have it, 8.0 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 5 of our 27 recipes with okra have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 27 recipes with okra have it, 7.0 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 27 recipes with okra have it, 26.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[eggplant](../ingredients/eggplant.md)**: 6 of our 27 recipes with okra have it, 22.4 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 7 of our 27 recipes with okra have it, 15.3 times as often as by chance
+- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 27 recipes with okra have it, 13.9 times as often as by chance
+- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 27 recipes with okra have it, 12.6 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 5 of our 27 recipes with okra have it, 9.2 times as often as by chance
+- **[ground ginger](../ingredients/ground-ginger.md)**: 4 of our 27 recipes with okra have it, 8.8 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 5 of our 27 recipes with okra have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 7 of our 27 recipes with okra have it, 7.0 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 27 recipes with okra have it, 6.1 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 27 recipes with okra have it, 6.9 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 27 recipes with okra have it, 5.6 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 5 of our 27 recipes with okra have it, 5.5 times as often as by chance
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes

@@ -8,7 +8,7 @@ Canadian food. [Wikipedia](https://en.wikipedia.org/wiki/Montreal_steak_seasonin
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 4 recipes with montreal steak seasoning have it, 6.4 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 4 recipes with montreal steak seasoning have it, 6.7 times as often as by chance
 - **[ribeye](../ingredients/ribeye.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[steak sauce](../ingredients/steak-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes

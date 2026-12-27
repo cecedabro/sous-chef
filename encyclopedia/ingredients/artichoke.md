@@ -12,11 +12,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 4 recipes with artichoke have it, 5.0 times as often as by chance
 - **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[lemon](../ingredients/lemon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[crayfish](../ingredients/crayfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ground turkey](../ingredients/ground-turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[aioli](../ingredients/aioli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Choosing and keeping
@@ -71,10 +72,11 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [AGROVOC c_11171](http://aims.fao.org/aos/agrovoc/c_11171) · [Britannica plant/artichoke](https://www.britannica.com/plant/artichoke)
 
-## Recipes (3)
+## Recipes (4)
 
 - [Microwaved Artichoke](../../catalogue/recipes/m/microwaved-artichoke.md)
 - [Steamed Artichoke](../../catalogue/recipes/s/steamed-artichoke.md)
+- [Salade niçoise](../../catalogue/recipes/nl/salade-nicoise.md)
 - [Niçoise Salad](../../catalogue/recipes/n/nicoise-salad.md)
 
 ---

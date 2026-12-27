@@ -2,15 +2,15 @@
 
 Wet heat: water or steam. Not hotter than about 100 °C, so nothing browns.
 
-Words we look for: simmer, braise, poach. Named in 740 of 3674 recipes.
+Words we look for: simmer, braise, poach. Named in 822 of 4239 recipes.
 
 ## Ingredients that get this most
 
-[long grain rice](../ingredients/long-grain-rice.md) (17 of 19), [vegetable stock](../ingredients/vegetable-stock.md) (47 of 56), [okra](../ingredients/okra.md) (20 of 27), [bean](../ingredients/bean.md) (20 of 29), [scotch bonnet](../ingredients/scotch-bonnet.md) (16 of 24), [tomato purée](../ingredients/tomato-puree.md) (15 of 23), [pumpkin](../ingredients/pumpkin.md) (10 of 16), [bay leaf](../ingredients/bay-leaf.md) (94 of 152), [black bean](../ingredients/black-bean.md) (14 of 23), [ground crayfish](../ingredients/ground-crayfish.md) (23 of 40), [chicken stock](../ingredients/chicken-stock.md) (77 of 136), [beef stock](../ingredients/beef-stock.md) (30 of 53), [celery](../ingredients/celery.md) (68 of 122), [kidney bean](../ingredients/kidney-bean.md) (10 of 18), [tomato paste](../ingredients/tomato-paste.md) (74 of 136)
+[long grain rice](../ingredients/long-grain-rice.md) (17 of 19), [vegetable stock](../ingredients/vegetable-stock.md) (47 of 60), [okra](../ingredients/okra.md) (20 of 27), [tomato purée](../ingredients/tomato-puree.md) (17 of 25), [scotch bonnet](../ingredients/scotch-bonnet.md) (16 of 24), [bean](../ingredients/bean.md) (20 of 30), [black bean](../ingredients/black-bean.md) (14 of 24), [ground crayfish](../ingredients/ground-crayfish.md) (23 of 40), [bay leaf](../ingredients/bay-leaf.md) (106 of 186), [chicken stock](../ingredients/chicken-stock.md) (79 of 142), [kidney bean](../ingredients/kidney-bean.md) (11 of 20), [pumpkin](../ingredients/pumpkin.md) (13 of 24), [canned tomato](../ingredients/canned-tomato.md) (52 of 96), [mixed meat](../ingredients/mixed-meat.md) (21 of 39), [beef stock](../ingredients/beef-stock.md) (31 of 58)
 
 ## Cuisines that do it most
 
-[egyptian](../cuisines/egyptian.md) (58%), [ethiopian](../cuisines/ethiopian.md) (44%), [chinese](../cuisines/chinese.md) (34%), [italian](../cuisines/italian.md) (29%), [french](../cuisines/french.md) (27%)
+[egyptian](../cuisines/egyptian.md) (58%), [ethiopian](../cuisines/ethiopian.md) (44%), [chinese](../cuisines/chinese.md) (31%), [italian](../cuisines/italian.md) (27%), [french](../cuisines/french.md) (27%)
 
 ## Read more
 

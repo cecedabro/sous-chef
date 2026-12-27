@@ -84,9 +84,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/herring](https://www.britannica.com/animal/herring)
 
-## Recipes (2)
+## Recipes (3)
 
 - [Herring Soup](../../catalogue/recipes/h/herring-soup.md)
+- [Aardappelen met uiensaus en haring](../../catalogue/recipes/nl/aardappelen-met-uiensaus-en-haring.md)
 - [Pickled Herring](../../catalogue/recipes/p/pickled-herring.md)
 
 ---

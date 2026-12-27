@@ -57,9 +57,11 @@ Sugar, white (as-sold; borrowed from sugar).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31016. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (3)
 
 - [Ume-shu (Japanese Plum Juice)](../../catalogue/recipes/u/ume-shu-japanese-plum-juice.md)
+- [Oost-Vlaamse vlaai](../../catalogue/recipes/nl/oost-vlaamse-vlaai.md)
+- [Aachener Printen](../../catalogue/recipes/nl/aachener-printen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

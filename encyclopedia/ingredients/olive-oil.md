@@ -24,22 +24,21 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[sun dried tomato](../ingredients/sun-dried-tomato.md)**: 5 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
-- **[pesto](../ingredients/pesto.md)**: 3 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
-- **[navy bean](../ingredients/navy-bean.md)**: 3 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
-- **[montreal steak seasoning](../ingredients/montreal-steak-seasoning.md)**: 4 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
-- **[kalamata olive](../ingredients/kalamata-olive.md)**: 5 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
-- **[halibut](../ingredients/halibut.md)**: 3 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
-- **[goat cheese](../ingredients/goat-cheese.md)**: 4 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
-- **[broad bean](../ingredients/broad-bean.md)**: 5 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
-- **[bocconcini](../ingredients/bocconcini.md)**: 3 of our 573 recipes with olive oil have it, 6.4 times as often as by chance
-- **[red lentil](../ingredients/red-lentil.md)**: 7 of our 573 recipes with olive oil have it, 5.6 times as often as by chance
-- **[linguine](../ingredients/linguine.md)**: 7 of our 573 recipes with olive oil have it, 5.6 times as often as by chance
-- **[sirloin](../ingredients/sirloin.md)**: 14 of our 573 recipes with olive oil have it, 5.3 times as often as by chance
+- **[sun dried tomato](../ingredients/sun-dried-tomato.md)**: 5 of our 633 recipes with olive oil have it, 6.7 times as often as by chance
+- **[kalamata olive](../ingredients/kalamata-olive.md)**: 5 of our 633 recipes with olive oil have it, 6.7 times as often as by chance
+- **[navy bean](../ingredients/navy-bean.md)**: 3 of our 633 recipes with olive oil have it, 6.7 times as often as by chance
+- **[montreal steak seasoning](../ingredients/montreal-steak-seasoning.md)**: 4 of our 633 recipes with olive oil have it, 6.7 times as often as by chance
+- **[halibut](../ingredients/halibut.md)**: 3 of our 633 recipes with olive oil have it, 6.7 times as often as by chance
+- **[goat cheese](../ingredients/goat-cheese.md)**: 4 of our 633 recipes with olive oil have it, 6.7 times as often as by chance
+- **[bocconcini](../ingredients/bocconcini.md)**: 3 of our 633 recipes with olive oil have it, 6.7 times as often as by chance
+- **[linguine](../ingredients/linguine.md)**: 7 of our 633 recipes with olive oil have it, 5.9 times as often as by chance
+- **[broad bean](../ingredients/broad-bean.md)**: 6 of our 633 recipes with olive oil have it, 5.7 times as often as by chance
+- **[sirloin](../ingredients/sirloin.md)**: 14 of our 633 recipes with olive oil have it, 5.5 times as often as by chance
+- **[red lentil](../ingredients/red-lentil.md)**: 7 of our 633 recipes with olive oil have it, 5.2 times as often as by chance
+- **[squid](../ingredients/squid.md)**: 3 of our 633 recipes with olive oil have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ancho chile](../ingredients/ancho-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[red snapper](../ingredients/red-snapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In spice mixes and flavour bases
@@ -48,10 +47,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [spanish](../cuisines/spanish.md): in 19 of 26 recipes
+- [spanish](../cuisines/spanish.md): in 24 of 34 recipes
+- [greek](../cuisines/greek.md): in 21 of 30 recipes
 - [egyptian](../cuisines/egyptian.md): in 16 of 26 recipes
-- [ethiopian](../cuisines/ethiopian.md): in 21 of 36 recipes
-- [italian](../cuisines/italian.md): in 62 of 138 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 21 of 39 recipes
+- [italian](../cuisines/italian.md): in 74 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -98,7 +98,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_25491](http://aims.fao.org/aos/agrovoc/c_25491) · [Britannica topic/olive-oil](https://www.britannica.com/topic/olive-oil)
 
-## Recipes (573)
+## Recipes (633)
 
 - [Basic Pizza Sauce](../../catalogue/recipes/b/basic-pizza-sauce.md)
 - [Friggione (Onion and Tomato Relish)](../../catalogue/recipes/f/friggione-onion-and-tomato-relish.md)

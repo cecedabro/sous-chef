@@ -12,8 +12,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 5 recipes with bok choy have it, 95.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 5 recipes with bok choy have it, 17.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 6 recipes with bok choy have it, 73.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 6 recipes with bok choy have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[rice](../ingredients/rice.md)**: 3 of our 6 recipes with bok choy have it, 11.8 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 6 recipes with bok choy have it, 2.8 times as often as by chance
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -81,9 +83,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica plant/Chinese-cabbage](https://www.britannica.com/plant/Chinese-cabbage) · [GBIF 3042702](https://www.gbif.org/species/3042702) · [NCBI taxonomy 93385](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=93385) · [Plants For A Future Brassica rapa chinensis](https://pfaf.org/user/Plant.aspx?LatinName=Brassica%20rapa%20chinensis) · [World Flora Online wfo-0000571556](https://www.worldfloraonline.org/taxon/wfo-0000571556)
 
-## Recipes (5)
+## Recipes (6)
 
 - [Pan-Fried Shanghai Noodles](../../catalogue/recipes/p/pan-fried-shanghai-noodles.md)
+- [Rijst met paksoi](../../catalogue/recipes/nl/rijst-met-paksoi.md)
 - [Pineapple Fried Rice](../../catalogue/recipes/p/pineapple-fried-rice.md)
 - [Egg Roll](../../catalogue/recipes/e/egg-roll.md)
 - [Chow Mein](../../catalogue/recipes/c/chow-mein.md)

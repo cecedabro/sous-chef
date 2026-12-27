@@ -24,13 +24,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 24 recipes with orange juice have it, 14.4 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 24 recipes with orange juice have it, 7.7 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 24 recipes with orange juice have it, 3.8 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 24 recipes with orange juice have it, 3.0 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 24 recipes with orange juice have it, 2.9 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 24 recipes with orange juice have it, 2.8 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 24 recipes with orange juice have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 29 recipes with orange juice have it, 12.9 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 29 recipes with orange juice have it, 5.6 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 29 recipes with orange juice have it, 3.5 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 29 recipes with orange juice have it, 3.3 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 5 of our 29 recipes with orange juice have it, 2.8 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 29 recipes with orange juice have it, 2.7 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 29 recipes with orange juice have it, 2.5 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 29 recipes with orange juice have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.80); not in our own recipes
 - **[ginger ale](../ingredients/ginger-ale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
@@ -89,16 +90,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (24)
+## Recipes (29)
 
+- [Screwdriver](../../catalogue/recipes/nl/screwdriver.md)
 - [Orange Lemon-Lime Soda Float](../../catalogue/recipes/o/orange-lemon-lime-soda-float.md)
 - [Microwave Applesauce](../../catalogue/recipes/m/microwave-applesauce.md)
+- [Fraises Wilhelmine](../../catalogue/recipes/nl/fraises-wilhelmine.md)
+- [Peentjes geglaceerd in sinaasappelsap](../../catalogue/recipes/nl/peentjes-geglaceerd-in-sinaasappelsap.md)
 - [Sour Mix (Vegan)](../../catalogue/recipes/s/sour-mix-vegan.md)
 - [Corom Chatni (Mango Chutney with Hot Chillies)](../../catalogue/recipes/c/corom-chatni-mango-chutney-with-hot-chillies.md)
 - [Fruit Salad with Orange Juice](../../catalogue/recipes/f/fruit-salad-with-orange-juice.md)
-- [Mashed Sweet Potatoes](../../catalogue/recipes/m/mashed-sweet-potatoes.md)
-- [Wassel](../../catalogue/recipes/w/wassel.md)
-- [Easy Orange Smoothie](../../catalogue/recipes/e/easy-orange-smoothie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

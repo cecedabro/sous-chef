@@ -69,8 +69,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/whole-wheat-bread](https://www.britannica.com/topic/whole-wheat-bread)
 
-## Recipes (3)
+## Recipes (4)
 
+- [Linzensalade](../../catalogue/recipes/nl/linzensalade.md)
 - [Jalapeno Eggs](../../catalogue/recipes/j/jalapeno-eggs.md)
 - [Cucumber Sprout Sandwich](../../catalogue/recipes/c/cucumber-sprout-sandwich.md)
 - [Meatloaf IV](../../catalogue/recipes/m/meatloaf-iv.md)

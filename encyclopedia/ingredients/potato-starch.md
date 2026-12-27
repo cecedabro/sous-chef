@@ -16,7 +16,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 8 recipes with potato starch have it, 21.9 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 8 recipes with potato starch have it, 20.8 times as often as by chance
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.68); not in our own recipes
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); in 1 of our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes
@@ -32,7 +32,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [japanese](../cuisines/japanese.md): in 3 of 38 recipes
+- [japanese](../cuisines/japanese.md): in 3 of 40 recipes
 
 ## Nutrition per 100 g
 

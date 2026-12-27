@@ -18,7 +18,7 @@ Carbonated soft drink. [Wikipedia](https://en.wikipedia.org/wiki/Cola) · [Neder
 
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
-- **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[tequila](../ingredients/tequila.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[steak sauce](../ingredients/steak-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -58,12 +58,14 @@ Cola (as-sold; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-175. A nutrient that is not listed is not known.
 
-## Recipes (4)
+## Recipes (6)
 
 - [Apple Crusted Ham](../../catalogue/recipes/a/apple-crusted-ham.md)
+- [Cuba libre](../../catalogue/recipes/nl/cuba-libre.md)
 - [Cola BBQ Sauce](../../catalogue/recipes/c/cola-bbq-sauce.md)
 - [Long Island Iced Tea](../../catalogue/recipes/l/long-island-iced-tea.md)
 - [Cola Cake](../../catalogue/recipes/c/cola-cake.md)
+- [Cola](../../catalogue/recipes/nl/cola.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

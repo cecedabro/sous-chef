@@ -28,11 +28,14 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
+- **[gruyère](../ingredients/gruyere.md)**: 3 of our 18 recipes with baguette have it, 64.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 18 recipes with baguette have it, 8.7 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 4 of our 18 recipes with baguette have it, 8.3 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 18 recipes with baguette have it, 4.1 times as often as by chance
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[fig jam](../ingredients/fig-jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[brie](../ingredients/brie.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[bourbon](../ingredients/bourbon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[gruyère](../ingredients/gruyere.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[goat cheese](../ingredients/goat-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
@@ -78,16 +81,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/baguette-bread](https://www.britannica.com/topic/baguette-bread)
 
-## Recipes (10)
+## Recipes (18)
 
+- [Pinchos](../../catalogue/recipes/nl/pinchos.md)
 - [Garlic Bread](../../catalogue/recipes/g/garlic-bread.md)
 - [Po' Boy](../../catalogue/recipes/p/po-boy.md)
 - [Cinnamon Croutons](../../catalogue/recipes/c/cinnamon-croutons.md)
 - [Garlic Croutons I](../../catalogue/recipes/g/garlic-croutons-i.md)
 - [Seafood Bruschetta](../../catalogue/recipes/s/seafood-bruschetta.md)
+- [Witlofsoep](../../catalogue/recipes/nl/witlofsoep.md)
 - [Cheese Spread on French Bread](../../catalogue/recipes/c/cheese-spread-on-french-bread.md)
-- [Fondue Neuchateloise](../../catalogue/recipes/f/fondue-neuchateloise.md)
-- [Beef Skewers with Baguette Slices](../../catalogue/recipes/b/beef-skewers-with-baguette-slices.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

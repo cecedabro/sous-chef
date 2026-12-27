@@ -24,18 +24,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cider](../ingredients/cider.md)**: 4 of our 60 recipes with apple have it, 35.0 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 4 of our 60 recipes with apple have it, 30.6 times as often as by chance
-- **[pear](../ingredients/pear.md)**: 3 of our 60 recipes with apple have it, 23.0 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 60 recipes with apple have it, 13.1 times as often as by chance
-- **[rum](../ingredients/rum.md)**: 3 of our 60 recipes with apple have it, 13.1 times as often as by chance
-- **[currant](../ingredients/currant.md)**: 3 of our 60 recipes with apple have it, 10.2 times as often as by chance
-- **[brandy](../ingredients/brandy.md)**: 3 of our 60 recipes with apple have it, 9.7 times as often as by chance
-- **[peach](../ingredients/peach.md)**: 3 of our 60 recipes with apple have it, 9.2 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 12 of our 60 recipes with apple have it, 8.6 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 7 of our 60 recipes with apple have it, 7.8 times as often as by chance
-- **[orange juice](../ingredients/orange-juice.md)**: 3 of our 60 recipes with apple have it, 7.7 times as often as by chance
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 60 recipes with apple have it, 5.9 times as often as by chance
+- **[cider](../ingredients/cider.md)**: 4 of our 79 recipes with apple have it, 30.7 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 4 of our 79 recipes with apple have it, 26.8 times as often as by chance
+- **[pear](../ingredients/pear.md)**: 3 of our 79 recipes with apple have it, 16.1 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 5 of our 79 recipes with apple have it, 11.7 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 79 recipes with apple have it, 11.5 times as often as by chance
+- **[peach](../ingredients/peach.md)**: 3 of our 79 recipes with apple have it, 7.7 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 15 of our 79 recipes with apple have it, 7.6 times as often as by chance
+- **[rum](../ingredients/rum.md)**: 3 of our 79 recipes with apple have it, 7.3 times as often as by chance
+- **[brandy](../ingredients/brandy.md)**: 3 of our 79 recipes with apple have it, 7.0 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 7 of our 79 recipes with apple have it, 6.5 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 4 of our 79 recipes with apple have it, 6.1 times as often as by chance
+- **[orange juice](../ingredients/orange-juice.md)**: 3 of our 79 recipes with apple have it, 5.6 times as often as by chance
 - **[calvados](../ingredients/calvados.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[carambola](../ingredients/carambola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -43,11 +43,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
-- [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md): 6 recipes
+- [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md): 7 recipes
+- [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 5 recipes
 - [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [lemon juice](../ingredients/lemon-juice.md): 5 recipes
 - [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [lemon zest](../ingredients/lemon-zest.md): 5 recipes
 - [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md): 5 recipes
-- [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 4 recipes
 - [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [walnut](../ingredients/walnut.md): 4 recipes
 
 ## Choosing and keeping
@@ -66,7 +66,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Apple), CC 
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 3 of 32 recipes
+- [dutch](../cuisines/dutch.md): in 5 of 50 recipes
+- [austrian](../cuisines/austrian.md): in 3 of 35 recipes
 
 ## Nutrition per 100 g
 
@@ -112,16 +113,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_541](http://aims.fao.org/aos/agrovoc/c_541) · [Britannica plant/apple-fruit-and-tree](https://www.britannica.com/plant/apple-fruit-and-tree) · [FoodOn 00002473](http://purl.obolibrary.org/obo/FOODON_00002473)
 
-## Recipes (60)
+## Recipes (79)
 
 - [Homemade Cider Vinegar](../../catalogue/recipes/h/homemade-cider-vinegar.md)
+- [Appelstroop](../../catalogue/recipes/nl/appelstroop.md)
 - [Baked Pork Chops](../../catalogue/recipes/b/baked-pork-chops.md)
 - [Chapman (Nigerian Party Drink)](../../catalogue/recipes/c/chapman-nigerian-party-drink.md)
 - [Charoset (Ashkenazi)](../../catalogue/recipes/c/charoset-ashkenazi.md)
 - [Homemade Applesauce](../../catalogue/recipes/h/homemade-applesauce.md)
 - [Microwave Applesauce](../../catalogue/recipes/m/microwave-applesauce.md)
-- [Simmering Tofu Stir-fry](../../catalogue/recipes/s/simmering-tofu-stir-fry.md)
-- [Swiss Pudding](../../catalogue/recipes/s/swiss-pudding.md)
+- [Appel-komkommersalade](../../catalogue/recipes/nl/appel-komkommersalade.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -16,10 +16,12 @@ decilitre: about 12.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 10 recipes with croutons have it, 14.5 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 10 recipes with croutons have it, 6.6 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 10 recipes with croutons have it, 1.9 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 3 of our 10 recipes with croutons have it, 1.5 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 13 recipes with croutons have it, 11.8 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 3 of our 13 recipes with croutons have it, 11.5 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 13 recipes with croutons have it, 10.5 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 13 recipes with croutons have it, 5.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with croutons have it, 3.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 4 of our 13 recipes with croutons have it, 1.6 times as often as by chance
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[anchovy paste](../ingredients/anchovy-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[anchovy](../ingredients/anchovy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -29,6 +31,10 @@ decilitre: about 12.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 Croutons may be purchased from a store or homemade, though the general consensus is that homemade croutons have better flavor. In terms of storage, croutons should be kept in an airtight container at room temperature. Croutons made with butter will go rancid sooner than those made with oil.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Crouton), CC BY-SA 4.0.
+
+## Cuisines that use it most
+
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -72,16 +78,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/crouton](https://www.britannica.com/topic/crouton)
 
-## Recipes (10)
+## Recipes (13)
 
 - [Soup alla Lombarda](../../catalogue/recipes/s/soup-alla-lombarda.md)
 - [Classic Salad](../../catalogue/recipes/c/classic-salad.md)
+- [Caesarsalade](../../catalogue/recipes/nl/caesarsalade.md)
 - [Parmesan Encrusted Tilapia](../../catalogue/recipes/p/parmesan-encrusted-tilapia.md)
 - [Italian Crispy Chicken](../../catalogue/recipes/i/italian-crispy-chicken.md)
 - [Crispy Santa Fe Chicken](../../catalogue/recipes/c/crispy-santa-fe-chicken.md)
+- [Gazpacho](../../catalogue/recipes/nl/gazpacho.md)
 - [Oven-Fried Chicken Breasts](../../catalogue/recipes/o/oven-fried-chicken-breasts.md)
-- [Cao lầu (Vietnamese Pork Noodles with Greens)](../../catalogue/recipes/c/cao-lau-vietnamese-pork-noodles-with-greens.md)
-- [Italian White Bean Soup](../../catalogue/recipes/i/italian-white-bean-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

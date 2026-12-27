@@ -16,18 +16,18 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Goes with
 
-- **[cottage cheese](../ingredients/cottage-cheese.md)**: 5 of our 28 recipes with ricotta have it, 43.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[mozzarella](../ingredients/mozzarella.md)**: 11 of our 28 recipes with ricotta have it, 28.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.62)
-- **[parmesan](../ingredients/parmesan.md)**: 12 of our 28 recipes with ricotta have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[basil](../ingredients/basil.md)**: 9 of our 28 recipes with ricotta have it, 13.1 times as often as by chance
-- **[spinach](../ingredients/spinach.md)**: 5 of our 28 recipes with ricotta have it, 11.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 6 of our 28 recipes with ricotta have it, 11.2 times as often as by chance
-- **[cream cheese](../ingredients/cream-cheese.md)**: 4 of our 28 recipes with ricotta have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[oregano](../ingredients/oregano.md)**: 6 of our 28 recipes with ricotta have it, 7.8 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 6 of our 28 recipes with ricotta have it, 5.8 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 28 recipes with ricotta have it, 4.8 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 20 of our 28 recipes with ricotta have it, 3.7 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 28 recipes with ricotta have it, 2.9 times as often as by chance
+- **[cottage cheese](../ingredients/cottage-cheese.md)**: 5 of our 29 recipes with ricotta have it, 48.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[mozzarella](../ingredients/mozzarella.md)**: 11 of our 29 recipes with ricotta have it, 28.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.62)
+- **[parmesan](../ingredients/parmesan.md)**: 12 of our 29 recipes with ricotta have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[spinach](../ingredients/spinach.md)**: 6 of our 29 recipes with ricotta have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[basil](../ingredients/basil.md)**: 10 of our 29 recipes with ricotta have it, 13.1 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 6 of our 29 recipes with ricotta have it, 10.0 times as often as by chance
+- **[cream cheese](../ingredients/cream-cheese.md)**: 4 of our 29 recipes with ricotta have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[oregano](../ingredients/oregano.md)**: 6 of our 29 recipes with ricotta have it, 7.2 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 6 of our 29 recipes with ricotta have it, 5.6 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 29 recipes with ricotta have it, 3.9 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 21 of our 29 recipes with ricotta have it, 3.7 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 29 recipes with ricotta have it, 3.0 times as often as by chance
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes
 - **[cannelloni](../ingredients/cannelloni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[shell pasta](../ingredients/shell-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
@@ -42,7 +42,7 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 10 of 138 recipes
+- [italian](../cuisines/italian.md): in 10 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -82,7 +82,7 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/ricotta](https://www.britannica.com/topic/ricotta) · [FoodOn 03302908](http://purl.obolibrary.org/obo/FOODON_03302908)
 
-## Recipes (28)
+## Recipes (29)
 
 - [Calzone](../../catalogue/recipes/c/calzone.md)
 - [Cannoli](../../catalogue/recipes/c/cannoli.md)

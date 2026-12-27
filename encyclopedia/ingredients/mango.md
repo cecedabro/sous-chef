@@ -16,16 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[red onion](../ingredients/red-onion.md)**: 4 of our 15 recipes with mango have it, 17.5 times as often as by chance
-- **[lime juice](../ingredients/lime-juice.md)**: 4 of our 15 recipes with mango have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[mint](../ingredients/mint.md)**: 3 of our 15 recipes with mango have it, 11.5 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 15 recipes with mango have it, 9.5 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 15 recipes with mango have it, 5.4 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 4 of our 15 recipes with mango have it, 4.4 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 4 of our 15 recipes with mango have it, 3.8 times as often as by chance
+- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 17 recipes with mango have it, 16.6 times as often as by chance
+- **[red onion](../ingredients/red-onion.md)**: 4 of our 17 recipes with mango have it, 15.8 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 17 recipes with mango have it, 14.7 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 4 of our 17 recipes with mango have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[mint](../ingredients/mint.md)**: 3 of our 17 recipes with mango have it, 10.1 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 17 recipes with mango have it, 9.1 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 17 recipes with mango have it, 5.1 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 4 of our 17 recipes with mango have it, 4.2 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 4 of our 17 recipes with mango have it, 3.6 times as often as by chance
 - **[papaya](../ingredients/papaya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
-- **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[passion fruit](../ingredients/passion-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[carambola](../ingredients/carambola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[lime](../ingredients/lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
@@ -49,7 +51,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mango), CC 
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 180 recipes
+- [indian](../cuisines/indian.md): in 3 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -95,7 +97,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/mango-plant-and-fruit](https://www.britannica.com/plant/mango-plant-and-fruit)
 
-## Recipes (15)
+## Recipes (17)
 
 - [Asian-Inspired Chicken Salad](../../catalogue/recipes/a/asian-inspired-chicken-salad.md)
 - [Fruit Ice Pops](../../catalogue/recipes/f/fruit-ice-pops.md)

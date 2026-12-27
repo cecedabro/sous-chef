@@ -28,18 +28,18 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[baking soda](../ingredients/baking-soda.md)**: 24 of our 42 recipes with buttermilk have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 42 recipes with buttermilk have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[baking powder](../ingredients/baking-powder.md)**: 16 of our 42 recipes with buttermilk have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 42 recipes with buttermilk have it, 5.7 times as often as by chance
-- **[ground ginger](../ingredients/ground-ginger.md)**: 3 of our 42 recipes with buttermilk have it, 4.4 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 13 of our 42 recipes with buttermilk have it, 4.3 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 31 of our 42 recipes with buttermilk have it, 3.8 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 15 of our 42 recipes with buttermilk have it, 3.2 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 20 of our 42 recipes with buttermilk have it, 2.4 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 42 recipes with buttermilk have it, 2.1 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 15 of our 42 recipes with buttermilk have it, 2.0 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 3 of our 42 recipes with buttermilk have it, 1.9 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 24 of our 45 recipes with buttermilk have it, 17.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 45 recipes with buttermilk have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[baking powder](../ingredients/baking-powder.md)**: 16 of our 45 recipes with buttermilk have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 45 recipes with buttermilk have it, 5.2 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 13 of our 45 recipes with buttermilk have it, 4.5 times as often as by chance
+- **[ground ginger](../ingredients/ground-ginger.md)**: 3 of our 45 recipes with buttermilk have it, 4.0 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 32 of our 45 recipes with buttermilk have it, 3.6 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 15 of our 45 recipes with buttermilk have it, 3.0 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 20 of our 45 recipes with buttermilk have it, 2.3 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 45 recipes with buttermilk have it, 2.1 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 45 recipes with buttermilk have it, 2.0 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 3 of our 45 recipes with buttermilk have it, 1.9 times as often as by chance
 - **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -57,7 +57,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Buttermilk)
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 18 of 463 recipes
+- [american](../cuisines/american.md): in 18 of 473 recipes
+- [indian](../cuisines/indian.md): in 3 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -103,16 +104,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/buttermilk](https://www.britannica.com/topic/buttermilk)
 
-## Recipes (42)
+## Recipes (45)
 
 - [Tvorog (Russian Farmer Cheese)](../../catalogue/recipes/t/tvorog-russian-farmer-cheese.md)
 - [Fried Chicken](../../catalogue/recipes/f/fried-chicken.md)
+- [Karnemelkse pap](../../catalogue/recipes/nl/karnemelkse-pap.md)
+- [Ayran](../../catalogue/recipes/nl/ayran.md)
 - [Fried Okra](../../catalogue/recipes/f/fried-okra.md)
 - [Southern Cornbread](../../catalogue/recipes/s/southern-cornbread.md)
 - [Whole Wheat Irish Soda Bread](../../catalogue/recipes/w/whole-wheat-irish-soda-bread.md)
 - [Scottish Wheat Bannock Bread](../../catalogue/recipes/s/scottish-wheat-bannock-bread.md)
-- [Soda Bread](../../catalogue/recipes/s/soda-bread.md)
-- [Banana Chocolate Chip Muffins](../../catalogue/recipes/b/banana-chocolate-chip-muffins.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

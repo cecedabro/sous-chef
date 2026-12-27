@@ -25,33 +25,33 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[watercress](../ingredients/watercress.md)**: 3 of our 886 recipes with onion have it, 4.1 times as often as by chance
-- **[lentil](../ingredients/lentil.md)**: 6 of our 886 recipes with onion have it, 4.1 times as often as by chance
-- **[chicken carcass](../ingredients/chicken-carcass.md)**: 3 of our 886 recipes with onion have it, 4.1 times as often as by chance
-- **[catfish](../ingredients/catfish.md)**: 3 of our 886 recipes with onion have it, 4.1 times as often as by chance
-- **[african eggplant](../ingredients/african-eggplant.md)**: 3 of our 886 recipes with onion have it, 4.1 times as often as by chance
-- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 886 recipes with onion have it, 4.1 times as often as by chance
-- **[scent leaf](../ingredients/scent-leaf.md)**: 5 of our 886 recipes with onion have it, 4.1 times as often as by chance
-- **[salt pork](../ingredients/salt-pork.md)**: 5 of our 886 recipes with onion have it, 4.1 times as often as by chance
-- **[lima bean](../ingredients/lima-bean.md)**: 5 of our 886 recipes with onion have it, 4.1 times as often as by chance
-- **[goat](../ingredients/goat.md)**: 7 of our 886 recipes with onion have it, 4.1 times as often as by chance
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 886 recipes with onion have it, 4.1 times as often as by chance
-- **[culantro](../ingredients/culantro.md)**: 4 of our 886 recipes with onion have it, 4.1 times as often as by chance
+- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 1055 recipes with onion have it, 4.0 times as often as by chance
+- **[tzatziki](../ingredients/tzatziki.md)**: 3 of our 1055 recipes with onion have it, 4.0 times as often as by chance
+- **[scent leaf](../ingredients/scent-leaf.md)**: 5 of our 1055 recipes with onion have it, 4.0 times as often as by chance
+- **[salt pork](../ingredients/salt-pork.md)**: 5 of our 1055 recipes with onion have it, 4.0 times as often as by chance
+- **[parboiled rice](../ingredients/parboiled-rice.md)**: 3 of our 1055 recipes with onion have it, 4.0 times as often as by chance
+- **[lima bean](../ingredients/lima-bean.md)**: 5 of our 1055 recipes with onion have it, 4.0 times as often as by chance
+- **[goat](../ingredients/goat.md)**: 7 of our 1055 recipes with onion have it, 4.0 times as often as by chance
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 1055 recipes with onion have it, 4.0 times as often as by chance
+- **[culantro](../ingredients/culantro.md)**: 4 of our 1055 recipes with onion have it, 4.0 times as often as by chance
+- **[chicken carcass](../ingredients/chicken-carcass.md)**: 3 of our 1055 recipes with onion have it, 4.0 times as often as by chance
+- **[catfish](../ingredients/catfish.md)**: 3 of our 1055 recipes with onion have it, 4.0 times as often as by chance
+- **[buckwheat](../ingredients/buckwheat.md)**: 3 of our 1055 recipes with onion have it, 4.0 times as often as by chance
 - **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
-- **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[speck](../ingredients/speck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 19 of our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 20 of our own recipes
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[dill seed](../ingredients/dill-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 104 of our own recipes
+- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 133 of our own recipes
 - **[dried mushroom](../ingredients/dried-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
 ## In spice mixes and flavour bases
 
-[Awaze](../mixes/w-awaze.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Curry paste](../mixes/w-curry-paste.md), [Epis](../mixes/w-epis.md), [Hawaij](../mixes/w-hawaij.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mirepoix](../mixes/w-mirepoix.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Seasoned Pepper](../mixes/s-seasoned-pepper.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Sofrito](../mixes/w-sofrito.md), [Tandoori masala](../mixes/w-tandoori-masala.md), [Vadouvan](../mixes/w-vadouvan.md), [Vegeta (condiment)](../mixes/w-vegeta-condiment.md)
+[Awaze](../mixes/w-awaze.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Curry paste](../mixes/w-curry-paste.md), [Epis](../mixes/w-epis.md), [Hawaij](../mixes/w-hawaij.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mirepoix](../mixes/w-mirepoix.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Niter kibbeh](../mixes/nl-niter-kibbeh.md), [Seasoned Pepper](../mixes/s-seasoned-pepper.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Sofrito](../mixes/w-sofrito.md), [Tandoori masala](../mixes/w-tandoori-masala.md), [Vadouvan](../mixes/w-vadouvan.md), [Vegeta (condiment)](../mixes/w-vegeta-condiment.md)
 
 ## Instead of it
 
@@ -59,10 +59,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 28 of 36 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 29 of 39 recipes
 - [egyptian](../cuisines/egyptian.md): in 12 of 26 recipes
-- [spanish](../cuisines/spanish.md): in 11 of 26 recipes
-- [austrian](../cuisines/austrian.md): in 13 of 32 recipes
+- [spanish](../cuisines/spanish.md): in 14 of 34 recipes
+- [austrian](../cuisines/austrian.md): in 14 of 35 recipes
 - [nigerian](../cuisines/nigerian.md): in 58 of 152 recipes
 
 ## Nutrition per 100 g
@@ -110,7 +110,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/onion-plant](https://www.britannica.com/plant/onion-plant) · [GBIF 2857697](https://www.gbif.org/species/2857697) · [NCBI taxonomy 4679](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4679) · [Plants For A Future Allium cepa](https://pfaf.org/user/Plant.aspx?LatinName=Allium%20cepa) · [World Flora Online wfo-0000755919](https://www.worldfloraonline.org/taxon/wfo-0000755919)
 
-## Recipes (886)
+## Recipes (1055)
 
 - [Sausage Sizzle](../../catalogue/recipes/s/sausage-sizzle.md)
 - [Gravy Cakes (Hartshorne)](../../catalogue/recipes/g/gravy-cakes-hartshorne.md)

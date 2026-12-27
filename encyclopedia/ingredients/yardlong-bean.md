@@ -65,8 +65,9 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [GBIF 3911281](https://www.gbif.org/species/3911281) · [NCBI taxonomy 138955](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=138955) · [World Flora Online wfo-0000189557](https://www.worldfloraonline.org/taxon/wfo-0000189557)
 
-## Recipes (1)
+## Recipes (2)
 
+- [Kousenband voor Surinaamse roti](../../catalogue/recipes/nl/kousenband-voor-surinaamse-roti.md)
 - [Sayur Asem (Indonesian Tamarind Vegetable Soup)](../../catalogue/recipes/s/sayur-asem-indonesian-tamarind-vegetable-soup.md)
 
 ---

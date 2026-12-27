@@ -55,8 +55,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/quince](https://www.britannica.com/plant/quince) · [GBIF 5362215](https://www.gbif.org/species/5362215) · [NCBI taxonomy 36610](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=36610) · [Plants For A Future Cydonia oblonga](https://pfaf.org/user/Plant.aspx?LatinName=Cydonia%20oblonga) · [World Flora Online wfo-0001011708](https://www.worldfloraonline.org/taxon/wfo-0001011708)
 
-## Recipes (1)
+## Recipes (2)
 
+- [Kweeperengelei](../../catalogue/recipes/nl/kweeperengelei.md)
 - [Quince Pudding](../../catalogue/recipes/q/quince-pudding.md)
 
 ---

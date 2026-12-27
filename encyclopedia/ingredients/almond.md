@@ -20,18 +20,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[pistachio](../ingredients/pistachio.md)**: 12 of our 55 recipes with almond have it, 44.5 times as often as by chance
-- **[sultana](../ingredients/sultana.md)**: 3 of our 55 recipes with almond have it, 33.4 times as often as by chance
-- **[cashew](../ingredients/cashew.md)**: 7 of our 55 recipes with almond have it, 19.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[currant](../ingredients/currant.md)**: 5 of our 55 recipes with almond have it, 18.6 times as often as by chance
-- **[date](../ingredients/date.md)**: 5 of our 55 recipes with almond have it, 17.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[rosewater](../ingredients/rosewater.md)**: 3 of our 55 recipes with almond have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[brandy](../ingredients/brandy.md)**: 3 of our 55 recipes with almond have it, 10.5 times as often as by chance
-- **[ghee](../ingredients/ghee.md)**: 8 of our 55 recipes with almond have it, 8.2 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 10 of our 55 recipes with almond have it, 7.9 times as often as by chance
-- **[saffron](../ingredients/saffron.md)**: 3 of our 55 recipes with almond have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[maple syrup](../ingredients/maple-syrup.md)**: 3 of our 55 recipes with almond have it, 7.2 times as often as by chance
-- **[orange](../ingredients/orange.md)**: 3 of our 55 recipes with almond have it, 5.7 times as often as by chance
+- **[pistachio](../ingredients/pistachio.md)**: 12 of our 57 recipes with almond have it, 47.0 times as often as by chance
+- **[sultana](../ingredients/sultana.md)**: 3 of our 57 recipes with almond have it, 37.2 times as often as by chance
+- **[cashew](../ingredients/cashew.md)**: 7 of our 57 recipes with almond have it, 21.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[date](../ingredients/date.md)**: 5 of our 57 recipes with almond have it, 19.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[currant](../ingredients/currant.md)**: 5 of our 57 recipes with almond have it, 16.2 times as often as by chance
+- **[rosewater](../ingredients/rosewater.md)**: 3 of our 57 recipes with almond have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[brandy](../ingredients/brandy.md)**: 3 of our 57 recipes with almond have it, 9.7 times as often as by chance
+- **[ghee](../ingredients/ghee.md)**: 8 of our 57 recipes with almond have it, 9.2 times as often as by chance
+- **[maple syrup](../ingredients/maple-syrup.md)**: 3 of our 57 recipes with almond have it, 8.0 times as often as by chance
+- **[saffron](../ingredients/saffron.md)**: 3 of our 57 recipes with almond have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[raisin](../ingredients/raisin.md)**: 10 of our 57 recipes with almond have it, 7.0 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 6 of our 57 recipes with almond have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -68,7 +68,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Almond), CC
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 4 of 26 recipes
-- [indian](../cuisines/indian.md): in 9 of 180 recipes
+- [indian](../cuisines/indian.md): in 9 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -114,16 +114,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 3020980](https://www.gbif.org/species/3020980) · [World Flora Online wfo-0001015846](https://www.worldfloraonline.org/taxon/wfo-0001015846)
 
-## Recipes (55)
+## Recipes (57)
 
 - [Almond Milk II](../../catalogue/recipes/a/almond-milk-ii.md)
 - [Almond Gambols](../../catalogue/recipes/a/almond-gambols.md)
 - [Candied Almonds (Brända mandlar)](../../catalogue/recipes/c/candied-almonds-branda-mandlar.md)
+- [Marsepein](../../catalogue/recipes/nl/marsepein.md)
 - [Almond-Cowitch Matcha Smoothie](../../catalogue/recipes/a/almond-cowitch-matcha-smoothie.md)
 - [Almond Milk I](../../catalogue/recipes/a/almond-milk-i.md)
 - [Kulfi (South Asian Frozen Custard)](../../catalogue/recipes/k/kulfi-south-asian-frozen-custard.md)
 - [Nutty Brownie Bars](../../catalogue/recipes/n/nutty-brownie-bars.md)
-- [Sharbat bil Loz](../../catalogue/recipes/s/sharbat-bil-loz.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

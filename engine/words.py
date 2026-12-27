@@ -16,7 +16,7 @@ def singles(word):
     for end in ("'s", 'tjes', 'pjes', 'jes', 'etjes', 'tje', 'pje', 'je', 'eren', 'en', 'n', 's'):
         if word.endswith(end) and len(word) > len(end) + 1:
             out.append(word[:-len(end)])
-    for w in out[:]:
+    for w in filter(None, out[:]):
         if re.search(r'([bdfgklmnprst])\1$', w):                                       # kippen -> kip
             out.append(w[:-1])
         if w[-1] in 'vz':                                                              # druiv -> druif

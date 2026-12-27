@@ -4,13 +4,13 @@
 
 ## Goes with
 
-- **[baking soda](../ingredients/baking-soda.md)**: 6 of our 8 recipes with pumpkin puree have it, 21.0 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 8 recipes with pumpkin puree have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[cloves](../ingredients/cloves.md)**: 3 of our 8 recipes with pumpkin puree have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 8 recipes with pumpkin puree have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 8 recipes with pumpkin puree have it, 6.2 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 7 of our 8 recipes with pumpkin puree have it, 4.5 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 7 of our 8 recipes with pumpkin puree have it, 4.4 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 6 of our 8 recipes with pumpkin puree have it, 24.3 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 8 recipes with pumpkin puree have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[cloves](../ingredients/cloves.md)**: 3 of our 8 recipes with pumpkin puree have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 8 recipes with pumpkin puree have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 8 recipes with pumpkin puree have it, 7.0 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 7 of our 8 recipes with pumpkin puree have it, 4.5 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 7 of our 8 recipes with pumpkin puree have it, 4.4 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 8 recipes with pumpkin puree have it, 2.8 times as often as by chance
 - **[pumpkin pie spice](../ingredients/pumpkin-pie-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); not in our own recipes
 - **[ground ginger](../ingredients/ground-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -26,7 +26,7 @@
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 463 recipes
+- [american](../cuisines/american.md): in 4 of 473 recipes
 
 ## Nutrition per 100 g
 

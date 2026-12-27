@@ -4,7 +4,7 @@
 
 ## Goes with
 
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 6 recipes with mexican oregano have it, 12.1 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 6 recipes with mexican oregano have it, 11.4 times as often as by chance
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
 - **[guajillo chile](../ingredients/guajillo-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[pasilla chile](../ingredients/pasilla-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -24,7 +24,7 @@
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 4 of 57 recipes
+- [mexican](../cuisines/mexican.md): in 4 of 68 recipes
 
 ## Nutrition per 100 g
 

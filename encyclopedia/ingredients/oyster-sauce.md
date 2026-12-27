@@ -18,17 +18,17 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 4 of our 10 recipes with oyster sauce have it, 98.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[pickle](../ingredients/pickle.md)**: 3 of our 10 recipes with oyster sauce have it, 64.8 times as often as by chance
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 10 recipes with oyster sauce have it, 64.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 10 recipes with oyster sauce have it, 24.0 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 3 of our 10 recipes with oyster sauce have it, 20.8 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 10 recipes with oyster sauce have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 10 recipes with oyster sauce have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[chicken](../ingredients/chicken.md)**: 3 of our 10 recipes with oyster sauce have it, 8.7 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 10 recipes with oyster sauce have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[rice](../ingredients/rice.md)**: 3 of our 10 recipes with oyster sauce have it, 7.5 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 10 recipes with oyster sauce have it, 3.6 times as often as by chance
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 4 of our 10 recipes with oyster sauce have it, 113.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 10 recipes with oyster sauce have it, 74.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[pickle](../ingredients/pickle.md)**: 3 of our 10 recipes with oyster sauce have it, 50.9 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 10 recipes with oyster sauce have it, 24.9 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 10 recipes with oyster sauce have it, 19.0 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 10 recipes with oyster sauce have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 10 recipes with oyster sauce have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 10 recipes with oyster sauce have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[chicken](../ingredients/chicken.md)**: 3 of our 10 recipes with oyster sauce have it, 9.4 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 10 recipes with oyster sauce have it, 7.1 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 10 recipes with oyster sauce have it, 3.4 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 10 recipes with oyster sauce have it, 2.8 times as often as by chance
 - **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
@@ -53,7 +53,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 29 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 35 recipes
 
 ## Nutrition per 100 g
 

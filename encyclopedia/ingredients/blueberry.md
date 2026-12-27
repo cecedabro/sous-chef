@@ -16,8 +16,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 6 recipes with blueberry have it, 6.9 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 5 of our 6 recipes with blueberry have it, 4.2 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 6 recipes with blueberry have it, 7.8 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 5 of our 6 recipes with blueberry have it, 4.3 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 4 of our 6 recipes with blueberry have it, 3.4 times as often as by chance
 - **[raspberry](../ingredients/raspberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
 - **[blackberry](../ingredients/blackberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
@@ -46,7 +46,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Blueberry),
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 

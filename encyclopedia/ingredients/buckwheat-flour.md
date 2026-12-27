@@ -16,6 +16,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
+- **[egg](../ingredients/egg.md)**: 3 of our 6 recipes with buckwheat flour have it, 2.5 times as often as by chance
 - **[glutinous rice flour](../ingredients/glutinous-rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -68,10 +69,13 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (3)
+## Recipes (6)
 
 - [Buckwheat Crêpes](../../catalogue/recipes/b/buckwheat-crepes.md)
+- [Balkenbrij](../../catalogue/recipes/nl/balkenbrij.md)
+- [Boekweitkoek](../../catalogue/recipes/nl/boekweitkoek.md)
 - [Scottish Porridge](../../catalogue/recipes/s/scottish-porridge.md)
+- [Poffertjes](../../catalogue/recipes/nl/poffertjes.md)
 - [Buckwheat Ginger Banana Cake with Chocolate](../../catalogue/recipes/b/buckwheat-ginger-banana-cake-with-chocolate.md)
 
 ---

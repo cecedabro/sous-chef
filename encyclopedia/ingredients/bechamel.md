@@ -65,11 +65,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [FoodOn 00003259](http://purl.obolibrary.org/obo/FOODON_00003259)
 
-## Recipes (4)
+## Recipes (5)
 
 - [Soup alla Lombarda](../../catalogue/recipes/s/soup-alla-lombarda.md)
 - [Neapolitan Soup](../../catalogue/recipes/n/neapolitan-soup.md)
 - [Cauliflower Cheese](../../catalogue/recipes/c/cauliflower-cheese.md)
+- [Moussaka](../../catalogue/recipes/nl/moussaka.md)
 - [Traditional Lasagne](../../catalogue/recipes/t/traditional-lasagne.md)
 
 ---

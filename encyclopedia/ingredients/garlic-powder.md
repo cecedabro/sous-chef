@@ -16,39 +16,39 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[onion powder](../ingredients/onion-powder.md)**: 19 of our 112 recipes with garlic powder have it, 24.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.74)
-- **[hickory smoke powder](../ingredients/hickory-smoke-powder.md)**: 3 of our 112 recipes with garlic powder have it, 16.4 times as often as by chance
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 6 of our 112 recipes with garlic powder have it, 16.4 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 7 of our 112 recipes with garlic powder have it, 13.5 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 112 recipes with garlic powder have it, 12.1 times as often as by chance
-- **[savory](../ingredients/savory.md)**: 3 of our 112 recipes with garlic powder have it, 10.9 times as often as by chance
-- **[celery seed](../ingredients/celery-seed.md)**: 3 of our 112 recipes with garlic powder have it, 8.9 times as often as by chance
-- **[italian seasoning](../ingredients/italian-seasoning.md)**: 4 of our 112 recipes with garlic powder have it, 8.2 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 10 of our 112 recipes with garlic powder have it, 6.8 times as often as by chance
-- **[chile flakes](../ingredients/chile-flakes.md)**: 11 of our 112 recipes with garlic powder have it, 6.3 times as often as by chance
-- **[marjoram](../ingredients/marjoram.md)**: 4 of our 112 recipes with garlic powder have it, 6.2 times as often as by chance
-- **[sage](../ingredients/sage.md)**: 3 of our 112 recipes with garlic powder have it, 6.2 times as often as by chance
+- **[onion powder](../ingredients/onion-powder.md)**: 20 of our 113 recipes with garlic powder have it, 28.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.74)
+- **[hickory smoke powder](../ingredients/hickory-smoke-powder.md)**: 3 of our 113 recipes with garlic powder have it, 18.8 times as often as by chance
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 6 of our 113 recipes with garlic powder have it, 18.8 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 7 of our 113 recipes with garlic powder have it, 15.4 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 113 recipes with garlic powder have it, 13.8 times as often as by chance
+- **[celery seed](../ingredients/celery-seed.md)**: 3 of our 113 recipes with garlic powder have it, 10.2 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 10 of our 113 recipes with garlic powder have it, 7.8 times as often as by chance
+- **[italian seasoning](../ingredients/italian-seasoning.md)**: 4 of our 113 recipes with garlic powder have it, 7.5 times as often as by chance
+- **[chile flakes](../ingredients/chile-flakes.md)**: 11 of our 113 recipes with garlic powder have it, 7.0 times as often as by chance
+- **[savory](../ingredients/savory.md)**: 3 of our 113 recipes with garlic powder have it, 6.6 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 18 of our 113 recipes with garlic powder have it, 6.3 times as often as by chance
+- **[sage](../ingredients/sage.md)**: 3 of our 113 recipes with garlic powder have it, 6.3 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[pork shoulder](../ingredients/pork-shoulder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## In threes
 
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [paprika](../ingredients/paprika.md): 17 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [paprika](../ingredients/paprika.md): 18 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [smoked paprika](../ingredients/smoked-paprika.md): 12 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [rosemary](../ingredients/rosemary.md): 10 recipes
 - [garlic powder](../ingredients/garlic-powder.md) + [rosemary](../ingredients/rosemary.md) + [smoked paprika](../ingredients/smoked-paprika.md): 9 recipes
 - [apple cider vinegar](../ingredients/apple-cider-vinegar.md) + [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md): 8 recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [lemon pepper](../ingredients/lemon-pepper.md): 6 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [onion powder](../ingredients/onion-powder.md): 7 recipes
 
 ## In spice mixes and flavour bases
 
-[Barbecue Rub](../mixes/b-barbecue-rub.md), [Chili Powder I](../mixes/c-chili-powder-i.md), [Chop Rub](../mixes/c-chop-rub.md), [Firecracker Rub](../mixes/f-firecracker-rub.md), [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Garlic salt](../mixes/w-garlic-salt.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Pork Marinade](../mixes/p-pork-marinade.md), [Poultry Shake](../mixes/p-poultry-shake.md), [Rib Rub](../mixes/r-rib-rub.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md), [Seasoned Pepper](../mixes/s-seasoned-pepper.md), [Seasoned Salt I](../mixes/s-seasoned-salt-i.md), [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md), [Steak Rub](../mixes/s-steak-rub.md)
+[Barbecue Rub](../mixes/b-barbecue-rub.md), [Cajunkruiden](../mixes/nl-cajunkruiden.md), [Chili Powder I](../mixes/c-chili-powder-i.md), [Chop Rub](../mixes/c-chop-rub.md), [Firecracker Rub](../mixes/f-firecracker-rub.md), [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Garlic salt](../mixes/w-garlic-salt.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Pork Marinade](../mixes/p-pork-marinade.md), [Poultry Shake](../mixes/p-poultry-shake.md), [Rib Rub](../mixes/r-rib-rub.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md), [Seasoned Pepper](../mixes/s-seasoned-pepper.md), [Seasoned Salt I](../mixes/s-seasoned-salt-i.md), [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md), [Steak Rub](../mixes/s-steak-rub.md)
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 29 of 463 recipes
-- [italian](../cuisines/italian.md): in 7 of 138 recipes
+- [american](../cuisines/american.md): in 30 of 473 recipes
+- [italian](../cuisines/italian.md): in 7 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -90,7 +90,7 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (112)
+## Recipes (113)
 
 - [Garlic Croutons II](../../catalogue/recipes/g/garlic-croutons-ii.md)
 - [Air Fried Zucchini](../../catalogue/recipes/a/air-fried-zucchini.md)

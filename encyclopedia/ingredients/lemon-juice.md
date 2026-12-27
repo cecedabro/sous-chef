@@ -24,26 +24,26 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[arugula](../ingredients/arugula.md)**: 3 of our 277 recipes with lemon juice have it, 8.0 times as often as by chance
-- **[tapioca starch](../ingredients/tapioca-starch.md)**: 3 of our 277 recipes with lemon juice have it, 6.6 times as often as by chance
-- **[bulgur](../ingredients/bulgur.md)**: 4 of our 277 recipes with lemon juice have it, 6.6 times as often as by chance
-- **[phyllo dough](../ingredients/phyllo-dough.md)**: 3 of our 277 recipes with lemon juice have it, 5.0 times as often as by chance
-- **[horseradish](../ingredients/horseradish.md)**: 3 of our 277 recipes with lemon juice have it, 5.0 times as often as by chance
-- **[tahini](../ingredients/tahini.md)**: 4 of our 277 recipes with lemon juice have it, 4.4 times as often as by chance
-- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 277 recipes with lemon juice have it, 4.0 times as often as by chance
-- **[feta](../ingredients/feta.md)**: 5 of our 277 recipes with lemon juice have it, 3.9 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 9 of our 277 recipes with lemon juice have it, 3.7 times as often as by chance
-- **[raspberry](../ingredients/raspberry.md)**: 3 of our 277 recipes with lemon juice have it, 3.6 times as often as by chance
-- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 277 recipes with lemon juice have it, 3.6 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 14 of our 277 recipes with lemon juice have it, 3.5 times as often as by chance
+- **[arugula](../ingredients/arugula.md)**: 4 of our 315 recipes with lemon juice have it, 7.7 times as often as by chance
+- **[tapioca starch](../ingredients/tapioca-starch.md)**: 3 of our 315 recipes with lemon juice have it, 6.7 times as often as by chance
+- **[bulgur](../ingredients/bulgur.md)**: 4 of our 315 recipes with lemon juice have it, 6.7 times as often as by chance
+- **[tahini](../ingredients/tahini.md)**: 5 of our 315 recipes with lemon juice have it, 5.2 times as often as by chance
+- **[pita bread](../ingredients/pita-bread.md)**: 3 of our 315 recipes with lemon juice have it, 5.0 times as often as by chance
+- **[phyllo dough](../ingredients/phyllo-dough.md)**: 3 of our 315 recipes with lemon juice have it, 5.0 times as often as by chance
+- **[raspberry](../ingredients/raspberry.md)**: 4 of our 315 recipes with lemon juice have it, 4.1 times as often as by chance
+- **[horseradish](../ingredients/horseradish.md)**: 3 of our 315 recipes with lemon juice have it, 4.0 times as often as by chance
+- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 315 recipes with lemon juice have it, 4.0 times as often as by chance
+- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 315 recipes with lemon juice have it, 3.7 times as often as by chance
+- **[fennel](../ingredients/fennel.md)**: 3 of our 315 recipes with lemon juice have it, 3.7 times as often as by chance
+- **[garam masala](../ingredients/garam-masala.md)**: 9 of our 315 recipes with lemon juice have it, 3.6 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 5 of our own recipes
 
 ## In threes
 
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [lemon juice](../ingredients/lemon-juice.md): 21 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [lemon juice](../ingredients/lemon-juice.md): 23 recipes
 - [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [lemon juice](../ingredients/lemon-juice.md): 19 recipes
 - [cumin](../ingredients/cumin.md) + [lemon juice](../ingredients/lemon-juice.md) + [paprika](../ingredients/paprika.md): 19 recipes
-- [cilantro](../ingredients/cilantro.md) + [lemon juice](../ingredients/lemon-juice.md) + [parsley](../ingredients/parsley.md): 17 recipes
+- [cilantro](../ingredients/cilantro.md) + [lemon juice](../ingredients/lemon-juice.md) + [parsley](../ingredients/parsley.md): 18 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [lemon juice](../ingredients/lemon-juice.md) + [paprika](../ingredients/paprika.md): 15 recipes
 - [cumin](../ingredients/cumin.md) + [lemon juice](../ingredients/lemon-juice.md) + [parsley](../ingredients/parsley.md): 15 recipes
 
@@ -54,7 +54,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 11 of 26 recipes
-- [ethiopian](../cuisines/ethiopian.md): in 10 of 36 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 10 of 39 recipes
+- [greek](../cuisines/greek.md): in 7 of 30 recipes
+- [german](../cuisines/german.md): in 4 of 26 recipes
 
 ## Nutrition per 100 g
 
@@ -97,16 +99,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (277)
+## Recipes (315)
 
 - [Lemon Popsicle](../../catalogue/recipes/l/lemon-popsicle.md)
 - [Lemonade](../../catalogue/recipes/l/lemonade.md)
 - [Mazagran (Algerian Iced Coffee)](../../catalogue/recipes/m/mazagran-algerian-iced-coffee.md)
+- [Vruchtenbowl](../../catalogue/recipes/nl/vruchtenbowl.md)
+- [Vruchtensalade](../../catalogue/recipes/nl/vruchtensalade.md)
 - [Pimento Cheese Spread II](../../catalogue/recipes/p/pimento-cheese-spread-ii.md)
 - [Apple Stuffed Pork Chops](../../catalogue/recipes/a/apple-stuffed-pork-chops.md)
 - [Beer and Rye Bread Porridge (Øllebrød)](../../catalogue/recipes/b/beer-and-rye-bread-porridge-llebrd.md)
-- [Corn Bread Fish](../../catalogue/recipes/c/corn-bread-fish.md)
-- [Crème Saint-Honoré](../../catalogue/recipes/c/creme-saint-honore.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

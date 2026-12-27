@@ -16,42 +16,42 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[golden syrup](../ingredients/golden-syrup.md)**: 3 of our 60 recipes with ground ginger have it, 16.7 times as often as by chance
-- **[pumpkin](../ingredients/pumpkin.md)**: 4 of our 60 recipes with ground ginger have it, 15.3 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 7 of our 60 recipes with ground ginger have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[okra](../ingredients/okra.md)**: 4 of our 60 recipes with ground ginger have it, 9.1 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 14 of our 60 recipes with ground ginger have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 3 of our 60 recipes with ground ginger have it, 7.7 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 60 recipes with ground ginger have it, 6.3 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 7 of our 60 recipes with ground ginger have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[stock](../ingredients/stock.md)**: 5 of our 60 recipes with ground ginger have it, 6.0 times as often as by chance
-- **[allspice](../ingredients/allspice.md)**: 4 of our 60 recipes with ground ginger have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[palm oil](../ingredients/palm-oil.md)**: 6 of our 60 recipes with ground ginger have it, 5.2 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 23 of our 60 recipes with ground ginger have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[anise](../ingredients/anise.md)**: 4 of our 71 recipes with ground ginger have it, 18.4 times as often as by chance
+- **[golden syrup](../ingredients/golden-syrup.md)**: 3 of our 71 recipes with ground ginger have it, 16.3 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 5 of our 71 recipes with ground ginger have it, 12.4 times as often as by chance
+- **[sambal](../ingredients/sambal.md)**: 6 of our 71 recipes with ground ginger have it, 11.6 times as often as by chance
+- **[molasses](../ingredients/molasses.md)**: 7 of our 71 recipes with ground ginger have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[okra](../ingredients/okra.md)**: 4 of our 71 recipes with ground ginger have it, 8.8 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 71 recipes with ground ginger have it, 8.5 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 3 of our 71 recipes with ground ginger have it, 7.5 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 15 of our 71 recipes with ground ginger have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[cardamom](../ingredients/cardamom.md)**: 8 of our 71 recipes with ground ginger have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 71 recipes with ground ginger have it, 6.1 times as often as by chance
+- **[allspice](../ingredients/allspice.md)**: 5 of our 71 recipes with ground ginger have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[pumpkin puree](../ingredients/pumpkin-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[dill seed](../ingredients/dill-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[mace](../ingredients/mace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[mace](../ingredients/mace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## In threes
 
-- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [ground ginger](../ingredients/ground-ginger.md): 11 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [ground ginger](../ingredients/ground-ginger.md): 7 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [ground ginger](../ingredients/ground-ginger.md): 12 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [ground ginger](../ingredients/ground-ginger.md): 9 recipes
+- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [ground ginger](../ingredients/ground-ginger.md): 7 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [ground ginger](../ingredients/ground-ginger.md) + [nutmeg](../ingredients/nutmeg.md): 7 recipes
 - [ground ginger](../ingredients/ground-ginger.md) + [paprika](../ingredients/paprika.md) + [tomato](../ingredients/tomato.md): 7 recipes
-- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [ground ginger](../ingredients/ground-ginger.md): 6 recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [ground ginger](../ingredients/ground-ginger.md) + [tomato](../ingredients/tomato.md): 6 recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [ground ginger](../ingredients/ground-ginger.md) + [tomato paste](../ingredients/tomato-paste.md): 6 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [ground ginger](../ingredients/ground-ginger.md) + [paprika](../ingredients/paprika.md): 6 recipes
 
 ## In spice mixes and flavour bases
 
-[Chaat masala](../mixes/w-chaat-masala.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Quatre épices](../mixes/w-quatre-epices.md)
+[Chaat masala](../mixes/w-chaat-masala.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Quatre épices](../mixes/w-quatre-epices.md), [Speculaaskruiden](../mixes/nl-speculaaskruiden.md)
 
 ## Cuisines that use it most
 
 - [nigerian](../cuisines/nigerian.md): in 5 of 152 recipes
-- [indian](../cuisines/indian.md): in 5 of 180 recipes
+- [indian](../cuisines/indian.md): in 5 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -93,7 +93,7 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (60)
+## Recipes (71)
 
 - [Switchel (Ginger Water)](../../catalogue/recipes/s/switchel-ginger-water.md)
 - [Ginger Biscuits](../../catalogue/recipes/g/ginger-biscuits.md)
@@ -102,7 +102,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Quince Pudding](../../catalogue/recipes/q/quince-pudding.md)
 - [Soy Ginger Barbecue Sauce](../../catalogue/recipes/s/soy-ginger-barbecue-sauce.md)
 - [Nigerian Barbecued Chicken Wings](../../catalogue/recipes/n/nigerian-barbecued-chicken-wings.md)
-- [Spicy Chickpea Soup](../../catalogue/recipes/s/spicy-chickpea-soup.md)
+- [Tofu voor Surinaamse roti](../../catalogue/recipes/nl/tofu-voor-surinaamse-roti.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

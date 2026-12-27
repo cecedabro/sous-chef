@@ -28,14 +28,14 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Goes with
 
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 5 recipes with quark have it, 25.1 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 4 of our 5 recipes with quark have it, 4.1 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 4 of our 5 recipes with quark have it, 4.1 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 9 recipes with quark have it, 14.4 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 5 of our 9 recipes with quark have it, 2.8 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 4 of our 9 recipes with quark have it, 2.3 times as often as by chance
 - **[vanilla sugar](../ingredients/vanilla-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 4 of 32 recipes
+- [austrian](../cuisines/austrian.md): in 4 of 35 recipes
 
 ## Nutrition per 100 g
 
@@ -77,13 +77,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (5)
+## Recipes (9)
 
+- [Bananenvla](../../catalogue/recipes/nl/bananenvla.md)
+- [Kwarktaart met bosbessen](../../catalogue/recipes/nl/kwarktaart-met-bosbessen.md)
+- [Knoflooksaus op kwarkbasis](../../catalogue/recipes/nl/knoflooksaus-op-kwarkbasis.md)
 - [Pastries Filled with Jam (Marmeladetascherl)](../../catalogue/recipes/p/pastries-filled-with-jam-marmeladetascherl.md)
 - [Strawberry Dumplings](../../catalogue/recipes/s/strawberry-dumplings.md)
 - [Austrian Apricot Dumplings (Marillenknödel)](../../catalogue/recipes/a/austrian-apricot-dumplings-marillenknodel.md)
+- [Zaadjestaart](../../catalogue/recipes/nl/zaadjestaart.md)
 - [Holzknechtnocken with Strawberry Curd au Gratin](../../catalogue/recipes/h/holzknechtnocken-with-strawberry-curd-au-gratin.md)
-- [Prekmurska Gibanica (Slovenian Layered Strudel Cake)](../../catalogue/recipes/p/prekmurska-gibanica-slovenian-layered-strudel-cake.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

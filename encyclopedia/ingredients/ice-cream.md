@@ -29,9 +29,12 @@ vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.y
 
 ## Goes with
 
-- **[whipped cream](../ingredients/whipped-cream.md)**: 5 of our 15 recipes with ice cream have it, 55.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[banana](../ingredients/banana.md)**: 4 of our 15 recipes with ice cream have it, 16.6 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 15 recipes with ice cream have it, 2.7 times as often as by chance
+- **[whipped cream](../ingredients/whipped-cream.md)**: 5 of our 18 recipes with ice cream have it, 53.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[strawberry](../ingredients/strawberry.md)**: 3 of our 18 recipes with ice cream have it, 21.4 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 5 of our 18 recipes with ice cream have it, 18.1 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 3 of our 18 recipes with ice cream have it, 9.5 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 18 recipes with ice cream have it, 2.6 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 18 recipes with ice cream have it, 2.2 times as often as by chance
 - **[chocolate syrup](../ingredients/chocolate-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[chocolate milk](../ingredients/chocolate-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[malted milk powder](../ingredients/malted-milk-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
@@ -82,7 +85,7 @@ Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sou
 
 [Britannica topic/ice-cream](https://www.britannica.com/topic/ice-cream) · [FoodOn 00004500](http://purl.obolibrary.org/obo/FOODON_00004500)
 
-## Recipes (15)
+## Recipes (18)
 
 - [Oreo Pie](../../catalogue/recipes/o/oreo-pie.md)
 - [Yoda Soda](../../catalogue/recipes/y/yoda-soda.md)

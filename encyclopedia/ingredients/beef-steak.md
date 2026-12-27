@@ -25,8 +25,10 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 8 of our 13 recipes with beef steak have it, 3.9 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[rice](../ingredients/rice.md)**: 3 of our 17 recipes with beef steak have it, 4.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 8 of our 17 recipes with beef steak have it, 3.2 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 17 recipes with beef steak have it, 2.9 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[port](../ingredients/port.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[cognac](../ingredients/cognac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
@@ -75,16 +77,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (13)
+## Recipes (17)
 
 - [Pan-fried Beef Steak](../../catalogue/recipes/p/pan-fried-beef-steak.md)
 - [Steak Sandwiches](../../catalogue/recipes/s/steak-sandwiches.md)
+- [Biefstuk](../../catalogue/recipes/nl/biefstuk.md)
 - [Broiled Sirloin Steak](../../catalogue/recipes/b/broiled-sirloin-steak.md)
 - [Blackened Sirloin](../../catalogue/recipes/b/blackened-sirloin.md)
 - [Grilled Sirloin Steak](../../catalogue/recipes/g/grilled-sirloin-steak.md)
+- [Duitse biefstuk](../../catalogue/recipes/nl/duitse-biefstuk.md)
 - [Beef Tenderloin Steak](../../catalogue/recipes/b/beef-tenderloin-steak.md)
-- [Char-Broiled Sirloin Steak with Cabernet Butter Sauce](../../catalogue/recipes/c/char-broiled-sirloin-steak-with-cabernet-butter-sauce.md)
-- [Pabellón Criollo (Venezuelan Rice and Beans with Steak)](../../catalogue/recipes/p/pabellon-criollo-venezuelan-rice-and-beans-with-steak.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

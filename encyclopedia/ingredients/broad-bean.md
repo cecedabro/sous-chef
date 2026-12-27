@@ -12,7 +12,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 5 recipes with broad bean have it, 6.4 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 4 of our 7 recipes with broad bean have it, 6.5 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 7 recipes with broad bean have it, 5.7 times as often as by chance
 - **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -23,7 +24,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[asparagus](../ingredients/asparagus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[sea bass](../ingredients/sea-bass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[artichoke](../ingredients/artichoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[artichoke](../ingredients/artichoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In spice mixes and flavour bases
@@ -80,12 +81,14 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_10722](http://aims.fao.org/aos/agrovoc/c_10722) · [Britannica plant/broad-bean](https://www.britannica.com/plant/broad-bean) · [GBIF 2974832](https://www.gbif.org/species/2974832) · [NCBI taxonomy 3906](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3906) · [World Flora Online wfo-0000212739](https://www.worldfloraonline.org/taxon/wfo-0000212739)
 
-## Recipes (5)
+## Recipes (7)
 
 - [Fresh Broadbeans Salad](../../catalogue/recipes/f/fresh-broadbeans-salad.md)
 - [Habas con Jamon (Broad Beans with Ham)](../../catalogue/recipes/h/habas-con-jamon-broad-beans-with-ham.md)
 - [Sudanese Ful Medames](../../catalogue/recipes/s/sudanese-ful-medames.md)
 - [Ful Medames (Egyptian Fava Beans)](../../catalogue/recipes/f/ful-medames-egyptian-fava-beans.md)
+- [Salade niçoise](../../catalogue/recipes/nl/salade-nicoise.md)
+- [Tuinbonenstoofpot](../../catalogue/recipes/nl/tuinbonenstoofpot.md)
 - [Niçoise Salad](../../catalogue/recipes/n/nicoise-salad.md)
 
 ---

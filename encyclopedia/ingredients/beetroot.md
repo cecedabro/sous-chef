@@ -16,10 +16,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cabbage](../ingredients/cabbage.md)**: 4 of our 8 recipes with beetroot have it, 39.9 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 3 of our 8 recipes with beetroot have it, 11.3 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 5 of our 8 recipes with beetroot have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[potato](../ingredients/potato.md)**: 4 of our 8 recipes with beetroot have it, 8.1 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 4 of our 15 recipes with beetroot have it, 24.6 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 7 of our 15 recipes with beetroot have it, 6.9 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 6 of our 15 recipes with beetroot have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[celery](../ingredients/celery.md)**: 3 of our 15 recipes with beetroot have it, 5.7 times as often as by chance
 - **[gherkin](../ingredients/gherkin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[herring](../ingredients/herring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -32,9 +32,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## In threes
 
 - [beetroot](../ingredients/beetroot.md) + [cabbage](../ingredients/cabbage.md) + [carrot](../ingredients/carrot.md): 4 recipes
+- [beetroot](../ingredients/beetroot.md) + [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md): 4 recipes
 - [beetroot](../ingredients/beetroot.md) + [cabbage](../ingredients/cabbage.md) + [celery](../ingredients/celery.md): 3 recipes
 - [beetroot](../ingredients/beetroot.md) + [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md): 3 recipes
-- [beetroot](../ingredients/beetroot.md) + [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md): 3 recipes
 
 ## Choosing and keeping
 
@@ -94,16 +94,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_867](http://aims.fao.org/aos/agrovoc/c_867)
 
-## Recipes (8)
+## Recipes (15)
 
 - [Red Beet Food Coloring](../../catalogue/recipes/r/red-beet-food-coloring.md)
 - [Beet-Pickled Eggs](../../catalogue/recipes/b/beet-pickled-eggs.md)
-- [Beet and Cabbage Stew](../../catalogue/recipes/b/beet-and-cabbage-stew.md)
-- [Brown Rice with Other Starches and Vegetables (Pandora's Feast)](../../catalogue/recipes/b/brown-rice-with-other-starches-and-vegetables-pandora-s-feast.md)
-- [Montreal Russian Borscht](../../catalogue/recipes/m/montreal-russian-borscht.md)
-- [Curtido (Spicy Cabbage Slaw)](../../catalogue/recipes/c/curtido-spicy-cabbage-slaw.md)
-- [Zelenchukova Supa (Bulgarian Vegetable Soup)](../../catalogue/recipes/z/zelenchukova-supa-bulgarian-vegetable-soup.md)
-- [Borscht](../../catalogue/recipes/b/borscht.md)
+- [Bietensalade met kaas en noten](../../catalogue/recipes/nl/bietensalade-met-kaas-en-noten.md)
+- [Borsjtsj](../../catalogue/recipes/nl/borsjtsj.md)
+- [Rode biet-paprikasalade](../../catalogue/recipes/nl/rode-biet-paprikasalade.md)
+- [Rodebietjessalade](../../catalogue/recipes/nl/rodebietjessalade.md)
+- [Warme bietensalade](../../catalogue/recipes/nl/warme-bietensalade.md)
+- [Bietenstamppot](../../catalogue/recipes/nl/bietenstamppot.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

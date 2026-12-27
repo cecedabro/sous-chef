@@ -1,58 +1,58 @@
 # Indian cuisine
 
-Counted in our own 180 open recipes, so this shows what those cooks do, not a whole country. Background: [article](../../catalogue/cuisines/indian.md).
+Counted in our own 186 open recipes, so this shows what those cooks do, not a whole country. Background: [article](../../catalogue/cuisines/indian.md).
 
 ## Spices and herbs that stand out
 
-- [curry leaf](../ingredients/curry-leaf.md): in 26 recipes, 17 times as often as in all recipes
-- [garam masala](../ingredients/garam-masala.md): in 24 recipes, 15 times as often as in all recipes
-- [black cardamom](../ingredients/black-cardamom.md): in 3 recipes, 15 times as often as in all recipes
-- [asafoetida](../ingredients/asafoetida.md): in 19 recipes, 14 times as often as in all recipes
-- [fenugreek leaf](../ingredients/fenugreek-leaf.md): in 4 recipes, 14 times as often as in all recipes
-- [mustard seed](../ingredients/mustard-seed.md): in 26 recipes, 13 times as often as in all recipes
-- [chile powder](../ingredients/chile-powder.md): in 47 recipes, 12 times as often as in all recipes
-- [fenugreek](../ingredients/fenugreek.md): in 7 recipes, 10 times as often as in all recipes
-- [cardamom](../ingredients/cardamom.md): in 32 recipes, 9 times as often as in all recipes
-- [turmeric](../ingredients/turmeric.md): in 55 recipes, 8 times as often as in all recipes
+- [curry leaf](../ingredients/curry-leaf.md): in 26 recipes, 19 times as often as in all recipes
+- [garam masala](../ingredients/garam-masala.md): in 26 recipes, 17 times as often as in all recipes
+- [chaat masala](../ingredients/chaat-masala.md): in 3 recipes, 17 times as often as in all recipes
+- [black cardamom](../ingredients/black-cardamom.md): in 3 recipes, 17 times as often as in all recipes
+- [asafoetida](../ingredients/asafoetida.md): in 19 recipes, 16 times as often as in all recipes
+- [fenugreek leaf](../ingredients/fenugreek-leaf.md): in 4 recipes, 15 times as often as in all recipes
+- [mustard seed](../ingredients/mustard-seed.md): in 27 recipes, 14 times as often as in all recipes
+- [chile powder](../ingredients/chile-powder.md): in 48 recipes, 13 times as often as in all recipes
+- [fenugreek](../ingredients/fenugreek.md): in 7 recipes, 11 times as often as in all recipes
+- [cardamom](../ingredients/cardamom.md): in 33 recipes, 10 times as often as in all recipes
+- [turmeric](../ingredients/turmeric.md): in 57 recipes, 9 times as often as in all recipes
 - [rosewater](../ingredients/rosewater.md): in 5 recipes, 8 times as often as in all recipes
-- [poppy seed](../ingredients/poppy-seed.md): in 3 recipes, 7 times as often as in all recipes
 
 ## Other ingredients that stand out
 
 - [paneer](../ingredients/paneer.md): in 3 recipes, and in no other cuisine we have
 - [moong dal](../ingredients/moong-dal.md): in 3 recipes, and in no other cuisine we have
-- [tamarind paste](../ingredients/tamarind-paste.md): in 6 recipes, 17 times as often as in all recipes
-- [mustard oil](../ingredients/mustard-oil.md): in 3 recipes, 15 times as often as in all recipes
-- [ginger garlic paste](../ingredients/ginger-garlic-paste.md): in 10 recipes, 15 times as often as in all recipes
-- [cashew](../ingredients/cashew.md): in 17 recipes, 14 times as often as in all recipes
-- [ghee](../ingredients/ghee.md): in 46 recipes, 14 times as often as in all recipes
-- [jaggery](../ingredients/jaggery.md): in 7 recipes, 14 times as often as in all recipes
-- [urad dal](../ingredients/urad-dal.md): in 6 recipes, 14 times as often as in all recipes
-- [toor dal](../ingredients/toor-dal.md): in 5 recipes, 13 times as often as in all recipes
-- [ginger paste](../ingredients/ginger-paste.md): in 10 recipes, 13 times as often as in all recipes
-- [chana dal](../ingredients/chana-dal.md): in 5 recipes, 13 times as often as in all recipes
+- [tamarind paste](../ingredients/tamarind-paste.md): in 6 recipes, 20 times as often as in all recipes
+- [mustard oil](../ingredients/mustard-oil.md): in 3 recipes, 17 times as often as in all recipes
+- [ginger garlic paste](../ingredients/ginger-garlic-paste.md): in 10 recipes, 16 times as often as in all recipes
+- [cashew](../ingredients/cashew.md): in 17 recipes, 16 times as often as in all recipes
+- [ghee](../ingredients/ghee.md): in 46 recipes, 16 times as often as in all recipes
+- [jaggery](../ingredients/jaggery.md): in 7 recipes, 16 times as often as in all recipes
+- [urad dal](../ingredients/urad-dal.md): in 6 recipes, 15 times as often as in all recipes
+- [toor dal](../ingredients/toor-dal.md): in 5 recipes, 14 times as often as in all recipes
+- [ginger paste](../ingredients/ginger-paste.md): in 10 recipes, 14 times as often as in all recipes
+- [chana dal](../ingredients/chana-dal.md): in 5 recipes, 14 times as often as in all recipes
 
 ## Flavours that return in threes
 
 - [chile powder](../ingredients/chile-powder.md) + [tomato](../ingredients/tomato.md) + [turmeric](../ingredients/turmeric.md): 16 recipes
 - [chile powder](../ingredients/chile-powder.md) + [coriander seed](../ingredients/coriander-seed.md) + [turmeric](../ingredients/turmeric.md): 15 recipes
 - [chile powder](../ingredients/chile-powder.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 15 recipes
-- [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md) + [turmeric](../ingredients/turmeric.md): 14 recipes
+- [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md) + [turmeric](../ingredients/turmeric.md): 15 recipes
 - [chile powder](../ingredients/chile-powder.md) + [green chili pepper](../ingredients/green-chili-pepper.md) + [turmeric](../ingredients/turmeric.md): 13 recipes
-- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 11 recipes
+- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 12 recipes
 - [chile powder](../ingredients/chile-powder.md) + [cilantro](../ingredients/cilantro.md) + [turmeric](../ingredients/turmeric.md): 11 recipes
 - [chile powder](../ingredients/chile-powder.md) + [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md): 11 recipes
-- [chile powder](../ingredients/chile-powder.md) + [cilantro](../ingredients/cilantro.md) + [tomato](../ingredients/tomato.md): 10 recipes
-- [chile powder](../ingredients/chile-powder.md) + [garam masala](../ingredients/garam-masala.md) + [turmeric](../ingredients/turmeric.md): 10 recipes
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 11 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 11 recipes
 
 ## Methods
 
-- [fry](../methods/fry.md): 57% of the recipes (29% overall)
-- [boil](../methods/boil.md): 37% of the recipes (32% overall)
-- [simmer](../methods/simmer.md): 19% of the recipes (20% overall)
-- [bake](../methods/bake.md): 17% of the recipes (30% overall)
-- [reduce](../methods/reduce.md): 13% of the recipes (17% overall)
-- [grill](../methods/grill.md): 9% of the recipes (10% overall)
+- [fry](../methods/fry.md): 57% of the recipes (32% overall)
+- [boil](../methods/boil.md): 39% of the recipes (35% overall)
+- [simmer](../methods/simmer.md): 20% of the recipes (19% overall)
+- [bake](../methods/bake.md): 16% of the recipes (29% overall)
+- [reduce](../methods/reduce.md): 13% of the recipes (15% overall)
+- [grill](../methods/grill.md): 9% of the recipes (9% overall)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

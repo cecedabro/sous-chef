@@ -64,9 +64,10 @@ Beef patties, raw (raw; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.136. A nutrient that is not listed is not known.
 
-## Recipes (3)
+## Recipes (4)
 
 - [Loco Moco (Rice with Egg and Hamburger)](../../catalogue/recipes/l/loco-moco-rice-with-egg-and-hamburger.md)
+- [Pasta met budgetbolognese](../../catalogue/recipes/nl/pasta-met-budgetbolognese.md)
 - [Slinger](../../catalogue/recipes/s/slinger.md)
 - [Chipotle Chili](../../catalogue/recipes/c/chipotle-chili.md)
 

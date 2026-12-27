@@ -21,18 +21,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 47 recipes with curry powder have it, 14.7 times as often as by chance
-- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 47 recipes with curry powder have it, 13.0 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 47 recipes with curry powder have it, 13.0 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 8 of our 47 recipes with curry powder have it, 8.1 times as often as by chance
-- **[chickpea](../ingredients/chickpea.md)**: 3 of our 47 recipes with curry powder have it, 7.6 times as often as by chance
-- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 47 recipes with curry powder have it, 7.3 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 47 recipes with curry powder have it, 7.3 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 5 of our 47 recipes with curry powder have it, 7.0 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 11 of our 47 recipes with curry powder have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 47 recipes with curry powder have it, 5.9 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 6 of our 47 recipes with curry powder have it, 5.7 times as often as by chance
-- **[coconut milk](../ingredients/coconut-milk.md)**: 4 of our 47 recipes with curry powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[pointed cabbage](../ingredients/pointed-cabbage.md)**: 3 of our 81 recipes with curry powder have it, 31.4 times as often as by chance
+- **[salami](../ingredients/salami.md)**: 3 of our 81 recipes with curry powder have it, 19.6 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 8 of our 81 recipes with curry powder have it, 15.0 times as often as by chance
+- **[celeriac](../ingredients/celeriac.md)**: 3 of our 81 recipes with curry powder have it, 14.3 times as often as by chance
+- **[caraway](../ingredients/caraway.md)**: 6 of our 81 recipes with curry powder have it, 13.7 times as often as by chance
+- **[sambal](../ingredients/sambal.md)**: 8 of our 81 recipes with curry powder have it, 13.5 times as often as by chance
+- **[savory](../ingredients/savory.md)**: 3 of our 81 recipes with curry powder have it, 9.2 times as often as by chance
+- **[baguette](../ingredients/baguette.md)**: 3 of our 81 recipes with curry powder have it, 8.7 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 81 recipes with curry powder have it, 8.7 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 4 of our 81 recipes with curry powder have it, 8.7 times as often as by chance
+- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 81 recipes with curry powder have it, 8.3 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 3 of our 81 recipes with curry powder have it, 6.8 times as often as by chance
 - **[mango chutney](../ingredients/mango-chutney.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[chutney](../ingredients/chutney.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[goat](../ingredients/goat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -40,8 +40,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [curry powder](../ingredients/curry-powder.md): 8 recipes
 - [cumin](../ingredients/cumin.md) + [curry powder](../ingredients/curry-powder.md) + [turmeric](../ingredients/turmeric.md): 8 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [curry powder](../ingredients/curry-powder.md): 7 recipes
 - [cumin](../ingredients/cumin.md) + [curry powder](../ingredients/curry-powder.md) + [paprika](../ingredients/paprika.md): 6 recipes
 - [curry powder](../ingredients/curry-powder.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 6 recipes
 - [curry powder](../ingredients/curry-powder.md) + [paprika](../ingredients/paprika.md) + [tomato](../ingredients/tomato.md): 6 recipes
@@ -59,8 +59,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Curry_Powde
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 7 of 180 recipes
-- [nigerian](../cuisines/nigerian.md): in 3 of 152 recipes
+- [dutch](../cuisines/dutch.md): in 3 of 50 recipes
+- [indian](../cuisines/indian.md): in 7 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -101,16 +101,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (47)
+## Recipes (81)
 
+- [Curryworst op de barbecue](../../catalogue/recipes/nl/curryworst-op-de-barbecue.md)
 - [Bachelor Fish Stew](../../catalogue/recipes/b/bachelor-fish-stew.md)
+- [Surinaamse kerrie-aardappelen](../../catalogue/recipes/nl/surinaamse-kerrie-aardappelen.md)
 - [Chicken and Broccoli Casserole](../../catalogue/recipes/c/chicken-and-broccoli-casserole.md)
+- [Preisoep](../../catalogue/recipes/nl/preisoep.md)
+- [Stamppot boerenkool](../../catalogue/recipes/nl/stamppot-boerenkool.md)
 - [Curried Rice](../../catalogue/recipes/c/curried-rice.md)
 - [Peach Curry Chutney](../../catalogue/recipes/p/peach-curry-chutney.md)
-- [Potato-Chickpea Curry](../../catalogue/recipes/p/potato-chickpea-curry.md)
-- [Shrimp Curry](../../catalogue/recipes/s/shrimp-curry.md)
-- [Posho and Beans](../../catalogue/recipes/p/posho-and-beans.md)
-- [Tuna Curry](../../catalogue/recipes/t/tuna-curry.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[berbere](../ingredients/berbere.md)**: 14 of our 207 recipes with paprika have it, 11.3 times as often as by chance
-- **[celery seed](../ingredients/celery-seed.md)**: 6 of our 207 recipes with paprika have it, 9.7 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 9 of our 207 recipes with paprika have it, 9.4 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 8 of our 207 recipes with paprika have it, 8.4 times as often as by chance
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 5 of our 207 recipes with paprika have it, 7.4 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 77 of our 207 recipes with paprika have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[savory](../ingredients/savory.md)**: 3 of our 207 recipes with paprika have it, 5.9 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 46 of our 207 recipes with paprika have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cumin](../ingredients/cumin.md)**: 75 of our 207 recipes with paprika have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[onion powder](../ingredients/onion-powder.md)**: 7 of our 207 recipes with paprika have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[green bean](../ingredients/green-bean.md)**: 7 of our 207 recipes with paprika have it, 5.0 times as often as by chance
-- **[fish](../ingredients/fish.md)**: 10 of our 207 recipes with paprika have it, 4.8 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 14 of our 229 recipes with paprika have it, 11.8 times as often as by chance
+- **[celery seed](../ingredients/celery-seed.md)**: 6 of our 229 recipes with paprika have it, 10.1 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 10 of our 229 recipes with paprika have it, 9.3 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 8 of our 229 recipes with paprika have it, 8.7 times as often as by chance
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 5 of our 229 recipes with paprika have it, 7.7 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 80 of our 229 recipes with paprika have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[onion powder](../ingredients/onion-powder.md)**: 8 of our 229 recipes with paprika have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[savory](../ingredients/savory.md)**: 5 of our 229 recipes with paprika have it, 5.4 times as often as by chance
+- **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: 5 of our 229 recipes with paprika have it, 5.1 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 46 of our 229 recipes with paprika have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cumin](../ingredients/cumin.md)**: 75 of our 229 recipes with paprika have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 29 of our 229 recipes with paprika have it, 4.7 times as often as by chance
 - **[pork shoulder](../ingredients/pork-shoulder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[beef shank](../ingredients/beef-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -36,7 +36,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
-- [cilantro](../ingredients/cilantro.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 42 recipes
+- [cilantro](../ingredients/cilantro.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 43 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md): 40 recipes
 - [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 38 recipes
 - [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md): 34 recipes
@@ -45,14 +45,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Adobo](../mixes/w-adobo.md), [Baharat](../mixes/w-baharat.md), [Barbecue Rub](../mixes/b-barbecue-rub.md), [Chermoula](../mixes/w-chermoula.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md), [Country Roast Chicken Seasoning](../mixes/c-country-roast-chicken-seasoning.md), [Dry Rub](../mixes/d-dry-rub.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Poultry Shake](../mixes/p-poultry-shake.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Seasoned Salt I](../mixes/s-seasoned-salt-i.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sharena sol](../mixes/w-sharena-sol.md), [Spice Rub](../mixes/s-spice-rub.md), [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tatbila](../mixes/w-tatbila.md)
+[Adobo](../mixes/w-adobo.md), [Baharat](../mixes/w-baharat.md), [Barbecue Rub](../mixes/b-barbecue-rub.md), [Cajunkruiden](../mixes/nl-cajunkruiden.md), [Chermoula](../mixes/w-chermoula.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md), [Country Roast Chicken Seasoning](../mixes/c-country-roast-chicken-seasoning.md), [Dry Rub](../mixes/d-dry-rub.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Poultry Shake](../mixes/p-poultry-shake.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Seasoned Salt I](../mixes/s-seasoned-salt-i.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sharena sol](../mixes/w-sharena-sol.md), [Spice Rub](../mixes/s-spice-rub.md), [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tatbila](../mixes/w-tatbila.md)
 
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 20 of 36 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 20 of 39 recipes
 - [egyptian](../cuisines/egyptian.md): in 9 of 26 recipes
-- [spanish](../cuisines/spanish.md): in 6 of 26 recipes
-- [austrian](../cuisines/austrian.md): in 4 of 32 recipes
+- [spanish](../cuisines/spanish.md): in 7 of 34 recipes
+- [austrian](../cuisines/austrian.md): in 4 of 35 recipes
 
 ## Nutrition per 100 g
 
@@ -97,16 +97,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/paprika](https://www.britannica.com/topic/paprika)
 
-## Recipes (207)
+## Recipes (229)
 
 - [Romanian Grilled Sausages (Mititei)](../../catalogue/recipes/r/romanian-grilled-sausages-mititei.md)
 - [Avocado Relish](../../catalogue/recipes/a/avocado-relish.md)
 - [Chicken with Paprika and Cream](../../catalogue/recipes/c/chicken-with-paprika-and-cream.md)
 - [Chili Oil](../../catalogue/recipes/c/chili-oil.md)
 - [French Onioned Chicken](../../catalogue/recipes/f/french-onioned-chicken.md)
+- [Andijviesalade](../../catalogue/recipes/nl/andijviesalade.md)
 - [Jailhouse Chili](../../catalogue/recipes/j/jailhouse-chili.md)
 - [Meatballs (Vegetarian)](../../catalogue/recipes/m/meatballs-vegetarian.md)
-- [Poultry Shake](../../catalogue/recipes/p/poultry-shake.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

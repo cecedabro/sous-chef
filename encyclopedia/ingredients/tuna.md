@@ -29,7 +29,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[pea](../ingredients/pea.md)**: 3 of our 7 recipes with tuna have it, 32.8 times as often as by chance
+- **[pea](../ingredients/pea.md)**: 3 of our 10 recipes with tuna have it, 22.7 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 10 recipes with tuna have it, 14.3 times as often as by chance
 - **[wasabi](../ingredients/wasabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[noodle](../ingredients/noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -43,7 +44,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -89,15 +90,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 2373932](https://www.gbif.org/species/2373932) · [NCBI taxonomy 8234](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8234)
 
-## Recipes (7)
+## Recipes (10)
 
+- [Tonijnsalade](../../catalogue/recipes/nl/tonijnsalade.md)
 - [Tuna Rice Casserole](../../catalogue/recipes/t/tuna-rice-casserole.md)
 - [Traditional Tuna Casserole](../../catalogue/recipes/t/traditional-tuna-casserole.md)
+- [Eolische salade](../../catalogue/recipes/nl/eolische-salade.md)
+- [Pasta met tonijn en appel](../../catalogue/recipes/nl/pasta-met-tonijn-en-appel.md)
 - [Tuna Salad (1940)](../../catalogue/recipes/t/tuna-salad-1940.md)
 - [Tuna Fish Cakes](../../catalogue/recipes/t/tuna-fish-cakes.md)
 - [Seafood Pizza](../../catalogue/recipes/s/seafood-pizza.md)
-- [Tuna Salad](../../catalogue/recipes/t/tuna-salad.md)
-- [Tuna Fried Rice](../../catalogue/recipes/t/tuna-fried-rice.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

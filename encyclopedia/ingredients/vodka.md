@@ -16,18 +16,21 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
+- **[ice](../ingredients/ice.md)**: 3 of our 15 recipes with vodka have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[lime juice](../ingredients/lime-juice.md)**: 4 of our 15 recipes with vodka have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[lemon](../ingredients/lemon.md)**: 3 of our 15 recipes with vodka have it, 5.1 times as often as by chance
 - **[crème de menthe](../ingredients/creme-de-menthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
-- **[cranberry juice](../ingredients/cranberry-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
+- **[cranberry juice](../ingredients/cranberry-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[peach schnapps](../ingredients/peach-schnapps.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
-- **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[cream liqueur](../ingredients/cream-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[lemon lime soda](../ingredients/lemon-lime-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[orange](../ingredients/orange.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[limoncello](../ingredients/limoncello.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -73,16 +76,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/vodka](https://www.britannica.com/topic/vodka)
 
-## Recipes (8)
+## Recipes (15)
 
 - [Dereniówka (Polish Dogwood Liqueur)](../../catalogue/recipes/d/dereniowka-polish-dogwood-liqueur.md)
+- [Black Russian](../../catalogue/recipes/nl/black-russian.md)
+- [White Russian](../../catalogue/recipes/nl/white-russian.md)
 - [French Martini](../../catalogue/recipes/f/french-martini.md)
+- [Screwdriver](../../catalogue/recipes/nl/screwdriver.md)
 - [Homemade Coffee Liqueur](../../catalogue/recipes/h/homemade-coffee-liqueur.md)
-- [White Russian Cocktail](../../catalogue/recipes/w/white-russian-cocktail.md)
-- [Shashlik (Russian Skewered Meat)](../../catalogue/recipes/s/shashlik-russian-skewered-meat.md)
-- [Pasta Romanov](../../catalogue/recipes/p/pasta-romanov.md)
-- [Long Island Iced Tea](../../catalogue/recipes/l/long-island-iced-tea.md)
-- [Spicy Chicken Cutlets](../../catalogue/recipes/s/spicy-chicken-cutlets.md)
+- [Cosmopolitan](../../catalogue/recipes/nl/cosmopolitan.md)
+- [Sea Breeze](../../catalogue/recipes/nl/sea-breeze.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

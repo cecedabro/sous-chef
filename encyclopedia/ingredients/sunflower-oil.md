@@ -24,13 +24,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 15 recipes with sunflower oil have it, 16.0 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 3 of our 15 recipes with sunflower oil have it, 9.3 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 15 recipes with sunflower oil have it, 5.0 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 4 of our 15 recipes with sunflower oil have it, 4.3 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 5 of our 15 recipes with sunflower oil have it, 4.0 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 3 of our 15 recipes with sunflower oil have it, 3.5 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 4 of our 15 recipes with sunflower oil have it, 3.2 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 22 recipes with sunflower oil have it, 12.6 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 3 of our 22 recipes with sunflower oil have it, 6.1 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 6 of our 22 recipes with sunflower oil have it, 4.0 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 22 recipes with sunflower oil have it, 3.2 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 5 of our 22 recipes with sunflower oil have it, 2.8 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 5 of our 22 recipes with sunflower oil have it, 2.6 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 3 of our 22 recipes with sunflower oil have it, 2.5 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 22 recipes with sunflower oil have it, 2.2 times as often as by chance
 - **[honey](../ingredients/honey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -82,7 +83,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_25506](http://aims.fao.org/aos/agrovoc/c_25506) · [Britannica topic/sunflower-oil](https://www.britannica.com/topic/sunflower-oil)
 
-## Recipes (15)
+## Recipes (22)
 
 - [Cucumber and Tomato Salad](../../catalogue/recipes/c/cucumber-and-tomato-salad.md)
 - [Kesra (Algerian Semolina Flatbread)](../../catalogue/recipes/k/kesra-algerian-semolina-flatbread.md)

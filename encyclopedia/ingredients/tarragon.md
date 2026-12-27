@@ -16,12 +16,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[shallot](../ingredients/shallot.md)**: 5 of our 16 recipes with tarragon have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[basil](../ingredients/basil.md)**: 3 of our 16 recipes with tarragon have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[parsley](../ingredients/parsley.md)**: 4 of our 16 recipes with tarragon have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 16 recipes with tarragon have it, 2.8 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 16 recipes with tarragon have it, 2.3 times as often as by chance
-- **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
+- **[shallot](../ingredients/shallot.md)**: 6 of our 18 recipes with tarragon have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[basil](../ingredients/basil.md)**: 3 of our 18 recipes with tarragon have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[parsley](../ingredients/parsley.md)**: 4 of our 18 recipes with tarragon have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 18 recipes with tarragon have it, 2.6 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 18 recipes with tarragon have it, 1.9 times as often as by chance
+- **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
 - **[tarragon vinegar](../ingredients/tarragon-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[oregano](../ingredients/oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -71,7 +71,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/tarragon](https://www.britannica.com/plant/tarragon) · [GBIF 3121581](https://www.gbif.org/species/3121581) · [NCBI taxonomy 72341](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=72341) · [Plants For A Future Artemisia dracunculus](https://pfaf.org/user/Plant.aspx?LatinName=Artemisia%20dracunculus) · [World Flora Online wfo-0000078900](https://www.worldfloraonline.org/taxon/wfo-0000078900)
 
-## Recipes (16)
+## Recipes (18)
 
 - [Homemade Fines Herbes](../../catalogue/recipes/h/homemade-fines-herbes.md)
 - [Garlic and Tarragon Dressing](../../catalogue/recipes/g/garlic-and-tarragon-dressing.md)

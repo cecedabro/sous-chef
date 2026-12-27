@@ -16,11 +16,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[turnip](../ingredients/turnip.md)**: 3 of our 12 recipes with white cabbage have it, 65.6 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 5 of our 12 recipes with white cabbage have it, 7.0 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 4 of our 12 recipes with white cabbage have it, 4.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 12 recipes with white cabbage have it, 1.6 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
+- **[turnip](../ingredients/turnip.md)**: 3 of our 16 recipes with white cabbage have it, 53.0 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 3 of our 16 recipes with white cabbage have it, 11.9 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 3 of our 16 recipes with white cabbage have it, 7.9 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 7 of our 16 recipes with white cabbage have it, 7.2 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 16 recipes with white cabbage have it, 4.2 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 5 of our 16 recipes with white cabbage have it, 3.8 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 16 recipes with white cabbage have it, 1.7 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[catfish](../ingredients/catfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -28,6 +31,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## In threes
 
 - [carrot](../ingredients/carrot.md) + [turnip](../ingredients/turnip.md) + [white cabbage](../ingredients/white-cabbage.md): 3 recipes
+
+## Cuisines that use it most
+
+- [indonesian](../cuisines/indonesian.md): in 3 of 36 recipes
 
 ## Nutrition per 100 g
 
@@ -69,16 +76,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (12)
+## Recipes (16)
 
+- [Gestoofde witte kool](../../catalogue/recipes/nl/gestoofde-witte-kool.md)
 - [Fårikål (Norwegian Lamb and Cabbage Stew)](../../catalogue/recipes/f/farikal-norwegian-lamb-and-cabbage-stew.md)
 - [Cabbage Salad](../../catalogue/recipes/c/cabbage-salad.md)
 - [Coleslaw I](../../catalogue/recipes/c/coleslaw-i.md)
+- [Koolsla](../../catalogue/recipes/nl/koolsla.md)
 - [Baked Cabbage and Bacon](../../catalogue/recipes/b/baked-cabbage-and-bacon.md)
 - [Pot-au-feu (Boiled Meat and Vegetables)](../../catalogue/recipes/p/pot-au-feu-boiled-meat-and-vegetables.md)
 - [Montreal Russian Borscht](../../catalogue/recipes/m/montreal-russian-borscht.md)
-- [Sarmale (Romanian Cabbage Rolls)](../../catalogue/recipes/s/sarmale-romanian-cabbage-rolls.md)
-- [Stuffed Duck Breast with Cabbage and Dumplings](../../catalogue/recipes/s/stuffed-duck-breast-with-cabbage-and-dumplings.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

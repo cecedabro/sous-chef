@@ -19,10 +19,10 @@ TO_BUY = 4                              # things that may be missing
 MAIN = {'meat', 'fish', 'plant protein and pulse'}
 SMALL = {'onion', 'garlic', 'shallot', 'scallion', 'ginger', 'chili-pepper', 'celery', 'red-onion'}      # in a dish, but never what it is about
 FRESH = MAIN | {'vegetable', 'fruit', 'dairy and egg'}
-UNTIL = re.compile(r'(?i)\b(?:until|till)\b.*\b(?:tender|done|cooked|soft|reduced|thick\w*|absorbed|evaporated)|\b(?:cook|boil|simmer|add) (?:the |your )?(?:rice|potato(?:es)?|pasta|beans)\b')
+UNTIL = re.compile(r'(?i)\b(?:until|till)\b.*\b(?:tender|done|cooked|soft|reduced|thick\w*|absorbed|evaporated)|\b(?:tot|totdat)\b.*\b(?:gaar|zacht|bruin|dik)|\bgaar\b|\b(?:cook|boil|simmer|add) (?:the |your )?(?:rice|potato(?:es)?|pasta|beans)\b')
 NO_CLOCK = 20                           # minutes for a step that only says "until tender"
 SHORTLIST = 60                          # dishes we look at more closely
-MUST_WAIT = re.compile(r'(?i)\b(?:overnight|the night before|refrigerate for (?:at least )?\d+ hours|marinate for (?:at least )?\d+ hours|soak)\b')
+MUST_WAIT = re.compile(r'(?i)\b(?:overnight|the night before|nacht|dag van tevoren|marineer|weken|refrigerate for (?:at least )?\d+ hours|marinate for (?:at least )?\d+ hours|soak)\b')
 
 
 def fits(k, lesson, text, ingredients):
@@ -35,8 +35,8 @@ def fits(k, lesson, text, ingredients):
 
 def named(k, ingredient, text):
     """A chicken thigh is in "brown the thighs", and in "brown the meat" too"""
-    names = {w for f in k.family(ingredient) for w in k.names[f].split() if len(w) > 2} | ({'meat'} if k.group[ingredient] == 'meat' else set())
-    return bool(re.search(rf"(?i)\b(?:{'|'.join(map(re.escape, names))})(?:e?s)?\b", text)) if names else False
+    names = {w for f in k.family(ingredient) for w in (*k.names[f].split(), k.dutch[f].split()[-1]) if len(w) > 2} | ({'meat', 'vlees'} if k.group[ingredient] == 'meat' else set())
+    return bool(re.search(rf"(?i)\b(?:{'|'.join(map(re.escape, names))})(?:e?s|en)?\b", text)) if names else False
 
 
 def lesson_for(k, steps, ingredients, learned=()):

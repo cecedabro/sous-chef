@@ -17,8 +17,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[clam](../ingredients/clam.md)**: 3 of our 5 recipes with salt pork have it, 314.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[potato](../ingredients/potato.md)**: 3 of our 5 recipes with salt pork have it, 9.7 times as often as by chance
+- **[clam](../ingredients/clam.md)**: 3 of our 5 recipes with salt pork have it, 363.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[potato](../ingredients/potato.md)**: 3 of our 5 recipes with salt pork have it, 8.8 times as often as by chance
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[turnip greens](../ingredients/turnip-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[white bean](../ingredients/white-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -34,7 +34,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 

@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[chicken wing](../ingredients/chicken-wing.md)**: 6 of our 52 recipes with cornmeal have it, 23.6 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 5 of our 52 recipes with cornmeal have it, 8.4 times as often as by chance
-- **[peanut oil](../ingredients/peanut-oil.md)**: 4 of our 52 recipes with cornmeal have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 52 recipes with cornmeal have it, 6.2 times as often as by chance
-- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 52 recipes with cornmeal have it, 5.9 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 5 of our 52 recipes with cornmeal have it, 5.8 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 4 of our 52 recipes with cornmeal have it, 5.8 times as often as by chance
-- **[corn](../ingredients/corn.md)**: 3 of our 52 recipes with cornmeal have it, 4.3 times as often as by chance
-- **[dry yeast](../ingredients/dry-yeast.md)**: 4 of our 52 recipes with cornmeal have it, 3.9 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 12 of our 52 recipes with cornmeal have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 52 recipes with cornmeal have it, 2.8 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 3 of our 52 recipes with cornmeal have it, 2.7 times as often as by chance
+- **[chicken wing](../ingredients/chicken-wing.md)**: 6 of our 52 recipes with cornmeal have it, 25.7 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 5 of our 52 recipes with cornmeal have it, 9.7 times as often as by chance
+- **[peanut oil](../ingredients/peanut-oil.md)**: 4 of our 52 recipes with cornmeal have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 52 recipes with cornmeal have it, 7.2 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 5 of our 52 recipes with cornmeal have it, 6.7 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 4 of our 52 recipes with cornmeal have it, 6.7 times as often as by chance
+- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 52 recipes with cornmeal have it, 6.6 times as often as by chance
+- **[corn](../ingredients/corn.md)**: 3 of our 52 recipes with cornmeal have it, 4.6 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 4 of our 52 recipes with cornmeal have it, 4.5 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 12 of our 52 recipes with cornmeal have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 52 recipes with cornmeal have it, 2.9 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 52 recipes with cornmeal have it, 2.6 times as often as by chance
 - **[catfish](../ingredients/catfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[buttermilk](../ingredients/buttermilk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -43,7 +43,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cornmeal), 
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 19 of 463 recipes
+- [american](../cuisines/american.md): in 19 of 473 recipes
 
 ## Nutrition per 100 g
 

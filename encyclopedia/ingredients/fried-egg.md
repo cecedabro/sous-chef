@@ -16,11 +16,11 @@ vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.y
 
 ## Goes with
 
-- **[pickle](../ingredients/pickle.md)**: 3 of our 4 recipes with fried egg have it, 162.1 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 4 recipes with fried egg have it, 79.9 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 4 of our 4 recipes with fried egg have it, 25.2 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 4 recipes with fried egg have it, 20.1 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 4 recipes with fried egg have it, 12.5 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 4 recipes with fried egg have it, 127.2 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 4 recipes with fried egg have it, 83.1 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 4 of our 4 recipes with fried egg have it, 23.7 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 4 recipes with fried egg have it, 21.8 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 4 recipes with fried egg have it, 12.4 times as often as by chance
 
 ## Nutrition per 100 g
 

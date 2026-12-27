@@ -16,6 +16,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 8 recipes with napa cabbage have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[shimeji](../ingredients/shimeji.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[enoki](../ingredients/enoki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -24,10 +25,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -72,7 +73,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/celery-cabbage](https://www.britannica.com/plant/celery-cabbage) · [GBIF 3042735](https://www.gbif.org/species/3042735) · [NCBI taxonomy 51351](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=51351)
 
-## Recipes (6)
+## Recipes (8)
 
 - [Salad Beijing](../../catalogue/recipes/s/salad-beijing.md)
 - [Summer Rolls](../../catalogue/recipes/s/summer-rolls.md)
@@ -80,6 +81,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Coleslaw II](../../catalogue/recipes/c/coleslaw-ii.md)
 - [Cabbage Kimchi](../../catalogue/recipes/c/cabbage-kimchi.md)
 - [Sukiyaki](../../catalogue/recipes/s/sukiyaki.md)
+- [Japanse fondue voor een persoon](../../catalogue/recipes/nl/japanse-fondue-voor-een-persoon.md)
+- [Chinese fondue](../../catalogue/recipes/nl/chinese-fondue.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -48,8 +48,9 @@ Sugar, white (as-sold; borrowed from sugar).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31016. A nutrient that is not listed is not known.
 
-## Recipes (2)
+## Recipes (3)
 
+- [Luikse wafel](../../catalogue/recipes/nl/luikse-wafel.md)
 - [Chokladboll (Swedish Chocolate Balls)](../../catalogue/recipes/c/chokladboll-swedish-chocolate-balls.md)
 - [Cardamom Bread](../../catalogue/recipes/c/cardamom-bread.md)
 

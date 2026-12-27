@@ -21,9 +21,11 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[cheese](../ingredients/cheese.md)**: 3 of our 10 recipes with macaroni have it, 18.4 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 5 of our 10 recipes with macaroni have it, 4.5 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 4 of our 10 recipes with macaroni have it, 2.0 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 5 of our 13 recipes with macaroni have it, 14.7 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 13 recipes with macaroni have it, 6.2 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 6 of our 13 recipes with macaroni have it, 4.1 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 13 recipes with macaroni have it, 2.6 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 4 of our 13 recipes with macaroni have it, 1.6 times as often as by chance
 - **[cheddar](../ingredients/cheddar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[colby](../ingredients/colby.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -32,7 +34,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -71,16 +73,16 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 [Britannica topic/macaroni-pasta](https://www.britannica.com/topic/macaroni-pasta)
 
-## Recipes (10)
+## Recipes (13)
 
 - [Stovetop Mac n' Cheese](../../catalogue/recipes/s/stovetop-mac-n-cheese.md)
 - [Traditional Tuna Casserole](../../catalogue/recipes/t/traditional-tuna-casserole.md)
 - [Macaroni and Cheese II](../../catalogue/recipes/m/macaroni-and-cheese-ii.md)
+- [Macaronisoep](../../catalogue/recipes/nl/macaronisoep.md)
 - [Adult Macaroni and Cheese](../../catalogue/recipes/a/adult-macaroni-and-cheese.md)
+- [Älplermagronen](../../catalogue/recipes/nl/alplermagronen.md)
+- [Minestronesoep](../../catalogue/recipes/nl/minestronesoep.md)
 - [Chicken Sopas](../../catalogue/recipes/c/chicken-sopas.md)
-- [Fisherman's Casserole](../../catalogue/recipes/f/fisherman-s-casserole.md)
-- [Glorified Mac and Cheese](../../catalogue/recipes/g/glorified-mac-and-cheese.md)
-- [Koshary (Egyptian Pasta Salad with Rice and Lentils)](../../catalogue/recipes/k/koshary-egyptian-pasta-salad-with-rice-and-lentils.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

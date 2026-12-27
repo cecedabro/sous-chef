@@ -24,10 +24,16 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 13 recipes with pine nut have it, 2.0 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 3 of our 18 recipes with pine nut have it, 9.5 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 4 of our 18 recipes with pine nut have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[raisin](../ingredients/raisin.md)**: 3 of our 18 recipes with pine nut have it, 6.7 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 3 of our 18 recipes with pine nut have it, 6.3 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 9 of our 18 recipes with pine nut have it, 3.3 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 18 recipes with pine nut have it, 2.2 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 3 of our 18 recipes with pine nut have it, 2.0 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 18 recipes with pine nut have it, 1.9 times as often as by chance
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
-- **[basil](../ingredients/basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
+- **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[sardine](../ingredients/sardine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sun dried tomato](../ingredients/sun-dried-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[pesto](../ingredients/pesto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -38,7 +44,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 4 of 138 recipes
+- [italian](../cuisines/italian.md): in 6 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -84,16 +90,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/pine-nut](https://www.britannica.com/topic/pine-nut)
 
-## Recipes (13)
+## Recipes (18)
 
 - [Pesto II](../../catalogue/recipes/p/pesto-ii.md)
 - [Potato Gnocchi with Basil and Sun-dried Tomatoes](../../catalogue/recipes/p/potato-gnocchi-with-basil-and-sun-dried-tomatoes.md)
 - [Roman Sauce I](../../catalogue/recipes/r/roman-sauce-i.md)
 - [Carrot Salad](../../catalogue/recipes/c/carrot-salad.md)
+- [Groene pesto](../../catalogue/recipes/nl/groene-pesto.md)
 - [Shrimp Scampi Angel Hair Pasta with Lemon and Pine Nuts](../../catalogue/recipes/s/shrimp-scampi-angel-hair-pasta-with-lemon-and-pine-nuts.md)
+- [Zevenbladtapenade](../../catalogue/recipes/nl/zevenbladtapenade.md)
 - [Roman Sauce II](../../catalogue/recipes/r/roman-sauce-ii.md)
-- [Fiddlehead-Portobello Linguine](../../catalogue/recipes/f/fiddlehead-portobello-linguine.md)
-- [Broccoli Kugel](../../catalogue/recipes/b/broccoli-kugel.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -17,13 +17,13 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 10 recipes with chicken thigh have it, 22.5 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 10 recipes with chicken thigh have it, 8.1 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with chicken thigh have it, 8.0 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 10 recipes with chicken thigh have it, 5.0 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 10 recipes with chicken thigh have it, 26.0 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 10 recipes with chicken thigh have it, 9.0 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with chicken thigh have it, 8.9 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 10 recipes with chicken thigh have it, 5.6 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 10 recipes with chicken thigh have it, 4.0 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 3 of our 10 recipes with chicken thigh have it, 3.6 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 10 recipes with chicken thigh have it, 1.9 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 3 of our 10 recipes with chicken thigh have it, 3.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 10 recipes with chicken thigh have it, 2.0 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 3 of our 10 recipes with chicken thigh have it, 1.5 times as often as by chance
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

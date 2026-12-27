@@ -20,10 +20,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[yeast](../ingredients/yeast.md)**: 3 of our 26 recipes with semolina have it, 11.2 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 3 of our 26 recipes with semolina have it, 9.1 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 3 of our 26 recipes with semolina have it, 1.8 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 9 of our 26 recipes with semolina have it, 1.8 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 3 of our 26 recipes with semolina have it, 1.6 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 7 of our 26 recipes with semolina have it, 1.5 times as often as by chance
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
@@ -37,8 +36,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 3 of 138 recipes
-- [indian](../cuisines/indian.md): in 3 of 180 recipes
+- [italian](../cuisines/italian.md): in 3 of 163 recipes
+- [indian](../cuisines/indian.md): in 3 of 186 recipes
 
 ## Nutrition per 100 g
 

@@ -20,13 +20,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[red wine](../ingredients/red-wine.md)**: 3 of our 20 recipes with balsamic vinegar have it, 12.0 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 4 of our 20 recipes with balsamic vinegar have it, 7.3 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 3 of our 20 recipes with balsamic vinegar have it, 6.1 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 3 of our 20 recipes with balsamic vinegar have it, 5.7 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 14 of our 20 recipes with balsamic vinegar have it, 4.5 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 20 recipes with balsamic vinegar have it, 3.3 times as often as by chance
-- **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[red wine](../ingredients/red-wine.md)**: 3 of our 28 recipes with balsamic vinegar have it, 8.1 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 4 of our 28 recipes with balsamic vinegar have it, 5.4 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 4 of our 28 recipes with balsamic vinegar have it, 5.0 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 3 of our 28 recipes with balsamic vinegar have it, 4.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 17 of our 28 recipes with balsamic vinegar have it, 4.1 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 28 recipes with balsamic vinegar have it, 2.6 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 4 of our 28 recipes with balsamic vinegar have it, 1.6 times as often as by chance
+- **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[radicchio](../ingredients/radicchio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In spice mixes and flavour bases
@@ -35,8 +36,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 4 of 138 recipes
-- [american](../cuisines/american.md): in 5 of 463 recipes
+- [italian](../cuisines/italian.md): in 7 of 163 recipes
+- [american](../cuisines/american.md): in 5 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -77,16 +78,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (20)
+## Recipes (28)
 
+- [Superbeitjes](../../catalogue/recipes/nl/superbeitjes.md)
 - [Balsamic Vinaigrette Salad Dressing](../../catalogue/recipes/b/balsamic-vinaigrette-salad-dressing.md)
+- [Balsamico-vinaigrette](../../catalogue/recipes/nl/balsamico-vinaigrette.md)
+- [Meloen met ham](../../catalogue/recipes/nl/meloen-met-ham.md)
 - [Balsamic Marinade](../../catalogue/recipes/b/balsamic-marinade.md)
 - [Caramelized Sweet and Sour Onion Marmalade](../../catalogue/recipes/c/caramelized-sweet-and-sour-onion-marmalade.md)
+- [Peersalade met blauwschimmelkaas](../../catalogue/recipes/nl/peersalade-met-blauwschimmelkaas.md)
 - [Balsamic Steak and Brie Paninis](../../catalogue/recipes/b/balsamic-steak-and-brie-paninis.md)
-- [Mediterranean Grilled Tuna](../../catalogue/recipes/m/mediterranean-grilled-tuna.md)
-- [Caprese Salad](../../catalogue/recipes/c/caprese-salad.md)
-- [San Francisco style Scallop Ceviche](../../catalogue/recipes/s/san-francisco-style-scallop-ceviche.md)
-- [Balsamic Glaze](../../catalogue/recipes/b/balsamic-glaze.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

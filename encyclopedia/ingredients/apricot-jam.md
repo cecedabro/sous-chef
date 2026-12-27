@@ -12,7 +12,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 3 of our 4 recipes with apricot jam have it, 3.8 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 4 of our 6 recipes with apricot jam have it, 3.4 times as often as by chance
 - **[marzipan](../ingredients/marzipan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[almond paste](../ingredients/almond-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -56,12 +56,14 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (4)
+## Recipes (6)
 
 - [Midwestern Chicken Wings](../../catalogue/recipes/m/midwestern-chicken-wings.md)
 - [Sachertorte (Duramecho Version)](../../catalogue/recipes/s/sachertorte-duramecho-version.md)
 - [Sachertorte (Original Version)](../../catalogue/recipes/s/sachertorte-original-version.md)
+- [Rijst met gehakt en perziken](../../catalogue/recipes/nl/rijst-met-gehakt-en-perziken.md)
 - [Rugelach](../../catalogue/recipes/r/rugelach.md)
+- [Appeltaart met rozijnen](../../catalogue/recipes/nl/appeltaart-met-rozijnen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

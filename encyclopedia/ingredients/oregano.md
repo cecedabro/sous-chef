@@ -12,20 +12,20 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[ancho chile](../ingredients/ancho-chile.md)**: 3 of our 101 recipes with oregano have it, 27.3 times as often as by chance
-- **[savory](../ingredients/savory.md)**: 4 of our 101 recipes with oregano have it, 16.2 times as often as by chance
-- **[tomato juice](../ingredients/tomato-juice.md)**: 3 of our 101 recipes with oregano have it, 15.6 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 29 of our 101 recipes with oregano have it, 11.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[feta](../ingredients/feta.md)**: 5 of our 101 recipes with oregano have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[marjoram](../ingredients/marjoram.md)**: 6 of our 101 recipes with oregano have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[tabasco](../ingredients/tabasco.md)**: 4 of our 101 recipes with oregano have it, 9.7 times as often as by chance
-- **[tomato purée](../ingredients/tomato-puree.md)**: 6 of our 101 recipes with oregano have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: 4 of our 101 recipes with oregano have it, 9.1 times as often as by chance
-- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 101 recipes with oregano have it, 9.1 times as often as by chance
-- **[ricotta](../ingredients/ricotta.md)**: 6 of our 101 recipes with oregano have it, 7.8 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 10 of our 101 recipes with oregano have it, 7.6 times as often as by chance
+- **[ancho chile](../ingredients/ancho-chile.md)**: 3 of our 122 recipes with oregano have it, 26.1 times as often as by chance
+- **[tomato juice](../ingredients/tomato-juice.md)**: 3 of our 122 recipes with oregano have it, 13.0 times as often as by chance
+- **[marjoram](../ingredients/marjoram.md)**: 9 of our 122 recipes with oregano have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[feta](../ingredients/feta.md)**: 7 of our 122 recipes with oregano have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[olive](../ingredients/olive.md)**: 4 of our 122 recipes with oregano have it, 9.9 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 32 of our 122 recipes with oregano have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: 5 of our 122 recipes with oregano have it, 9.7 times as often as by chance
+- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 122 recipes with oregano have it, 8.7 times as often as by chance
+- **[tomato purée](../ingredients/tomato-puree.md)**: 6 of our 122 recipes with oregano have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[tabasco](../ingredients/tabasco.md)**: 4 of our 122 recipes with oregano have it, 8.2 times as often as by chance
+- **[savory](../ingredients/savory.md)**: 4 of our 122 recipes with oregano have it, 8.2 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 12 of our 122 recipes with oregano have it, 7.3 times as often as by chance
 - **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
-- **[onion powder](../ingredients/onion-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
+- **[onion powder](../ingredients/onion-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
@@ -36,20 +36,22 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
-- [oregano](../ingredients/oregano.md) + [rosemary](../ingredients/rosemary.md) + [thyme](../ingredients/thyme.md): 10 recipes
+- [oregano](../ingredients/oregano.md) + [rosemary](../ingredients/rosemary.md) + [thyme](../ingredients/thyme.md): 12 recipes
 - [basil](../ingredients/basil.md) + [oregano](../ingredients/oregano.md) + [parsley](../ingredients/parsley.md): 8 recipes
 - [basil](../ingredients/basil.md) + [oregano](../ingredients/oregano.md) + [tomato paste](../ingredients/tomato-paste.md): 8 recipes
 - [chili powder](../ingredients/chili-powder.md) + [cumin](../ingredients/cumin.md) + [oregano](../ingredients/oregano.md): 8 recipes
-- [cumin](../ingredients/cumin.md) + [oregano](../ingredients/oregano.md) + [paprika](../ingredients/paprika.md): 7 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [celery](../ingredients/celery.md) + [oregano](../ingredients/oregano.md): 6 recipes
+- [oregano](../ingredients/oregano.md) + [paprika](../ingredients/paprika.md) + [thyme](../ingredients/thyme.md): 8 recipes
+- [oregano](../ingredients/oregano.md) + [parsley](../ingredients/parsley.md) + [thyme](../ingredients/thyme.md): 8 recipes
 
 ## In spice mixes and flavour bases
 
-[Adobo](../mixes/w-adobo.md), [Chili Mix](../mixes/c-chili-mix.md), [Chili Powder I](../mixes/c-chili-powder-i.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Chimichurri](../mixes/w-chimichurri.md), [Herbes de Provence](../mixes/w-herbes-de-provence.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Recado rojo](../mixes/w-recado-rojo.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sofrito](../mixes/w-sofrito.md)
+[Adobo](../mixes/w-adobo.md), [Cajunkruiden](../mixes/nl-cajunkruiden.md), [Chili Mix](../mixes/c-chili-mix.md), [Chili Powder I](../mixes/c-chili-powder-i.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Chimichurri](../mixes/w-chimichurri.md), [Herbes de Provence](../mixes/w-herbes-de-provence.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Recado rojo](../mixes/w-recado-rojo.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sofrito](../mixes/w-sofrito.md), [Tex Mex kruidenmix](../mixes/nl-tex-mex-kruidenmix.md)
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 21 of 138 recipes
+- [greek](../cuisines/greek.md): in 11 of 30 recipes
+- [italian](../cuisines/italian.md): in 22 of 163 recipes
+- [american](../cuisines/american.md): in 21 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -91,7 +93,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/oregano](https://www.britannica.com/plant/oregano) · [GBIF 2926612](https://www.gbif.org/species/2926612) · [NCBI taxonomy 39352](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39352) · [Plants For A Future Origanum vulgare](https://pfaf.org/user/Plant.aspx?LatinName=Origanum%20vulgare) · [World Flora Online wfo-0000260765](https://www.worldfloraonline.org/taxon/wfo-0000260765)
 
-## Recipes (101)
+## Recipes (122)
 
 - [Fried Potato Wedges](../../catalogue/recipes/f/fried-potato-wedges.md)
 - [Calzone](../../catalogue/recipes/c/calzone.md)
@@ -100,7 +102,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Greek Chicken Wrap](../../catalogue/recipes/g/greek-chicken-wrap.md)
 - [Spaghetti Sauce](../../catalogue/recipes/s/spaghetti-sauce.md)
 - [Bean-Semolina Burger](../../catalogue/recipes/b/bean-semolina-burger.md)
-- [Sirene po Shopski (Bulgarian Cheese and Tomatoes)](../../catalogue/recipes/s/sirene-po-shopski-bulgarian-cheese-and-tomatoes.md)
+- [Souvlaki](../../catalogue/recipes/nl/souvlaki.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

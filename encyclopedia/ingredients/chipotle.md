@@ -16,7 +16,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 5 recipes with chipotle have it, 24.0 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 5 recipes with chipotle have it, 26.5 times as often as by chance
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
 - **[adobo sauce](../ingredients/adobo-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
@@ -32,7 +32,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chipotle_Pe
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 5 of 463 recipes
+- [american](../cuisines/american.md): in 5 of 473 recipes
 
 ## Nutrition per 100 g
 

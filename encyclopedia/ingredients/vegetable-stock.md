@@ -20,20 +20,20 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[sweet potato](../ingredients/sweet-potato.md)**: 7 of our 56 recipes with vegetable stock have it, 14.4 times as often as by chance
-- **[zucchini](../ingredients/zucchini.md)**: 4 of our 56 recipes with vegetable stock have it, 12.5 times as often as by chance
-- **[broccoli](../ingredients/broccoli.md)**: 3 of our 56 recipes with vegetable stock have it, 12.3 times as often as by chance
-- **[berbere](../ingredients/berbere.md)**: 4 of our 56 recipes with vegetable stock have it, 11.9 times as often as by chance
-- **[long grain rice](../ingredients/long-grain-rice.md)**: 3 of our 56 recipes with vegetable stock have it, 10.4 times as often as by chance
-- **[green bean](../ingredients/green-bean.md)**: 3 of our 56 recipes with vegetable stock have it, 7.9 times as often as by chance
-- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 3 of our 56 recipes with vegetable stock have it, 7.6 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 5 of our 56 recipes with vegetable stock have it, 7.0 times as often as by chance
-- **[peanut](../ingredients/peanut.md)**: 3 of our 56 recipes with vegetable stock have it, 6.6 times as often as by chance
-- **[habanero](../ingredients/habanero.md)**: 3 of our 56 recipes with vegetable stock have it, 6.3 times as often as by chance
-- **[chickpea](../ingredients/chickpea.md)**: 3 of our 56 recipes with vegetable stock have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[leek](../ingredients/leek.md)**: 3 of our 56 recipes with vegetable stock have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[sweet potato](../ingredients/sweet-potato.md)**: 7 of our 60 recipes with vegetable stock have it, 14.5 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 4 of our 60 recipes with vegetable stock have it, 12.8 times as often as by chance
+- **[long grain rice](../ingredients/long-grain-rice.md)**: 3 of our 60 recipes with vegetable stock have it, 11.2 times as often as by chance
+- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 60 recipes with vegetable stock have it, 9.2 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 3 of our 60 recipes with vegetable stock have it, 9.2 times as often as by chance
+- **[zucchini](../ingredients/zucchini.md)**: 4 of our 60 recipes with vegetable stock have it, 8.8 times as often as by chance
+- **[chickpea](../ingredients/chickpea.md)**: 4 of our 60 recipes with vegetable stock have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 3 of our 60 recipes with vegetable stock have it, 8.2 times as often as by chance
+- **[habanero](../ingredients/habanero.md)**: 3 of our 60 recipes with vegetable stock have it, 6.8 times as often as by chance
+- **[peanut](../ingredients/peanut.md)**: 3 of our 60 recipes with vegetable stock have it, 6.6 times as often as by chance
+- **[green bean](../ingredients/green-bean.md)**: 3 of our 60 recipes with vegetable stock have it, 6.4 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 13 of our 60 recipes with vegetable stock have it, 6.3 times as often as by chance
 - **[risotto rice](../ingredients/risotto-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
-- **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[seitan](../ingredients/seitan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[pearl barley](../ingredients/pearl-barley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[cooking spray](../ingredients/cooking-spray.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -48,7 +48,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 5 of 26 recipes
-- [ethiopian](../cuisines/ethiopian.md): in 6 of 36 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 6 of 39 recipes
 
 ## Nutrition per 100 g
 
@@ -85,7 +85,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (56)
+## Recipes (60)
 
 - [Beef Gravy Soup](../../catalogue/recipes/b/beef-gravy-soup.md)
 - [Bean Soup (Vegetarian)](../../catalogue/recipes/b/bean-soup-vegetarian.md)

@@ -12,17 +12,17 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[culantro](../ingredients/culantro.md)**: 3 of our 24 recipes with plantain have it, 114.8 times as often as by chance
-- **[fish](../ingredients/fish.md)**: 3 of our 24 recipes with plantain have it, 12.4 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 24 recipes with plantain have it, 10.8 times as often as by chance
-- **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 3 of our 24 recipes with plantain have it, 9.8 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 24 recipes with plantain have it, 5.6 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 24 recipes with plantain have it, 4.1 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 24 recipes with plantain have it, 3.1 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 24 recipes with plantain have it, 3.0 times as often as by chance
+- **[culantro](../ingredients/culantro.md)**: 3 of our 24 recipes with plantain have it, 132.5 times as often as by chance
+- **[fish](../ingredients/fish.md)**: 3 of our 24 recipes with plantain have it, 12.3 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 24 recipes with plantain have it, 12.3 times as often as by chance
+- **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 3 of our 24 recipes with plantain have it, 11.3 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 24 recipes with plantain have it, 6.3 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 24 recipes with plantain have it, 4.6 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 24 recipes with plantain have it, 3.0 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 24 recipes with plantain have it, 2.8 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 10 of our 24 recipes with plantain have it, 2.3 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 24 recipes with plantain have it, 2.1 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 3 of our 24 recipes with plantain have it, 1.8 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 3 of our 24 recipes with plantain have it, 2.2 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 3 of our 24 recipes with plantain have it, 1.9 times as often as by chance
 - **[annatto](../ingredients/annatto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[ancho chile](../ingredients/ancho-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

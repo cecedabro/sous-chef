@@ -24,26 +24,26 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[sparkling water](../ingredients/sparkling-water.md)**: 5 of our 35 recipes with orange have it, 21.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[pineapple](../ingredients/pineapple.md)**: 3 of our 35 recipes with orange have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[peach](../ingredients/peach.md)**: 3 of our 35 recipes with orange have it, 15.7 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 18 of our 35 recipes with orange have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[strawberry](../ingredients/strawberry.md)**: 3 of our 35 recipes with orange have it, 12.6 times as often as by chance
-- **[lime](../ingredients/lime.md)**: 3 of our 35 recipes with orange have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[raisin](../ingredients/raisin.md)**: 6 of our 35 recipes with orange have it, 7.4 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 4 of our 35 recipes with orange have it, 7.1 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 3 of our 35 recipes with orange have it, 5.7 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 35 recipes with orange have it, 5.2 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 4 of our 35 recipes with orange have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[honey](../ingredients/honey.md)**: 5 of our 35 recipes with orange have it, 3.8 times as often as by chance
-- **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[sparkling water](../ingredients/sparkling-water.md)**: 5 of our 43 recipes with orange have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[pineapple](../ingredients/pineapple.md)**: 4 of our 43 recipes with orange have it, 17.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[peach](../ingredients/peach.md)**: 3 of our 43 recipes with orange have it, 14.1 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 22 of our 43 recipes with orange have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[strawberry](../ingredients/strawberry.md)**: 3 of our 43 recipes with orange have it, 9.0 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 5 of our 43 recipes with orange have it, 8.8 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 4 of our 43 recipes with orange have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[banana](../ingredients/banana.md)**: 4 of our 43 recipes with orange have it, 6.1 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 6 of our 43 recipes with orange have it, 5.6 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 3 of our 43 recipes with orange have it, 5.2 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 6 of our 43 recipes with orange have it, 4.1 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 5 of our 43 recipes with orange have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[campari](../ingredients/campari.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[grapefruit](../ingredients/grapefruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[cranberry juice](../ingredients/cranberry-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -53,10 +53,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - [cinnamon](../ingredients/cinnamon.md) + [lemon](../ingredients/lemon.md) + [orange](../ingredients/orange.md): 5 recipes
 - [lemon](../ingredients/lemon.md) + [orange](../ingredients/orange.md) + [raisin](../ingredients/raisin.md): 5 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [orange](../ingredients/orange.md): 3 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [orange](../ingredients/orange.md): 4 recipes
+- [lemon](../ingredients/lemon.md) + [nutmeg](../ingredients/nutmeg.md) + [orange](../ingredients/orange.md): 4 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md) + [orange](../ingredients/orange.md): 3 recipes
 - [cloves](../ingredients/cloves.md) + [lemon](../ingredients/lemon.md) + [orange](../ingredients/orange.md): 3 recipes
-- [lemon](../ingredients/lemon.md) + [nutmeg](../ingredients/nutmeg.md) + [orange](../ingredients/orange.md): 3 recipes
 
 ## Nutrition per 100 g
 
@@ -103,7 +103,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_1641](http://aims.fao.org/aos/agrovoc/c_1641) · [Britannica plant/orange-fruit](https://www.britannica.com/plant/orange-fruit) · [FoodOn 03309832](http://purl.obolibrary.org/obo/FOODON_03309832)
 
-## Recipes (35)
+## Recipes (43)
 
 - [Homemade Orange Juice](../../catalogue/recipes/h/homemade-orange-juice.md)
 - [Orange Soda II](../../catalogue/recipes/o/orange-soda-ii.md)

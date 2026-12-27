@@ -24,18 +24,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[almond](../ingredients/almond.md)**: 5 of our 19 recipes with date have it, 17.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cream](../ingredients/cream.md)**: 3 of our 19 recipes with date have it, 11.2 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 3 of our 19 recipes with date have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[ghee](../ingredients/ghee.md)**: 3 of our 19 recipes with date have it, 8.9 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 19 recipes with date have it, 5.0 times as often as by chance
-- **[baking soda](../ingredients/baking-soda.md)**: 3 of our 19 recipes with date have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[honey](../ingredients/honey.md)**: 3 of our 19 recipes with date have it, 4.2 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 19 recipes with date have it, 3.6 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 5 of our 19 recipes with date have it, 19.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[walnut](../ingredients/walnut.md)**: 3 of our 19 recipes with date have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ghee](../ingredients/ghee.md)**: 3 of our 19 recipes with date have it, 10.3 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 3 of our 19 recipes with date have it, 7.9 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 19 recipes with date have it, 5.1 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 3 of our 19 recipes with date have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[honey](../ingredients/honey.md)**: 3 of our 19 recipes with date have it, 4.7 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 19 recipes with date have it, 4.1 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 19 recipes with date have it, 3.2 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 19 recipes with date have it, 2.9 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 19 recipes with date have it, 2.6 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 5 of our 19 recipes with date have it, 2.4 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 19 recipes with date have it, 3.2 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 19 recipes with date have it, 2.9 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 5 of our 19 recipes with date have it, 2.3 times as often as by chance
 - **[dried fig](../ingredients/dried-fig.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[brazil nut](../ingredients/brazil-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

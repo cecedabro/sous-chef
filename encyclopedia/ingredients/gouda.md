@@ -72,9 +72,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/Gouda-cheese](https://www.britannica.com/topic/Gouda-cheese)
 
-## Recipes (1)
+## Recipes (2)
 
 - [Cookies with Pineapple Jam Filling (Nastar)](../../catalogue/recipes/c/cookies-with-pineapple-jam-filling-nastar.md)
+- [Kaaskroketten](../../catalogue/recipes/nl/kaaskroketten.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

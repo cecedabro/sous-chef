@@ -19,7 +19,7 @@ Source: [Steak Rub](../../catalogue/recipes/s/steak-rub.md).
 - [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md): shares black pepper, coriander seed, cayenne pepper
 - [Seasoned Pepper](../mixes/s-seasoned-pepper.md): shares black pepper, coriander seed, garlic powder
 - [Grill Seasoning](../mixes/g-grill-seasoning.md): shares black pepper, garlic powder, smoked paprika, cayenne pepper
-- [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md): shares garlic powder, smoked paprika, cayenne pepper
+- [Cajunkruiden](../mixes/nl-cajunkruiden.md): shares black pepper, garlic powder, cayenne pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

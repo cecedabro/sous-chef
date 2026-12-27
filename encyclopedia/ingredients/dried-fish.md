@@ -17,11 +17,11 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[stockfish](../ingredients/stockfish.md)**: 3 of our 9 recipes with dried fish have it, 204.1 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 5 of our 9 recipes with dried fish have it, 51.0 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 8 of our 9 recipes with dried fish have it, 46.0 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 9 recipes with dried fish have it, 41.9 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 7 of our 9 recipes with dried fish have it, 34.0 times as often as by chance
+- **[stockfish](../ingredients/stockfish.md)**: 3 of our 9 recipes with dried fish have it, 235.5 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 5 of our 9 recipes with dried fish have it, 58.9 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 8 of our 9 recipes with dried fish have it, 52.3 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 9 recipes with dried fish have it, 48.3 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 7 of our 9 recipes with dried fish have it, 32.6 times as often as by chance
 
 ## Choosing and keeping
 

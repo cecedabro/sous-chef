@@ -39,8 +39,9 @@ Candied fruit (as-sold; the closest food in the table).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31027. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Dikke koek](../../catalogue/recipes/nl/dikke-koek.md)
 - [Mincemeat Tart](../../catalogue/recipes/m/mincemeat-tart.md)
 
 ---

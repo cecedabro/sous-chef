@@ -24,23 +24,23 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[chana dal](../ingredients/chana-dal.md)**: 8 of our 658 recipes with vegetable oil have it, 5.6 times as often as by chance
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 6 of our 658 recipes with vegetable oil have it, 4.8 times as often as by chance
-- **[curry leaf](../ingredients/curry-leaf.md)**: 27 of our 658 recipes with vegetable oil have it, 4.7 times as often as by chance
-- **[mung bean](../ingredients/mung-bean.md)**: 4 of our 658 recipes with vegetable oil have it, 4.5 times as often as by chance
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 11 of our 658 recipes with vegetable oil have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[teriyaki sauce](../ingredients/teriyaki-sauce.md)**: 3 of our 658 recipes with vegetable oil have it, 4.2 times as often as by chance
-- **[ground chicken](../ingredients/ground-chicken.md)**: 3 of our 658 recipes with vegetable oil have it, 4.2 times as often as by chance
-- **[fresh turmeric](../ingredients/fresh-turmeric.md)**: 3 of our 658 recipes with vegetable oil have it, 4.2 times as often as by chance
-- **[black cardamom](../ingredients/black-cardamom.md)**: 3 of our 658 recipes with vegetable oil have it, 4.2 times as often as by chance
-- **[shrimp paste](../ingredients/shrimp-paste.md)**: 8 of our 658 recipes with vegetable oil have it, 4.1 times as often as by chance
-- **[asafoetida](../ingredients/asafoetida.md)**: 19 of our 658 recipes with vegetable oil have it, 3.9 times as often as by chance
-- **[urad dal](../ingredients/urad-dal.md)**: 6 of our 658 recipes with vegetable oil have it, 3.7 times as often as by chance
+- **[chana dal](../ingredients/chana-dal.md)**: 8 of our 764 recipes with vegetable oil have it, 5.5 times as often as by chance
+- **[buckwheat](../ingredients/buckwheat.md)**: 3 of our 764 recipes with vegetable oil have it, 5.5 times as often as by chance
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 6 of our 764 recipes with vegetable oil have it, 4.8 times as often as by chance
+- **[curry leaf](../ingredients/curry-leaf.md)**: 27 of our 764 recipes with vegetable oil have it, 4.7 times as often as by chance
+- **[mung bean](../ingredients/mung-bean.md)**: 4 of our 764 recipes with vegetable oil have it, 4.4 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 11 of our 764 recipes with vegetable oil have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[ground chicken](../ingredients/ground-chicken.md)**: 3 of our 764 recipes with vegetable oil have it, 4.2 times as often as by chance
+- **[fresh turmeric](../ingredients/fresh-turmeric.md)**: 3 of our 764 recipes with vegetable oil have it, 4.2 times as often as by chance
+- **[black cardamom](../ingredients/black-cardamom.md)**: 3 of our 764 recipes with vegetable oil have it, 4.2 times as often as by chance
+- **[asafoetida](../ingredients/asafoetida.md)**: 19 of our 764 recipes with vegetable oil have it, 3.9 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 19 of our 764 recipes with vegetable oil have it, 3.8 times as often as by chance
+- **[urad dal](../ingredients/urad-dal.md)**: 6 of our 764 recipes with vegetable oil have it, 3.7 times as often as by chance
 - **[spelt flour](../ingredients/spelt-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[black lentil](../ingredients/black-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 3 of our own recipes
-- **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 19 of our own recipes
+- **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 24 of our own recipes
 - **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In spice mixes and flavour bases
@@ -55,10 +55,10 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Vegetable_O
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 13 of 29 recipes
-- [indian](../cuisines/indian.md): in 76 of 180 recipes
-- [thai](../cuisines/thai.md): in 14 of 36 recipes
-- [indonesian](../cuisines/indonesian.md): in 8 of 26 recipes
+- [chinese](../cuisines/chinese.md): in 15 of 35 recipes
+- [indian](../cuisines/indian.md): in 77 of 186 recipes
+- [thai](../cuisines/thai.md): in 16 of 40 recipes
+- [indonesian](../cuisines/indonesian.md): in 12 of 36 recipes
 
 ## Nutrition per 100 g
 
@@ -98,16 +98,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica topic/vegetable-oil](https://www.britannica.com/topic/vegetable-oil)
 
-## Recipes (658)
+## Recipes (764)
 
 - [Fried Onion Blooms](../../catalogue/recipes/f/fried-onion-blooms.md)
 - [Toad in the Hole](../../catalogue/recipes/t/toad-in-the-hole.md)
 - [Ifinkubala (Zambian Fried Caterpillars)](../../catalogue/recipes/i/ifinkubala-zambian-fried-caterpillars.md)
 - [Inswa (Zambian Fried Flying Ants)](../../catalogue/recipes/i/inswa-zambian-fried-flying-ants.md)
 - [Nigerian Fried Cheese Curds (Wara)](../../catalogue/recipes/n/nigerian-fried-cheese-curds-wara.md)
+- [Gebakken aardappelen](../../catalogue/recipes/nl/gebakken-aardappelen.md)
+- [Stoofschotel met wintergroenten](../../catalogue/recipes/nl/stoofschotel-met-wintergroenten.md)
 - [Poutine](../../catalogue/recipes/p/poutine.md)
-- [Rosti (Swiss Potato Patties)](../../catalogue/recipes/r/rosti-swiss-potato-patties.md)
-- [Sylheti Handesh](../../catalogue/recipes/s/sylheti-handesh.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

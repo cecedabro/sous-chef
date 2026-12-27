@@ -26,8 +26,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - **[carambola](../ingredients/carambola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[frozen yogurt](../ingredients/frozen-yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[honeydew](../ingredients/honeydew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[passion fruit](../ingredients/passion-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[papaya](../ingredients/papaya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -94,10 +94,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_12002](http://aims.fao.org/aos/agrovoc/c_12002)
 
-## Recipes (2)
+## Recipes (3)
 
 - [Kiwi and Asian Pear in Lemon Dressing](../../catalogue/recipes/k/kiwi-and-asian-pear-in-lemon-dressing.md)
 - [Fruit Cake](../../catalogue/recipes/f/fruit-cake.md)
+- [Vlaflip](../../catalogue/recipes/nl/vlaflip.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

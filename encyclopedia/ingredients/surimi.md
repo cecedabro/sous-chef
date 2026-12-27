@@ -21,16 +21,16 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 - **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); not in our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
-- **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[cocktail sauce](../ingredients/cocktail-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[rice](../ingredients/rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[rice](../ingredients/rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[sweet and sour sauce](../ingredients/sweet-and-sour-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[old bay seasoning](../ingredients/old-bay-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Choosing and keeping
 
@@ -76,8 +76,9 @@ Surimi (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.366. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
+- [California Roll](../../catalogue/recipes/nl/california-roll.md)
 - [Crab Cakes](../../catalogue/recipes/c/crab-cakes.md)
 
 ---

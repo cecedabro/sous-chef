@@ -28,24 +28,24 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[shiitake](../ingredients/shiitake.md)**: 3 of our 72 recipes with mushroom have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 72 recipes with mushroom have it, 11.8 times as often as by chance
-- **[cooking spray](../ingredients/cooking-spray.md)**: 3 of our 72 recipes with mushroom have it, 9.6 times as often as by chance
-- **[broccoli](../ingredients/broccoli.md)**: 3 of our 72 recipes with mushroom have it, 9.6 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 72 recipes with mushroom have it, 8.9 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 4 of our 72 recipes with mushroom have it, 6.4 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 4 of our 72 recipes with mushroom have it, 6.2 times as often as by chance
-- **[white onion](../ingredients/white-onion.md)**: 3 of our 72 recipes with mushroom have it, 6.1 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 7 of our 72 recipes with mushroom have it, 6.0 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 3 of our 72 recipes with mushroom have it, 5.9 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 5 of our 72 recipes with mushroom have it, 5.5 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 5 of our 72 recipes with mushroom have it, 5.5 times as often as by chance
+- **[shiitake](../ingredients/shiitake.md)**: 3 of our 98 recipes with mushroom have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[wine](../ingredients/wine.md)**: 3 of our 98 recipes with mushroom have it, 11.8 times as often as by chance
+- **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 98 recipes with mushroom have it, 10.0 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 5 of our 98 recipes with mushroom have it, 9.4 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 6 of our 98 recipes with mushroom have it, 8.9 times as often as by chance
+- **[cooking spray](../ingredients/cooking-spray.md)**: 3 of our 98 recipes with mushroom have it, 8.1 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 98 recipes with mushroom have it, 6.2 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 6 of our 98 recipes with mushroom have it, 6.2 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 10 of our 98 recipes with mushroom have it, 5.5 times as often as by chance
+- **[white onion](../ingredients/white-onion.md)**: 3 of our 98 recipes with mushroom have it, 5.2 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 8 of our 98 recipes with mushroom have it, 5.2 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 12 of our 98 recipes with mushroom have it, 4.7 times as often as by chance
 - **[mushroom stock](../ingredients/mushroom-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[madeira](../ingredients/madeira.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[marsala](../ingredients/marsala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
-- **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[oyster mushroom](../ingredients/oyster-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[lardons](../ingredients/lardons.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -55,12 +55,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
-- [bay leaf](../ingredients/bay-leaf.md) + [mushroom](../ingredients/mushroom.md) + [thyme](../ingredients/thyme.md): 5 recipes
+- [mushroom](../ingredients/mushroom.md) + [parsley](../ingredients/parsley.md) + [thyme](../ingredients/thyme.md): 7 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [mushroom](../ingredients/mushroom.md) + [thyme](../ingredients/thyme.md): 6 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [mushroom](../ingredients/mushroom.md) + [parsley](../ingredients/parsley.md): 5 recipes
+- [basil](../ingredients/basil.md) + [mushroom](../ingredients/mushroom.md) + [oregano](../ingredients/oregano.md): 4 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [mushroom](../ingredients/mushroom.md): 4 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [mushroom](../ingredients/mushroom.md) + [parsley](../ingredients/parsley.md): 4 recipes
-- [carrot](../ingredients/carrot.md) + [mushroom](../ingredients/mushroom.md) + [potato](../ingredients/potato.md): 4 recipes
-- [cilantro](../ingredients/cilantro.md) + [mushroom](../ingredients/mushroom.md) + [tomato](../ingredients/tomato.md): 4 recipes
-- [lettuce](../ingredients/lettuce.md) + [mushroom](../ingredients/mushroom.md) + [tomato](../ingredients/tomato.md): 4 recipes
+- [bean sprout](../ingredients/bean-sprout.md) + [carrot](../ingredients/carrot.md) + [mushroom](../ingredients/mushroom.md): 4 recipes
 
 ## Choosing and keeping
 
@@ -76,10 +76,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mushroom), 
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 29 recipes
-- [french](../cuisines/french.md): in 5 of 77 recipes
-- [italian](../cuisines/italian.md): in 7 of 138 recipes
-- [american](../cuisines/american.md): in 14 of 463 recipes
+- [chinese](../cuisines/chinese.md): in 4 of 35 recipes
+- [french](../cuisines/french.md): in 7 of 94 recipes
+- [italian](../cuisines/italian.md): in 8 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -125,16 +124,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica science/mushroom](https://www.britannica.com/science/mushroom)
 
-## Recipes (72)
+## Recipes (98)
 
 - [Cream of Duck and Mushroom Soup](../../catalogue/recipes/c/cream-of-duck-and-mushroom-soup.md)
 - [Brown Rice Casserole](../../catalogue/recipes/b/brown-rice-casserole.md)
 - [English Breakfast](../../catalogue/recipes/e/english-breakfast.md)
+- [Stevige kippensoep](../../catalogue/recipes/nl/stevige-kippensoep.md)
 - [Spaghetti Sauce](../../catalogue/recipes/s/spaghetti-sauce.md)
+- [Champignonsaus](../../catalogue/recipes/nl/champignonsaus.md)
 - [Pizza-Flavored Omelet](../../catalogue/recipes/p/pizza-flavored-omelet.md)
 - [Sausage and Tortellini Soup](../../catalogue/recipes/s/sausage-and-tortellini-soup.md)
-- [Miso Soup](../../catalogue/recipes/m/miso-soup.md)
-- [Mushroom Soup (Gabi Supa)](../../catalogue/recipes/m/mushroom-soup-gabi-supa.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -12,7 +12,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 4 recipes with pizza dough have it, 54.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 4 recipes with pizza dough have it, 55.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[pizza sauce](../ingredients/pizza-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[fontina](../ingredients/fontina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

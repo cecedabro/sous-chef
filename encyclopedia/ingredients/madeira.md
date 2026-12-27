@@ -18,7 +18,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 5 recipes with madeira have it, 9.9 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 5 recipes with madeira have it, 11.1 times as often as by chance
 - **[foie gras](../ingredients/foie-gras.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[truffle](../ingredients/truffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

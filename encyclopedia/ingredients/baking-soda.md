@@ -12,18 +12,18 @@ teaspoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 6 of our 131 recipes with baking soda have it, 21.0 times as often as by chance
-- **[buttermilk](../ingredients/buttermilk.md)**: 24 of our 131 recipes with baking soda have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[applesauce](../ingredients/applesauce.md)**: 4 of our 131 recipes with baking soda have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 10 of our 131 recipes with baking soda have it, 10.4 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 11 of our 131 recipes with baking soda have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[rolled oats](../ingredients/rolled-oats.md)**: 13 of our 131 recipes with baking soda have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 6 of our 131 recipes with baking soda have it, 24.3 times as often as by chance
+- **[buttermilk](../ingredients/buttermilk.md)**: 24 of our 131 recipes with baking soda have it, 17.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[applesauce](../ingredients/applesauce.md)**: 4 of our 131 recipes with baking soda have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 10 of our 131 recipes with baking soda have it, 12.0 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 11 of our 131 recipes with baking soda have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[rolled oats](../ingredients/rolled-oats.md)**: 13 of our 131 recipes with baking soda have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 131 recipes with baking soda have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[dark chocolate](../ingredients/dark-chocolate.md)**: 4 of our 131 recipes with baking soda have it, 7.2 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 59 of our 131 recipes with baking soda have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[molasses](../ingredients/molasses.md)**: 9 of our 131 recipes with baking soda have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 131 recipes with baking soda have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 7 of our 131 recipes with baking soda have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[dark chocolate](../ingredients/dark-chocolate.md)**: 4 of our 131 recipes with baking soda have it, 6.2 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 59 of our 131 recipes with baking soda have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 5 of our 131 recipes with baking soda have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 7 of our 131 recipes with baking soda have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[baking powder](../ingredients/baking-powder.md)**: 45 of our 131 recipes with baking soda have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 2 of our own recipes
 - **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -34,6 +34,10 @@ teaspoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 4 of our own recipes
 - **[sunflower oil](../ingredients/sunflower-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## Cuisines that use it most
+
+- [american](../cuisines/american.md): in 24 of 473 recipes
 
 ## Nutrition per 100 g
 

@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[garlic paste](../ingredients/garlic-paste.md)**: 7 of our 32 recipes with garam masala have it, 53.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 7 of our 32 recipes with garam masala have it, 50.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 32 recipes with garam masala have it, 31.3 times as often as by chance
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 32 recipes with garam masala have it, 24.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
-- **[cashew](../ingredients/cashew.md)**: 5 of our 32 recipes with garam masala have it, 23.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 32 recipes with garam masala have it, 23.0 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 15 of our 32 recipes with garam masala have it, 22.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 6 of our 32 recipes with garam masala have it, 16.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 11 of our 32 recipes with garam masala have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[turmeric](../ingredients/turmeric.md)**: 18 of our 32 recipes with garam masala have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
-- **[asafoetida](../ingredients/asafoetida.md)**: 3 of our 32 recipes with garam masala have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[cardamom](../ingredients/cardamom.md)**: 7 of our 32 recipes with garam masala have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[garlic paste](../ingredients/garlic-paste.md)**: 7 of our 34 recipes with garam masala have it, 58.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 7 of our 34 recipes with garam masala have it, 54.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 34 recipes with garam masala have it, 34.0 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 34 recipes with garam masala have it, 26.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
+- **[cashew](../ingredients/cashew.md)**: 5 of our 34 recipes with garam masala have it, 26.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[chile powder](../ingredients/chile-powder.md)**: 15 of our 34 recipes with garam masala have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 11 of our 34 recipes with garam masala have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 6 of our 34 recipes with garam masala have it, 16.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 34 recipes with garam masala have it, 16.3 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 19 of our 34 recipes with garam masala have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
+- **[asafoetida](../ingredients/asafoetida.md)**: 3 of our 34 recipes with garam masala have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[cardamom](../ingredients/cardamom.md)**: 8 of our 34 recipes with garam masala have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 2 of our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
@@ -60,7 +60,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Garam_Masal
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 24 of 180 recipes
+- [indian](../cuisines/indian.md): in 26 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -89,7 +89,7 @@ Garam masala (as-sold; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-829. A nutrient that is not listed is not known.
 
-## Recipes (32)
+## Recipes (34)
 
 - [Chicken Curry (Mediterranean-inspired)](../../catalogue/recipes/c/chicken-curry-mediterranean-inspired.md)
 - [Spicy Chickpea Soup](../../catalogue/recipes/s/spicy-chickpea-soup.md)

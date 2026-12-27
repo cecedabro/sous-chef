@@ -16,21 +16,20 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[radish](../ingredients/radish.md)**: 3 of our 137 recipes with spring onion have it, 26.8 times as often as by chance
-- **[rice wine](../ingredients/rice-wine.md)**: 3 of our 137 recipes with spring onion have it, 20.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[fried egg](../ingredients/fried-egg.md)**: 3 of our 137 recipes with spring onion have it, 20.1 times as often as by chance
-- **[five spice powder](../ingredients/five-spice-powder.md)**: 4 of our 137 recipes with spring onion have it, 17.9 times as often as by chance
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 11 of our 137 recipes with spring onion have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 14 of our 137 recipes with spring onion have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[bonito flakes](../ingredients/bonito-flakes.md)**: 3 of our 137 recipes with spring onion have it, 16.1 times as often as by chance
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 3 of our 137 recipes with spring onion have it, 16.1 times as often as by chance
-- **[bulgur](../ingredients/bulgur.md)**: 4 of our 137 recipes with spring onion have it, 13.4 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 5 of our 137 recipes with spring onion have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[wine](../ingredients/wine.md)**: 3 of our 137 recipes with spring onion have it, 11.5 times as often as by chance
-- **[shiitake](../ingredients/shiitake.md)**: 3 of our 137 recipes with spring onion have it, 11.5 times as often as by chance
+- **[radish](../ingredients/radish.md)**: 3 of our 146 recipes with spring onion have it, 29.0 times as often as by chance
+- **[rice wine](../ingredients/rice-wine.md)**: 3 of our 146 recipes with spring onion have it, 21.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[fried egg](../ingredients/fried-egg.md)**: 3 of our 146 recipes with spring onion have it, 21.8 times as often as by chance
+- **[five spice powder](../ingredients/five-spice-powder.md)**: 4 of our 146 recipes with spring onion have it, 19.4 times as often as by chance
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 11 of our 146 recipes with spring onion have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[bonito flakes](../ingredients/bonito-flakes.md)**: 3 of our 146 recipes with spring onion have it, 17.4 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 15 of our 146 recipes with spring onion have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[sake](../ingredients/sake.md)**: 4 of our 146 recipes with spring onion have it, 14.5 times as often as by chance
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 5 of our 146 recipes with spring onion have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[napa cabbage](../ingredients/napa-cabbage.md)**: 4 of our 146 recipes with spring onion have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[bulgur](../ingredients/bulgur.md)**: 4 of our 146 recipes with spring onion have it, 14.5 times as often as by chance
+- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 3 of our 146 recipes with spring onion have it, 14.5 times as often as by chance
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
-- **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[doubanjiang](../ingredients/doubanjiang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[yellow bean sauce](../ingredients/yellow-bean-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -40,12 +39,13 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[bell pepper](../ingredients/bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 4 of our own recipes
 
 ## In threes
 
+- [cucumber](../ingredients/cucumber.md) + [spring onion](../ingredients/spring-onion.md) + [tomato](../ingredients/tomato.md): 7 recipes
 - [ginger](../ingredients/ginger.md) + [soy sauce](../ingredients/soy-sauce.md) + [spring onion](../ingredients/spring-onion.md): 7 recipes
 - [parsley](../ingredients/parsley.md) + [spring onion](../ingredients/spring-onion.md) + [tomato](../ingredients/tomato.md): 7 recipes
-- [cucumber](../ingredients/cucumber.md) + [spring onion](../ingredients/spring-onion.md) + [tomato](../ingredients/tomato.md): 6 recipes
 - [lemon juice](../ingredients/lemon-juice.md) + [parsley](../ingredients/parsley.md) + [spring onion](../ingredients/spring-onion.md): 6 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [spring onion](../ingredients/spring-onion.md) + [thyme](../ingredients/thyme.md): 5 recipes
 - [bean sprout](../ingredients/bean-sprout.md) + [fish sauce](../ingredients/fish-sauce.md) + [spring onion](../ingredients/spring-onion.md): 5 recipes
@@ -62,10 +62,10 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Green_Onion
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 13 of 29 recipes
-- [indonesian](../cuisines/indonesian.md): in 6 of 26 recipes
-- [japanese](../cuisines/japanese.md): in 8 of 38 recipes
-- [thai](../cuisines/thai.md): in 5 of 36 recipes
+- [chinese](../cuisines/chinese.md): in 14 of 35 recipes
+- [japanese](../cuisines/japanese.md): in 9 of 40 recipes
+- [indonesian](../cuisines/indonesian.md): in 6 of 36 recipes
+- [thai](../cuisines/thai.md): in 5 of 40 recipes
 
 ## Nutrition per 100 g
 
@@ -101,16 +101,16 @@ Scallion, spring onion, raw (raw; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.113. A nutrient that is not listed is not known.
 
-## Recipes (137)
+## Recipes (146)
 
 - [Crab and Corn Salad](../../catalogue/recipes/c/crab-and-corn-salad.md)
 - [New Orleans Style Chicken Wing Dipping Sauce](../../catalogue/recipes/n/new-orleans-style-chicken-wing-dipping-sauce.md)
 - [Cucumber and Radish Salad](../../catalogue/recipes/c/cucumber-and-radish-salad.md)
 - [Jerk Lobster](../../catalogue/recipes/j/jerk-lobster.md)
+- [Appel-komkommersalade](../../catalogue/recipes/nl/appel-komkommersalade.md)
 - [Scribbled Eggs](../../catalogue/recipes/s/scribbled-eggs.md)
 - [Albanian Vegetable Pie](../../catalogue/recipes/a/albanian-vegetable-pie.md)
 - [Champ (Irish Mashed Potato with Scallion)](../../catalogue/recipes/c/champ-irish-mashed-potato-with-scallion.md)
-- [Gochujang (imitation)](../../catalogue/recipes/g/gochujang-imitation.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -53,5 +53,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
+## Recipes (1)
+
+- [Kalfslever met druiven](../../catalogue/recipes/nl/kalfslever-met-druiven.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

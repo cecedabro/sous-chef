@@ -16,7 +16,7 @@ vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.y
 
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 3 of 36 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 3 of 39 recipes
 
 ## Nutrition per 100 g
 

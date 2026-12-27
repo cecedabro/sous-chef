@@ -20,17 +20,19 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Goes with
 
-- **[kalamata olive](../ingredients/kalamata-olive.md)**: 3 of our 17 recipes with feta have it, 129.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[oregano](../ingredients/oregano.md)**: 5 of our 17 recipes with feta have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[parsley](../ingredients/parsley.md)**: 8 of our 17 recipes with feta have it, 5.7 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 5 of our 17 recipes with feta have it, 3.9 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 10 of our 17 recipes with feta have it, 3.8 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 7 of our 17 recipes with feta have it, 2.1 times as often as by chance
+- **[kalamata olive](../ingredients/kalamata-olive.md)**: 3 of our 21 recipes with feta have it, 121.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[oregano](../ingredients/oregano.md)**: 7 of our 21 recipes with feta have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 21 recipes with feta have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[basil](../ingredients/basil.md)**: 4 of our 21 recipes with feta have it, 7.2 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 8 of our 21 recipes with feta have it, 4.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 13 of our 21 recipes with feta have it, 4.1 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 5 of our 21 recipes with feta have it, 3.2 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 7 of our 21 recipes with feta have it, 1.7 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 21 recipes with feta have it, 1.6 times as often as by chance
 - **[hummus](../ingredients/hummus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[phyllo dough](../ingredients/phyllo-dough.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[aleppo pepper](../ingredients/aleppo-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[mixed salad greens](../ingredients/mixed-salad-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[spinach](../ingredients/spinach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
@@ -46,6 +48,10 @@ Feta is typically sold in rectangular blocks, either in its brine or drained. Ev
 Store feta cheese in the fridge, ideally submerged in its brine. Kept this way, it will last for several weeks to months. Note that the flavor will continue to develop over time.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Feta_Cheese), CC BY-SA 4.0.
+
+## Cuisines that use it most
+
+- [greek](../cuisines/greek.md): in 6 of 30 recipes
 
 ## Nutrition per 100 g
 
@@ -90,16 +96,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/feta](https://www.britannica.com/topic/feta) · [FoodOn 03307280](http://purl.obolibrary.org/obo/FOODON_03307280)
 
-## Recipes (17)
+## Recipes (21)
 
 - [Greek Chicken Wrap](../../catalogue/recipes/g/greek-chicken-wrap.md)
 - [Albanian Vegetable Pie](../../catalogue/recipes/a/albanian-vegetable-pie.md)
 - [Cheese Filling for Peynirli Börek](../../catalogue/recipes/c/cheese-filling-for-peynirli-borek.md)
 - [Spicy Feta Burger](../../catalogue/recipes/s/spicy-feta-burger.md)
 - [Khachapuri (Georgian Cheese Bread)](../../catalogue/recipes/k/khachapuri-georgian-cheese-bread.md)
+- [Zevenbladtapenade](../../catalogue/recipes/nl/zevenbladtapenade.md)
 - [Tyropita (Greek Cheese Pie)](../../catalogue/recipes/t/tyropita-greek-cheese-pie.md)
 - [Cypriot Salad](../../catalogue/recipes/c/cypriot-salad.md)
-- [Greek Salad](../../catalogue/recipes/g/greek-salad.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

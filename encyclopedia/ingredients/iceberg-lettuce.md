@@ -22,6 +22,19 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
 
+## Goes with
+
+- **[taco shell](../ingredients/taco-shell.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[tortilla chips](../ingredients/tortilla-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[water chestnut](../ingredients/water-chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[coppa](../ingredients/coppa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[black olive](../ingredients/black-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[blue cheese](../ingredients/blue-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
 ## Nutrition per 100 g
 
 Iceberg lettuce, raw (raw; same food).
@@ -61,6 +74,11 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Iceberg lettuce, raw"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## Recipes (2)
+
+- [Kapsalon](../../catalogue/recipes/nl/kapsalon.md)
+- [Shoarma](../../catalogue/recipes/nl/shoarma.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

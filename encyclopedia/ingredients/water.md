@@ -20,36 +20,36 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[wheat gluten](../ingredients/wheat-gluten.md)**: 3 of our 974 recipes with water have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[periwinkle](../ingredients/periwinkle.md)**: 4 of our 974 recipes with water have it, 3.8 times as often as by chance
-- **[millet flour](../ingredients/millet-flour.md)**: 4 of our 974 recipes with water have it, 3.8 times as often as by chance
-- **[cassava flour](../ingredients/cassava-flour.md)**: 8 of our 974 recipes with water have it, 3.8 times as often as by chance
-- **[brown lentil](../ingredients/brown-lentil.md)**: 4 of our 974 recipes with water have it, 3.8 times as often as by chance
-- **[black cumin](../ingredients/black-cumin.md)**: 4 of our 974 recipes with water have it, 3.8 times as often as by chance
-- **[barley](../ingredients/barley.md)**: 5 of our 974 recipes with water have it, 3.8 times as often as by chance
-- **[red lentil](../ingredients/red-lentil.md)**: 7 of our 974 recipes with water have it, 3.3 times as often as by chance
-- **[dry yeast](../ingredients/dry-yeast.md)**: 63 of our 974 recipes with water have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
-- **[squash](../ingredients/squash.md)**: 6 of our 974 recipes with water have it, 3.2 times as often as by chance
-- **[soybean](../ingredients/soybean.md)**: 4 of our 974 recipes with water have it, 3.0 times as often as by chance
-- **[sourdough starter](../ingredients/sourdough-starter.md)**: 4 of our 974 recipes with water have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[wheat gluten](../ingredients/wheat-gluten.md)**: 3 of our 1022 recipes with water have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[periwinkle](../ingredients/periwinkle.md)**: 4 of our 1022 recipes with water have it, 4.1 times as often as by chance
+- **[millet flour](../ingredients/millet-flour.md)**: 4 of our 1022 recipes with water have it, 4.1 times as often as by chance
+- **[brown lentil](../ingredients/brown-lentil.md)**: 4 of our 1022 recipes with water have it, 4.1 times as often as by chance
+- **[black cumin](../ingredients/black-cumin.md)**: 4 of our 1022 recipes with water have it, 4.1 times as often as by chance
+- **[barley](../ingredients/barley.md)**: 5 of our 1022 recipes with water have it, 4.1 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 63 of our 1022 recipes with water have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
+- **[squash](../ingredients/squash.md)**: 6 of our 1022 recipes with water have it, 3.6 times as often as by chance
+- **[soybean](../ingredients/soybean.md)**: 4 of our 1022 recipes with water have it, 3.3 times as often as by chance
+- **[sourdough starter](../ingredients/sourdough-starter.md)**: 4 of our 1022 recipes with water have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[mung bean](../ingredients/mung-bean.md)**: 4 of our 1022 recipes with water have it, 3.3 times as often as by chance
+- **[citric acid](../ingredients/citric-acid.md)**: 8 of our 1022 recipes with water have it, 3.3 times as often as by chance
 - **[shortening](../ingredients/shortening.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 20 of our own recipes
 - **[jelly powder](../ingredients/jelly-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 7 of our own recipes
-- **[bulgur](../ingredients/bulgur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 3 of our own recipes
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 8 of our own recipes
 - **[malt extract](../ingredients/malt-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[wheat starch](../ingredients/wheat-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[textured vegetable protein](../ingredients/textured-vegetable-protein.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[green tea](../ingredients/green-tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 227 of our own recipes
+- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 241 of our own recipes
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[egg white powder](../ingredients/egg-white-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Cuisines that use it most
 
 - [nigerian](../cuisines/nigerian.md): in 79 of 152 recipes
-- [japanese](../cuisines/japanese.md): in 18 of 38 recipes
-- [ethiopian](../cuisines/ethiopian.md): in 15 of 36 recipes
+- [japanese](../cuisines/japanese.md): in 19 of 40 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 16 of 39 recipes
 
 ## Nutrition per 100 g
 
@@ -88,7 +88,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica science/water](https://www.britannica.com/science/water)
 
-## Recipes (974)
+## Recipes (1022)
 
 - [Amala (Yoruba Yam Swallow)](../../catalogue/recipes/a/amala-yoruba-yam-swallow.md)
 - [Eba (Cassava Flake Swallow)](../../catalogue/recipes/e/eba-cassava-flake-swallow.md)

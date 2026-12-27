@@ -20,9 +20,11 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Goes with
 
-- **[kirsch](../ingredients/kirsch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[baguette](../ingredients/baguette.md)**: 3 of our 11 recipes with gruyère have it, 64.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 11 recipes with gruyère have it, 11.2 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 11 recipes with gruyère have it, 8.0 times as often as by chance
+- **[kirsch](../ingredients/kirsch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[chard](../ingredients/chard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[baguette](../ingredients/baguette.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Choosing and keeping
@@ -33,7 +35,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Gruy%C3%A8r
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 3 of 77 recipes
+- [french](../cuisines/french.md): in 5 of 94 recipes
 
 ## Nutrition per 100 g
 
@@ -80,16 +82,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/Gruyere](https://www.britannica.com/topic/Gruyere)
 
-## Recipes (8)
+## Recipes (11)
 
 - [Sauce Mornay](../../catalogue/recipes/s/sauce-mornay.md)
 - [Cheese Spaetzle](../../catalogue/recipes/c/cheese-spaetzle.md)
 - [Potato Gratin](../../catalogue/recipes/p/potato-gratin.md)
 - [Steak, Bacon, and Gruyere Paninis](../../catalogue/recipes/s/steak-bacon-and-gruyere-paninis.md)
+- [Aardappelgratin](../../catalogue/recipes/nl/aardappelgratin.md)
 - [Fondue Neuchateloise](../../catalogue/recipes/f/fondue-neuchateloise.md)
 - [French Onion Soup](../../catalogue/recipes/f/french-onion-soup.md)
-- [Adult Macaroni and Cheese](../../catalogue/recipes/a/adult-macaroni-and-cheese.md)
-- [Lobster Thermidor](../../catalogue/recipes/l/lobster-thermidor.md)
+- [Kaasfondue](../../catalogue/recipes/nl/kaasfondue.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

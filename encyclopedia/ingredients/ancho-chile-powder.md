@@ -4,7 +4,7 @@
 
 ## Goes with
 
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 6 recipes with ancho chile powder have it, 8.3 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 6 recipes with ancho chile powder have it, 9.3 times as often as by chance
 - **[guajillo chile](../ingredients/guajillo-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.67); not in our own recipes
 - **[chipotle](../ingredients/chipotle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
 - **[pasilla chile](../ingredients/pasilla-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes

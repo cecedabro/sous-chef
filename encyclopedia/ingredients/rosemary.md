@@ -16,19 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 7 of our 97 recipes with rosemary have it, 22.1 times as often as by chance
-- **[cognac](../ingredients/cognac.md)**: 4 of our 97 recipes with rosemary have it, 18.9 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 8 of our 97 recipes with rosemary have it, 17.8 times as often as by chance
-- **[sirloin](../ingredients/sirloin.md)**: 7 of our 97 recipes with rosemary have it, 15.6 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 97 recipes with rosemary have it, 13.9 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 48 of our 97 recipes with rosemary have it, 12.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[sage](../ingredients/sage.md)**: 5 of our 97 recipes with rosemary have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[bacon fat](../ingredients/bacon-fat.md)**: 3 of our 97 recipes with rosemary have it, 9.5 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 10 of our 97 recipes with rosemary have it, 8.2 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 17 of our 97 recipes with rosemary have it, 7.4 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 18 of our 97 recipes with rosemary have it, 6.1 times as often as by chance
-- **[balsamic vinegar](../ingredients/balsamic-vinegar.md)**: 3 of our 97 recipes with rosemary have it, 5.7 times as often as by chance
-- **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 7 of our 108 recipes with rosemary have it, 22.9 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 8 of our 108 recipes with rosemary have it, 18.5 times as often as by chance
+- **[sirloin](../ingredients/sirloin.md)**: 7 of our 108 recipes with rosemary have it, 16.2 times as often as by chance
+- **[cognac](../ingredients/cognac.md)**: 4 of our 108 recipes with rosemary have it, 15.7 times as often as by chance
+- **[sage](../ingredients/sage.md)**: 7 of our 108 recipes with rosemary have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 108 recipes with rosemary have it, 14.4 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 50 of our 108 recipes with rosemary have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[savory](../ingredients/savory.md)**: 4 of our 108 recipes with rosemary have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[bacon fat](../ingredients/bacon-fat.md)**: 3 of our 108 recipes with rosemary have it, 9.1 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 11 of our 108 recipes with rosemary have it, 7.7 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 17 of our 108 recipes with rosemary have it, 7.5 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 18 of our 108 recipes with rosemary have it, 6.3 times as often as by chance
 - **[leg of lamb](../ingredients/leg-of-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[lamb shank](../ingredients/lamb-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[rabbit](../ingredients/rabbit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
@@ -36,15 +35,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[lamb stock](../ingredients/lamb-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pork loin](../ingredients/pork-loin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[lamb chop](../ingredients/lamb-chop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
 
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [rosemary](../ingredients/rosemary.md) + [smoked paprika](../ingredients/smoked-paprika.md): 13 recipes
+- [oregano](../ingredients/oregano.md) + [rosemary](../ingredients/rosemary.md) + [thyme](../ingredients/thyme.md): 12 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [rosemary](../ingredients/rosemary.md) + [thyme](../ingredients/thyme.md): 11 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [rosemary](../ingredients/rosemary.md): 10 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [paprika](../ingredients/paprika.md) + [rosemary](../ingredients/rosemary.md): 10 recipes
-- [oregano](../ingredients/oregano.md) + [rosemary](../ingredients/rosemary.md) + [thyme](../ingredients/thyme.md): 10 recipes
 - [rosemary](../ingredients/rosemary.md) + [smoked paprika](../ingredients/smoked-paprika.md) + [thyme](../ingredients/thyme.md): 10 recipes
 
 ## In spice mixes and flavour bases
@@ -53,8 +51,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [spanish](../cuisines/spanish.md): in 3 of 26 recipes
-- [italian](../cuisines/italian.md): in 10 of 138 recipes
+- [greek](../cuisines/greek.md): in 3 of 30 recipes
+- [spanish](../cuisines/spanish.md): in 3 of 34 recipes
+- [italian](../cuisines/italian.md): in 11 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -94,7 +93,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/rosemary](https://www.britannica.com/plant/rosemary) · [GBIF 10902460](https://www.gbif.org/species/10902460) · [NCBI taxonomy 39367](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39367) · [World Flora Online wfo-0000302167](https://www.worldfloraonline.org/taxon/wfo-0000302167)
 
-## Recipes (97)
+## Recipes (108)
 
 - [Rosemary Garlic Oil](../../catalogue/recipes/r/rosemary-garlic-oil.md)
 - [Hawthorn Tea](../../catalogue/recipes/h/hawthorn-tea.md)

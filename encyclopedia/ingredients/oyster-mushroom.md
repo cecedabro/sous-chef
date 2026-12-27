@@ -61,8 +61,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [GBIF 2526530](https://www.gbif.org/species/2526530) · [NCBI taxonomy 5322](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5322)
 
-## Recipes (1)
+## Recipes (2)
 
+- [Chinese fondue](../../catalogue/recipes/nl/chinese-fondue.md)
 - [Mushroom Bao Buns](../../catalogue/recipes/m/mushroom-bao-buns.md)
 
 ---

@@ -20,7 +20,7 @@ vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.y
 - **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
-- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[ladyfinger](../ingredients/ladyfinger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[strawberry jam](../ingredients/strawberry-jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -64,13 +64,15 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 [Britannica topic/custard](https://www.britannica.com/topic/custard)
 
-## Recipes (5)
+## Recipes (7)
 
 - [Trifle](../../catalogue/recipes/t/trifle.md)
+- [Bananenvla](../../catalogue/recipes/nl/bananenvla.md)
 - [Soft Boiled Meringues](../../catalogue/recipes/s/soft-boiled-meringues.md)
 - [Chocolate Orange Hot Cross Bun Trifle](../../catalogue/recipes/c/chocolate-orange-hot-cross-bun-trifle.md)
 - [Bløtkake (Norwegian Berries and Cream Cake)](../../catalogue/recipes/b/bltkake-norwegian-berries-and-cream-cake.md)
 - [Custard Creams](../../catalogue/recipes/c/custard-creams.md)
+- [Vlaflip](../../catalogue/recipes/nl/vlaflip.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

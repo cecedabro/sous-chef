@@ -20,8 +20,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 6 recipes with coffee have it, 13.5 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 6 recipes with coffee have it, 6.0 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 6 recipes with coffee have it, 12.3 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 6 recipes with coffee have it, 6.1 times as often as by chance
 - **[cream liqueur](../ingredients/cream-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[whipped cream](../ingredients/whipped-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

@@ -8,7 +8,7 @@ library of checked rules, code that guards amounts and safety, and a person who 
 
 | Document | What |
 |---|---|
-| [Cooking catalogue](catalogue/README.md) | The knowledge library: 3,699 recipes, 5,138 dishes, 135 cuisines, techniques, ingredients and 14 classic cookbooks, two of them medieval |
+| [Cooking catalogue](catalogue/README.md) | The knowledge library: 4,269 recipes (570 in Dutch), 5,138 dishes, 135 cuisines, techniques, ingredients and 14 classic cookbooks, two of them medieval |
 | [**Encyclopedia**](encyclopedia/README.md) | Spice mixes, combinations, ingredients, wild herbs, cuisines, methods, taste and nutrition, built from the data |
 | [Safety sheet](safety/README.md) | Temperatures, beans, raw fish and wild plants, from Dutch and European official sources |
 | [What makes a great cook](docs/01-what-makes-a-great-cook.md) | Research report: how chefs think, how flavours combine, a graded rulebook, myths |

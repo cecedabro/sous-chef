@@ -18,6 +18,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
+- **[carrot](../ingredients/carrot.md)**: 3 of our 6 recipes with mussel have it, 8.2 times as often as by chance
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
@@ -81,9 +82,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/mussel](https://www.britannica.com/animal/mussel)
 
-## Recipes (3)
+## Recipes (6)
 
 - [Mussels with Potatoes](../../catalogue/recipes/m/mussels-with-potatoes.md)
+- [Gebakken mosselen](../../catalogue/recipes/nl/gebakken-mosselen.md)
+- [Zeeuwse mosselen](../../catalogue/recipes/nl/zeeuwse-mosselen.md)
+- [Mosselen au gratin](../../catalogue/recipes/nl/mosselen-au-gratin.md)
 - [Fish Pie](../../catalogue/recipes/f/fish-pie.md)
 - [Cioppino (Italian Seafood Stew)](../../catalogue/recipes/c/cioppino-italian-seafood-stew.md)
 

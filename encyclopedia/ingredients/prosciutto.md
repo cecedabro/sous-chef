@@ -55,8 +55,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (2)
+## Recipes (3)
 
+- [Meloen met ham](../../catalogue/recipes/nl/meloen-met-ham.md)
 - [Ham Sauce (Modern)](../../catalogue/recipes/h/ham-sauce-modern.md)
 - [Pork Tenderloin with Asparagus and Prosciutto](../../catalogue/recipes/p/pork-tenderloin-with-asparagus-and-prosciutto.md)
 

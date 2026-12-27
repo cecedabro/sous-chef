@@ -20,15 +20,17 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[mustard](../ingredients/mustard.md)**: 4 of our 40 recipes with bread have it, 10.8 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 3 of our 40 recipes with bread have it, 8.3 times as often as by chance
-- **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 40 recipes with bread have it, 6.3 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 40 recipes with bread have it, 6.3 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 9 of our 40 recipes with bread have it, 2.0 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 3 of our 40 recipes with bread have it, 2.0 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 3 of our 40 recipes with bread have it, 1.8 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 6 of our 40 recipes with bread have it, 1.8 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 4 of our 40 recipes with bread have it, 1.6 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 4 of our 47 recipes with bread have it, 9.3 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 5 of our 47 recipes with bread have it, 8.2 times as often as by chance
+- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 47 recipes with bread have it, 7.2 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 47 recipes with bread have it, 6.1 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 4 of our 47 recipes with bread have it, 3.3 times as often as by chance
+- **[vinegar](../ingredients/vinegar.md)**: 3 of our 47 recipes with bread have it, 2.6 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 3 of our 47 recipes with bread have it, 2.6 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 4 of our 47 recipes with bread have it, 2.1 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 11 of our 47 recipes with bread have it, 2.1 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 47 recipes with bread have it, 1.9 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 7 of our 47 recipes with bread have it, 1.7 times as often as by chance
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 
 ## Choosing and keeping
@@ -41,10 +43,6 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bread), CC 
 
 - **[cracker](../ingredients/cracker.md)**: "Crackers or crispbreads may also be substituted, depending on the function." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Bread))
 - **[crispbread](../ingredients/crispbread.md)**: "Crackers or crispbreads may also be substituted, depending on the function." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Bread))
-
-## Cuisines that use it most
-
-- [indian](../cuisines/indian.md): in 3 of 180 recipes
 
 ## Nutrition per 100 g
 
@@ -83,7 +81,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica topic/bread](https://www.britannica.com/topic/bread) · [FoodOn 03000288](http://purl.obolibrary.org/obo/FOODON_03000288)
 
-## Recipes (40)
+## Recipes (47)
 
 - [Cheese on Toast](../../catalogue/recipes/c/cheese-on-toast.md)
 - [Toast Sandwich](../../catalogue/recipes/t/toast-sandwich.md)
@@ -91,8 +89,8 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - [Jam Sandwich](../../catalogue/recipes/j/jam-sandwich.md)
 - [Seasoned Bread and Butter Balls](../../catalogue/recipes/s/seasoned-bread-and-butter-balls.md)
 - [Chocolate Chip Peanut Butter Toast](../../catalogue/recipes/c/chocolate-chip-peanut-butter-toast.md)
-- [Grilled Vegetable Sandwich](../../catalogue/recipes/g/grilled-vegetable-sandwich.md)
-- [Milk Toast I](../../catalogue/recipes/m/milk-toast-i.md)
+- [Snickerbroodje](../../catalogue/recipes/nl/snickerbroodje.md)
+- [Tosti](../../catalogue/recipes/nl/tosti.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -12,7 +12,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 5 recipes with liquid smoke have it, 27.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 5 recipes with liquid smoke have it, 30.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[curing salt](../ingredients/curing-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[beef brisket](../ingredients/beef-brisket.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes

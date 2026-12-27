@@ -4,7 +4,7 @@
 
 ## Goes with
 
-- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 4 recipes with fresh turmeric have it, 172.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 4 recipes with fresh turmeric have it, 187.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 4 recipes with fresh turmeric have it, 4.2 times as often as by chance
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.69); in 1 of our own recipes
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); not in our own recipes
@@ -18,7 +18,7 @@
 
 ## Cuisines that use it most
 
-- [indonesian](../cuisines/indonesian.md): in 4 of 26 recipes
+- [indonesian](../cuisines/indonesian.md): in 4 of 36 recipes
 
 ## Nutrition per 100 g
 

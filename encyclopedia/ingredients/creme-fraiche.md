@@ -28,15 +28,24 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[white wine](../ingredients/white-wine.md)**: 3 of our 11 recipes with crème fraîche have it, 15.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 11 recipes with crème fraîche have it, 1.7 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 11 recipes with crème fraîche have it, 1.5 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 28 recipes with crème fraîche have it, 13.8 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 4 of our 28 recipes with crème fraîche have it, 7.7 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 3 of our 28 recipes with crème fraîche have it, 6.8 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 4 of our 28 recipes with crème fraîche have it, 6.5 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 3 of our 28 recipes with crème fraîche have it, 5.3 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 28 recipes with crème fraîche have it, 5.2 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 28 recipes with crème fraîche have it, 4.6 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 28 recipes with crème fraîche have it, 4.5 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 3 of our 28 recipes with crème fraîche have it, 4.1 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 3 of our 28 recipes with crème fraîche have it, 4.0 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 28 recipes with crème fraîche have it, 3.3 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 3 of our 28 recipes with crème fraîche have it, 2.6 times as often as by chance
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[smoked salmon](../ingredients/smoked-salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[fromage frais](../ingredients/fromage-frais.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sturgeon](../ingredients/sturgeon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[smoked trout](../ingredients/smoked-trout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Choosing and keeping
@@ -88,16 +97,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/creme-fraiche-food](https://www.britannica.com/topic/creme-fraiche-food)
 
-## Recipes (11)
+## Recipes (28)
 
+- [Dillesaus](../../catalogue/recipes/nl/dillesaus.md)
 - [Crème Fraîche Chocolate Sauce](../../catalogue/recipes/c/creme-fraiche-chocolate-sauce.md)
+- [Waterkers-aardappelsoep](../../catalogue/recipes/nl/waterkers-aardappelsoep.md)
+- [Roquefortsaus](../../catalogue/recipes/nl/roquefortsaus.md)
+- [Mexicaanse bonenschotel](../../catalogue/recipes/nl/mexicaanse-bonenschotel.md)
+- [Roze pasta](../../catalogue/recipes/nl/roze-pasta.md)
+- [Scones](../../catalogue/recipes/nl/scones.md)
 - [Salmon with Rice and Sauce](../../catalogue/recipes/s/salmon-with-rice-and-sauce.md)
-- [Microwave Lemon Puddings](../../catalogue/recipes/m/microwave-lemon-puddings.md)
-- [Baked Tilapia with White Wine](../../catalogue/recipes/b/baked-tilapia-with-white-wine.md)
-- [Bouchée à la Reine](../../catalogue/recipes/b/bouchee-a-la-reine.md)
-- [Mushroom Sauce](../../catalogue/recipes/m/mushroom-sauce.md)
-- [Salmon Spaghetti](../../catalogue/recipes/s/salmon-spaghetti.md)
-- [Flammekueche (Bacon and Onion Flatbread)](../../catalogue/recipes/f/flammekueche-bacon-and-onion-flatbread.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

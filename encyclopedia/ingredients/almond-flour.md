@@ -20,11 +20,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 9 of our 18 recipes with almond flour have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[egg white](../ingredients/egg-white.md)**: 5 of our 18 recipes with almond flour have it, 14.6 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 18 recipes with almond flour have it, 5.4 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 18 recipes with almond flour have it, 4.0 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 9 of our 18 recipes with almond flour have it, 2.5 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 9 of our 18 recipes with almond flour have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[egg white](../ingredients/egg-white.md)**: 5 of our 18 recipes with almond flour have it, 15.7 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 18 recipes with almond flour have it, 6.1 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 18 recipes with almond flour have it, 4.1 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 9 of our 18 recipes with almond flour have it, 2.6 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 8 of our 18 recipes with almond flour have it, 2.3 times as often as by chance
 - **[coconut flour](../ingredients/coconut-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes

@@ -21,17 +21,17 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 17 recipes with light soy sauce have it, 64.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 17 recipes with light soy sauce have it, 43.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[sesame oil](../ingredients/sesame-oil.md)**: 5 of our 17 recipes with light soy sauce have it, 32.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 17 recipes with light soy sauce have it, 28.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 17 recipes with light soy sauce have it, 18.8 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 11 of our 17 recipes with light soy sauce have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 17 recipes with light soy sauce have it, 14.1 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 17 recipes with light soy sauce have it, 14.1 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 17 recipes with light soy sauce have it, 10.3 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 7 of our 17 recipes with light soy sauce have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[rice](../ingredients/rice.md)**: 4 of our 17 recipes with light soy sauce have it, 5.9 times as often as by chance
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 17 recipes with light soy sauce have it, 74.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 17 recipes with light soy sauce have it, 49.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 5 of our 17 recipes with light soy sauce have it, 37.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 17 recipes with light soy sauce have it, 25.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 17 recipes with light soy sauce have it, 19.6 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 11 of our 17 recipes with light soy sauce have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 17 recipes with light soy sauce have it, 16.3 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 3 of our 17 recipes with light soy sauce have it, 14.4 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 17 recipes with light soy sauce have it, 9.8 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 7 of our 17 recipes with light soy sauce have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[rice](../ingredients/rice.md)**: 4 of our 17 recipes with light soy sauce have it, 5.6 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 17 recipes with light soy sauce have it, 2.6 times as often as by chance
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -55,8 +55,8 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 7 of 29 recipes
-- [japanese](../cuisines/japanese.md): in 3 of 38 recipes
+- [chinese](../cuisines/chinese.md): in 7 of 35 recipes
+- [japanese](../cuisines/japanese.md): in 3 of 40 recipes
 
 ## Nutrition per 100 g
 

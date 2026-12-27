@@ -20,25 +20,25 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[rice milk](../ingredients/rice-milk.md)**: 3 of our 723 recipes with flour have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[eel](../ingredients/eel.md)**: 3 of our 723 recipes with flour have it, 5.1 times as often as by chance
-- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 723 recipes with flour have it, 4.4 times as often as by chance
-- **[fresh yeast](../ingredients/fresh-yeast.md)**: 6 of our 723 recipes with flour have it, 4.4 times as often as by chance
-- **[baking soda](../ingredients/baking-soda.md)**: 110 of our 723 recipes with flour have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[shortening](../ingredients/shortening.md)**: 51 of our 723 recipes with flour have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[blueberry](../ingredients/blueberry.md)**: 5 of our 723 recipes with flour have it, 4.2 times as often as by chance
-- **[quark](../ingredients/quark.md)**: 4 of our 723 recipes with flour have it, 4.1 times as often as by chance
-- **[dry yeast](../ingredients/dry-yeast.md)**: 58 of our 723 recipes with flour have it, 4.0 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 175 of our 723 recipes with flour have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[marzipan](../ingredients/marzipan.md)**: 3 of our 723 recipes with flour have it, 3.8 times as often as by chance
-- **[black cumin](../ingredients/black-cumin.md)**: 3 of our 723 recipes with flour have it, 3.8 times as often as by chance
+- **[rice milk](../ingredients/rice-milk.md)**: 3 of our 828 recipes with flour have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 828 recipes with flour have it, 4.5 times as often as by chance
+- **[fresh yeast](../ingredients/fresh-yeast.md)**: 6 of our 828 recipes with flour have it, 4.4 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 110 of our 828 recipes with flour have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[shortening](../ingredients/shortening.md)**: 51 of our 828 recipes with flour have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[blueberry](../ingredients/blueberry.md)**: 5 of our 828 recipes with flour have it, 4.3 times as often as by chance
+- **[eel](../ingredients/eel.md)**: 4 of our 828 recipes with flour have it, 4.1 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 58 of our 828 recipes with flour have it, 4.1 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 180 of our 828 recipes with flour have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[pearl onion](../ingredients/pearl-onion.md)**: 3 of our 828 recipes with flour have it, 3.8 times as often as by chance
+- **[black cumin](../ingredients/black-cumin.md)**: 3 of our 828 recipes with flour have it, 3.8 times as often as by chance
+- **[buttermilk](../ingredients/buttermilk.md)**: 32 of our 828 recipes with flour have it, 3.6 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 16 of our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[seasoned salt](../ingredients/seasoned-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 3 of our own recipes
 - **[milk powder](../ingredients/milk-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
-- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 27 of our own recipes
+- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 32 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 7 of our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 6 of our own recipes
 - **[pork belly](../ingredients/pork-belly.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -53,8 +53,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Flour), CC 
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 21 of 32 recipes
-- [french](../cuisines/french.md): in 26 of 77 recipes
+- [austrian](../cuisines/austrian.md): in 23 of 35 recipes
+- [german](../cuisines/german.md): in 14 of 26 recipes
+- [french](../cuisines/french.md): in 31 of 94 recipes
 
 ## Nutrition per 100 g
 
@@ -101,7 +102,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/all-purpose-flour](https://www.britannica.com/topic/all-purpose-flour)
 
-## Recipes (723)
+## Recipes (828)
 
 - [Beurre Manié](../../catalogue/recipes/b/beurre-manie.md)
 - [Cake Pan Goop](../../catalogue/recipes/c/cake-pan-goop.md)
@@ -109,8 +110,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Egg Noodles IV](../../catalogue/recipes/e/egg-noodles-iv.md)
 - [Nigerian Wheat Swallow](../../catalogue/recipes/n/nigerian-wheat-swallow.md)
 - [Noodles for Soup](../../catalogue/recipes/n/noodles-for-soup.md)
-- [Sourdough Starter (recipe)](../../catalogue/recipes/s/sourdough-starter-recipe.md)
-- [Cheese Pierogi Filling](../../catalogue/recipes/c/cheese-pierogi-filling.md)
+- [Roux](../../catalogue/recipes/nl/roux.md)
+- [Soufflé](../../catalogue/recipes/nl/souffle.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

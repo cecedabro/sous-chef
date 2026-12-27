@@ -14,6 +14,21 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 - Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
 
+## Goes with
+
+- **[fennel](../ingredients/fennel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
+- **[snail](../ingredients/snail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[fennel frond](../ingredients/fennel-frond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[oyster](../ingredients/oyster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[baguette](../ingredients/baguette.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[fennel seed](../ingredients/fennel-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[vermouth](../ingredients/vermouth.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+
 ## Nutrition per 100 g
 
 Pastis (anise-flavoured spirit) (as-sold; same food).
@@ -55,6 +70,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## The same in other databases
 
 [Britannica topic/pastis](https://www.britannica.com/topic/pastis)
+
+## Recipes (2)
+
+- [Zombie](../../catalogue/recipes/nl/zombie.md)
+- [Venkel uit de oven](../../catalogue/recipes/nl/venkel-uit-de-oven.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

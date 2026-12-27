@@ -2,15 +2,15 @@
 
 No heat.
 
-Words we look for: grate, zest. Named in 285 of 3674 recipes.
+Words we look for: grate, zest. Named in 322 of 4239 recipes.
 
 ## Ingredients that get this most
 
-[lemon zest](../ingredients/lemon-zest.md) (39 of 87), [orange zest](../ingredients/orange-zest.md) (11 of 25), [berbere](../ingredients/berbere.md) (8 of 22), [salmon](../ingredients/salmon.md) (8 of 23), [cauliflower](../ingredients/cauliflower.md) (5 of 15), [brandy](../ingredients/brandy.md) (6 of 19), [vanilla sugar](../ingredients/vanilla-sugar.md) (5 of 16), [desiccated coconut](../ingredients/desiccated-coconut.md) (10 of 33), [cheese](../ingredients/cheese.md) (18 of 60), [orange](../ingredients/orange.md) (10 of 35), [pasta](../ingredients/pasta.md) (7 of 25), [parmesan](../ingredients/parmesan.md) (28 of 101), [puff pastry](../ingredients/puff-pastry.md) (4 of 15), [coconut](../ingredients/coconut.md) (9 of 35), [sparkling water](../ingredients/sparkling-water.md) (6 of 25)
+[orange zest](../ingredients/orange-zest.md) (11 of 25), [lemon zest](../ingredients/lemon-zest.md) (39 of 89), [berbere](../ingredients/berbere.md) (8 of 22), [cauliflower](../ingredients/cauliflower.md) (7 of 23), [desiccated coconut](../ingredients/desiccated-coconut.md) (10 of 33), [cheese](../ingredients/cheese.md) (31 of 111), [salmon](../ingredients/salmon.md) (8 of 30), [brandy](../ingredients/brandy.md) (6 of 23), [parmesan](../ingredients/parmesan.md) (28 of 108), [coconut](../ingredients/coconut.md) (9 of 35), [orange](../ingredients/orange.md) (11 of 43), [ginger](../ingredients/ginger.md) (46 of 188), [sparkling water](../ingredients/sparkling-water.md) (6 of 26), [pine nut](../ingredients/pine-nut.md) (4 of 18), [almond flour](../ingredients/almond-flour.md) (4 of 18)
 
 ## Cuisines that do it most
 
-[ethiopian](../cuisines/ethiopian.md) (39%), [italian](../cuisines/italian.md) (16%), [british](../cuisines/british.md) (13%), [austrian](../cuisines/austrian.md) (12%), [french](../cuisines/french.md) (9%)
+[ethiopian](../cuisines/ethiopian.md) (36%), [german](../cuisines/german.md) (19%), [italian](../cuisines/italian.md) (15%), [austrian](../cuisines/austrian.md) (14%), [british](../cuisines/british.md) (13%)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

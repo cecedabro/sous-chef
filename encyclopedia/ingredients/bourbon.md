@@ -8,7 +8,7 @@
 
 ## Goes with
 
-- **[pecan](../ingredients/pecan.md)**: 4 of our 6 recipes with bourbon have it, 90.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[pecan](../ingredients/pecan.md)**: 4 of our 6 recipes with bourbon have it, 104.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[corn syrup](../ingredients/corn-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[baguette](../ingredients/baguette.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -21,7 +21,7 @@
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 463 recipes
+- [american](../cuisines/american.md): in 4 of 473 recipes
 
 ## Nutrition per 100 g
 

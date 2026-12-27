@@ -53,8 +53,9 @@ Spices, poultry seasoning (as-sold; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171331. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Kippenvleugels met sesamzaad](../../catalogue/recipes/nl/kippenvleugels-met-sesamzaad.md)
 - [Chicken Bog III](../../catalogue/recipes/c/chicken-bog-iii.md)
 
 ---

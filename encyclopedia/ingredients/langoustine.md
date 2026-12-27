@@ -60,9 +60,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/scampi](https://www.britannica.com/animal/scampi) · [GBIF 2226962](https://www.gbif.org/species/2226962) · [NCBI taxonomy 6829](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6829)
 
-## Recipes (1)
+## Recipes (3)
 
+- [Barbecuespies](../../catalogue/recipes/nl/barbecuespies.md)
 - [Paella de Marisco](../../catalogue/recipes/p/paella-de-marisco.md)
+- [Chinese fondue](../../catalogue/recipes/nl/chinese-fondue.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

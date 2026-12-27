@@ -9,7 +9,7 @@
 
 ## Goes with
 
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 4 recipes with old bay seasoning have it, 12.4 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 4 recipes with old bay seasoning have it, 13.9 times as often as by chance
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[cocktail sauce](../ingredients/cocktail-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

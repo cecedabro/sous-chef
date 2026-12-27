@@ -28,30 +28,30 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[suet](../ingredients/suet.md)**: 4 of our 85 recipes with raisin have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cashew](../ingredients/cashew.md)**: 10 of our 85 recipes with raisin have it, 18.0 times as often as by chance
-- **[jaggery](../ingredients/jaggery.md)**: 3 of our 85 recipes with raisin have it, 13.0 times as often as by chance
-- **[sliced almond](../ingredients/sliced-almond.md)**: 3 of our 85 recipes with raisin have it, 9.3 times as often as by chance
-- **[rum](../ingredients/rum.md)**: 3 of our 85 recipes with raisin have it, 9.3 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 12 of our 85 recipes with raisin have it, 8.6 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 10 of our 85 recipes with raisin have it, 7.9 times as often as by chance
-- **[orange](../ingredients/orange.md)**: 6 of our 85 recipes with raisin have it, 7.4 times as often as by chance
-- **[pistachio](../ingredients/pistachio.md)**: 3 of our 85 recipes with raisin have it, 7.2 times as often as by chance
-- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 85 recipes with raisin have it, 7.2 times as often as by chance
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 5 of our 85 recipes with raisin have it, 7.0 times as often as by chance
-- **[brandy](../ingredients/brandy.md)**: 3 of our 85 recipes with raisin have it, 6.8 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 4 of our 106 recipes with raisin have it, 20.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cashew](../ingredients/cashew.md)**: 10 of our 106 recipes with raisin have it, 16.7 times as often as by chance
+- **[jaggery](../ingredients/jaggery.md)**: 3 of our 106 recipes with raisin have it, 12.0 times as often as by chance
+- **[sliced almond](../ingredients/sliced-almond.md)**: 3 of our 106 recipes with raisin have it, 8.0 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 15 of our 106 recipes with raisin have it, 7.6 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 10 of our 106 recipes with raisin have it, 7.0 times as often as by chance
+- **[brandy](../ingredients/brandy.md)**: 4 of our 106 recipes with raisin have it, 7.0 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 6 of our 106 recipes with raisin have it, 6.9 times as often as by chance
+- **[pine nut](../ingredients/pine-nut.md)**: 3 of our 106 recipes with raisin have it, 6.7 times as often as by chance
+- **[pistachio](../ingredients/pistachio.md)**: 3 of our 106 recipes with raisin have it, 6.3 times as often as by chance
+- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 106 recipes with raisin have it, 6.3 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 11 of our 106 recipes with raisin have it, 5.9 times as often as by chance
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[sunflower seed](../ingredients/sunflower-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[bran flakes](../ingredients/bran-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
+- **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## In threes
 
 - [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md) + [vanilla extract](../ingredients/vanilla-extract.md): 10 recipes
+- [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md): 7 recipes
 - [cardamom](../ingredients/cardamom.md) + [cashew](../ingredients/cashew.md) + [raisin](../ingredients/raisin.md): 7 recipes
-- [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md): 6 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [raisin](../ingredients/raisin.md): 5 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [lemon zest](../ingredients/lemon-zest.md) + [raisin](../ingredients/raisin.md): 5 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md) + [raisin](../ingredients/raisin.md): 5 recipes
@@ -62,8 +62,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 3 of 32 recipes
-- [indian](../cuisines/indian.md): in 11 of 180 recipes
+- [austrian](../cuisines/austrian.md): in 4 of 35 recipes
+- [indian](../cuisines/indian.md): in 12 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -109,16 +109,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/raisin](https://www.britannica.com/topic/raisin) · [FoodOn 03310758](http://purl.obolibrary.org/obo/FOODON_03310758)
 
-## Recipes (85)
+## Recipes (106)
 
 - [Ants on a Log](../../catalogue/recipes/a/ants-on-a-log.md)
 - [Mead](../../catalogue/recipes/m/mead.md)
 - [Quick Finnish Lemon Mead (Sima)](../../catalogue/recipes/q/quick-finnish-lemon-mead-sima.md)
 - [Duonos Gira (Lithuanian Rye Drink)](../../catalogue/recipes/d/duonos-gira-lithuanian-rye-drink.md)
 - [Eve's Apple (Cinnamon Raisin-stuffed Apple)](../../catalogue/recipes/e/eve-s-apple-cinnamon-raisin-stuffed-apple.md)
+- [Boerenjongens](../../catalogue/recipes/nl/boerenjongens.md)
+- [Choco-koekjescake](../../catalogue/recipes/nl/choco-koekjescake.md)
 - [Boilo (Hot Spiced Citrus Whiskey)](../../catalogue/recipes/b/boilo-hot-spiced-citrus-whiskey.md)
-- [No-Bake Matsa Cake](../../catalogue/recipes/n/no-bake-matsa-cake.md)
-- [Rhubarb Marmalade](../../catalogue/recipes/r/rhubarb-marmalade.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

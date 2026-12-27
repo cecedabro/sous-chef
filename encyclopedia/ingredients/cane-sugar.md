@@ -12,7 +12,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[margarine](../ingredients/margarine.md)**: 3 of our 3 recipes with cane sugar have it, 27.2 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 3 of our 7 recipes with cane sugar have it, 12.0 times as often as by chance
 - **[spelt flour](../ingredients/spelt-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[onion powder](../ingredients/onion-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -27,9 +27,13 @@ Not known: no clear match in our nutrition tables.
 
 [Britannica topic/cane-sugar](https://www.britannica.com/topic/cane-sugar)
 
-## Recipes (3)
+## Recipes (7)
 
+- [Mojito](../../catalogue/recipes/nl/mojito.md)
+- [Crème brûlée](../../catalogue/recipes/nl/creme-brulee.md)
+- [Tomatenketchup](../../catalogue/recipes/nl/tomatenketchup.md)
 - [Whole Wheat Bread (Vegan)](../../catalogue/recipes/w/whole-wheat-bread-vegan.md)
+- [Gehaktballetjes met ananas en paprika](../../catalogue/recipes/nl/gehaktballetjes-met-ananas-en-paprika.md)
 - [Imitation Cheese (Vegan)](../../catalogue/recipes/i/imitation-cheese-vegan.md)
 - [Chocolate Mousse Cake (Vegan)](../../catalogue/recipes/c/chocolate-mousse-cake-vegan.md)
 

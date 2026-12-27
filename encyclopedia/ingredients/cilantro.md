@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[berbere](../ingredients/berbere.md)**: 19 of our 223 recipes with cilantro have it, 14.2 times as often as by chance
-- **[injera](../ingredients/injera.md)**: 5 of our 223 recipes with cilantro have it, 13.7 times as often as by chance
-- **[mustard oil](../ingredients/mustard-oil.md)**: 3 of our 223 recipes with cilantro have it, 12.4 times as often as by chance
-- **[guacamole](../ingredients/guacamole.md)**: 3 of our 223 recipes with cilantro have it, 12.4 times as often as by chance
-- **[culantro](../ingredients/culantro.md)**: 3 of our 223 recipes with cilantro have it, 12.4 times as often as by chance
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 5 of our 223 recipes with cilantro have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[serrano chili](../ingredients/serrano-chili.md)**: 5 of our 223 recipes with cilantro have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[garlic paste](../ingredients/garlic-paste.md)**: 8 of our 223 recipes with cilantro have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[garam masala](../ingredients/garam-masala.md)**: 16 of our 223 recipes with cilantro have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[salsa](../ingredients/salsa.md)**: 6 of our 223 recipes with cilantro have it, 8.2 times as often as by chance
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 7 of our 223 recipes with cilantro have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[flour tortilla](../ingredients/flour-tortilla.md)**: 6 of our 223 recipes with cilantro have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[berbere](../ingredients/berbere.md)**: 19 of our 239 recipes with cilantro have it, 15.3 times as often as by chance
+- **[injera](../ingredients/injera.md)**: 5 of our 239 recipes with cilantro have it, 14.8 times as often as by chance
+- **[mustard oil](../ingredients/mustard-oil.md)**: 3 of our 239 recipes with cilantro have it, 13.3 times as often as by chance
+- **[culantro](../ingredients/culantro.md)**: 3 of our 239 recipes with cilantro have it, 13.3 times as often as by chance
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 5 of our 239 recipes with cilantro have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[guacamole](../ingredients/guacamole.md)**: 4 of our 239 recipes with cilantro have it, 11.8 times as often as by chance
+- **[serrano chili](../ingredients/serrano-chili.md)**: 5 of our 239 recipes with cilantro have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[garlic paste](../ingredients/garlic-paste.md)**: 8 of our 239 recipes with cilantro have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[salsa](../ingredients/salsa.md)**: 6 of our 239 recipes with cilantro have it, 8.9 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 7 of our 239 recipes with cilantro have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[garam masala](../ingredients/garam-masala.md)**: 16 of our 239 recipes with cilantro have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[urad dal](../ingredients/urad-dal.md)**: 4 of our 239 recipes with cilantro have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -43,10 +43,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
-- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 44 recipes
-- [cilantro](../ingredients/cilantro.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 42 recipes
-- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 41 recipes
-- [cilantro](../ingredients/cilantro.md) + [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md): 39 recipes
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 45 recipes
+- [cilantro](../ingredients/cilantro.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 43 recipes
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 42 recipes
+- [cilantro](../ingredients/cilantro.md) + [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md): 41 recipes
 - [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md): 34 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [cilantro](../ingredients/cilantro.md) + [parsley](../ingredients/parsley.md): 33 recipes
 
@@ -66,10 +66,10 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cilantro), 
 
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 26 of 36 recipes
-- [mexican](../cuisines/mexican.md): in 16 of 57 recipes
-- [thai](../cuisines/thai.md): in 9 of 36 recipes
-- [indian](../cuisines/indian.md): in 45 of 180 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 26 of 39 recipes
+- [mexican](../cuisines/mexican.md): in 20 of 68 recipes
+- [indian](../cuisines/indian.md): in 46 of 186 recipes
+- [thai](../cuisines/thai.md): in 9 of 40 recipes
 - [egyptian](../cuisines/egyptian.md): in 5 of 26 recipes
 
 ## Nutrition per 100 g
@@ -114,7 +114,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_10097](http://aims.fao.org/aos/agrovoc/c_10097) · [Britannica plant/coriander](https://www.britannica.com/plant/coriander) · [GBIF 3034871](https://www.gbif.org/species/3034871) · [NCBI taxonomy 4047](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4047) · [World Flora Online wfo-0000621274](https://www.worldfloraonline.org/taxon/wfo-0000621274)
 
-## Recipes (223)
+## Recipes (239)
 
 - [Salsa Fresca](../../catalogue/recipes/s/salsa-fresca.md)
 - [Black Bean Soup and Salsa Verde](../../catalogue/recipes/b/black-bean-soup-and-salsa-verde.md)

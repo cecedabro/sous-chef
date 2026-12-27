@@ -25,32 +25,31 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[celeriac](../ingredients/celeriac.md)**: 3 of our 32 recipes with leek have it, 86.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[turnip](../ingredients/turnip.md)**: 3 of our 32 recipes with leek have it, 24.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[white pepper](../ingredients/white-pepper.md)**: 3 of our 32 recipes with leek have it, 8.8 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 15 of our 32 recipes with leek have it, 7.8 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 32 recipes with leek have it, 7.0 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 9 of our 32 recipes with leek have it, 6.8 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 4 of our 32 recipes with leek have it, 6.4 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 32 recipes with leek have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[celery](../ingredients/celery.md)**: 6 of our 32 recipes with leek have it, 5.6 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 6 of our 32 recipes with leek have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[potato](../ingredients/potato.md)**: 7 of our 32 recipes with leek have it, 3.5 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 4 of our 32 recipes with leek have it, 3.1 times as often as by chance
-- **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[celeriac](../ingredients/celeriac.md)**: 7 of our 67 recipes with leek have it, 40.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[brown bean](../ingredients/brown-bean.md)**: 4 of our 67 recipes with leek have it, 25.3 times as often as by chance
+- **[pork belly](../ingredients/pork-belly.md)**: 3 of our 67 recipes with leek have it, 23.7 times as often as by chance
+- **[parsnip](../ingredients/parsnip.md)**: 3 of our 67 recipes with leek have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[turnip](../ingredients/turnip.md)**: 4 of our 67 recipes with leek have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[shrimp paste](../ingredients/shrimp-paste.md)**: 4 of our 67 recipes with leek have it, 15.8 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 6 of our 67 recipes with leek have it, 13.6 times as often as by chance
+- **[white cabbage](../ingredients/white-cabbage.md)**: 3 of our 67 recipes with leek have it, 11.9 times as often as by chance
+- **[cauliflower](../ingredients/cauliflower.md)**: 4 of our 67 recipes with leek have it, 11.0 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 7 of our 67 recipes with leek have it, 10.5 times as often as by chance
+- **[sambal](../ingredients/sambal.md)**: 4 of our 67 recipes with leek have it, 8.2 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 18 of our 67 recipes with leek have it, 7.6 times as often as by chance
 - **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
-- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md): 7 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [leek](../ingredients/leek.md): 5 recipes
-- [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md) + [potato](../ingredients/potato.md): 5 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [leek](../ingredients/leek.md) + [parsley](../ingredients/parsley.md): 4 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [leek](../ingredients/leek.md) + [thyme](../ingredients/thyme.md): 4 recipes
-- [leek](../ingredients/leek.md) + [parsley](../ingredients/parsley.md) + [thyme](../ingredients/thyme.md): 4 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md): 12 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [leek](../ingredients/leek.md): 11 recipes
+- [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md) + [potato](../ingredients/potato.md): 10 recipes
+- [carrot](../ingredients/carrot.md) + [celeriac](../ingredients/celeriac.md) + [leek](../ingredients/leek.md): 7 recipes
+- [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md) + [parsley](../ingredients/parsley.md): 7 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [celeriac](../ingredients/celeriac.md) + [leek](../ingredients/leek.md): 6 recipes
 
 ## In spice mixes and flavour bases
 
@@ -64,7 +63,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Leek), CC B
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 3 of 77 recipes
+- [dutch](../cuisines/dutch.md): in 5 of 50 recipes
+- [french](../cuisines/french.md): in 4 of 94 recipes
 
 ## Nutrition per 100 g
 
@@ -111,16 +111,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_12128](http://aims.fao.org/aos/agrovoc/c_12128) · [Britannica plant/leek](https://www.britannica.com/plant/leek) · [GBIF 2856465](https://www.gbif.org/species/2856465)
 
-## Recipes (32)
+## Recipes (67)
 
+- [Schnitzel-roomsaus](../../catalogue/recipes/nl/schnitzel-roomsaus.md)
 - [Leek, Parsley, and Cheddar Mash](../../catalogue/recipes/l/leek-parsley-and-cheddar-mash.md)
+- [Preisoep](../../catalogue/recipes/nl/preisoep.md)
+- [Tandoorikip](../../catalogue/recipes/nl/tandoorikip.md)
 - [Potato and Leek Soup II](../../catalogue/recipes/p/potato-and-leek-soup-ii.md)
-- [Spelt Burger](../../catalogue/recipes/s/spelt-burger.md)
-- [Baked Leeks](../../catalogue/recipes/b/baked-leeks.md)
-- [Erwtensoep (Split Pea Soup)](../../catalogue/recipes/e/erwtensoep-split-pea-soup.md)
-- [Pasta with Hot Dogs](../../catalogue/recipes/p/pasta-with-hot-dogs.md)
-- [Potage Parmentier](../../catalogue/recipes/p/potage-parmentier.md)
-- [Rice-Oat-Semolina Burger](../../catalogue/recipes/r/rice-oat-semolina-burger.md)
+- [Surinaamse nasi](../../catalogue/recipes/nl/surinaamse-nasi.md)
+- [Witlofsoep](../../catalogue/recipes/nl/witlofsoep.md)
+- [Zeeuwse mosselen](../../catalogue/recipes/nl/zeeuwse-mosselen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

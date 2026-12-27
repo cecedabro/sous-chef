@@ -56,9 +56,12 @@ Italian dressing (as-sold; same food).
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food X359912. A nutrient that is not listed is not known.
 
-## Recipes (4)
+## Recipes (7)
 
 - [Crispy Chicken](../../catalogue/recipes/c/crispy-chicken.md)
+- [Couscoussalade](../../catalogue/recipes/nl/couscoussalade.md)
+- [Andijviesalade](../../catalogue/recipes/nl/andijviesalade.md)
+- [Tomatensalade](../../catalogue/recipes/nl/tomatensalade.md)
 - [Pepperoni Pasta Salad](../../catalogue/recipes/p/pepperoni-pasta-salad.md)
 - [Skillet Lasagna](../../catalogue/recipes/s/skillet-lasagna.md)
 - [Three Bean Confetti Salad](../../catalogue/recipes/t/three-bean-confetti-salad.md)

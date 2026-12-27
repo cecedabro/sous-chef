@@ -20,8 +20,8 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 8 recipes with chocolate syrup have it, 62.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 8 recipes with chocolate syrup have it, 11.4 times as often as by chance
+- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 8 recipes with chocolate syrup have it, 72.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 8 recipes with chocolate syrup have it, 11.0 times as often as by chance
 - **[ice cream](../ingredients/ice-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[chocolate milk](../ingredients/chocolate-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

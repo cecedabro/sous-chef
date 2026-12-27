@@ -40,10 +40,12 @@ Chutney, mango, sweet (as-sold; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-343. A nutrient that is not listed is not known.
 
-## Recipes (3)
+## Recipes (5)
 
+- [Rijst met kokos en mango chutney](../../catalogue/recipes/nl/rijst-met-kokos-en-mango-chutney.md)
 - [Sweet Southern Chicken Salad](../../catalogue/recipes/s/sweet-southern-chicken-salad.md)
 - [Beef Curry](../../catalogue/recipes/b/beef-curry.md)
+- [Rodekoolsalade](../../catalogue/recipes/nl/rodekoolsalade.md)
 - [Doubles (Trinidadian Bread with Curried Chickpeas)](../../catalogue/recipes/d/doubles-trinidadian-bread-with-curried-chickpeas.md)
 
 ---

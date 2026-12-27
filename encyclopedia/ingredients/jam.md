@@ -20,18 +20,18 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[dried apple](../ingredients/dried-apple.md)**: 4 of our 24 recipes with jam have it, 61.2 times as often as by chance
-- **[cornbread](../ingredients/cornbread.md)**: 4 of our 24 recipes with jam have it, 61.2 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 24 recipes with jam have it, 10.0 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 3 of our 24 recipes with jam have it, 8.3 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 24 recipes with jam have it, 7.9 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 24 recipes with jam have it, 6.4 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 5 of our 24 recipes with jam have it, 3.4 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 3 of our 24 recipes with jam have it, 3.3 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 24 recipes with jam have it, 2.9 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 13 of our 24 recipes with jam have it, 2.8 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 11 of our 24 recipes with jam have it, 2.3 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 24 recipes with jam have it, 2.0 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 4 of our 26 recipes with jam have it, 65.2 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 4 of our 26 recipes with jam have it, 65.2 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 26 recipes with jam have it, 9.1 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 7 of our 26 recipes with jam have it, 8.7 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 3 of our 26 recipes with jam have it, 8.4 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 26 recipes with jam have it, 6.7 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 5 of our 26 recipes with jam have it, 3.6 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 26 recipes with jam have it, 3.4 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 26 recipes with jam have it, 3.0 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 13 of our 26 recipes with jam have it, 2.5 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 11 of our 26 recipes with jam have it, 2.2 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 26 recipes with jam have it, 1.9 times as often as by chance
 - **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[peanut butter](../ingredients/peanut-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
@@ -77,16 +77,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (24)
+## Recipes (26)
 
 - [Jam Sandwich](../../catalogue/recipes/j/jam-sandwich.md)
 - [Peanut Butter and Jelly Sandwich](../../catalogue/recipes/p/peanut-butter-and-jelly-sandwich.md)
 - [Microwave Applesauce](../../catalogue/recipes/m/microwave-applesauce.md)
 - [Apple BBQ Sauce](../../catalogue/recipes/a/apple-bbq-sauce.md)
+- [Aardbeientaart zonder oven](../../catalogue/recipes/nl/aardbeientaart-zonder-oven.md)
 - [Welsh Fruit Bread (Bara Brith) II](../../catalogue/recipes/w/welsh-fruit-bread-bara-brith-ii.md)
 - [Pastries Filled with Jam (Marmeladetascherl)](../../catalogue/recipes/p/pastries-filled-with-jam-marmeladetascherl.md)
 - [Thumbprint Jam Cookies](../../catalogue/recipes/t/thumbprint-jam-cookies.md)
-- [Hilda Rolls](../../catalogue/recipes/h/hilda-rolls.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

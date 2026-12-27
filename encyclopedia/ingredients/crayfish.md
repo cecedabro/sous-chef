@@ -18,9 +18,9 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[cocoyam](../ingredients/cocoyam.md)**: 3 of our 8 recipes with crayfish have it, 196.8 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 8 recipes with crayfish have it, 25.9 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 4 of our 8 recipes with crayfish have it, 21.9 times as often as by chance
+- **[cocoyam](../ingredients/cocoyam.md)**: 3 of our 8 recipes with crayfish have it, 227.1 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 8 recipes with crayfish have it, 29.4 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 4 of our 8 recipes with crayfish have it, 21.0 times as often as by chance
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[cajun seasoning](../ingredients/cajun-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes

@@ -16,11 +16,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 13 recipes with yam have it, 26.5 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 13 recipes with yam have it, 21.2 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 13 recipes with yam have it, 19.9 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 13 recipes with yam have it, 10.1 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 13 recipes with yam have it, 2.8 times as often as by chance
+- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 13 recipes with yam have it, 28.8 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 13 recipes with yam have it, 24.5 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 13 recipes with yam have it, 22.6 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 13 recipes with yam have it, 9.7 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 13 recipes with yam have it, 2.6 times as often as by chance
 
 ## Cuisines that use it most
 

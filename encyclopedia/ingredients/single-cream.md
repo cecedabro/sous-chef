@@ -20,15 +20,15 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[parsley](../ingredients/parsley.md)**: 4 of our 11 recipes with single cream have it, 4.4 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 3 of our 11 recipes with single cream have it, 2.4 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 4 of our 12 recipes with single cream have it, 4.1 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 3 of our 12 recipes with single cream have it, 2.2 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 3 of 138 recipes
+- [italian](../cuisines/italian.md): in 3 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -62,16 +62,16 @@ Cream, fresh, single (raw; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-332. A nutrient that is not listed is not known.
 
-## Recipes (11)
+## Recipes (12)
 
 - [Agnolotti Pasta Soup (Agnolotti in Brodo)](../../catalogue/recipes/a/agnolotti-pasta-soup-agnolotti-in-brodo.md)
 - [Cappelletti Pasta Soup (Cappelletti in Brodo)](../../catalogue/recipes/c/cappelletti-pasta-soup-cappelletti-in-brodo.md)
 - [Colcannon](../../catalogue/recipes/c/colcannon.md)
+- [Eierfondue](../../catalogue/recipes/nl/eierfondue.md)
 - [Vitello Tonnato (Veal with Tuna Sauce)](../../catalogue/recipes/v/vitello-tonnato-veal-with-tuna-sauce.md)
 - [Sunglow Motel-Cafe Pickle Pie](../../catalogue/recipes/s/sunglow-motel-cafe-pickle-pie.md)
 - [Chicken Tikka Masala](../../catalogue/recipes/c/chicken-tikka-masala.md)
 - [Fish Pie](../../catalogue/recipes/f/fish-pie.md)
-- [Corn Chowder I](../../catalogue/recipes/c/corn-chowder-i.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

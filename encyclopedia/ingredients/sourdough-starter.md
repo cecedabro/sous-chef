@@ -16,7 +16,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 3 of our 5 recipes with sourdough starter have it, 3.0 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 3 of our 5 recipes with sourdough starter have it, 3.1 times as often as by chance
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[dry yeast](../ingredients/dry-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes

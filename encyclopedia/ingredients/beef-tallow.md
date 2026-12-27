@@ -12,6 +12,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
+- **[potato](../ingredients/potato.md)**: 3 of our 3 recipes with beef tallow have it, 14.7 times as often as by chance
 - **[puff pastry](../ingredients/puff-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## Nutrition per 100 g
@@ -51,9 +52,10 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 [Britannica science/tallow](https://www.britannica.com/science/tallow)
 
-## Recipes (2)
+## Recipes (3)
 
 - [Potatoes Fried Whole](../../catalogue/recipes/p/potatoes-fried-whole.md)
+- [Hutspot](../../catalogue/recipes/nl/hutspot.md)
 - [Stovies](../../catalogue/recipes/s/stovies.md)
 
 ---

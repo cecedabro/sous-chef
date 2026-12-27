@@ -42,9 +42,10 @@ Peas, marrowfat, canned, re-heated, drained (tinned; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-562. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
 - [Mushy Peas](../../catalogue/recipes/m/mushy-peas.md)
+- [Doperwtjessalade met kapucijners](../../catalogue/recipes/nl/doperwtjessalade-met-kapucijners.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

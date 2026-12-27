@@ -25,13 +25,13 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 4 of our 18 recipes with dark chocolate have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[baking soda](../ingredients/baking-soda.md)**: 4 of our 18 recipes with dark chocolate have it, 6.2 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 8 of our 18 recipes with dark chocolate have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 18 recipes with dark chocolate have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[baking powder](../ingredients/baking-powder.md)**: 5 of our 18 recipes with dark chocolate have it, 4.6 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 18 recipes with dark chocolate have it, 4.0 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 9 of our 18 recipes with dark chocolate have it, 2.6 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 4 of our 18 recipes with dark chocolate have it, 15.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[baking soda](../ingredients/baking-soda.md)**: 4 of our 18 recipes with dark chocolate have it, 7.2 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 8 of our 18 recipes with dark chocolate have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 18 recipes with dark chocolate have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[baking powder](../ingredients/baking-powder.md)**: 5 of our 18 recipes with dark chocolate have it, 5.2 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 18 recipes with dark chocolate have it, 4.6 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 9 of our 18 recipes with dark chocolate have it, 2.5 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 5 of our 18 recipes with dark chocolate have it, 2.5 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 8 of our 18 recipes with dark chocolate have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[cocoa butter](../ingredients/cocoa-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes

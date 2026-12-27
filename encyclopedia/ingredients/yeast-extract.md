@@ -17,7 +17,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 3 of our 6 recipes with yeast extract have it, 2.5 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 3 of our 6 recipes with yeast extract have it, 2.6 times as often as by chance
 - **[rump steak](../ingredients/rump-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[ground beef](../ingredients/ground-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[plum sauce](../ingredients/plum-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

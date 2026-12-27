@@ -54,9 +54,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/falafel](https://www.britannica.com/topic/falafel)
 
-## Recipes (1)
+## Recipes (2)
 
 - [Falafel Salad](../../catalogue/recipes/f/falafel-salad.md)
+- [Barbecuespies](../../catalogue/recipes/nl/barbecuespies.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

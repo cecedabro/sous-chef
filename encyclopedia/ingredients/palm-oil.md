@@ -16,19 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 71 recipes with palm oil have it, 51.7 times as often as by chance
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 71 recipes with palm oil have it, 51.7 times as often as by chance
-- **[catfish](../ingredients/catfish.md)**: 3 of our 71 recipes with palm oil have it, 51.7 times as often as by chance
-- **[dried fish](../ingredients/dried-fish.md)**: 8 of our 71 recipes with palm oil have it, 46.0 times as often as by chance
-- **[locust bean](../ingredients/locust-bean.md)**: 9 of our 71 recipes with palm oil have it, 42.3 times as often as by chance
-- **[scent leaf](../ingredients/scent-leaf.md)**: 4 of our 71 recipes with palm oil have it, 41.4 times as often as by chance
-- **[bitterleaf](../ingredients/bitterleaf.md)**: 4 of our 71 recipes with palm oil have it, 41.4 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 30 of our 71 recipes with palm oil have it, 38.8 times as often as by chance
-- **[stockfish](../ingredients/stockfish.md)**: 4 of our 71 recipes with palm oil have it, 34.5 times as often as by chance
-- **[smoked fish](../ingredients/smoked-fish.md)**: 6 of our 71 recipes with palm oil have it, 34.5 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 15 of our 71 recipes with palm oil have it, 32.3 times as often as by chance
-- **[goat](../ingredients/goat.md)**: 4 of our 71 recipes with palm oil have it, 29.6 times as often as by chance
-- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
+- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 72 recipes with palm oil have it, 58.9 times as often as by chance
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 72 recipes with palm oil have it, 58.9 times as often as by chance
+- **[catfish](../ingredients/catfish.md)**: 3 of our 72 recipes with palm oil have it, 58.9 times as often as by chance
+- **[dried fish](../ingredients/dried-fish.md)**: 8 of our 72 recipes with palm oil have it, 52.3 times as often as by chance
+- **[locust bean](../ingredients/locust-bean.md)**: 9 of our 72 recipes with palm oil have it, 48.2 times as often as by chance
+- **[scent leaf](../ingredients/scent-leaf.md)**: 4 of our 72 recipes with palm oil have it, 47.1 times as often as by chance
+- **[bitterleaf](../ingredients/bitterleaf.md)**: 4 of our 72 recipes with palm oil have it, 47.1 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 30 of our 72 recipes with palm oil have it, 44.2 times as often as by chance
+- **[stockfish](../ingredients/stockfish.md)**: 4 of our 72 recipes with palm oil have it, 39.2 times as often as by chance
+- **[smoked fish](../ingredients/smoked-fish.md)**: 6 of our 72 recipes with palm oil have it, 39.2 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 15 of our 72 recipes with palm oil have it, 36.8 times as often as by chance
+- **[goat](../ingredients/goat.md)**: 4 of our 72 recipes with palm oil have it, 33.6 times as often as by chance
 
 ## Cuisines that use it most
 
@@ -74,7 +73,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_5514](http://aims.fao.org/aos/agrovoc/c_5514) · [Britannica topic/palm-oil](https://www.britannica.com/topic/palm-oil)
 
-## Recipes (71)
+## Recipes (72)
 
 - [Nigerian Cauliflower Fufu](../../catalogue/recipes/n/nigerian-cauliflower-fufu.md)
 - [Aadun (Nigerian Corn Flour with Palm Oil)](../../catalogue/recipes/a/aadun-nigerian-corn-flour-with-palm-oil.md)

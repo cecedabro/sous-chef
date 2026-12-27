@@ -19,7 +19,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 3 of our 3 recipes with eel have it, 5.1 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 4 of our 5 recipes with eel have it, 4.1 times as often as by chance
 - **[wasabi](../ingredients/wasabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -71,9 +71,11 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica animal/eel](https://www.britannica.com/animal/eel) · [GBIF 495](https://www.gbif.org/species/495) · [NCBI taxonomy 7933](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=7933)
 
-## Recipes (3)
+## Recipes (5)
 
+- [Zootje van paling](../../catalogue/recipes/nl/zootje-van-paling.md)
 - [Eel alla Milanese](../../catalogue/recipes/e/eel-alla-milanese.md)
+- [Paling in kervelsoep](../../catalogue/recipes/nl/paling-in-kervelsoep.md)
 - [Alsatian Fish Stew (Matelote de poissons d'Alsace)](../../catalogue/recipes/a/alsatian-fish-stew-matelote-de-poissons-d-alsace.md)
 - [Eel Chowder](../../catalogue/recipes/e/eel-chowder.md)
 

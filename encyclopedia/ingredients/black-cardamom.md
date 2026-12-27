@@ -12,7 +12,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 3 of our 4 recipes with black cardamom have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[cumin](../ingredients/cumin.md)**: 3 of our 4 recipes with black cardamom have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 4 recipes with black cardamom have it, 4.2 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 2 of our own recipes
 - **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
@@ -39,7 +39,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Black_Carda
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 180 recipes
+- [indian](../cuisines/indian.md): in 3 of 186 recipes
 
 ## Nutrition per 100 g
 

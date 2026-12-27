@@ -21,21 +21,20 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 126 recipes with chicken have it, 10.9 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 6 of our 126 recipes with chicken have it, 10.3 times as often as by chance
-- **[turkey](../ingredients/turkey.md)**: 3 of our 126 recipes with chicken have it, 8.7 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 126 recipes with chicken have it, 8.7 times as often as by chance
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 126 recipes with chicken have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 126 recipes with chicken have it, 8.0 times as often as by chance
-- **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 126 recipes with chicken have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 6 of our 126 recipes with chicken have it, 7.6 times as often as by chance
-- **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 126 recipes with chicken have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[coconut oil](../ingredients/coconut-oil.md)**: 3 of our 126 recipes with chicken have it, 6.7 times as often as by chance
-- **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 126 recipes with chicken have it, 6.7 times as often as by chance
-- **[basmati rice](../ingredients/basmati-rice.md)**: 4 of our 126 recipes with chicken have it, 6.5 times as often as by chance
+- **[rabbit](../ingredients/rabbit.md)**: 3 of our 136 recipes with chicken have it, 11.7 times as often as by chance
+- **[turkey](../ingredients/turkey.md)**: 3 of our 136 recipes with chicken have it, 9.4 times as often as by chance
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 136 recipes with chicken have it, 9.4 times as often as by chance
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 136 recipes with chicken have it, 9.4 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 136 recipes with chicken have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 136 recipes with chicken have it, 8.5 times as often as by chance
+- **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 136 recipes with chicken have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 136 recipes with chicken have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 7 of our 136 recipes with chicken have it, 7.5 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 6 of our 136 recipes with chicken have it, 7.5 times as often as by chance
+- **[coconut oil](../ingredients/coconut-oil.md)**: 3 of our 136 recipes with chicken have it, 7.2 times as often as by chance
+- **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 136 recipes with chicken have it, 7.2 times as often as by chance
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[broccoli](../ingredients/broccoli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 - **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
@@ -47,11 +46,11 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chicken), C
 
 ## Cuisines that use it most
 
-- [indonesian](../cuisines/indonesian.md): in 5 of 26 recipes
-- [chinese](../cuisines/chinese.md): in 5 of 29 recipes
-- [thai](../cuisines/thai.md): in 5 of 36 recipes
-- [ethiopian](../cuisines/ethiopian.md): in 3 of 36 recipes
-- [indian](../cuisines/indian.md): in 10 of 180 recipes
+- [chinese](../cuisines/chinese.md): in 6 of 35 recipes
+- [indonesian](../cuisines/indonesian.md): in 5 of 36 recipes
+- [thai](../cuisines/thai.md): in 5 of 40 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 3 of 39 recipes
+- [indian](../cuisines/indian.md): in 11 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -99,16 +98,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_1540](http://aims.fao.org/aos/agrovoc/c_1540) · [Britannica animal/chicken](https://www.britannica.com/animal/chicken) · [GBIF 9457155](https://www.gbif.org/species/9457155)
 
-## Recipes (126)
+## Recipes (136)
 
 - [Slow-Cooked Chicken in Cream Sauce](../../catalogue/recipes/s/slow-cooked-chicken-in-cream-sauce.md)
 - [Beer-can Chicken](../../catalogue/recipes/b/beer-can-chicken.md)
 - [Chicken Broth II](../../catalogue/recipes/c/chicken-broth-ii.md)
+- [Brodo](../../catalogue/recipes/nl/brodo.md)
+- [Pasta met kip](../../catalogue/recipes/nl/pasta-met-kip.md)
 - [Monte Cristo Sandwich](../../catalogue/recipes/m/monte-cristo-sandwich.md)
 - [Adobo Chicken (Philippine)](../../catalogue/recipes/a/adobo-chicken-philippine.md)
 - [Chicken and Ricotta Paninis](../../catalogue/recipes/c/chicken-and-ricotta-paninis.md)
-- [Chicken Bog (Grand Strand)](../../catalogue/recipes/c/chicken-bog-grand-strand.md)
-- [Chicken Parisian](../../catalogue/recipes/c/chicken-parisian.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

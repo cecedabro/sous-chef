@@ -19,7 +19,7 @@ Source: [Sesame Ginger Marinade](../../catalogue/recipes/s/sesame-ginger-marinad
 - [Teriyaki](../mixes/w-teriyaki.md): shares soy sauce, ginger
 - [Tandoori masala](../mixes/w-tandoori-masala.md): shares ginger, garlic
 - [Berbere](../mixes/w-berbere.md): shares ginger, garlic
-- [Awaze](../mixes/w-awaze.md): shares ginger, garlic
+- [Niter kibbeh](../mixes/nl-niter-kibbeh.md): shares ginger, garlic
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

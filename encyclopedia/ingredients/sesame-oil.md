@@ -20,18 +20,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 5 of our 33 recipes with sesame oil have it, 32.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 6 of our 33 recipes with sesame oil have it, 27.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[sesame seed](../ingredients/sesame-seed.md)**: 8 of our 33 recipes with sesame oil have it, 24.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[sherry](../ingredients/sherry.md)**: 3 of our 33 recipes with sesame oil have it, 19.6 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 33 recipes with sesame oil have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 17 of our 33 recipes with sesame oil have it, 14.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 5 of our 33 recipes with sesame oil have it, 12.1 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 14 of our 33 recipes with sesame oil have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cornstarch](../ingredients/cornstarch.md)**: 7 of our 33 recipes with sesame oil have it, 9.3 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 12 of our 33 recipes with sesame oil have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 33 recipes with sesame oil have it, 7.8 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 33 recipes with sesame oil have it, 7.3 times as often as by chance
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 5 of our 33 recipes with sesame oil have it, 37.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 6 of our 33 recipes with sesame oil have it, 29.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[sesame seed](../ingredients/sesame-seed.md)**: 8 of our 33 recipes with sesame oil have it, 25.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[sherry](../ingredients/sherry.md)**: 3 of our 33 recipes with sesame oil have it, 19.3 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 33 recipes with sesame oil have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 17 of our 33 recipes with sesame oil have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 5 of our 33 recipes with sesame oil have it, 12.6 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 14 of our 33 recipes with sesame oil have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cornstarch](../ingredients/cornstarch.md)**: 7 of our 33 recipes with sesame oil have it, 8.8 times as often as by chance
+- **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 33 recipes with sesame oil have it, 8.7 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 12 of our 33 recipes with sesame oil have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 33 recipes with sesame oil have it, 7.6 times as often as by chance
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
@@ -51,9 +51,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 8 of 29 recipes
-- [japanese](../cuisines/japanese.md): in 4 of 38 recipes
-- [indian](../cuisines/indian.md): in 3 of 180 recipes
+- [chinese](../cuisines/chinese.md): in 8 of 35 recipes
+- [japanese](../cuisines/japanese.md): in 4 of 40 recipes
+- [indian](../cuisines/indian.md): in 3 of 186 recipes
 
 ## Nutrition per 100 g
 

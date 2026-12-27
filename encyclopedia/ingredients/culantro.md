@@ -8,8 +8,8 @@ Species of plant. Latin: *Eryngium foetidum*. [Wikipedia](https://en.wikipedia.o
 
 ## Goes with
 
-- **[plantain](../ingredients/plantain.md)**: 3 of our 4 recipes with culantro have it, 114.8 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 4 recipes with culantro have it, 12.4 times as often as by chance
+- **[plantain](../ingredients/plantain.md)**: 3 of our 4 recipes with culantro have it, 132.5 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 3 of our 4 recipes with culantro have it, 13.3 times as often as by chance
 - **[pimiento](../ingredients/pimiento.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); not in our own recipes
 
 ## In spice mixes and flavour bases

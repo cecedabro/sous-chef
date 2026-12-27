@@ -16,16 +16,17 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[beef](../ingredients/beef.md)**: 3 of our 26 recipes with chives have it, 6.1 times as often as by chance
-- **[bacon](../ingredients/bacon.md)**: 3 of our 26 recipes with chives have it, 6.0 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 26 recipes with chives have it, 5.8 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 11 of our 26 recipes with chives have it, 5.1 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 4 of our 26 recipes with chives have it, 3.8 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 3 of our 26 recipes with chives have it, 3.5 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 26 recipes with chives have it, 2.6 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 26 recipes with chives have it, 2.5 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 4 of our 26 recipes with chives have it, 2.5 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 26 recipes with chives have it, 1.5 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 3 of our 30 recipes with chives have it, 6.3 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 30 recipes with chives have it, 5.0 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 3 of our 30 recipes with chives have it, 5.0 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 12 of our 30 recipes with chives have it, 4.9 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 3 of our 30 recipes with chives have it, 4.2 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 5 of our 30 recipes with chives have it, 4.1 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 30 recipes with chives have it, 2.8 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 30 recipes with chives have it, 2.5 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 5 of our 30 recipes with chives have it, 2.5 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 4 of our 30 recipes with chives have it, 2.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 30 recipes with chives have it, 1.6 times as often as by chance
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
@@ -84,16 +85,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica plant/chive](https://www.britannica.com/plant/chive) · [GBIF 2855860](https://www.gbif.org/species/2855860) · [NCBI taxonomy 74900](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=74900) · [Plants For A Future Allium schoenoprasum](https://pfaf.org/user/Plant.aspx?LatinName=Allium%20schoenoprasum) · [World Flora Online wfo-0000757278](https://www.worldfloraonline.org/taxon/wfo-0000757278)
 
-## Recipes (26)
+## Recipes (30)
 
 - [Homemade Fines Herbes](../../catalogue/recipes/h/homemade-fines-herbes.md)
 - [Carrot Salad](../../catalogue/recipes/c/carrot-salad.md)
 - [Homestyle Fried Potatoes](../../catalogue/recipes/h/homestyle-fried-potatoes.md)
 - [Manx Smoked Salmon](../../catalogue/recipes/m/manx-smoked-salmon.md)
+- [Duitse biefstuk](../../catalogue/recipes/nl/duitse-biefstuk.md)
 - [Potato Skins](../../catalogue/recipes/p/potato-skins.md)
 - [Herbed Corn](../../catalogue/recipes/h/herbed-corn.md)
 - [Lemon Cream Sauce](../../catalogue/recipes/l/lemon-cream-sauce.md)
-- [Macaroni and Cheese (Microwaved)](../../catalogue/recipes/m/macaroni-and-cheese-microwaved.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

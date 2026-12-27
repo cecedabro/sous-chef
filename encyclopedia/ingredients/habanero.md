@@ -16,17 +16,17 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[scent leaf](../ingredients/scent-leaf.md)**: 3 of our 31 recipes with habanero have it, 71.1 times as often as by chance
-- **[tequila](../ingredients/tequila.md)**: 4 of our 31 recipes with habanero have it, 52.7 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 12 of our 31 recipes with habanero have it, 16.9 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 9 of our 31 recipes with habanero have it, 15.0 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 5 of our 31 recipes with habanero have it, 14.8 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 4 of our 31 recipes with habanero have it, 10.3 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 31 recipes with habanero have it, 6.3 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 31 recipes with habanero have it, 6.1 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 5 of our 31 recipes with habanero have it, 4.1 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 31 recipes with habanero have it, 3.9 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 31 recipes with habanero have it, 3.2 times as often as by chance
+- **[scent leaf](../ingredients/scent-leaf.md)**: 3 of our 31 recipes with habanero have it, 82.0 times as often as by chance
+- **[tequila](../ingredients/tequila.md)**: 4 of our 31 recipes with habanero have it, 49.7 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 9 of our 31 recipes with habanero have it, 17.1 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 5 of our 31 recipes with habanero have it, 17.1 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 12 of our 31 recipes with habanero have it, 16.2 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 4 of our 31 recipes with habanero have it, 10.5 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 31 recipes with habanero have it, 6.8 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 31 recipes with habanero have it, 4.2 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 5 of our 31 recipes with habanero have it, 3.8 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 31 recipes with habanero have it, 3.7 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 31 recipes with habanero have it, 3.6 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 4 of our 31 recipes with habanero have it, 3.2 times as often as by chance
 - **[pectin](../ingredients/pectin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -48,7 +48,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Habanero), 
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 5 of 57 recipes
+- [mexican](../cuisines/mexican.md): in 5 of 68 recipes
 - [nigerian](../cuisines/nigerian.md): in 9 of 152 recipes
 
 ## Nutrition per 100 g

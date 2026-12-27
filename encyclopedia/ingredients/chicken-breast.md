@@ -29,27 +29,28 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[croutons](../ingredients/croutons.md)**: 3 of our 76 recipes with chicken breast have it, 14.5 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 3 of our 76 recipes with chicken breast have it, 8.5 times as often as by chance
-- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 76 recipes with chicken breast have it, 8.1 times as often as by chance
-- **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 6 of our 76 recipes with chicken breast have it, 6.2 times as often as by chance
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 76 recipes with chicken breast have it, 6.0 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 76 recipes with chicken breast have it, 4.6 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 76 recipes with chicken breast have it, 4.5 times as often as by chance
-- **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 76 recipes with chicken breast have it, 4.3 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 12 of our 76 recipes with chicken breast have it, 4.3 times as often as by chance
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: 3 of our 76 recipes with chicken breast have it, 3.5 times as often as by chance
-- **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 76 recipes with chicken breast have it, 3.4 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 7 of our 76 recipes with chicken breast have it, 3.4 times as often as by chance
+- **[croutons](../ingredients/croutons.md)**: 3 of our 93 recipes with chicken breast have it, 10.5 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 3 of our 93 recipes with chicken breast have it, 8.0 times as often as by chance
+- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 93 recipes with chicken breast have it, 7.6 times as often as by chance
+- **[crème fraîche](../ingredients/creme-fraiche.md)**: 4 of our 93 recipes with chicken breast have it, 6.5 times as often as by chance
+- **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 6 of our 93 recipes with chicken breast have it, 5.8 times as often as by chance
+- **[fish sauce](../ingredients/fish-sauce.md)**: 4 of our 93 recipes with chicken breast have it, 5.5 times as often as by chance
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 93 recipes with chicken breast have it, 5.3 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 93 recipes with chicken breast have it, 4.9 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 15 of our 93 recipes with chicken breast have it, 4.8 times as often as by chance
+- **[sambal](../ingredients/sambal.md)**: 3 of our 93 recipes with chicken breast have it, 4.4 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 93 recipes with chicken breast have it, 4.3 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 93 recipes with chicken breast have it, 4.0 times as often as by chance
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 8 of 138 recipes
-- [american](../cuisines/american.md): in 17 of 463 recipes
+- [thai](../cuisines/thai.md): in 4 of 40 recipes
+- [italian](../cuisines/italian.md): in 8 of 163 recipes
+- [american](../cuisines/american.md): in 18 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -92,7 +93,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (76)
+## Recipes (93)
 
 - [Cola BBQ Chicken](../../catalogue/recipes/c/cola-bbq-chicken.md)
 - [Stuffed Grilled Chicken Breasts](../../catalogue/recipes/s/stuffed-grilled-chicken-breasts.md)

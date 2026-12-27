@@ -8,18 +8,18 @@ decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[pecorino](../ingredients/pecorino.md)**: 3 of our 57 recipes with chile flakes have it, 21.5 times as often as by chance
-- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 57 recipes with chile flakes have it, 14.9 times as often as by chance
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 4 of our 57 recipes with chile flakes have it, 10.7 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 4 of our 57 recipes with chile flakes have it, 7.8 times as often as by chance
-- **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 57 recipes with chile flakes have it, 7.7 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 10 of our 57 recipes with chile flakes have it, 7.2 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 11 of our 57 recipes with chile flakes have it, 6.3 times as often as by chance
-- **[lime](../ingredients/lime.md)**: 4 of our 57 recipes with chile flakes have it, 6.3 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 8 of our 57 recipes with chile flakes have it, 5.3 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 8 of our 57 recipes with chile flakes have it, 5.1 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 6 of our 57 recipes with chile flakes have it, 4.7 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 6 of our 57 recipes with chile flakes have it, 4.2 times as often as by chance
+- **[pecorino](../ingredients/pecorino.md)**: 3 of our 59 recipes with chile flakes have it, 23.9 times as often as by chance
+- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 59 recipes with chile flakes have it, 15.4 times as often as by chance
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 4 of our 59 recipes with chile flakes have it, 11.1 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 4 of our 59 recipes with chile flakes have it, 8.7 times as often as by chance
+- **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 59 recipes with chile flakes have it, 7.7 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 11 of our 59 recipes with chile flakes have it, 7.0 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 10 of our 59 recipes with chile flakes have it, 6.4 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 10 of our 59 recipes with chile flakes have it, 5.9 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 4 of our 59 recipes with chile flakes have it, 5.4 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 8 of our 59 recipes with chile flakes have it, 5.3 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 7 of our 59 recipes with chile flakes have it, 5.2 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 59 recipes with chile flakes have it, 4.4 times as often as by chance
 - **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[sherry](../ingredients/sherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[broccoli rabe](../ingredients/broccoli-rabe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -40,7 +40,7 @@ decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## In spice mixes and flavour bases
 
-[Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md)
+[Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md), [Tex Mex kruidenmix](../mixes/nl-tex-mex-kruidenmix.md)
 
 ## Choosing and keeping
 
@@ -54,9 +54,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chile_Flake
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 57 recipes
-- [italian](../cuisines/italian.md): in 5 of 138 recipes
-- [american](../cuisines/american.md): in 14 of 463 recipes
+- [mexican](../cuisines/mexican.md): in 4 of 68 recipes
+- [american](../cuisines/american.md): in 15 of 473 recipes
+- [italian](../cuisines/italian.md): in 5 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -92,7 +92,7 @@ Spices, pepper, red or cayenne (dried; the closest food in the table).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170932. A nutrient that is not listed is not known.
 
-## Recipes (57)
+## Recipes (59)
 
 - [Chilli Oil](../../catalogue/recipes/c/chilli-oil.md)
 - [Chili Oil](../../catalogue/recipes/c/chili-oil.md)

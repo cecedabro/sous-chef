@@ -10,6 +10,14 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 - allergen: contains gluten
 
+## Goes with
+
+- **[pizza sauce](../ingredients/pizza-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[mozzarella](../ingredients/mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[alfredo sauce](../ingredients/alfredo-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
 ## Nutrition per 100 g
 
 Pizza base, raw (raw; same food).
@@ -37,6 +45,10 @@ Pizza base, raw (raw; same food).
 | Vitamin C | 0 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-1016. A nutrient that is not listed is not known.
+
+## Recipes (1)
+
+- [Pizza Salami](../../catalogue/recipes/nl/pizza-salami.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

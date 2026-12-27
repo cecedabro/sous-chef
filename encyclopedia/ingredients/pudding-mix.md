@@ -58,9 +58,10 @@ Puddings, vanilla, dry mix, regular (dried; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169609. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
 - [Mandarin Orange Cake](../../catalogue/recipes/m/mandarin-orange-cake.md)
+- [Bodding](../../catalogue/recipes/nl/bodding.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

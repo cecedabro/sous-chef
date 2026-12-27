@@ -24,12 +24,13 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 10 recipes with sauerkraut have it, 1.7 times as often as by chance
 - **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.66); in 1 of our own recipes
 - **[corned beef](../ingredients/corned-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); in 1 of our own recipes
 - **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes
 - **[rye bread](../ingredients/rye-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 2 of our own recipes
 - **[bratwurst](../ingredients/bratwurst.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
-- **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
+- **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 2 of our own recipes
 - **[emmental](../ingredients/emmental.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[kielbasa](../ingredients/kielbasa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[pastrami](../ingredients/pastrami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
@@ -75,14 +76,16 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [Britannica topic/sauerkraut](https://www.britannica.com/topic/sauerkraut)
 
-## Recipes (6)
+## Recipes (10)
 
+- [Stamppot zuurkool](../../catalogue/recipes/nl/stamppot-zuurkool.md)
+- [Zuurkoolsalade](../../catalogue/recipes/nl/zuurkoolsalade.md)
 - [Sauerkraut Pierogi Filling](../../catalogue/recipes/s/sauerkraut-pierogi-filling.md)
 - [Modern Reuben Sandwich](../../catalogue/recipes/m/modern-reuben-sandwich.md)
 - [Reuben Sandwich](../../catalogue/recipes/r/reuben-sandwich.md)
 - [Choucroute (Sauerkraut with Meat and Potatoes)](../../catalogue/recipes/c/choucroute-sauerkraut-with-meat-and-potatoes.md)
-- [Sarmale (Romanian Cabbage Rolls)](../../catalogue/recipes/s/sarmale-romanian-cabbage-rolls.md)
-- [Szegedin Goulash](../../catalogue/recipes/s/szegedin-goulash.md)
+- [Zuurkoolsoep](../../catalogue/recipes/nl/zuurkoolsoep.md)
+- [Zuurkool met fruit en kip](../../catalogue/recipes/nl/zuurkool-met-fruit-en-kip.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

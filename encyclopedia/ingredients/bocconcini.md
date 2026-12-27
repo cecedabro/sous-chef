@@ -16,8 +16,8 @@ vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.y
 
 ## Goes with
 
-- **[basil](../ingredients/basil.md)**: 3 of our 3 recipes with bocconcini have it, 40.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 3 recipes with bocconcini have it, 6.4 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 3 of our 3 recipes with bocconcini have it, 37.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 3 recipes with bocconcini have it, 6.7 times as often as by chance
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[cherry tomato](../ingredients/cherry-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[prosciutto](../ingredients/prosciutto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

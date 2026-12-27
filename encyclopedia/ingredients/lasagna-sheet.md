@@ -17,18 +17,24 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 
 ## Goes with
 
+- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 5 recipes with lasagna sheet have it, 22.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 5 recipes with lasagna sheet have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[ricotta](../ingredients/ricotta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes
 - **[mozzarella](../ingredients/mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[bechamel](../ingredients/bechamel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[cottage cheese](../ingredients/cottage-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
-- **[ground beef](../ingredients/ground-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[spinach](../ingredients/spinach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[alfredo sauce](../ingredients/alfredo-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[parmesan](../ingredients/parmesan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[italian sausage](../ingredients/italian-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[cooking spray](../ingredients/cooking-spray.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[italian seasoning](../ingredients/italian-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[italian seasoning](../ingredients/italian-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## Cuisines that use it most
+
+- [italian](../cuisines/italian.md): in 3 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -63,9 +69,12 @@ Pasta, dry, unenriched (dried; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168927. A nutrient that is not listed is not known.
 
-## Recipes (2)
+## Recipes (5)
 
+- [Lasagne zonder oven](../../catalogue/recipes/nl/lasagne-zonder-oven.md)
+- [Vegetarische lasagne](../../catalogue/recipes/nl/vegetarische-lasagne.md)
 - [Lasagne with Bean Sauce](../../catalogue/recipes/l/lasagne-with-bean-sauce.md)
+- [Lasagne Bolognese](../../catalogue/recipes/nl/lasagne-bolognese.md)
 - [Lasagne with Red and White Sauce](../../catalogue/recipes/l/lasagne-with-red-and-white-sauce.md)
 
 ---

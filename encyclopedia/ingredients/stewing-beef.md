@@ -13,11 +13,11 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 11 recipes with stewing beef have it, 11.0 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 11 recipes with stewing beef have it, 9.3 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 11 recipes with stewing beef have it, 10.4 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 11 recipes with stewing beef have it, 8.9 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 11 recipes with stewing beef have it, 7.4 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 3 of our 11 recipes with stewing beef have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 11 recipes with stewing beef have it, 2.3 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 3 of our 11 recipes with stewing beef have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 11 recipes with stewing beef have it, 2.4 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 11 recipes with stewing beef have it, 1.5 times as often as by chance
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[stock cube](../ingredients/stock-cube.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

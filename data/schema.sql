@@ -57,7 +57,8 @@ CREATE TABLE allergen (
 
 CREATE TABLE recipe (
   id TEXT PRIMARY KEY, title TEXT NOT NULL, file TEXT NOT NULL, category TEXT, servings TEXT, time TEXT,
-  quality TEXT, source_id TEXT NOT NULL REFERENCES source(id), source_url TEXT NOT NULL);
+  quality TEXT, source_id TEXT NOT NULL REFERENCES source(id), source_url TEXT NOT NULL,
+  language TEXT NOT NULL);                                 -- en or nl: the text is never translated
 CREATE TABLE recipe_cuisine (
   recipe_id TEXT NOT NULL REFERENCES recipe(id), cuisine TEXT NOT NULL, PRIMARY KEY (recipe_id, cuisine));
 

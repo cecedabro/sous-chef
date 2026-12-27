@@ -25,6 +25,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 8 recipes with salami have it, 19.6 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 8 recipes with salami have it, 2.1 times as often as by chance
 - **[coppa](../ingredients/coppa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.69); not in our own recipes
 - **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.65); in 1 of our own recipes
 - **[provolone](../ingredients/provolone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); in 1 of our own recipes
@@ -84,10 +86,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/salami](https://www.britannica.com/topic/salami)
 
-## Recipes (2)
+## Recipes (8)
 
 - [Cuban Sandwich II](../../catalogue/recipes/c/cuban-sandwich-ii.md)
+- [Pizza Salami](../../catalogue/recipes/nl/pizza-salami.md)
 - [Muffuletta Sandwich](../../catalogue/recipes/m/muffuletta-sandwich.md)
+- [Broodpizza](../../catalogue/recipes/nl/broodpizza.md)
+- [Hongaarse cocktail](../../catalogue/recipes/nl/hongaarse-cocktail.md)
+- [Witte bonenschotel](../../catalogue/recipes/nl/witte-bonenschotel.md)
+- [Bruinebonen-wortelsoep](../../catalogue/recipes/nl/bruinebonen-wortelsoep.md)
+- [Tuinbonenstoofpot](../../catalogue/recipes/nl/tuinbonenstoofpot.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

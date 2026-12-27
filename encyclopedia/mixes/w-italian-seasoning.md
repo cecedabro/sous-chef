@@ -10,7 +10,7 @@ Source: [Italian seasoning](../../catalogue/mixes/italian-seasoning.md). A scrip
 - [Herbes de Provence](../mixes/w-herbes-de-provence.md): shares basil, oregano, rosemary, thyme, marjoram, savory, black pepper
 - [Bouquet garni](../mixes/w-bouquet-garni.md): shares basil, rosemary, thyme, parsley, savory, black pepper
 - [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md): shares basil, oregano, rosemary, parsley, black pepper
-- [Seafood Marinade](../mixes/s-seafood-marinade.md): shares rosemary, thyme, parsley, black pepper
+- [Cajunkruiden](../mixes/nl-cajunkruiden.md): shares oregano, thyme, garlic powder, black pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

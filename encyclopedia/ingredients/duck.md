@@ -25,7 +25,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 9 recipes with duck have it, 3.6 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 10 recipes with duck have it, 3.3 times as often as by chance
 - **[duck fat](../ingredients/duck-fat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
@@ -89,16 +89,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/duck](https://www.britannica.com/animal/duck)
 
-## Recipes (9)
+## Recipes (10)
 
 - [Duck à l'Orange](../../catalogue/recipes/d/duck-a-l-orange.md)
 - [Seared Duck Breast with Pinot Noir Reduction](../../catalogue/recipes/s/seared-duck-breast-with-pinot-noir-reduction.md)
 - [Spicy Grilled Duck Breasts](../../catalogue/recipes/s/spicy-grilled-duck-breasts.md)
 - [Pan-Seared Duck Breast with Cabernet Reduction](../../catalogue/recipes/p/pan-seared-duck-breast-with-cabernet-reduction.md)
+- [Gestoofde eend met sinaasappel](../../catalogue/recipes/nl/gestoofde-eend-met-sinaasappel.md)
 - [Cantonese Roast Duck](../../catalogue/recipes/c/cantonese-roast-duck.md)
 - [Valencian-Inspired Paella](../../catalogue/recipes/v/valencian-inspired-paella.md)
 - [Asian Grilled Duck Breasts](../../catalogue/recipes/a/asian-grilled-duck-breasts.md)
-- [Stuffed Duck Breast with Cabbage and Dumplings](../../catalogue/recipes/s/stuffed-duck-breast-with-cabbage-and-dumplings.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -16,28 +16,28 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[mango](../ingredients/mango.md)**: 4 of our 56 recipes with red onion have it, 17.5 times as often as by chance
-- **[avocado](../ingredients/avocado.md)**: 4 of our 56 recipes with red onion have it, 13.1 times as often as by chance
-- **[broccoli](../ingredients/broccoli.md)**: 3 of our 56 recipes with red onion have it, 12.3 times as often as by chance
-- **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 56 recipes with red onion have it, 8.7 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 5 of our 56 recipes with red onion have it, 6.2 times as often as by chance
-- **[mint](../ingredients/mint.md)**: 6 of our 56 recipes with red onion have it, 6.2 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 7 of our 56 recipes with red onion have it, 5.6 times as often as by chance
-- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 56 recipes with red onion have it, 5.5 times as often as by chance
-- **[lime juice](../ingredients/lime-juice.md)**: 5 of our 56 recipes with red onion have it, 4.8 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 56 recipes with red onion have it, 4.7 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 56 recipes with red onion have it, 4.5 times as often as by chance
-- **[corn](../ingredients/corn.md)**: 3 of our 56 recipes with red onion have it, 4.0 times as often as by chance
+- **[mango](../ingredients/mango.md)**: 4 of our 63 recipes with red onion have it, 15.8 times as often as by chance
+- **[avocado](../ingredients/avocado.md)**: 4 of our 63 recipes with red onion have it, 11.2 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 3 of our 63 recipes with red onion have it, 8.8 times as often as by chance
+- **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 63 recipes with red onion have it, 8.7 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 3 of our 63 recipes with red onion have it, 7.2 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 7 of our 63 recipes with red onion have it, 5.6 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 6 of our 63 recipes with red onion have it, 5.5 times as often as by chance
+- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 63 recipes with red onion have it, 5.5 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 6 of our 63 recipes with red onion have it, 5.3 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 5 of our 63 recipes with red onion have it, 5.0 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 63 recipes with red onion have it, 4.6 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 63 recipes with red onion have it, 4.5 times as often as by chance
 - **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 
 ## In threes
 
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [red onion](../ingredients/red-onion.md): 6 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 6 recipes
 - [cilantro](../ingredients/cilantro.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 5 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [red onion](../ingredients/red-onion.md): 5 recipes
 - [cucumber](../ingredients/cucumber.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 5 recipes
 - [parsley](../ingredients/parsley.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 5 recipes
 - [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [red onion](../ingredients/red-onion.md): 4 recipes
-- [cilantro](../ingredients/cilantro.md) + [lime juice](../ingredients/lime-juice.md) + [red onion](../ingredients/red-onion.md): 4 recipes
 
 ## In spice mixes and flavour bases
 
@@ -45,8 +45,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 57 recipes
-- [american](../cuisines/american.md): in 11 of 463 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
+- [italian](../cuisines/italian.md): in 4 of 163 recipes
+- [american](../cuisines/american.md): in 11 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -80,16 +81,16 @@ Red onion, raw (raw; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20238. A nutrient that is not listed is not known.
 
-## Recipes (56)
+## Recipes (63)
 
 - [Coleslaw I](../../catalogue/recipes/c/coleslaw-i.md)
+- [Stevige kippensoep](../../catalogue/recipes/nl/stevige-kippensoep.md)
 - [Wine-Roasted Pork Roast](../../catalogue/recipes/w/wine-roasted-pork-roast.md)
 - [Southwestern Scramble](../../catalogue/recipes/s/southwestern-scramble.md)
 - [Acevichada Sauce](../../catalogue/recipes/a/acevichada-sauce.md)
 - [Guacamole (Chile-Free)](../../catalogue/recipes/g/guacamole-chile-free.md)
 - [Guacamole III](../../catalogue/recipes/g/guacamole-iii.md)
 - [Mango Avocado Salsa](../../catalogue/recipes/m/mango-avocado-salsa.md)
-- [Nigerian Turmeric Rice](../../catalogue/recipes/n/nigerian-turmeric-rice.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -15,6 +15,11 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 
+## Goes with
+
+- **[mushroom](../ingredients/mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
 ## Nutrition per 100 g
 
 Bacon, raw (raw; borrowed from bacon).
@@ -48,6 +53,16 @@ Bacon, raw (raw; borrowed from bacon).
 | Vitamin E | trace |
 
 Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 707. A nutrient that is not listed is not known.
+
+## Recipes (7)
+
+- [Stamppot rauwe andijvie](../../catalogue/recipes/nl/stamppot-rauwe-andijvie.md)
+- [Bruine bonen met rijst](../../catalogue/recipes/nl/bruine-bonen-met-rijst.md)
+- [Hete bliksem](../../catalogue/recipes/nl/hete-bliksem.md)
+- [Witlofsoep](../../catalogue/recipes/nl/witlofsoep.md)
+- [Doperwtjessalade met kapucijners](../../catalogue/recipes/nl/doperwtjessalade-met-kapucijners.md)
+- [Italiaanse boerenschotel](../../catalogue/recipes/nl/italiaanse-boerenschotel.md)
+- [Gevulde paprika (mediterraans)](../../catalogue/recipes/nl/gevulde-paprika-mediterraans.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

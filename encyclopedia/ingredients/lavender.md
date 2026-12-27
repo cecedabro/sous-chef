@@ -26,8 +26,9 @@ Not known: no clear match in our nutrition tables.
 
 [Britannica plant/lavender](https://www.britannica.com/plant/lavender) · [GBIF 2927302](https://www.gbif.org/species/2927302) · [NCBI taxonomy 39169](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39169) · [World Flora Online wfo-4000020772](https://www.worldfloraonline.org/taxon/wfo-4000020772)
 
-## Recipes (1)
+## Recipes (2)
 
+- [Cola](../../catalogue/recipes/nl/cola.md)
 - [Roast Leg of Lamb with Gravy](../../catalogue/recipes/r/roast-leg-of-lamb-with-gravy.md)
 
 ---

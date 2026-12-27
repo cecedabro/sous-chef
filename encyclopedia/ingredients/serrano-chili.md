@@ -16,9 +16,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 5 of our 9 recipes with serrano chili have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cumin](../ingredients/cumin.md)**: 3 of our 9 recipes with serrano chili have it, 4.7 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 9 recipes with serrano chili have it, 2.1 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 5 of our 9 recipes with serrano chili have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cumin](../ingredients/cumin.md)**: 3 of our 9 recipes with serrano chili have it, 5.1 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 9 recipes with serrano chili have it, 2.2 times as often as by chance
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
@@ -36,7 +36,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 57 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
 
 ## Nutrition per 100 g
 

@@ -16,33 +16,32 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[galangal](../ingredients/galangal.md)**: 4 of our 61 recipes with shallot have it, 60.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[candlenut](../ingredients/candlenut.md)**: 4 of our 61 recipes with shallot have it, 60.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[bouquet garni](../ingredients/bouquet-garni.md)**: 3 of our 61 recipes with shallot have it, 25.8 times as often as by chance
-- **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 61 recipes with shallot have it, 22.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[shrimp paste](../ingredients/shrimp-paste.md)**: 4 of our 61 recipes with shallot have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[tarragon](../ingredients/tarragon.md)**: 5 of our 61 recipes with shallot have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[white wine](../ingredients/white-wine.md)**: 12 of our 61 recipes with shallot have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[mace](../ingredients/mace.md)**: 3 of our 61 recipes with shallot have it, 10.0 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 7 of our 61 recipes with shallot have it, 9.2 times as often as by chance
-- **[fish sauce](../ingredients/fish-sauce.md)**: 4 of our 61 recipes with shallot have it, 8.0 times as often as by chance
-- **[white pepper](../ingredients/white-pepper.md)**: 4 of our 61 recipes with shallot have it, 6.2 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 9 of our 61 recipes with shallot have it, 4.5 times as often as by chance
+- **[candlenut](../ingredients/candlenut.md)**: 4 of our 81 recipes with shallot have it, 52.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[galangal](../ingredients/galangal.md)**: 6 of our 81 recipes with shallot have it, 44.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[lemongrass](../ingredients/lemongrass.md)**: 7 of our 81 recipes with shallot have it, 21.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[tarragon](../ingredients/tarragon.md)**: 6 of our 81 recipes with shallot have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[bouquet garni](../ingredients/bouquet-garni.md)**: 3 of our 81 recipes with shallot have it, 17.4 times as often as by chance
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 81 recipes with shallot have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[shrimp paste](../ingredients/shrimp-paste.md)**: 4 of our 81 recipes with shallot have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[palm sugar](../ingredients/palm-sugar.md)**: 3 of our 81 recipes with shallot have it, 11.2 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 14 of our 81 recipes with shallot have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 81 recipes with shallot have it, 7.5 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 7 of our 81 recipes with shallot have it, 7.2 times as often as by chance
+- **[sambal](../ingredients/sambal.md)**: 4 of our 81 recipes with shallot have it, 6.8 times as often as by chance
 - **[champagne vinegar](../ingredients/champagne-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[demi-glace](../ingredients/demi-glace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
-- [ginger](../ingredients/ginger.md) + [lemongrass](../ingredients/lemongrass.md) + [shallot](../ingredients/shallot.md): 4 recipes
-- [ginger](../ingredients/ginger.md) + [shallot](../ingredients/shallot.md) + [turmeric](../ingredients/turmeric.md): 4 recipes
-- [lemongrass](../ingredients/lemongrass.md) + [shallot](../ingredients/shallot.md) + [turmeric](../ingredients/turmeric.md): 4 recipes
-- [parsley](../ingredients/parsley.md) + [shallot](../ingredients/shallot.md) + [thyme](../ingredients/thyme.md): 4 recipes
-- [candlenut](../ingredients/candlenut.md) + [ginger](../ingredients/ginger.md) + [shallot](../ingredients/shallot.md): 3 recipes
-- [candlenut](../ingredients/candlenut.md) + [lemongrass](../ingredients/lemongrass.md) + [shallot](../ingredients/shallot.md): 3 recipes
+- [ginger](../ingredients/ginger.md) + [shallot](../ingredients/shallot.md) + [turmeric](../ingredients/turmeric.md): 6 recipes
+- [galangal](../ingredients/galangal.md) + [shallot](../ingredients/shallot.md) + [turmeric](../ingredients/turmeric.md): 5 recipes
+- [ginger](../ingredients/ginger.md) + [lemongrass](../ingredients/lemongrass.md) + [shallot](../ingredients/shallot.md): 5 recipes
+- [lemongrass](../ingredients/lemongrass.md) + [shallot](../ingredients/shallot.md) + [turmeric](../ingredients/turmeric.md): 5 recipes
+- [parsley](../ingredients/parsley.md) + [shallot](../ingredients/shallot.md) + [thyme](../ingredients/thyme.md): 5 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [shallot](../ingredients/shallot.md): 4 recipes
 
 ## In spice mixes and flavour bases
 
@@ -50,9 +49,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [indonesian](../cuisines/indonesian.md): in 7 of 26 recipes
-- [french](../cuisines/french.md): in 12 of 77 recipes
-- [thai](../cuisines/thai.md): in 5 of 36 recipes
+- [indonesian](../cuisines/indonesian.md): in 10 of 36 recipes
+- [french](../cuisines/french.md): in 14 of 94 recipes
+- [thai](../cuisines/thai.md): in 5 of 40 recipes
+- [italian](../cuisines/italian.md): in 6 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -98,7 +98,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_8728](http://aims.fao.org/aos/agrovoc/c_8728) · [Britannica plant/shallot-plant](https://www.britannica.com/plant/shallot-plant) · [GBIF 2856558](https://www.gbif.org/species/2856558) · [NCBI taxonomy 1476995](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1476995) · [Plants For A Future Allium cepa aggregatum](https://pfaf.org/user/Plant.aspx?LatinName=Allium%20cepa%20aggregatum) · [World Flora Online wfo-0000755698](https://www.worldfloraonline.org/taxon/wfo-0000755698)
 
-## Recipes (61)
+## Recipes (81)
 
 - [Asparagus Soup](../../catalogue/recipes/a/asparagus-soup.md)
 - [Hartshorne Catsup for Sea-stores](../../catalogue/recipes/h/hartshorne-catsup-for-sea-stores.md)
@@ -107,7 +107,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Wilted Greens](../../catalogue/recipes/w/wilted-greens.md)
 - [Beurre à la Bourguignonne (Garlic Scallion Butter)](../../catalogue/recipes/b/beurre-a-la-bourguignonne-garlic-scallion-butter.md)
 - [Garlic Butter Sauce](../../catalogue/recipes/g/garlic-butter-sauce.md)
-- [Pan-Seared Duck Breast with Cabernet Reduction](../../catalogue/recipes/p/pan-seared-duck-breast-with-cabernet-reduction.md)
+- [Kousenband voor Surinaamse roti](../../catalogue/recipes/nl/kousenband-voor-surinaamse-roti.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

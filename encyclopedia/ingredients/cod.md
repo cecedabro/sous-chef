@@ -27,6 +27,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 6 recipes with cod have it, 2.8 times as often as by chance
 - **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -79,8 +80,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (5)
+## Recipes (6)
 
+- [Kabeljauw met paprika](../../catalogue/recipes/nl/kabeljauw-met-paprika.md)
 - [Coconut Crusted Baked Cod](../../catalogue/recipes/c/coconut-crusted-baked-cod.md)
 - [Fish and Chips](../../catalogue/recipes/f/fish-and-chips.md)
 - [Daniel Webster's Chowder](../../catalogue/recipes/d/daniel-webster-s-chowder.md)

@@ -16,19 +16,24 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 4 of our 7 recipes with parsnip have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 7 recipes with parsnip have it, 3.7 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 3 of our 7 recipes with parsnip have it, 2.2 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 3 of our 10 recipes with parsnip have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[carrot](../ingredients/carrot.md)**: 6 of our 10 recipes with parsnip have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[potato](../ingredients/potato.md)**: 3 of our 10 recipes with parsnip have it, 4.4 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 10 recipes with parsnip have it, 3.3 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 3 of our 10 recipes with parsnip have it, 1.5 times as often as by chance
 - **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
-- **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
+- **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[parsley root](../ingredients/parsley-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[leek](../ingredients/leek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[kohlrabi](../ingredients/kohlrabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[butternut squash](../ingredients/butternut-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[sweet potato](../ingredients/sweet-potato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[sweet potato](../ingredients/sweet-potato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[oxtail](../ingredients/oxtail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[beef bone](../ingredients/beef-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## In threes
+
+- [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md) + [parsnip](../ingredients/parsnip.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -78,15 +83,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/parsnip](https://www.britannica.com/plant/parsnip) · [GBIF 8262702](https://www.gbif.org/species/8262702) · [NCBI taxonomy 4041](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4041) · [Plants For A Future Pastinaca sativa](https://pfaf.org/user/Plant.aspx?LatinName=Pastinaca%20sativa) · [World Flora Online wfo-0000391752](https://www.worldfloraonline.org/taxon/wfo-0000391752)
 
-## Recipes (7)
+## Recipes (10)
 
+- [Hutspot met pastinaak](../../catalogue/recipes/nl/hutspot-met-pastinaak.md)
+- [Pastinaak gestoofd in pompoen](../../catalogue/recipes/nl/pastinaak-gestoofd-in-pompoen.md)
 - [Apple Parsnip Soup](../../catalogue/recipes/a/apple-parsnip-soup.md)
 - [Common Sauce (Hartshorne)](../../catalogue/recipes/c/common-sauce-hartshorne.md)
 - [Green Bean Casserole (Vegan)](../../catalogue/recipes/g/green-bean-casserole-vegan.md)
 - [Chicken Stock](../../catalogue/recipes/c/chicken-stock.md)
 - [Ale, Mustard and Winter Vegetable Pie](../../catalogue/recipes/a/ale-mustard-and-winter-vegetable-pie.md)
 - [Venison Pie](../../catalogue/recipes/v/venison-pie.md)
-- [Prime Rib Dinner](../../catalogue/recipes/p/prime-rib-dinner.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

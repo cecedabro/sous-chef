@@ -12,11 +12,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 6 recipes with fenugreek leaf have it, 43.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[chile powder](../ingredients/chile-powder.md)**: 4 of our 6 recipes with fenugreek leaf have it, 31.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 6 recipes with fenugreek leaf have it, 17.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[potato](../ingredients/potato.md)**: 3 of our 6 recipes with fenugreek leaf have it, 8.1 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 6 recipes with fenugreek leaf have it, 6.1 times as often as by chance
+- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 6 recipes with fenugreek leaf have it, 47.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[chile powder](../ingredients/chile-powder.md)**: 4 of our 6 recipes with fenugreek leaf have it, 34.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 6 recipes with fenugreek leaf have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[potato](../ingredients/potato.md)**: 3 of our 6 recipes with fenugreek leaf have it, 7.4 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 6 recipes with fenugreek leaf have it, 5.7 times as often as by chance
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 2 of our own recipes
 - **[ajwain](../ingredients/ajwain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
@@ -44,7 +44,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 4 of 180 recipes
+- [indian](../cuisines/indian.md): in 4 of 186 recipes
 
 ## Nutrition per 100 g
 

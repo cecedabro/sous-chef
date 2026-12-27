@@ -15,6 +15,20 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - allergen: may contain crustacean
 - allergen: may contain fish
 
+## Goes with
+
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
+- **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
+- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
+- **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
+- **[jasmine rice](../ingredients/jasmine-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[basil](../ingredients/basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
 ## Nutrition per 100 g
 
 Curry paste (as-sold; borrowed from curry paste).
@@ -43,6 +57,10 @@ Curry paste (as-sold; borrowed from curry paste).
 | Vitamin D | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.131. A nutrient that is not listed is not known.
+
+## Recipes (1)
+
+- [Groene kipcurry](../../catalogue/recipes/nl/groene-kipcurry.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[tahini](../ingredients/tahini.md)**: 3 of our 31 recipes with chickpea have it, 29.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 31 recipes with chickpea have it, 19.8 times as often as by chance
-- **[zucchini](../ingredients/zucchini.md)**: 3 of our 31 recipes with chickpea have it, 16.9 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 31 recipes with chickpea have it, 11.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 31 recipes with chickpea have it, 7.6 times as often as by chance
-- **[pea](../ingredients/pea.md)**: 3 of our 31 recipes with chickpea have it, 7.4 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 31 recipes with chickpea have it, 7.2 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 31 recipes with chickpea have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[turmeric](../ingredients/turmeric.md)**: 7 of our 31 recipes with chickpea have it, 6.1 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 13 of our 31 recipes with chickpea have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 7 of our 31 recipes with chickpea have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 31 recipes with chickpea have it, 5.3 times as often as by chance
+- **[tahini](../ingredients/tahini.md)**: 4 of our 34 recipes with chickpea have it, 38.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 34 recipes with chickpea have it, 19.7 times as often as by chance
+- **[zucchini](../ingredients/zucchini.md)**: 3 of our 34 recipes with chickpea have it, 11.7 times as often as by chance
+- **[green bean](../ingredients/green-bean.md)**: 3 of our 34 recipes with chickpea have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 34 recipes with chickpea have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 34 recipes with chickpea have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 34 recipes with chickpea have it, 7.4 times as often as by chance
+- **[pea](../ingredients/pea.md)**: 3 of our 34 recipes with chickpea have it, 6.7 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 14 of our 34 recipes with chickpea have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[turmeric](../ingredients/turmeric.md)**: 7 of our 34 recipes with chickpea have it, 6.0 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 34 recipes with chickpea have it, 5.5 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 7 of our 34 recipes with chickpea have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -49,7 +49,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chickpea), 
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 4 of 180 recipes
+- [indian](../cuisines/indian.md): in 4 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -96,16 +96,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/chickpea](https://www.britannica.com/plant/chickpea) · [GBIF 2947311](https://www.gbif.org/species/2947311) · [NCBI taxonomy 3827](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3827) · [World Flora Online wfo-0000196617](https://www.worldfloraonline.org/taxon/wfo-0000196617)
 
-## Recipes (31)
+## Recipes (34)
 
 - [Homemade Aquafaba](../../catalogue/recipes/h/homemade-aquafaba.md)
 - [Simple Boiled Chickpeas](../../catalogue/recipes/s/simple-boiled-chickpeas.md)
 - [Spicy Chickpeas](../../catalogue/recipes/s/spicy-chickpeas.md)
 - [Hummus III](../../catalogue/recipes/h/hummus-iii.md)
+- [Vegetarische peulvruchtensoep](../../catalogue/recipes/nl/vegetarische-peulvruchtensoep.md)
 - [Potato-Chickpea Curry](../../catalogue/recipes/p/potato-chickpea-curry.md)
 - [Pumpkin Soup](../../catalogue/recipes/p/pumpkin-soup.md)
 - [Spicy Chickpea Soup](../../catalogue/recipes/s/spicy-chickpea-soup.md)
-- [Chargrilled Asparagus Salad](../../catalogue/recipes/c/chargrilled-asparagus-salad.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

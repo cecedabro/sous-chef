@@ -48,5 +48,9 @@ Melon, galia, raw (raw; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.770. A nutrient that is not listed is not known.
 
+## Recipes (1)
+
+- [Meloen met ham](../../catalogue/recipes/nl/meloen-met-ham.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

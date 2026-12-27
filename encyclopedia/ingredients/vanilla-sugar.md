@@ -16,23 +16,24 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[egg yolk](../ingredients/egg-yolk.md)**: 6 of our 16 recipes with vanilla sugar have it, 13.6 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 5 of our 16 recipes with vanilla sugar have it, 13.2 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 16 recipes with vanilla sugar have it, 11.8 times as often as by chance
-- **[egg white](../ingredients/egg-white.md)**: 3 of our 16 recipes with vanilla sugar have it, 9.8 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 16 recipes with vanilla sugar have it, 7.6 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 16 recipes with vanilla sugar have it, 3.8 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 11 of our 16 recipes with vanilla sugar have it, 3.5 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 16 recipes with vanilla sugar have it, 3.3 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 10 of our 16 recipes with vanilla sugar have it, 3.2 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 5 of our 16 recipes with vanilla sugar have it, 2.8 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 16 recipes with vanilla sugar have it, 2.6 times as often as by chance
+- **[gelatin](../ingredients/gelatin.md)**: 3 of our 37 recipes with vanilla sugar have it, 19.1 times as often as by chance
+- **[strawberry](../ingredients/strawberry.md)**: 4 of our 37 recipes with vanilla sugar have it, 13.9 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 7 of our 37 recipes with vanilla sugar have it, 7.4 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 5 of our 37 recipes with vanilla sugar have it, 6.4 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 37 recipes with vanilla sugar have it, 6.4 times as often as by chance
+- **[egg white](../ingredients/egg-white.md)**: 4 of our 37 recipes with vanilla sugar have it, 6.1 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 37 recipes with vanilla sugar have it, 5.2 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 6 of our 37 recipes with vanilla sugar have it, 4.7 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 3 of our 37 recipes with vanilla sugar have it, 4.0 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 3 of our 37 recipes with vanilla sugar have it, 3.6 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 24 of our 37 recipes with vanilla sugar have it, 3.3 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 20 of our 37 recipes with vanilla sugar have it, 2.8 times as often as by chance
 - **[quark](../ingredients/quark.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 5 of 32 recipes
+- [austrian](../cuisines/austrian.md): in 5 of 35 recipes
 
 ## Nutrition per 100 g
 
@@ -58,16 +59,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (16)
+## Recipes (37)
 
-- [Salzburger Nockerl (Sweet Austrian Soufflé)](../../catalogue/recipes/s/salzburger-nockerl-sweet-austrian-souffle.md)
-- [Vanilla Kifli](../../catalogue/recipes/v/vanilla-kifli.md)
-- [Strawberry-Vanilla Lassi](../../catalogue/recipes/s/strawberry-vanilla-lassi.md)
-- [Vanillekipferl (Almond Crescent Cookies)](../../catalogue/recipes/v/vanillekipferl-almond-crescent-cookies.md)
-- [Eierpunsch (German Egg Punch)](../../catalogue/recipes/e/eierpunsch-german-egg-punch.md)
-- [Hilda Rolls](../../catalogue/recipes/h/hilda-rolls.md)
-- [Marzipan Muffins](../../catalogue/recipes/m/marzipan-muffins.md)
-- [Queen of Puddings](../../catalogue/recipes/q/queen-of-puddings.md)
+- [Tuttifrutti](../../catalogue/recipes/nl/tuttifrutti.md)
+- [Panna cotta](../../catalogue/recipes/nl/panna-cotta.md)
+- [Advocaat](../../catalogue/recipes/nl/advocaat.md)
+- [Pannenkoeken](../../catalogue/recipes/nl/pannenkoeken.md)
+- [Zoete pompoentaart](../../catalogue/recipes/nl/zoete-pompoentaart.md)
+- [Cake](../../catalogue/recipes/nl/cake.md)
+- [Havermoutkoekjes](../../catalogue/recipes/nl/havermoutkoekjes.md)
+- [Quatre quart](../../catalogue/recipes/nl/quatre-quart.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

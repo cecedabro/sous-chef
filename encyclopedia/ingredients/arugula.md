@@ -16,8 +16,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 5 recipes with arugula have it, 8.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 5 recipes with arugula have it, 3.8 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 7 recipes with arugula have it, 7.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 7 recipes with arugula have it, 3.8 times as often as by chance
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[prosciutto](../ingredients/prosciutto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[bocconcini](../ingredients/bocconcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -80,10 +80,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/arugula](https://www.britannica.com/plant/arugula) · [GBIF 5375925](https://www.gbif.org/species/5375925) · [NCBI taxonomy 29727](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=29727) · [Plants For A Future Eruca vesicaria sativa](https://pfaf.org/user/Plant.aspx?LatinName=Eruca%20vesicaria%20sativa) · [World Flora Online wfo-0000677418](https://www.worldfloraonline.org/taxon/wfo-0000677418)
 
-## Recipes (5)
+## Recipes (7)
 
+- [Mousse voor zalmtartaar](../../catalogue/recipes/nl/mousse-voor-zalmtartaar.md)
 - [Steak, Bacon, and Arugula Salad](../../catalogue/recipes/s/steak-bacon-and-arugula-salad.md)
 - [Spicy Crab and Arugula Salad](../../catalogue/recipes/s/spicy-crab-and-arugula-salad.md)
+- [Pasta met zalm en rucola](../../catalogue/recipes/nl/pasta-met-zalm-en-rucola.md)
 - [Spinach Fritters](../../catalogue/recipes/s/spinach-fritters.md)
 - [Crispy Fish Sandwich](../../catalogue/recipes/c/crispy-fish-sandwich.md)
 - [Fattoush](../../catalogue/recipes/f/fattoush.md)

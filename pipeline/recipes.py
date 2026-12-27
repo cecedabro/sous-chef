@@ -1,4 +1,4 @@
-"""From 3,699 recipes to: which ingredient is meant by each line, and what is used together more often than by chance."""
+"""From our open recipes, English and Dutch, to: which ingredient is meant by each line, and what is used together more often than by chance."""
 import collections
 import csv
 import json
@@ -7,17 +7,18 @@ import re
 
 from engine.matching import Matcher, ingredient_lines, key
 from engine.methods import Methods
+from . import dutchcookbook
 from .cards import LINKS, ROOT, SOURCES
 from .link import read
 
-INDEX = ROOT/'catalogue/recipes/index.jsonl'
+INDEX = ROOT/'catalogue/recipes/index.jsonl', ROOT/'catalogue/recipes/nl/index.jsonl'      # English, Dutch
 AT_LEAST = 3                                                   # recipes with both. Fewer is noise
 
 
 def all_recipes():
     """[(id, record)]. The id is the path of the file without the folder: a/acorn-crusted-salmon"""
     out = {}
-    for r in map(json.loads, INDEX.open(encoding='utf-8')):
+    for r in (json.loads(line) for index in INDEX for line in index.open(encoding='utf-8')):
         name = re.sub(r'^recipes/|\.md$', '', r['file'])
         if name in out:
             raise SystemExit(f'recipe {name} appears twice')
@@ -37,19 +38,21 @@ def above_chance(both, a, b, total):
     return math.log(both * total / (a * b)) / -math.log(both / total)
 
 
-def add_recipes(db, alias, log):
+def add_recipes(db, alias, names, log):
     """Every recipe with its lines, cuisines and methods; then the pairs. -> the matcher, for the next steps"""
     methods, matcher, better = Methods(), Matcher(alias), cuisines_by_hand()
+    dutch = dutchcookbook.Reader(alias, names)
     how_sure, not_understood, used, together = (collections.Counter() for _ in range(4))
     recipes = all_recipes()
     for name, r in recipes:
-        db.execute('INSERT INTO recipe VALUES (?,?,?,?,?,?,?,?,?)', (name, r['title'], r['file'], r.get('category'), r.get('servings'), r.get('time'), r.get('quality'), 'wikibooks', r['source']))
+        db.execute('INSERT INTO recipe VALUES (?,?,?,?,?,?,?,?,?,?)', (name, r['title'], r['file'], r.get('category'), r.get('servings'), r.get('time'), r.get('quality'), 'dutch-cookbook' if r.get('language') == 'nl' else 'wikibooks', r['source'], r.get('language', 'en')))
         db.executemany('INSERT INTO recipe_cuisine VALUES (?,?)', [(name, c) for c in dict.fromkeys(better.get(name) or r.get('cuisines', []))])
         text = (ROOT/'catalogue'/r['file']).read_text(encoding='utf-8')
-        db.executemany('INSERT INTO recipe_method VALUES (?,?)', [(name, m) for m in methods.in_recipe(text)])
+        db.executemany('INSERT INTO recipe_method VALUES (?,?)', [(name, m) for m in methods.in_recipe(text, r.get('language'))])
         inside = set()
-        for pos, line in enumerate(ingredient_lines(r.get('ingredients', []))):
-            found, how = matcher.line(line)
+        lines = zip(r['ingredients'], r['links']) if r.get('language') == 'nl' else ((line, None) for line in ingredient_lines(r.get('ingredients', [])))
+        for pos, (line, links) in enumerate(lines):
+            found, how = matcher.line(line) if links is None else dutch.line(line, links)
             how_sure[how] += 1
             db.execute('INSERT INTO recipe_line VALUES (?,?,?,?)', (name, pos, line, how))
             db.executemany('INSERT INTO recipe_line_ingredient VALUES (?,?,?)', [(name, pos, i) for i in found])

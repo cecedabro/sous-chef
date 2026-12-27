@@ -16,22 +16,20 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 49 recipes with corn have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[pea](../ingredients/pea.md)**: 9 of our 49 recipes with corn have it, 14.1 times as often as by chance
-- **[black bean](../ingredients/black-bean.md)**: 3 of our 49 recipes with corn have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 49 recipes with corn have it, 6.2 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 49 recipes with corn have it, 5.1 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 49 recipes with corn have it, 4.9 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 3 of our 49 recipes with corn have it, 4.8 times as often as by chance
-- **[cornmeal](../ingredients/cornmeal.md)**: 3 of our 49 recipes with corn have it, 4.3 times as often as by chance
-- **[red onion](../ingredients/red-onion.md)**: 3 of our 49 recipes with corn have it, 4.0 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 5 of our 49 recipes with corn have it, 3.7 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 3 of our 49 recipes with corn have it, 3.7 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 49 recipes with corn have it, 2.7 times as often as by chance
+- **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 53 recipes with corn have it, 20.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[pea](../ingredients/pea.md)**: 9 of our 53 recipes with corn have it, 12.9 times as often as by chance
+- **[black bean](../ingredients/black-bean.md)**: 3 of our 53 recipes with corn have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 53 recipes with corn have it, 6.5 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 53 recipes with corn have it, 5.5 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 4 of our 53 recipes with corn have it, 5.3 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 3 of our 53 recipes with corn have it, 4.6 times as often as by chance
+- **[cornmeal](../ingredients/cornmeal.md)**: 3 of our 53 recipes with corn have it, 4.6 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 3 of our 53 recipes with corn have it, 3.9 times as often as by chance
+- **[red onion](../ingredients/red-onion.md)**: 3 of our 53 recipes with corn have it, 3.8 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 5 of our 53 recipes with corn have it, 3.3 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 53 recipes with corn have it, 3.3 times as often as by chance
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[spring onion](../ingredients/spring-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[plantain](../ingredients/plantain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[poblano](../ingredients/poblano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[cotija](../ingredients/cotija.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -40,6 +38,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[sunflower oil](../ingredients/sunflower-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
 
@@ -55,7 +55,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Corn), CC B
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 16 of 463 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
+- [american](../cuisines/american.md): in 16 of 473 recipes
 - [nigerian](../cuisines/nigerian.md): in 4 of 152 recipes
 
 ## Nutrition per 100 g
@@ -103,7 +104,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_8504](http://aims.fao.org/aos/agrovoc/c_8504) · [Britannica plant/corn-plant](https://www.britannica.com/plant/corn-plant) · [GBIF 5290052](https://www.gbif.org/species/5290052) · [NCBI taxonomy 4577](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4577) · [Plants For A Future Zea mays](https://pfaf.org/user/Plant.aspx?LatinName=Zea%20mays) · [World Flora Online wfo-0000907754](https://www.worldfloraonline.org/taxon/wfo-0000907754)
 
-## Recipes (49)
+## Recipes (53)
 
 - [Liberian Roasted Corn](../../catalogue/recipes/l/liberian-roasted-corn.md)
 - [Egbo (Nigerian Cornmeal Porridge)](../../catalogue/recipes/e/egbo-nigerian-cornmeal-porridge.md)

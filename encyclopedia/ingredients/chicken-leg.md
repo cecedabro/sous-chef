@@ -55,11 +55,12 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (4)
+## Recipes (5)
 
 - [Sweet Maple Barbecue Chicken](../../catalogue/recipes/s/sweet-maple-barbecue-chicken.md)
 - [Coconut Chicken](../../catalogue/recipes/c/coconut-chicken.md)
 - [Smoked Garlic Chicken](../../catalogue/recipes/s/smoked-garlic-chicken.md)
+- [Oer Nasi Goreng](../../catalogue/recipes/nl/oer-nasi-goreng.md)
 - [Peri-Peri Chicken](../../catalogue/recipes/p/peri-peri-chicken.md)
 
 ---

@@ -12,18 +12,18 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[mixed spice](../ingredients/mixed-spice.md)**: 7 of our 203 recipes with brown sugar have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[rhubarb](../ingredients/rhubarb.md)**: 4 of our 203 recipes with brown sugar have it, 8.0 times as often as by chance
-- **[rolled oats](../ingredients/rolled-oats.md)**: 21 of our 203 recipes with brown sugar have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 5 of our 203 recipes with brown sugar have it, 7.5 times as often as by chance
-- **[mixed fruit](../ingredients/mixed-fruit.md)**: 4 of our 203 recipes with brown sugar have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: 5 of our 203 recipes with brown sugar have it, 7.0 times as often as by chance
-- **[pear](../ingredients/pear.md)**: 3 of our 203 recipes with brown sugar have it, 6.8 times as often as by chance
-- **[pecan](../ingredients/pecan.md)**: 10 of our 203 recipes with brown sugar have it, 6.7 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 14 of our 203 recipes with brown sugar have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[pork loin](../ingredients/pork-loin.md)**: 6 of our 203 recipes with brown sugar have it, 6.4 times as often as by chance
-- **[dried apple](../ingredients/dried-apple.md)**: 3 of our 203 recipes with brown sugar have it, 5.4 times as often as by chance
-- **[corn syrup](../ingredients/corn-syrup.md)**: 6 of our 203 recipes with brown sugar have it, 5.4 times as often as by chance
+- **[mixed spice](../ingredients/mixed-spice.md)**: 7 of our 207 recipes with brown sugar have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 5 of our 207 recipes with brown sugar have it, 8.5 times as often as by chance
+- **[rolled oats](../ingredients/rolled-oats.md)**: 21 of our 207 recipes with brown sugar have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[rhubarb](../ingredients/rhubarb.md)**: 4 of our 207 recipes with brown sugar have it, 8.2 times as often as by chance
+- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: 5 of our 207 recipes with brown sugar have it, 7.9 times as often as by chance
+- **[pecan](../ingredients/pecan.md)**: 10 of our 207 recipes with brown sugar have it, 7.6 times as often as by chance
+- **[pork loin](../ingredients/pork-loin.md)**: 6 of our 207 recipes with brown sugar have it, 6.8 times as often as by chance
+- **[molasses](../ingredients/molasses.md)**: 14 of our 207 recipes with brown sugar have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[mixed fruit](../ingredients/mixed-fruit.md)**: 4 of our 207 recipes with brown sugar have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[pear](../ingredients/pear.md)**: 3 of our 207 recipes with brown sugar have it, 6.1 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 3 of our 207 recipes with brown sugar have it, 6.1 times as often as by chance
+- **[corn syrup](../ingredients/corn-syrup.md)**: 6 of our 207 recipes with brown sugar have it, 6.1 times as often as by chance
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
@@ -49,9 +49,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Brown_Sugar
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 46 of 463 recipes
 - [british](../cuisines/british.md): in 8 of 82 recipes
-- [thai](../cuisines/thai.md): in 3 of 36 recipes
+- [american](../cuisines/american.md): in 46 of 473 recipes
+- [thai](../cuisines/thai.md): in 3 of 40 recipes
 
 ## Nutrition per 100 g
 
@@ -93,7 +93,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (203)
+## Recipes (207)
 
 - [Rooibos Tea](../../catalogue/recipes/r/rooibos-tea.md)
 - [Basic Flapjacks](../../catalogue/recipes/b/basic-flapjacks.md)

@@ -12,10 +12,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 11 recipes with tamarind have it, 33.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 11 recipes with tamarind have it, 13.0 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 11 recipes with tamarind have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 11 recipes with tamarind have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 11 recipes with tamarind have it, 35.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 11 recipes with tamarind have it, 14.1 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 11 recipes with tamarind have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 11 recipes with tamarind have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 11 recipes with tamarind have it, 2.5 times as often as by chance
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 2 of our own recipes
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
@@ -36,7 +36,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [thai](../cuisines/thai.md): in 3 of 36 recipes
+- [thai](../cuisines/thai.md): in 3 of 40 recipes
 
 ## Nutrition per 100 g
 

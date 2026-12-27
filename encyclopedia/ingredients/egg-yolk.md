@@ -21,27 +21,26 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[vanilla powder](../ingredients/vanilla-powder.md)**: 3 of our 101 recipes with egg yolk have it, 21.8 times as often as by chance
-- **[mascarpone](../ingredients/mascarpone.md)**: 7 of our 101 recipes with egg yolk have it, 15.0 times as often as by chance
-- **[cornbread](../ingredients/cornbread.md)**: 4 of our 101 recipes with egg yolk have it, 14.6 times as often as by chance
-- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 6 of our 101 recipes with egg yolk have it, 13.6 times as often as by chance
-- **[dried apple](../ingredients/dried-apple.md)**: 3 of our 101 recipes with egg yolk have it, 10.9 times as often as by chance
-- **[chocolate](../ingredients/chocolate.md)**: 5 of our 101 recipes with egg yolk have it, 8.3 times as often as by chance
-- **[rum](../ingredients/rum.md)**: 3 of our 101 recipes with egg yolk have it, 7.8 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 23 of our 101 recipes with egg yolk have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[cream](../ingredients/cream.md)**: 8 of our 101 recipes with egg yolk have it, 5.6 times as often as by chance
-- **[condensed milk](../ingredients/condensed-milk.md)**: 4 of our 101 recipes with egg yolk have it, 5.0 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 9 of our 101 recipes with egg yolk have it, 4.5 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 10 of our 101 recipes with egg yolk have it, 4.3 times as often as by chance
-- **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
+- **[vanilla powder](../ingredients/vanilla-powder.md)**: 3 of our 108 recipes with egg yolk have it, 23.6 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 4 of our 108 recipes with egg yolk have it, 15.7 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 7 of our 108 recipes with egg yolk have it, 12.5 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 3 of our 108 recipes with egg yolk have it, 11.8 times as often as by chance
+- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 7 of our 108 recipes with egg yolk have it, 7.4 times as often as by chance
+- **[vanilla bean](../ingredients/vanilla-bean.md)**: 3 of our 108 recipes with egg yolk have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[heavy cream](../ingredients/heavy-cream.md)**: 24 of our 108 recipes with egg yolk have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[chocolate](../ingredients/chocolate.md)**: 5 of our 108 recipes with egg yolk have it, 5.9 times as often as by chance
+- **[rum](../ingredients/rum.md)**: 3 of our 108 recipes with egg yolk have it, 5.4 times as often as by chance
+- **[condensed milk](../ingredients/condensed-milk.md)**: 4 of our 108 recipes with egg yolk have it, 5.2 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 9 of our 108 recipes with egg yolk have it, 4.8 times as often as by chance
+- **[puff pastry](../ingredients/puff-pastry.md)**: 3 of our 108 recipes with egg yolk have it, 4.7 times as often as by chance
 - **[whole milk](../ingredients/whole-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[cake flour](../ingredients/cake-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 3 of 32 recipes
-- [french](../cuisines/french.md): in 6 of 77 recipes
-- [italian](../cuisines/italian.md): in 6 of 138 recipes
+- [german](../cuisines/german.md): in 3 of 26 recipes
+- [austrian](../cuisines/austrian.md): in 3 of 35 recipes
+- [french](../cuisines/french.md): in 6 of 94 recipes
 
 ## Nutrition per 100 g
 
@@ -88,16 +87,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica science/yolk](https://www.britannica.com/science/yolk) · [FoodOn 03542967](http://purl.obolibrary.org/obo/FOODON_03542967)
 
-## Recipes (101)
+## Recipes (108)
 
 - [Crème Anglaise](../../catalogue/recipes/c/creme-anglaise.md)
 - [Crème Brûlée III](../../catalogue/recipes/c/creme-brulee-iii.md)
+- [Sabayon](../../catalogue/recipes/nl/sabayon.md)
 - [Albanian Meat with Walnuts](../../catalogue/recipes/a/albanian-meat-with-walnuts.md)
 - [Coconut Cream and Pound Cake with Moscatel (Bienmesabe)](../../catalogue/recipes/c/coconut-cream-and-pound-cake-with-moscatel-bienmesabe.md)
 - [Crème Brûlée I](../../catalogue/recipes/c/creme-brulee-i.md)
 - [Egg Soda](../../catalogue/recipes/e/egg-soda.md)
 - [Key Lime Meringue Pie](../../catalogue/recipes/k/key-lime-meringue-pie.md)
-- [Lemon Icing](../../catalogue/recipes/l/lemon-icing.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

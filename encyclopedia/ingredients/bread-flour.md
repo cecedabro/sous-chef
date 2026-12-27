@@ -16,10 +16,9 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[dry yeast](../ingredients/dry-yeast.md)**: 7 of our 13 recipes with bread flour have it, 27.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[milk](../ingredients/milk.md)**: 3 of our 13 recipes with bread flour have it, 2.1 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 4 of our 13 recipes with bread flour have it, 1.6 times as often as by chance
-- **[yeast](../ingredients/yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
+- **[dry yeast](../ingredients/dry-yeast.md)**: 7 of our 15 recipes with bread flour have it, 27.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[yeast](../ingredients/yeast.md)**: 3 of our 15 recipes with bread flour have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[milk](../ingredients/milk.md)**: 4 of our 15 recipes with bread flour have it, 2.4 times as often as by chance
 - **[fresh yeast](../ingredients/fresh-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[semolina](../ingredients/semolina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
@@ -66,16 +65,16 @@ Flour, wheat, bread/strong, white (as-sold; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-887. A nutrient that is not listed is not known.
 
-## Recipes (13)
+## Recipes (15)
 
 - [Classic Puff Pastry](../../catalogue/recipes/c/classic-puff-pastry.md)
 - [No-Knead Bread](../../catalogue/recipes/n/no-knead-bread.md)
 - [Rustic Beer Bread](../../catalogue/recipes/r/rustic-beer-bread.md)
 - [Focaccia (Genovese)](../../catalogue/recipes/f/focaccia-genovese.md)
 - [Mini Herb Baguettes](../../catalogue/recipes/m/mini-herb-baguettes.md)
+- [Groninger mosterdsoep](../../catalogue/recipes/nl/groninger-mosterdsoep.md)
 - [Milk Toast II](../../catalogue/recipes/m/milk-toast-ii.md)
 - [Challah](../../catalogue/recipes/c/challah.md)
-- [San Francisco Sourdough Bread](../../catalogue/recipes/s/san-francisco-sourdough-bread.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

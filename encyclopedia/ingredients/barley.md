@@ -20,7 +20,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 5 recipes with barley have it, 3.4 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 5 recipes with barley have it, 3.3 times as often as by chance
 - **[beef bone](../ingredients/beef-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[millet](../ingredients/millet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

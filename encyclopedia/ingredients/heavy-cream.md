@@ -20,35 +20,36 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[mixed berries](../ingredients/mixed-berries.md)**: 3 of our 121 recipes with heavy cream have it, 18.2 times as often as by chance
-- **[kirsch](../ingredients/kirsch.md)**: 3 of our 121 recipes with heavy cream have it, 18.2 times as often as by chance
-- **[mascarpone](../ingredients/mascarpone.md)**: 9 of our 121 recipes with heavy cream have it, 16.1 times as often as by chance
-- **[vanilla bean](../ingredients/vanilla-bean.md)**: 5 of our 121 recipes with heavy cream have it, 13.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[gelatin](../ingredients/gelatin.md)**: 4 of our 121 recipes with heavy cream have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[coffee liqueur](../ingredients/coffee-liqueur.md)**: 3 of our 121 recipes with heavy cream have it, 13.0 times as often as by chance
-- **[chocolate syrup](../ingredients/chocolate-syrup.md)**: 3 of our 121 recipes with heavy cream have it, 11.4 times as often as by chance
-- **[dark rum](../ingredients/dark-rum.md)**: 5 of our 121 recipes with heavy cream have it, 9.5 times as often as by chance
-- **[raspberry](../ingredients/raspberry.md)**: 3 of our 121 recipes with heavy cream have it, 8.3 times as often as by chance
-- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 4 of our 121 recipes with heavy cream have it, 7.6 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 23 of our 121 recipes with heavy cream have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 121 recipes with heavy cream have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[mixed berries](../ingredients/mixed-berries.md)**: 3 of our 145 recipes with heavy cream have it, 17.5 times as often as by chance
+- **[gelatin](../ingredients/gelatin.md)**: 8 of our 145 recipes with heavy cream have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[kirsch](../ingredients/kirsch.md)**: 3 of our 145 recipes with heavy cream have it, 12.5 times as often as by chance
+- **[coffee liqueur](../ingredients/coffee-liqueur.md)**: 3 of our 145 recipes with heavy cream have it, 12.5 times as often as by chance
+- **[vanilla bean](../ingredients/vanilla-bean.md)**: 7 of our 145 recipes with heavy cream have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[mascarpone](../ingredients/mascarpone.md)**: 9 of our 145 recipes with heavy cream have it, 12.0 times as often as by chance
+- **[cognac](../ingredients/cognac.md)**: 4 of our 145 recipes with heavy cream have it, 11.7 times as often as by chance
+- **[chocolate syrup](../ingredients/chocolate-syrup.md)**: 3 of our 145 recipes with heavy cream have it, 11.0 times as often as by chance
+- **[dark rum](../ingredients/dark-rum.md)**: 5 of our 145 recipes with heavy cream have it, 9.1 times as often as by chance
+- **[gruyère](../ingredients/gruyere.md)**: 3 of our 145 recipes with heavy cream have it, 8.0 times as often as by chance
+- **[raspberry](../ingredients/raspberry.md)**: 3 of our 145 recipes with heavy cream have it, 6.7 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 24 of our 145 recipes with heavy cream have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[smoked haddock](../ingredients/smoked-haddock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[cider](../ingredients/cider.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 27 of our own recipes
+- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 32 of our own recipes
 - **[demerara sugar](../ingredients/demerara-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[custard](../ingredients/custard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[custard](../ingredients/custard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 10 of 77 recipes
-- [italian](../cuisines/italian.md): in 11 of 138 recipes
+- [french](../cuisines/french.md): in 11 of 94 recipes
+- [german](../cuisines/german.md): in 3 of 26 recipes
+- [italian](../cuisines/italian.md): in 13 of 163 recipes
 - [british](../cuisines/british.md): in 5 of 82 recipes
 
 ## Nutrition per 100 g
@@ -83,7 +84,7 @@ Cream, fresh, whipping (raw; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-333. A nutrient that is not listed is not known.
 
-## Recipes (121)
+## Recipes (145)
 
 - [Crème Chantilly](../../catalogue/recipes/c/creme-chantilly.md)
 - [Crème Brûlée III](../../catalogue/recipes/c/creme-brulee-iii.md)

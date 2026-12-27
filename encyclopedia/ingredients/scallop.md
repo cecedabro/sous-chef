@@ -22,8 +22,11 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 7 recipes with scallop have it, 10.4 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 7 recipes with scallop have it, 2.4 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 3 of our 9 recipes with scallop have it, 17.9 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 9 recipes with scallop have it, 7.6 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 4 of our 9 recipes with scallop have it, 5.4 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 9 recipes with scallop have it, 3.8 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 9 recipes with scallop have it, 1.8 times as often as by chance
 - **[shrimp](../ingredients/shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -78,15 +81,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/scallop-bivalve](https://www.britannica.com/animal/scallop-bivalve) · [GBIF 3472](https://www.gbif.org/species/3472) · [NCBI taxonomy 6566](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6566)
 
-## Recipes (7)
+## Recipes (9)
 
+- [Gepocheerde Sint Jacobsschelp met kaassaus](../../catalogue/recipes/nl/gepocheerde-sint-jacobsschelp-met-kaassaus.md)
 - [Bacon-Wrapped Scallops](../../catalogue/recipes/b/bacon-wrapped-scallops.md)
 - [Pan-Seared Scallops with Cayenne Chocolate Sauce](../../catalogue/recipes/p/pan-seared-scallops-with-cayenne-chocolate-sauce.md)
+- [Gegratineerde Sint Jacobsschelp](../../catalogue/recipes/nl/gegratineerde-sint-jacobsschelp.md)
 - [Fish Pie](../../catalogue/recipes/f/fish-pie.md)
 - [Seafood Pizza](../../catalogue/recipes/s/seafood-pizza.md)
 - [Paella Roja](../../catalogue/recipes/p/paella-roja.md)
 - [Seafood Risotto](../../catalogue/recipes/s/seafood-risotto.md)
-- [Cioppino (Italian Seafood Stew)](../../catalogue/recipes/c/cioppino-italian-seafood-stew.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

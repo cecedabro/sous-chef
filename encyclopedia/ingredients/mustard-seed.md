@@ -20,18 +20,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[curry leaf](../ingredients/curry-leaf.md)**: 23 of our 42 recipes with mustard seed have it, 62.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[mung bean](../ingredients/mung-bean.md)**: 3 of our 42 recipes with mustard seed have it, 52.5 times as often as by chance
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 42 recipes with mustard seed have it, 50.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[asafoetida](../ingredients/asafoetida.md)**: 15 of our 42 recipes with mustard seed have it, 48.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[toor dal](../ingredients/toor-dal.md)**: 4 of our 42 recipes with mustard seed have it, 43.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[chana dal](../ingredients/chana-dal.md)**: 4 of our 42 recipes with mustard seed have it, 43.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 42 recipes with mustard seed have it, 43.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[fenugreek](../ingredients/fenugreek.md)**: 4 of our 42 recipes with mustard seed have it, 25.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 42 recipes with mustard seed have it, 23.3 times as often as by chance
-- **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 42 recipes with mustard seed have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[garam masala](../ingredients/garam-masala.md)**: 6 of our 42 recipes with mustard seed have it, 16.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[turmeric](../ingredients/turmeric.md)**: 23 of our 42 recipes with mustard seed have it, 14.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 23 of our 45 recipes with mustard seed have it, 67.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[mung bean](../ingredients/mung-bean.md)**: 3 of our 45 recipes with mustard seed have it, 56.5 times as often as by chance
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 45 recipes with mustard seed have it, 53.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[asafoetida](../ingredients/asafoetida.md)**: 15 of our 45 recipes with mustard seed have it, 52.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[toor dal](../ingredients/toor-dal.md)**: 4 of our 45 recipes with mustard seed have it, 47.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 45 recipes with mustard seed have it, 47.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[chana dal](../ingredients/chana-dal.md)**: 4 of our 45 recipes with mustard seed have it, 47.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 45 recipes with mustard seed have it, 25.1 times as often as by chance
+- **[fenugreek](../ingredients/fenugreek.md)**: 4 of our 45 recipes with mustard seed have it, 25.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 45 recipes with mustard seed have it, 23.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[mango](../ingredients/mango.md)**: 3 of our 45 recipes with mustard seed have it, 16.6 times as often as by chance
+- **[garam masala](../ingredients/garam-masala.md)**: 6 of our 45 recipes with mustard seed have it, 16.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[urad dal](../ingredients/urad-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
@@ -48,11 +48,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## In threes
 
 - [curry leaf](../ingredients/curry-leaf.md) + [mustard seed](../ingredients/mustard-seed.md) + [turmeric](../ingredients/turmeric.md): 13 recipes
+- [cumin](../ingredients/cumin.md) + [mustard seed](../ingredients/mustard-seed.md) + [turmeric](../ingredients/turmeric.md): 12 recipes
 - [cilantro](../ingredients/cilantro.md) + [curry leaf](../ingredients/curry-leaf.md) + [mustard seed](../ingredients/mustard-seed.md): 11 recipes
-- [cumin](../ingredients/cumin.md) + [mustard seed](../ingredients/mustard-seed.md) + [turmeric](../ingredients/turmeric.md): 11 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [mustard seed](../ingredients/mustard-seed.md) + [turmeric](../ingredients/turmeric.md): 11 recipes
 - [asafoetida](../ingredients/asafoetida.md) + [curry leaf](../ingredients/curry-leaf.md) + [mustard seed](../ingredients/mustard-seed.md): 10 recipes
 - [asafoetida](../ingredients/asafoetida.md) + [mustard seed](../ingredients/mustard-seed.md) + [turmeric](../ingredients/turmeric.md): 10 recipes
-- [chile powder](../ingredients/chile-powder.md) + [mustard seed](../ingredients/mustard-seed.md) + [turmeric](../ingredients/turmeric.md): 10 recipes
 
 ## In spice mixes and flavour bases
 
@@ -60,7 +60,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 26 of 180 recipes
+- [indian](../cuisines/indian.md): in 27 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -105,16 +105,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_fd07a050](http://aims.fao.org/aos/agrovoc/c_fd07a050)
 
-## Recipes (42)
+## Recipes (45)
 
 - [Mustard and Curry Leaf Lassi](../../catalogue/recipes/m/mustard-and-curry-leaf-lassi.md)
 - [Boiled Cucumber and Grated Coconut (Pachadi)](../../catalogue/recipes/b/boiled-cucumber-and-grated-coconut-pachadi.md)
 - [Lemon Pickle I](../../catalogue/recipes/l/lemon-pickle-i.md)
+- [Augurkenrelish](../../catalogue/recipes/nl/augurkenrelish.md)
 - [White Sauce](../../catalogue/recipes/w/white-sauce.md)
 - [Lemon Pickle II](../../catalogue/recipes/l/lemon-pickle-ii.md)
 - [Potato Curry (Aloo Masala)](../../catalogue/recipes/p/potato-curry-aloo-masala.md)
 - [Choucroute (Sauerkraut with Meat and Potatoes)](../../catalogue/recipes/c/choucroute-sauerkraut-with-meat-and-potatoes.md)
-- [Coconut Rice (Indian)](../../catalogue/recipes/c/coconut-rice-indian.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -12,7 +12,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 12 recipes with corn tortilla have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[cilantro](../ingredients/cilantro.md)**: 3 of our 12 recipes with corn tortilla have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 12 recipes with corn tortilla have it, 3.7 times as often as by chance
 - **[enchilada sauce](../ingredients/enchilada-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[queso fresco](../ingredients/queso-fresco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
@@ -29,8 +29,8 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 7 of 57 recipes
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [mexican](../cuisines/mexican.md): in 7 of 68 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 

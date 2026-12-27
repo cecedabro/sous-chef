@@ -48,7 +48,7 @@ Flour, gari (cassava flour) (as-sold; the closest food in the table).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-899. A nutrient that is not listed is not known.
 
-## Recipes (8)
+## Recipes (10)
 
 - [Funje (Cassava Flour Pudding)](../../catalogue/recipes/f/funje-cassava-flour-pudding.md)
 - [Lafun (Nigerian Cassava Swallow)](../../catalogue/recipes/l/lafun-nigerian-cassava-swallow.md)
@@ -57,7 +57,7 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 - [Tuwo Alabo (Nigerian Cassava Swallow)](../../catalogue/recipes/t/tuwo-alabo-nigerian-cassava-swallow.md)
 - [Cocoyam Fufu](../../catalogue/recipes/c/cocoyam-fufu.md)
 - [Nni Ede (Nigerian Pounded Cocoyam)](../../catalogue/recipes/n/nni-ede-nigerian-pounded-cocoyam.md)
-- [Ifumbe (Rwandan Cassava Fritters)](../../catalogue/recipes/i/ifumbe-rwandan-cassava-fritters.md)
+- [Barreado](../../catalogue/recipes/nl/barreado.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -142,8 +142,8 @@ class Knowledge:
         for r, p, i in self.db.execute('SELECT recipe_id, pos, ingredient_id FROM recipe_line_ingredient ORDER BY rowid'): got[r, p].append(i)
         return [(r, p, text, match == 'sure', tuple(got[r, p])) for r, p, text, match in self.db.execute('SELECT recipe_id, pos, text, match FROM recipe_line ORDER BY recipe_id, pos')]
     def recipe_info(self):
-        head = ('id', 'title', 'file', 'category', 'servings', 'time', 'quality', 'url')
-        return {r[0]: dict(zip(head, r)) for r in self.db.execute('SELECT id, title, file, category, servings, time, quality, source_url FROM recipe')}
+        head = ('id', 'title', 'file', 'category', 'servings', 'time', 'quality', 'url', 'language')
+        return {r[0]: dict(zip(head, r)) for r in self.db.execute('SELECT id, title, file, category, servings, time, quality, source_url, language FROM recipe')}
     @cached_property
     def storage(self): return dict(self.db.execute('SELECT id, storage FROM ingredient'))
 

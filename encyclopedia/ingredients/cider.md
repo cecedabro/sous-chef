@@ -17,11 +17,11 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[wine](../ingredients/wine.md)**: 3 of our 7 recipes with cider have it, 224.9 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 7 recipes with cider have it, 112.5 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 7 recipes with cider have it, 87.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[apple](../ingredients/apple.md)**: 4 of our 7 recipes with cider have it, 35.0 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 7 recipes with cider have it, 11.6 times as often as by chance
+- **[wine](../ingredients/wine.md)**: 3 of our 7 recipes with cider have it, 165.2 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 7 recipes with cider have it, 129.8 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 7 recipes with cider have it, 75.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[apple](../ingredients/apple.md)**: 4 of our 7 recipes with cider have it, 30.7 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 7 recipes with cider have it, 10.6 times as often as by chance
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

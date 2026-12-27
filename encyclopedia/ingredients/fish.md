@@ -19,18 +19,18 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 3 of our 37 recipes with fish have it, 12.4 times as often as by chance
-- **[plantain](../ingredients/plantain.md)**: 3 of our 37 recipes with fish have it, 12.4 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 37 recipes with fish have it, 10.2 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 37 recipes with fish have it, 9.9 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 7 of our 37 recipes with fish have it, 9.8 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 5 of our 37 recipes with fish have it, 5.9 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 37 recipes with fish have it, 5.4 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 37 recipes with fish have it, 4.8 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 10 of our 37 recipes with fish have it, 4.8 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 37 recipes with fish have it, 4.5 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 9 of our 37 recipes with fish have it, 4.0 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 37 recipes with fish have it, 3.9 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 3 of our 43 recipes with fish have it, 12.3 times as often as by chance
+- **[plantain](../ingredients/plantain.md)**: 3 of our 43 recipes with fish have it, 12.3 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 8 of our 43 recipes with fish have it, 11.0 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 43 recipes with fish have it, 10.1 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 43 recipes with fish have it, 9.9 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 43 recipes with fish have it, 5.2 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 5 of our 43 recipes with fish have it, 4.9 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 43 recipes with fish have it, 4.7 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 6 of our 43 recipes with fish have it, 4.3 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 10 of our 43 recipes with fish have it, 4.3 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 10 of our 43 recipes with fish have it, 4.1 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 43 recipes with fish have it, 4.0 times as often as by chance
 - **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[matzo meal](../ingredients/matzo-meal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -86,16 +86,16 @@ Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-tabl
 
 [Britannica animal/fish](https://www.britannica.com/animal/fish)
 
-## Recipes (37)
+## Recipes (43)
 
 - [Sashimi](../../catalogue/recipes/s/sashimi.md)
 - [Garum (Fermented)](../../catalogue/recipes/g/garum-fermented.md)
 - [Nigerian Roasted Plantain](../../catalogue/recipes/n/nigerian-roasted-plantain.md)
 - [Fried Fish](../../catalogue/recipes/f/fried-fish.md)
 - [Nigerian Boiled Fish](../../catalogue/recipes/n/nigerian-boiled-fish.md)
+- [Gebakken visfilet](../../catalogue/recipes/nl/gebakken-visfilet.md)
 - [Nune Soup](../../catalogue/recipes/n/nune-soup.md)
-- [Ove (Nigerian Yam Moi Moi)](../../catalogue/recipes/o/ove-nigerian-yam-moi-moi.md)
-- [Ata Ekuru (Ekuru Sauce)](../../catalogue/recipes/a/ata-ekuru-ekuru-sauce.md)
+- [Vis uit de oven](../../catalogue/recipes/nl/vis-uit-de-oven.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -62,11 +62,13 @@ Noodles, egg, dried, raw (dried; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-719. A nutrient that is not listed is not known.
 
-## Recipes (3)
+## Recipes (5)
 
 - [Tuna Casserole](../../catalogue/recipes/t/tuna-casserole.md)
+- [Bami](../../catalogue/recipes/nl/bami.md)
 - [Quick and Easy Beef Stroganoff](../../catalogue/recipes/q/quick-and-easy-beef-stroganoff.md)
 - [Tuna Noodle Casserole](../../catalogue/recipes/t/tuna-noodle-casserole.md)
+- [Bami goreng](../../catalogue/recipes/nl/bami-goreng.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

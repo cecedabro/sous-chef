@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[thai chili](../ingredients/thai-chili.md)**: 3 of our 24 recipes with rice vinegar have it, 76.5 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 6 of our 24 recipes with rice vinegar have it, 27.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 17 of our 24 recipes with rice vinegar have it, 20.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[sesame seed](../ingredients/sesame-seed.md)**: 4 of our 24 recipes with rice vinegar have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[peanut oil](../ingredients/peanut-oil.md)**: 3 of our 24 recipes with rice vinegar have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 24 recipes with rice vinegar have it, 10.7 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 3 of our 24 recipes with rice vinegar have it, 9.8 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 5 of our 24 recipes with rice vinegar have it, 9.1 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 8 of our 24 recipes with rice vinegar have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 24 recipes with rice vinegar have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[honey](../ingredients/honey.md)**: 6 of our 24 recipes with rice vinegar have it, 6.7 times as often as by chance
-- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 24 recipes with rice vinegar have it, 6.0 times as often as by chance
+- **[thai chili](../ingredients/thai-chili.md)**: 3 of our 26 recipes with rice vinegar have it, 81.5 times as often as by chance
+- **[mirin](../ingredients/mirin.md)**: 3 of our 26 recipes with rice vinegar have it, 44.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 6 of our 26 recipes with rice vinegar have it, 29.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 17 of our 26 recipes with rice vinegar have it, 21.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[sesame seed](../ingredients/sesame-seed.md)**: 5 of our 26 recipes with rice vinegar have it, 19.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[peanut oil](../ingredients/peanut-oil.md)**: 3 of our 26 recipes with rice vinegar have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 26 recipes with rice vinegar have it, 11.1 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 6 of our 26 recipes with rice vinegar have it, 9.6 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 3 of our 26 recipes with rice vinegar have it, 8.2 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 8 of our 26 recipes with rice vinegar have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[honey](../ingredients/honey.md)**: 6 of our 26 recipes with rice vinegar have it, 6.8 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 26 recipes with rice vinegar have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[chili sauce](../ingredients/chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
@@ -38,7 +38,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[pickled ginger](../ingredients/pickled-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[wasabi](../ingredients/wasabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[wasabi](../ingredients/wasabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
 ## In threes
@@ -52,7 +52,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 29 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 35 recipes
+- [thai](../cuisines/thai.md): in 3 of 40 recipes
 
 ## Nutrition per 100 g
 
@@ -89,7 +90,7 @@ Vinegar (as-sold; borrowed from vinegar).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11018. A nutrient that is not listed is not known.
 
-## Recipes (24)
+## Recipes (26)
 
 - [Fireweed Vinegar](../../catalogue/recipes/f/fireweed-vinegar.md)
 - [Sweet and Sour Grilled Tuna](../../catalogue/recipes/s/sweet-and-sour-grilled-tuna.md)

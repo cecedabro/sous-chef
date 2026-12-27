@@ -75,8 +75,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/rye-bread](https://www.britannica.com/topic/rye-bread)
 
-## Recipes (3)
+## Recipes (4)
 
+- [Øllebrød](../../catalogue/recipes/nl/llebrd.md)
 - [Beer and Rye Bread Porridge (Øllebrød)](../../catalogue/recipes/b/beer-and-rye-bread-porridge-llebrd.md)
 - [Modern Reuben Sandwich](../../catalogue/recipes/m/modern-reuben-sandwich.md)
 - [Reuben Sandwich](../../catalogue/recipes/r/reuben-sandwich.md)

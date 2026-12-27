@@ -28,30 +28,30 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 20 of our 47 recipes with ketchup have it, 19.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[tabasco](../ingredients/tabasco.md)**: 3 of our 47 recipes with ketchup have it, 15.6 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 3 of our 47 recipes with ketchup have it, 13.8 times as often as by chance
-- **[mustard](../ingredients/mustard.md)**: 6 of our 47 recipes with ketchup have it, 13.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[ham](../ingredients/ham.md)**: 4 of our 47 recipes with ketchup have it, 12.0 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 5 of our 47 recipes with ketchup have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[white vinegar](../ingredients/white-vinegar.md)**: 4 of our 47 recipes with ketchup have it, 9.8 times as often as by chance
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 47 recipes with ketchup have it, 9.8 times as often as by chance
-- **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 47 recipes with ketchup have it, 9.4 times as often as by chance
-- **[hot sauce](../ingredients/hot-sauce.md)**: 4 of our 47 recipes with ketchup have it, 9.2 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 13 of our 47 recipes with ketchup have it, 7.9 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 47 recipes with ketchup have it, 7.1 times as often as by chance
+- **[whisky](../ingredients/whisky.md)**: 3 of our 60 recipes with ketchup have it, 23.6 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 20 of our 60 recipes with ketchup have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[pickle](../ingredients/pickle.md)**: 6 of our 60 recipes with ketchup have it, 17.0 times as often as by chance
+- **[tabasco](../ingredients/tabasco.md)**: 3 of our 60 recipes with ketchup have it, 12.5 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 9 of our 60 recipes with ketchup have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[sherry](../ingredients/sherry.md)**: 3 of our 60 recipes with ketchup have it, 10.6 times as often as by chance
+- **[white vinegar](../ingredients/white-vinegar.md)**: 4 of our 60 recipes with ketchup have it, 8.8 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 4 of our 60 recipes with ketchup have it, 8.3 times as often as by chance
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 60 recipes with ketchup have it, 8.2 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 10 of our 60 recipes with ketchup have it, 7.9 times as often as by chance
+- **[molasses](../ingredients/molasses.md)**: 5 of our 60 recipes with ketchup have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 60 recipes with ketchup have it, 7.6 times as often as by chance
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[pork ribs](../ingredients/pork-ribs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[mustard powder](../ingredients/mustard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[bell pepper](../ingredients/bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[honey](../ingredients/honey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[steak sauce](../ingredients/steak-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[frankfurter](../ingredients/frankfurter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
@@ -59,8 +59,8 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - [apple cider vinegar](../ingredients/apple-cider-vinegar.md) + [ketchup](../ingredients/ketchup.md) + [worcestershire sauce](../ingredients/worcestershire-sauce.md): 5 recipes
 - [apple cider vinegar](../ingredients/apple-cider-vinegar.md) + [ketchup](../ingredients/ketchup.md) + [soy sauce](../ingredients/soy-sauce.md): 4 recipes
 - [ketchup](../ingredients/ketchup.md) + [lemon juice](../ingredients/lemon-juice.md) + [worcestershire sauce](../ingredients/worcestershire-sauce.md): 4 recipes
-- [carrot](../ingredients/carrot.md) + [ketchup](../ingredients/ketchup.md) + [worcestershire sauce](../ingredients/worcestershire-sauce.md): 3 recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [ketchup](../ingredients/ketchup.md) + [worcestershire sauce](../ingredients/worcestershire-sauce.md): 3 recipes
+- [bell pepper](../ingredients/bell-pepper.md) + [ketchup](../ingredients/ketchup.md) + [pickle](../ingredients/pickle.md): 3 recipes
+- [carrot](../ingredients/carrot.md) + [ketchup](../ingredients/ketchup.md) + [pea](../ingredients/pea.md): 3 recipes
 
 ## Choosing and keeping
 
@@ -70,7 +70,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ketchup), C
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 14 of 463 recipes
+- [american](../cuisines/american.md): in 16 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -118,16 +118,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_11963](http://aims.fao.org/aos/agrovoc/c_11963) · [Britannica topic/ketchup](https://www.britannica.com/topic/ketchup)
 
-## Recipes (47)
+## Recipes (60)
 
 - [Barbecue Sauce II](../../catalogue/recipes/b/barbecue-sauce-ii.md)
 - [Fry Sauce](../../catalogue/recipes/f/fry-sauce.md)
+- [Curryworst op de barbecue](../../catalogue/recipes/nl/curryworst-op-de-barbecue.md)
+- [Hotdog](../../catalogue/recipes/nl/hotdog.md)
 - [Apple BBQ Sauce](../../catalogue/recipes/a/apple-bbq-sauce.md)
 - [Louis Dressing](../../catalogue/recipes/l/louis-dressing.md)
 - [Sweet and Sour Grilled Tuna](../../catalogue/recipes/s/sweet-and-sour-grilled-tuna.md)
 - [Tartar Sauce](../../catalogue/recipes/t/tartar-sauce.md)
-- [Adobo Sauce](../../catalogue/recipes/a/adobo-sauce.md)
-- [Bagel Toast](../../catalogue/recipes/b/bagel-toast.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

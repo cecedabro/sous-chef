@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[black cardamom](../ingredients/black-cardamom.md)**: 3 of our 259 recipes with cumin have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[ancho chile](../ingredients/ancho-chile.md)**: 3 of our 259 recipes with cumin have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[berbere](../ingredients/berbere.md)**: 15 of our 259 recipes with cumin have it, 9.7 times as often as by chance
-- **[garlic paste](../ingredients/garlic-paste.md)**: 10 of our 259 recipes with cumin have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[lamb](../ingredients/lamb.md)**: 11 of our 259 recipes with cumin have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 97 of our 259 recipes with cumin have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
-- **[red lentil](../ingredients/red-lentil.md)**: 5 of our 259 recipes with cumin have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[mung bean](../ingredients/mung-bean.md)**: 3 of our 259 recipes with cumin have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[annatto](../ingredients/annatto.md)**: 3 of our 259 recipes with cumin have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 9 of our 259 recipes with cumin have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[turmeric](../ingredients/turmeric.md)**: 74 of our 259 recipes with cumin have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
-- **[lentil](../ingredients/lentil.md)**: 3 of our 259 recipes with cumin have it, 7.1 times as often as by chance
+- **[black cardamom](../ingredients/black-cardamom.md)**: 3 of our 275 recipes with cumin have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[ancho chile](../ingredients/ancho-chile.md)**: 3 of our 275 recipes with cumin have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[berbere](../ingredients/berbere.md)**: 15 of our 275 recipes with cumin have it, 10.5 times as often as by chance
+- **[garlic paste](../ingredients/garlic-paste.md)**: 10 of our 275 recipes with cumin have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 104 of our 275 recipes with cumin have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
+- **[mung bean](../ingredients/mung-bean.md)**: 3 of our 275 recipes with cumin have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[annatto](../ingredients/annatto.md)**: 3 of our 275 recipes with cumin have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 9 of our 275 recipes with cumin have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[red lentil](../ingredients/red-lentil.md)**: 5 of our 275 recipes with cumin have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[lamb](../ingredients/lamb.md)**: 11 of our 275 recipes with cumin have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[turmeric](../ingredients/turmeric.md)**: 76 of our 275 recipes with cumin have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 7 of our 275 recipes with cumin have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
@@ -43,11 +43,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
-- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 44 recipes
-- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 41 recipes
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 45 recipes
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 42 recipes
+- [cilantro](../ingredients/cilantro.md) + [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md): 41 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md): 40 recipes
-- [cilantro](../ingredients/cilantro.md) + [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md): 39 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 38 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 40 recipes
 - [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 38 recipes
 
 ## In spice mixes and flavour bases
@@ -63,9 +63,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cumin), CC 
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 17 of 26 recipes
-- [ethiopian](../cuisines/ethiopian.md): in 22 of 36 recipes
-- [indian](../cuisines/indian.md): in 51 of 180 recipes
-- [mexican](../cuisines/mexican.md): in 10 of 57 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 22 of 39 recipes
+- [indian](../cuisines/indian.md): in 54 of 186 recipes
+- [mexican](../cuisines/mexican.md): in 12 of 68 recipes
 
 ## Nutrition per 100 g
 
@@ -111,7 +111,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_2024](http://aims.fao.org/aos/agrovoc/c_2024) · [Britannica plant/cumin](https://www.britannica.com/plant/cumin) · [GBIF 3034775](https://www.gbif.org/species/3034775) · [NCBI taxonomy 52462](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=52462) · [World Flora Online wfo-0000629277](https://www.worldfloraonline.org/taxon/wfo-0000629277)
 
-## Recipes (259)
+## Recipes (275)
 
 - [Black Bean Soup and Salsa Verde](../../catalogue/recipes/b/black-bean-soup-and-salsa-verde.md)
 - [Chili Powder I](../../catalogue/recipes/c/chili-powder-i.md)

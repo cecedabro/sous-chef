@@ -21,7 +21,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 7 recipes with miso have it, 11.5 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 7 recipes with miso have it, 12.4 times as often as by chance
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
@@ -43,7 +43,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Miso), CC B
 
 ## Cuisines that use it most
 
-- [japanese](../cuisines/japanese.md): in 4 of 38 recipes
+- [japanese](../cuisines/japanese.md): in 4 of 40 recipes
 
 ## Nutrition per 100 g
 

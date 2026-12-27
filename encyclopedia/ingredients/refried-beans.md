@@ -8,9 +8,9 @@ Mexican dish. [Wikipedia](https://en.wikipedia.org/wiki/Refried_beans) · [Wikid
 
 ## Goes with
 
-- **[lettuce](../ingredients/lettuce.md)**: 3 of our 5 recipes with refried beans have it, 66.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 5 recipes with refried beans have it, 30.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[tomato](../ingredients/tomato.md)**: 3 of our 5 recipes with refried beans have it, 7.3 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 3 of our 5 recipes with refried beans have it, 65.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 5 recipes with refried beans have it, 30.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[tomato](../ingredients/tomato.md)**: 3 of our 5 recipes with refried beans have it, 6.8 times as often as by chance
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[guacamole](../ingredients/guacamole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[salsa](../ingredients/salsa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
@@ -26,8 +26,8 @@ Mexican dish. [Wikipedia](https://en.wikipedia.org/wiki/Refried_beans) · [Wikid
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 57 recipes
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 

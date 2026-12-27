@@ -16,9 +16,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 8 recipes with horseradish have it, 6.2 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 8 recipes with horseradish have it, 5.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 8 recipes with horseradish have it, 2.4 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 10 recipes with horseradish have it, 5.6 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 10 recipes with horseradish have it, 4.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 10 recipes with horseradish have it, 2.0 times as often as by chance
 - **[remoulade](../ingredients/remoulade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[corn syrup](../ingredients/corn-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
@@ -84,16 +84,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/horseradish](https://www.britannica.com/plant/horseradish) · [GBIF 3041022](https://www.gbif.org/species/3041022) · [NCBI taxonomy 3704](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3704) · [Plants For A Future Armoracia rusticana](https://pfaf.org/user/Plant.aspx?LatinName=Armoracia%20rusticana) · [World Flora Online wfo-0000549445](https://www.worldfloraonline.org/taxon/wfo-0000549445)
 
-## Recipes (8)
+## Recipes (10)
 
+- [Dillesaus](../../catalogue/recipes/nl/dillesaus.md)
 - [Seafood Cocktail Sauce](../../catalogue/recipes/s/seafood-cocktail-sauce.md)
 - [Alabama White Sauce](../../catalogue/recipes/a/alabama-white-sauce.md)
 - [Mushroom Ketchup](../../catalogue/recipes/m/mushroom-ketchup.md)
+- [Bietenstamppot](../../catalogue/recipes/nl/bietenstamppot.md)
 - [Salmon Spaghetti](../../catalogue/recipes/s/salmon-spaghetti.md)
 - [Hot and Spicy Dip](../../catalogue/recipes/h/hot-and-spicy-dip.md)
 - [Sinigang (Philippine Sour Soup)](../../catalogue/recipes/s/sinigang-philippine-sour-soup.md)
-- [Curtido (Spicy Cabbage Slaw)](../../catalogue/recipes/c/curtido-spicy-cabbage-slaw.md)
-- [Barbecue Fried Rice](../../catalogue/recipes/b/barbecue-fried-rice.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -17,13 +17,17 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 17 recipes with sherry have it, 19.6 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 17 recipes with sherry have it, 10.3 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 5 of our 17 recipes with sherry have it, 8.4 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 17 recipes with sherry have it, 4.7 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 3 of our 17 recipes with sherry have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[parsley](../ingredients/parsley.md)**: 4 of our 17 recipes with sherry have it, 2.8 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 17 recipes with sherry have it, 1.9 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 20 recipes with sherry have it, 19.3 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 3 of our 20 recipes with sherry have it, 10.6 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 20 recipes with sherry have it, 8.3 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 5 of our 20 recipes with sherry have it, 8.2 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 20 recipes with sherry have it, 7.1 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 20 recipes with sherry have it, 5.8 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 20 recipes with sherry have it, 4.4 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 20 recipes with sherry have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[parsley](../ingredients/parsley.md)**: 4 of our 20 recipes with sherry have it, 2.4 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 20 recipes with sherry have it, 2.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 20 recipes with sherry have it, 2.0 times as often as by chance
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
@@ -39,8 +43,8 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 3 of 77 recipes
-- [american](../cuisines/american.md): in 4 of 463 recipes
+- [french](../cuisines/french.md): in 3 of 94 recipes
+- [american](../cuisines/american.md): in 4 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -80,7 +84,7 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [Britannica topic/sherry](https://www.britannica.com/topic/sherry)
 
-## Recipes (17)
+## Recipes (20)
 
 - [Demi-glace](../../catalogue/recipes/d/demi-glace.md)
 - [Trifle](../../catalogue/recipes/t/trifle.md)

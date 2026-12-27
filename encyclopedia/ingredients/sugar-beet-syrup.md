@@ -10,5 +10,9 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 Not known: no clear match in our nutrition tables.
 
+## Recipes (1)
+
+- [Stroopwafel](../../catalogue/recipes/nl/stroopwafel.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

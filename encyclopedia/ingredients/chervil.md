@@ -16,15 +16,17 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
+- **[parsley](../ingredients/parsley.md)**: 3 of our 8 recipes with chervil have it, 4.6 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 3 of our 8 recipes with chervil have it, 1.9 times as often as by chance
 - **[salsify](../ingredients/salsify.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
-- **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
+- **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[corn salad](../ingredients/corn-salad.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[truffle](../ingredients/truffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[chives](../ingredients/chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[sorrel](../ingredients/sorrel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[sorrel](../ingredients/sorrel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[truffle oil](../ingredients/truffle-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -82,10 +84,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/chervil](https://www.britannica.com/plant/chervil) · [GBIF 5371746](https://www.gbif.org/species/5371746) · [NCBI taxonomy 40888](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=40888) · [Plants For A Future Anthriscus cerefolium](https://pfaf.org/user/Plant.aspx?LatinName=Anthriscus%20cerefolium) · [World Flora Online wfo-0000538627](https://www.worldfloraonline.org/taxon/wfo-0000538627)
 
-## Recipes (2)
+## Recipes (8)
 
 - [Homemade Fines Herbes](../../catalogue/recipes/h/homemade-fines-herbes.md)
+- [Vegetarische peulvruchtensoep](../../catalogue/recipes/nl/vegetarische-peulvruchtensoep.md)
+- [Paling in kervelsoep](../../catalogue/recipes/nl/paling-in-kervelsoep.md)
 - [Lettuce Soup](../../catalogue/recipes/l/lettuce-soup.md)
+- [Bearnaisesaus](../../catalogue/recipes/nl/bearnaisesaus.md)
+- [Mosselen au gratin](../../catalogue/recipes/nl/mosselen-au-gratin.md)
+- [Kruudmoes](../../catalogue/recipes/nl/kruudmoes.md)
+- [Brandnetelsoep](../../catalogue/recipes/nl/brandnetelsoep.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -20,12 +20,12 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[benedictine](../ingredients/benedictine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[campari](../ingredients/campari.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[absinthe](../ingredients/absinthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[scotch](../ingredients/scotch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -63,8 +63,10 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [Britannica topic/vermouth](https://www.britannica.com/topic/vermouth)
 
-## Recipes (4)
+## Recipes (6)
 
+- [Manhattan](../../catalogue/recipes/nl/manhattan.md)
+- [Alhambra](../../catalogue/recipes/nl/alhambra.md)
 - [Thin Fish Fillets](../../catalogue/recipes/t/thin-fish-fillets.md)
 - [Lemon Cream Sauce](../../catalogue/recipes/l/lemon-cream-sauce.md)
 - [Tartiflette](../../catalogue/recipes/t/tartiflette.md)

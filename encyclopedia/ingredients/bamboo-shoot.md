@@ -16,10 +16,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 5 recipes with bamboo shoot have it, 26.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 5 recipes with bamboo shoot have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 5 recipes with bamboo shoot have it, 21.6 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 5 recipes with bamboo shoot have it, 16.1 times as often as by chance
+- **[pork](../ingredients/pork.md)**: 3 of our 6 recipes with bamboo shoot have it, 50.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 6 recipes with bamboo shoot have it, 21.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 6 recipes with bamboo shoot have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 6 recipes with bamboo shoot have it, 19.9 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 6 recipes with bamboo shoot have it, 14.5 times as often as by chance
 - **[water chestnut](../ingredients/water-chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[ginkgo nut](../ingredients/ginkgo-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
@@ -41,7 +42,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bamboo_Shoo
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 4 of 29 recipes
+- [chinese](../cuisines/chinese.md): in 5 of 35 recipes
 
 ## Nutrition per 100 g
 
@@ -81,8 +82,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (5)
+## Recipes (6)
 
+- [Sieuw mai](../../catalogue/recipes/nl/sieuw-mai.md)
 - [Shark Fin Soup](../../catalogue/recipes/s/shark-fin-soup.md)
 - [Mực Nhồi Thịt (Vietnamese Stuffed Squid)](../../catalogue/recipes/m/muc-nhoi-thit-vietnamese-stuffed-squid.md)
 - [Egg Roll](../../catalogue/recipes/e/egg-roll.md)

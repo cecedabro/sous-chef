@@ -16,6 +16,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
+- **[flour](../ingredients/flour.md)**: 3 of our 8 recipes with cherry have it, 1.9 times as often as by chance
 - **[kirsch](../ingredients/kirsch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[red currant](../ingredients/red-currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -81,12 +82,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/cherry](https://www.britannica.com/plant/cherry)
 
-## Recipes (4)
+## Recipes (8)
 
 - [Cherry Soda](../../catalogue/recipes/c/cherry-soda.md)
+- [Alhambra](../../catalogue/recipes/nl/alhambra.md)
+- [Yoghurttaart met kersen](../../catalogue/recipes/nl/yoghurttaart-met-kersen.md)
 - [Fruit Salad with Orange Soda (Ensalada de Fruta)](../../catalogue/recipes/f/fruit-salad-with-orange-soda-ensalada-de-fruta.md)
 - [Schwarzwälder Kirschtorte (Black Forest Cake) II](../../catalogue/recipes/s/schwarzwalder-kirschtorte-black-forest-cake-ii.md)
+- [Kip in de hoed (kerrie)](../../catalogue/recipes/nl/kip-in-de-hoed-kerrie.md)
 - [Pepper Soda](../../catalogue/recipes/p/pepper-soda.md)
+- [Geroosterde groenten](../../catalogue/recipes/nl/geroosterde-groenten.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

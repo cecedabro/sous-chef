@@ -24,12 +24,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 13 recipes with brown rice have it, 7.6 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 13 recipes with brown rice have it, 3.9 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 3 of our 13 recipes with brown rice have it, 2.8 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 13 recipes with brown rice have it, 2.5 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 18 recipes with brown rice have it, 33.6 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 18 recipes with brown rice have it, 6.2 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 4 of our 18 recipes with brown rice have it, 3.7 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 3 of our 18 recipes with brown rice have it, 2.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 18 recipes with brown rice have it, 1.9 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 18 recipes with brown rice have it, 1.5 times as often as by chance
 - **[wild rice](../ingredients/wild-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[lentil](../ingredients/lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[lentil](../ingredients/lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Nutrition per 100 g
@@ -77,7 +79,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_03eafe35](http://aims.fao.org/aos/agrovoc/c_03eafe35) · [Britannica plant/brown-rice](https://www.britannica.com/plant/brown-rice)
 
-## Recipes (13)
+## Recipes (18)
 
 - [Roasted Brown Rice Mochi](../../catalogue/recipes/r/roasted-brown-rice-mochi.md)
 - [Rice an' Peas](../../catalogue/recipes/r/rice-an-peas.md)
@@ -86,7 +88,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Meatless Sloppy Joes](../../catalogue/recipes/m/meatless-sloppy-joes.md)
 - [Curried Rice](../../catalogue/recipes/c/curried-rice.md)
 - [Lentil Rice Loaf](../../catalogue/recipes/l/lentil-rice-loaf.md)
-- [Roast Butternut, Biltong and Brown Rice Salad](../../catalogue/recipes/r/roast-butternut-biltong-and-brown-rice-salad.md)
+- [Rijst met kokos en mango chutney](../../catalogue/recipes/nl/rijst-met-kokos-en-mango-chutney.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

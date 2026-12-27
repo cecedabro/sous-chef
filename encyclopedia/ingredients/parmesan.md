@@ -28,18 +28,18 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[italian sausage](../ingredients/italian-sausage.md)**: 7 of our 101 recipes with parmesan have it, 31.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[pizza sauce](../ingredients/pizza-sauce.md)**: 3 of our 101 recipes with parmesan have it, 21.8 times as often as by chance
-- **[risotto rice](../ingredients/risotto-rice.md)**: 5 of our 101 recipes with parmesan have it, 18.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[marinara sauce](../ingredients/marinara-sauce.md)**: 6 of our 101 recipes with parmesan have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[italian seasoning](../ingredients/italian-seasoning.md)**: 7 of our 101 recipes with parmesan have it, 15.9 times as often as by chance
-- **[ricotta](../ingredients/ricotta.md)**: 12 of our 101 recipes with parmesan have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[cottage cheese](../ingredients/cottage-cheese.md)**: 6 of our 101 recipes with parmesan have it, 14.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[spaghetti](../ingredients/spaghetti.md)**: 8 of our 101 recipes with parmesan have it, 11.6 times as often as by chance
-- **[plum tomato](../ingredients/plum-tomato.md)**: 5 of our 101 recipes with parmesan have it, 8.7 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 16 of our 101 recipes with parmesan have it, 8.3 times as often as by chance
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: 9 of our 101 recipes with parmesan have it, 7.8 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 19 of our 101 recipes with parmesan have it, 7.7 times as often as by chance
+- **[italian sausage](../ingredients/italian-sausage.md)**: 7 of our 108 recipes with parmesan have it, 34.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[pizza sauce](../ingredients/pizza-sauce.md)**: 3 of our 108 recipes with parmesan have it, 23.6 times as often as by chance
+- **[risotto rice](../ingredients/risotto-rice.md)**: 5 of our 108 recipes with parmesan have it, 19.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[marinara sauce](../ingredients/marinara-sauce.md)**: 6 of our 108 recipes with parmesan have it, 18.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[ricotta](../ingredients/ricotta.md)**: 12 of our 108 recipes with parmesan have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[italian seasoning](../ingredients/italian-seasoning.md)**: 8 of our 108 recipes with parmesan have it, 15.7 times as often as by chance
+- **[cottage cheese](../ingredients/cottage-cheese.md)**: 6 of our 108 recipes with parmesan have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[spaghetti](../ingredients/spaghetti.md)**: 10 of our 108 recipes with parmesan have it, 14.0 times as often as by chance
+- **[plum tomato](../ingredients/plum-tomato.md)**: 5 of our 108 recipes with parmesan have it, 9.3 times as often as by chance
+- **[tomato sauce](../ingredients/tomato-sauce.md)**: 9 of our 108 recipes with parmesan have it, 8.2 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 21 of our 108 recipes with parmesan have it, 7.4 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 16 of our 108 recipes with parmesan have it, 7.1 times as often as by chance
 - **[half and half](../ingredients/half-and-half.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
@@ -54,7 +54,9 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 32 of 138 recipes
+- [italian](../cuisines/italian.md): in 35 of 163 recipes
+- [greek](../cuisines/greek.md): in 3 of 30 recipes
+- [american](../cuisines/american.md): in 19 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -100,7 +102,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/Parmesan](https://www.britannica.com/topic/Parmesan)
 
-## Recipes (101)
+## Recipes (108)
 
 - [Green Bean Casserole with Pimento](../../catalogue/recipes/g/green-bean-casserole-with-pimento.md)
 - [Alfredo Sauce](../../catalogue/recipes/a/alfredo-sauce.md)
@@ -108,8 +110,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Sauce Mornay](../../catalogue/recipes/s/sauce-mornay.md)
 - [Semolina Minestrone](../../catalogue/recipes/s/semolina-minestrone.md)
 - [Agnolotti Pasta Soup (Agnolotti in Brodo)](../../catalogue/recipes/a/agnolotti-pasta-soup-agnolotti-in-brodo.md)
-- [Pesto II](../../catalogue/recipes/p/pesto-ii.md)
-- [Scotch Bonnet Pepper Poppers](../../catalogue/recipes/s/scotch-bonnet-pepper-poppers.md)
+- [Risotto](../../catalogue/recipes/nl/risotto.md)
+- [Spaghetti met herfstpaddenstoelen](../../catalogue/recipes/nl/spaghetti-met-herfstpaddenstoelen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

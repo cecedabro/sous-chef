@@ -12,13 +12,13 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[orange](../ingredients/orange.md)**: 5 of our 25 recipes with sparkling water have it, 21.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[lime juice](../ingredients/lime-juice.md)**: 7 of our 25 recipes with sparkling water have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[lime](../ingredients/lime.md)**: 3 of our 25 recipes with sparkling water have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[mint](../ingredients/mint.md)**: 4 of our 25 recipes with sparkling water have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[lemon](../ingredients/lemon.md)**: 6 of our 25 recipes with sparkling water have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 25 recipes with sparkling water have it, 2.9 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 25 recipes with sparkling water have it, 2.8 times as often as by chance
+- **[orange](../ingredients/orange.md)**: 5 of our 26 recipes with sparkling water have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[lime juice](../ingredients/lime-juice.md)**: 7 of our 26 recipes with sparkling water have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[lime](../ingredients/lime.md)**: 3 of our 26 recipes with sparkling water have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[mint](../ingredients/mint.md)**: 4 of our 26 recipes with sparkling water have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[lemon](../ingredients/lemon.md)**: 7 of our 26 recipes with sparkling water have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 26 recipes with sparkling water have it, 3.0 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 26 recipes with sparkling water have it, 2.9 times as often as by chance
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
@@ -71,7 +71,7 @@ Mineral sparkling water, bottled (average) (as-sold; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18046. A nutrient that is not listed is not known.
 
-## Recipes (25)
+## Recipes (26)
 
 - [Quick Sparkling Lemonade](../../catalogue/recipes/q/quick-sparkling-lemonade.md)
 - [Cola IV](../../catalogue/recipes/c/cola-iv.md)

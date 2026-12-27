@@ -21,8 +21,9 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[rice](../ingredients/rice.md)**: 3 of our 5 recipes with chorizo have it, 15.1 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 5 recipes with chorizo have it, 7.3 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 4 of our 9 recipes with chorizo have it, 10.5 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 6 of our 9 recipes with chorizo have it, 7.6 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 9 recipes with chorizo have it, 3.0 times as often as by chance
 - **[manchego](../ingredients/manchego.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[oaxaca cheese](../ingredients/oaxaca-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -39,6 +40,10 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 Make sure to purchase the correct variety of chorizo called for by your recipe. Both fresh and cured chorizos should be stored in the fridge. Cured chorizo will have a longer lifespan if kept away from moisture.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chorizo), CC BY-SA 4.0.
+
+## Cuisines that use it most
+
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -74,13 +79,16 @@ Sausage, chorizo (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.363. A nutrient that is not listed is not known.
 
-## Recipes (5)
+## Recipes (9)
 
+- [Spaanse tortilla](../../catalogue/recipes/nl/spaanse-tortilla.md)
 - [Pizza with Peppers](../../catalogue/recipes/p/pizza-with-peppers.md)
+- [Jambalaya](../../catalogue/recipes/nl/jambalaya.md)
 - [Spanish Rice](../../catalogue/recipes/s/spanish-rice.md)
 - [Enchiladas Rojas](../../catalogue/recipes/e/enchiladas-rojas.md)
 - [Rice Tamale (Pastel de Arroz)](../../catalogue/recipes/r/rice-tamale-pastel-de-arroz.md)
-- [Burrito](../../catalogue/recipes/b/burrito.md)
+- [Gevulde paprika (mediterraans)](../../catalogue/recipes/nl/gevulde-paprika-mediterraans.md)
+- [Pizza Flandria](../../catalogue/recipes/nl/pizza-flandria.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

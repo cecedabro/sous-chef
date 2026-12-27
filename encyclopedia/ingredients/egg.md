@@ -18,18 +18,18 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[lemon extract](../ingredients/lemon-extract.md)**: 4 of our 718 recipes with egg have it, 5.1 times as often as by chance
-- **[cooking apple](../ingredients/cooking-apple.md)**: 4 of our 718 recipes with egg have it, 5.1 times as often as by chance
-- **[chocolate hazelnut spread](../ingredients/chocolate-hazelnut-spread.md)**: 3 of our 718 recipes with egg have it, 5.1 times as often as by chance
-- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 718 recipes with egg have it, 4.5 times as often as by chance
-- **[cocoa mass](../ingredients/cocoa-mass.md)**: 7 of our 718 recipes with egg have it, 4.5 times as often as by chance
-- **[quark](../ingredients/quark.md)**: 4 of our 718 recipes with egg have it, 4.1 times as often as by chance
-- **[gochujang](../ingredients/gochujang.md)**: 4 of our 718 recipes with egg have it, 4.1 times as often as by chance
-- **[candied cherry](../ingredients/candied-cherry.md)**: 4 of our 718 recipes with egg have it, 4.1 times as often as by chance
-- **[cake flour](../ingredients/cake-flour.md)**: 8 of our 718 recipes with egg have it, 4.1 times as often as by chance
-- **[bonito flakes](../ingredients/bonito-flakes.md)**: 4 of our 718 recipes with egg have it, 4.1 times as often as by chance
-- **[mixed spice](../ingredients/mixed-spice.md)**: 10 of our 718 recipes with egg have it, 3.9 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 6 of our 718 recipes with egg have it, 3.8 times as often as by chance
+- **[lemon extract](../ingredients/lemon-extract.md)**: 4 of our 835 recipes with egg have it, 5.1 times as often as by chance
+- **[custard powder](../ingredients/custard-powder.md)**: 4 of our 835 recipes with egg have it, 5.1 times as often as by chance
+- **[cacao powder](../ingredients/cacao-powder.md)**: 3 of our 835 recipes with egg have it, 5.1 times as often as by chance
+- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 835 recipes with egg have it, 4.4 times as often as by chance
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: 7 of our 835 recipes with egg have it, 4.4 times as often as by chance
+- **[gochujang](../ingredients/gochujang.md)**: 4 of our 835 recipes with egg have it, 4.1 times as often as by chance
+- **[candied cherry](../ingredients/candied-cherry.md)**: 4 of our 835 recipes with egg have it, 4.1 times as often as by chance
+- **[cake flour](../ingredients/cake-flour.md)**: 8 of our 835 recipes with egg have it, 4.1 times as often as by chance
+- **[bonito flakes](../ingredients/bonito-flakes.md)**: 4 of our 835 recipes with egg have it, 4.1 times as often as by chance
+- **[mixed spice](../ingredients/mixed-spice.md)**: 10 of our 835 recipes with egg have it, 3.9 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 6 of our 835 recipes with egg have it, 3.8 times as often as by chance
+- **[coffee extract](../ingredients/coffee-extract.md)**: 3 of our 835 recipes with egg have it, 3.8 times as often as by chance
 - **[serrano chili](../ingredients/serrano-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Choosing and keeping
@@ -44,8 +44,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Egg), CC BY
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 20 of 32 recipes
-- [spanish](../cuisines/spanish.md): in 10 of 26 recipes
+- [german](../cuisines/german.md): in 17 of 26 recipes
+- [austrian](../cuisines/austrian.md): in 22 of 35 recipes
+- [spanish](../cuisines/spanish.md): in 12 of 34 recipes
 
 ## Nutrition per 100 g
 
@@ -89,16 +90,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (718)
+## Recipes (835)
 
 - [Hard Cooked Eggs](../../catalogue/recipes/h/hard-cooked-eggs.md)
+- [Surinaamse roti](../../catalogue/recipes/nl/surinaamse-roti.md)
 - [Cottage Cheese Eggs](../../catalogue/recipes/c/cottage-cheese-eggs.md)
 - [Egg Noodles IV](../../catalogue/recipes/e/egg-noodles-iv.md)
 - [Green Eggs and Ham](../../catalogue/recipes/g/green-eggs-and-ham.md)
 - [Gyuveche (Bulgarian Casserole) II](../../catalogue/recipes/g/gyuveche-bulgarian-casserole-ii.md)
 - [Jersey Breakfast Dog](../../catalogue/recipes/j/jersey-breakfast-dog.md)
 - [Microwaved Scrambled Egg](../../catalogue/recipes/m/microwaved-scrambled-egg.md)
-- [Mozzarella Sticks](../../catalogue/recipes/m/mozzarella-sticks.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

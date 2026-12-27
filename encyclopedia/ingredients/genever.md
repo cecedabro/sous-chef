@@ -18,5 +18,9 @@ Not known: no clear match in our nutrition tables.
 
 [Britannica topic/Netherlands-gin](https://www.britannica.com/topic/Netherlands-gin)
 
+## Recipes (1)
+
+- [Citroenjenever](../../catalogue/recipes/nl/citroenjenever.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

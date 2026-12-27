@@ -48,8 +48,9 @@ Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-tabl
 
 [Britannica topic/French-fries](https://www.britannica.com/topic/French-fries)
 
-## Recipes (2)
+## Recipes (3)
 
+- [Kapsalon](../../catalogue/recipes/nl/kapsalon.md)
 - [Chicken Gyros](../../catalogue/recipes/c/chicken-gyros.md)
 - [Dibi (Senegalese Grilled Meat)](../../catalogue/recipes/d/dibi-senegalese-grilled-meat.md)
 

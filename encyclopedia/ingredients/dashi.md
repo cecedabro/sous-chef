@@ -31,7 +31,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Cuisines that use it most
 
-- [japanese](../cuisines/japanese.md): in 3 of 38 recipes
+- [japanese](../cuisines/japanese.md): in 3 of 40 recipes
 
 ## Nutrition per 100 g
 

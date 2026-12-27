@@ -28,18 +28,18 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Goes with
 
-- **[mascarpone](../ingredients/mascarpone.md)**: 4 of our 57 recipes with cream cheese have it, 15.2 times as often as by chance
-- **[chocolate](../ingredients/chocolate.md)**: 5 of our 57 recipes with cream cheese have it, 14.6 times as often as by chance
-- **[pecan](../ingredients/pecan.md)**: 5 of our 57 recipes with cream cheese have it, 11.9 times as often as by chance
-- **[ricotta](../ingredients/ricotta.md)**: 4 of our 57 recipes with cream cheese have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 57 recipes with cream cheese have it, 8.1 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 7 of our 57 recipes with cream cheese have it, 6.2 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 11 of our 57 recipes with cream cheese have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 57 recipes with cream cheese have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[heavy cream](../ingredients/heavy-cream.md)**: 9 of our 57 recipes with cream cheese have it, 4.8 times as often as by chance
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 4 of our 57 recipes with cream cheese have it, 4.5 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 17 of our 57 recipes with cream cheese have it, 4.1 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 3 of our 57 recipes with cream cheese have it, 3.5 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 5 of our 65 recipes with cream cheese have it, 14.8 times as often as by chance
+- **[pecan](../ingredients/pecan.md)**: 5 of our 65 recipes with cream cheese have it, 12.1 times as often as by chance
+- **[sage](../ingredients/sage.md)**: 3 of our 65 recipes with cream cheese have it, 10.9 times as often as by chance
+- **[chocolate](../ingredients/chocolate.md)**: 5 of our 65 recipes with cream cheese have it, 9.9 times as often as by chance
+- **[ricotta](../ingredients/ricotta.md)**: 4 of our 65 recipes with cream cheese have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 65 recipes with cream cheese have it, 8.2 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 11 of our 65 recipes with cream cheese have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[sour cream](../ingredients/sour-cream.md)**: 7 of our 65 recipes with cream cheese have it, 5.4 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 65 recipes with cream cheese have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 4 of our 65 recipes with cream cheese have it, 4.2 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 17 of our 65 recipes with cream cheese have it, 4.1 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 9 of our 65 recipes with cream cheese have it, 4.0 times as often as by chance
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[wafer](../ingredients/wafer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[cherry pie filling](../ingredients/cherry-pie-filling.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -61,7 +61,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cream_Chees
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 14 of 463 recipes
+- [american](../cuisines/american.md): in 14 of 473 recipes
+- [italian](../cuisines/italian.md): in 4 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -101,7 +102,7 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [AGROVOC c_10155](http://aims.fao.org/aos/agrovoc/c_10155) · [Britannica topic/cream-cheese](https://www.britannica.com/topic/cream-cheese)
 
-## Recipes (57)
+## Recipes (65)
 
 - [Cheese Pierogi Filling](../../catalogue/recipes/c/cheese-pierogi-filling.md)
 - [Cream Cheese Mints](../../catalogue/recipes/c/cream-cheese-mints.md)

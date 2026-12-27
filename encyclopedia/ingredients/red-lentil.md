@@ -16,13 +16,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 8 recipes with red lentil have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 8 recipes with red lentil have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[cumin](../ingredients/cumin.md)**: 5 of our 8 recipes with red lentil have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 8 recipes with red lentil have it, 5.6 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 3 of our 8 recipes with red lentil have it, 4.5 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 9 recipes with red lentil have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[cumin](../ingredients/cumin.md)**: 5 of our 9 recipes with red lentil have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 9 recipes with red lentil have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 9 recipes with red lentil have it, 5.2 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 3 of our 9 recipes with red lentil have it, 4.1 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 9 recipes with red lentil have it, 3.8 times as often as by chance
 - **[berbere](../ingredients/berbere.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[curry paste](../ingredients/curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -34,7 +35,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 3 of 36 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 3 of 39 recipes
 
 ## Nutrition per 100 g
 
@@ -76,16 +77,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (8)
+## Recipes (9)
 
 - [Sriracha Oatmeal and Lentils](../../catalogue/recipes/s/sriracha-oatmeal-and-lentils.md)
+- [Rodelinzensoep](../../catalogue/recipes/nl/rodelinzensoep.md)
 - [Egyptian Lentil Stew](../../catalogue/recipes/e/egyptian-lentil-stew.md)
 - [Red Lentil Soup](../../catalogue/recipes/r/red-lentil-soup.md)
 - [Soy-Lentil-Vegetable Stew](../../catalogue/recipes/s/soy-lentil-vegetable-stew.md)
 - [Mesir Wat (Spicy Ethiopian Lentil Stew)](../../catalogue/recipes/m/mesir-wat-spicy-ethiopian-lentil-stew.md)
 - [Yemiser Selatta (Ethiopian Lentil Salad)](../../catalogue/recipes/y/yemiser-selatta-ethiopian-lentil-salad.md)
 - [Egyptian Lentil Soup](../../catalogue/recipes/e/egyptian-lentil-soup.md)
-- [Yetsom Beyaynetu (Ethiopian Vegan Platter)](../../catalogue/recipes/y/yetsom-beyaynetu-ethiopian-vegan-platter.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

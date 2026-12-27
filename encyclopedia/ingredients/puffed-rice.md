@@ -20,7 +20,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 5 recipes with puffed rice have it, 50.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 5 recipes with puffed rice have it, 50.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[marshmallow](../ingredients/marshmallow.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes

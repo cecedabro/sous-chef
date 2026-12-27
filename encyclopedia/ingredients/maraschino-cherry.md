@@ -12,12 +12,12 @@ Preserved, sweetened cherry. [Wikipedia](https://en.wikipedia.org/wiki/Maraschin
 
 ## Goes with
 
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 13 recipes with maraschino cherry have it, 7.2 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 13 recipes with maraschino cherry have it, 7.0 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 13 recipes with maraschino cherry have it, 3.8 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 3 of our 13 recipes with maraschino cherry have it, 2.1 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 5 of our 13 recipes with maraschino cherry have it, 2.0 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 13 recipes with maraschino cherry have it, 7.9 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 13 recipes with maraschino cherry have it, 7.5 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 13 recipes with maraschino cherry have it, 4.3 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 3 of our 13 recipes with maraschino cherry have it, 2.0 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 5 of our 13 recipes with maraschino cherry have it, 2.0 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 5 of our 13 recipes with maraschino cherry have it, 2.0 times as often as by chance
 - **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[orange](../ingredients/orange.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
@@ -39,7 +39,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Maraschino_
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 

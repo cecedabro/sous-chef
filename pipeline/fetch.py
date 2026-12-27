@@ -27,14 +27,17 @@ class Trouble(Exception):
 
 def get(url, tries=3):
     for n in range(tries):
+        wait = WAIT * (n + 1)
         try:
             return urllib.request.urlopen(urllib.request.Request(url, headers=AGENT), timeout=120).read()
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504):
                 raise Trouble(f'{url} answers {e.code}. Has it moved? Look at the page of the source and correct its card.')
+            asked = e.headers.get('Retry-After', '') if e.headers else ''      # "wait 35 seconds": then we do
+            wait = max(wait, min(int(asked), 120)) if asked.isdecimal() else wait
         except (OSError, http.client.HTTPException):                        # no internet, cut off half way
             pass
-        time.sleep(WAIT * (n + 1))
+        time.sleep(wait)
     raise Trouble(f'{url} does not answer. Try again later.')
 
 
@@ -119,8 +122,13 @@ def wikidata(target):
     w.fetch(target)
 
 
+def dutch_cookbook(target):
+    from . import dutchcookbook
+    dutchcookbook.fetch(target)
+
+
 FOOTPRINTS = {'rivm-footprint': footprint.rivm, 'agribalyse': footprint.agribalyse}
-STEPS = {'sweden': sweden, 'germany': germany, 'season': season_calendar, 'wikidata': wikidata}
+STEPS = {'sweden': sweden, 'germany': germany, 'season': season_calendar, 'wikidata': wikidata, 'dutch-cookbook': dutch_cookbook}
 
 
 def measure(source, folder):

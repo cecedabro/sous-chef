@@ -21,8 +21,11 @@ vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.y
 
 ## Goes with
 
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 11 recipes with vanilla ice cream have it, 3.3 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 3 of our 11 recipes with vanilla ice cream have it, 2.4 times as often as by chance
+- **[strawberry](../ingredients/strawberry.md)**: 3 of our 12 recipes with vanilla ice cream have it, 32.1 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 3 of our 12 recipes with vanilla ice cream have it, 16.3 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 12 recipes with vanilla ice cream have it, 3.9 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 12 recipes with vanilla ice cream have it, 3.1 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 4 of our 12 recipes with vanilla ice cream have it, 3.0 times as often as by chance
 - **[chocolate syrup](../ingredients/chocolate-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[caramel sauce](../ingredients/caramel-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[whipped cream](../ingredients/whipped-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
@@ -68,7 +71,7 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [FoodOn 03305800](http://purl.obolibrary.org/obo/FOODON_03305800)
 
-## Recipes (11)
+## Recipes (12)
 
 - [Chocolate Milkshake](../../catalogue/recipes/c/chocolate-milkshake.md)
 - [Orange Lemon-Lime Soda Float](../../catalogue/recipes/o/orange-lemon-lime-soda-float.md)

@@ -12,9 +12,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 3 of our 7 recipes with green olive have it, 6.1 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 7 recipes with green olive have it, 5.1 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 7 recipes with green olive have it, 3.7 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 3 of our 7 recipes with green olive have it, 6.6 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 7 recipes with green olive have it, 5.3 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 7 recipes with green olive have it, 3.8 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 4 of our 7 recipes with green olive have it, 2.9 times as often as by chance
 - **[preserved lemon](../ingredients/preserved-lemon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[capers](../ingredients/capers.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes

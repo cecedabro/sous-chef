@@ -21,22 +21,22 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[pork ribs](../ingredients/pork-ribs.md)**: 7 of our 80 recipes with worcestershire sauce have it, 29.2 times as often as by chance
-- **[liquid smoke](../ingredients/liquid-smoke.md)**: 3 of our 80 recipes with worcestershire sauce have it, 27.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[ketchup](../ingredients/ketchup.md)**: 20 of our 80 recipes with worcestershire sauce have it, 19.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[apple cider](../ingredients/apple-cider.md)**: 3 of our 80 recipes with worcestershire sauce have it, 13.8 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 23 of our 80 recipes with worcestershire sauce have it, 13.7 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 12 of our 80 recipes with worcestershire sauce have it, 13.1 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 8 of our 80 recipes with worcestershire sauce have it, 9.4 times as often as by chance
-- **[sirloin](../ingredients/sirloin.md)**: 3 of our 80 recipes with worcestershire sauce have it, 8.1 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 3 of our 80 recipes with worcestershire sauce have it, 8.1 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 3 of our 80 recipes with worcestershire sauce have it, 8.1 times as often as by chance
-- **[hot sauce](../ingredients/hot-sauce.md)**: 6 of our 80 recipes with worcestershire sauce have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 8 of our 80 recipes with worcestershire sauce have it, 7.5 times as often as by chance
-- **[tabasco](../ingredients/tabasco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[pork ribs](../ingredients/pork-ribs.md)**: 7 of our 83 recipes with worcestershire sauce have it, 32.5 times as often as by chance
+- **[liquid smoke](../ingredients/liquid-smoke.md)**: 3 of our 83 recipes with worcestershire sauce have it, 30.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[ketchup](../ingredients/ketchup.md)**: 20 of our 83 recipes with worcestershire sauce have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[apple cider](../ingredients/apple-cider.md)**: 3 of our 83 recipes with worcestershire sauce have it, 15.3 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 12 of our 83 recipes with worcestershire sauce have it, 14.6 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 23 of our 83 recipes with worcestershire sauce have it, 14.5 times as often as by chance
+- **[croutons](../ingredients/croutons.md)**: 3 of our 83 recipes with worcestershire sauce have it, 11.8 times as often as by chance
+- **[molasses](../ingredients/molasses.md)**: 8 of our 83 recipes with worcestershire sauce have it, 9.1 times as often as by chance
+- **[sirloin](../ingredients/sirloin.md)**: 3 of our 83 recipes with worcestershire sauce have it, 9.0 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 3 of our 83 recipes with worcestershire sauce have it, 9.0 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 6 of our 83 recipes with worcestershire sauce have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 8 of our 83 recipes with worcestershire sauce have it, 8.3 times as often as by chance
+- **[tabasco](../ingredients/tabasco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[steak sauce](../ingredients/steak-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[chili sauce](../ingredients/chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
-- **[celery salt](../ingredients/celery-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[celery salt](../ingredients/celery-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
 ## In threes
 
@@ -53,7 +53,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 24 of 463 recipes
+- [american](../cuisines/american.md): in 26 of 473 recipes
 - [british](../cuisines/british.md): in 4 of 82 recipes
 
 ## Nutrition per 100 g
@@ -92,16 +92,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/Worcester-sauce](https://www.britannica.com/topic/Worcester-sauce)
 
-## Recipes (80)
+## Recipes (83)
 
 - [Apple Glazed Pork Chops](../../catalogue/recipes/a/apple-glazed-pork-chops.md)
 - [Ginger Peach Glazed BBQ Ribs](../../catalogue/recipes/g/ginger-peach-glazed-bbq-ribs.md)
 - [North Carolina Style BBQ Chicken](../../catalogue/recipes/n/north-carolina-style-bbq-chicken.md)
+- [Hamburger](../../catalogue/recipes/nl/hamburger.md)
 - [Barbecue Ribs](../../catalogue/recipes/b/barbecue-ribs.md)
 - [Dry Rub Barbecue Ribs](../../catalogue/recipes/d/dry-rub-barbecue-ribs.md)
 - [Louis Dressing](../../catalogue/recipes/l/louis-dressing.md)
 - [North Carolina-Style BBQ Ribs](../../catalogue/recipes/n/north-carolina-style-bbq-ribs.md)
-- [Oysters Kilpatrick](../../catalogue/recipes/o/oysters-kilpatrick.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

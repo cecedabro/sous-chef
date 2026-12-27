@@ -1,6 +1,7 @@
 """How much is it: "2 onions" -> 320 g. Only from a weight in the recipe, or from the weights in the food tables. Never guessed."""
 import re
 from dataclasses import dataclass
+from . import dutch
 from .mixes import FRACTIONS, GRAMS
 
 # How many decilitres. American cup and spoons, as in our open recipes.
@@ -33,13 +34,13 @@ def tidy(line):
 PACKS = r'(?=.*\b(?:cans?|tins?|packs?|packages?|packets?|bags?|jars?|boxe?s?|each)\b)'
 CUT = r'chopped|sliced|diced|grated|shredded|crumbled|mashed|ground|cubes|halves|packed'
 PART = r'\b(cloves?|slices?|stalks?|fillets?|lea(?:f|ves)|wedges?|florets?|ribs?|halves|half|pieces?|segments?|strips?|cubes?|juiced|juice|zest|peel|rind)\b'
-NOT_ONE = re.compile(r'(?:can|tin|pack|package|packet|bag|box|jar|bottle|bunch|handful|head|stick|pinch|dash|sprig|piece|inch|cm|strip|cube|part|drop|glass|bowl|scoop|block|sheet|bulb|knob|spoon|ladle|envelope|container|carton)')
+NOT_ONE = re.compile(r'(?:can|tin|pack|package|packet|bag|box|jar|bottle|bunch|handful|head|stick|pinch|dash|sprig|piece|inch|cm|strip|cube|part|drop|glass|bowl|scoop|block|sheet|bulb|knob|spoon|ladle|envelope|container|carton|cup)')
 UNSURE = object()                                              # "2 cans (400 g)": each, or together?
 
 
 def grams(k, ingredient, line):
     """-> Weight, or None when we do not know. Of "2-3 onions" it takes the 2. A weight in the recipe always wins."""
-    line = tidy(line)
+    line = dutch.amount(tidy(line))
     said = said_weight(line)
     if said: return None if said is UNSURE else said
     first = re.match(r'\s*' + NUMBER + RANGE + r'\s*([a-zA-Z]+)?', line)
@@ -103,9 +104,9 @@ def by_piece(n, word, known):
 
 def state_of(line):
     """"2 cans of chickpeas" are not dry chickpeas: that differs a factor three. None = as the recipe says nothing about it."""
-    if re.search(r'(?i)\b(?:cans?|tins?|canned|tinned|drained)\b', line): return 'tinned'
-    if re.search(r'(?i)(?<!pre-)\b(?:cooked|leftover|boiled)\b', line): return 'cooked'
-    return 'dried' if re.search(r'(?i)\bdr(?:y|ied)\b', line) else None
+    if re.search(r'(?i)\b(?:cans?|tins?|canned|tinned|drained|blik(?:jes?)?|potjes?|uitgelekte?)\b', line): return 'tinned'
+    if re.search(r'(?i)(?<!pre-)\b(?:cooked|leftover|boiled|gekookte?)\b', line): return 'cooked'
+    return 'dried' if re.search(r'(?i)\b(?:dry|dried|gedroogde?)\b', line) else None
 
 
 def profile(k, ingredient, state=None):

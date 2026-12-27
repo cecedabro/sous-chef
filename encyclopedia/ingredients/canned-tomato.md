@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[chipotle](../ingredients/chipotle.md)**: 3 of our 92 recipes with canned tomato have it, 24.0 times as often as by chance
-- **[italian sausage](../ingredients/italian-sausage.md)**: 4 of our 92 recipes with canned tomato have it, 20.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[kale](../ingredients/kale.md)**: 4 of our 92 recipes with canned tomato have it, 14.5 times as often as by chance
-- **[black bean](../ingredients/black-bean.md)**: 8 of our 92 recipes with canned tomato have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[salsa](../ingredients/salsa.md)**: 4 of our 92 recipes with canned tomato have it, 13.3 times as often as by chance
-- **[pecorino](../ingredients/pecorino.md)**: 3 of our 92 recipes with canned tomato have it, 13.3 times as often as by chance
-- **[kidney bean](../ingredients/kidney-bean.md)**: 4 of our 92 recipes with canned tomato have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[turnip](../ingredients/turnip.md)**: 3 of our 92 recipes with canned tomato have it, 8.6 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 5 of our 92 recipes with canned tomato have it, 8.0 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 9 of our 92 recipes with canned tomato have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[okra](../ingredients/okra.md)**: 5 of our 92 recipes with canned tomato have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[lamb](../ingredients/lamb.md)**: 3 of our 92 recipes with canned tomato have it, 7.0 times as often as by chance
+- **[chipotle](../ingredients/chipotle.md)**: 3 of our 96 recipes with canned tomato have it, 26.5 times as often as by chance
+- **[italian sausage](../ingredients/italian-sausage.md)**: 4 of our 96 recipes with canned tomato have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[salsa](../ingredients/salsa.md)**: 4 of our 96 recipes with canned tomato have it, 14.7 times as often as by chance
+- **[pecorino](../ingredients/pecorino.md)**: 3 of our 96 recipes with canned tomato have it, 14.7 times as often as by chance
+- **[kale](../ingredients/kale.md)**: 4 of our 96 recipes with canned tomato have it, 14.7 times as often as by chance
+- **[black bean](../ingredients/black-bean.md)**: 8 of our 96 recipes with canned tomato have it, 14.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[turnip](../ingredients/turnip.md)**: 3 of our 96 recipes with canned tomato have it, 8.8 times as often as by chance
+- **[kidney bean](../ingredients/kidney-bean.md)**: 4 of our 96 recipes with canned tomato have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[chili powder](../ingredients/chili-powder.md)**: 9 of our 96 recipes with canned tomato have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[okra](../ingredients/okra.md)**: 5 of our 96 recipes with canned tomato have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[long grain rice](../ingredients/long-grain-rice.md)**: 3 of our 96 recipes with canned tomato have it, 7.0 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 3 of our 96 recipes with canned tomato have it, 6.6 times as often as by chance
 - **[buffalo mozzarella](../ingredients/buffalo-mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[taco shell](../ingredients/taco-shell.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -51,10 +51,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 4 of 26 recipes
-- [mexican](../cuisines/mexican.md): in 7 of 57 recipes
-- [italian](../cuisines/italian.md): in 10 of 138 recipes
-- [american](../cuisines/american.md): in 26 of 463 recipes
-- [indian](../cuisines/indian.md): in 7 of 180 recipes
+- [mexican](../cuisines/mexican.md): in 7 of 68 recipes
+- [greek](../cuisines/greek.md): in 3 of 30 recipes
+- [italian](../cuisines/italian.md): in 10 of 163 recipes
+- [american](../cuisines/american.md): in 26 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -90,7 +90,7 @@ Tomato, canned (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.070. A nutrient that is not listed is not known.
 
-## Recipes (92)
+## Recipes (96)
 
 - [Easy Chili](../../catalogue/recipes/e/easy-chili.md)
 - [Four Cheese Pizza](../../catalogue/recipes/f/four-cheese-pizza.md)

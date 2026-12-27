@@ -59,8 +59,9 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 [Britannica topic/vermicelli](https://www.britannica.com/topic/vermicelli)
 
-## Recipes (1)
+## Recipes (2)
 
+- [Stevige kippensoep](../../catalogue/recipes/nl/stevige-kippensoep.md)
 - [Sheer Khurma](../../catalogue/recipes/s/sheer-khurma.md)
 
 ---

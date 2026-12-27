@@ -16,10 +16,10 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 8 recipes with raspberry jam have it, 62.6 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 3 of our 8 recipes with raspberry jam have it, 3.4 times as often as by chance
+- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 8 recipes with raspberry jam have it, 72.3 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 3 of our 8 recipes with raspberry jam have it, 3.3 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 5 of our 8 recipes with raspberry jam have it, 3.2 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 4 of our 8 recipes with raspberry jam have it, 2.5 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 4 of our 8 recipes with raspberry jam have it, 2.6 times as often as by chance
 - **[almond paste](../ingredients/almond-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Nutrition per 100 g

@@ -7,6 +7,7 @@ Source: [Gochujang](../../catalogue/mixes/gochujang.md). A script picked the nam
 ## Looks like
 
 - [Tamil Spice Mix (Milagai Podi)](../mixes/t-tamil-spice-mix-milagai-podi.md): shares chile powder, salt
+- [Berbere](../mixes/nl-berbere.md): shares chile powder, salt
 - [Seeni sambol](../mixes/w-seeni-sambol.md): shares red chili pepper, salt
 
 ---

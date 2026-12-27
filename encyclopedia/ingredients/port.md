@@ -15,6 +15,20 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
 - allergen: contains sulphite
 
+## Goes with
+
+- **[foie gras](../ingredients/foie-gras.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[duck breast](../ingredients/duck-breast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[demi-glace](../ingredients/demi-glace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[goose](../ingredients/goose.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[duck](../ingredients/duck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[chicken liver](../ingredients/chicken-liver.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[duck fat](../ingredients/duck-fat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[dried fig](../ingredients/dried-fig.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
 ## Nutrition per 100 g
 
 Port wine (as-sold; same food).
@@ -52,6 +66,11 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 ## The same in other databases
 
 [Britannica topic/port-wine](https://www.britannica.com/topic/port-wine)
+
+## Recipes (2)
+
+- [Fazant à la Brabançonne](../../catalogue/recipes/nl/fazant-a-la-brabanconne.md)
+- [Uiensoep](../../catalogue/recipes/nl/uiensoep.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

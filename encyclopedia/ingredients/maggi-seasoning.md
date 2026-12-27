@@ -11,11 +11,14 @@
 
 Not known: no clear match in our nutrition tables.
 
-## Recipes (4)
+## Recipes (7)
 
+- [Rijst met kokos en mango chutney](../../catalogue/recipes/nl/rijst-met-kokos-en-mango-chutney.md)
 - [Nigerian Bean Porridge](../../catalogue/recipes/n/nigerian-bean-porridge.md)
+- [Mosselen au gratin](../../catalogue/recipes/nl/mosselen-au-gratin.md)
 - [Sizzling Sisig (Filipino Pork Sauté)](../../catalogue/recipes/s/sizzling-sisig-filipino-pork-saute.md)
 - [Ndole (Cameroonian Bitter Leaf and Peanut Soup)](../../catalogue/recipes/n/ndole-cameroonian-bitter-leaf-and-peanut-soup.md)
+- [Bruinebonen-wortelsoep](../../catalogue/recipes/nl/bruinebonen-wortelsoep.md)
 - [Roast Leg of Lamb with Gravy](../../catalogue/recipes/r/roast-leg-of-lamb-with-gravy.md)
 
 ---

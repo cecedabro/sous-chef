@@ -9,8 +9,8 @@ Source: [Powder-forte](../../catalogue/mixes/powder-forte.md). A script picked t
 - [Qâlat daqqa](../mixes/w-qalat-daqqa.md): shares black pepper, cinnamon
 - [Dhana jiru](../mixes/w-dhana-jiru.md): shares black pepper, cinnamon
 - [Mole (sauce)](../mixes/w-mole-sauce.md): shares black pepper, cinnamon
+- [Berbere](../mixes/nl-berbere.md): shares black pepper, cinnamon
 - [Chili Mix](../mixes/c-chili-mix.md): shares black pepper, cinnamon
-- [Garam masala](../mixes/w-garam-masala.md): shares black pepper, cinnamon
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

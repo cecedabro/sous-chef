@@ -24,6 +24,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
+- **[bacon](../ingredients/bacon.md)**: 3 of our 4 recipes with pearl onion have it, 31.8 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 4 recipes with pearl onion have it, 17.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[flour](../ingredients/flour.md)**: 3 of our 4 recipes with pearl onion have it, 3.8 times as often as by chance
 - **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[pepperoncini](../ingredients/pepperoncini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -34,7 +37,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[lamb stock](../ingredients/lamb-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[mushroom](../ingredients/mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[mushroom](../ingredients/mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[rabbit](../ingredients/rabbit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Nutrition per 100 g
@@ -75,9 +78,12 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [Britannica plant/pearl-onion](https://www.britannica.com/plant/pearl-onion)
 
-## Recipes (1)
+## Recipes (4)
 
+- [Raclette (gerecht)](../../catalogue/recipes/nl/raclette-gerecht.md)
 - [Coq au Vin II](../../catalogue/recipes/c/coq-au-vin-ii.md)
+- [Boeuf Bourguignon](../../catalogue/recipes/nl/boeuf-bourguignon.md)
+- [Jachtschotel](../../catalogue/recipes/nl/jachtschotel.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

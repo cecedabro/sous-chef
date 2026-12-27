@@ -28,19 +28,18 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[whipped topping](../ingredients/whipped-topping.md)**: 4 of our 410 recipes with milk have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[instant coffee](../ingredients/instant-coffee.md)**: 6 of our 410 recipes with milk have it, 6.0 times as often as by chance
-- **[quick oats](../ingredients/quick-oats.md)**: 3 of our 410 recipes with milk have it, 5.4 times as often as by chance
-- **[almond extract](../ingredients/almond-extract.md)**: 6 of our 410 recipes with milk have it, 4.9 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 4 of our 410 recipes with milk have it, 4.5 times as often as by chance
-- **[pistachio](../ingredients/pistachio.md)**: 9 of our 410 recipes with milk have it, 4.5 times as often as by chance
-- **[macaroni](../ingredients/macaroni.md)**: 5 of our 410 recipes with milk have it, 4.5 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 92 of our 410 recipes with milk have it, 3.7 times as often as by chance
-- **[raspberry jam](../ingredients/raspberry-jam.md)**: 3 of our 410 recipes with milk have it, 3.4 times as often as by chance
-- **[cashew](../ingredients/cashew.md)**: 9 of our 410 recipes with milk have it, 3.4 times as often as by chance
-- **[yeast](../ingredients/yeast.md)**: 14 of our 410 recipes with milk have it, 3.3 times as often as by chance
-- **[lard](../ingredients/lard.md)**: 7 of our 410 recipes with milk have it, 3.3 times as often as by chance
-- **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
+- **[rye flour](../ingredients/rye-flour.md)**: 3 of our 478 recipes with milk have it, 6.7 times as often as by chance
+- **[custard powder](../ingredients/custard-powder.md)**: 3 of our 478 recipes with milk have it, 6.7 times as often as by chance
+- **[whipped topping](../ingredients/whipped-topping.md)**: 4 of our 478 recipes with milk have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[quick oats](../ingredients/quick-oats.md)**: 3 of our 478 recipes with milk have it, 5.3 times as often as by chance
+- **[almond extract](../ingredients/almond-extract.md)**: 7 of our 478 recipes with milk have it, 5.2 times as often as by chance
+- **[instant coffee](../ingredients/instant-coffee.md)**: 6 of our 478 recipes with milk have it, 4.8 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 4 of our 478 recipes with milk have it, 4.4 times as often as by chance
+- **[pistachio](../ingredients/pistachio.md)**: 9 of our 478 recipes with milk have it, 4.2 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 25 of our 478 recipes with milk have it, 4.1 times as often as by chance
+- **[macaroni](../ingredients/macaroni.md)**: 6 of our 478 recipes with milk have it, 4.1 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 92 of our 478 recipes with milk have it, 3.6 times as often as by chance
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 10 of our 478 recipes with milk have it, 3.4 times as often as by chance
 - **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[wafer](../ingredients/wafer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[shortbread](../ingredients/shortbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -60,8 +59,10 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Milk), CC B
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 13 of 32 recipes
+- [austrian](../cuisines/austrian.md): in 14 of 35 recipes
+- [dutch](../cuisines/dutch.md): in 11 of 50 recipes
 - [british](../cuisines/british.md): in 18 of 82 recipes
+- [german](../cuisines/german.md): in 5 of 26 recipes
 
 ## Nutrition per 100 g
 
@@ -101,7 +102,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica topic/milk](https://www.britannica.com/topic/milk)
 
-## Recipes (410)
+## Recipes (478)
 
 - [Café au Lait](../../catalogue/recipes/c/cafe-au-lait.md)
 - [Cookies and Milk](../../catalogue/recipes/c/cookies-and-milk.md)

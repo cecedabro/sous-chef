@@ -20,7 +20,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[adobo sauce](../ingredients/adobo-sauce.md)**: 3 of our 10 recipes with malt vinegar have it, 122.5 times as often as by chance
+- **[adobo sauce](../ingredients/adobo-sauce.md)**: 3 of our 10 recipes with malt vinegar have it, 141.3 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 10 recipes with malt vinegar have it, 8.1 times as often as by chance
 - **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

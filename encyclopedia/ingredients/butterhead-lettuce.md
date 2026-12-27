@@ -6,6 +6,22 @@
 
 decilitre shredded: about 23.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, butterhead (includes boston and bibb types), raw"); leaf large: about 15 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, butterhead (includes boston and bibb types), raw"); leaf medium: about 7.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, butterhead (includes boston and bibb types), raw"); leaf: about 5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, butterhead (includes boston and bibb types), raw"); decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lettuce leaves, Norwegian, raw").
 
+## Goes with
+
+- **[egg](../ingredients/egg.md)**: 3 of our 5 recipes with butterhead lettuce have it, 3.0 times as often as by chance
+- **[rice vermicelli](../ingredients/rice-vermicelli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[heart of palm](../ingredients/heart-of-palm.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[champagne vinegar](../ingredients/champagne-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[endive](../ingredients/endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[radicchio](../ingredients/radicchio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[salad dressing](../ingredients/salad-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[beefsteak tomato](../ingredients/beefsteak-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[watercress](../ingredients/watercress.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
 ## Nutrition per 100 g
 
 Butterhead lettuce raw (raw; same food).
@@ -39,6 +55,14 @@ Butterhead lettuce raw (raw; same food).
 | Vitamin K1 | 116 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G105100. A nutrient that is not listed is not known.
+
+## Recipes (5)
+
+- [Waldorfsalade](../../catalogue/recipes/nl/waldorfsalade.md)
+- [Caesarsalade](../../catalogue/recipes/nl/caesarsalade.md)
+- [Doperwtjessalade met kapucijners](../../catalogue/recipes/nl/doperwtjessalade-met-kapucijners.md)
+- [Smoske](../../catalogue/recipes/nl/smoske.md)
+- [Salade niçoise](../../catalogue/recipes/nl/salade-nicoise.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

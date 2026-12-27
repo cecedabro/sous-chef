@@ -20,15 +20,28 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
+- **[capers](../ingredients/capers.md)**: 4 of our 14 recipes with olive have it, 43.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[basil](../ingredients/basil.md)**: 4 of our 14 recipes with olive have it, 10.8 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 4 of our 14 recipes with olive have it, 9.9 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 5 of our 14 recipes with olive have it, 4.1 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 14 recipes with olive have it, 3.3 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 3 of our 14 recipes with olive have it, 3.2 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cumin](../ingredients/cumin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[caper berry](../ingredients/caper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[capers](../ingredients/capers.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+
+## In threes
+
+- [olive](../ingredients/olive.md) + [potato](../ingredients/potato.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
 [Sofrito](../mixes/w-sofrito.md)
+
+## Cuisines that use it most
+
+- [greek](../cuisines/greek.md): in 3 of 30 recipes
 
 ## Nutrition per 100 g
 
@@ -74,14 +87,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_12926](http://aims.fao.org/aos/agrovoc/c_12926) · [Britannica plant/olive-fruit](https://www.britannica.com/plant/olive-fruit)
 
-## Recipes (6)
+## Recipes (14)
 
 - [Turkey and Bacon Salad](../../catalogue/recipes/t/turkey-and-bacon-salad.md)
+- [Couscous met bloemkool](../../catalogue/recipes/nl/couscous-met-bloemkool.md)
 - [Arjoli (Maltese Herbed Bread Dip)](../../catalogue/recipes/a/arjoli-maltese-herbed-bread-dip.md)
+- [Gemarineerde olijven](../../catalogue/recipes/nl/gemarineerde-olijven.md)
 - [Rolitos (Gibraltarian Beef Rolls)](../../catalogue/recipes/r/rolitos-gibraltarian-beef-rolls.md)
-- [Shopska Salata (Tomato, Cucumber, and Bell Pepper Salad)](../../catalogue/recipes/s/shopska-salata-tomato-cucumber-and-bell-pepper-salad.md)
-- [Tagine](../../catalogue/recipes/t/tagine.md)
-- [Locrio (Dominican Chicken and Rice)](../../catalogue/recipes/l/locrio-dominican-chicken-and-rice.md)
+- [Eolische salade](../../catalogue/recipes/nl/eolische-salade.md)
+- [Griekse salade](../../catalogue/recipes/nl/griekse-salade.md)
+- [Pasta met parmaham](../../catalogue/recipes/nl/pasta-met-parmaham.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

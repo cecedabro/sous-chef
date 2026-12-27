@@ -83,9 +83,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_1127](http://aims.fao.org/aos/agrovoc/c_1127) · [Britannica plant/Brussels-sprouts](https://www.britannica.com/plant/Brussels-sprouts) · [GBIF 3042861](https://www.gbif.org/species/3042861) · [NCBI taxonomy 178616](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=178616) · [World Flora Online wfo-0000571393](https://www.worldfloraonline.org/taxon/wfo-0000571393)
 
-## Recipes (2)
+## Recipes (5)
 
+- [Gekookte spruitjes](../../catalogue/recipes/nl/gekookte-spruitjes.md)
+- [Spruitjes met spek en ui](../../catalogue/recipes/nl/spruitjes-met-spek-en-ui.md)
 - [Roasted Brussels Sprouts](../../catalogue/recipes/r/roasted-brussels-sprouts.md)
+- [Hutsepot](../../catalogue/recipes/nl/hutsepot.md)
 - [Hallaca (Venezuelan Stuffed Corn Dough)](../../catalogue/recipes/h/hallaca-venezuelan-stuffed-corn-dough.md)
 
 ---

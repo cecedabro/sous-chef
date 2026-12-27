@@ -16,12 +16,16 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Goes with
 
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 7 of our 17 recipes with mascarpone have it, 26.5 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 9 of our 17 recipes with mascarpone have it, 16.1 times as often as by chance
-- **[cream cheese](../ingredients/cream-cheese.md)**: 4 of our 17 recipes with mascarpone have it, 15.2 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 7 of our 17 recipes with mascarpone have it, 15.0 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 17 recipes with mascarpone have it, 3.2 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 17 recipes with mascarpone have it, 2.4 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 7 of our 22 recipes with mascarpone have it, 21.8 times as often as by chance
+- **[chocolate](../ingredients/chocolate.md)**: 3 of our 22 recipes with mascarpone have it, 17.5 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 3 of our 22 recipes with mascarpone have it, 15.2 times as often as by chance
+- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 22 recipes with mascarpone have it, 14.8 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 7 of our 22 recipes with mascarpone have it, 12.5 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 9 of our 22 recipes with mascarpone have it, 12.0 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 22 recipes with mascarpone have it, 4.4 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 22 recipes with mascarpone have it, 2.8 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 22 recipes with mascarpone have it, 2.1 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 7 of our 22 recipes with mascarpone have it, 1.6 times as often as by chance
 - **[ladyfinger](../ingredients/ladyfinger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[espresso](../ingredients/espresso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[vin santo](../ingredients/vin-santo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -40,6 +44,10 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 As a fresh cheese, mascarpone is very perishable. It should be kept in the fridge, covered.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mascarpone_Cheese), CC BY-SA 4.0.
+
+## Cuisines that use it most
+
+- [italian](../cuisines/italian.md): in 4 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -80,7 +88,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica topic/mascarpone](https://www.britannica.com/topic/mascarpone)
 
-## Recipes (17)
+## Recipes (22)
 
 - [Mascarpone Chocolate Sauce](../../catalogue/recipes/m/mascarpone-chocolate-sauce.md)
 - [Tiramisu Paninis](../../catalogue/recipes/t/tiramisu-paninis.md)

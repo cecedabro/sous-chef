@@ -25,9 +25,9 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[parmesan](../ingredients/parmesan.md)**: 7 of our 8 recipes with italian sausage have it, 31.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 8 recipes with italian sausage have it, 20.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[basil](../ingredients/basil.md)**: 3 of our 8 recipes with italian sausage have it, 15.3 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 7 of our 8 recipes with italian sausage have it, 34.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 8 recipes with italian sausage have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[basil](../ingredients/basil.md)**: 3 of our 8 recipes with italian sausage have it, 14.2 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 8 recipes with italian sausage have it, 13.5 times as often as by chance
 - **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[broccoli rabe](../ingredients/broccoli-rabe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -44,8 +44,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 4 of 138 recipes
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [italian](../cuisines/italian.md): in 4 of 163 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 

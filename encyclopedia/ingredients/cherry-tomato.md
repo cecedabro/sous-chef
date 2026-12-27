@@ -16,11 +16,13 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 8 recipes with cherry tomato have it, 2.4 times as often as by chance
+- **[zucchini](../ingredients/zucchini.md)**: 3 of our 10 recipes with cherry tomato have it, 39.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 10 recipes with cherry tomato have it, 2.0 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 10 recipes with cherry tomato have it, 1.7 times as often as by chance
 - **[bocconcini](../ingredients/bocconcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
+- **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -66,16 +68,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 2930165](https://www.gbif.org/species/2930165) · [NCBI taxonomy 195583](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=195583)
 
-## Recipes (8)
+## Recipes (10)
 
 - [Lamb Sausages and Grilled Potatoes](../../catalogue/recipes/l/lamb-sausages-and-grilled-potatoes.md)
 - [Zucchini Salad](../../catalogue/recipes/z/zucchini-salad.md)
 - [Cheese Stuffed Tomatoes](../../catalogue/recipes/c/cheese-stuffed-tomatoes.md)
 - [Chicken with Orange, Spinach and Cherry Tomatoes](../../catalogue/recipes/c/chicken-with-orange-spinach-and-cherry-tomatoes.md)
+- [Maïssalade](../../catalogue/recipes/nl/maissalade.md)
 - [Tom Yum Gai](../../catalogue/recipes/t/tom-yum-gai.md)
 - [Firire (Senegalese Fried Fish with Sauce)](../../catalogue/recipes/f/firire-senegalese-fried-fish-with-sauce.md)
 - [Roasted Chicken Nachos With Green Chili-Cheese Sauce](../../catalogue/recipes/r/roasted-chicken-nachos-with-green-chili-cheese-sauce.md)
-- [Curry and Honey Chicken](../../catalogue/recipes/c/curry-and-honey-chicken.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -16,10 +16,14 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[egg white](../ingredients/egg-white.md)**: 3 of our 9 recipes with gelatin have it, 17.5 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 9 recipes with gelatin have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 9 recipes with gelatin have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 9 recipes with gelatin have it, 4.6 times as often as by chance
+- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 3 of our 18 recipes with gelatin have it, 19.1 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 5 of our 18 recipes with gelatin have it, 13.9 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 8 of our 18 recipes with gelatin have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[egg white](../ingredients/egg-white.md)**: 4 of our 18 recipes with gelatin have it, 12.6 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 18 recipes with gelatin have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[milk](../ingredients/milk.md)**: 6 of our 18 recipes with gelatin have it, 3.0 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 18 recipes with gelatin have it, 2.6 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 6 of our 18 recipes with gelatin have it, 1.7 times as often as by chance
 - **[glucose syrup](../ingredients/glucose-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
 - **[cream cheese](../ingredients/cream-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
@@ -81,16 +85,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_3209](http://aims.fao.org/aos/agrovoc/c_3209) · [Britannica topic/gelatin](https://www.britannica.com/topic/gelatin) · [E number E428](https://en.wikipedia.org/wiki/E_number)
 
-## Recipes (9)
+## Recipes (18)
 
 - [Banana Cream I](../../catalogue/recipes/b/banana-cream-i.md)
+- [Bavarois](../../catalogue/recipes/nl/bavarois.md)
+- [Panna cotta](../../catalogue/recipes/nl/panna-cotta.md)
 - [Apple Jelly](../../catalogue/recipes/a/apple-jelly.md)
 - [Hazelnut and Black Raspberry Panna Cotta](../../catalogue/recipes/h/hazelnut-and-black-raspberry-panna-cotta.md)
+- [Kwarktaart met bosbessen](../../catalogue/recipes/nl/kwarktaart-met-bosbessen.md)
 - [Strawberry Fromage Frais](../../catalogue/recipes/s/strawberry-fromage-frais.md)
 - [Panna Cotta (Basic)](../../catalogue/recipes/p/panna-cotta-basic.md)
-- [Panna Cotta with Red Fruit Sauce](../../catalogue/recipes/p/panna-cotta-with-red-fruit-sauce.md)
-- [Vegetable Party Sandwiches](../../catalogue/recipes/v/vegetable-party-sandwiches.md)
-- [Coffee Mousse](../../catalogue/recipes/c/coffee-mousse.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

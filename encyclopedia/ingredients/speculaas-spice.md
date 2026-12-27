@@ -6,9 +6,11 @@
 
 Not known: no clear match in our nutrition tables.
 
-## Recipes (1)
+## Recipes (3)
 
+- [Kruidnoten](../../catalogue/recipes/nl/kruidnoten.md)
 - [Speculaas (Dutch Spiced Cookies)](../../catalogue/recipes/s/speculaas-dutch-spiced-cookies.md)
+- [Aachener Printen](../../catalogue/recipes/nl/aachener-printen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

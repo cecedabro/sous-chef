@@ -60,8 +60,9 @@ Lamb, mince, raw (raw; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-481. A nutrient that is not listed is not known.
 
-## Recipes (4)
+## Recipes (5)
 
+- [Albondigas](../../catalogue/recipes/nl/albondigas.md)
 - [Lamb Kofta](../../catalogue/recipes/l/lamb-kofta.md)
 - [Shepherd's Pie I](../../catalogue/recipes/s/shepherd-s-pie-i.md)
 - [Shepherd's Pie III](../../catalogue/recipes/s/shepherd-s-pie-iii.md)

@@ -8,7 +8,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 6 recipes with tapioca starch have it, 6.6 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 6 recipes with tapioca starch have it, 6.7 times as often as by chance
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.73); not in our own recipes
 - **[sorghum flour](../ingredients/sorghum-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.67); not in our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); in 1 of our own recipes

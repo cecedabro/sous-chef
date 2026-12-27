@@ -16,12 +16,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 13 recipes with coconut oil have it, 11.0 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 13 recipes with coconut oil have it, 6.7 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 13 recipes with coconut oil have it, 6.2 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 13 recipes with coconut oil have it, 11.9 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 13 recipes with coconut oil have it, 7.2 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 13 recipes with coconut oil have it, 6.7 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 3 of our 13 recipes with coconut oil have it, 5.2 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 13 recipes with coconut oil have it, 4.6 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 4 of our 13 recipes with coconut oil have it, 4.2 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 4 of our 13 recipes with coconut oil have it, 4.8 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 13 recipes with coconut oil have it, 4.7 times as often as by chance
 - **[coconut flour](../ingredients/coconut-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[honey](../ingredients/honey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
@@ -43,7 +43,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Coconut_Oil
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 180 recipes
+- [indian](../cuisines/indian.md): in 3 of 186 recipes
 
 ## Nutrition per 100 g
 

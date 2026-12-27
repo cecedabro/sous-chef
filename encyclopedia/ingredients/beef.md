@@ -17,21 +17,21 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[mutton](../ingredients/mutton.md)**: 3 of our 69 recipes with beef have it, 39.9 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 7 of our 69 recipes with beef have it, 21.9 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: 13 of our 69 recipes with beef have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[berbere](../ingredients/berbere.md)**: 5 of our 69 recipes with beef have it, 12.1 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 5 of our 69 recipes with beef have it, 9.9 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 9 of our 69 recipes with beef have it, 8.3 times as often as by chance
-- **[marjoram](../ingredients/marjoram.md)**: 3 of our 69 recipes with beef have it, 7.6 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 10 of our 69 recipes with beef have it, 7.5 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 5 of our 69 recipes with beef have it, 6.7 times as often as by chance
-- **[pork](../ingredients/pork.md)**: 4 of our 69 recipes with beef have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 3 of our 69 recipes with beef have it, 6.1 times as often as by chance
-- **[chives](../ingredients/chives.md)**: 3 of our 69 recipes with beef have it, 6.1 times as often as by chance
+- **[mutton](../ingredients/mutton.md)**: 4 of our 85 recipes with beef have it, 39.9 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 7 of our 85 recipes with beef have it, 17.5 times as often as by chance
+- **[wine](../ingredients/wine.md)**: 3 of our 85 recipes with beef have it, 13.6 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 14 of our 85 recipes with beef have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[berbere](../ingredients/berbere.md)**: 5 of our 85 recipes with beef have it, 11.3 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 5 of our 85 recipes with beef have it, 9.2 times as often as by chance
+- **[lard](../ingredients/lard.md)**: 3 of our 85 recipes with beef have it, 7.1 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 10 of our 85 recipes with beef have it, 6.9 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 5 of our 85 recipes with beef have it, 6.2 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 12 of our 85 recipes with beef have it, 6.2 times as often as by chance
+- **[pork](../ingredients/pork.md)**: 5 of our 85 recipes with beef have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 3 of our 85 recipes with beef have it, 5.8 times as often as by chance
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[madeira](../ingredients/madeira.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[gravy](../ingredients/gravy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[gravy](../ingredients/gravy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -44,9 +44,10 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Beef), CC B
 
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 5 of 36 recipes
-- [austrian](../cuisines/austrian.md): in 3 of 32 recipes
-- [japanese](../cuisines/japanese.md): in 3 of 38 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 5 of 39 recipes
+- [dutch](../cuisines/dutch.md): in 5 of 50 recipes
+- [austrian](../cuisines/austrian.md): in 3 of 35 recipes
+- [japanese](../cuisines/japanese.md): in 3 of 40 recipes
 - [nigerian](../cuisines/nigerian.md): in 7 of 152 recipes
 
 ## Nutrition per 100 g
@@ -93,16 +94,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_861](http://aims.fao.org/aos/agrovoc/c_861) · [Britannica topic/beef](https://www.britannica.com/topic/beef)
 
-## Recipes (69)
+## Recipes (85)
 
+- [Tartaartje](../../catalogue/recipes/nl/tartaartje.md)
 - [Confederate Cush](../../catalogue/recipes/c/confederate-cush.md)
+- [Barreado](../../catalogue/recipes/nl/barreado.md)
 - [Beef Gravy Soup](../../catalogue/recipes/b/beef-gravy-soup.md)
 - [Ager Soup](../../catalogue/recipes/a/ager-soup.md)
 - [Ashwe Soup](../../catalogue/recipes/a/ashwe-soup.md)
 - [Ata Ekuru (Ekuru Sauce)](../../catalogue/recipes/a/ata-ekuru-ekuru-sauce.md)
 - [Buuz (Mongolian Meat Dumplings)](../../catalogue/recipes/b/buuz-mongolian-meat-dumplings.md)
-- [Miyan Ridi (Nigerian Sesame Soup)](../../catalogue/recipes/m/miyan-ridi-nigerian-sesame-soup.md)
-- [Superkanja (Gambian Okra Stew)](../../catalogue/recipes/s/superkanja-gambian-okra-stew.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

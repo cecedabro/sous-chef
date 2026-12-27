@@ -42,7 +42,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Emmental_Ch
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 463 recipes
+- [american](../cuisines/american.md): in 3 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -89,7 +89,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/Emmentaler](https://www.britannica.com/topic/Emmentaler)
 
-## Recipes (8)
+## Recipes (9)
 
 - [Cheese Spaetzle](../../catalogue/recipes/c/cheese-spaetzle.md)
 - [Monte Cristo Sandwich](../../catalogue/recipes/m/monte-cristo-sandwich.md)

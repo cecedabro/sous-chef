@@ -16,14 +16,15 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 19 recipes with lard have it, 6.9 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 4 of our 19 recipes with lard have it, 5.7 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 4 of our 19 recipes with lard have it, 3.5 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 13 of our 19 recipes with lard have it, 3.5 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 7 of our 19 recipes with lard have it, 3.3 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 3 of our 19 recipes with lard have it, 2.5 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 19 recipes with lard have it, 2.5 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 19 recipes with lard have it, 2.1 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 3 of our 21 recipes with lard have it, 7.1 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 21 recipes with lard have it, 5.9 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 4 of our 21 recipes with lard have it, 5.3 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 4 of our 21 recipes with lard have it, 3.6 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 14 of our 21 recipes with lard have it, 3.4 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 7 of our 21 recipes with lard have it, 3.0 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 21 recipes with lard have it, 2.3 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 3 of our 21 recipes with lard have it, 2.1 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 21 recipes with lard have it, 1.9 times as often as by chance
 - **[masa harina](../ingredients/masa-harina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[pasilla chile](../ingredients/pasilla-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -84,16 +85,16 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 [Britannica topic/lard](https://www.britannica.com/topic/lard)
 
-## Recipes (19)
+## Recipes (21)
 
 - [Fried Potato Slices](../../catalogue/recipes/f/fried-potato-slices.md)
 - [Holzknechtnocken (Austrian Boiled Dumplings)](../../catalogue/recipes/h/holzknechtnocken-austrian-boiled-dumplings.md)
 - [Hot Water Crust Pastry](../../catalogue/recipes/h/hot-water-crust-pastry.md)
+- [Barreado](../../catalogue/recipes/nl/barreado.md)
 - [Traditional Pie Crust](../../catalogue/recipes/t/traditional-pie-crust.md)
 - [Baking Powder Biscuits](../../catalogue/recipes/b/baking-powder-biscuits.md)
 - [Dinuguan (Pork Blood Stew)](../../catalogue/recipes/d/dinuguan-pork-blood-stew.md)
 - [Homemade Wheat Tortillas](../../catalogue/recipes/h/homemade-wheat-tortillas.md)
-- [Bizcochito (Cinnamon Anise Cookies) I](../../catalogue/recipes/b/bizcochito-cinnamon-anise-cookies-i.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

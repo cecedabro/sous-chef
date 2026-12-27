@@ -16,13 +16,14 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 5 recipes with greek yogurt have it, 4.0 times as often as by chance
 - **[stevia sweetener](../ingredients/stevia-sweetener.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[naan](../ingredients/naan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sweetener](../ingredients/sweetener.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[tzatziki](../ingredients/tzatziki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[chia seed](../ingredients/chia-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -62,8 +63,11 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (2)
+## Recipes (5)
 
+- [Yoghurt met honing en walnoten](../../catalogue/recipes/nl/yoghurt-met-honing-en-walnoten.md)
+- [Tzatziki](../../catalogue/recipes/nl/tzatziki.md)
+- [Paprika-komkommersalade](../../catalogue/recipes/nl/paprika-komkommersalade.md)
 - [Spinach Fritters](../../catalogue/recipes/s/spinach-fritters.md)
 - [Murghi Korma (Chicken Korma)](../../catalogue/recipes/m/murghi-korma-chicken-korma.md)
 

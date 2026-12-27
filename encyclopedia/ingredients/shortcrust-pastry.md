@@ -17,14 +17,14 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[wine](../ingredients/wine.md)**: 3 of our 14 recipes with shortcrust pastry have it, 112.5 times as often as by chance
-- **[cider](../ingredients/cider.md)**: 3 of our 14 recipes with shortcrust pastry have it, 112.5 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 14 recipes with shortcrust pastry have it, 43.7 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 7 of our 14 recipes with shortcrust pastry have it, 13.5 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 14 recipes with shortcrust pastry have it, 13.1 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 14 recipes with shortcrust pastry have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 14 recipes with shortcrust pastry have it, 3.9 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 14 recipes with shortcrust pastry have it, 3.4 times as often as by chance
+- **[cider](../ingredients/cider.md)**: 3 of our 14 recipes with shortcrust pastry have it, 129.8 times as often as by chance
+- **[wine](../ingredients/wine.md)**: 3 of our 14 recipes with shortcrust pastry have it, 82.6 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 14 recipes with shortcrust pastry have it, 37.8 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 7 of our 14 recipes with shortcrust pastry have it, 12.3 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 14 recipes with shortcrust pastry have it, 11.5 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 14 recipes with shortcrust pastry have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 14 recipes with shortcrust pastry have it, 4.4 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 14 recipes with shortcrust pastry have it, 3.5 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 6 of our 14 recipes with shortcrust pastry have it, 2.2 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 3 of our 14 recipes with shortcrust pastry have it, 1.9 times as often as by chance
 - **[single cream](../ingredients/single-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

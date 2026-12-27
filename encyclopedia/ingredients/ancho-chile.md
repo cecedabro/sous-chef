@@ -12,8 +12,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[oregano](../ingredients/oregano.md)**: 3 of our 4 recipes with ancho chile have it, 27.3 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 3 of our 4 recipes with ancho chile have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[oregano](../ingredients/oregano.md)**: 3 of our 4 recipes with ancho chile have it, 26.1 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 3 of our 4 recipes with ancho chile have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[plantain](../ingredients/plantain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[masa harina](../ingredients/masa-harina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

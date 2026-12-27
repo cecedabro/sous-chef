@@ -14,6 +14,21 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - If they are dried brown bean: soak 6 hours, new water, boil 30 minutes ([EFSA](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa))
 
+## Goes with
+
+- **[leek](../ingredients/leek.md)**: 4 of our 10 recipes with brown bean have it, 25.3 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 10 recipes with brown bean have it, 13.1 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 10 recipes with brown bean have it, 12.6 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 3 of our 10 recipes with brown bean have it, 11.5 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 10 recipes with brown bean have it, 11.4 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 4 of our 10 recipes with brown bean have it, 9.5 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 4 of our 10 recipes with brown bean have it, 5.9 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 10 recipes with brown bean have it, 1.7 times as often as by chance
+
+## Cuisines that use it most
+
+- [mexican](../cuisines/mexican.md): in 4 of 68 recipes
+
 ## Nutrition per 100 g
 
 Beans, brown, uncooked (raw; same food).
@@ -54,10 +69,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (2)
+## Recipes (10)
 
+- [Bruine bonen met rijst](../../catalogue/recipes/nl/bruine-bonen-met-rijst.md)
 - [Bean Balls](../../catalogue/recipes/b/bean-balls.md)
-- [Brown Bean Stew](../../catalogue/recipes/b/brown-bean-stew.md)
+- [Mexicaanse bonenschotel](../../catalogue/recipes/nl/mexicaanse-bonenschotel.md)
+- [Bruinebonenprut](../../catalogue/recipes/nl/bruinebonenprut.md)
+- [Burrito](../../catalogue/recipes/nl/burrito.md)
+- [Bruinebonen-wortelsoep](../../catalogue/recipes/nl/bruinebonen-wortelsoep.md)
+- [Bruinebonensoep](../../catalogue/recipes/nl/bruinebonensoep.md)
+- [Chili con carne](../../catalogue/recipes/nl/chili-con-carne.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

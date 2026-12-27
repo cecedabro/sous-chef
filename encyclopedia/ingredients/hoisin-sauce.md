@@ -22,18 +22,18 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 4 of our 15 recipes with hoisin sauce have it, 98.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 73.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 43.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 24.5 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 15 recipes with hoisin sauce have it, 16.0 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 15 recipes with hoisin sauce have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 15 recipes with hoisin sauce have it, 8.9 times as often as by chance
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 4 of our 15 recipes with hoisin sauce have it, 113.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 84.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 49.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 25.7 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 3 of our 15 recipes with hoisin sauce have it, 16.3 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 15 recipes with hoisin sauce have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 15 recipes with hoisin sauce have it, 9.7 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 4 of our 15 recipes with hoisin sauce have it, 7.9 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 5 of our 15 recipes with hoisin sauce have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[honey](../ingredients/honey.md)**: 4 of our 15 recipes with hoisin sauce have it, 7.1 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 15 recipes with hoisin sauce have it, 6.8 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 15 recipes with hoisin sauce have it, 5.8 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 15 recipes with hoisin sauce have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[cloves](../ingredients/cloves.md)**: 3 of our 15 recipes with hoisin sauce have it, 6.5 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 15 recipes with hoisin sauce have it, 6.2 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 15 recipes with hoisin sauce have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[plum sauce](../ingredients/plum-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
@@ -60,7 +60,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Hoisin_Sauc
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 4 of 29 recipes
+- [chinese](../cuisines/chinese.md): in 4 of 35 recipes
 
 ## Nutrition per 100 g
 

@@ -20,8 +20,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[sushi rice](../ingredients/sushi-rice.md)**: 3 of our 3 recipes with wasabi have it, 734.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[nori](../ingredients/nori.md)**: 3 of our 3 recipes with wasabi have it, 524.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[sushi rice](../ingredients/sushi-rice.md)**: 3 of our 5 recipes with wasabi have it, 508.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[nori](../ingredients/nori.md)**: 3 of our 5 recipes with wasabi have it, 363.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[pickled ginger](../ingredients/pickled-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[eel](../ingredients/eel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[tobiko](../ingredients/tobiko.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
@@ -31,9 +31,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[black sesame seed](../ingredients/black-sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[bonito flakes](../ingredients/bonito-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[tuna](../ingredients/tuna.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 
 ## Instead of it
 
@@ -74,10 +74,12 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [GBIF 5375216](https://www.gbif.org/species/5375216) · [NCBI taxonomy 75806](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=75806) · [World Flora Online wfo-0000683668](https://www.worldfloraonline.org/taxon/wfo-0000683668)
 
-## Recipes (3)
+## Recipes (5)
 
 - [Nigiri Sushi](../../catalogue/recipes/n/nigiri-sushi.md)
+- [Mousse voor zalmtartaar](../../catalogue/recipes/nl/mousse-voor-zalmtartaar.md)
 - [Makizushi (Maki Roll)](../../catalogue/recipes/m/makizushi-maki-roll.md)
+- [California Roll](../../catalogue/recipes/nl/california-roll.md)
 - [Stewed Vegan Maki](../../catalogue/recipes/s/stewed-vegan-maki.md)
 
 ---

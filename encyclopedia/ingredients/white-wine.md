@@ -25,18 +25,18 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[risotto rice](../ingredients/risotto-rice.md)**: 6 of our 67 recipes with white wine have it, 32.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[linguine](../ingredients/linguine.md)**: 3 of our 67 recipes with white wine have it, 20.6 times as often as by chance
-- **[crème fraîche](../ingredients/creme-fraiche.md)**: 3 of our 67 recipes with white wine have it, 15.0 times as often as by chance
-- **[shallot](../ingredients/shallot.md)**: 12 of our 67 recipes with white wine have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[pasta](../ingredients/pasta.md)**: 3 of our 67 recipes with white wine have it, 6.6 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 5 of our 67 recipes with white wine have it, 5.4 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 7 of our 67 recipes with white wine have it, 5.3 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 9 of our 67 recipes with white wine have it, 5.1 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 67 recipes with white wine have it, 5.0 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 11 of our 67 recipes with white wine have it, 4.4 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 8 of our 67 recipes with white wine have it, 4.3 times as often as by chance
-- **[dill](../ingredients/dill.md)**: 3 of our 67 recipes with white wine have it, 4.2 times as often as by chance
+- **[risotto rice](../ingredients/risotto-rice.md)**: 6 of our 79 recipes with white wine have it, 32.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[linguine](../ingredients/linguine.md)**: 3 of our 79 recipes with white wine have it, 20.1 times as often as by chance
+- **[scallop](../ingredients/scallop.md)**: 3 of our 79 recipes with white wine have it, 17.9 times as often as by chance
+- **[shallot](../ingredients/shallot.md)**: 14 of our 79 recipes with white wine have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[crème fraîche](../ingredients/creme-fraiche.md)**: 4 of our 79 recipes with white wine have it, 7.7 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 10 of our 79 recipes with white wine have it, 5.5 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 79 recipes with white wine have it, 4.6 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 9 of our 79 recipes with white wine have it, 4.5 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 7 of our 79 recipes with white wine have it, 4.4 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 3 of our 79 recipes with white wine have it, 4.2 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 13 of our 79 recipes with white wine have it, 4.2 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 11 of our 79 recipes with white wine have it, 4.2 times as often as by chance
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
@@ -55,8 +55,8 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 8 of 77 recipes
-- [italian](../cuisines/italian.md): in 10 of 138 recipes
+- [french](../cuisines/french.md): in 11 of 94 recipes
+- [italian](../cuisines/italian.md): in 11 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -100,16 +100,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (67)
+## Recipes (79)
 
+- [Sabayon](../../catalogue/recipes/nl/sabayon.md)
+- [Risotto](../../catalogue/recipes/nl/risotto.md)
 - [Angels on Horseback (Bacon-wrapped Oysters)](../../catalogue/recipes/a/angels-on-horseback-bacon-wrapped-oysters.md)
 - [Risotto (Basic)](../../catalogue/recipes/r/risotto-basic.md)
+- [Kandeel](../../catalogue/recipes/nl/kandeel.md)
+- [Oesterveloutésoep](../../catalogue/recipes/nl/oesterveloutesoep.md)
 - [Sailor's Sauce (Hartshorne)](../../catalogue/recipes/s/sailor-s-sauce-hartshorne.md)
 - [Beurre Blanc](../../catalogue/recipes/b/beurre-blanc.md)
-- [Firecracker Ribs](../../catalogue/recipes/f/firecracker-ribs.md)
-- [Microwaved Artichoke](../../catalogue/recipes/m/microwaved-artichoke.md)
-- [Risotto II](../../catalogue/recipes/r/risotto-ii.md)
-- [Steamed Artichoke](../../catalogue/recipes/s/steamed-artichoke.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

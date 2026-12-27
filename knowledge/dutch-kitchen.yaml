@@ -1,0 +1,60 @@
+# The words of a Dutch recipe, so the app can read one. Used by engine/dutch.py and pipeline/dutchcookbook.py.
+# units: what a Dutch word is in the English kitchen of engine/amounts.py.
+units: {el: tablespoon, eetl: tablespoon, eetlepel: tablespoon, eetlepels: tablespoon, tl: teaspoon, theel: teaspoon, theelepel: teaspoon, theelepels: teaspoon, theelepeltje: teaspoon, deciliter: dl, centiliter: cl, milliliter: ml,
+  gr: g, kilo: kg, kilogram: kg, teen: clove, tenen: clove, teentje: clove, teentjes: clove, plak: slice, plakken: slice, plakje: slice, plakjes: slice, sneetje: slice, sneetjes: slice, snee: slice, sneeën: slice, stengel: stalk, stengels: stalk,
+  blaadje: leaf, blaadjes: leaf, blik: can, blikje: can, blikjes: can, blikken: can, klein: small, kleine: small, middelgrote: medium, middelgroot: medium, grote: large, groot: large, flinke: large,
+  zakje: bag, zakjes: bag, zak: bag, pak: package, pakje: package, pakjes: package, bosje: bunch, bos: bunch, bosjes: bunch, struik: head, krop: head, snufje: pinch, snuf: pinch, mespunt: pinch, mespuntje: pinch, scheutje: dash, scheut: dash,
+  handje: handful, handjes: handful, handvol: handful, stuk: piece, stuks: piece, stukje: piece, stukjes: piece, kopje: cup measure, kopjes: cup measure, kop: cup measure, glas: glass, glaasje: glass, pot: jar, potje: jar, potjes: jar, bakje: box, bakjes: box, takje: sprig, takjes: sprig, blokje: cube, blokjes: cube, fles: bottle, rol: package}
+numbers: {een: 1, één: 1, twee: 2, drie: 3, vier: 4, vijf: 5, zes: 6, halve: 1/2, half: 1/2, anderhalve: 1.5, anderhalf: 1.5}
+# Next to the name of a food these say nothing about which food it is.
+small words: [een, de, het, van, voor, met, zonder, wat, beetje, klein, kleine, grote, groot, middelgrote, flinke, verse, vers, ongeveer, circa, ca, eventueel, naar, smaak, liefst, fijngehakte, fijngehakt, gehakte, gesneden, fijngesneden, gesnipperd, gesnipperde, gesnipperd, fijn, grof,
+  in, plakjes, blokjes, ringen, reepjes, stukjes, stukken, partjes, geraspte, geraspt, gemalen, geperst, uitgeperst, gepeld, geschild, gewassen, ontpit, gesmolten, zachte, koude, warme, lauwe, warm, koud, optioneel, extra, om, te, bakken, invetten, bestrooien, garneren, garnering, serveren, frituren,
+  gram, ml, l, liter, dl, cl, stuk, stuks, enkele, paar, of, en, meer, minder, per, persoon, gewone, rijpe, stevige, hele, halve, half, biologische, afgestreken, volle, theelepel, eetlepel, gekneusd, hardgekookte, dunne, dikke, á, à, wel, niet, goede, kwaliteit]
+# The methods of knowledge/methods.yaml, by the beginning of a Dutch word.
+methods:
+  cut: [snij, snijd, hak, snipper, halveer, versnipper]
+  grate: [rasp]
+  peel: [schil, pel, ontpit]
+  crush: [prak, stamp, plet, kneus, vijzel]
+  blend: [pureer, mix, maal]
+  mix: [meng, vermeng, roer, schep, voeg]
+  whisk: [klop, klutst, kluts]
+  knead: [kneed]
+  wash: [was, spoel]
+  drain: [giet, zeef, uitlekken]
+  soak: [week, weken]
+  marinate: [marineer, marineren]
+  coat: [paneer, bestrijk, haal, wentel]
+  rest: [rust, rusten, rijzen]
+  chill: [koelkast, afkoelen, opstijven, invriezen]
+  boil: [kook, koken, gekookt, blancheer]
+  simmer: [sudder, stoof, stoven, pocheer, pruttelen, smoren]
+  steam: [stoom, stomen]
+  fry: [bak, fruit, frituur, braad, aanbraden, wok, roerbak]
+  bake: [oven]
+  grill: [grill, gril, rooster, barbecue]
+  caramelise: [karamelliseer, karamelliseren]
+  reduce: [inkoken, indikken]
+  melt: [smelt]
+# The categories of the Dutch cookbook, as the English one names them (knowledge/meals.yaml). What is not here is dinner.
+categories: {soeprecept: Soup recipes, 'cake, gebak en taart': Cake recipes, dessert: Dessert recipes, nagerecht: Dessert recipes, saus: Sauce recipes, drank: Beverage recipes, cocktail: Cocktail recipes, broodrecept: Bread recipes, broodrecept - zelf brood maken: Bread recipes, broodbeleg: Condiment recipes, snack: Snack recipes,
+  bijgerecht: Side dish recipes, voorgerecht: Appetizer recipes, koekjes: Cookie recipes, kruiden en specerijen: Spice mix recipes, smaakmaker: Condiment recipes, saladerecept: Salad recipes, vleesrecept: Meat recipes, kiprecept: Chicken recipes, vis- of zeevruchtrecept: Seafood recipes, groentenrecept: Vegetable recipes, rijstrecept: Rice recipes,
+  pastarecept: Pasta recipes, aardappelrecept: Potato recipes, stamppot: Potato recipes, stoofpot: Stew recipes, eierrecept: Egg recipes, peulvruchtrecept: Bean recipes, vegetarisch recept: Vegetarian recipes, fruitrecept: Fruit dessert recipes, appelrecept: Apple recipes, feestdagrecept: Dessert recipes, borrelhapje: Snack recipes, ontbijt: Breakfast recipes, ontbijtrecept: Breakfast recipes, jam: Jam recipes}
+cuisines: {nederlandse: dutch, griekse: greek, franse: french, ethiopische: ethiopian, thaise: thai, duitse: german, italiaanse: italian, mexicaanse: mexican, indische: indonesian, indonesische: indonesian, surinaamse: surinamese, belgische: belgian, vlaamse: belgian, spaanse: spanish, turkse: turkish, marokkaanse: moroccan, chinese: chinese, japanse: japanese,
+  indiase: indian, poolse: polish, oostenrijkse: austrian, engelse: british, britse: british, amerikaanse: american, hongaarse: hungarian, russische: russian, joodse: jewish, jiddische: jewish, zwitserse: swiss, portugese: portuguese, oekraïense: ukrainian, tsjechische: czech}
+# Any of these inside a word: the app then treats the dish as "may have it" for somebody with this allergy. Too many on purpose.
+allergens:
+  gluten: [bloem, brood, meel, pasta, macaroni, spaghetti, lasagne, mie, noedel, beschuit, deeg, bier, couscous, bulgur, koek, biscuit, paneer, tarwe, rogge, gerst, haver, griesmeel, wafel, croissant, pannenkoek, cake, taart, vla, bami, seitan]
+  milk: [melk, kaas, boter, room, yoghurt, kwark, vla, parmez, mozzarella, mascarpone, ricotta, feta, chocola, roux]
+  egg: [eier, eiwit, eigeel, mayonaise, advocaat, omelet, meringue, mie, bami]
+  fish: [vis, zalm, tonijn, haring, ansjovis, kabeljauw, makreel, forel, paling, schol, worcester]
+  crustacean: [garna, krab, kreeft, trassi, kroepoek]
+  mollusc: [mossel, oester, inktvis, octopus, schelp, slak]
+  peanut: [pinda, saté, sate, satésaus]
+  nut: [noot, noten, amandel, hazel, cashew, pistache, spijs, marsepein, pesto, nougat, praline, pecan]
+  soy: [soja, ketjap, tofu, tahoe, tempé, tempe, taugé, miso]
+  celery: [selder, bouillon, fond, jus]
+  mustard: [mosterd, mayonaise, piccalilly]
+  sesame: [sesam, tahin, hummus, hoemoes]
+  sulphite: [wijn, azijn, rozijn, abrikoz, krent, port, sherry]
+  lupin: [lupine]

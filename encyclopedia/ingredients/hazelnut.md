@@ -26,12 +26,13 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 9 recipes with hazelnut have it, 55.7 times as often as by chance
-- **[egg white](../ingredients/egg-white.md)**: 3 of our 9 recipes with hazelnut have it, 17.5 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 9 recipes with hazelnut have it, 10.5 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 3 of our 9 recipes with hazelnut have it, 3.0 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 3 of our 9 recipes with hazelnut have it, 1.7 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 3 of our 9 recipes with hazelnut have it, 1.7 times as often as by chance
+- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 12 recipes with hazelnut have it, 48.2 times as often as by chance
+- **[egg white](../ingredients/egg-white.md)**: 3 of our 12 recipes with hazelnut have it, 14.1 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 12 recipes with hazelnut have it, 10.8 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 12 recipes with hazelnut have it, 3.1 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 3 of our 12 recipes with hazelnut have it, 2.2 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 5 of our 12 recipes with hazelnut have it, 2.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 5 of our 12 recipes with hazelnut have it, 2.1 times as often as by chance
 - **[chocolate hazelnut spread](../ingredients/chocolate-hazelnut-spread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[brazil nut](../ingredients/brazil-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -93,16 +94,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/European-filbert](https://www.britannica.com/plant/European-filbert) · [GBIF 2875979](https://www.gbif.org/species/2875979) · [NCBI taxonomy 13451](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=13451) · [Plants For A Future Corylus avellana](https://pfaf.org/user/Plant.aspx?LatinName=Corylus%20avellana) · [World Flora Online wfo-0000925259](https://www.worldfloraonline.org/taxon/wfo-0000925259)
 
-## Recipes (9)
+## Recipes (12)
 
 - [Hazelnut Meringue](../../catalogue/recipes/h/hazelnut-meringue.md)
+- [Hazelnootpasta](../../catalogue/recipes/nl/hazelnootpasta.md)
 - [Soft Boiled Meringues](../../catalogue/recipes/s/soft-boiled-meringues.md)
 - [Zimtsterne (German Cinnamon Star Cookies)](../../catalogue/recipes/z/zimtsterne-german-cinnamon-star-cookies.md)
 - [Passover Hazelnut Chocolate Loaf](../../catalogue/recipes/p/passover-hazelnut-chocolate-loaf.md)
+- [Fryske dúmkes](../../catalogue/recipes/nl/fryske-dumkes.md)
 - [Puff Pastry with Nuts and Whipped Cream (Om Ali)](../../catalogue/recipes/p/puff-pastry-with-nuts-and-whipped-cream-om-ali.md)
 - [Xató (Catalan Endives and Fish)](../../catalogue/recipes/x/xato-catalan-endives-and-fish.md)
-- [Nuremberg Gingerbread](../../catalogue/recipes/n/nuremberg-gingerbread.md)
-- [Nutella Crepes](../../catalogue/recipes/n/nutella-crepes.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

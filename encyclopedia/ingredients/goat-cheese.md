@@ -29,8 +29,8 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Goes with
 
-- **[basil](../ingredients/basil.md)**: 3 of our 4 recipes with goat cheese have it, 30.6 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 4 recipes with goat cheese have it, 6.4 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 3 of our 4 recipes with goat cheese have it, 28.4 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 4 recipes with goat cheese have it, 6.7 times as often as by chance
 - **[balsamic glaze](../ingredients/balsamic-glaze.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[mixed salad greens](../ingredients/mixed-salad-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

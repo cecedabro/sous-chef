@@ -16,23 +16,23 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[asafoetida](../ingredients/asafoetida.md)**: 5 of our 14 recipes with fenugreek have it, 48.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 14 recipes with fenugreek have it, 25.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 14 recipes with fenugreek have it, 24.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[chile powder](../ingredients/chile-powder.md)**: 6 of our 14 recipes with fenugreek have it, 20.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[turmeric](../ingredients/turmeric.md)**: 7 of our 14 recipes with fenugreek have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 14 recipes with fenugreek have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 4 of our 14 recipes with fenugreek have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 14 recipes with fenugreek have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[tomato](../ingredients/tomato.md)**: 4 of our 14 recipes with fenugreek have it, 3.5 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 3 of our 14 recipes with fenugreek have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 14 recipes with fenugreek have it, 2.4 times as often as by chance
+- **[asafoetida](../ingredients/asafoetida.md)**: 5 of our 15 recipes with fenugreek have it, 52.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 15 recipes with fenugreek have it, 26.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 15 recipes with fenugreek have it, 25.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[chile powder](../ingredients/chile-powder.md)**: 7 of our 15 recipes with fenugreek have it, 24.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[turmeric](../ingredients/turmeric.md)**: 7 of our 15 recipes with fenugreek have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 15 recipes with fenugreek have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 4 of our 15 recipes with fenugreek have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[cilantro](../ingredients/cilantro.md)**: 3 of our 15 recipes with fenugreek have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cumin](../ingredients/cumin.md)**: 3 of our 15 recipes with fenugreek have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[tomato](../ingredients/tomato.md)**: 4 of our 15 recipes with fenugreek have it, 3.0 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 15 recipes with fenugreek have it, 2.2 times as often as by chance
 - **[nigella](../ingredients/nigella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
 - **[urad dal](../ingredients/urad-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
 - **[tamarind paste](../ingredients/tamarind-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
-- **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
+- **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 2 of our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[jaggery](../ingredients/jaggery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[ajwain](../ingredients/ajwain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -51,7 +51,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Awaze](../mixes/w-awaze.md), [Berbere](../mixes/w-berbere.md), [Curry powder](../mixes/w-curry-powder.md), [Hawaij](../mixes/w-hawaij.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Panch phoron](../mixes/w-panch-phoron.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Vadouvan](../mixes/w-vadouvan.md)
+[Awaze](../mixes/w-awaze.md), [Berbere](../mixes/nl-berbere.md), [Berbere](../mixes/w-berbere.md), [Curry powder](../mixes/w-curry-powder.md), [Hawaij](../mixes/w-hawaij.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Panch phoron](../mixes/w-panch-phoron.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Vadouvan](../mixes/w-vadouvan.md)
 
 ## Choosing and keeping
 
@@ -61,7 +61,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fenugreek),
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 7 of 180 recipes
+- [indian](../cuisines/indian.md): in 7 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -103,16 +103,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/fenugreek](https://www.britannica.com/plant/fenugreek) · [GBIF 5360475](https://www.gbif.org/species/5360475) · [NCBI taxonomy 78534](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=78534) · [World Flora Online wfo-0000212944](https://www.worldfloraonline.org/taxon/wfo-0000212944)
 
-## Recipes (14)
+## Recipes (15)
 
 - [Idli (Steamed Rice and Black Gram Bread)](../../catalogue/recipes/i/idli-steamed-rice-and-black-gram-bread.md)
 - [Ghee III](../../catalogue/recipes/g/ghee-iii.md)
 - [Dosa II](../../catalogue/recipes/d/dosa-ii.md)
 - [Lemon Pickle I](../../catalogue/recipes/l/lemon-pickle-i.md)
+- [Berbere](../../catalogue/recipes/nl/berbere.md)
 - [Lemon Pickle II](../../catalogue/recipes/l/lemon-pickle-ii.md)
 - [Hilbah (Fenugreek Condiment)](../../catalogue/recipes/h/hilbah-fenugreek-condiment.md)
 - [Pulikkachal (Tamil Spiced Tamarind Paste)](../../catalogue/recipes/p/pulikkachal-tamil-spiced-tamarind-paste.md)
-- [Chukauni (Nepalese Potato Salad)](../../catalogue/recipes/c/chukauni-nepalese-potato-salad.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

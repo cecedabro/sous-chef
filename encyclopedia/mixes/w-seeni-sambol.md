@@ -8,9 +8,9 @@ Source: [Seeni sambol](../../catalogue/mixes/seeni-sambol.md). A script picked t
 
 - [Curry paste](../mixes/w-curry-paste.md): shares onion, tamarind, lemongrass, cinnamon, cardamom, cloves
 - [Mitmita](../mixes/w-mitmita.md): shares salt, cinnamon, cardamom, cloves
+- [Niter kibbeh](../mixes/nl-niter-kibbeh.md): shares onion, cinnamon, cardamom, cloves
 - [Thuna paha](../mixes/w-thuna-paha.md): shares curry leaf, cinnamon, cardamom, cloves
-- [Garam masala](../mixes/w-garam-masala.md): shares cinnamon, cardamom, cloves
-- [Mixed spice](../mixes/w-mixed-spice.md): shares cinnamon, cardamom, cloves
+- [Berbere](../mixes/nl-berbere.md): shares salt, cinnamon, cardamom
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

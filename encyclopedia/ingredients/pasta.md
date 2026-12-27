@@ -29,21 +29,22 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[pea](../ingredients/pea.md)**: 3 of our 25 recipes with pasta have it, 9.2 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 5 of our 25 recipes with pasta have it, 8.0 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 3 of our 25 recipes with pasta have it, 7.3 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 3 of our 25 recipes with pasta have it, 6.6 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 4 of our 25 recipes with pasta have it, 6.5 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 25 recipes with pasta have it, 4.4 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 25 recipes with pasta have it, 3.6 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 3 of our 25 recipes with pasta have it, 3.6 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 5 of our 25 recipes with pasta have it, 3.3 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 25 recipes with pasta have it, 3.2 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 9 of our 25 recipes with pasta have it, 2.3 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 38 recipes with pasta have it, 15.2 times as often as by chance
+- **[pea](../ingredients/pea.md)**: 4 of our 38 recipes with pasta have it, 8.0 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 7 of our 38 recipes with pasta have it, 7.0 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 6 of our 38 recipes with pasta have it, 6.0 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 38 recipes with pasta have it, 5.9 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 5 of our 38 recipes with pasta have it, 5.8 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 5 of our 38 recipes with pasta have it, 5.2 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 5 of our 38 recipes with pasta have it, 5.0 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 3 of our 38 recipes with pasta have it, 4.2 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 38 recipes with pasta have it, 3.8 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 38 recipes with pasta have it, 3.4 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 15 of our 38 recipes with pasta have it, 2.6 times as often as by chance
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 4 of 138 recipes
+- [italian](../cuisines/italian.md): in 13 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -89,16 +90,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/pasta](https://www.britannica.com/topic/pasta)
 
-## Recipes (25)
+## Recipes (38)
 
+- [Pasta met kip](../../catalogue/recipes/nl/pasta-met-kip.md)
+- [Pesto pasta](../../catalogue/recipes/nl/pesto-pasta.md)
+- [Pastasalade](../../catalogue/recipes/nl/pastasalade.md)
 - [Pasta alla Gricia (Pasta with Guanciale)](../../catalogue/recipes/p/pasta-alla-gricia-pasta-with-guanciale.md)
 - [Carbonara Pasta](../../catalogue/recipes/c/carbonara-pasta.md)
 - [Fried Pasta](../../catalogue/recipes/f/fried-pasta.md)
+- [Pasta met simpele groentensaus](../../catalogue/recipes/nl/pasta-met-simpele-groentensaus.md)
 - [Pasta Romanov](../../catalogue/recipes/p/pasta-romanov.md)
-- [Quick Baked Beef-Pasta Dish](../../catalogue/recipes/q/quick-baked-beef-pasta-dish.md)
-- [Cheesy Chicken Pasta](../../catalogue/recipes/c/cheesy-chicken-pasta.md)
-- [Macaroni and Cheese (Microwaved)](../../catalogue/recipes/m/macaroni-and-cheese-microwaved.md)
-- [Mascarpone Mac 'n Cheese](../../catalogue/recipes/m/mascarpone-mac-n-cheese.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

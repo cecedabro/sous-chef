@@ -16,13 +16,13 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[asafoetida](../ingredients/asafoetida.md)**: 3 of our 9 recipes with urad dal have it, 45.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 9 recipes with urad dal have it, 38.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 9 recipes with urad dal have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[rice](../ingredients/rice.md)**: 4 of our 9 recipes with urad dal have it, 11.2 times as often as by chance
+- **[asafoetida](../ingredients/asafoetida.md)**: 3 of our 9 recipes with urad dal have it, 52.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 9 recipes with urad dal have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 9 recipes with urad dal have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[rice](../ingredients/rice.md)**: 4 of our 9 recipes with urad dal have it, 10.5 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 4 of our 9 recipes with urad dal have it, 10.0 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 4 of our 9 recipes with urad dal have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[cumin](../ingredients/cumin.md)**: 3 of our 9 recipes with urad dal have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[cilantro](../ingredients/cilantro.md)**: 4 of our 9 recipes with urad dal have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[cumin](../ingredients/cumin.md)**: 3 of our 9 recipes with urad dal have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 9 recipes with urad dal have it, 3.7 times as often as by chance
 - **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.74); in 1 of our own recipes
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); not in our own recipes
@@ -39,7 +39,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 6 of 180 recipes
+- [indian](../cuisines/indian.md): in 6 of 186 recipes
 
 ## Nutrition per 100 g
 

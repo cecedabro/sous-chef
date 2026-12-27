@@ -4,7 +4,7 @@
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 4 recipes with peach nectar have it, 10.3 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 4 recipes with peach nectar have it, 11.8 times as often as by chance
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[champagne](../ingredients/champagne.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

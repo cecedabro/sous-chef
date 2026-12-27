@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[orange](../ingredients/orange.md)**: 18 of our 134 recipes with lemon have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[sparkling water](../ingredients/sparkling-water.md)**: 6 of our 134 recipes with lemon have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[mace](../ingredients/mace.md)**: 4 of our 134 recipes with lemon have it, 6.1 times as often as by chance
-- **[lime](../ingredients/lime.md)**: 8 of our 134 recipes with lemon have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[capers](../ingredients/capers.md)**: 4 of our 134 recipes with lemon have it, 5.0 times as often as by chance
-- **[tomato purée](../ingredients/tomato-puree.md)**: 4 of our 134 recipes with lemon have it, 4.8 times as often as by chance
-- **[salmon](../ingredients/salmon.md)**: 4 of our 134 recipes with lemon have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[white wine](../ingredients/white-wine.md)**: 10 of our 134 recipes with lemon have it, 4.1 times as often as by chance
-- **[mint](../ingredients/mint.md)**: 8 of our 134 recipes with lemon have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[rosemary](../ingredients/rosemary.md)**: 11 of our 134 recipes with lemon have it, 3.1 times as often as by chance
-- **[fish](../ingredients/fish.md)**: 4 of our 134 recipes with lemon have it, 3.0 times as often as by chance
-- **[dill](../ingredients/dill.md)**: 4 of our 134 recipes with lemon have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[orange](../ingredients/orange.md)**: 22 of our 167 recipes with lemon have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[orange liqueur](../ingredients/orange-liqueur.md)**: 3 of our 167 recipes with lemon have it, 12.7 times as often as by chance
+- **[whisky](../ingredients/whisky.md)**: 3 of our 167 recipes with lemon have it, 8.5 times as often as by chance
+- **[oyster](../ingredients/oyster.md)**: 3 of our 167 recipes with lemon have it, 7.6 times as often as by chance
+- **[fish stock](../ingredients/fish-stock.md)**: 3 of our 167 recipes with lemon have it, 6.9 times as often as by chance
+- **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 167 recipes with lemon have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[star anise](../ingredients/star-anise.md)**: 3 of our 167 recipes with lemon have it, 6.3 times as often as by chance
+- **[anise](../ingredients/anise.md)**: 3 of our 167 recipes with lemon have it, 5.9 times as often as by chance
+- **[tomato purée](../ingredients/tomato-puree.md)**: 5 of our 167 recipes with lemon have it, 5.1 times as often as by chance
+- **[vodka](../ingredients/vodka.md)**: 3 of our 167 recipes with lemon have it, 5.1 times as often as by chance
+- **[salmon](../ingredients/salmon.md)**: 6 of our 167 recipes with lemon have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[lime](../ingredients/lime.md)**: 10 of our 167 recipes with lemon have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[herbal tea](../ingredients/herbal-tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -37,18 +37,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[trout](../ingredients/trout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[artichoke](../ingredients/artichoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[sole](../ingredients/sole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## In threes
 
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [lemon](../ingredients/lemon.md): 8 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [lemon](../ingredients/lemon.md): 9 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [lemon](../ingredients/lemon.md): 7 recipes
 - [lemon](../ingredients/lemon.md) + [rosemary](../ingredients/rosemary.md) + [thyme](../ingredients/thyme.md): 7 recipes
 - [cumin](../ingredients/cumin.md) + [lemon](../ingredients/lemon.md) + [paprika](../ingredients/paprika.md): 6 recipes
 - [lemon](../ingredients/lemon.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 6 recipes
 - [lemon](../ingredients/lemon.md) + [parsley](../ingredients/parsley.md) + [thyme](../ingredients/thyme.md): 6 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [lemon](../ingredients/lemon.md) + [nutmeg](../ingredients/nutmeg.md): 5 recipes
 
 ## In spice mixes and flavour bases
 
@@ -62,6 +62,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lemon), CC 
 
 ## Cuisines that use it most
 
+- [spanish](../cuisines/spanish.md): in 3 of 34 recipes
 - [british](../cuisines/british.md): in 5 of 82 recipes
 
 ## Nutrition per 100 g
@@ -109,16 +110,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 9198046](https://www.gbif.org/species/9198046) · [NCBI taxonomy 2708](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2708) · [World Flora Online wfo-0001133139](https://www.worldfloraonline.org/taxon/wfo-0001133139)
 
-## Recipes (134)
+## Recipes (167)
 
 - [Pear and Almond Smoothie (Vegan)](../../catalogue/recipes/p/pear-and-almond-smoothie-vegan.md)
 - [Pan-Fried White Brined Cheese (Saganaki)](../../catalogue/recipes/p/pan-fried-white-brined-cheese-saganaki.md)
 - [Preserved Lemon](../../catalogue/recipes/p/preserved-lemon.md)
 - [Limoncello](../../catalogue/recipes/l/limoncello.md)
 - [Meringata with Ginger and Cream](../../catalogue/recipes/m/meringata-with-ginger-and-cream.md)
+- [Citroenjenever](../../catalogue/recipes/nl/citroenjenever.md)
 - [Quick Finnish Lemon Mead (Sima)](../../catalogue/recipes/q/quick-finnish-lemon-mead-sima.md)
 - [Adoyo (Nigerian Ogi Beverage)](../../catalogue/recipes/a/adoyo-nigerian-ogi-beverage.md)
-- [Beef Carpaccio II](../../catalogue/recipes/b/beef-carpaccio-ii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

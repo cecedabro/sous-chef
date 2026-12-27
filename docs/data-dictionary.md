@@ -10,7 +10,7 @@ sqlite3 data/knowledge.db "SELECT what, says, source_id, url FROM claim WHERE in
 
 ## source
 
-17 rows. Columns: `id`, `name`, `makers`, `url`, `licence`, `kind`, `gives`, `limits`, `retrieved`, `version`.
+18 rows. Columns: `id`, `name`, `makers`, `url`, `licence`, `kind`, `gives`, `limits`, `retrieved`, `version`.
 
 ## ingredient
 
@@ -20,7 +20,7 @@ sqlite3 data/knowledge.db "SELECT what, says, source_id, url FROM claim WHERE in
 
 SAME THING, other name. One name, one language, one ingredient.
 
-5,751 rows. Columns: `name`, `lang`, `ingredient_id`.
+5,786 rows. Columns: `name`, `lang`, `ingredient_id`.
 
 ## relation
 
@@ -48,33 +48,33 @@ No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "n
 
 ## recipe
 
-3,699 rows. Columns: `id`, `title`, `file`, `category`, `servings`, `time`, `quality`, `source_id`, `source_url`.
+4,269 rows. Columns: `id`, `title`, `file`, `category`, `servings`, `time`, `quality`, `source_id`, `source_url`, `language`.
 
 ## recipe_cuisine
 
-2,077 rows. Columns: `recipe_id`, `cuisine`.
+2,278 rows. Columns: `recipe_id`, `cuisine`.
 
 ## recipe_line
 
-32,194 rows. Columns: `recipe_id`, `pos`, `text`, `match`.
+36,891 rows. Columns: `recipe_id`, `pos`, `text`, `match`.
 
 ## recipe_line_ingredient
 
 More than one row for a line means "or": butter OR margarine.
 
-33,042 rows. Columns: `recipe_id`, `pos`, `ingredient_id`.
+37,775 rows. Columns: `recipe_id`, `pos`, `ingredient_id`.
 
 ## pairing
 
 What goes together, with the evidence kept apart per source.
 
-36,970 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`.
+37,940 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`.
 
 ## recipe_method
 
 Which cooking methods a recipe names. Found by word, see knowledge/methods.yaml.
 
-16,498 rows. Columns: `recipe_id`, `method`.
+19,257 rows. Columns: `recipe_id`, `method`.
 
 ## taste_food
 
@@ -132,11 +132,11 @@ Vegan or vegetarian, by the source. No row = unknown.
 
 Spice mixtures, marinades and flavour bases. A share only when the source gives amounts we can compare; otherwise the source only names the ingredient.
 
-138 rows. Columns: `id`, `title`, `kind`, `file`, `source_id`.
+143 rows. Columns: `id`, `title`, `kind`, `file`, `source_id`.
 
 ## mix_ingredient
 
-1,057 rows. Columns: `mix_id`, `ingredient_id`, `share`.
+1,097 rows. Columns: `mix_id`, `ingredient_id`, `share`.
 
 ## footprint_food
 

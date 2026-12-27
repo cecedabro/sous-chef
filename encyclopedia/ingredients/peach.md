@@ -24,22 +24,21 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[strawberry](../ingredients/strawberry.md)**: 3 of our 20 recipes with peach have it, 22.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[orange](../ingredients/orange.md)**: 3 of our 20 recipes with peach have it, 15.7 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 20 recipes with peach have it, 9.2 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 20 recipes with peach have it, 3.6 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 3 of our 20 recipes with peach have it, 3.4 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 20 recipes with peach have it, 2.5 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 5 of our 20 recipes with peach have it, 2.2 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 20 recipes with peach have it, 2.0 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 6 of our 20 recipes with peach have it, 1.5 times as often as by chance
+- **[strawberry](../ingredients/strawberry.md)**: 3 of our 21 recipes with peach have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[orange](../ingredients/orange.md)**: 3 of our 21 recipes with peach have it, 14.1 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 21 recipes with peach have it, 7.7 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 21 recipes with peach have it, 3.5 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 21 recipes with peach have it, 3.2 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 21 recipes with peach have it, 2.7 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 5 of our 21 recipes with peach have it, 2.1 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 21 recipes with peach have it, 1.9 times as often as by chance
 - **[dried pear](../ingredients/dried-pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); not in our own recipes
 - **[dried apple](../ingredients/dried-apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[dried fig](../ingredients/dried-fig.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[plum](../ingredients/plum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
@@ -48,7 +47,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 5 of 463 recipes
+- [american](../cuisines/american.md): in 5 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -94,7 +93,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/peach](https://www.britannica.com/plant/peach) · [GBIF 3022511](https://www.gbif.org/species/3022511) · [NCBI taxonomy 3760](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3760) · [World Flora Online wfo-0001005418](https://www.worldfloraonline.org/taxon/wfo-0001005418)
 
-## Recipes (20)
+## Recipes (21)
 
 - [Peach, Strawberry and Ice Cream Smoothie](../../catalogue/recipes/p/peach-strawberry-and-ice-cream-smoothie.md)
 - [Fruit Ice Pops](../../catalogue/recipes/f/fruit-ice-pops.md)

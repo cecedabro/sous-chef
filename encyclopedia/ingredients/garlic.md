@@ -16,23 +16,23 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[sun dried tomato](../ingredients/sun-dried-tomato.md)**: 5 of our 749 recipes with garlic have it, 4.9 times as often as by chance
-- **[squash](../ingredients/squash.md)**: 7 of our 749 recipes with garlic have it, 4.9 times as often as by chance
-- **[leg of lamb](../ingredients/leg-of-lamb.md)**: 4 of our 749 recipes with garlic have it, 4.9 times as often as by chance
-- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 749 recipes with garlic have it, 4.9 times as often as by chance
-- **[culantro](../ingredients/culantro.md)**: 4 of our 749 recipes with garlic have it, 4.9 times as often as by chance
-- **[candlenut](../ingredients/candlenut.md)**: 4 of our 749 recipes with garlic have it, 4.9 times as often as by chance
-- **[annatto](../ingredients/annatto.md)**: 5 of our 749 recipes with garlic have it, 4.9 times as often as by chance
-- **[tomatillo](../ingredients/tomatillo.md)**: 3 of our 749 recipes with garlic have it, 4.9 times as often as by chance
-- **[tiger prawn](../ingredients/tiger-prawn.md)**: 3 of our 749 recipes with garlic have it, 4.9 times as often as by chance
-- **[squid](../ingredients/squid.md)**: 3 of our 749 recipes with garlic have it, 4.9 times as often as by chance
-- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 3 of our 749 recipes with garlic have it, 4.9 times as often as by chance
-- **[shellfish stock](../ingredients/shellfish-stock.md)**: 3 of our 749 recipes with garlic have it, 4.9 times as often as by chance
+- **[tzatziki](../ingredients/tzatziki.md)**: 3 of our 854 recipes with garlic have it, 5.0 times as often as by chance
+- **[tomatillo](../ingredients/tomatillo.md)**: 3 of our 854 recipes with garlic have it, 5.0 times as often as by chance
+- **[tiger prawn](../ingredients/tiger-prawn.md)**: 3 of our 854 recipes with garlic have it, 5.0 times as often as by chance
+- **[sun dried tomato](../ingredients/sun-dried-tomato.md)**: 5 of our 854 recipes with garlic have it, 5.0 times as often as by chance
+- **[shellfish stock](../ingredients/shellfish-stock.md)**: 3 of our 854 recipes with garlic have it, 5.0 times as often as by chance
+- **[navy bean](../ingredients/navy-bean.md)**: 3 of our 854 recipes with garlic have it, 5.0 times as often as by chance
+- **[leg of lamb](../ingredients/leg-of-lamb.md)**: 4 of our 854 recipes with garlic have it, 5.0 times as often as by chance
+- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 854 recipes with garlic have it, 5.0 times as often as by chance
+- **[culantro](../ingredients/culantro.md)**: 4 of our 854 recipes with garlic have it, 5.0 times as often as by chance
+- **[candlenut](../ingredients/candlenut.md)**: 4 of our 854 recipes with garlic have it, 5.0 times as often as by chance
+- **[bitter melon](../ingredients/bitter-melon.md)**: 3 of our 854 recipes with garlic have it, 5.0 times as often as by chance
+- **[annatto](../ingredients/annatto.md)**: 5 of our 854 recipes with garlic have it, 5.0 times as often as by chance
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 14 of our own recipes
 
 ## In spice mixes and flavour bases
 
-[Adobo](../mixes/w-adobo.md), [Awaze](../mixes/w-awaze.md), [Berbere](../mixes/w-berbere.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chimichurri](../mixes/w-chimichurri.md), [Curry paste](../mixes/w-curry-paste.md), [Epis](../mixes/w-epis.md), [Firecracker Marinade](../mixes/f-firecracker-marinade.md), [Fred Steak Marinade](../mixes/f-fred-steak-marinade.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md), [Gremolata](../mixes/w-gremolata.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Kroeung](../mixes/w-kroeung.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mirepoix](../mixes/w-mirepoix.md), [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Nam phrik](../mixes/w-nam-phrik.md), [Persillade](../mixes/w-persillade.md), [Pesto](../mixes/w-pesto.md), [Pilpelchuma](../mixes/w-pilpelchuma.md), [Pistou](../mixes/w-pistou.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Sambal](../mixes/w-sambal.md), [Sesame Ginger Marinade](../mixes/s-sesame-ginger-marinade.md), [Sofrito](../mixes/w-sofrito.md), [Svan salt](../mixes/w-svan-salt.md), [Tamil Spice Mix (Milagai Podi)](../mixes/t-tamil-spice-mix-milagai-podi.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tandoori masala](../mixes/w-tandoori-masala.md), [Tatbila](../mixes/w-tatbila.md), [Vadouvan](../mixes/w-vadouvan.md)
+[Adobo](../mixes/w-adobo.md), [Awaze](../mixes/w-awaze.md), [Berbere](../mixes/w-berbere.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chimichurri](../mixes/w-chimichurri.md), [Curry paste](../mixes/w-curry-paste.md), [Epis](../mixes/w-epis.md), [Firecracker Marinade](../mixes/f-firecracker-marinade.md), [Fred Steak Marinade](../mixes/f-fred-steak-marinade.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md), [Gremolata](../mixes/w-gremolata.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Kroeung](../mixes/w-kroeung.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mirepoix](../mixes/w-mirepoix.md), [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Nam phrik](../mixes/w-nam-phrik.md), [Niter kibbeh](../mixes/nl-niter-kibbeh.md), [Persillade](../mixes/w-persillade.md), [Pesto](../mixes/w-pesto.md), [Pilpelchuma](../mixes/w-pilpelchuma.md), [Pistou](../mixes/w-pistou.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Sambal](../mixes/w-sambal.md), [Sesame Ginger Marinade](../mixes/s-sesame-ginger-marinade.md), [Sofrito](../mixes/w-sofrito.md), [Svan salt](../mixes/w-svan-salt.md), [Tamil Spice Mix (Milagai Podi)](../mixes/t-tamil-spice-mix-milagai-podi.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tandoori masala](../mixes/w-tandoori-masala.md), [Tatbila](../mixes/w-tatbila.md), [Vadouvan](../mixes/w-vadouvan.md)
 
 ## Choosing and keeping
 
@@ -42,11 +42,11 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Garlic), CC
 
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 25 of 36 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 26 of 39 recipes
 - [egyptian](../cuisines/egyptian.md): in 15 of 26 recipes
-- [spanish](../cuisines/spanish.md): in 14 of 26 recipes
-- [indonesian](../cuisines/indonesian.md): in 13 of 26 recipes
-- [thai](../cuisines/thai.md): in 14 of 36 recipes
+- [indonesian](../cuisines/indonesian.md): in 19 of 36 recipes
+- [spanish](../cuisines/spanish.md): in 15 of 34 recipes
+- [greek](../cuisines/greek.md): in 13 of 30 recipes
 
 ## Nutrition per 100 g
 
@@ -92,8 +92,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/garlic](https://www.britannica.com/plant/garlic) · [GBIF 2856681](https://www.gbif.org/species/2856681) · [NCBI taxonomy 4682](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4682) · [Plants For A Future Allium sativum](https://pfaf.org/user/Plant.aspx?LatinName=Allium%20sativum) · [World Flora Online wfo-0000757248](https://www.worldfloraonline.org/taxon/wfo-0000757248)
 
-## Recipes (749)
+## Recipes (854)
 
+- [Stoofschotel met wintergroenten](../../catalogue/recipes/nl/stoofschotel-met-wintergroenten.md)
 - [Balsamic Vinaigrette Salad Dressing](../../catalogue/recipes/b/balsamic-vinaigrette-salad-dressing.md)
 - [Confederate Cush](../../catalogue/recipes/c/confederate-cush.md)
 - [Garlic Bread](../../catalogue/recipes/g/garlic-bread.md)
@@ -101,7 +102,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Romanian Grilled Sausages (Mititei)](../../catalogue/recipes/r/romanian-grilled-sausages-mititei.md)
 - [Rosemary Garlic Oil](../../catalogue/recipes/r/rosemary-garlic-oil.md)
 - [Salsa Fresca](../../catalogue/recipes/s/salsa-fresca.md)
-- [Spicy Garlic Oil](../../catalogue/recipes/s/spicy-garlic-oil.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

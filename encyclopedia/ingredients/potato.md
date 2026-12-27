@@ -28,18 +28,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[chaat masala](../ingredients/chaat-masala.md)**: 3 of our 228 recipes with potato have it, 16.1 times as often as by chance
-- **[clam](../ingredients/clam.md)**: 5 of our 228 recipes with potato have it, 11.5 times as often as by chance
-- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 228 recipes with potato have it, 9.7 times as often as by chance
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 228 recipes with potato have it, 8.1 times as often as by chance
-- **[beetroot](../ingredients/beetroot.md)**: 4 of our 228 recipes with potato have it, 8.1 times as often as by chance
-- **[cauliflower](../ingredients/cauliflower.md)**: 7 of our 228 recipes with potato have it, 7.5 times as often as by chance
-- **[caraway](../ingredients/caraway.md)**: 6 of our 228 recipes with potato have it, 6.4 times as often as by chance
-- **[marjoram](../ingredients/marjoram.md)**: 8 of our 228 recipes with potato have it, 6.1 times as often as by chance
-- **[corned beef](../ingredients/corned-beef.md)**: 3 of our 228 recipes with potato have it, 6.0 times as often as by chance
-- **[chana dal](../ingredients/chana-dal.md)**: 3 of our 228 recipes with potato have it, 6.0 times as often as by chance
-- **[turnip](../ingredients/turnip.md)**: 5 of our 228 recipes with potato have it, 5.8 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 6 of our 228 recipes with potato have it, 5.7 times as often as by chance
+- **[chaat masala](../ingredients/chaat-masala.md)**: 4 of our 288 recipes with potato have it, 14.7 times as often as by chance
+- **[beef tallow](../ingredients/beef-tallow.md)**: 3 of our 288 recipes with potato have it, 14.7 times as often as by chance
+- **[clam](../ingredients/clam.md)**: 5 of our 288 recipes with potato have it, 10.5 times as often as by chance
+- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 288 recipes with potato have it, 8.8 times as often as by chance
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 288 recipes with potato have it, 7.4 times as often as by chance
+- **[beetroot](../ingredients/beetroot.md)**: 7 of our 288 recipes with potato have it, 6.9 times as often as by chance
+- **[caraway](../ingredients/caraway.md)**: 10 of our 288 recipes with potato have it, 6.4 times as often as by chance
+- **[turnip](../ingredients/turnip.md)**: 6 of our 288 recipes with potato have it, 5.9 times as often as by chance
+- **[brown bean](../ingredients/brown-bean.md)**: 4 of our 288 recipes with potato have it, 5.9 times as often as by chance
+- **[cauliflower](../ingredients/cauliflower.md)**: 9 of our 288 recipes with potato have it, 5.8 times as often as by chance
+- **[pork belly](../ingredients/pork-belly.md)**: 3 of our 288 recipes with potato have it, 5.5 times as often as by chance
+- **[corned beef](../ingredients/corned-beef.md)**: 3 of our 288 recipes with potato have it, 5.5 times as often as by chance
 - **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 3 of our own recipes
 - **[sorrel](../ingredients/sorrel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
@@ -47,12 +47,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [potato](../ingredients/potato.md): 20 recipes
 - [carrot](../ingredients/carrot.md) + [parsley](../ingredients/parsley.md) + [potato](../ingredients/potato.md): 18 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [potato](../ingredients/potato.md): 17 recipes
 - [carrot](../ingredients/carrot.md) + [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md): 17 recipes
+- [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md) + [tomato](../ingredients/tomato.md): 17 recipes
 - [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md) + [tomato](../ingredients/tomato.md): 16 recipes
 - [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md): 16 recipes
-- [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md) + [tomato](../ingredients/tomato.md): 16 recipes
 
 ## Choosing and keeping
 
@@ -62,11 +62,11 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Potato), CC
 
 ## Cuisines that use it most
 
-- [spanish](../cuisines/spanish.md): in 4 of 26 recipes
+- [dutch](../cuisines/dutch.md): in 17 of 50 recipes
+- [german](../cuisines/german.md): in 6 of 26 recipes
+- [spanish](../cuisines/spanish.md): in 6 of 34 recipes
 - [british](../cuisines/british.md): in 12 of 82 recipes
-- [ethiopian](../cuisines/ethiopian.md): in 5 of 36 recipes
-- [indian](../cuisines/indian.md): in 19 of 180 recipes
-- [austrian](../cuisines/austrian.md): in 3 of 32 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 5 of 39 recipes
 
 ## Nutrition per 100 g
 
@@ -112,7 +112,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/potato](https://www.britannica.com/plant/potato) · [GBIF 2930262](https://www.gbif.org/species/2930262) · [NCBI taxonomy 4113](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4113) · [World Flora Online wfo-0001031908](https://www.worldfloraonline.org/taxon/wfo-0001031908)
 
-## Recipes (228)
+## Recipes (288)
 
 - [Boiled Potatoes](../../catalogue/recipes/b/boiled-potatoes.md)
 - [Potato Snow](../../catalogue/recipes/p/potato-snow.md)
@@ -121,7 +121,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Baked Potato Halves](../../catalogue/recipes/b/baked-potato-halves.md)
 - [Baked Potatoes](../../catalogue/recipes/b/baked-potatoes.md)
 - [Lancashire Hotpot](../../catalogue/recipes/l/lancashire-hotpot.md)
-- [Potatoes Anna](../../catalogue/recipes/p/potatoes-anna.md)
+- [Gebakken aardappelen](../../catalogue/recipes/nl/gebakken-aardappelen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

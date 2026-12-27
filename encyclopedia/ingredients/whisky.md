@@ -22,6 +22,11 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
 
+## Goes with
+
+- **[ketchup](../ingredients/ketchup.md)**: 3 of our 9 recipes with whisky have it, 23.6 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 3 of our 9 recipes with whisky have it, 8.5 times as often as by chance
+
 ## Nutrition per 100 g
 
 Whisky (as-sold; same food).
@@ -67,11 +72,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/whiskey](https://www.britannica.com/topic/whiskey)
 
-## Recipes (3)
+## Recipes (9)
 
+- [Manhattan](../../catalogue/recipes/nl/manhattan.md)
+- [Saumon du Chef Léon](../../catalogue/recipes/nl/saumon-du-chef-leon.md)
 - [Boilo (Hot Spiced Citrus Whiskey)](../../catalogue/recipes/b/boilo-hot-spiced-citrus-whiskey.md)
+- [Alhambra](../../catalogue/recipes/nl/alhambra.md)
+- [Eggnog](../../catalogue/recipes/nl/eggnog.md)
 - [Rosemary and Citrus Cordial](../../catalogue/recipes/r/rosemary-and-citrus-cordial.md)
 - [Whiskey Barbecue Sauce](../../catalogue/recipes/w/whiskey-barbecue-sauce.md)
+- [Cocktailsaus](../../catalogue/recipes/nl/cocktailsaus.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

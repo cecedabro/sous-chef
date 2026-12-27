@@ -12,29 +12,33 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 4 recipes with galangal have it, 172.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
-- **[shallot](../ingredients/shallot.md)**: 4 of our 4 recipes with galangal have it, 60.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 4 recipes with galangal have it, 59.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 4 recipes with galangal have it, 20.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 7 recipes with galangal have it, 181.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[lemongrass](../ingredients/lemongrass.md)**: 4 of our 7 recipes with galangal have it, 142.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[shallot](../ingredients/shallot.md)**: 6 of our 7 recipes with galangal have it, 44.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 7 recipes with galangal have it, 35.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[turmeric](../ingredients/turmeric.md)**: 5 of our 7 recipes with galangal have it, 20.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[ginger](../ingredients/ginger.md)**: 5 of our 7 recipes with galangal have it, 16.1 times as often as by chance
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.72); in 2 of our own recipes
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.69); in 2 of our own recipes
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.67); in 2 of our own recipes
 - **[fresh turmeric](../ingredients/fresh-turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); not in our own recipes
 - **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[tamarind](../ingredients/tamarind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
-- **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
+- **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 2 of our own recipes
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
-- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[tamarind paste](../ingredients/tamarind-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[chili pepper](../ingredients/chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[chili pepper](../ingredients/chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[thai chili](../ingredients/thai-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 
 ## In threes
 
-- [galangal](../ingredients/galangal.md) + [lemongrass](../ingredients/lemongrass.md) + [shallot](../ingredients/shallot.md): 3 recipes
-- [galangal](../ingredients/galangal.md) + [lemongrass](../ingredients/lemongrass.md) + [turmeric](../ingredients/turmeric.md): 3 recipes
-- [galangal](../ingredients/galangal.md) + [red chili pepper](../ingredients/red-chili-pepper.md) + [shallot](../ingredients/shallot.md): 3 recipes
-- [galangal](../ingredients/galangal.md) + [shallot](../ingredients/shallot.md) + [turmeric](../ingredients/turmeric.md): 3 recipes
+- [galangal](../ingredients/galangal.md) + [shallot](../ingredients/shallot.md) + [turmeric](../ingredients/turmeric.md): 5 recipes
+- [galangal](../ingredients/galangal.md) + [ginger](../ingredients/ginger.md) + [shallot](../ingredients/shallot.md): 4 recipes
+- [galangal](../ingredients/galangal.md) + [ginger](../ingredients/ginger.md) + [turmeric](../ingredients/turmeric.md): 4 recipes
+- [galangal](../ingredients/galangal.md) + [lemongrass](../ingredients/lemongrass.md) + [shallot](../ingredients/shallot.md): 4 recipes
+- [galangal](../ingredients/galangal.md) + [lemongrass](../ingredients/lemongrass.md) + [turmeric](../ingredients/turmeric.md): 4 recipes
+- [galangal](../ingredients/galangal.md) + [ginger](../ingredients/ginger.md) + [kaffir lime leaf](../ingredients/kaffir-lime-leaf.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -50,17 +54,20 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Galangal), 
 
 ## Cuisines that use it most
 
-- [indonesian](../cuisines/indonesian.md): in 3 of 26 recipes
+- [indonesian](../cuisines/indonesian.md): in 5 of 36 recipes
 
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
 
-## Recipes (4)
+## Recipes (7)
 
+- [Rijst met kokos en mango chutney](../../catalogue/recipes/nl/rijst-met-kokos-en-mango-chutney.md)
 - [Sayur Asem (Indonesian Tamarind Vegetable Soup)](../../catalogue/recipes/s/sayur-asem-indonesian-tamarind-vegetable-soup.md)
+- [Atjar tjampoer](../../catalogue/recipes/nl/atjar-tjampoer.md)
 - [Burmese Pork Curry](../../catalogue/recipes/b/burmese-pork-curry.md)
 - [Rendang (Indonesian Beef and Coconut Stew)](../../catalogue/recipes/r/rendang-indonesian-beef-and-coconut-stew.md)
+- [Rendang](../../catalogue/recipes/nl/rendang.md)
 - [Soto Ayam (Indonesian Chicken Noodle Soup)](../../catalogue/recipes/s/soto-ayam-indonesian-chicken-noodle-soup.md)
 
 ---

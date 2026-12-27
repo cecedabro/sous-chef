@@ -16,10 +16,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[kale](../ingredients/kale.md)**: 3 of our 13 recipes with collard greens have it, 77.1 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 13 recipes with collard greens have it, 5.1 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with collard greens have it, 3.0 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 13 recipes with collard greens have it, 2.8 times as often as by chance
+- **[kale](../ingredients/kale.md)**: 3 of our 13 recipes with collard greens have it, 81.5 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 13 recipes with collard greens have it, 5.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with collard greens have it, 3.1 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 13 recipes with collard greens have it, 2.6 times as often as by chance
 - **[turnip greens](../ingredients/turnip-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[mustard greens](../ingredients/mustard-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -46,7 +46,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Collard_Gre
 
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 3 of 36 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 3 of 39 recipes
 
 ## Nutrition per 100 g
 

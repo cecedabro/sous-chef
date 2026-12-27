@@ -16,40 +16,39 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[tiger prawn](../ingredients/tiger-prawn.md)**: 3 of our 1131 recipes with black pepper have it, 3.2 times as often as by chance
-- **[shellfish stock](../ingredients/shellfish-stock.md)**: 3 of our 1131 recipes with black pepper have it, 3.2 times as often as by chance
-- **[salt pork](../ingredients/salt-pork.md)**: 5 of our 1131 recipes with black pepper have it, 3.2 times as often as by chance
-- **[safflower oil](../ingredients/safflower-oil.md)**: 3 of our 1131 recipes with black pepper have it, 3.2 times as often as by chance
-- **[panko](../ingredients/panko.md)**: 6 of our 1131 recipes with black pepper have it, 3.2 times as often as by chance
-- **[noodle](../ingredients/noodle.md)**: 3 of our 1131 recipes with black pepper have it, 3.2 times as often as by chance
-- **[marsala](../ingredients/marsala.md)**: 3 of our 1131 recipes with black pepper have it, 3.2 times as often as by chance
-- **[halibut](../ingredients/halibut.md)**: 3 of our 1131 recipes with black pepper have it, 3.2 times as often as by chance
-- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 1131 recipes with black pepper have it, 3.2 times as often as by chance
-- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 1131 recipes with black pepper have it, 3.2 times as often as by chance
-- **[eel](../ingredients/eel.md)**: 3 of our 1131 recipes with black pepper have it, 3.2 times as often as by chance
-- **[culantro](../ingredients/culantro.md)**: 4 of our 1131 recipes with black pepper have it, 3.2 times as often as by chance
-- **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 20 of our own recipes
-- **[cloves](../ingredients/cloves.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 49 of our own recipes
-- **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
-- **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 19 of our own recipes
-- **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 9 of our own recipes
+- **[salt pork](../ingredients/salt-pork.md)**: 5 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 10 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
+- **[tiger prawn](../ingredients/tiger-prawn.md)**: 3 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
+- **[shellfish stock](../ingredients/shellfish-stock.md)**: 3 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
+- **[safflower oil](../ingredients/safflower-oil.md)**: 3 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
+- **[pearl onion](../ingredients/pearl-onion.md)**: 4 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
+- **[panko](../ingredients/panko.md)**: 6 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
+- **[noodle](../ingredients/noodle.md)**: 3 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
+- **[marsala](../ingredients/marsala.md)**: 3 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
+- **[halibut](../ingredients/halibut.md)**: 3 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
+- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
+- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 78 of our own recipes
+- **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 23 of our own recipes
+- **[cloves](../ingredients/cloves.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 61 of our own recipes
+- **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 22 of our own recipes
+- **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 10 of our own recipes
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 9 of our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[green peppercorn](../ingredients/green-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[beef tongue](../ingredients/beef-tongue.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
+- **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 3 of our own recipes
 - **[pink peppercorn](../ingredients/pink-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 
 ## In spice mixes and flavour bases
 
-[Advieh](../mixes/w-advieh.md), [Ajika](../mixes/w-ajika.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Balsamic Marinade](../mixes/b-balsamic-marinade.md), [Bouquet garni](../mixes/w-bouquet-garni.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Chaat masala](../mixes/w-chaat-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chili Mix](../mixes/c-chili-mix.md), [Chop Rub](../mixes/c-chop-rub.md), [Curry powder](../mixes/w-curry-powder.md), [Dhana jiru](../mixes/w-dhana-jiru.md), [Dry Rub](../mixes/d-dry-rub.md), [Duqqa](../mixes/w-duqqa.md), [Epis](../mixes/w-epis.md), [Firecracker Marinade](../mixes/f-firecracker-marinade.md), [Firecracker Rub](../mixes/f-firecracker-rub.md), [Garam masala](../mixes/w-garam-masala.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Harissa](../mixes/w-harissa.md), [Hawaij](../mixes/w-hawaij.md), [Herbes de Provence](../mixes/w-herbes-de-provence.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Honey Apple Marinade](../mixes/h-honey-apple-marinade.md), [Honey Bourbon Marinade](../mixes/h-honey-bourbon-marinade.md), [Húng lìu](../mixes/w-hung-liu.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Lemon pepper](../mixes/w-lemon-pepper.md), [Lunumiris](../mixes/w-lunumiris.md), [Meat Masala](../mixes/m-meat-masala.md), [Merkén](../mixes/w-merken.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mexican Tequila Marinade](../mixes/m-mexican-tequila-marinade.md), [Mitmita](../mixes/w-mitmita.md)
+[Advieh](../mixes/w-advieh.md), [Ajika](../mixes/w-ajika.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Balsamic Marinade](../mixes/b-balsamic-marinade.md), [Berbere](../mixes/nl-berbere.md), [Bouquet garni](../mixes/w-bouquet-garni.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Cajunkruiden](../mixes/nl-cajunkruiden.md), [Chaat masala](../mixes/w-chaat-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chili Mix](../mixes/c-chili-mix.md), [Chop Rub](../mixes/c-chop-rub.md), [Curry powder](../mixes/w-curry-powder.md), [Dhana jiru](../mixes/w-dhana-jiru.md), [Dry Rub](../mixes/d-dry-rub.md), [Duqqa](../mixes/w-duqqa.md), [Epis](../mixes/w-epis.md), [Firecracker Marinade](../mixes/f-firecracker-marinade.md), [Firecracker Rub](../mixes/f-firecracker-rub.md), [Garam masala](../mixes/w-garam-masala.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Harissa](../mixes/w-harissa.md), [Hawaij](../mixes/w-hawaij.md), [Herbes de Provence](../mixes/w-herbes-de-provence.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Honey Apple Marinade](../mixes/h-honey-apple-marinade.md), [Honey Bourbon Marinade](../mixes/h-honey-bourbon-marinade.md), [Húng lìu](../mixes/w-hung-liu.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Lemon pepper](../mixes/w-lemon-pepper.md), [Lunumiris](../mixes/w-lunumiris.md), [Meat Masala](../mixes/m-meat-masala.md), [Merkén](../mixes/w-merken.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md)
 
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 17 of 26 recipes
-- [french](../cuisines/french.md): in 41 of 77 recipes
-- [italian](../cuisines/italian.md): in 69 of 138 recipes
+- [italian](../cuisines/italian.md): in 77 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -95,16 +94,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/black-pepper-plant](https://www.britannica.com/plant/black-pepper-plant) · [GBIF 3086357](https://www.gbif.org/species/3086357) · [NCBI taxonomy 13216](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=13216) · [World Flora Online wfo-0000486494](https://www.worldfloraonline.org/taxon/wfo-0000486494)
 
-## Recipes (1131)
+## Recipes (1329)
 
 - [Char Sui (Asian Barbecued Pork)](../../catalogue/recipes/c/char-sui-asian-barbecued-pork.md)
 - [Long Island Roast Duckling](../../catalogue/recipes/l/long-island-roast-duckling.md)
+- [Kruidenboter](../../catalogue/recipes/nl/kruidenboter.md)
+- [Tartaartje](../../catalogue/recipes/nl/tartaartje.md)
+- [Varkenshaas](../../catalogue/recipes/nl/varkenshaas.md)
 - [Pan-fried Beef Steak](../../catalogue/recipes/p/pan-fried-beef-steak.md)
 - [Simple Roasted Oysters](../../catalogue/recipes/s/simple-roasted-oysters.md)
 - [Basted Egg](../../catalogue/recipes/b/basted-egg.md)
-- [Cold Potatoes Fried](../../catalogue/recipes/c/cold-potatoes-fried.md)
-- [Consommé](../../catalogue/recipes/c/consomme.md)
-- [Corn Bread Fish](../../catalogue/recipes/c/corn-bread-fish.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

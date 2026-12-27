@@ -21,11 +21,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## Goes with
 
 - **[mint](../ingredients/mint.md)**: 3 of our 8 recipes with bulgur have it, 21.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 8 recipes with bulgur have it, 13.4 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 6 of our 8 recipes with bulgur have it, 9.0 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 8 recipes with bulgur have it, 6.6 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 4 of our 8 recipes with bulgur have it, 6.1 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 8 recipes with bulgur have it, 4.8 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 8 recipes with bulgur have it, 14.5 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 6 of our 8 recipes with bulgur have it, 9.2 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 8 recipes with bulgur have it, 6.7 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 4 of our 8 recipes with bulgur have it, 5.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 8 recipes with bulgur have it, 5.0 times as often as by chance
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

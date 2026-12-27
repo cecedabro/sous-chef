@@ -28,8 +28,9 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 7 recipes with pita bread have it, 2.7 times as often as by chance
-- **[tzatziki](../ingredients/tzatziki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 8 recipes with pita bread have it, 5.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 8 recipes with pita bread have it, 2.5 times as often as by chance
+- **[tzatziki](../ingredients/tzatziki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[hummus](../ingredients/hummus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[sumac](../ingredients/sumac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[tahini](../ingredients/tahini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
@@ -81,12 +82,13 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/pita-bread](https://www.britannica.com/topic/pita-bread) · [FoodOn 00003060](http://purl.obolibrary.org/obo/FOODON_00003060)
 
-## Recipes (7)
+## Recipes (8)
 
 - [Fried Pita Bread with Eggs](../../catalogue/recipes/f/fried-pita-bread-with-eggs.md)
 - [Portable Eggs Benedict](../../catalogue/recipes/p/portable-eggs-benedict.md)
 - [Chicken Gyros](../../catalogue/recipes/c/chicken-gyros.md)
 - [Ful Medames (Egyptian Fava Beans)](../../catalogue/recipes/f/ful-medames-egyptian-fava-beans.md)
+- [Shoarma](../../catalogue/recipes/nl/shoarma.md)
 - [Quorn Pitta](../../catalogue/recipes/q/quorn-pitta.md)
 - [Sabich (Vegetable and Pita Sandwich)](../../catalogue/recipes/s/sabich-vegetable-and-pita-sandwich.md)
 - [Döner Kebab](../../catalogue/recipes/d/doner-kebab.md)

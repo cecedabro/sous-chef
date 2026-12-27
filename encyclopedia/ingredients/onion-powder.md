@@ -16,16 +16,15 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[garlic powder](../ingredients/garlic-powder.md)**: 19 of our 25 recipes with onion powder have it, 24.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.74)
-- **[seasoned salt](../ingredients/seasoned-salt.md)**: 3 of our 25 recipes with onion powder have it, 17.6 times as often as by chance
-- **[allspice](../ingredients/allspice.md)**: 3 of our 25 recipes with onion powder have it, 9.8 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 25 recipes with onion powder have it, 5.2 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 7 of our 25 recipes with onion powder have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[thyme](../ingredients/thyme.md)**: 5 of our 25 recipes with onion powder have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 7 of our 25 recipes with onion powder have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 25 recipes with onion powder have it, 4.4 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 7 of our 25 recipes with onion powder have it, 1.6 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
+- **[garlic powder](../ingredients/garlic-powder.md)**: 20 of our 26 recipes with onion powder have it, 28.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.74)
+- **[seasoned salt](../ingredients/seasoned-salt.md)**: 3 of our 26 recipes with onion powder have it, 19.6 times as often as by chance
+- **[allspice](../ingredients/allspice.md)**: 3 of our 26 recipes with onion powder have it, 9.8 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 8 of our 26 recipes with onion powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 8 of our 26 recipes with onion powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[thyme](../ingredients/thyme.md)**: 6 of our 26 recipes with onion powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 26 recipes with onion powder have it, 4.8 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 3 of our 26 recipes with onion powder have it, 4.5 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[bacon fat](../ingredients/bacon-fat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -37,20 +36,20 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [onion powder](../ingredients/onion-powder.md): 6 recipes
-- [garlic powder](../ingredients/garlic-powder.md) + [onion powder](../ingredients/onion-powder.md) + [paprika](../ingredients/paprika.md): 6 recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [onion powder](../ingredients/onion-powder.md) + [paprika](../ingredients/paprika.md): 5 recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [onion powder](../ingredients/onion-powder.md) + [thyme](../ingredients/thyme.md): 4 recipes
-- [garlic powder](../ingredients/garlic-powder.md) + [onion powder](../ingredients/onion-powder.md) + [thyme](../ingredients/thyme.md): 4 recipes
-- [allspice](../ingredients/allspice.md) + [cayenne pepper](../ingredients/cayenne-pepper.md) + [onion powder](../ingredients/onion-powder.md): 3 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [onion powder](../ingredients/onion-powder.md): 7 recipes
+- [garlic powder](../ingredients/garlic-powder.md) + [onion powder](../ingredients/onion-powder.md) + [paprika](../ingredients/paprika.md): 7 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [onion powder](../ingredients/onion-powder.md) + [paprika](../ingredients/paprika.md): 6 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [onion powder](../ingredients/onion-powder.md) + [thyme](../ingredients/thyme.md): 5 recipes
+- [garlic powder](../ingredients/garlic-powder.md) + [onion powder](../ingredients/onion-powder.md) + [thyme](../ingredients/thyme.md): 5 recipes
+- [onion powder](../ingredients/onion-powder.md) + [paprika](../ingredients/paprika.md) + [thyme](../ingredients/thyme.md): 4 recipes
 
 ## In spice mixes and flavour bases
 
-[Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md)
+[Cajunkruiden](../mixes/nl-cajunkruiden.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md)
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 8 of 463 recipes
+- [american](../cuisines/american.md): in 9 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -86,7 +85,7 @@ Onion powder (as-sold; same food).
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G480500. A nutrient that is not listed is not known.
 
-## Recipes (25)
+## Recipes (26)
 
 - [Air Fried Zucchini](../../catalogue/recipes/a/air-fried-zucchini.md)
 - [Tomato Ketchup](../../catalogue/recipes/t/tomato-ketchup.md)

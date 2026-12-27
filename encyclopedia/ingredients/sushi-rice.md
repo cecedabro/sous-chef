@@ -12,8 +12,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[wasabi](../ingredients/wasabi.md)**: 3 of our 5 recipes with sushi rice have it, 734.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[nori](../ingredients/nori.md)**: 4 of our 5 recipes with sushi rice have it, 419.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
+- **[wasabi](../ingredients/wasabi.md)**: 3 of our 5 recipes with sushi rice have it, 508.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[nori](../ingredients/nori.md)**: 4 of our 5 recipes with sushi rice have it, 484.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
 - **[pickled ginger](../ingredients/pickled-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[tobiko](../ingredients/tobiko.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
@@ -29,7 +29,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [japanese](../cuisines/japanese.md): in 4 of 38 recipes
+- [japanese](../cuisines/japanese.md): in 4 of 40 recipes
 
 ## Nutrition per 100 g
 

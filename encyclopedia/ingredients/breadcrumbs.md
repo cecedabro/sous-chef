@@ -20,18 +20,18 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[suet](../ingredients/suet.md)**: 3 of our 70 recipes with breadcrumbs have it, 19.7 times as often as by chance
-- **[ground pork](../ingredients/ground-pork.md)**: 4 of our 70 recipes with breadcrumbs have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[marinara sauce](../ingredients/marinara-sauce.md)**: 3 of our 70 recipes with breadcrumbs have it, 12.1 times as often as by chance
-- **[crab](../ingredients/crab.md)**: 3 of our 70 recipes with breadcrumbs have it, 12.1 times as often as by chance
-- **[ricotta](../ingredients/ricotta.md)**: 6 of our 70 recipes with breadcrumbs have it, 11.2 times as often as by chance
-- **[currant](../ingredients/currant.md)**: 3 of our 70 recipes with breadcrumbs have it, 8.7 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 16 of our 70 recipes with breadcrumbs have it, 8.3 times as often as by chance
-- **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 70 recipes with breadcrumbs have it, 6.3 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 3 of our 70 recipes with breadcrumbs have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[pea](../ingredients/pea.md)**: 5 of our 70 recipes with breadcrumbs have it, 5.5 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 6 of our 70 recipes with breadcrumbs have it, 5.2 times as often as by chance
-- **[mozzarella](../ingredients/mozzarella.md)**: 5 of our 70 recipes with breadcrumbs have it, 5.1 times as often as by chance
+- **[mashed potato](../ingredients/mashed-potato.md)**: 3 of our 88 recipes with breadcrumbs have it, 24.1 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 3 of our 88 recipes with breadcrumbs have it, 18.1 times as often as by chance
+- **[gravy](../ingredients/gravy.md)**: 3 of our 88 recipes with breadcrumbs have it, 16.1 times as often as by chance
+- **[ground pork](../ingredients/ground-pork.md)**: 4 of our 88 recipes with breadcrumbs have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[marinara sauce](../ingredients/marinara-sauce.md)**: 3 of our 88 recipes with breadcrumbs have it, 11.1 times as often as by chance
+- **[crab](../ingredients/crab.md)**: 3 of our 88 recipes with breadcrumbs have it, 11.1 times as often as by chance
+- **[ricotta](../ingredients/ricotta.md)**: 6 of our 88 recipes with breadcrumbs have it, 10.0 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 4 of our 88 recipes with breadcrumbs have it, 8.4 times as often as by chance
+- **[puff pastry](../ingredients/puff-pastry.md)**: 4 of our 88 recipes with breadcrumbs have it, 7.7 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 16 of our 88 recipes with breadcrumbs have it, 7.1 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 4 of our 88 recipes with breadcrumbs have it, 5.8 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 12 of our 88 recipes with breadcrumbs have it, 5.2 times as often as by chance
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -53,9 +53,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bread_Crumb
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 4 of 32 recipes
+- [austrian](../cuisines/austrian.md): in 4 of 35 recipes
 - [british](../cuisines/british.md): in 8 of 82 recipes
-- [italian](../cuisines/italian.md): in 8 of 138 recipes
+- [italian](../cuisines/italian.md): in 8 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -92,7 +92,7 @@ Breadcrumbs (as-sold; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7500. A nutrient that is not listed is not known.
 
-## Recipes (70)
+## Recipes (88)
 
 - [Crispy Chicken](../../catalogue/recipes/c/crispy-chicken.md)
 - [Rissoles](../../catalogue/recipes/r/rissoles.md)

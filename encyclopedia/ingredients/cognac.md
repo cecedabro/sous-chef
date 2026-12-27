@@ -16,10 +16,11 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[rosemary](../ingredients/rosemary.md)**: 4 of our 8 recipes with cognac have it, 18.9 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 4 of our 8 recipes with cognac have it, 12.2 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 8 recipes with cognac have it, 4.8 times as often as by chance
-- **[chicken liver](../ingredients/chicken-liver.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[rosemary](../ingredients/rosemary.md)**: 4 of our 10 recipes with cognac have it, 15.7 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 10 recipes with cognac have it, 11.7 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 4 of our 10 recipes with cognac have it, 9.9 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 10 recipes with cognac have it, 4.0 times as often as by chance
+- **[chicken liver](../ingredients/chicken-liver.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[benedictine](../ingredients/benedictine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[pork back fat](../ingredients/pork-back-fat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -77,16 +78,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/cognac](https://www.britannica.com/topic/cognac)
 
-## Recipes (8)
+## Recipes (10)
 
 - [Grilled Filet Mignon with a Cognac Reduction](../../catalogue/recipes/g/grilled-filet-mignon-with-a-cognac-reduction.md)
+- [Paté](../../catalogue/recipes/nl/pate.md)
 - [Steakhouse Marinade](../../catalogue/recipes/s/steakhouse-marinade.md)
 - [Mesquite Beef Tenderloin](../../catalogue/recipes/m/mesquite-beef-tenderloin.md)
 - [Steak au Poivre (Pepper Steak)](../../catalogue/recipes/s/steak-au-poivre-pepper-steak.md)
 - [Peppercorn Strip Steaks with Cognac Cream Sauce](../../catalogue/recipes/p/peppercorn-strip-steaks-with-cognac-cream-sauce.md)
 - [Pan-Seared Filet Mignon](../../catalogue/recipes/p/pan-seared-filet-mignon.md)
 - [Steakhouse Dinner](../../catalogue/recipes/s/steakhouse-dinner.md)
-- [Cognac Beef Stew](../../catalogue/recipes/c/cognac-beef-stew.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

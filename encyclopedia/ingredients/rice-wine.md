@@ -17,8 +17,8 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 4 recipes with rice wine have it, 21.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 4 recipes with rice wine have it, 20.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 4 recipes with rice wine have it, 24.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 4 recipes with rice wine have it, 21.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[doubanjiang](../ingredients/doubanjiang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
@@ -34,7 +34,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 29 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 35 recipes
 
 ## Nutrition per 100 g
 

@@ -24,18 +24,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: 3 of our 53 recipes with cucumber have it, 34.7 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 6 of our 53 recipes with cucumber have it, 24.5 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 53 recipes with cucumber have it, 20.8 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 8 of our 53 recipes with cucumber have it, 16.8 times as often as by chance
-- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 53 recipes with cucumber have it, 13.9 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 53 recipes with cucumber have it, 12.1 times as often as by chance
-- **[white vinegar](../ingredients/white-vinegar.md)**: 5 of our 53 recipes with cucumber have it, 10.8 times as often as by chance
-- **[mint](../ingredients/mint.md)**: 9 of our 53 recipes with cucumber have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 6 of our 53 recipes with cucumber have it, 9.0 times as often as by chance
-- **[white onion](../ingredients/white-onion.md)**: 3 of our 53 recipes with cucumber have it, 8.3 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 28 of our 53 recipes with cucumber have it, 6.4 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 53 recipes with cucumber have it, 6.3 times as often as by chance
+- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: 3 of our 67 recipes with cucumber have it, 31.6 times as often as by chance
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 67 recipes with cucumber have it, 19.0 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 7 of our 67 recipes with cucumber have it, 17.7 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 8 of our 67 recipes with cucumber have it, 13.0 times as often as by chance
+- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 67 recipes with cucumber have it, 11.2 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 67 recipes with cucumber have it, 10.9 times as often as by chance
+- **[white vinegar](../ingredients/white-vinegar.md)**: 5 of our 67 recipes with cucumber have it, 9.9 times as often as by chance
+- **[feta](../ingredients/feta.md)**: 3 of our 67 recipes with cucumber have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[mint](../ingredients/mint.md)**: 10 of our 67 recipes with cucumber have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[white onion](../ingredients/white-onion.md)**: 3 of our 67 recipes with cucumber have it, 7.6 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 6 of our 67 recipes with cucumber have it, 7.4 times as often as by chance
+- **[dill](../ingredients/dill.md)**: 6 of our 67 recipes with cucumber have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[whole wheat bread](../ingredients/whole-wheat-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[radish](../ingredients/radish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -45,18 +45,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[tzatziki](../ingredients/tzatziki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[butterhead lettuce](../ingredients/butterhead-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
 
-- [cucumber](../ingredients/cucumber.md) + [lemon juice](../ingredients/lemon-juice.md) + [tomato](../ingredients/tomato.md): 10 recipes
+- [cucumber](../ingredients/cucumber.md) + [lemon juice](../ingredients/lemon-juice.md) + [tomato](../ingredients/tomato.md): 11 recipes
 - [cucumber](../ingredients/cucumber.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 7 recipes
+- [cucumber](../ingredients/cucumber.md) + [spring onion](../ingredients/spring-onion.md) + [tomato](../ingredients/tomato.md): 7 recipes
 - [cucumber](../ingredients/cucumber.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 6 recipes
-- [cucumber](../ingredients/cucumber.md) + [spring onion](../ingredients/spring-onion.md) + [tomato](../ingredients/tomato.md): 6 recipes
+- [cucumber](../ingredients/cucumber.md) + [pickle](../ingredients/pickle.md) + [tomato](../ingredients/tomato.md): 6 recipes
 - [carrot](../ingredients/carrot.md) + [cucumber](../ingredients/cucumber.md) + [tomato](../ingredients/tomato.md): 5 recipes
-- [cucumber](../ingredients/cucumber.md) + [lemon juice](../ingredients/lemon-juice.md) + [parsley](../ingredients/parsley.md): 5 recipes
 
 ## In spice mixes and flavour bases
 
@@ -70,7 +70,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cucumber), 
 
 ## Cuisines that use it most
 
-- [indonesian](../cuisines/indonesian.md): in 3 of 26 recipes
+- [greek](../cuisines/greek.md): in 3 of 30 recipes
+- [spanish](../cuisines/spanish.md): in 3 of 34 recipes
+- [indonesian](../cuisines/indonesian.md): in 3 of 36 recipes
 
 ## Nutrition per 100 g
 
@@ -116,16 +118,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/cucumber](https://www.britannica.com/plant/cucumber) · [GBIF 2874569](https://www.gbif.org/species/2874569) · [NCBI taxonomy 3659](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3659) · [World Flora Online wfo-0000628992](https://www.worldfloraonline.org/taxon/wfo-0000628992)
 
-## Recipes (53)
+## Recipes (67)
 
 - [Cucumber Bits in Yogurt](../../catalogue/recipes/c/cucumber-bits-in-yogurt.md)
 - [Yogurt Dip](../../catalogue/recipes/y/yogurt-dip.md)
 - [Falafel Salad](../../catalogue/recipes/f/falafel-salad.md)
+- [Appel-komkommersalade](../../catalogue/recipes/nl/appel-komkommersalade.md)
 - [Silog](../../catalogue/recipes/s/silog.md)
 - [Cucumber, Tomato, and Onion Salad](../../catalogue/recipes/c/cucumber-tomato-and-onion-salad.md)
 - [Gunkanmaki (Topped Oval Sushi)](../../catalogue/recipes/g/gunkanmaki-topped-oval-sushi.md)
 - [Manx Smoked Salmon](../../catalogue/recipes/m/manx-smoked-salmon.md)
-- [Marinated Cucumbers and Onions](../../catalogue/recipes/m/marinated-cucumbers-and-onions.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

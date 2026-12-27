@@ -1,0 +1,15 @@
+id: dutch-cookbook
+name: Wikibooks Kookboek (Dutch)
+makers: Wikibooks contributors
+url: https://nl.wikibooks.org/wiki/Kookboek
+licence: CC BY-SA 4.0
+retrieved: 2026-12-27
+kind: written
+gives: Dutch recipes, such as hachee, erwtensoep and nine kinds of stamppot, in Dutch
+limits: >
+  Made by volunteers and never tested by us. Many recipes do not say how long it takes or for how many people. Older habits are in it too: for safety our own rules stand on the page.
+  The names of the ingredients are the links that the writers made; words without a link are found by name.
+fetch:
+  - {file: pages.json.gz, step: dutch-cookbook}
+files:
+  pages.json.gz: ccac3f196967fe4a761cbacd690b4e5e5cefa9c5d87b66e01fcfff307806122d

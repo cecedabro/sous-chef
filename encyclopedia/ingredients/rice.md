@@ -24,21 +24,21 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 3 of our 146 recipes with rice have it, 25.2 times as often as by chance
-- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 146 recipes with rice have it, 25.2 times as often as by chance
-- **[chorizo](../ingredients/chorizo.md)**: 3 of our 146 recipes with rice have it, 15.1 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 8 of our 146 recipes with rice have it, 11.8 times as often as by chance
-- **[urad dal](../ingredients/urad-dal.md)**: 4 of our 146 recipes with rice have it, 11.2 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 146 recipes with rice have it, 7.5 times as often as by chance
-- **[peanut](../ingredients/peanut.md)**: 8 of our 146 recipes with rice have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 12 of our 146 recipes with rice have it, 6.6 times as often as by chance
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 4 of our 146 recipes with rice have it, 5.9 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 4 of our 146 recipes with rice have it, 5.9 times as often as by chance
-- **[saffron](../ingredients/saffron.md)**: 6 of our 146 recipes with rice have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 146 recipes with rice have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 4 of our 179 recipes with rice have it, 23.7 times as often as by chance
+- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 179 recipes with rice have it, 23.7 times as often as by chance
+- **[pointed cabbage](../ingredients/pointed-cabbage.md)**: 3 of our 179 recipes with rice have it, 14.2 times as often as by chance
+- **[bok choy](../ingredients/bok-choy.md)**: 3 of our 179 recipes with rice have it, 11.8 times as often as by chance
+- **[urad dal](../ingredients/urad-dal.md)**: 4 of our 179 recipes with rice have it, 10.5 times as often as by chance
+- **[chorizo](../ingredients/chorizo.md)**: 4 of our 179 recipes with rice have it, 10.5 times as often as by chance
+- **[brown bean](../ingredients/brown-bean.md)**: 4 of our 179 recipes with rice have it, 9.5 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 9 of our 179 recipes with rice have it, 7.6 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 8 of our 179 recipes with rice have it, 7.6 times as often as by chance
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 179 recipes with rice have it, 7.1 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 14 of our 179 recipes with rice have it, 6.5 times as often as by chance
+- **[peanut](../ingredients/peanut.md)**: 8 of our 179 recipes with rice have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[kombu](../ingredients/kombu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
@@ -46,14 +46,16 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
-- **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 9 of 26 recipes
-- [thai](../cuisines/thai.md): in 4 of 36 recipes
-- [mexican](../cuisines/mexican.md): in 4 of 57 recipes
+- [indonesian](../cuisines/indonesian.md): in 6 of 36 recipes
+- [thai](../cuisines/thai.md): in 6 of 40 recipes
+- [japanese](../cuisines/japanese.md): in 3 of 40 recipes
+- [mexican](../cuisines/mexican.md): in 5 of 68 recipes
 
 ## Nutrition per 100 g
 
@@ -100,16 +102,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_6599](http://aims.fao.org/aos/agrovoc/c_6599) · [Britannica plant/rice](https://www.britannica.com/plant/rice)
 
-## Recipes (146)
+## Recipes (179)
 
 - [Rice and Peas (Risi e Bisi)](../../catalogue/recipes/r/rice-and-peas-risi-e-bisi.md)
+- [Kleefrijst met klapper en gula djawa](../../catalogue/recipes/nl/kleefrijst-met-klapper-en-gula-djawa.md)
 - [Oat Rice](../../catalogue/recipes/o/oat-rice.md)
 - [Rice Milk](../../catalogue/recipes/r/rice-milk.md)
 - [Browned Rice](../../catalogue/recipes/b/browned-rice.md)
 - [Kunun Gyada (Groundnut and Rice Gruel)](../../catalogue/recipes/k/kunun-gyada-groundnut-and-rice-gruel.md)
+- [Tim’s salade](../../catalogue/recipes/nl/tims-salade.md)
 - [Queens Soup](../../catalogue/recipes/q/queens-soup.md)
-- [Ragi Dosa (South Indian Millet and Rice Pancake)](../../catalogue/recipes/r/ragi-dosa-south-indian-millet-and-rice-pancake.md)
-- [Steamed Rice](../../catalogue/recipes/s/steamed-rice.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

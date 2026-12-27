@@ -16,30 +16,30 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[simple syrup](../ingredients/simple-syrup.md)**: 3 of our 68 recipes with lime juice have it, 54.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[tequila](../ingredients/tequila.md)**: 4 of our 68 recipes with lime juice have it, 24.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[avocado](../ingredients/avocado.md)**: 7 of our 68 recipes with lime juice have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[adobo sauce](../ingredients/adobo-sauce.md)**: 3 of our 68 recipes with lime juice have it, 18.0 times as often as by chance
-- **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 68 recipes with lime juice have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[mango](../ingredients/mango.md)**: 4 of our 68 recipes with lime juice have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[food coloring](../ingredients/food-coloring.md)**: 3 of our 68 recipes with lime juice have it, 10.1 times as often as by chance
-- **[hot sauce](../ingredients/hot-sauce.md)**: 6 of our 68 recipes with lime juice have it, 9.5 times as often as by chance
-- **[chicken wing](../ingredients/chicken-wing.md)**: 3 of our 68 recipes with lime juice have it, 9.0 times as often as by chance
-- **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 68 recipes with lime juice have it, 6.8 times as often as by chance
-- **[red onion](../ingredients/red-onion.md)**: 5 of our 68 recipes with lime juice have it, 4.8 times as often as by chance
-- **[ice](../ingredients/ice.md)**: 3 of our 68 recipes with lime juice have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[simple syrup](../ingredients/simple-syrup.md)**: 5 of our 76 recipes with lime juice have it, 55.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[tequila](../ingredients/tequila.md)**: 5 of our 76 recipes with lime juice have it, 25.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[adobo sauce](../ingredients/adobo-sauce.md)**: 3 of our 76 recipes with lime juice have it, 18.6 times as often as by chance
+- **[avocado](../ingredients/avocado.md)**: 7 of our 76 recipes with lime juice have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 76 recipes with lime juice have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[vodka](../ingredients/vodka.md)**: 4 of our 76 recipes with lime juice have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[mango](../ingredients/mango.md)**: 4 of our 76 recipes with lime juice have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[hot sauce](../ingredients/hot-sauce.md)**: 6 of our 76 recipes with lime juice have it, 9.8 times as often as by chance
+- **[food coloring](../ingredients/food-coloring.md)**: 3 of our 76 recipes with lime juice have it, 9.8 times as often as by chance
+- **[chicken wing](../ingredients/chicken-wing.md)**: 3 of our 76 recipes with lime juice have it, 8.8 times as often as by chance
+- **[rum](../ingredients/rum.md)**: 3 of our 76 recipes with lime juice have it, 7.6 times as often as by chance
+- **[pineapple](../ingredients/pineapple.md)**: 3 of our 76 recipes with lime juice have it, 7.3 times as often as by chance
 - **[orange juice](../ingredients/orange-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
-- **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
-- **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[flour tortilla](../ingredients/flour-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
-- **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[serrano chili](../ingredients/serrano-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[jalapeño](../ingredients/jalapeno.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[jicama](../ingredients/jicama.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[lemon juice](../ingredients/lemon-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 5 of our own recipes
+- **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
@@ -56,9 +56,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 9 of 57 recipes
-- [thai](../cuisines/thai.md): in 3 of 36 recipes
-- [american](../cuisines/american.md): in 14 of 463 recipes
+- [mexican](../cuisines/mexican.md): in 10 of 68 recipes
+- [thai](../cuisines/thai.md): in 3 of 40 recipes
+- [american](../cuisines/american.md): in 14 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -93,7 +93,7 @@ Lime juice, fresh (raw; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 2030. A nutrient that is not listed is not known.
 
-## Recipes (68)
+## Recipes (76)
 
 - [Chunky Guacamole](../../catalogue/recipes/c/chunky-guacamole.md)
 - [Nigerian Fried Cheese Curds (Wara)](../../catalogue/recipes/n/nigerian-fried-cheese-curds-wara.md)
@@ -101,8 +101,8 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - [Quick Guacamole I](../../catalogue/recipes/q/quick-guacamole-i.md)
 - [Ginger Ale](../../catalogue/recipes/g/ginger-ale.md)
 - [Jerk Lobster](../../catalogue/recipes/j/jerk-lobster.md)
-- [Sour Mix (Vegan)](../../catalogue/recipes/s/sour-mix-vegan.md)
-- [South Side Cocktail](../../catalogue/recipes/s/south-side-cocktail.md)
+- [Cosmopolitan](../../catalogue/recipes/nl/cosmopolitan.md)
+- [Daiquiri](../../catalogue/recipes/nl/daiquiri.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

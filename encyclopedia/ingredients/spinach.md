@@ -24,18 +24,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[bitterleaf](../ingredients/bitterleaf.md)**: 3 of our 56 recipes with spinach have it, 39.4 times as often as by chance
-- **[salsa](../ingredients/salsa.md)**: 4 of our 56 recipes with spinach have it, 21.9 times as often as by chance
-- **[ricotta](../ingredients/ricotta.md)**: 5 of our 56 recipes with spinach have it, 11.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 56 recipes with spinach have it, 10.9 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 56 recipes with spinach have it, 8.6 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 56 recipes with spinach have it, 8.4 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 56 recipes with spinach have it, 6.6 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 7 of our 56 recipes with spinach have it, 6.5 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 9 of our 56 recipes with spinach have it, 5.8 times as often as by chance
-- **[eggplant](../ingredients/eggplant.md)**: 3 of our 56 recipes with spinach have it, 5.8 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 6 of our 56 recipes with spinach have it, 5.5 times as often as by chance
-- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 56 recipes with spinach have it, 5.1 times as often as by chance
+- **[bitterleaf](../ingredients/bitterleaf.md)**: 3 of our 62 recipes with spinach have it, 41.0 times as often as by chance
+- **[salsa](../ingredients/salsa.md)**: 4 of our 62 recipes with spinach have it, 22.8 times as often as by chance
+- **[ricotta](../ingredients/ricotta.md)**: 6 of our 62 recipes with spinach have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 62 recipes with spinach have it, 11.4 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 62 recipes with spinach have it, 8.8 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 62 recipes with spinach have it, 7.1 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 62 recipes with spinach have it, 6.8 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 7 of our 62 recipes with spinach have it, 6.6 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 9 of our 62 recipes with spinach have it, 5.7 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 3 of our 62 recipes with spinach have it, 4.9 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 62 recipes with spinach have it, 4.8 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 7 of our 62 recipes with spinach have it, 4.7 times as often as by chance
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -52,6 +52,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [canned tomato](../ingredients/canned-tomato.md) + [cilantro](../ingredients/cilantro.md) + [spinach](../ingredients/spinach.md): 3 recipes
 - [canned tomato](../ingredients/canned-tomato.md) + [salsa](../ingredients/salsa.md) + [spinach](../ingredients/spinach.md): 3 recipes
 - [cilantro](../ingredients/cilantro.md) + [salsa](../ingredients/salsa.md) + [spinach](../ingredients/spinach.md): 3 recipes
+- [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md) + [spinach](../ingredients/spinach.md): 3 recipes
+- [cumin](../ingredients/cumin.md) + [spinach](../ingredients/spinach.md) + [tomato](../ingredients/tomato.md): 3 recipes
+- [potato](../ingredients/potato.md) + [spinach](../ingredients/spinach.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
 ## Choosing and keeping
 
@@ -68,8 +71,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Spinach), C
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 57 recipes
-- [italian](../cuisines/italian.md): in 7 of 138 recipes
+- [italian](../cuisines/italian.md): in 8 of 163 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
 
 ## Nutrition per 100 g
 
@@ -116,16 +119,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/spinach](https://www.britannica.com/plant/spinach) · [GBIF 3083647](https://www.gbif.org/species/3083647) · [NCBI taxonomy 3562](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3562) · [World Flora Online wfo-0000437543](https://www.worldfloraonline.org/taxon/wfo-0000437543)
 
-## Recipes (56)
+## Recipes (62)
 
 - [Easy Wedding Soup](../../catalogue/recipes/e/easy-wedding-soup.md)
 - [Italian Tricolor Soup](../../catalogue/recipes/i/italian-tricolor-soup.md)
 - [Avocado Coconut Smoothie](../../catalogue/recipes/a/avocado-coconut-smoothie.md)
 - [Green Spinach Food Coloring](../../catalogue/recipes/g/green-spinach-food-coloring.md)
+- [Okersoep](../../catalogue/recipes/nl/okersoep.md)
 - [Albanian Vegetable Pie](../../catalogue/recipes/a/albanian-vegetable-pie.md)
 - [Neapolitan Soup](../../catalogue/recipes/n/neapolitan-soup.md)
-- [Sausage and Tortellini Soup](../../catalogue/recipes/s/sausage-and-tortellini-soup.md)
-- [Wild Spinach and Lemon Salad](../../catalogue/recipes/w/wild-spinach-and-lemon-salad.md)
+- [Pasta met spinazie en roomkaas](../../catalogue/recipes/nl/pasta-met-spinazie-en-roomkaas.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

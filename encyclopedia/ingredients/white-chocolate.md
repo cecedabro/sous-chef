@@ -26,7 +26,7 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 8 recipes with white chocolate have it, 8.6 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 8 recipes with white chocolate have it, 9.8 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 5 of our 8 recipes with white chocolate have it, 3.2 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 3 of our 8 recipes with white chocolate have it, 1.9 times as often as by chance
 - **[cocoa butter](../ingredients/cocoa-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

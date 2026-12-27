@@ -20,7 +20,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[red wine](../ingredients/red-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[bay leaf](../ingredients/bay-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[bay leaf](../ingredients/bay-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -49,9 +49,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (1)
+## Recipes (2)
 
 - [Kare-Kare (Oxtail and Vegetables in Peanut Sauce)](../../catalogue/recipes/k/kare-kare-oxtail-and-vegetables-in-peanut-sauce.md)
+- [Ossenstaartsoep](../../catalogue/recipes/nl/ossenstaartsoep.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

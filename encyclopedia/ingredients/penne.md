@@ -21,14 +21,14 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 6 recipes with penne have it, 3.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 6 recipes with penne have it, 3.3 times as often as by chance
 - **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[ricotta salata](../ingredients/ricotta-salata.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[alfredo sauce](../ingredients/alfredo-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 3 of 138 recipes
+- [italian](../cuisines/italian.md): in 3 of 163 recipes
 
 ## Nutrition per 100 g
 

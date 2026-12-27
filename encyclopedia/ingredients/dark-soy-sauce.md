@@ -21,9 +21,9 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 10 recipes with dark soy sauce have it, 73.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[ginger](../ingredients/ginger.md)**: 5 of our 10 recipes with dark soy sauce have it, 11.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 10 recipes with dark soy sauce have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 10 recipes with dark soy sauce have it, 84.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 10 recipes with dark soy sauce have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[ginger](../ingredients/ginger.md)**: 5 of our 10 recipes with dark soy sauce have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[egg](../ingredients/egg.md)**: 3 of our 10 recipes with dark soy sauce have it, 1.5 times as often as by chance
 - **[doubanjiang](../ingredients/doubanjiang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
@@ -44,7 +44,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 4 of 29 recipes
+- [chinese](../cuisines/chinese.md): in 4 of 35 recipes
 
 ## Nutrition per 100 g
 

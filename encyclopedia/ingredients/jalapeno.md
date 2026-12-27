@@ -16,18 +16,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[pickle](../ingredients/pickle.md)**: 3 of our 36 recipes with jalapeño have it, 18.0 times as often as by chance
-- **[lime](../ingredients/lime.md)**: 4 of our 36 recipes with jalapeño have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[bacon](../ingredients/bacon.md)**: 5 of our 36 recipes with jalapeño have it, 7.2 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 36 recipes with jalapeño have it, 6.7 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 36 recipes with jalapeño have it, 6.7 times as often as by chance
-- **[corn](../ingredients/corn.md)**: 3 of our 36 recipes with jalapeño have it, 6.2 times as often as by chance
-- **[cornmeal](../ingredients/cornmeal.md)**: 3 of our 36 recipes with jalapeño have it, 5.9 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 4 of our 36 recipes with jalapeño have it, 5.6 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 12 of our 36 recipes with jalapeño have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[red onion](../ingredients/red-onion.md)**: 3 of our 36 recipes with jalapeño have it, 5.5 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 36 recipes with jalapeño have it, 4.5 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 5 of our 36 recipes with jalapeño have it, 3.8 times as often as by chance
+- **[guacamole](../ingredients/guacamole.md)**: 3 of our 37 recipes with jalapeño have it, 57.3 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 37 recipes with jalapeño have it, 13.7 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 4 of our 37 recipes with jalapeño have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 37 recipes with jalapeño have it, 7.5 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 5 of our 37 recipes with jalapeño have it, 6.8 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 3 of our 37 recipes with jalapeño have it, 6.6 times as often as by chance
+- **[cornmeal](../ingredients/cornmeal.md)**: 3 of our 37 recipes with jalapeño have it, 6.6 times as often as by chance
+- **[corn](../ingredients/corn.md)**: 3 of our 37 recipes with jalapeño have it, 6.5 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 13 of our 37 recipes with jalapeño have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[bacon](../ingredients/bacon.md)**: 5 of our 37 recipes with jalapeño have it, 5.7 times as often as by chance
+- **[red onion](../ingredients/red-onion.md)**: 3 of our 37 recipes with jalapeño have it, 5.5 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 37 recipes with jalapeño have it, 4.7 times as often as by chance
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
@@ -41,9 +41,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## In threes
 
 - [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [jalapeño](../ingredients/jalapeno.md): 5 recipes
+- [cilantro](../ingredients/cilantro.md) + [jalapeño](../ingredients/jalapeno.md) + [tomato](../ingredients/tomato.md): 5 recipes
 - [cilantro](../ingredients/cilantro.md) + [jalapeño](../ingredients/jalapeno.md) + [lemon juice](../ingredients/lemon-juice.md): 4 recipes
 - [cilantro](../ingredients/cilantro.md) + [jalapeño](../ingredients/jalapeno.md) + [parsley](../ingredients/parsley.md): 4 recipes
-- [cilantro](../ingredients/cilantro.md) + [jalapeño](../ingredients/jalapeno.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [cilantro](../ingredients/cilantro.md) + [jalapeño](../ingredients/jalapeno.md) + [lime](../ingredients/lime.md): 3 recipes
 - [cilantro](../ingredients/cilantro.md) + [jalapeño](../ingredients/jalapeno.md) + [red onion](../ingredients/red-onion.md): 3 recipes
 
@@ -59,8 +59,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Jalape%C3%B
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 4 of 57 recipes
-- [american](../cuisines/american.md): in 11 of 463 recipes
+- [mexican](../cuisines/mexican.md): in 5 of 68 recipes
+- [american](../cuisines/american.md): in 12 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -95,7 +95,7 @@ Jalapeño, raw (raw; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.125. A nutrient that is not listed is not known.
 
-## Recipes (36)
+## Recipes (37)
 
 - [Frito Pie (No-bake)](../../catalogue/recipes/f/frito-pie-no-bake.md)
 - [Jalapeno Sausage and Bacon Appetizers (Atomic Buffalo Turds)](../../catalogue/recipes/j/jalapeno-sausage-and-bacon-appetizers-atomic-buffalo-turds.md)

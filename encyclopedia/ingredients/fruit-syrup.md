@@ -8,7 +8,7 @@ Concentrated fruit juices. [Wikipedia](https://en.wikipedia.org/wiki/Fruit_syrup
 
 ## Goes with
 
-- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[chocolate syrup](../ingredients/chocolate-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Nutrition per 100 g
@@ -45,9 +45,13 @@ Fruit syrup (as-sold; same food).
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food S154000. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (5)
 
+- [Vruchtenbowl](../../catalogue/recipes/nl/vruchtenbowl.md)
+- [Boekweitkoek](../../catalogue/recipes/nl/boekweitkoek.md)
+- [Vlaflip](../../catalogue/recipes/nl/vlaflip.md)
 - [Rice with Milk (Arroz con Leche)](../../catalogue/recipes/r/rice-with-milk-arroz-con-leche.md)
+- [Tompoes](../../catalogue/recipes/nl/tompoes.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

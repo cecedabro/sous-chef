@@ -63,9 +63,10 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica plant/rutabaga](https://www.britannica.com/plant/rutabaga) · [GBIF 3042637](https://www.gbif.org/species/3042637) · [NCBI taxonomy 3709](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3709)
 
-## Recipes (2)
+## Recipes (3)
 
 - [Pumpkin Substitute](../../catalogue/recipes/p/pumpkin-substitute.md)
+- [Stoofschotel met koolraap](../../catalogue/recipes/nl/stoofschotel-met-koolraap.md)
 - [Ale, Mustard and Winter Vegetable Pie](../../catalogue/recipes/a/ale-mustard-and-winter-vegetable-pie.md)
 
 ---

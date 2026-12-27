@@ -8,7 +8,7 @@ Spice mixture used in Chinese cuisine. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Goes with
 
-- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 6 recipes with five spice powder have it, 17.9 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 6 recipes with five spice powder have it, 19.4 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 6 recipes with five spice powder have it, 2.8 times as often as by chance
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
@@ -25,7 +25,7 @@ Spice mixture used in Chinese cuisine. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 29 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 35 recipes
 
 ## Nutrition per 100 g
 

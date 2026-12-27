@@ -14,6 +14,11 @@ piece: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Goes with
+
+- **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[walnut oil](../ingredients/walnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
 ## Nutrition per 100 g
 
 Jerusalem artichoke, raw (raw; same food).
@@ -57,6 +62,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## The same in other databases
 
 [Britannica plant/Jerusalem-artichoke](https://www.britannica.com/plant/Jerusalem-artichoke) · [GBIF 3119175](https://www.gbif.org/species/3119175) · [NCBI taxonomy 4233](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4233) · [Plants For A Future Helianthus tuberosus](https://pfaf.org/user/Plant.aspx?LatinName=Helianthus%20tuberosus) · [World Flora Online wfo-0000091975](https://www.worldfloraonline.org/taxon/wfo-0000091975)
+
+## Recipes (1)
+
+- [Geroosterde groenten](../../catalogue/recipes/nl/geroosterde-groenten.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

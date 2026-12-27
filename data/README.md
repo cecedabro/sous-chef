@@ -106,6 +106,7 @@ sqlite3 data/knowledge.db "SELECT amount, unit, food, record, folder FROM number
 | [wikidata](sources/wikidata/source.yaml) | Written | What it is, Latin name, a check of our Dutch name, and its number in eight other databases |
 | [eu-season-calendar](sources/eu-season-calendar/source.yaml) | Written | Which fruit and vegetables are in season here, per season |
 | [efsa-botanicals](sources/efsa-botanicals/source.yaml) | Written | Plants with substances EFSA wants looked at, with the part of the plant. **No judgement** about safe or unsafe |
+| [dutch-cookbook](sources/dutch-cookbook/source.yaml) | Written | 570 Dutch recipes. Read by [dutchcookbook.py](../pipeline/dutchcookbook.py) with the words of [dutch-kitchen.yaml](../knowledge/dutch-kitchen.yaml) |
 | [open-food-facts](sources/open-food-facts/source.yaml) | Written | A second opinion on allergens, vegan and vegetarian |
 
 How many ingredients have what: [data report](../docs/data-report.md). The links by hand and by name are not checked by a person yet.

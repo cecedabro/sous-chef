@@ -14,7 +14,7 @@ from fastapi.testclient import TestClient
 from app import find
 from app.kitchen import Kitchen
 from app.web import create
-from app.words import Words
+from engine.words import Words
 from engine.amounts import grams, nutrition
 from engine.scale import scale
 from pipeline import fetch, tables

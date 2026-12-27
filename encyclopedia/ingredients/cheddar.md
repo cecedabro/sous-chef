@@ -20,18 +20,18 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Goes with
 
-- **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: 3 of our 58 recipes with cheddar have it, 31.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[tortilla chips](../ingredients/tortilla-chips.md)**: 3 of our 58 recipes with cheddar have it, 27.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[garlic salt](../ingredients/garlic-salt.md)**: 4 of our 58 recipes with cheddar have it, 23.0 times as often as by chance
-- **[salsa](../ingredients/salsa.md)**: 3 of our 58 recipes with cheddar have it, 15.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[chili powder](../ingredients/chili-powder.md)**: 6 of our 58 recipes with cheddar have it, 7.9 times as often as by chance
-- **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 58 recipes with cheddar have it, 6.3 times as often as by chance
+- **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: 3 of our 58 recipes with cheddar have it, 36.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[tortilla chips](../ingredients/tortilla-chips.md)**: 3 of our 58 recipes with cheddar have it, 27.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[garlic salt](../ingredients/garlic-salt.md)**: 4 of our 58 recipes with cheddar have it, 26.6 times as often as by chance
+- **[salsa](../ingredients/salsa.md)**: 3 of our 58 recipes with cheddar have it, 18.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[chili powder](../ingredients/chili-powder.md)**: 6 of our 58 recipes with cheddar have it, 9.1 times as often as by chance
+- **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 58 recipes with cheddar have it, 7.1 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 58 recipes with cheddar have it, 6.4 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 7 of our 58 recipes with cheddar have it, 6.1 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 58 recipes with cheddar have it, 5.8 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 3 of our 58 recipes with cheddar have it, 5.8 times as often as by chance
-- **[mustard](../ingredients/mustard.md)**: 3 of our 58 recipes with cheddar have it, 5.6 times as often as by chance
-- **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 58 recipes with cheddar have it, 5.6 times as often as by chance
-- **[bacon](../ingredients/bacon.md)**: 6 of our 58 recipes with cheddar have it, 5.4 times as often as by chance
+- **[dijon mustard](../ingredients/dijon-mustard.md)**: 4 of our 58 recipes with cheddar have it, 6.0 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 3 of our 58 recipes with cheddar have it, 5.6 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 58 recipes with cheddar have it, 4.9 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 6 of our 58 recipes with cheddar have it, 4.4 times as often as by chance
 - **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[cottage cheese](../ingredients/cottage-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
@@ -53,8 +53,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cheddar_Che
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 57 recipes
-- [american](../cuisines/american.md): in 22 of 463 recipes
+- [american](../cuisines/american.md): in 22 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
 
 ## Nutrition per 100 g
 

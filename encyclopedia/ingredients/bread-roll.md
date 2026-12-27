@@ -20,10 +20,10 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[hot dog](../ingredients/hot-dog.md)**: a strong pair in FlavorGraph, from about a million recipes (0.68); in 1 of our own recipes
+- **[hot dog](../ingredients/hot-dog.md)**: a strong pair in FlavorGraph, from about a million recipes (0.68); in 2 of our own recipes
 - **[bratwurst](../ingredients/bratwurst.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[mustard](../ingredients/mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[mustard](../ingredients/mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[frankfurter](../ingredients/frankfurter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -66,9 +66,11 @@ Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-tabl
 
 [Britannica topic/roll-food](https://www.britannica.com/topic/roll-food)
 
-## Recipes (2)
+## Recipes (4)
 
+- [Hotdog](../../catalogue/recipes/nl/hotdog.md)
 - [Pizza Hot Dogs](../../catalogue/recipes/p/pizza-hot-dogs.md)
+- [Broodje kip-kerrie](../../catalogue/recipes/nl/broodje-kip-kerrie.md)
 - [Austrian Meatloaf (Faschierter Braten)](../../catalogue/recipes/a/austrian-meatloaf-faschierter-braten.md)
 
 ---
