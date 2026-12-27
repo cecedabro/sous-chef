@@ -119,6 +119,7 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 103 | 2026-12-27 | A number in one food table that is more than 3 times the middle of two or more others is left out, and the rest of that profile stays | One profile comes from one table and is never mixed. Not known is better than potato as a source of selenium | Proposed |
 | 104 | 2026-12-27 | Rather an allergen too many: a product that often has it gets "may contain", also when some brands do not | Strictest rule wins. It costs a few dishes in the search | Proposed |
 | 105 | 2026-12-27 | Meat with bone counts without the bone, by the British table, unless the line says boneless | Whole chicken gave half as much protein again | Proposed |
+| 106 | 2026-12-27 | Dutch master is the only look of the app; the other picture styles go | Cédric: "The old masters look will just be the look period" | Agreed |
 
 ## Where we are
 

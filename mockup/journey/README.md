@@ -37,6 +37,12 @@ Each ingredient in three styles: flat, Dutch master and old print. Here are 60 o
 
 ![Dutch master](05-pictures-in-the-app/dutch.jpg)
 
+## 6. Feedback on 0.5.0: one look (27 December 2026)
+
+Cédric chose Dutch master as the only look. [Clickable](06-feedback-one-look/index.html): a real fridge, pantry and spice rack, filters, a map, his own week, and a timer that covers nothing. His words and the plan: [feedback of 12:26](../../docs/feedback/2026-12-27-1226.md). He has not reacted to it yet.
+
+![Kitchen](06-feedback-one-look/01-kitchen.png)
+
 ## Adding a round
 
 1. Copy `mockup/index.html` to `mockup/journey/NN-name/index.html` and write a `shots.json` next to it (see an older round).

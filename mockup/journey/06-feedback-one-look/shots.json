@@ -1,0 +1,1 @@
+[["01-kitchen",430,1500,"tab(\"kitchen\")"],["02-cook",430,900,"tab(\"cook\")"],["03-filters",430,900,"tab(\"cook\");sheet(\"filters\")"],["04-map",430,900,"tab(\"cook\");sheet(\"map\");$(\"#world circle:nth-of-type(2)\").dispatchEvent(new Event(\"click\",{bubbles:true}))"],["05-recipe",430,900,"tab(\"recipe\");$(\"#go\").click()"],["06-me",430,1500,"tab(\"me\")"]]
