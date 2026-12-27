@@ -64,7 +64,7 @@ One panel that comes down, with sections that open one by one: [clickable](08-fi
 
 ## 9. Three filters (27 December 2026)
 
-Made after [research](../../docs/areas/ux.md#what-the-research-says-about-filters): [clickable](09-three-filters/index.html), switch between them on top. **A Labels:** a row of labels, one opens at a time, the dishes stay in view. **B Sentence:** the filter is a sentence, tap a word to change it. **C Cabinet:** names on the left, choices on the right, starting with quick picks as paintings. Same pretend dishes in all three. **Cédric:** not seen yet.
+Made after [research](../../docs/areas/ux.md#what-the-research-says-about-filters): [clickable](09-three-filters/index.html), switch between them on top. **A Labels:** a row of labels, one opens at a time, the dishes stay in view. **B Sentence:** the filter is a sentence, tap a word to change it. **C Cabinet:** names on the left, choices on the right, starting with quick picks as paintings. Same pretend dishes in all three. **Cédric:** C for Cook, C as a small box for the kitchen; not everything should look the same; nutrition from the profile; own quick picks.
 
 ![A, duration](09-three-filters/02-a-duration.png)
 ![A, cuisine](09-three-filters/03-a-cuisine.png)
@@ -72,6 +72,18 @@ Made after [research](../../docs/areas/ux.md#what-the-research-says-about-filter
 ![B, the kitchen](09-three-filters/06-b-kitchen.png)
 ![C, quick picks](09-three-filters/07-c-cabinet.png)
 ![C, cuisine](09-three-filters/08-c-cuisine.png)
+
+## 10. The cabinet (27 December 2026)
+
+C worked out, with [a material for each kind of button](../../docs/areas/ux.md#a-material-for-each-kind-of-button): [clickable](10-the-cabinet/index.html). Nutrition comes from the profile: macros with sliders, micros with ticks and a "Most" button that puts the dishes in order. A + makes your own quick pick. The kitchen has a small box under the row. Dishes, amounts and profile are examples; what is in each food comes from our own tables. **Cédric:** not seen yet.
+
+![Cook](10-the-cabinet/01-cook.png)
+![Quick picks](10-the-cabinet/02-quick-picks.png)
+![Make your own](10-the-cabinet/03-make-your-own.png)
+![Macros](10-the-cabinet/04-macros.png)
+![Micros](10-the-cabinet/05-micros.png)
+![Most iron first](10-the-cabinet/06-most-iron.png)
+![The kitchen](10-the-cabinet/10-kitchen.png)
 
 ## Adding a round
 
