@@ -65,11 +65,13 @@ Blackberry, raw (raw; same food).
 | Magnesium | 20 mg |
 | Potassium | 200 mg |
 | Zinc | 0.18 mg |
+| Selenium | 0 µg |
 | Vitamin A | 13 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | 0.02 mg |
 | Vitamin B3 (niacin) | 0.33 mg |
 | Vitamin B6 | 0.015 mg |
+| Folate (vitamin B11) | 32 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 10.1 mg |
 | Vitamin D | 0 µg |
@@ -77,6 +79,8 @@ Blackberry, raw (raw; same food).
 | Vitamin K1 | 14.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13029. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Blackberries, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Blackberries, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

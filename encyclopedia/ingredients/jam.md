@@ -6,6 +6,10 @@
 
 Preparations of fruits. [Wikipedia](https://en.wikipedia.org/wiki/Fruit_preserves) · [Wikidata Q74048276](https://www.wikidata.org/wiki/Q74048276)
 
+## What it weighs
+
+decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apricot jam").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

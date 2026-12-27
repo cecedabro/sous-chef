@@ -6,6 +6,10 @@
 
 Spice made from ground mustard seeds. [Wikipedia](https://en.wikipedia.org/wiki/Mustard_powder) · [Wikidata Q57655865](https://www.wikidata.org/wiki/Q57655865)
 
+## What it weighs
+
+decilitre: about 42.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, mustard seed, ground").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

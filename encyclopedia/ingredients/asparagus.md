@@ -57,12 +57,19 @@ Asparagus, green, raw (raw; same food).
 | Iron | 1 mg |
 | Magnesium | 12.2 mg |
 | Potassium | 267 mg |
+| Zinc | 0.5 mg |
+| Selenium | 1 µg |
+| Vitamin A | 73 µg |
 | Vitamin B6 | 0.15 mg |
+| Folate (vitamin B11) | 52 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 15.5 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 1.1 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20279. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Zinc: Asparagus, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Selenium: Asparagus, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin A: Asparagus, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin E: Asparagus, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Asparagus, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

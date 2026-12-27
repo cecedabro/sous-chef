@@ -6,6 +6,10 @@
 
 Cured sausage, fermented and air-dried meat. [Wikipedia](https://en.wikipedia.org/wiki/Salami) · [Nederlands](https://nl.wikipedia.org/wiki/Salami) · [Wikidata Q188655](https://www.wikidata.org/wiki/Q188655)
 
+## What it weighs
+
+slice: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sausage, salami").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -70,9 +74,12 @@ Salami (as-sold; same food).
 | Vitamin B12 | 1.58 µg |
 | Vitamin C | 3.61 mg |
 | Vitamin D | 0.68 µg |
+| Vitamin E | 0.23 mg |
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30350. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin E: Salami ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

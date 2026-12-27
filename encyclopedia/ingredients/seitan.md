@@ -52,10 +52,13 @@ Seitan, prepacked (as-sold; same food).
 | Folate (vitamin B11) | 14.7 µg |
 | Vitamin B12 | 0.038 µg |
 | Vitamin C | below 0.5 mg |
+| Vitamin D | below 0.3 µg |
 | Vitamin E | 0.51 mg |
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25598. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin D: Seitan ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

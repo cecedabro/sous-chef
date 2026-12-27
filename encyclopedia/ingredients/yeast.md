@@ -6,6 +6,10 @@
 
 Unicellular fungus. [Wikipedia](https://en.wikipedia.org/wiki/Yeast) · [Nederlands](https://nl.wikipedia.org/wiki/Gist) · [Wikidata Q45422](https://www.wikidata.org/wiki/Q45422)
 
+## What it weighs
+
+decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Leavening agents, yeast, baker's, active dry").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

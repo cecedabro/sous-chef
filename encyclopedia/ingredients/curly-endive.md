@@ -52,6 +52,7 @@ Curly endive, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.1 mg |
 | Vitamin B3 (niacin) | 0.5 mg |
 | Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 140 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 24 mg |
 | Vitamin D | 0 µg |
@@ -59,6 +60,8 @@ Curly endive, raw (raw; same food).
 | Vitamin K1 | 298 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20012. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Curly endive ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

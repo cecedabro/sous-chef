@@ -57,6 +57,7 @@ Mixed vegetables (carrots, cauliflower and broccoli florets) raw (raw; same food
 | Potassium | 344 mg |
 | Zinc | 0.41 mg |
 | Iodine | 2 µg |
+| Selenium | 0.4 µg |
 | Vitamin A | 664 µg |
 | Vitamin B1 (thiamin) | 0.105 mg |
 | Vitamin B2 (riboflavin) | 0.075 mg |
@@ -70,6 +71,8 @@ Mixed vegetables (carrots, cauliflower and broccoli florets) raw (raw; same food
 | Vitamin K1 | 74 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G090100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Vegetables (average), raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Recipes (26)
 

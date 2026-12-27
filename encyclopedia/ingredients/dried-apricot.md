@@ -53,10 +53,12 @@ Apricot, pitted, dried (dried; same food).
 | Magnesium | 41 mg |
 | Potassium | 1400 mg |
 | Zinc | 0.35 mg |
+| Selenium | 2.2 µg |
 | Vitamin A | 3.89 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 1.12 mg |
+| Folate (vitamin B11) | 23 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
@@ -64,6 +66,8 @@ Apricot, pitted, dried (dried; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13001. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Apricot, dried ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Folate (vitamin B11): Apricots, dried ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

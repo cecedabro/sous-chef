@@ -83,6 +83,7 @@ Cheddar cheese, from cow's milk (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.4 mg |
 | Vitamin B3 (niacin) | below 0.2 mg |
 | Vitamin B6 | 0.05 mg |
+| Folate (vitamin B11) | 31 µg |
 | Vitamin B12 | 1.3 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | below 0.6 µg |
@@ -90,6 +91,8 @@ Cheddar cheese, from cow's milk (as-sold; same food).
 | Vitamin K1 | 2.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12726. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Cheese, hard, Cheddar ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

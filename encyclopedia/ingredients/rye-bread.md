@@ -59,6 +59,7 @@ Rye bread (as-sold; same food).
 | Potassium | 170.51 mg |
 | Zinc | 1.51151 mg |
 | Iodine | 2.42 µg |
+| Selenium | 30.9 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.18 mg |
 | Vitamin B2 (riboflavin) | 0.051 mg |
@@ -72,6 +73,8 @@ Rye bread (as-sold; same food).
 | Vitamin K1 | 0.7 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food B221000. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Bread, rye ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Footprint
 

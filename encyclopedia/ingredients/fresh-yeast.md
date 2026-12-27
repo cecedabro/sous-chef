@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-piece: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Bakers yeast, compressed").
+piece: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Bakers yeast, compressed"); decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Leavening agents, yeast, baker's, active dry").
 
 ## Diet
 

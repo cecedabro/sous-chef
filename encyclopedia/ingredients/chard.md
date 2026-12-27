@@ -51,20 +51,27 @@ Chard, Swiss, raw (raw; same food).
 | Saturated fat | trace |
 | Carbohydrate | 2.9 g |
 | Sugars | 0.6 g |
+| Fibre | 1.8 g |
 | Salt | 0.525 g (calculated) |
 | Calcium | 51 mg |
 | Iron | 1.8 mg |
 | Magnesium | 81 mg |
 | Potassium | 380 mg |
+| Zinc | 0.1 mg |
+| Selenium | 0.5 µg |
 | Vitamin A | 766 µg |
 | Vitamin B1 (thiamin) | 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.09 mg |
 | Vitamin B3 (niacin) | 0.4 mg |
+| Folate (vitamin B11) | 18.7 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 30 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 1.5 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-223. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Swiss chard, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Zinc: Swiss chard, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Selenium: Swiss chard, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin E: Swiss chard ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Folate (vitamin B11): Swiss chard, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## The same in other databases
 

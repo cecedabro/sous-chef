@@ -70,16 +70,20 @@ Oat, raw (raw; same food).
 | Potassium | 429 mg |
 | Zinc | 3.97 mg |
 | Selenium | 9 µg |
+| Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.76 mg |
 | Vitamin B2 (riboflavin) | 0.14 mg |
 | Vitamin B3 (niacin) | 0.96 mg |
 | Vitamin B6 | 0.12 mg |
+| Folate (vitamin B11) | 36 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.09 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9310. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Oat flakes ([Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml)); Folate (vitamin B11): Oatmeal ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

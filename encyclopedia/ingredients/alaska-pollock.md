@@ -46,10 +46,13 @@ Alaska pollock, raw (raw; same food).
 | Folate (vitamin B11) | 3 µg |
 | Vitamin B12 | 2.3 µg |
 | Vitamin C | trace |
+| Vitamin D | 0 µg |
 | Vitamin E | 0.36 mg |
 | Vitamin K1 | 0.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26006. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin D: Alaska pollock, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

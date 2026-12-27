@@ -8,7 +8,7 @@ Ingredient used in desserts. [Wikipedia](https://en.wikipedia.org/wiki/Vanilla_s
 
 ## What it weighs
 
-teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vanilla sugar").
+teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vanilla sugar"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vanilla sugar").
 
 ## Diet
 
@@ -49,9 +49,22 @@ Sugar, vanilla flavoured (as-sold; same food).
 | Sugars | 97.2 g |
 | Fibre | 0.37 g |
 | Salt | 0.0075 g |
+| Calcium | 0 mg |
+| Iron | 0.17 mg |
+| Magnesium | 0 mg |
 | Potassium | 2 mg |
+| Zinc | 0 mg |
+| Selenium | 0 µg |
+| Vitamin A | 0 µg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31044. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Vanilla sugar ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Calcium: Vanilla sugar ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Magnesium: Vanilla sugar ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Zinc: Vanilla sugar ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Selenium: Vanilla sugar ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin A: Vanilla sugar ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin C: Vanilla sugar ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Vanilla sugar ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin E: Vanilla sugar ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin B12: Vanilla sugar ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Vanilla sugar ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

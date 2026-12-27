@@ -6,6 +6,10 @@
 
 Unleavened flatbread made from ground corn (maize). [Wikipedia](https://en.wikipedia.org/wiki/Corn_tortilla) · [Wikidata Q15660894](https://www.wikidata.org/wiki/Q15660894)
 
+## What it weighs
+
+piece: about 42 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tortilla, corn flour, soft").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

@@ -8,7 +8,7 @@ Latin: *Mentha*. [Wikipedia](https://en.wikipedia.org/wiki/Mentha) · [Nederland
 
 ## What it weighs
 
-decilitre: about 38.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spearmint, fresh").
+decilitre: about 38.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spearmint, fresh"); leaf: about 0.15 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spearmint, fresh").
 
 ## Diet
 
@@ -92,12 +92,15 @@ Mint, fresh (raw; same food).
 | Vitamin B2 (riboflavin) | 0.22 mg |
 | Vitamin B3 (niacin) | 1.33 mg |
 | Vitamin B6 | 0.14 mg |
+| Folate (vitamin B11) | 110 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 22.6 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 5 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11027. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Mint, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

@@ -2,6 +2,10 @@
 
 *varkensbouillon*, stock and soup. Family: pork stock → stock.
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Stock, meat, from cube, prepared").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

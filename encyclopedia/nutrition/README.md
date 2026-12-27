@@ -36,7 +36,7 @@ The richest of our ingredients per 100 g, herbs, spices and baking goods left ou
 
 ## Folate (B9)
 
-[yeast extract](../ingredients/yeast-extract.md) (2620 µg), [duck liver](../ingredients/duck-liver.md) (738 µg), [black eyed pea](../ingredients/black-eyed-pea.md) (633 µg), [adzuki bean](../ingredients/adzuki-bean.md) (622 µg), [borlotti bean](../ingredients/borlotti-bean.md) (604 µg), [chicken liver](../ingredients/chicken-liver.md) (588 µg), [chickpea](../ingredients/chickpea.md) (557 µg), [beef liver](../ingredients/beef-liver.md) (529 µg), [pinto bean](../ingredients/pinto-bean.md) (525 µg), [great northern bean](../ingredients/great-northern-bean.md) (482 µg), [lentil](../ingredients/lentil.md) (479 µg), [toor dal](../ingredients/toor-dal.md) (456 µg)
+[yeast extract](../ingredients/yeast-extract.md) (2620 µg), [duck liver](../ingredients/duck-liver.md) (738 µg), [black eyed pea](../ingredients/black-eyed-pea.md) (633 µg), [adzuki bean](../ingredients/adzuki-bean.md) (622 µg), [borlotti bean](../ingredients/borlotti-bean.md) (604 µg), [chicken liver](../ingredients/chicken-liver.md) (588 µg), [chickpea](../ingredients/chickpea.md) (557 µg), [calf liver](../ingredients/calf-liver.md) (534 µg), [beef liver](../ingredients/beef-liver.md) (529 µg), [pinto bean](../ingredients/pinto-bean.md) (525 µg), [great northern bean](../ingredients/great-northern-bean.md) (482 µg), [lentil](../ingredients/lentil.md) (479 µg)
 
 ## Vitamin B12
 

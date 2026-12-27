@@ -6,6 +6,10 @@
 
 Type of soft, thin flatbread made from finely ground wheat flour. [Wikipedia](https://en.wikipedia.org/wiki/Flour_tortilla) · [Wikidata Q204251](https://www.wikidata.org/wiki/Q204251)
 
+## What it weighs
+
+piece large: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tortilla, wheat flour"); piece small: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tortilla, wheat flour").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

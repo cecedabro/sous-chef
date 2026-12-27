@@ -55,6 +55,7 @@ Artichokes raw (raw; same food).
 | Potassium | 353 mg |
 | Zinc | 0.47 mg |
 | Iodine | 4 µg |
+| Selenium | 0.2 µg |
 | Vitamin A | 42 µg |
 | Vitamin B1 (thiamin) | 0.14 mg |
 | Vitamin B2 (riboflavin) | 0.012 mg |
@@ -68,6 +69,8 @@ Artichokes raw (raw; same food).
 | Vitamin K1 | 16.2 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G410100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Artichokes, (globe or french), raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## The same in other databases
 

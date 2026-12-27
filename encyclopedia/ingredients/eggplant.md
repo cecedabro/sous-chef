@@ -8,7 +8,7 @@ Latin: *Solanum melongena*. [Wikipedia](https://en.wikipedia.org/wiki/Eggplant) 
 
 ## What it weighs
 
-decilitre cubes: about 34.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Eggplant, raw").
+decilitre cubes: about 34.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Eggplant, raw"); piece: about 285 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Aubergine, raw"); slice: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Aubergine, raw"); decilitre: about 34.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Eggplant, raw").
 
 ## Diet
 
@@ -92,6 +92,7 @@ Eggplant, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.037 mg |
 | Vitamin B3 (niacin) | 0.65 mg |
 | Vitamin B6 | 0.084 mg |
+| Folate (vitamin B11) | 24.5 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 2.2 mg |
 | Vitamin D | 0 µg |
@@ -99,6 +100,8 @@ Eggplant, raw (raw; same food).
 | Vitamin K1 | 3.5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20053. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Eggplant, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

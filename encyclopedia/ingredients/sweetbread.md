@@ -36,6 +36,7 @@ Veal sweetbread, raw (raw; same food).
 | Potassium | 386 mg |
 | Zinc | 1.4 mg |
 | Iodine | 1.8 µg |
+| Selenium | 6 µg |
 | Vitamin A | 5 µg |
 | Vitamin B1 (thiamin) | 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.16 mg |
@@ -48,6 +49,8 @@ Veal sweetbread, raw (raw; same food).
 | Vitamin E | 0.48 mg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food V582100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Veal, sweetbread, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## The same in other databases
 

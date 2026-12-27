@@ -41,6 +41,7 @@ Plantain banana, raw (raw; same food).
 | Fat | 0.37 g |
 | Saturated fat | 0.14 g |
 | Carbohydrate | 29.6 g |
+| Sugars | 7.7 g |
 | Fibre | 2.3 g |
 | Salt | 0.01 g |
 | Calcium | 3 mg |
@@ -49,11 +50,13 @@ Plantain banana, raw (raw; same food).
 | Potassium | 499 mg |
 | Zinc | 0.14 mg |
 | Iodine | 2.5 µg |
+| Selenium | 2 µg |
 | Vitamin A | 38.1 µg |
 | Vitamin B1 (thiamin) | 0.052 mg |
 | Vitamin B2 (riboflavin) | 0.054 mg |
 | Vitamin B3 (niacin) | 0.69 mg |
 | Vitamin B6 | 0.3 mg |
+| Folate (vitamin B11) | 25 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 18.4 mg |
 | Vitamin D | 0 µg |
@@ -61,6 +64,8 @@ Plantain banana, raw (raw; same food).
 | Vitamin K1 | 0.7 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 53100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Sugars: Plantain raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Selenium: Plantain, green flesh, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Plantain raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

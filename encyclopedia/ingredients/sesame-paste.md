@@ -38,17 +38,22 @@ Tahini (sesame paste) (as-sold; same food).
 | Magnesium | 95 mg |
 | Potassium | 437 mg |
 | Zinc | 4.62 mg |
+| Selenium | 34 µg |
 | Vitamin A | 3.33 µg |
 | Vitamin B1 (thiamin) | 1.41 mg |
 | Vitamin B2 (riboflavin) | 0.3 mg |
 | Vitamin B3 (niacin) | 5.55 mg |
 | Vitamin B6 | 0.15 mg |
+| Folate (vitamin B11) | 99 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.25 mg |
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15203. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Sesame paste, tahini ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin C: Sesame paste, tahini ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Sesame paste, tahini ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

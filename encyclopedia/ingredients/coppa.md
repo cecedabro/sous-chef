@@ -25,9 +25,22 @@ Coppa (as-sold; same food).
 | Sugars | 0.5 g |
 | Fibre | 0 g |
 | Salt | 5.3 g |
+| Calcium | 13 mg |
+| Iron | 1.4 mg |
+| Magnesium | 26 mg |
+| Potassium | 490 mg |
+| Zinc | 4.3 mg |
 | Iodine | 12 µg |
+| Selenium | 15 µg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 0.3 µg |
+| Vitamin C | 6.4 mg |
+| Vitamin D | 0.8 µg |
+| Vitamin E | 0.15 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28850. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Coppa (cured pork meat) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Calcium: Coppa (cured pork meat) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Magnesium: Coppa (cured pork meat) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Zinc: Coppa (cured pork meat) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Potassium: Coppa (cured pork meat) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Selenium: Coppa (cured pork meat) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin C: Coppa (cured pork meat) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin D: Coppa (cured pork meat) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin E: Coppa (cured pork meat) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin B12: Coppa (cured pork meat) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Folate (vitamin B11): Coppa (cured pork meat) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

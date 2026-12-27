@@ -34,11 +34,13 @@ Almond, with peel, no added salt (as-sold; borrowed from almond).
 | Magnesium | 270 mg |
 | Potassium | 800 mg |
 | Zinc | 3.5 mg |
+| Selenium | 2 µg |
 | Vitamin A | 0.61 µg |
 | Vitamin B1 (thiamin) | 0.15 mg |
 | Vitamin B2 (riboflavin) | 0.29 mg |
 | Vitamin B3 (niacin) | 1.97 mg |
 | Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 76 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
@@ -46,6 +48,8 @@ Almond, with peel, no added salt (as-sold; borrowed from almond).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15000. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Almonds ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Almonds ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

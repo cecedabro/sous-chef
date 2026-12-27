@@ -53,6 +53,7 @@ Pork, belly, raw (raw; same food).
 | Zinc | 1.84 mg |
 | Iodine | 1.98 µg |
 | Selenium | below 40 µg |
+| Vitamin A | 17.3 µg |
 | Vitamin B1 (thiamin) | 0.59 mg |
 | Vitamin B2 (riboflavin) | 0.15 mg |
 | Vitamin B3 (niacin) | 4.65 mg |
@@ -65,6 +66,8 @@ Pork, belly, raw (raw; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28002. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Pork belly (untrimmed) raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

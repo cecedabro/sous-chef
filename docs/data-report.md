@@ -8,7 +8,7 @@
 |---|---|---|
 | ingredients | 1,734 |  |
 | with a nutrition profile of their own | 1,433 | 83% |
-| with a weight for a piece or a spoon | 563 | 32% |
+| with a weight for a piece or a spoon | 620 | 36% |
 | with a number in Wikidata | 1,436 | 83% |
 | with numbers in other databases | 810 | 47% |
 | with a page in the open cookbook | 366 | 21% |
@@ -23,9 +23,9 @@
 | recipes with steps we can read | 4,260 |  |
 | recipes that name a kitchen tool | 2,332 |  |
 | recipes that name a pan or tray that matters | 1,390 |  |
-| recipes with nutrition in one serving | 694 |  |
+| recipes with nutrition in one serving | 760 |  |
 | cuisines on the map | 132 |  |
-| claims with a source | 13,319 |  |
+| claims with a source | 13,421 |  |
 
 Of the 36,922 ingredient lines in the recipes we understand 87% with confidence.
 
@@ -89,7 +89,7 @@ Nothing.
 
 **No nutrition:** barbecue-rub (43), food-coloring (29), berbere (23), lemon-pepper (18), shrimp-paste (18), rosewater (16), pandan-leaf (15), ginger-garlic-paste (14), star-anise (14), almond-extract (12), locust-bean (12), orange-blossom-water (12), banana-leaf (11), chipotle-in-adobo (11), kaffir-lime-leaf (11), maggi-seasoning (11), mirin (11), adobo-sauce (10), beef-bone (10), bouquet-garni (10), liquid-smoke (9), annatto (8), gum-arabic (7), juniper-berry (7), cajun-seasoning (6), five-spice-powder (6), hickory-smoke-powder (6), injera (6), bitterleaf (5), bonito-flakes (5).
 
-**No weight:** water (1088), stock (137), beef (135), oregano (135), bacon (133), ground-beef (126), stock-cube (124), white-wine (91), chile-powder (90), mixed-meat (86), fish (75), red-onion (67), shrimp (67), mixed-herbs (66), mozzarella (63), pork (63), chocolate (60), yeast (60), ice (58), seasoned-salt (58), ham (57), mixed-vegetables (57), self-rising-flour (57), tomato-sauce (55), chocolate-chips (53), allspice (51), dijon-mustard (51), smoked-paprika (49), mixed-nuts (46), hard-boiled-egg (45).
+**No weight:** water (1088), beef (135), oregano (135), ground-beef (126), mixed-meat (86), fish (75), red-onion (67), shrimp (67), mixed-herbs (66), mozzarella (63), pork (63), chocolate (60), ice (58), seasoned-salt (58), mixed-vegetables (57), dijon-mustard (51), smoked-paprika (49), sambal (44), barbecue-rub (43), ground-crayfish (41), sausage (41), mixed-fruit (38), mixed-minced-meat (38), beef-steak (36), shortcrust-pastry (36), bean-sprout (35), habanero (34), lamb (34), curry-leaf (33), dark-chocolate (31).
 
 **No wikidata number:** mixed-meat (86), dry-yeast (79), mixed-herbs (66), chile-flakes (62), red-chili-pepper (56), smoked-paprika (49), barbecue-rub (43), ground-crayfish (41), mixed-minced-meat (38), lamb (34), sweet-soy-sauce (31), ginger-paste (18), raw-meat (18), bacon-fat (15), sliced-almond (15), endive (13), hot-dog (13), stewing-beef (13), chipotle-powder (12), chipotle-in-adobo (11), yellow-bell-pepper (11), adobo-sauce (10), brown-bean (10), whipped-topping (10), chana-dal (8), dried-red-chili (8), fresh-yeast (8), mixed-berries (8), sultana (8), apricot-jam (7).
 

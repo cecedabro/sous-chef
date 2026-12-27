@@ -156,7 +156,8 @@ def nutrition(book, i):
     double = {'sodium': 'salt', 'alpha-tocopherol': 'vitamin-e'}                       # the same thing under another name
     rows = [(n.values[x][0], amount(n.values[x])) for x in SHOW if x in n.values and double.get(x) not in n.values]
     return [*head, f'{n.food} ({n.state}; {n.note}).', '', table(('What', 'Amount'), rows), '',
-            f'Source: {card(book.k, n.source)}, food {n.code.split(":")[-1]}. A nutrient that is not listed is not known.']
+            f'Source: {card(book.k, n.source)}, food {n.code.split(":")[-1]}. A nutrient that is not listed is not known.',
+            *(['', 'That table has no number for these, so they come from another one: ' + '; '.join(f'{n.values[x][0]}: {f.food} ({card(book.k, f.source)})' + (', the closest food' if f.match == 'close' else '') for x, f in n.filled.items() if x in SHOW) + '.'] if set(n.filled) & set(SHOW) else [])]
 
 
 def footprint(book, i):

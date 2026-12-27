@@ -54,6 +54,7 @@ Plum, flesh and skin, pitted, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.026 mg |
 | Vitamin B3 (niacin) | 0.42 mg |
 | Vitamin B6 | 0.029 mg |
+| Folate (vitamin B11) | 1 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 9.5 mg |
 | Vitamin D | 0 µg |
@@ -61,6 +62,8 @@ Plum, flesh and skin, pitted, raw (raw; same food).
 | Vitamin K1 | 6.4 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Plums, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

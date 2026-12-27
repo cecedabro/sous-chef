@@ -40,8 +40,21 @@ Gnocchi, from potato, raw (raw; same food).
 | Sugars | 3.18 g |
 | Fibre | 2.2 g |
 | Salt | 1.18 g |
+| Calcium | 20.7 mg |
+| Iron | 0.3959 mg |
+| Magnesium | 14.3 mg |
+| Potassium | 154.9 mg |
+| Zinc | 0.2693 mg |
+| Vitamin A | 1 µg |
+| Folate (vitamin B11) | 13 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 11.026 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.103 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26264. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Gnocchi raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Calcium: Gnocchi raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Magnesium: Gnocchi raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Zinc: Gnocchi raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Potassium: Gnocchi raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin A: Gnocchi raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin C: Gnocchi raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin D: Gnocchi raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin E: Gnocchi raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin B12: Gnocchi raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Folate (vitamin B11): Gnocchi raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

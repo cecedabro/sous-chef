@@ -97,8 +97,11 @@ Coriander seeds (as-sold; same food).
 | Vitamin B12 | 0 µg |
 | Vitamin C | 21 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 0.9 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.194. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin E: Coriander seeds ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

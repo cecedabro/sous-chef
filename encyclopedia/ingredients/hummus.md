@@ -44,8 +44,22 @@ Hummus, prepacked (as-sold; same food).
 | Sugars | 1.66 g |
 | Fibre | 5.18 g |
 | Salt | 1.08 g |
+| Calcium | 41 mg |
+| Iron | 1.9 mg |
+| Magnesium | 62 mg |
+| Potassium | 190 mg |
+| Zinc | 1.4 mg |
+| Selenium | 4 µg |
+| Vitamin A | 14 µg |
+| Folate (vitamin B11) | 42 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.61 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25621. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Houmous ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Calcium: Houmous ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Magnesium: Houmous ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Zinc: Houmous ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Potassium: Houmous ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Selenium: Houmous ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin A: Hummus ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin C: Houmous ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin D: Houmous ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin E: Hummus ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin B12: Houmous ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Houmous ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

@@ -43,6 +43,7 @@ Soya oil (as-sold; same food).
 | Magnesium | 0 mg |
 | Potassium | 0 mg |
 | Zinc | 0.0041 mg |
+| Selenium | trace |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
@@ -56,6 +57,8 @@ Soya oil (as-sold; same food).
 | Vitamin K1 | 188 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food Q270000. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Oil, soya ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## The same in other databases
 

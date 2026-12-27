@@ -52,16 +52,21 @@ Morel, raw (raw; same food).
 | Magnesium | 19 mg |
 | Potassium | 411 mg |
 | Zinc | 2.03 mg |
+| Selenium | 2.2 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.069 mg |
 | Vitamin B2 (riboflavin) | 0.21 mg |
 | Vitamin B3 (niacin) | 2.25 mg |
 | Vitamin B6 | 0.14 mg |
+| Folate (vitamin B11) | 6.4 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 5 mg |
 | Vitamin D | 5.1 µg |
 | Vitamin E | 0.05 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20105. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Mushrooms, morel, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Vitamin B12: Morel, fresh ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Folate (vitamin B11): Morel raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

@@ -47,6 +47,7 @@ Anglerfish, raw (raw; same food).
 | Zinc | 0.55 mg |
 | Iodine | 32.2 µg |
 | Selenium | 34.5 µg |
+| Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.027 mg |
 | Vitamin B2 (riboflavin) | 0.06 mg |
 | Vitamin B3 (niacin) | 2.1 mg |
@@ -58,6 +59,8 @@ Anglerfish, raw (raw; same food).
 | Vitamin E | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26018. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Anglerfish raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

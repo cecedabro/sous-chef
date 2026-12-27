@@ -35,6 +35,7 @@ New Zealand spinach raw (raw; same food).
 | Potassium | 130 mg |
 | Zinc | 0.38 mg |
 | Iodine | 4 µg |
+| Selenium | 0.7 µg |
 | Vitamin A | 741 µg |
 | Vitamin B1 (thiamin) | 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.13 mg |
@@ -48,6 +49,8 @@ New Zealand spinach raw (raw; same food).
 | Vitamin K1 | 456 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G213100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: New Zealand spinach, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Footprint
 

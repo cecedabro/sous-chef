@@ -49,16 +49,21 @@ Dulce de leche or confiture de lait (as-sold; same food).
 | Magnesium | 22 mg |
 | Potassium | 350 mg |
 | Zinc | 0.79 mg |
+| Selenium | 1.9 µg |
+| Vitamin A | 84 µg |
 | Vitamin B1 (thiamin) | 0.016 mg |
 | Vitamin B2 (riboflavin) | 0.41 mg |
 | Vitamin B3 (niacin) | 0.21 mg |
 | Vitamin B6 | 0.016 mg |
+| Folate (vitamin B11) | 5 µg |
 | Vitamin B12 | 0.31 µg |
 | Vitamin C | 2.6 mg |
 | Vitamin D | 0.2 µg |
 | Vitamin E | 0.2 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31040. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Dulce de Leche ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin A: Dulce de Leche ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Folate (vitamin B11): Dulce de Leche ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

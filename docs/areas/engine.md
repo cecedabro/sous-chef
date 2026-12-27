@@ -15,6 +15,7 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | A filter for dishes, and what it hides | `app/logic/filters.py` |
 | What is in one serving, and when we say that we do not know | `engine/portion.py`, counted by `pipeline/portions.py` |
 | What you need in a day, by sex and age | `of_a_day` in `app/logic/goals.py`; the numbers are in `knowledge/weekly-goals.yaml` |
+| Numbers and weights from another table, for empty places | `pipeline/fill.py` reads `data/fill/`, made by the sources chat |
 | The country of a cuisine | `knowledge/cuisine-places.yaml` |
 | How the data is built from the sources | `pipeline/`, everything with `python3 -m pipeline` |
 
@@ -60,6 +61,8 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | `goals.shares(k.recipe_servings[recipe], k.nutrients, kitchen.about())` | one dish, and you | the bars, the most important first: `[Share(id='protein', name='Protein', amount=18.0, unit='g', day=50, percent_day=36, percent_week=5, limit=False, complete=True, missing=(), first=True, note='', because='the EU food label, one number for all adults', url='https://...'), ...]`. `limit` = no more than this. `first` = show at once. `[]` = no numbers, the reason is in `k.recipe_servings[recipe].why` |
 | `finder.homemade.ways(ingredient, on=recipe)` | an ingredient of the recipe on the page | `[Way(recipe='p/pizza-dough', title='Pizza Dough', makes='pizza-dough', sure='same', because='the recipe is called "Pizza Dough"')]`, the surest first. `nearly` = say `because` with it. `a kind` = chicken stock, when the dish asks for stock. `[]` = no recipe |
 | `k.recipe_vessels.get(recipe)` | | `(Need(tool='large-pot', need='needed', one_of=None, how='named', where='step', sentence='Boil the pasta in a large pot.'),)`; names in `tools.VESSELS[need.tool]['en']`. `()` = none that matters, `None` = not known. The machines are in `k.recipe_tools`, the same shape |
+
+`k.nutrition(i).filled` says which numbers come from another table: `{'folate': Filled(source='norwegian-food-table', food='Onion, Norwegian, raw', code='no:06.042', url='https://...', match='same')}`. A page that shows such a number must name that table.
 
 ## Decisions
 

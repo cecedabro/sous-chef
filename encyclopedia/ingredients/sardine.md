@@ -62,9 +62,12 @@ European pilchard or sardine, raw (raw; same food).
 | Folate (vitamin B11) | 3.18 µg |
 | Vitamin B12 | 8.6 µg |
 | Vitamin C | 2.5 mg |
+| Vitamin D | 3.95 µg |
 | Vitamin E | 0.28 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26065. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin D: Sardine raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

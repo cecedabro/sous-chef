@@ -36,6 +36,7 @@ Rice bran (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.28 mg |
 | Vitamin B3 (niacin) | 34 mg |
 | Vitamin B6 | 4.07 mg |
+| Folate (vitamin B11) | 63 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
@@ -43,6 +44,8 @@ Rice bran (as-sold; same food).
 | Vitamin K1 | 1.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9643. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Rice bran ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

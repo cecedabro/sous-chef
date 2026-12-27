@@ -65,6 +65,7 @@ Brussels sprout, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.09 mg |
 | Vitamin B3 (niacin) | 0.75 mg |
 | Vitamin B6 | 0.22 mg |
+| Folate (vitamin B11) | 53 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 85 mg |
 | Vitamin D | 0 µg |
@@ -72,6 +73,8 @@ Brussels sprout, raw (raw; same food).
 | Vitamin K1 | 177 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20058. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Brussel sprouts, frozen ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

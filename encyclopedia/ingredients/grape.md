@@ -76,6 +76,7 @@ Grape, raw (average) (raw; same food).
 | Vitamin B2 (riboflavin) | 0.009 mg |
 | Vitamin B3 (niacin) | 0.07 mg |
 | Vitamin B6 | 0.05 mg |
+| Folate (vitamin B11) | 6 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 3.03 mg |
 | Vitamin D | below 0.18 µg |
@@ -83,6 +84,8 @@ Grape, raw (average) (raw; same food).
 | Vitamin K1 | 5.44 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13395. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Grapes, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Recipes (4)
 

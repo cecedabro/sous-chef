@@ -45,6 +45,7 @@ Cashew butter (100 % pure) (as-sold; same food).
 | Potassium | 546 mg |
 | Zinc | 5.16 mg |
 | Iodine | 5 µg |
+| Selenium | 11.5 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.312 mg |
 | Vitamin B2 (riboflavin) | 0.187 mg |
@@ -58,6 +59,8 @@ Cashew butter (100 % pure) (as-sold; same food).
 | Vitamin K1 | 34.8 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F960800. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Nuts, cashew butter, plain, without salt added ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Recipes (1)
 

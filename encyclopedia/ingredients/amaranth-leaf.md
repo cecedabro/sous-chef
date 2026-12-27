@@ -29,6 +29,7 @@ Amaranth leaves, raw (raw; same food).
 | Magnesium | 130 mg |
 | Potassium | 620 mg |
 | Zinc | 0.6 mg |
+| Selenium | 0.9 µg |
 | Vitamin A | 285 µg |
 | Vitamin B1 (thiamin) | 0.07 mg |
 | Vitamin B2 (riboflavin) | 0.22 mg |
@@ -39,6 +40,8 @@ Amaranth leaves, raw (raw; same food).
 | Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-149. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Amaranth leaves, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

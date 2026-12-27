@@ -72,6 +72,7 @@ Thyme, fresh (raw; same food).
 | Fat | 1.68 g |
 | Saturated fat | 0.47 g |
 | Carbohydrate | 10.5 g |
+| Sugars | 0.6 g |
 | Fibre | 14 g |
 | Salt | 0.023 g |
 | Calcium | 405 mg |
@@ -79,17 +80,21 @@ Thyme, fresh (raw; same food).
 | Magnesium | 160 mg |
 | Potassium | 609 mg |
 | Zinc | 1.81 mg |
+| Selenium | 2 µg |
 | Vitamin A | 238 µg |
 | Vitamin B1 (thiamin) | 0.048 mg |
 | Vitamin B2 (riboflavin) | 0.47 mg |
 | Vitamin B3 (niacin) | 1.82 mg |
 | Vitamin B6 | 0.35 mg |
+| Folate (vitamin B11) | 45 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 160 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.7 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11070. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Sugars: Thyme, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Selenium: Thyme, fresh ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Thyme, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

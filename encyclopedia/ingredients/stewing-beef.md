@@ -48,8 +48,20 @@ Beef, stewing meat, raw (raw; same food).
 | Salt | 0.1 g |
 | Calcium | 18 mg |
 | Iron | 2.1 mg |
+| Magnesium | 22 mg |
+| Potassium | 345 mg |
+| Zinc | 2.9 mg |
+| Selenium | 6 µg |
+| Vitamin A | 4 µg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 1.2 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.1 µg |
+| Vitamin E | 0.4 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6231. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Magnesium: Beef, bottom round, silverside, stewing, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Zinc: Beef, bottom round, silverside, stewing, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Potassium: Beef, bottom round, silverside, stewing, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Selenium: Beef, bottom round, silverside, stewing, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin A: Beef, bottom round, silverside, stewing, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin C: Beef, bottom round, silverside, stewing, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Beef, bottom round, silverside, stewing, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin E: Beef, bottom round, silverside, stewing, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin B12: Beef, bottom round, silverside, stewing, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Beef, bottom round, silverside, stewing, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

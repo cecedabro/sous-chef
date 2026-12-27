@@ -6,6 +6,10 @@
 
 Olive cultivar originating from Greece. [Wikipedia](https://en.wikipedia.org/wiki/Kalamata_olive) · [Wikidata Q6350358](https://www.wikidata.org/wiki/Q6350358)
 
+## What it weighs
+
+decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Olives, black, in oil, canned").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

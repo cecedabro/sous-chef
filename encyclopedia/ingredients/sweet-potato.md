@@ -8,7 +8,7 @@ Species of plant and food. Latin: *Ipomoea batatas*. [Wikipedia](https://en.wiki
 
 ## What it weighs
 
-piece: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sweet potato, raw"); decilitre cubes: about 56.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)").
+piece: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sweet potato, raw"); decilitre cubes: about 56.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)"); decilitre: about 56.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)").
 
 ## Diet
 
@@ -74,6 +74,7 @@ Sweet potato, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.061 mg |
 | Vitamin B3 (niacin) | 0.56 mg |
 | Vitamin B6 | 0.21 mg |
+| Folate (vitamin B11) | 11 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 2.4 mg |
 | Vitamin D | 0 µg |
@@ -81,6 +82,8 @@ Sweet potato, raw (raw; same food).
 | Vitamin K1 | 1.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 4101. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Sweet potato, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

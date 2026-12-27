@@ -28,7 +28,9 @@ Green tea, brewed, no added sugars (as-sold; same food).
 | Energy | 5.1 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
+| Saturated fat | 0 g |
 | Carbohydrate | 1.09 g |
+| Sugars | 0 g |
 | Fibre | 0 g |
 | Salt | 0.011 g |
 | Calcium | 3.78 mg |
@@ -36,16 +38,22 @@ Green tea, brewed, no added sugars (as-sold; same food).
 | Magnesium | 3.49 mg |
 | Potassium | 53.8 mg |
 | Zinc | below 0.05 mg |
+| Selenium | 0 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.21 mg |
 | Vitamin B6 | below 0.01 mg |
 | Folate (vitamin B11) | 6.99 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18155. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Sugars: Tea, green, infusion ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Saturated fat: Tea, green, infusion ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Selenium: Tea, green, infusion ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Tea, green, infusion ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin E: Tea, green, infusion ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin B12: Tea, green, infusion ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

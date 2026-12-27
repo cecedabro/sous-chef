@@ -50,16 +50,21 @@ Salty snacks, crackers, mini pretzels or sticks (as-sold; same food).
 | Zinc | 0.77 mg |
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
+| Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.18 mg |
 | Vitamin B2 (riboflavin) | 0.013 mg |
 | Vitamin B3 (niacin) | 1.03 mg |
 | Vitamin B6 | 0.11 mg |
 | Folate (vitamin B11) | 44 µg |
 | Vitamin B12 | 0.038 µg |
+| Vitamin C | 1.2 mg |
+| Vitamin D | 0 µg |
 | Vitamin E | 1.09 mg |
 | Vitamin K1 | 0.88 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 38107. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Pretzel sticks (dry lye pretzel) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin C: Pretzel sticks (dry lye pretzel) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin D: Pretzel sticks (dry lye pretzel) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

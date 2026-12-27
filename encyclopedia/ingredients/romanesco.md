@@ -8,7 +8,7 @@ Vegetable, an edible flower bud of the species Brassica oleracea. [Wikipedia](ht
 
 ## What it weighs
 
-floret: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cauliflower, raw"); piece: about 480 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cauliflower, raw"); decilitre chopped: about 45.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cauliflower, raw").
+floret: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cauliflower, raw"); piece: about 480 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cauliflower, raw"); decilitre chopped: about 45.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cauliflower, raw"); decilitre: about 45.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cauliflower, raw").
 
 ## Diet
 
@@ -39,6 +39,7 @@ Romanesco cauliflower or romanesco broccoli, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.1 mg |
 | Vitamin B3 (niacin) | 0.73 mg |
 | Vitamin B6 | 0.22 mg |
+| Folate (vitamin B11) | 76 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 88.1 mg |
 | Vitamin D | 0 µg |
@@ -46,6 +47,8 @@ Romanesco cauliflower or romanesco broccoli, raw (raw; same food).
 | Vitamin K1 | 20.2 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20280. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Romanesco broccoli raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

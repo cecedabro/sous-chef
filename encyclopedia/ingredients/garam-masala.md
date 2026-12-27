@@ -6,6 +6,10 @@
 
 Indian blend of ground spices. [Wikipedia](https://en.wikipedia.org/wiki/Garam_masala) · [Nederlands](https://nl.wikipedia.org/wiki/Garam_masala) · [Wikidata Q14624](https://www.wikidata.org/wiki/Q14624)
 
+## What it weighs
+
+decilitre: about 42.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, curry powder").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

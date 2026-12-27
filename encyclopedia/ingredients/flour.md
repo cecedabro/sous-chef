@@ -78,11 +78,13 @@ Wheat flour, type 55 (for bread) (as-sold; same food).
 | Magnesium | 27 mg |
 | Potassium | 180 mg |
 | Zinc | 0.81 mg |
+| Selenium | 3 µg |
 | Vitamin A | 0.083 µg |
 | Vitamin B1 (thiamin) | 0.15 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | below 0.1 mg |
 | Vitamin B6 | 0.054 mg |
+| Folate (vitamin B11) | 18 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
@@ -90,6 +92,8 @@ Wheat flour, type 55 (for bread) (as-sold; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9436. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Wheat flour, organic ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Wheat flour, organic ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

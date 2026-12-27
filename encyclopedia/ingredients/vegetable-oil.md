@@ -84,11 +84,13 @@ Vegetable oil (average) (as-sold; same food).
 | Magnesium | 0.056 mg |
 | Potassium | 0.18 mg |
 | Zinc | 0.026 mg |
+| Selenium | trace |
 | Vitamin A | 8.54 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
 | Vitamin B3 (niacin) | 0 mg |
 | Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | trace |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0.11 µg |
@@ -96,6 +98,8 @@ Vegetable oil (average) (as-sold; same food).
 | Vitamin K1 | 36.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17001. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Oil, vegetable, average ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Oil, vegetable, average ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## The same in other databases
 

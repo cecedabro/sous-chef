@@ -64,6 +64,7 @@ Sunflower, seed (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.16 mg |
 | Vitamin B3 (niacin) | 4.8 mg |
 | Vitamin B6 | 1.24 mg |
+| Folate (vitamin B11) | 151 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 1.4 mg |
 | Vitamin D | 0 µg |
@@ -71,6 +72,8 @@ Sunflower, seed (as-sold; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15011. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Sunflower seeds ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

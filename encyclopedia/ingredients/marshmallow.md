@@ -8,7 +8,7 @@ Sugar-based confection. [Wikipedia](https://en.wikipedia.org/wiki/Marshmallow) Â
 
 ## What it weighs
 
-piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Marshmallows").
+piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Marshmallows"); decilitre: about 21.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Candies, marshmallows").
 
 ## Diet
 

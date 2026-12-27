@@ -40,6 +40,7 @@ Garden cress, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.26 mg |
 | Vitamin B3 (niacin) | 1 mg |
 | Vitamin B6 | 0.25 mg |
+| Folate (vitamin B11) | 30 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 69 mg |
 | Vitamin D | 0 µg |
@@ -47,6 +48,8 @@ Garden cress, raw (raw; same food).
 | Vitamin K1 | 542 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20199. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Garden cress ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

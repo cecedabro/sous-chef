@@ -8,7 +8,7 @@ Edible fruit of a date palm. [Wikipedia](https://en.wikipedia.org/wiki/Date_%28f
 
 ## What it weighs
 
-piece small: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Dates, dried"); piece large: about 19 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Dates, dried").
+piece small: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Dates, dried"); piece large: about 19 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Dates, dried"); piece: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Dates, dried"); decilitre: about 62.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Dates, deglet noor").
 
 ## Diet
 
@@ -74,6 +74,7 @@ Date raw (raw; same food).
 | Potassium | 410 mg |
 | Zinc | 0.2 mg |
 | Iodine | 1 µg |
+| Selenium | 1 µg |
 | Vitamin A | 3 µg |
 | Vitamin B1 (thiamin) | 0.06 mg |
 | Vitamin B2 (riboflavin) | 0.07 mg |
@@ -87,6 +88,8 @@ Date raw (raw; same food).
 | Vitamin K1 | 5.6 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F504100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Dates, raw, flesh and skin ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

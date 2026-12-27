@@ -30,16 +30,21 @@ Arrowhead, raw (raw; same food).
 | Iron | 2.6 mg |
 | Magnesium | 51 mg |
 | Potassium | 730 mg |
+| Zinc | 0.28 mg |
+| Selenium | 0.7 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.16 mg |
 | Vitamin B2 (riboflavin) | 0.04 mg |
 | Vitamin B3 (niacin) | 1.4 mg |
+| Folate (vitamin B11) | 14 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 5 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-151. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Zinc: Arrowhead, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Selenium: Arrowhead, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Folate (vitamin B11): Arrowhead, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## The same in other databases
 

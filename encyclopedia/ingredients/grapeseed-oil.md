@@ -47,11 +47,13 @@ Grapeseed oil (as-sold; same food).
 | Magnesium | below 0.05 mg |
 | Potassium | 1.1 mg |
 | Zinc | below 0.05 mg |
+| Selenium | trace |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
 | Vitamin B3 (niacin) | 0 mg |
 | Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | below 0.25 µg |
@@ -59,6 +61,8 @@ Grapeseed oil (as-sold; same food).
 | Vitamin K1 | 189 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17350. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Oil, grapeseed ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Grapeseed oil ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

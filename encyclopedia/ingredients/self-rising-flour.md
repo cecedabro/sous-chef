@@ -6,6 +6,10 @@
 
 Flour premixed with chemical leavening agents. [Nederlands](https://nl.wikipedia.org/wiki/Zelfrijzend_bakmeel) · [Wikidata Q2531685](https://www.wikidata.org/wiki/Q2531685)
 
+## What it weighs
+
+decilitre: about 52.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Wheat flour, white, all-purpose, self-rising, enriched").
+
 ## Safety
 
 - allergen: contains gluten
@@ -54,8 +58,23 @@ Wheat flour, self-raising (as-sold; same food).
 | Carbohydrate | 74 g |
 | Sugars | 2.5 g |
 | Fibre | 2.5 g |
+| Salt | 0.855 g (calculated) |
+| Calcium | 280 mg |
+| Iron | 1.74 mg |
+| Magnesium | 25 mg |
+| Potassium | 190 mg |
+| Zinc | 0.8 mg |
+| Selenium | 3 µg |
+| Vitamin A | 0 µg |
+| Folate (vitamin B11) | 18 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.63 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9437. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Salt: Flour, wheat, white, self raising ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Iron: Flour, wheat, white, self raising ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Calcium: Flour, wheat, white, self raising ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Magnesium: Flour, wheat, white, self raising ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Zinc: Flour, wheat, white, self raising ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Potassium: Flour, wheat, white, self raising ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Selenium: Flour, wheat, white, self raising ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin A: Flour, wheat, white, self raising ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin C: Flour, wheat, white, self raising ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin D: Flour, wheat, white, self raising ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin E: Flour, wheat, white, self raising ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin B12: Flour, wheat, white, self raising ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Flour, wheat, white, self raising ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

@@ -8,7 +8,7 @@ Species of flowering plant in the celery family Apiaceae cultivated as an herb. 
 
 ## What it weighs
 
-decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Parsley, herb, Norwegian, raw"); decilitre chopped: about 25.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Parsley, fresh").
+decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Parsley, herb, Norwegian, raw"); decilitre chopped: about 25.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Parsley, fresh"); sprig: about 1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Parsley, fresh").
 
 ## Diet
 
@@ -89,6 +89,7 @@ Parsley, fresh (raw; same food).
 | Vitamin B2 (riboflavin) | 0.098 mg |
 | Vitamin B3 (niacin) | 1.31 mg |
 | Vitamin B6 | 0.09 mg |
+| Folate (vitamin B11) | 78 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 133 mg |
 | Vitamin D | 0 µg |
@@ -96,6 +97,8 @@ Parsley, fresh (raw; same food).
 | Vitamin K1 | 1640 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11014. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Parsley, herb, Norwegian, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

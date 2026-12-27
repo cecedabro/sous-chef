@@ -6,6 +6,10 @@
 
 Dehydrated broth or stock formed into a small cube. [Wikipedia](https://en.wikipedia.org/wiki/Bouillon_cube) · [Nederlands](https://nl.wikipedia.org/wiki/Bouillonblokje) · [Wikidata Q937013](https://www.wikidata.org/wiki/Q937013)
 
+## What it weighs
+
+cube: about 4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Soup, chicken broth or bouillon, dry").
+
 ## Diet
 
 - vegan: maybe (our own allergen list and food groups, not checked by a person)

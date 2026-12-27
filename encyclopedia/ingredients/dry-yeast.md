@@ -53,6 +53,7 @@ Baker's yeast, dehydrated (dried; same food).
 | Potassium | 955 mg |
 | Zinc | 7.94 mg |
 | Iodine | 5 µg |
+| Selenium | 7.9 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 11 mg |
 | Vitamin B2 (riboflavin) | 4 mg |
@@ -66,6 +67,8 @@ Baker's yeast, dehydrated (dried; same food).
 | Vitamin K1 | 0.4 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11045. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Leavening agents, yeast, baker's, active dry ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Recipes (75)
 

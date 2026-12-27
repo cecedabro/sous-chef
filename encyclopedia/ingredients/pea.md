@@ -96,6 +96,7 @@ Garden peas, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.13 mg |
 | Vitamin B3 (niacin) | 2.09 mg |
 | Vitamin B6 | 0.17 mg |
+| Folate (vitamin B11) | 32 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 40 mg |
 | Vitamin D | 0 µg |
@@ -103,6 +104,8 @@ Garden peas, raw (raw; same food).
 | Vitamin K1 | 24.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20072. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Peas, frozen ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

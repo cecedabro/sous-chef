@@ -2,6 +2,10 @@
 
 *knakworst*, meat. 
 
+## What it weighs
+
+piece: about 65 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sausage, Frankfurter/Wiener").
+
 ## Diet
 
 - vegan: no (our own allergen list and food groups, not checked by a person)

@@ -37,8 +37,15 @@ Rainbow sprinkles (as-sold; same food).
 | Sugars | 93.6 g |
 | Fibre | 0.5 g |
 | Salt | 0.025 g |
+| Calcium | 3 mg |
+| Iron | 0.215 mg |
+| Magnesium | 1 mg |
+| Potassium | 3 mg |
+| Zinc | 0.02 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11510. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Nonpareil ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Calcium: Nonpareil ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Magnesium: Nonpareil ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Zinc: Nonpareil ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Potassium: Nonpareil ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Recipes (2)
 

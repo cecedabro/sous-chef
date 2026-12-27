@@ -8,7 +8,7 @@ Mixture of peptides and proteins derived from connective tissues of animals. [Wi
 
 ## What it weighs
 
-piece: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Gelatin"); tablespoon: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Gelatin").
+piece: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Gelatin"); tablespoon: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Gelatin"); leaf: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Gelatin").
 
 ## Diet
 
@@ -69,12 +69,15 @@ Gelatin (as-sold; same food).
 | Vitamin B1 (thiamin) | 0.03 mg |
 | Vitamin B3 (niacin) | 0.09 mg |
 | Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 12.110. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Gelatine ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

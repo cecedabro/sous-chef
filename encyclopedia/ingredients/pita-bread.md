@@ -69,14 +69,20 @@ Bread, pita (as-sold; same food).
 | Zinc | below 1 mg |
 | Iodine | below 10 µg |
 | Selenium | below 5 µg |
+| Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.11 mg |
 | Vitamin B2 (riboflavin) | 0.08 mg |
 | Vitamin B3 (niacin) | 2.6 mg |
 | Vitamin B6 | 0.05 mg |
 | Folate (vitamin B11) | 21 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
+| Vitamin D | 0 µg |
 | Vitamin E | below 0.1 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7180. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Pita bread, white, industrially made ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin C: Pita bread, white, industrially made ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Pita bread, white, industrially made ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin B12: Pita bread, white, industrially made ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

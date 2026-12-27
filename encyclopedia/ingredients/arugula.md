@@ -57,11 +57,13 @@ Roman rocket, raw (raw; same food).
 | Magnesium | 47 mg |
 | Potassium | 369 mg |
 | Zinc | 0.47 mg |
+| Selenium | 2 µg |
 | Vitamin A | 119 µg |
 | Vitamin B1 (thiamin) | 0.044 mg |
 | Vitamin B2 (riboflavin) | 0.086 mg |
 | Vitamin B3 (niacin) | 0.31 mg |
 | Vitamin B6 | 0.073 mg |
+| Folate (vitamin B11) | 130 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 15 mg |
 | Vitamin D | 0 µg |
@@ -69,6 +71,8 @@ Roman rocket, raw (raw; same food).
 | Vitamin K1 | 109 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20217. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Rocket, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Rocket raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

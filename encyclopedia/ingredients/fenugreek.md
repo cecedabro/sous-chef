@@ -81,6 +81,7 @@ Spices, fenugreek seed (as-sold; same food).
 | Potassium | 770 mg |
 | Zinc | 2.5 mg |
 | Selenium | 6.3 µg |
+| Vitamin A | 17 µg |
 | Vitamin B1 (thiamin) | 0.322 mg |
 | Vitamin B2 (riboflavin) | 0.366 mg |
 | Vitamin B3 (niacin) | 1.64 mg |
@@ -91,6 +92,8 @@ Spices, fenugreek seed (as-sold; same food).
 | Vitamin D | 0 µg |
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171324. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Fenugreek seeds ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

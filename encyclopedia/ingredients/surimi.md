@@ -63,6 +63,7 @@ Surimi (as-sold; same food).
 | Calcium | 8 mg |
 | Iron | 0.1 mg |
 | Magnesium | 21 mg |
+| Potassium | 35 mg |
 | Zinc | 0.3 mg |
 | Iodine | 0 µg |
 | Selenium | 0 µg |
@@ -74,9 +75,12 @@ Surimi (as-sold; same food).
 | Folate (vitamin B11) | 4 µg |
 | Vitamin B12 | 0.1 µg |
 | Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 | Vitamin E | 0.4 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.366. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Potassium: Surimi (crab meat imitation) ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin D: Surimi (crab meat imitation) ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Recipes (2)
 

@@ -73,7 +73,7 @@ def of_a_day(you=None):
     out = {}
     for n in DISH['nutrients']:
         amount, why = need(n, you or {})
-        out[n] = Goal(n.replace('-', ' ').capitalize(), amount, WEEKLY['nutrients'][n]['unit'], DISH['notes'].get(n, ''), why, WEEKLY['sources']['efsa-drv']['url'])
+        out[n] = Goal(n.replace('-', ' ').title(), amount, WEEKLY['nutrients'][n]['unit'], DISH['notes'].get(n, ''), why, WEEKLY['sources']['efsa-drv']['url'])
     return out
 
 

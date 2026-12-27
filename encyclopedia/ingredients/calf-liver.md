@@ -42,6 +42,7 @@ Liver, calf, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.67 mg |
 | Vitamin B3 (niacin) | 17.1 mg |
 | Vitamin B6 | 0.5 mg |
+| Folate (vitamin B11) | 534 µg |
 | Vitamin B12 | 46.5 µg |
 | Vitamin C | 9.75 mg |
 | Vitamin D | 0.62 µg |
@@ -49,6 +50,8 @@ Liver, calf, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40106. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Veal liver, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

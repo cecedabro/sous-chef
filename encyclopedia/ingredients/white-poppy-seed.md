@@ -35,12 +35,15 @@ Poppy seeds (as-sold; borrowed from poppy seed).
 | Vitamin B2 (riboflavin) | 0.1 mg |
 | Vitamin B3 (niacin) | 0.9 mg |
 | Vitamin B6 | 0.25 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.8 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.173. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Poppy seed ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

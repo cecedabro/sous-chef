@@ -42,6 +42,7 @@ Fried egg (as-sold; same food).
 | Potassium | 144 mg |
 | Zinc | 1.33 mg |
 | Iodine | 43 µg |
+| Selenium | 21.8 µg |
 | Vitamin A | 251 µg |
 | Vitamin B1 (thiamin) | 0.073 mg |
 | Vitamin B2 (riboflavin) | 0.442 mg |
@@ -55,6 +56,8 @@ Fried egg (as-sold; same food).
 | Vitamin K1 | 10 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food Y710142. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Egg fried ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

@@ -39,6 +39,7 @@ Squash, spaghetti, flesh without skin, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.018 mg |
 | Vitamin B3 (niacin) | 0.95 mg |
 | Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 12 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 2.1 mg |
 | Vitamin D | 0 µg |
@@ -46,6 +47,8 @@ Squash, spaghetti, flesh without skin, raw (raw; same food).
 | Vitamin K1 | 0.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20145. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Squash, spaghetti, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

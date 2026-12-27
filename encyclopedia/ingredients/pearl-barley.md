@@ -36,8 +36,10 @@ Barley, pearl, raw (raw; same food).
 | Energy | 360 kcal |
 | Protein | 7.9 g |
 | Fat | 1.7 g |
+| Saturated fat | 0.343 g |
 | Carbohydrate | 83.6 g |
 | Sugars | trace |
+| Fibre | 4.6 g |
 | Salt | 0.0075 g (calculated) |
 | Calcium | 20 mg |
 | Iron | 3 mg |
@@ -57,6 +59,8 @@ Barley, pearl, raw (raw; same food).
 | Vitamin E | 0.4 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-002. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Pearl barley ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Saturated fat: Pearl barley ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Recipes (2)
 

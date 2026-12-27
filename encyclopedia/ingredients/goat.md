@@ -62,10 +62,13 @@ Goat meat, raw (raw; same food).
 | Vitamin B6 | 0.3 mg |
 | Folate (vitamin B11) | 12 µg |
 | Vitamin B12 | 2 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.5 mg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food V122100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin C: Goat (average), raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## The same in other databases
 

@@ -46,12 +46,16 @@ Grana Padano cheese, from cow's milk (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.28 mg |
 | Vitamin B3 (niacin) | below 0.2 mg |
 | Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 55 µg |
 | Vitamin B12 | 0.96 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | below 0.6 µg |
 | Vitamin E | 0.58 mg |
 | Vitamin K1 | 1.5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12123. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin C: Cheese, hard, Grana padano ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Cheese, hard, Grana padano ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

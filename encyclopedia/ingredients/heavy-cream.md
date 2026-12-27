@@ -72,6 +72,7 @@ Cream, fresh, whipping (raw; same food).
 | Magnesium | 6 mg |
 | Potassium | 86 mg |
 | Zinc | 0.2 mg |
+| Selenium | 2 µg |
 | Vitamin A | 440 µg |
 | Vitamin B1 (thiamin) | 0.02 mg |
 | Vitamin B2 (riboflavin) | 0.17 mg |
@@ -84,6 +85,8 @@ Cream, fresh, whipping (raw; same food).
 | Vitamin E | 1.32 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-333. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Cream, whipping, 37 % fat ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Recipes (145)
 

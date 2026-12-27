@@ -35,6 +35,7 @@ Ling, raw (raw; same food).
 | Zinc | 0.59 mg |
 | Iodine | 43.5 µg |
 | Selenium | 37.5 µg |
+| Vitamin A | 2 µg |
 | Vitamin B1 (thiamin) | 0.09 mg |
 | Vitamin B2 (riboflavin) | 0.11 mg |
 | Vitamin B3 (niacin) | 2.08 mg |
@@ -47,6 +48,8 @@ Ling, raw (raw; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26130. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Ling, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

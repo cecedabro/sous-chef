@@ -50,6 +50,7 @@ Oat flour (as-sold; same food).
 | Potassium | 268 mg |
 | Zinc | 3.64214 mg |
 | Iodine | 4.2 µg |
+| Selenium | 34 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.56 mg |
 | Vitamin B2 (riboflavin) | 0.12 mg |
@@ -63,6 +64,8 @@ Oat flour (as-sold; same food).
 | Vitamin K1 | 4 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food C233000. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Oat flour, partially debranned ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Recipes (1)
 

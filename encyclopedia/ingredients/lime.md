@@ -8,7 +8,7 @@ Green and acidic citrus fruit of various Citrus species. [Wikipedia](https://en.
 
 ## What it weighs
 
-slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lime, raw").
+slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lime, raw"); piece: about 65 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lime, raw").
 
 ## Diet
 
@@ -85,11 +85,13 @@ Lime, flesh without skin, without seeds, raw (raw; same food).
 | Magnesium | 14 mg |
 | Potassium | 190 mg |
 | Zinc | 0.15 mg |
+| Selenium | 0 µg |
 | Vitamin A | 1.03 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | 0.023 mg |
 | Vitamin B3 (niacin) | 0.25 mg |
 | Vitamin B6 | 0.018 mg |
+| Folate (vitamin B11) | 8 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 29.3 mg |
 | Vitamin D | 0 µg |
@@ -97,6 +99,8 @@ Lime, flesh without skin, without seeds, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13067. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Lime, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Lime, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

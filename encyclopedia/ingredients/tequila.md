@@ -6,6 +6,10 @@
 
 Alcoholic beverage originating from Mexico. [Wikipedia](https://en.wikipedia.org/wiki/Tequila) · [Nederlands](https://nl.wikipedia.org/wiki/Tequila_%28drank%29) · [Wikidata Q122195](https://www.wikidata.org/wiki/Q122195)
 
+## What it weighs
+
+decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Alcoholic beverage, distilled, vodka, 80 proof").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

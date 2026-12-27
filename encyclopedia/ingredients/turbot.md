@@ -36,7 +36,10 @@ Turbot, raw (raw; same food).
 | Iron | 0.25 mg |
 | Magnesium | 23 mg |
 | Potassium | 415 mg |
+| Zinc | 0.6 mg |
 | Iodine | 35 µg |
+| Selenium | 30 µg |
+| Vitamin A | 4 µg |
 | Vitamin B1 (thiamin) | 0.043 mg |
 | Vitamin B2 (riboflavin) | 0.085 mg |
 | Vitamin B3 (niacin) | 3.6 mg |
@@ -44,9 +47,13 @@ Turbot, raw (raw; same food).
 | Folate (vitamin B11) | 16 µg |
 | Vitamin B12 | 1.05 µg |
 | Vitamin C | 1.7 mg |
+| Vitamin D | 1.7 µg |
+| Vitamin E | 0.6 mg |
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26174. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Zinc: Turbot, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Selenium: Turbot, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin A: Turbot, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Turbot, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin E: Turbot, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

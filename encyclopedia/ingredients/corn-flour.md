@@ -6,6 +6,10 @@
 
 Flour made from dried maize (corn). [Wikipedia](https://en.wikipedia.org/wiki/Maize_flour) · [Wikidata Q110184114](https://www.wikidata.org/wiki/Q110184114)
 
+## What it weighs
+
+decilitre: about 49.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Corn flour, whole-grain, yellow").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

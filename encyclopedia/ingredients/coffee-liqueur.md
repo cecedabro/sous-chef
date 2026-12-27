@@ -6,6 +6,10 @@
 
 [Wikidata Q11303423](https://www.wikidata.org/wiki/Q11303423)
 
+## What it weighs
+
+decilitre: about 117.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Alcoholic beverage, liqueur, coffee, 53 proof").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

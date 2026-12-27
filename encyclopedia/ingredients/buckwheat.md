@@ -48,6 +48,7 @@ Buckwheat raw (raw; same food).
 | Magnesium | 200 mg |
 | Potassium | 447.5 mg |
 | Zinc | 2.9027 mg |
+| Selenium | 9 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.678795 mg |
 | Vitamin B2 (riboflavin) | 0.107637 mg |
@@ -61,6 +62,8 @@ Buckwheat raw (raw; same food).
 | Vitamin K1 | 1.187 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food C322000. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Buckwheat, groats ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## The same in other databases
 

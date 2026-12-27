@@ -6,6 +6,10 @@
 
 Alcoholic beverage of Japanese origin. [Wikipedia](https://en.wikipedia.org/wiki/Sake) · [Nederlands](https://nl.wikipedia.org/wiki/Sake) · [Wikidata Q170219](https://www.wikidata.org/wiki/Q170219)
 
+## What it weighs
+
+decilitre: about 98.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Alcoholic beverage, rice (sake)").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

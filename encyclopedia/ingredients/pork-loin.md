@@ -53,10 +53,15 @@ Pork, loin, raw (raw; same food).
 | Vitamin B1 (thiamin) | 0.89 mg |
 | Vitamin B2 (riboflavin) | 0.22 mg |
 | Vitamin B3 (niacin) | 4.5 mg |
+| Folate (vitamin B11) | 4 µg |
 | Vitamin B12 | 0.56 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.24 µg |
+| Vitamin E | 0.27 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28302. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin C: Pork, loin steaks, raw, lean and fat ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin E: Pork, loin steaks, raw, lean and fat ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Pork, loin steaks, raw, lean and fat ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

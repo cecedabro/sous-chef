@@ -85,11 +85,13 @@ Banana, flesh without skin, raw (raw; same food).
 | Magnesium | 28 mg |
 | Potassium | 320 mg |
 | Zinc | 0.14 mg |
+| Selenium | 0 µg |
 | Vitamin A | 2.38 µg |
 | Vitamin B1 (thiamin) | 0.054 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.39 mg |
 | Vitamin B6 | 0.18 mg |
+| Folate (vitamin B11) | 38 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 7.16 mg |
 | Vitamin D | 0 µg |
@@ -97,6 +99,8 @@ Banana, flesh without skin, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13005. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Banana, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Banana, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

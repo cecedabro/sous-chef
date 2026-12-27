@@ -71,6 +71,7 @@ Garlic powder (as-sold; same food).
 | Potassium | 956.512 mg |
 | Zinc | 2.19 mg |
 | Iodine | 6.2 µg |
+| Selenium | 23.9 µg |
 | Vitamin A | 113 µg |
 | Vitamin B1 (thiamin) | 0.348 mg |
 | Vitamin B2 (riboflavin) | 0.179 mg |
@@ -84,6 +85,8 @@ Garlic powder (as-sold; same food).
 | Vitamin K1 | 0.189 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G490500. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Spices, garlic powder ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Footprint
 

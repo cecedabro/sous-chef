@@ -54,6 +54,7 @@ Millet raw (raw; same food).
 | Potassium | 169.5 mg |
 | Zinc | 2.9047 mg |
 | Iodine | 2.5 µg |
+| Selenium | 2.7 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.415564 mg |
 | Vitamin B2 (riboflavin) | 0.061053 mg |
@@ -67,6 +68,8 @@ Millet raw (raw; same food).
 | Vitamin K1 | trace |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food C332000. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Millet, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Footprint
 

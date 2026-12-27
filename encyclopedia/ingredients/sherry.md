@@ -6,6 +6,10 @@
 
 Fortified wine made from white grapes. [Wikipedia](https://en.wikipedia.org/wiki/Sherry) · [Nederlands](https://nl.wikipedia.org/wiki/Sherry) · [Wikidata Q16398](https://www.wikidata.org/wiki/Q16398)
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wine, fortified, dry, 15 vol-% alcohol").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

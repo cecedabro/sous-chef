@@ -39,10 +39,13 @@ Hemp, seed, hulled (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.29 mg |
 | Vitamin B3 (niacin) | 9.2 mg |
 | Vitamin B6 | 0.6 mg |
+| Folate (vitamin B11) | 110 µg |
 | Vitamin C | 0.5 mg |
 | Vitamin E | 0.8 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15063. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Seeds, hemp seed, hulled ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

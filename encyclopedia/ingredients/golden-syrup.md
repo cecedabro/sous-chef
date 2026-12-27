@@ -6,6 +6,10 @@
 
 Thick amber-colored form of inverted sugar syrup. [Wikipedia](https://en.wikipedia.org/wiki/Golden_syrup) · [Wikidata Q2688129](https://www.wikidata.org/wiki/Q2688129)
 
+## What it weighs
+
+decilitre: about 140 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Syrup").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

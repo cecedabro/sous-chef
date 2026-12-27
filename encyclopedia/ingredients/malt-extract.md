@@ -45,6 +45,7 @@ Barley malt extract (as-sold; same food).
 | Potassium | 415 mg |
 | Zinc | 0.1 mg |
 | Iodine | 0.5 µg |
+| Selenium | 12.3 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.31 mg |
 | Vitamin B2 (riboflavin) | 0.21 mg |
@@ -56,6 +57,8 @@ Barley malt extract (as-sold; same food).
 | Vitamin D | 0 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food C549000. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Syrups, malt ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Recipes (2)
 

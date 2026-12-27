@@ -42,21 +42,27 @@ Mustard leaves, raw (raw; same food).
 | Saturated fat | trace |
 | Carbohydrate | 3.6 g |
 | Sugars | 0.8 g |
+| Fibre | 3.2 g |
 | Salt | 0.0625 g (calculated) |
 | Calcium | 130 mg |
 | Iron | 2.1 mg |
 | Magnesium | 32 mg |
 | Potassium | 330 mg |
+| Zinc | 0.25 mg |
+| Selenium | 0.9 µg |
 | Vitamin A | 83 µg |
 | Vitamin B1 (thiamin) | 0.07 mg |
 | Vitamin B2 (riboflavin) | 0.13 mg |
 | Vitamin B3 (niacin) | 0.8 mg |
+| Folate (vitamin B11) | 12 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 71 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 2.01 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-298. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Mustard greens, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Zinc: Mustard greens, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Selenium: Mustard greens, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Folate (vitamin B11): Mustard greens, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## The same in other databases
 

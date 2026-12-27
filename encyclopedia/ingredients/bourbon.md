@@ -2,6 +2,10 @@
 
 *bourbon*, drink and liquid. Family: bourbon → whisky.
 
+## What it weighs
+
+decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Alcoholic beverage, distilled, whiskey, 86 proof").
+
 ## Safety
 
 - Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))

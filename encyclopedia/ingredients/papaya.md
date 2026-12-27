@@ -55,6 +55,7 @@ Papaya, flesh without skin, raw (raw; same food).
 | Magnesium | 18 mg |
 | Potassium | 200 mg |
 | Zinc | below 0.05 mg |
+| Selenium | 1 µg |
 | Vitamin A | 29.3 µg |
 | Vitamin B1 (thiamin) | 0.017 mg |
 | Vitamin B2 (riboflavin) | 0.017 mg |
@@ -67,6 +68,8 @@ Papaya, flesh without skin, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13035. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Papaya, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

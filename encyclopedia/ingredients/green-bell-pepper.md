@@ -8,7 +8,7 @@ Type of bell pepper. [Wikidata Q67865843](https://www.wikidata.org/wiki/Q6786584
 
 ## What it weighs
 
-decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); decilitre sliced: about 38.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); piece large: about 164 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); piece medium: about 119 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); piece small: about 74 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw").
+decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); decilitre sliced: about 38.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); piece large: about 164 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); piece medium: about 119 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); piece small: about 74 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); piece: about 145 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sweet pepper, red, raw").
 
 ## Diet
 
@@ -84,11 +84,13 @@ Sweet pepper, green, raw (raw; same food).
 | Potassium | 160 mg |
 | Zinc | 0.11 mg |
 | Iodine | below 20 µg |
+| Selenium | 0.1 µg |
 | Vitamin A | 12.8 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.3 mg |
 | Vitamin B6 | 0.21 mg |
+| Folate (vitamin B11) | 27.8 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 26.9 mg |
 | Vitamin D | 0 µg |
@@ -96,6 +98,8 @@ Sweet pepper, green, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20085. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Bell pepper, green, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Folate (vitamin B11): Bell pepper, green, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

@@ -45,8 +45,22 @@ Pork, knuckle oh ham, without rind, fat and bone, raw (raw; same food).
 | Sugars | 0.28 g |
 | Fibre | 0 g |
 | Salt | 0.22 g |
+| Calcium | 2 mg |
+| Iron | 1.1 mg |
+| Magnesium | 25 mg |
+| Potassium | 300 mg |
+| Zinc | 2 mg |
+| Selenium | 14 µg |
+| Vitamin A | 3 µg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 2 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.57 µg |
+| Vitamin E | 0.45 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28474. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Pork, knuckle, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Calcium: Pork, knuckle, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Magnesium: Pork, knuckle, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Zinc: Pork, knuckle, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Potassium: Pork, knuckle, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Selenium: Pork, knuckle, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin A: Pork, knuckle, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin C: Pork, knuckle, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin D: Pork knuckle raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin E: Pork, knuckle, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin B12: Pork, knuckle, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Folate (vitamin B11): Pork, knuckle, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

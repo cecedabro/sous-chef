@@ -33,10 +33,13 @@ Saithe, raw (raw; same food).
 | Fibre | 0 g |
 | Salt | 0.2 g |
 | Calcium | 14.7 mg |
+| Iron | 0.4 mg |
 | Magnesium | 30.7 mg |
 | Potassium | 385 mg |
 | Zinc | 0.57 mg |
 | Iodine | 143 µg |
+| Selenium | 27 µg |
+| Vitamin A | 7 µg |
 | Vitamin B1 (thiamin) | 0.13 mg |
 | Vitamin B2 (riboflavin) | 0.15 mg |
 | Vitamin B3 (niacin) | 2.26 mg |
@@ -44,10 +47,13 @@ Saithe, raw (raw; same food).
 | Folate (vitamin B11) | 10 µg |
 | Vitamin B12 | 4.38 µg |
 | Vitamin C | 0 mg |
+| Vitamin D | 0.16 µg |
 | Vitamin E | 0.88 mg |
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26134. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Saithe, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Selenium: Saithe, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin A: Saithe, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Saithe raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

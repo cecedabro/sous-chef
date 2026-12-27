@@ -89,11 +89,13 @@ Cloves (as-sold; same food).
 | Magnesium | 259 mg |
 | Potassium | 1020 mg |
 | Zinc | 2.32 mg |
+| Selenium | 7 µg |
 | Vitamin A | 3.75 µg |
 | Vitamin B1 (thiamin) | 0.16 mg |
 | Vitamin B2 (riboflavin) | 0.22 mg |
 | Vitamin B3 (niacin) | 1.56 mg |
 | Vitamin B6 | 0.39 mg |
+| Folate (vitamin B11) | 25 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0.2 mg |
 | Vitamin D | 0 µg |
@@ -101,6 +103,8 @@ Cloves (as-sold; same food).
 | Vitamin K1 | 142 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11052. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Cloves, ground ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Cloves, ground ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

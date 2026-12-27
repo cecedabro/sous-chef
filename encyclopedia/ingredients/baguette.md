@@ -71,12 +71,16 @@ Bread, French bread, baguette (as-sold; same food).
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 2.88 mg |
 | Vitamin B6 | below 0.01 mg |
+| Folate (vitamin B11) | 8.8 µg |
+| Vitamin B12 | 0.01 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.32 mg |
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7001. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin B12: Baguette ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Folate (vitamin B11): Baguette ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

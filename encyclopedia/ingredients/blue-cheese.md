@@ -40,6 +40,7 @@ Blue cheese, from cow's milk (as-sold; same food).
 | Fibre | 0.063 g |
 | Salt | 1.87 g |
 | Calcium | 391 mg |
+| Iron | 0.2 mg |
 | Magnesium | 17 mg |
 | Potassium | 129 mg |
 | Zinc | 2.5 mg |
@@ -58,6 +59,8 @@ Blue cheese, from cow's milk (as-sold; same food).
 | Vitamin K1 | 2.4 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12520. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Blue cheese (average) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

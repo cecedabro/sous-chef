@@ -48,12 +48,15 @@ Teff flour (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.27 mg |
 | Vitamin B3 (niacin) | 3.4 mg |
 | Vitamin B6 | 0.48 mg |
+| Folate (vitamin B11) | 33.7 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.482. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Teff flour ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Recipes (2)
 

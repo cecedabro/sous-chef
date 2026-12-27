@@ -50,11 +50,13 @@ Pomegranate, flesh without skin, with seeds, raw (raw; same food).
 | Magnesium | 12 mg |
 | Potassium | 230 mg |
 | Zinc | 0.22 mg |
+| Selenium | 1 µg |
 | Vitamin A | 1.01 µg |
 | Vitamin B1 (thiamin) | 0.054 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.23 mg |
 | Vitamin B6 | 0.032 mg |
+| Folate (vitamin B11) | 8.8 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 9.02 mg |
 | Vitamin D | 0 µg |
@@ -62,6 +64,8 @@ Pomegranate, flesh without skin, with seeds, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13018. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Pomegranate, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Pomegranate, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

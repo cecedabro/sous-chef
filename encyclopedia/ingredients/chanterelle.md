@@ -41,16 +41,20 @@ Chanterelle or girolle mushroom, raw (raw; same food).
 | Zinc | 0.71 mg |
 | Iodine | 2.15 µg |
 | Selenium | 0.65 µg |
+| Vitamin A | 217 µg |
 | Vitamin B1 (thiamin) | 0.015 mg |
 | Vitamin B2 (riboflavin) | 0.22 mg |
 | Vitamin B3 (niacin) | 4.09 mg |
 | Vitamin B6 | 0.044 mg |
+| Folate (vitamin B11) | 2.22 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 5.67 mg |
 | Vitamin D | 5.3 µg |
 | Vitamin E | 0.06 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20103. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Chanterelle raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Folate (vitamin B11): Chanterelle raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## The same in other databases
 

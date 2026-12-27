@@ -383,7 +383,7 @@ One model: a filter is a field in `Wish` and a method with `@filter` above it, t
 
 - **When there are no numbers:** the recipe does not say for how many people (2,641), a heavy food has no weight, fewer than half of the lines have one, or one serving would have more than 2,500 kcal. The reason is kept.
 - **When a number is not complete:** the foods without a number are named, and the real amount is "at least" this. So 20 g of protein with the egg missing is a sure yes for "at least 20", and unknown for "at most 30".
-- **What it leaves out:** cooking. The amounts are of the food before it goes into the pan. Mussels are counted with their shells, because no source here gives their weight without.
+- **What it leaves out:** cooking. The amounts are of the food before it goes into the pan. Mussels in the shell count for 32%, the British "edible proportion"; "100 g mussels" does not say if the shells are on, so it is not known.
 
 ### For the recipe page
 

@@ -47,6 +47,7 @@ Pork, mince, raw (raw; same food).
 | Saturated fat | 3.57 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
+| Fibre | 0 g |
 | Salt | 0.165 g (calculated) |
 | Calcium | 7 mg |
 | Iron | 0.9 mg |
@@ -66,6 +67,8 @@ Pork, mince, raw (raw; same food).
 | Vitamin E | 0.27 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-606. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Pork, minced, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Recipes (17)
 

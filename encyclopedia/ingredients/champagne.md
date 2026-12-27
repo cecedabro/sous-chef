@@ -6,6 +6,10 @@
 
 Sparkling wine from Champagne, France. [Wikipedia](https://en.wikipedia.org/wiki/Champagne) · [Nederlands](https://nl.wikipedia.org/wiki/Champagne_%28wijn%29) · [Wikidata Q134862](https://www.wikidata.org/wiki/Q134862)
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wine, white, dry, 10 vol-% alcohol").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

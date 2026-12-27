@@ -67,10 +67,13 @@ Pork, shoulder, raw (raw; same food).
 | Folate (vitamin B11) | 5 µg |
 | Vitamin B12 | 0.49 µg |
 | Vitamin C | 0.7 mg |
+| Vitamin D | 0.17 µg |
 | Vitamin E | 0.2 mg |
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28001. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin D: Pork shoulder (without fat and rind) raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

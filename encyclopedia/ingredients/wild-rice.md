@@ -40,6 +40,7 @@ Rice, wild, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.15 mg |
 | Vitamin B3 (niacin) | 3.5 mg |
 | Vitamin B6 | 0.24 mg |
+| Folate (vitamin B11) | 95 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
@@ -47,6 +48,8 @@ Rice, wild, raw (raw; same food).
 | Vitamin K1 | 1.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9108. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Rice, wild rice, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

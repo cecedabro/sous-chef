@@ -62,9 +62,11 @@ Vanilla, alcoholic extract (as-sold; same food).
 | Energy | 240 kcal |
 | Protein | 0.05 g |
 | Fat | 0 g |
+| Saturated fat | 0.01 g |
 | Carbohydrate | 2.41 g |
 | Fibre | 0 g |
 | Salt | 0.01 g |
+| Calcium | 11 mg |
 | Iron | 0.13 mg |
 | Magnesium | 5 mg |
 | Potassium | 98 mg |
@@ -78,6 +80,8 @@ Vanilla, alcoholic extract (as-sold; same food).
 | Vitamin D | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11065. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Saturated fat: Vanilla extract ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Calcium: Vanilla extract ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Footprint
 

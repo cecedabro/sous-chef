@@ -39,6 +39,7 @@ Beef, brisket, raw, lean (raw; same food).
 | Saturated fat | 2.5 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
+| Fibre | 0 g |
 | Salt | 0.1475 g (calculated) |
 | Calcium | 4 mg |
 | Iron | 1.7 mg |
@@ -59,6 +60,8 @@ Beef, brisket, raw, lean (raw; same food).
 | Vitamin E | 0.14 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-012. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Beef brisket raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## The same in other databases
 

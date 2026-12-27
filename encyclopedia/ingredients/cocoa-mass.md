@@ -48,6 +48,7 @@ Cocoa mass (as-sold; same food).
 | Potassium | 1084 mg |
 | Zinc | 2.911 mg |
 | Iodine | 2 µg |
+| Selenium | 7.9 µg |
 | Vitamin A | 0.002 µg |
 | Vitamin B1 (thiamin) | 0.051 mg |
 | Vitamin B2 (riboflavin) | 0.076 mg |
@@ -61,6 +62,8 @@ Cocoa mass (as-sold; same food).
 | Vitamin K1 | 10 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food S790000. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Baking chocolate, unsweetened, liquid ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## The same in other databases
 

@@ -59,6 +59,7 @@ Squash, butternut, flesh without skin, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.02 mg |
 | Vitamin B3 (niacin) | 1.2 mg |
 | Vitamin B6 | 0.15 mg |
+| Folate (vitamin B11) | 27 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 21 mg |
 | Vitamin D | 0 µg |
@@ -66,6 +67,8 @@ Squash, butternut, flesh without skin, raw (raw; same food).
 | Vitamin K1 | 1.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20138. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Squash, butternut, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

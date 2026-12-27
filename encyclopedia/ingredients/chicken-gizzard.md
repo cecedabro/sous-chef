@@ -41,6 +41,7 @@ Gizzard, chicken, raw (raw; same food).
 | Potassium | 237 mg |
 | Zinc | 2.72 mg |
 | Iodine | 1.2 µg |
+| Selenium | 10 µg |
 | Vitamin A | 19 µg |
 | Vitamin B1 (thiamin) | 0.028 mg |
 | Vitamin B2 (riboflavin) | 0.23 mg |
@@ -54,6 +55,8 @@ Gizzard, chicken, raw (raw; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40700. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Chicken gizzard raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

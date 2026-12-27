@@ -6,6 +6,10 @@
 
 Snack food consisting of any mixture of mechanically or manually combined nuts. [Wikipedia](https://en.wikipedia.org/wiki/Mixed_nuts) · [Wikidata Q4118270](https://www.wikidata.org/wiki/Q4118270)
 
+## What it weighs
+
+decilitre: about 57.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Nuts, mixed nuts, dry roasted, with peanuts, with salt added").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -60,6 +64,7 @@ Nuts, mixed (as-sold; same food).
 | Saturated fat | 7.72 g |
 | Carbohydrate | 11.6 g |
 | Sugars | 5.6 g |
+| Fibre | 12.8 g |
 | Salt | 0.0125 g (calculated) |
 | Calcium | 94 mg |
 | Iron | 2.93 mg |
@@ -80,6 +85,8 @@ Nuts, mixed (as-sold; same food).
 | Vitamin E | 12.78 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-880. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Mixed nuts ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

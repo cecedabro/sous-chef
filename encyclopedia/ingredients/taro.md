@@ -52,11 +52,13 @@ Taro, tuber, raw (raw; same food).
 | Magnesium | 33 mg |
 | Potassium | 591 mg |
 | Zinc | 0.23 mg |
+| Selenium | 0.7 µg |
 | Vitamin A | 2.92 µg |
 | Vitamin B1 (thiamin) | 0.095 mg |
 | Vitamin B2 (riboflavin) | 0.025 mg |
 | Vitamin B3 (niacin) | 0.6 mg |
 | Vitamin B6 | 0.28 mg |
+| Folate (vitamin B11) | 22 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 4.5 mg |
 | Vitamin D | 0 µg |
@@ -64,6 +66,8 @@ Taro, tuber, raw (raw; same food).
 | Vitamin K1 | 1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 53200. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Taro, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Folate (vitamin B11): Taro, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Footprint
 

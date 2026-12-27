@@ -6,6 +6,10 @@
 
 Alcoholic beverage; variety of brandy. [Wikipedia](https://en.wikipedia.org/wiki/Cognac) · [Nederlands](https://nl.wikipedia.org/wiki/Cognac_%28drank%29) · [Wikidata Q284](https://www.wikidata.org/wiki/Q284)
 
+## What it weighs
+
+decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Alcoholic beverage, distilled, rum, 80 proof").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -53,6 +57,7 @@ Brandy, Armagnac or Cognac type (as-sold; same food).
 | Salt | 0.0019 g |
 | Calcium | trace |
 | Iron | trace |
+| Magnesium | 0.25 mg |
 | Potassium | 2 mg |
 | Zinc | 0.011 mg |
 | Iodine | 1.2 µg |
@@ -68,6 +73,8 @@ Brandy, Armagnac or Cognac type (as-sold; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1023. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Magnesium: Cognac ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

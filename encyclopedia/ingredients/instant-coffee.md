@@ -6,6 +6,10 @@
 
 Beverage made from coffee granules mixed with hot water or milk. [Wikipedia](https://en.wikipedia.org/wiki/Instant_coffee) · [Nederlands](https://nl.wikipedia.org/wiki/Oploskoffie) · [Wikidata Q858049](https://www.wikidata.org/wiki/Q858049)
 
+## What it weighs
+
+decilitre: about 20.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beverages, coffee, instant, regular, powder").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

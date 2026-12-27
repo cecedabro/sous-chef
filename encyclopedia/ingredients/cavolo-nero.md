@@ -41,6 +41,7 @@ Curly kale, raw (raw; borrowed from kale).
 | Vitamin B2 (riboflavin) | 0.13 mg |
 | Vitamin B3 (niacin) | 1 mg |
 | Vitamin B6 | 0.27 mg |
+| Folate (vitamin B11) | 187.2 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 120 mg |
 | Vitamin D | 0 µg |
@@ -48,6 +49,8 @@ Curly kale, raw (raw; borrowed from kale).
 | Vitamin K1 | 705 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20218. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Curly kale raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## The same in other databases
 

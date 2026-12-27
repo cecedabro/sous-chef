@@ -46,9 +46,16 @@ Dry-cured ham, from Parma (as-sold; same food).
 | Salt | 5.53 g |
 | Calcium | 16 mg |
 | Iron | 0.7 mg |
+| Magnesium | 27.8 mg |
+| Potassium | 575 mg |
+| Zinc | 3.27 mg |
+| Folate (vitamin B11) | 9.01 µg |
+| Vitamin B12 | 0.36 µg |
 | Vitamin C | 13 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28844. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Magnesium: Parma ham ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Zinc: Parma ham ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Potassium: Parma ham ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin B12: Parma ham ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Folate (vitamin B11): Parma ham ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

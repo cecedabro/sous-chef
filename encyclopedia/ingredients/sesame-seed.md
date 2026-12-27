@@ -6,6 +6,10 @@
 
 Seed of Sesamum indicum. [Wikidata Q12000036](https://www.wikidata.org/wiki/Q12000036)
 
+## What it weighs
+
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sesame seeds, without shell").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -80,6 +84,7 @@ Sesame seed (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.25 mg |
 | Vitamin B3 (niacin) | 4.52 mg |
 | Vitamin B6 | 0.79 mg |
+| Folate (vitamin B11) | 119 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
@@ -87,6 +92,8 @@ Sesame seed (as-sold; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15010. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Sesame seed ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

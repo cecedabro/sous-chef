@@ -40,6 +40,7 @@ Espresso coffee non instant coffee, no added sugars, ready-to-drink (as-sold; sa
 | Calcium | 3.5 mg |
 | Iron | below 0.05 mg |
 | Magnesium | 7.9 mg |
+| Potassium | 58 mg |
 | Zinc | below 0.05 mg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
@@ -54,6 +55,8 @@ Espresso coffee non instant coffee, no added sugars, ready-to-drink (as-sold; sa
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18071. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Potassium: Espresso (infusion) ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 
