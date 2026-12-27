@@ -111,10 +111,11 @@ class Encyclopedia:
         return '\n'.join(out + [f'- {self.ing(i)}: named {times} time{"s" if times > 1 else ""}, and in {articles - 1} other articles' for i, times, articles in self.known_for(c, 12)])
 
     def dishes_like(self, c, n=6):
-        """Our dishes that use at least three things this cuisine is known for: [(recipe, [ingredients])]. The dish itself can be from anywhere."""
+        """Our dishes that use at least three things this cuisine is known for, two of them seldom named elsewhere: [(recipe, [ingredients])]. The dish itself can be from anywhere."""
         known = [i for i, _, _ in self.known_for(c, 12)]
+        own = {i for i, _, articles in self.known_for(c, 12) if articles < len(self.k.world) / 4}      # cheese and wine are from everywhere
         got = {r: [i for i in known if any(i in self.k.family(x) for x in items)] for r, items in self.k.recipes.items()}
-        return sorted(((r, some) for r, some in got.items() if len(some) >= 3), key=lambda x: (-len(x[1]), len(self.k.recipes[x[0]]), x[0]))[:n]
+        return sorted(((r, some) for r, some in got.items() if len(some) >= 3 and len(own & set(some)) >= 2), key=lambda x: (-len(x[1]), len(self.k.recipes[x[0]]), x[0]))[:n]
 
     def cuisine_page(self, c):
         """What we counted in the recipes of one cuisine"""

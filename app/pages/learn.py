@@ -180,7 +180,7 @@ def add(app, c):
         amount = lambda x: f'{x:.3g} {goal[1]}'
         dishes, seen = [], set()
         for _, i, _ in [] if limit else [*[x for x in some[:60] if x[1] in stock][:3], *some[:12]]:
-            hit = next((h for h in c.finder.find(stock, [i], mine=c.mine, meal='dinner', limit=30) if h.id not in seen and c.tonight.is_dinner(h.id) and any(i in o for o in c.tonight.mains(h.id)[0])), None)
+            hit = next((h for h in c.finder.find(stock, [i], mine=c.mine, meal='dinner', limit=30) if h.id not in seen and len(h.missing) <= 8 and c.tonight.is_dinner(h.id) and any(i in o for o in c.tonight.mains(h.id)[0])), None)
             if hit and len(dishes) < 3:
                 seen.add(hit.id)
                 dishes.append((hit, i))
@@ -204,7 +204,7 @@ def add(app, c):
         mix = c.mixes[name] if kind == 'mixes' else None
         return c.show(request, 'page', title=title[2:], body=c.markdown(body), kind=kind, mix=mix, home=c.finder.home(c.kitchen.stock()) if mix else (),
                       parts=sorted(mix.items.items(), key=lambda x: -(x[1] or 0)) if mix and any(mix.items.values()) else [], bought=book.as_ingredient(mix) if mix else None,
-                      lead=lead, article=article, lessons=lessons, dishes=dishes, faces_of=faces, like=like, cook=f'/cook?cuisine={name}' if kind == 'cuisines' and name in k.every_cuisine else None)
+                      lead=lead, article=article, lessons=lessons, dishes=dishes, faces_of=faces, like=like, from_article=kind == 'cuisines' and name not in k.cuisines, cook=f'/cook?cuisine={name}' if kind == 'cuisines' and name in k.every_cuisine else None)
 
     @app.get('/read/{f:path}')
     def read(request: Request, f: str):

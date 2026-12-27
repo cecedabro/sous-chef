@@ -8,10 +8,10 @@
 {% if mix %}{% set have = mix.items|select('in_kitchen', home)|list %}<p class="soft">You have {{ have|length }} of the {{ mix.items|length }}{% if have|length and have|length < mix.items|length %}. Not at home: {{ mix.items|reject('in_kitchen', home)|map('name_of')|join(', ') }}{% endif %}.</p>
 {% if parts %}<h2>To mix it</h2><ul class="lines">{% for i, share in parts %}<li><span class="first">{{ names[i] }}</span><b>{{ (share * 20)|spoons if share else 'see the recipe' }}</b></li>{% endfor %}</ul><p class="soft">Parts of 20, so 20 teaspoons fill a small jar. Worked out from the recipe; in a recipe in grams they are parts of the weight.</p>{% endif %}{% endif %}
 {% if faces_of %}<div class="strip">{% for i in faces_of %}{{ tile(i) }}{% endfor %}</div>{% endif %}
-{% if like %}<p class="soft">These are what the article about it names more than the articles about other cuisines.</p>{% endif %}
+{% if from_article %}<p class="soft">These are what the article about it names more than the articles about other cuisines.</p>{% endif %}
 {% if lead %}<div class="text">{{ lead|markdown }}</div><p class="proof"><a href="/read/{{ article }}">Read the whole article</a></p>{% endif %}
 {% for x in lessons %}<aside class="lesson"><b>{{ x.title }}</b><br>{{ x.do }} <span class="soft">{{ x.why }} <a href="/read/{{ x.source }}">Where we read this</a></span></aside>{% endfor %}
 {% if dishes %}<h2>{{ 'Dishes with it' if kind == 'mixes' else 'Good ones to start with' }}</h2><div class="dishes">{% for r in dishes %}{% call dish(r, k.titles[r]) %}{% endcall %}{% endfor %}</div>{% endif %}
 {% if like %}<h2>Dishes with these flavours</h2><p class="soft">These come from anywhere, and use at least three of the things above.</p><div class="dishes">{% for r, some in like %}{% call dish(r, k.titles[r]) %}<p class="soft">{{ some|map('name_of')|join(', ') }}</p>{% endcall %}{% endfor %}</div>{% endif %}
-{% if kind in ('cuisines', 'methods') %}<details style="margin-top:22px"><summary>{{ 'What we counted in the article' if like and kind == 'cuisines' else 'What we counted in our recipes' }}</summary><div class="text">{{ body }}</div></details>{% else %}<div class="text">{{ body }}</div>{% endif %}
+{% if kind in ('cuisines', 'methods') %}<details style="margin-top:22px"><summary>{{ 'What we counted in the article' if from_article else 'What we counted in our recipes' }}</summary><div class="text">{{ body }}</div></details>{% else %}<div class="text">{{ body }}</div>{% endif %}
 {% endblock %}
