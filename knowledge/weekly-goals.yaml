@@ -1,6 +1,6 @@
 # The rules for a weekly goal: from weight, height, age, sex and activity to an amount per nutrient.
 # For app/logic/goals.py. Every number was read in the source itself on the date in `sources`; `at` says where. PDF pages are the numbers printed on the page.
-# "ours: true" = our own choice, not in a source. Those are proposals, listed as S1 to S6 in docs/areas/sources.md.
+# "ours: true" = our own choice, not in a source. Those are proposals, listed as S1 to S8 in docs/areas/sources.md.
 # All amounts are per DAY. A week is 7 times that. tests/test_sources_weekly_goals.py calculates every example below.
 
 sources:
@@ -35,6 +35,8 @@ sources:
      url: "https://www.gezondheidsraad.nl/site/binaries/site-content/collections/documents/2015/11/04/richtlijnen-goede-voeding-2015/201524_Richtlijnen+goede+voeding+2015.pdf"}
   eu-label:
     {who: European Union, title: "Regulation (EU) No 1169/2011, Annex I and XIV", date: 2011-10-25, read: 2026-12-27, url: "https://www.legislation.gov.uk/eur/2011/1169/annex/XIV"}
+  eu-label-vitamins:
+    {who: European Union, title: "Regulation (EU) No 1169/2011, Annex XIII", date: 2011-10-25, read: 2026-12-27, url: "https://www.legislation.gov.uk/eur/2011/1169/annex/XIII"}
   vc-sport:
     {who: Netherlands Nutrition Centre (Voedingscentrum), title: "Factsheet Sport en voeding", date: 2023-03, read: 2026-12-27,
      url: "https://mobiel.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Professionals/Pers/Factsheets/Factsheet%20Sport%20en%20voeding.pdf"}
@@ -225,6 +227,41 @@ no_goal:
   cholesterol: "No number in the sources we read."
   linoleic-acid: "4% of the energy (efsa-drv, table 2, p. 23). Not a thing to steer on; it comes with the fat."
   alpha-linolenic-acid: "0.5% of the energy (efsa-drv, table 2, p. 23). The same."
+
+# "At least 15% of the daily goal" as a filter for dishes: vitamins and minerals in ONE SERVING next to ONE DAY.
+# The goal is `efsa` of that nutrient above, by sex and age; no sex given = the highest (no_sex_given). So the filter and the week use the same number.
+# Not in a week, but here: vitamin D, E and selenium. A week asks "do you get enough?"; a filter only says what is in a dish.
+dish_filter:
+  ours: true                              # S7 and S8 in docs/areas/sources.md
+  goal: efsa
+  at_least: [15, 50, 100]                 # percent of the day, in one serving
+  why_15: {text: "EU labels call 15% a significant amount, but of the label number, mostly per 100 g. We borrowed the step, not the claim: never write \"source of\", \"rich in\" or \"high in\" because of this filter.",
+           source: eu-label-vitamins, at: "part A, point 2"}
+  say: "Percent of what an adult needs in a day, in one serving."
+  unknown: "Not known: a number is missing for a food in this dish."      # never "little" or 0
+  nutrients: [iron, calcium, magnesium, zinc, potassium, selenium, vitamin-a, vitamin-c, vitamin-d, vitamin-e, vitamin-b12]
+  notes:                                  # show with the nutrient
+    vitamin-d: "Your skin makes it too, in the sun. Food is only a part."
+    vitamin-e: "A rough number: the proof for it is weak, and shortages hardly happen."
+    selenium: "A rough number: the proof for it is weak, and shortages hardly happen."
+    zinc: "You need more when you eat a lot of whole grain and pulses."
+  over_goal:                              # more than 100% in one serving
+    name: "More than a whole day"
+    say: "One serving has more than you need in a day. That is not better than 100%."
+  over_limit:                             # more than `upper` of that nutrient in one serving. Show this instead of over_goal
+    compare: [calcium, iron, zinc, selenium, vitamin-a, vitamin-d, vitamin-e]      # vitamin-a: compare RETINOL, not vitamin-a. No number for retinol = unknown
+    say: "One serving has more than the most that is advised for a day. That limit is about eating so much day after day, not about one meal. Better not every day."
+    iron: "One serving has more than the safe level for a day. Above it is not known to be harmful, but EFSA cannot say that it is safe."
+    why: {text: "An upper limit is about what you get day after day for a long time.", source: efsa-ul, at: "p. 1"}
+  no_limit:                               # say nothing about a limit. Never "you cannot get too much"
+    potassium: "EFSA could not set one"
+    vitamin-c: "EFSA could not set one"
+    vitamin-b12: "EFSA could not set one"
+    magnesium: "only for pills and what is added"
+  examples:                               # goal per day, and what percent of it a serving is
+    - {sex: women, age: 40, goals: {iron: 16, calcium: 950, magnesium: 300, zinc: 9.3, potassium: 3500, selenium: 70, vitamin-a: 650, vitamin-c: 95, vitamin-d: 15, vitamin-e: 11, vitamin-b12: 4}, serving: {iron: 4}, percent: {iron: 25}}
+    - {sex: men, age: 40, goals: {iron: 11, magnesium: 350, zinc: 11.7, vitamin-a: 750, vitamin-c: 110, vitamin-e: 13}, serving: {iron: 4}, percent: {iron: 36}}
+    - {sex: null, age: 40, goals: {iron: 16, magnesium: 350, zinc: 11.7, vitamin-a: 750, vitamin-c: 110, vitamin-e: 13}, serving: {iron: 4}, percent: {iron: 25}}
 
 # On the first screen; the rest behind "more". Energy and protein come from their own rules above.
 show_first: {nutrients: [energy, protein, fibre, fat-saturated], ours: true}

@@ -96,6 +96,29 @@ class Examples(unittest.TestCase):
             self.assertEqual(not low <= bmi < high, e.get('outside', False), e['input'])
 
 
+class DishFilter(unittest.TestCase):
+    F = G['dish_filter']
+
+    def test_examples(self):
+        for e in self.F['examples']:
+            goals = {n: from_rows(G['nutrients'][n]['efsa'], e) for n in self.F['nutrients']}
+            for n, said in e['goals'].items():
+                self.assertEqual(said, goals[n], f"{e['sex']} {n}")
+            for n, said in e['percent'].items():
+                self.assertEqual(said, half_up(100 * e['serving'][n] / goals[n]), n)
+
+    def test_limits_are_the_ones_above(self):
+        """Compared with a limit exactly when `upper` has an amount for normal food"""
+        upper = {n: G['nutrients'][n].get('upper') or {} for n in self.F['nutrients']}
+        self.assertEqual(set(self.F['over_limit']['compare']), {n for n, u in upper.items() if u.get('amount') and u['compare']})
+        self.assertEqual(set(self.F['no_limit']), set(self.F['nutrients']) - set(self.F['over_limit']['compare']))
+        self.assertEqual([n for n, u in upper.items() if 'of' in u], ['vitamin-a'])
+
+    def test_a_weak_number_says_so(self):
+        for n in self.F['nutrients']:
+            self.assertTrue(G['nutrients'][n]['week'] != 'extra' or self.F['notes'].get(n), n)
+
+
 class Lineage(unittest.TestCase):
     def named(self, x):
         if isinstance(x, dict):
