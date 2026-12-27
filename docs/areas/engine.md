@@ -53,3 +53,4 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | E11 | 2026-12-27 | "I do not like tomato" also leaves out what is made from it, and a dish where it is one of two choices | Proposed |
 | E12 | 2026-12-27 | A quick pick keeps only what you ticked, or else what differs from Me, and never allergies or tools. So a new allergy also holds for an old quick pick | Proposed |
 | E13 | 2026-12-27 | Tonight leaves out what you do not like | Proposed |
+| E14 | 2026-12-27 | Allergy filter: a dish with factory-made food that differs per brand, such as bacon, is shown with "check the label: bacon" when we know of no such allergen in it. Not built yet: it needs `knowledge/allergen-checks.yaml` | Agreed |
