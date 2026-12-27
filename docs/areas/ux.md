@@ -156,6 +156,8 @@ Cédric chose [round 11](../../mockup/journey/11-the-quiet-cabinet/index.html) a
 | D17 | 2 | A check of the allergens for the most used ingredients | They are still an unchecked draft, and this filter leans on them |
 | D18 | 3 | Cuisines over borders, such as Mediterranean, and regional kitchens, with a source and the recipes that belong to them | 105 cuisines have a dish, but regional is almost only Scottish. 2,108 recipes name no cuisine |
 
+**Built by engine on 27 December 2026** (branch `claude/kitchen-dates`, not merged yet): D1, `kitchen.dates()`. "Last used" is the last dish he logged with it. When that branch is in: pass `leftovers=True` to `kitchen.cooked(...)` on the `/leftover` page in `app/pages/kitchen.py`, or eating leftovers counts as using the food again. Not before, because the function does not know the word yet.
+
 **Answered by sources on 27 December 2026** (S7 and S8, proposed; on their branch, not merged yet):
 
 - D13: the EFSA amount for one day, by sex and age; not known = the highest. So not the food label numbers of the mock-up. Vitamin D, E and selenium may be in the list, each with a short note.
