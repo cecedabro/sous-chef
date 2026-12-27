@@ -45,10 +45,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [bean sprout](../ingredients/bean-sprout.md) + [cabbage](../ingredients/cabbage.md) + [spring onion](../ingredients/spring-onion.md): 4 recipes
 - [beetroot](../ingredients/beetroot.md) + [cabbage](../ingredients/cabbage.md) + [carrot](../ingredients/carrot.md): 4 recipes
 
-## In spice mixes and flavour bases
-
-[Khmeli suneli](../mixes/w-khmeli-suneli.md)
-
 ## Choosing and keeping
 
 When choosing cabbage heads, go for those that feel dense and firm, with as few wilted outer leaves as possible. They should have no rotted or slimy portions or browning. Ideally, the cores shouldn't seem dried out. Cabbages keep well in the fridge, wrapped in plastic. If they begin to discolor or get slimy, they should be discarded.

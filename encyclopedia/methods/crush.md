@@ -10,7 +10,7 @@ Words we look for: crush, mash, grind, pound, smash. Named in 481 of 3674 recipe
 
 ## Cuisines that do it most
 
-[indonesian](../cuisines/indonesian.md) (46%), [indian](../cuisines/indian.md) (27%), [nigerian](../cuisines/nigerian.md) (25%), [italian](../cuisines/italian.md) (23%), [chinese](../cuisines/chinese.md) (21%)
+[indonesian](../cuisines/indonesian.md) (46%), [indian](../cuisines/indian.md) (28%), [nigerian](../cuisines/nigerian.md) (25%), [italian](../cuisines/italian.md) (22%), [chinese](../cuisines/chinese.md) (21%)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

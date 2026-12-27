@@ -15,11 +15,11 @@ Source: [Prime Rib Seasoning](../../catalogue/recipes/p/prime-rib-seasoning.md).
 
 ## Looks like
 
+- [Merkén](../mixes/w-merken.md): shares salt, black pepper, coriander seed
 - [Chop Rub](../mixes/c-chop-rub.md): shares salt, black pepper, hickory smoke powder, chipotle powder
 - [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md): shares salt, black pepper, coriander seed
 - [Seasoned Pepper](../mixes/s-seasoned-pepper.md): shares salt, black pepper, coriander seed
 - [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md): shares salt, black pepper, coriander seed
-- [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md): shares celery seed, salt, black pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

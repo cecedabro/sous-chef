@@ -16,10 +16,6 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - allergen: may contain peanut
 - allergen: may contain soy
 
-## In spice mixes and flavour bases
-
-[Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md)
-
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.

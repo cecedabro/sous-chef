@@ -46,7 +46,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ginger_Garl
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 10 of 179 recipes
+- [indian](../cuisines/indian.md): in 10 of 180 recipes
 
 ## Nutrition per 100 g
 

@@ -63,11 +63,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Húng lìu](../mixes/w-hung-liu.md), [Merkén](../mixes/w-merken.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md)
+[Yaji (spice blend)](../mixes/w-yaji-spice-blend.md)
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 5 of 179 recipes
+- [indian](../cuisines/indian.md): in 5 of 180 recipes
 - [nigerian](../cuisines/nigerian.md): in 4 of 152 recipes
 
 ## Nutrition per 100 g

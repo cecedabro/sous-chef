@@ -28,7 +28,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Doubanjiang](../mixes/w-doubanjiang.md), [Mitmita](../mixes/w-mitmita.md)
+[Doubanjiang](../mixes/w-doubanjiang.md)
 
 ## Season
 

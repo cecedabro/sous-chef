@@ -58,12 +58,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Chermoula](../mixes/w-chermoula.md), [Mulling spices](../mixes/w-mulling-spices.md)
+[Mulling spices](../mixes/w-mulling-spices.md)
 
 ## Cuisines that use it most
 
 - [austrian](../cuisines/austrian.md): in 3 of 32 recipes
-- [indian](../cuisines/indian.md): in 11 of 179 recipes
+- [indian](../cuisines/indian.md): in 11 of 180 recipes
 
 ## Nutrition per 100 g
 

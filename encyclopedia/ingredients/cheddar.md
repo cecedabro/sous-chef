@@ -53,7 +53,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cheddar_Che
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 23 of 492 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 57 recipes
+- [american](../cuisines/american.md): in 22 of 463 recipes
 
 ## Nutrition per 100 g
 

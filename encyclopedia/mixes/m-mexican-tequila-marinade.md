@@ -8,9 +8,9 @@ Source: [Mexican Tequila Marinade](../../catalogue/recipes/m/mexican-tequila-mar
 
 - [Lunumiris](../mixes/w-lunumiris.md): shares lime juice, salt, black pepper
 - [Pork Marinade](../mixes/p-pork-marinade.md): shares lime juice, salt, black pepper
+- [Merkén](../mixes/w-merken.md): shares salt, black pepper
 - [Firecracker Marinade](../mixes/f-firecracker-marinade.md): shares habanero, salt, black pepper
 - [Balsamic Marinade](../mixes/b-balsamic-marinade.md): shares salt, black pepper
-- [Chile Lime Marinade](../mixes/c-chile-lime-marinade.md): shares lime juice, salt
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -52,7 +52,7 @@ decilitre: about 14.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 8 of 179 recipes
+- [indian](../cuisines/indian.md): in 8 of 180 recipes
 
 ## Nutrition per 100 g
 

@@ -55,7 +55,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bread_Crumb
 
 - [austrian](../cuisines/austrian.md): in 4 of 32 recipes
 - [british](../cuisines/british.md): in 8 of 82 recipes
-- [italian](../cuisines/italian.md): in 8 of 136 recipes
+- [italian](../cuisines/italian.md): in 8 of 138 recipes
 
 ## Nutrition per 100 g
 

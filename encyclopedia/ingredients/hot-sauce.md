@@ -45,13 +45,9 @@ Select hot sauce based on your heat tolerance and anticipated use. Store hot sau
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Hot_Sauce), CC BY-SA 4.0.
 
-## Instead of it
-
-- **[sambal](../ingredients/sambal.md)**: "If you don't have hot sauce specifically, it's possible that other chile pastes or sauces can make a reasonable substitute." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Hot_Sauce))
-
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 12 of 492 recipes
+- [american](../cuisines/american.md): in 11 of 463 recipes
 
 ## Nutrition per 100 g
 

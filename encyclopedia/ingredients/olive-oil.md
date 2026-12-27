@@ -44,14 +44,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Baharat](../mixes/w-baharat.md), [Balsamic Marinade](../mixes/b-balsamic-marinade.md), [Chermoula](../mixes/w-chermoula.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chimichurri](../mixes/w-chimichurri.md), [Firecracker Marinade](../mixes/f-firecracker-marinade.md), [Fred Steak Marinade](../mixes/f-fred-steak-marinade.md), [Harissa](../mixes/w-harissa.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Pesto](../mixes/w-pesto.md), [Pistou](../mixes/w-pistou.md), [Seafood Marinade](../mixes/s-seafood-marinade.md), [Sofrito](../mixes/w-sofrito.md), [Steakhouse Marinade](../mixes/s-steakhouse-marinade.md), [Za'atar](../mixes/w-za-atar.md), [Zhug](../mixes/w-zhug.md)
+[Balsamic Marinade](../mixes/b-balsamic-marinade.md), [Chermoula](../mixes/w-chermoula.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chimichurri](../mixes/w-chimichurri.md), [Firecracker Marinade](../mixes/f-firecracker-marinade.md), [Fred Steak Marinade](../mixes/f-fred-steak-marinade.md), [Harissa](../mixes/w-harissa.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Pesto](../mixes/w-pesto.md), [Pistou](../mixes/w-pistou.md), [Seafood Marinade](../mixes/s-seafood-marinade.md), [Sofrito](../mixes/w-sofrito.md), [Steakhouse Marinade](../mixes/s-steakhouse-marinade.md), [Za'atar](../mixes/w-za-atar.md), [Zhug](../mixes/w-zhug.md)
 
 ## Cuisines that use it most
 
 - [spanish](../cuisines/spanish.md): in 19 of 26 recipes
 - [egyptian](../cuisines/egyptian.md): in 16 of 26 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 21 of 36 recipes
-- [italian](../cuisines/italian.md): in 61 of 136 recipes
+- [italian](../cuisines/italian.md): in 62 of 138 recipes
 
 ## Nutrition per 100 g
 

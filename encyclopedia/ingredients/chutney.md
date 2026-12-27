@@ -10,10 +10,6 @@ Condiments associated with South Asian cuisine. [Wikipedia](https://en.wikipedia
 
 - **[curry powder](../ingredients/curry-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 
-## In spice mixes and flavour bases
-
-[Idli podi](../mixes/w-idli-podi.md), [Seeni sambol](../mixes/w-seeni-sambol.md)
-
 ## Nutrition per 100 g
 
 Chutney, mango, sweet (as-sold; the closest food in the table).

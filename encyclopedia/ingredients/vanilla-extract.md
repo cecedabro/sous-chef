@@ -46,10 +46,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [cinnamon](../ingredients/cinnamon.md) + [vanilla extract](../ingredients/vanilla-extract.md) + [walnut](../ingredients/walnut.md): 5 recipes
 - [allspice](../ingredients/allspice.md) + [cinnamon](../ingredients/cinnamon.md) + [vanilla extract](../ingredients/vanilla-extract.md): 4 recipes
 
-## In spice mixes and flavour bases
-
-[Cinnamon sugar](../mixes/w-cinnamon-sugar.md)
-
 ## Cuisines that use it most
 
 - [austrian](../cuisines/austrian.md): in 4 of 32 recipes

@@ -52,7 +52,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Berbere](../mixes/w-berbere.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Chimichurri](../mixes/w-chimichurri.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Doubanjiang](../mixes/w-doubanjiang.md), [Harissa](../mixes/w-harissa.md), [Idli podi](../mixes/w-idli-podi.md), [Kala masala](../mixes/w-kala-masala.md), [Lunumiris](../mixes/w-lunumiris.md), [Meat Masala](../mixes/m-meat-masala.md), [Merkén](../mixes/w-merken.md), [Mitmita](../mixes/w-mitmita.md), [Mole (sauce)](../mixes/w-mole-sauce.md), [Nam phrik](../mixes/w-nam-phrik.md), [Pilpelchuma](../mixes/w-pilpelchuma.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Sambal](../mixes/w-sambal.md), [Shichimi](../mixes/w-shichimi.md), [Sofrito](../mixes/w-sofrito.md), [Tajín seasoning](../mixes/w-tajin-seasoning.md), [Tempering (spices)](../mixes/w-tempering-spices.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md), [Zhug](../mixes/w-zhug.md)
+[Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Berbere](../mixes/w-berbere.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Chimichurri](../mixes/w-chimichurri.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Doubanjiang](../mixes/w-doubanjiang.md), [Harissa](../mixes/w-harissa.md), [Idli podi](../mixes/w-idli-podi.md), [Kala masala](../mixes/w-kala-masala.md), [Lunumiris](../mixes/w-lunumiris.md), [Meat Masala](../mixes/m-meat-masala.md), [Merkén](../mixes/w-merken.md), [Mitmita](../mixes/w-mitmita.md), [Mole (sauce)](../mixes/w-mole-sauce.md), [Nam phrik](../mixes/w-nam-phrik.md), [Pilpelchuma](../mixes/w-pilpelchuma.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Sambal](../mixes/w-sambal.md), [Shichimi](../mixes/w-shichimi.md), [Sofrito](../mixes/w-sofrito.md), [Tajín seasoning](../mixes/w-tajin-seasoning.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md), [Zhug](../mixes/w-zhug.md)
 
 ## Choosing and keeping
 
@@ -63,10 +63,10 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chiles), CC
 ## Cuisines that use it most
 
 - [indonesian](../cuisines/indonesian.md): in 4 of 26 recipes
+- [mexican](../cuisines/mexican.md): in 6 of 57 recipes
 - [chinese](../cuisines/chinese.md): in 3 of 29 recipes
-- [mexican](../cuisines/mexican.md): in 5 of 52 recipes
 - [nigerian](../cuisines/nigerian.md): in 12 of 152 recipes
-- [indian](../cuisines/indian.md): in 11 of 179 recipes
+- [indian](../cuisines/indian.md): in 11 of 180 recipes
 
 ## Nutrition per 100 g
 

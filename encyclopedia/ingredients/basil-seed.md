@@ -6,10 +6,6 @@
 
 Seed of a basil plant. [Wikipedia](https://en.wikipedia.org/wiki/Basil_seed) · [Wikidata Q10771602](https://www.wikidata.org/wiki/Q10771602)
 
-## In spice mixes and flavour bases
-
-[Húng lìu](../mixes/w-hung-liu.md)
-
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.

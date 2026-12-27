@@ -33,7 +33,7 @@ vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.y
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 492 recipes
+- [american](../cuisines/american.md): in 3 of 463 recipes
 
 ## Nutrition per 100 g
 

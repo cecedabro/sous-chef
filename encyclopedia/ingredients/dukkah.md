@@ -11,10 +11,6 @@ Egyptian condiment or food flavour. [Wikipedia](https://en.wikipedia.org/wiki/Du
 - allergen: may contain nut
 - allergen: may contain sesame
 
-## In spice mixes and flavour bases
-
-[Duqqa](../mixes/w-duqqa.md)
-
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.

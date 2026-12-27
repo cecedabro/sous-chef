@@ -53,10 +53,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [almond](../ingredients/almond.md) + [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md): 3 recipes
 - [almond](../ingredients/almond.md) + [cinnamon](../ingredients/cinnamon.md) + [pistachio](../ingredients/pistachio.md): 3 recipes
 
-## In spice mixes and flavour bases
-
-[Pistou](../mixes/w-pistou.md)
-
 ## Choosing and keeping
 
 Almonds should be stored in an airtight container to prevent rancidity. They have a long shelf life at room temperature but will eventually become stale.  When frozen, they last for two or more years.
@@ -72,7 +68,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Almond), CC
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 4 of 26 recipes
-- [indian](../cuisines/indian.md): in 9 of 179 recipes
+- [indian](../cuisines/indian.md): in 9 of 180 recipes
 
 ## Nutrition per 100 g
 

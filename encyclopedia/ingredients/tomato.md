@@ -48,14 +48,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Chana masala](../mixes/w-chana-masala.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Mirepoix](../mixes/w-mirepoix.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Sofrito](../mixes/w-sofrito.md), [Zhug](../mixes/w-zhug.md)
+[Chana masala](../mixes/w-chana-masala.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Mirepoix](../mixes/w-mirepoix.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Sofrito](../mixes/w-sofrito.md)
 
 ## Cuisines that use it most
 
 - [spanish](../cuisines/spanish.md): in 7 of 26 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 7 of 36 recipes
-- [mexican](../cuisines/mexican.md): in 9 of 52 recipes
-- [indian](../cuisines/indian.md): in 28 of 179 recipes
+- [mexican](../cuisines/mexican.md): in 9 of 57 recipes
+- [indian](../cuisines/indian.md): in 28 of 180 recipes
 - [nigerian](../cuisines/nigerian.md): in 21 of 152 recipes
 
 ## Nutrition per 100 g

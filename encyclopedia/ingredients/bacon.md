@@ -54,7 +54,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bacon), CC 
 ## Cuisines that use it most
 
 - [french](../cuisines/french.md): in 3 of 77 recipes
-- [american](../cuisines/american.md): in 17 of 492 recipes
+- [american](../cuisines/american.md): in 17 of 463 recipes
 
 ## Nutrition per 100 g
 

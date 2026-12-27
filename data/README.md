@@ -9,6 +9,8 @@ Everything the app knows comes from here, and can be traced back to here. **You 
 | `links/auto/<name>.csv` | The same, found by comparing names | Only the script. Never edit |
 | `links/never.csv` | Links the script may not make, with the reason | By hand |
 | `links/never-weights.csv` | Weights in a table that belong to something else: a sugar cube is no "piece" of sugar | By hand |
+| `links/never-mixes.csv` | Words in an article about a spice mix that are not in the mix | By hand |
+| `links/cuisines.csv` | Dishes with the wrong cuisine in the cookbook | By hand |
 | `links/never-swaps.csv`, `never-guides.csv` | Sentences and pages of the cookbook that we read wrongly, or that are about something else | By hand |
 | `ingredients.txt` | Our own ingredient list | By hand |
 | `schema.sql` | The tables of the database | With the build |
@@ -32,7 +34,34 @@ Other steps, one at a time: `fetch`, `build`, `check`, `report`. The last one al
 
 **An ingredient without a number in Wikidata?** `python3 -m pipeline suggest [name]` prints what it could be. Add the right one to `links/wikidata.csv` as `ingredient,Q-number,hand`, then `fetch wikidata` and `report`.
 
-**A wrong link?** Put it in one of the `never` files with a reason, or the right one in `links/<name>.csv`, and run `report`.
+**A wrong link?** Put it in one of the `never` files with a reason, or the right one in `links/<name>.csv`. Then `python3 -m pipeline report && python3 tools/build_encyclopedia.py`.
+
+### The columns in a link file
+
+```text
+ingredient,state,food_code,match
+leek,raw,20039,same
+```
+
+| Column | What |
+|---|---|
+| `ingredient` | The name from `ingredients.txt` in small letters, with `-` for a space: `brown-sugar` |
+| `state` | `raw`, `as-sold`, `dried`, `tinned`, `cooked` or `smoked` |
+| `food_code` | The code as it is in the file of the source, **without** our letters in front. The database shows `no:06.284`, you write `06.284` |
+| `match` | `same` food, or the `close`st one there is. A close one is shown as "the closest food in the table" and gives no weights |
+
+A link by hand wins from everything, also from `never.csv`. Made a typo? The build stops before it changes anything and lists every mistake with the file, the line and often what you meant ([check_links.py](../pipeline/check_links.py)).
+
+### Adding an ingredient
+
+One line in `ingredients.txt`, under the right group:
+
+```text
+kohlrabi = koolrabi ; kohl rabi, nl:koolraap boven de grond ; <cabbage !mustard
+```
+
+English name `=` Dutch name `;` other names for the same thing (`nl:` in front of Dutch ones) `;` `<` is a kind of, `~` is made from, `!` contains and `?` often contains an allergen.
+Then `python3 -m pipeline report && python3 tools/build_encyclopedia.py`. Nutrition and weights are found by name when a table has it. For what it is and its Latin name: `python3 -m pipeline suggest kohlrabi`. For a picture: [art/](../art/).
 
 Two sources say "by hand" in `status`: there the makers have no fixed address to download from. Their card says where to look.
 
@@ -54,6 +83,7 @@ Ask for the proof of anything:
 
 ```bash
 sqlite3 data/knowledge.db "SELECT what, says, source_id, record, url, how FROM claim WHERE ingredient_id = 'leek'"
+sqlite3 data/knowledge.db "SELECT amount, unit, food, record, folder FROM number_claim WHERE ingredient_id = 'leek' AND nutrient = 'vitamin-c'"
 ```
 
 ## What we have
@@ -100,14 +130,16 @@ One nutrition profile always comes from one table; we never mix tables. No clear
 ## Adding a dataset
 
 1. Check that the licence allows it in a public repo. If not, it goes in `private/`, which git ignores.
-2. Make `sources/<name>/` with the original files and a `source.yaml`. Copy an existing card; **`limits` is required**: what can this data not tell us?
+2. Make `sources/<name>/` with the original files and a `source.yaml`. Copy an existing card; **`limits` is required**, a real sentence: what can this data not tell us?
 3. Put the checksum of each file on the card: `shasum -a 256 <file>`.
 4. Make `links/<name>.csv` if it has foods. Leave out what is not a clear match.
-5. A food table: add a reader and a prefix in `pipeline/tables.py`, and its name to `TABLES` in `engine/knowledge.py` (the order there is the order of preference); the names are then linked by themselves. Something else: one `add_...` function in `pipeline/build.py` and a table in `schema.sql`.
+5. A food table: write a reader in `pipeline/tables.py`, add it to `_ALL` and give it letters in `PREFIX`; say in `knowledge/nutrients.yaml`, under `called`, how this table names each nutrient; add its name to `TABLES` in `engine/knowledge.py` (the order there is the order of preference); the names are then linked by themselves. Something else: one `add_...` function in `pipeline/build.py` and a table in `schema.sql`.
 6. Can a script get the next version? Then add a `fetch:` line to the card, like the others.
 7. Build, and add a test with a value you read by hand in the original.
 
-The build stops when a card misses something, a file was changed, or a link points to nothing.
+The build stops when a card misses something, a file was changed, a link points to nothing, or a food table gives no numbers.
+
+The record of the RIVM footprint, like `nl:191`, is the row number in their sheet, because it has no codes. In a new edition those numbers can move; the links are made again by name, so only a line in `never.csv` has to be checked.
 
 ## Attribution
 

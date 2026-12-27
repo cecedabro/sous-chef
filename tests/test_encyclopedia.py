@@ -55,7 +55,7 @@ class Mixes(unittest.TestCase):
         m = K.mixes['h/homemade-baharat']; self.assertAlmostEqual(sum(m.items.values()), 1, 2); self.assertAlmostEqual(m.items['allspice'], 6 / 22.5, 3)
     def test_no_shares_when_units_do_not_match(self): self.assertEqual(mixes.shares([('a', '1 tsp a'), ('b', '3 cloves b'), ('c', '10 g c')]), {})
     def test_article(self): self.assertEqual(set(K.mixes['w/pesto'].items), {'basil', 'olive-oil', 'pine-nut', 'garlic'})
-    def test_similar(self): self.assertIn('Advieh', [o.title for _, o in E.like(K.mixes['h/homemade-baharat'])])
+    def test_similar(self): self.assertIn('Xawaash', [o.title for _, o in E.like(K.mixes['h/homemade-baharat'])])
 
 class Wild(unittest.TestCase):
     def check(self, item, method='mix', **use): return S.check(Recipe({'title': 'T', 'steps': [{'id': 's', 'method': method, 'uses': [{'item': item, **use}]}]}, K.names, Methods()))

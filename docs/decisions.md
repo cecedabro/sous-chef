@@ -80,6 +80,9 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 73 | 2026-12-27 | Dry, cooked and tinned are counted apart | A tin of chickpeas was counted as dry chickpeas: three times too much | Proposed |
 | 74 | 2026-12-27 | With "pregnant or vulnerable" on, the app never proposes liver, tuna, mackerel or alcohol, and says why on their page | Advice of the Voedingscentrum | Proposed |
 | 75 | 2026-12-27 | One safety source from outside Europe: cassava and bamboo shoots, from Australia and New Zealand | We found no Dutch or European advice for cooks, and saying nothing is worse. Its card says so | Proposed |
+| 76 | 2026-12-27 | "Tonight, and one thing you'll learn": three dinners from home, each with a reason, and one small lesson with a source at the step where it matters. What you cooked with stays in "What I learned" | This is what no recipe site has: the knowledge base comes to the stove | Proposed |
+| 77 | 2026-12-27 | Every file that people edit is checked before a build; all mistakes in one list | A correction that is silently ignored looks like success | Proposed |
+| 78 | 2026-12-27 | Oil to fry in does not count in the nutrition, and the page says so | Most stays in the pan; we do not know how much | Proposed |
 
 ## Still open
 

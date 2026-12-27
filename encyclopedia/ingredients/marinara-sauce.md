@@ -33,7 +33,7 @@ Tomato sauce with herbs. [Wikipedia](https://en.wikipedia.org/wiki/Marinara_sauc
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 6 of 136 recipes
+- [italian](../cuisines/italian.md): in 6 of 138 recipes
 
 ## Nutrition per 100 g
 

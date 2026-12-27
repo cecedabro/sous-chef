@@ -52,7 +52,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Baharat](../mixes/w-baharat.md), [Khmeli suneli](../mixes/w-khmeli-suneli.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Svan salt](../mixes/w-svan-salt.md)
+[Khmeli suneli](../mixes/w-khmeli-suneli.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Svan salt](../mixes/w-svan-salt.md)
 
 ## Choosing and keeping
 

@@ -22,7 +22,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Bouquet garni](../mixes/w-bouquet-garni.md), [Mirepoix](../mixes/w-mirepoix.md)
+[Mirepoix](../mixes/w-mirepoix.md)
 
 ## Nutrition per 100 g
 

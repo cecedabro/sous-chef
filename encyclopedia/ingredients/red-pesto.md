@@ -15,10 +15,6 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 - allergen: may contain milk
 - allergen: may contain nut
 
-## In spice mixes and flavour bases
-
-[Ajika](../mixes/w-ajika.md)
-
 ## Nutrition per 100 g
 
 Pesto, red, industrially made (as-sold; same food).

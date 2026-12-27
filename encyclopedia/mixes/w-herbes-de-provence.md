@@ -6,8 +6,8 @@ Source: [Herbes de Provence](../../catalogue/mixes/herbes-de-provence.md). A scr
 
 ## Looks like
 
-- [Italian Seasoning](../mixes/i-italian-seasoning.md): shares savory, marjoram, rosemary, thyme, oregano, basil
 - [Italian seasoning](../mixes/w-italian-seasoning.md): shares savory, marjoram, rosemary, thyme, oregano, basil, black pepper
+- [Italian Seasoning](../mixes/i-italian-seasoning.md): shares savory, marjoram, rosemary, thyme, oregano, basil
 - [Bouquet garni](../mixes/w-bouquet-garni.md): shares savory, rosemary, thyme, tarragon, basil, bay leaf, black pepper
 - [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md): shares rosemary, oregano, basil, black pepper
 - [Seafood Seasoning](../mixes/s-seafood-seasoning.md): shares rosemary, thyme, oregano, bay leaf

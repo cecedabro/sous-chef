@@ -10,10 +10,6 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 - allergen: contains fish
 
-## In spice mixes and flavour bases
-
-[Garum](../mixes/w-garum.md)
-
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.

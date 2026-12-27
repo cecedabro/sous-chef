@@ -61,10 +61,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [cilantro](../ingredients/cilantro.md) + [mushroom](../ingredients/mushroom.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [lettuce](../ingredients/lettuce.md) + [mushroom](../ingredients/mushroom.md) + [tomato](../ingredients/tomato.md): 4 recipes
 
-## In spice mixes and flavour bases
-
-[Mirepoix](../mixes/w-mirepoix.md)
-
 ## Choosing and keeping
 
 When purchasing wild mushrooms, you should be very confident in the expertise and trustworthiness of your vendor. When purchasing any mushrooms, it is ideal to source them where sold loose so you can examine them and pick the best specimens. Look for mushrooms without blemishes such as brown splotches and without any perceptible moistness. Make sure they are not insect-infested. Though the specific shelf lives of mushrooms will vary according to species, they are generally considered fairly perishable. Conditions of excess humidity will result in premature spoilage, so avoiding plastic and the refrigerator crisper drawer can extend shelf life. The general recommendation is to store them in paper bags in the fridge without allowing them to freeze. Mushrooms keep fairly well when dried and stored away from moisture.
@@ -81,7 +77,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mushroom), 
 
 - [chinese](../cuisines/chinese.md): in 3 of 29 recipes
 - [french](../cuisines/french.md): in 5 of 77 recipes
-- [italian](../cuisines/italian.md): in 7 of 136 recipes
+- [italian](../cuisines/italian.md): in 7 of 138 recipes
+- [american](../cuisines/american.md): in 14 of 463 recipes
 
 ## Nutrition per 100 g
 

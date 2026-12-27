@@ -28,7 +28,7 @@ piece: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 5 of 492 recipes
+- [american](../cuisines/american.md): in 5 of 463 recipes
 
 ## Nutrition per 100 g
 

@@ -35,10 +35,6 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 
-## In spice mixes and flavour bases
-
-[Dashi](../mixes/w-dashi.md)
-
 ## Choosing and keeping
 
 Specialized miso shops exist, selling a wide range of varieties; however, markets that sell East Asian grocery products and health foods will generally sell a more limited number of varieties in refrigerated tubs. For the best flavor and keeping quality, look for unpasteurized miso containing the base grains, salt, koji, and perhaps seaweed. Avoid added sugars and flavorings.

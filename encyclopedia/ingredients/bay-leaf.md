@@ -66,7 +66,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bay_Leaf), 
 
 - [spanish](../cuisines/spanish.md): in 6 of 26 recipes
 - [french](../cuisines/french.md): in 11 of 77 recipes
-- [italian](../cuisines/italian.md): in 10 of 136 recipes
+- [italian](../cuisines/italian.md): in 10 of 138 recipes
 
 ## Nutrition per 100 g
 

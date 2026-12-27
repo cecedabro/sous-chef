@@ -58,7 +58,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - [ethiopian](../cuisines/ethiopian.md): in 24 of 36 recipes
 - [egyptian](../cuisines/egyptian.md): in 11 of 26 recipes
-- [italian](../cuisines/italian.md): in 25 of 136 recipes
+- [italian](../cuisines/italian.md): in 25 of 138 recipes
 - [french](../cuisines/french.md): in 12 of 77 recipes
 - [spanish](../cuisines/spanish.md): in 4 of 26 recipes
 

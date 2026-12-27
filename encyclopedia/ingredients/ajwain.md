@@ -27,7 +27,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Berbere](../mixes/w-berbere.md), [Masala dabba](../mixes/w-masala-dabba.md)
+[Berbere](../mixes/w-berbere.md)
 
 ## Nutrition per 100 g
 

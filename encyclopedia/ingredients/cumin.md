@@ -52,7 +52,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Advieh](../mixes/w-advieh.md), [Awaze](../mixes/w-awaze.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Buknu](../mixes/w-buknu.md), [Chaat masala](../mixes/w-chaat-masala.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chili Mix](../mixes/c-chili-mix.md), [Chili Powder I](../mixes/c-chili-powder-i.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Curry powder](../mixes/w-curry-powder.md), [Dhana jiru](../mixes/w-dhana-jiru.md), [Dry Rub](../mixes/d-dry-rub.md), [Duqqa](../mixes/w-duqqa.md), [Garam masala](../mixes/w-garam-masala.md), [Harissa](../mixes/w-harissa.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Kala masala](../mixes/w-kala-masala.md), [Masala dabba](../mixes/w-masala-dabba.md), [Meat Masala](../mixes/m-meat-masala.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mitmita](../mixes/w-mitmita.md), [Mole (sauce)](../mixes/w-mole-sauce.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Panch phoron](../mixes/w-panch-phoron.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Recado rojo](../mixes/w-recado-rojo.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sofrito](../mixes/w-sofrito.md), [Svan salt](../mixes/w-svan-salt.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tatbila](../mixes/w-tatbila.md), [Thuna paha](../mixes/w-thuna-paha.md), [Vadouvan](../mixes/w-vadouvan.md), [Xawaash](../mixes/w-xawaash.md)
+[Advieh](../mixes/w-advieh.md), [Awaze](../mixes/w-awaze.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Buknu](../mixes/w-buknu.md), [Chaat masala](../mixes/w-chaat-masala.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chili Mix](../mixes/c-chili-mix.md), [Chili Powder I](../mixes/c-chili-powder-i.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Curry powder](../mixes/w-curry-powder.md), [Dhana jiru](../mixes/w-dhana-jiru.md), [Dry Rub](../mixes/d-dry-rub.md), [Duqqa](../mixes/w-duqqa.md), [Garam masala](../mixes/w-garam-masala.md), [Harissa](../mixes/w-harissa.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Kala masala](../mixes/w-kala-masala.md), [Meat Masala](../mixes/m-meat-masala.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mitmita](../mixes/w-mitmita.md), [Mole (sauce)](../mixes/w-mole-sauce.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Panch phoron](../mixes/w-panch-phoron.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Recado rojo](../mixes/w-recado-rojo.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sofrito](../mixes/w-sofrito.md), [Svan salt](../mixes/w-svan-salt.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tatbila](../mixes/w-tatbila.md), [Thuna paha](../mixes/w-thuna-paha.md), [Vadouvan](../mixes/w-vadouvan.md), [Xawaash](../mixes/w-xawaash.md)
 
 ## Choosing and keeping
 
@@ -64,8 +64,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cumin), CC 
 
 - [egyptian](../cuisines/egyptian.md): in 17 of 26 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 22 of 36 recipes
-- [indian](../cuisines/indian.md): in 51 of 179 recipes
-- [mexican](../cuisines/mexican.md): in 8 of 52 recipes
+- [indian](../cuisines/indian.md): in 51 of 180 recipes
+- [mexican](../cuisines/mexican.md): in 10 of 57 recipes
 
 ## Nutrition per 100 g
 

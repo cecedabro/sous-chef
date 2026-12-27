@@ -25,10 +25,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[plum](../ingredients/plum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
-## In spice mixes and flavour bases
-
-[Cinnamon sugar](../mixes/w-cinnamon-sugar.md), [Powder-forte](../mixes/w-powder-forte.md)
-
 ## Choosing and keeping
 
 When selecting fresh cherries, look for plump, unblemished fruit. They should be firm and not soft, and the stems should be green. Avoid removing the stems until ready to eat or use. They do not ripen after picking and should be stored in the fridge. They can be pitted and frozen for long-term storage. Cherries are also commonly available dried or jarred in syrup.

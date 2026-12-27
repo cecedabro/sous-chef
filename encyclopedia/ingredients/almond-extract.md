@@ -33,7 +33,7 @@ Culinary liquid made from almonds. [Wikidata Q104858254](https://www.wikidata.or
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 492 recipes
+- [american](../cuisines/american.md): in 3 of 463 recipes
 
 ## Nutrition per 100 g
 

@@ -63,10 +63,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [carrot](../ingredients/carrot.md) + [pickle](../ingredients/pickle.md) + [tomato](../ingredients/tomato.md): 3 recipes
 - [cucumber](../ingredients/cucumber.md) + [oyster sauce](../ingredients/oyster-sauce.md) + [pickle](../ingredients/pickle.md): 3 recipes
 
-## In spice mixes and flavour bases
-
-[Garam masala](../mixes/w-garam-masala.md)
-
 ## Nutrition per 100 g
 
 Cucumber, pickled (as-sold; same food).

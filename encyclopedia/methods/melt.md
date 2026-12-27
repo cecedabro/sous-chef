@@ -10,7 +10,7 @@ Words we look for: melt. Named in 508 of 3674 recipes.
 
 ## Cuisines that do it most
 
-[austrian](../cuisines/austrian.md) (38%), [french](../cuisines/french.md) (19%), [american](../cuisines/american.md) (17%), [british](../cuisines/british.md) (16%), [mexican](../cuisines/mexican.md) (15%)
+[austrian](../cuisines/austrian.md) (38%), [french](../cuisines/french.md) (19%), [american](../cuisines/american.md) (17%), [british](../cuisines/british.md) (16%), [italian](../cuisines/italian.md) (14%)
 
 ## Read more
 

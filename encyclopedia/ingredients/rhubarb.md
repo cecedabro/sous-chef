@@ -35,7 +35,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Rhubarb), C
 ## Cuisines that use it most
 
 - [british](../cuisines/british.md): in 3 of 82 recipes
-- [american](../cuisines/american.md): in 3 of 492 recipes
+- [american](../cuisines/american.md): in 3 of 463 recipes
 
 ## Nutrition per 100 g
 

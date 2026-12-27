@@ -57,7 +57,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## Cuisines that use it most
 
 - [ethiopian](../cuisines/ethiopian.md): in 19 of 36 recipes
-- [indian](../cuisines/indian.md): in 55 of 179 recipes
+- [indian](../cuisines/indian.md): in 55 of 180 recipes
 - [indonesian](../cuisines/indonesian.md): in 3 of 26 recipes
 
 ## Nutrition per 100 g

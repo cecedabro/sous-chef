@@ -1,4 +1,4 @@
--- knowledge.db: everything the app KNOWS. Rebuilt by tools/build_knowledge.py, read-only in the app.
+-- knowledge.db: everything the app KNOWS. Rebuilt by python3 -m pipeline build, read-only in the app.
 -- Nothing personal goes in here. Stock, own recipes, ratings and allergies live in kitchen.db (see docs/04).
 PRAGMA foreign_keys = ON;
 
@@ -156,6 +156,11 @@ CREATE TABLE external_id (
   source_id TEXT NOT NULL REFERENCES source(id), PRIMARY KEY (ingredient_id, scheme));
 
 -- LINEAGE. Every single thing we claim about an ingredient, with who says it and where to look it up.
+-- Where one number comes from: SELECT * FROM number_claim WHERE ingredient_id = 'leek' AND nutrient = 'vitamin-c'. In the file of the source, look for `record` without the letters in front.
+CREATE VIEW number_claim AS
+  SELECT ingredient_id, state, nutrient, amount, unit, note, source_id, code AS record, name_en AS food, url, 'data/sources/' || source_id AS folder, match, how
+  FROM nutrition_link JOIN nutrition_food USING (code) JOIN nutrition_value USING (code) JOIN nutrient ON nutrient.id = nutrition_value.nutrient;
+
 CREATE VIEW claim AS
   SELECT ingredient_id, 'nutrition, ' || state AS what, name_en AS says, source_id, code AS record, url, match || ', by ' || how AS how FROM nutrition_link JOIN nutrition_food USING (code)
   UNION ALL SELECT ingredient_id, 'weight of a ' || unit, grams || ' g', source_id, code, url, name_en FROM portion JOIN nutrition_food USING (code)

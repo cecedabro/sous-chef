@@ -10,10 +10,6 @@ decilitre: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
-## In spice mixes and flavour bases
-
-[Spice rub](../mixes/w-spice-rub.md)
-
 ## Nutrition per 100 g
 
 Salt, white (sea, igneous or rock), no fortification (as-sold; borrowed from salt).

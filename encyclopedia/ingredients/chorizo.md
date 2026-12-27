@@ -40,10 +40,6 @@ Make sure to purchase the correct variety of chorizo called for by your recipe. 
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chorizo), CC BY-SA 4.0.
 
-## Cuisines that use it most
-
-- [american](../cuisines/american.md): in 3 of 492 recipes
-
 ## Nutrition per 100 g
 
 Sausage, chorizo (as-sold; same food).

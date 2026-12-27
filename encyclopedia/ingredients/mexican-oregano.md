@@ -24,7 +24,7 @@
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 52 recipes
+- [mexican](../cuisines/mexican.md): in 4 of 57 recipes
 
 ## Nutrition per 100 g
 

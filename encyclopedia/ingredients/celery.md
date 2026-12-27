@@ -63,8 +63,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Celery), CC
 ## Cuisines that use it most
 
 - [chinese](../cuisines/chinese.md): in 3 of 29 recipes
-- [italian](../cuisines/italian.md): in 11 of 136 recipes
-- [american](../cuisines/american.md): in 32 of 492 recipes
+- [italian](../cuisines/italian.md): in 11 of 138 recipes
+- [american](../cuisines/american.md): in 31 of 463 recipes
 - [french](../cuisines/french.md): in 5 of 77 recipes
 
 ## Nutrition per 100 g

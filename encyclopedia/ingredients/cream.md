@@ -54,7 +54,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cream), CC 
 ## Cuisines that use it most
 
 - [french](../cuisines/french.md): in 3 of 77 recipes
-- [indian](../cuisines/indian.md): in 4 of 179 recipes
+- [indian](../cuisines/indian.md): in 4 of 180 recipes
 
 ## Nutrition per 100 g
 

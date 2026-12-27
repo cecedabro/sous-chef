@@ -30,7 +30,7 @@ Salt-cured pork, usually prepared from pork belly, or, more rarely, fatback.. [W
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 492 recipes
+- [american](../cuisines/american.md): in 3 of 463 recipes
 
 ## Nutrition per 100 g
 

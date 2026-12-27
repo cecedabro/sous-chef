@@ -65,7 +65,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## In spice mixes and flavour bases
 
-[Garum](../mixes/w-garum.md), [Sesame Ginger Marinade](../mixes/s-sesame-ginger-marinade.md), [Teriyaki](../mixes/w-teriyaki.md)
+[Sesame Ginger Marinade](../mixes/s-sesame-ginger-marinade.md), [Teriyaki](../mixes/w-teriyaki.md)
 
 ## Cuisines that use it most
 

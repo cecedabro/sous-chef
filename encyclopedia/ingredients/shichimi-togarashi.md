@@ -10,10 +10,6 @@ Japanese seven spice mix. [Wikipedia](https://en.wikipedia.org/wiki/Shichimi) ·
 
 - allergen: may contain sesame
 
-## In spice mixes and flavour bases
-
-[Baharat](../mixes/w-baharat.md), [Shichimi](../mixes/w-shichimi.md)
-
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.

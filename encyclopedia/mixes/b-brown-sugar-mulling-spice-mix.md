@@ -16,10 +16,10 @@ Source: [Brown Sugar Mulling Spice Mix](../../catalogue/recipes/b/brown-sugar-mu
 ## Looks like
 
 - [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md): shares cinnamon, cloves, orange zest, allspice, nutmeg
-- [Mulling Spice with Anise](../mixes/m-mulling-spice-with-anise.md): shares cloves, orange zest, allspice
 - [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md): shares cinnamon, cloves, allspice, nutmeg
-- [Sweetened Mulling Spice Mix](../mixes/s-sweetened-mulling-spice-mix.md): shares cinnamon, cloves, allspice, nutmeg
+- [Mulling Spice with Anise](../mixes/m-mulling-spice-with-anise.md): shares cloves, orange zest, allspice
 - [Mulling spices](../mixes/w-mulling-spices.md): shares cinnamon, cloves, orange zest, allspice, nutmeg
+- [Sweetened Mulling Spice Mix](../mixes/s-sweetened-mulling-spice-mix.md): shares cinnamon, cloves, allspice, nutmeg
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

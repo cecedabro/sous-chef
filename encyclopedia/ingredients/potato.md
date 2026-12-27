@@ -54,10 +54,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md): 16 recipes
 - [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md) + [tomato](../ingredients/tomato.md): 16 recipes
 
-## In spice mixes and flavour bases
-
-[Merkén](../mixes/w-merken.md), [Persillade](../mixes/w-persillade.md), [Pistou](../mixes/w-pistou.md), [Sofrito](../mixes/w-sofrito.md), [Svan salt](../mixes/w-svan-salt.md)
-
 ## Choosing and keeping
 
 Potato storage facilities need to be carefully considered to keep the potatoes alive and slow the natural process of decomposition, which involves the breakdown of starch. It is crucial that the storage area is dark, well ventilated and, for long-term storage, maintained at temperatures near 4 °C (39 °F). For short-term storage before cooking, temperatures of about 7 °C (45 °F) to 10 °C (50 °F) are preferred.  Temperatures below 4 °C convert potatoes' starch into sugar, which alters their taste and cooking qualities and leads to higher acrylamide levels in the cooked product, especially in deep-fried dishes.
@@ -69,7 +65,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Potato), CC
 - [spanish](../cuisines/spanish.md): in 4 of 26 recipes
 - [british](../cuisines/british.md): in 12 of 82 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 5 of 36 recipes
-- [indian](../cuisines/indian.md): in 19 of 179 recipes
+- [indian](../cuisines/indian.md): in 19 of 180 recipes
 - [austrian](../cuisines/austrian.md): in 3 of 32 recipes
 
 ## Nutrition per 100 g

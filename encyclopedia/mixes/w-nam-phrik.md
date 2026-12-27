@@ -9,8 +9,8 @@ Source: [Nam phrik](../../catalogue/mixes/nam-phrik.md). A script picked the nam
 - [Lunumiris](../mixes/w-lunumiris.md): shares chili pepper, shallot, lime juice, salt
 - [Sambal](../mixes/w-sambal.md): shares chili pepper, garlic, shallot, lime juice, shrimp paste, salt
 - [Doubanjiang](../mixes/w-doubanjiang.md): shares chili pepper, salt
-- [Garlic salt](../mixes/w-garlic-salt.md): shares garlic, salt
 - [Tajín seasoning](../mixes/w-tajin-seasoning.md): shares chili pepper, salt
+- [Merkén](../mixes/w-merken.md): shares chili pepper, salt
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

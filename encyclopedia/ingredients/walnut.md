@@ -52,10 +52,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md) + [walnut](../ingredients/walnut.md): 3 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [sesame seed](../ingredients/sesame-seed.md) + [walnut](../ingredients/walnut.md): 3 recipes
 
-## In spice mixes and flavour bases
-
-[Khmeli suneli](../mixes/w-khmeli-suneli.md)
-
 ## Nutrition per 100 g
 
 Walnuts (as-sold; same food).

@@ -10,10 +10,6 @@ Species of plant in the sedge family Cyperaceae. Latin: *Cyperus esculentus*. [W
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
-## In spice mixes and flavour bases
-
-[Ras el hanout](../mixes/w-ras-el-hanout.md)
-
 ## Choosing and keeping
 
 Chufa can be properly stored for up to a year in a cool, dark place, when tightly wrapped.

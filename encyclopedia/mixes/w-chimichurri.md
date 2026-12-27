@@ -7,9 +7,9 @@ Source: [Chimichurri](../../catalogue/mixes/chimichurri.md). A script picked the
 ## Looks like
 
 - [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md): shares parsley, garlic, olive oil, oregano
+- [Zhug](../mixes/w-zhug.md): shares parsley, chili pepper, olive oil, lemon juice
 - [Gremolata](../mixes/w-gremolata.md): shares parsley, garlic
 - [Seafood Marinade](../mixes/s-seafood-marinade.md): shares parsley, olive oil, lemon juice
-- [Firecracker Marinade](../mixes/f-firecracker-marinade.md): shares garlic, olive oil, lemon juice
 - [Tatbila](../mixes/w-tatbila.md): shares parsley, garlic, lemon juice
 
 ---

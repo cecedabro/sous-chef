@@ -10,7 +10,7 @@ Words we look for: dredge, dip, brush, baste. Named in 446 of 3674 recipes.
 
 ## Cuisines that do it most
 
-[japanese](../cuisines/japanese.md) (24%), [austrian](../cuisines/austrian.md) (22%), [egyptian](../cuisines/egyptian.md) (19%), [chinese](../cuisines/chinese.md) (17%), [italian](../cuisines/italian.md) (15%)
+[japanese](../cuisines/japanese.md) (24%), [austrian](../cuisines/austrian.md) (22%), [egyptian](../cuisines/egyptian.md) (19%), [chinese](../cuisines/chinese.md) (17%), [italian](../cuisines/italian.md) (16%)
 
 ## Read more
 

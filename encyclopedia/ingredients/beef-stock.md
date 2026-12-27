@@ -54,7 +54,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - [ethiopian](../cuisines/ethiopian.md): in 3 of 36 recipes
 - [british](../cuisines/british.md): in 5 of 82 recipes
 - [french](../cuisines/french.md): in 3 of 77 recipes
-- [italian](../cuisines/italian.md): in 3 of 136 recipes
+- [italian](../cuisines/italian.md): in 3 of 138 recipes
 
 ## Nutrition per 100 g
 

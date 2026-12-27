@@ -58,7 +58,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## In spice mixes and flavour bases
 
-[Curry powder](../mixes/w-curry-powder.md), [Masala dabba](../mixes/w-masala-dabba.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md)
+[Curry powder](../mixes/w-curry-powder.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md)
 
 ## Choosing and keeping
 
@@ -68,7 +68,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mustard), C
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 7 of 492 recipes
+- [american](../cuisines/american.md): in 7 of 463 recipes
 
 ## Nutrition per 100 g
 

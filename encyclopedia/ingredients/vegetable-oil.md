@@ -45,7 +45,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## In spice mixes and flavour bases
 
-[Aromat](../mixes/w-aromat.md), [Buknu](../mixes/w-buknu.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Chermoula](../mixes/w-chermoula.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md), [Harissa](../mixes/w-harissa.md), [Lemon pepper](../mixes/w-lemon-pepper.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Persillade](../mixes/w-persillade.md), [Sofrito](../mixes/w-sofrito.md), [Spice rub](../mixes/w-spice-rub.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tempering (spices)](../mixes/w-tempering-spices.md), [Vadouvan](../mixes/w-vadouvan.md)
+[Aromat](../mixes/w-aromat.md), [Buknu](../mixes/w-buknu.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Chermoula](../mixes/w-chermoula.md), [Curry paste](../mixes/w-curry-paste.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md), [Harissa](../mixes/w-harissa.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Persillade](../mixes/w-persillade.md), [Sofrito](../mixes/w-sofrito.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Vadouvan](../mixes/w-vadouvan.md)
 
 ## Choosing and keeping
 
@@ -56,7 +56,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Vegetable_O
 ## Cuisines that use it most
 
 - [chinese](../cuisines/chinese.md): in 13 of 29 recipes
-- [indian](../cuisines/indian.md): in 76 of 179 recipes
+- [indian](../cuisines/indian.md): in 76 of 180 recipes
 - [thai](../cuisines/thai.md): in 14 of 36 recipes
 - [indonesian](../cuisines/indonesian.md): in 8 of 26 recipes
 

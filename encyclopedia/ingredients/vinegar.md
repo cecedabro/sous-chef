@@ -46,7 +46,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Adobo](../mixes/w-adobo.md), [Chermoula](../mixes/w-chermoula.md), [Epis](../mixes/w-epis.md), [Persillade](../mixes/w-persillade.md), [Powder-forte](../mixes/w-powder-forte.md), [Recado rojo](../mixes/w-recado-rojo.md), [Sofrito](../mixes/w-sofrito.md)
+[Adobo](../mixes/w-adobo.md), [Chermoula](../mixes/w-chermoula.md), [Epis](../mixes/w-epis.md), [Persillade](../mixes/w-persillade.md), [Recado rojo](../mixes/w-recado-rojo.md)
 
 ## Nutrition per 100 g
 

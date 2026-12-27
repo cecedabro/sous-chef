@@ -10,7 +10,7 @@ Words we look for: drain, strain, squeeze, sift, sieve. Named in 995 of 3674 rec
 
 ## Cuisines that do it most
 
-[spanish](../cuisines/spanish.md) (46%), [nigerian](../cuisines/nigerian.md) (41%), [british](../cuisines/british.md) (39%), [indonesian](../cuisines/indonesian.md) (38%), [mexican](../cuisines/mexican.md) (35%)
+[spanish](../cuisines/spanish.md) (46%), [nigerian](../cuisines/nigerian.md) (41%), [british](../cuisines/british.md) (39%), [indonesian](../cuisines/indonesian.md) (38%), [japanese](../cuisines/japanese.md) (34%)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -26,7 +26,7 @@ decilitre: about 95.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 7 of 492 recipes
+- [american](../cuisines/american.md): in 6 of 463 recipes
 
 ## Nutrition per 100 g
 

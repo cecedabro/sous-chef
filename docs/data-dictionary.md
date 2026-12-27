@@ -32,7 +32,7 @@ How two ingredients relate. The direction matters. kind_of    : cheddar -> chees
 
 A swap is not a match: it changes the dish, so it says how.
 
-86 rows. Columns: `from_id`, `to_id`, `effect`, `source_id`, `url`.
+83 rows. Columns: `from_id`, `to_id`, `effect`, `source_id`, `url`.
 
 ## guide
 
@@ -52,7 +52,7 @@ No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "n
 
 ## recipe_cuisine
 
-2,096 rows. Columns: `recipe_id`, `cuisine`.
+2,077 rows. Columns: `recipe_id`, `cuisine`.
 
 ## recipe_line
 
@@ -132,11 +132,11 @@ Vegan or vegetarian, by the source. No row = unknown.
 
 Spice mixtures, marinades and flavour bases. A share only when the source gives amounts we can compare; otherwise the source only names the ingredient.
 
-144 rows. Columns: `id`, `title`, `kind`, `file`, `source_id`.
+138 rows. Columns: `id`, `title`, `kind`, `file`, `source_id`.
 
 ## mix_ingredient
 
-1,172 rows. Columns: `mix_id`, `ingredient_id`, `share`.
+1,056 rows. Columns: `mix_id`, `ingredient_id`, `share`.
 
 ## footprint_food
 
@@ -166,9 +166,13 @@ The same thing in other databases, by way of Wikidata: species, plant registers,
 
 1,887 rows. Columns: `ingredient_id`, `scheme`, `name`, `value`, `url`, `source_id`.
 
+## number_claim
+
+LINEAGE. Every single thing we claim about an ingredient, with who says it and where to look it up. Where one number comes from: SELECT * FROM number_claim WHERE ingredient_id = 'leek' AND nutrient = 'vitamin-c'. In the file of the source, look for `record` without the letters in front.
+
+168,420 rows. Columns: `ingredient_id`, `state`, `nutrient`, `amount`, `unit`, `note`, `source_id`, `record`, `food`, `url`, `folder`, `match`, `how`.
+
 ## claim
 
-LINEAGE. Every single thing we claim about an ingredient, with who says it and where to look it up.
-
-13,584 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+13,581 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
 

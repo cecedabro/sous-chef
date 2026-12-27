@@ -10,7 +10,7 @@ Words we look for: cut, chop, slice, dice, mince, halve, quarter, julienne, shre
 
 ## Cuisines that do it most
 
-[egyptian](../cuisines/egyptian.md) (88%), [ethiopian](../cuisines/ethiopian.md) (86%), [chinese](../cuisines/chinese.md) (69%), [spanish](../cuisines/spanish.md) (62%), [mexican](../cuisines/mexican.md) (62%)
+[egyptian](../cuisines/egyptian.md) (88%), [ethiopian](../cuisines/ethiopian.md) (86%), [chinese](../cuisines/chinese.md) (69%), [spanish](../cuisines/spanish.md) (62%), [austrian](../cuisines/austrian.md) (59%)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

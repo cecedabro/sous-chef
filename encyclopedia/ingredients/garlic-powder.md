@@ -43,11 +43,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Barbecue Rub](../mixes/b-barbecue-rub.md), [Chili Powder I](../mixes/c-chili-powder-i.md), [Chop Rub](../mixes/c-chop-rub.md), [Firecracker Rub](../mixes/f-firecracker-rub.md), [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Garlic salt](../mixes/w-garlic-salt.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Pork Marinade](../mixes/p-pork-marinade.md), [Poultry Shake](../mixes/p-poultry-shake.md), [Rib Rub](../mixes/r-rib-rub.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md), [Seasoned Pepper](../mixes/s-seasoned-pepper.md), [Seasoned Salt I](../mixes/s-seasoned-salt-i.md), [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md), [Spice rub](../mixes/w-spice-rub.md), [Steak Rub](../mixes/s-steak-rub.md)
+[Barbecue Rub](../mixes/b-barbecue-rub.md), [Chili Powder I](../mixes/c-chili-powder-i.md), [Chop Rub](../mixes/c-chop-rub.md), [Firecracker Rub](../mixes/f-firecracker-rub.md), [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Garlic salt](../mixes/w-garlic-salt.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Pork Marinade](../mixes/p-pork-marinade.md), [Poultry Shake](../mixes/p-poultry-shake.md), [Rib Rub](../mixes/r-rib-rub.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md), [Seasoned Pepper](../mixes/s-seasoned-pepper.md), [Seasoned Salt I](../mixes/s-seasoned-salt-i.md), [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md), [Steak Rub](../mixes/s-steak-rub.md)
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 30 of 492 recipes
+- [american](../cuisines/american.md): in 29 of 463 recipes
+- [italian](../cuisines/italian.md): in 7 of 138 recipes
 
 ## Nutrition per 100 g
 

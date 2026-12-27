@@ -8,7 +8,7 @@ Source: [Yaji (spice blend)](../../catalogue/mixes/yaji-spice-blend.md). A scrip
 
 - [Mitmita](../mixes/w-mitmita.md): shares chili pepper, ginger, salt, black pepper, cloves
 - [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md): shares onion powder, salt, black pepper, cayenne pepper
-- [Merkén](../mixes/w-merken.md): shares chili pepper, peanut, salt, black pepper
+- [Merkén](../mixes/w-merken.md): shares chili pepper, salt, black pepper
 - [Balsamic Marinade](../mixes/b-balsamic-marinade.md): shares salt, black pepper, cayenne pepper
 - [Lunumiris](../mixes/w-lunumiris.md): shares chili pepper, salt, black pepper
 

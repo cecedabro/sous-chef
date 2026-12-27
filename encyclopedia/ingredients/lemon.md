@@ -52,7 +52,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Chana masala](../mixes/w-chana-masala.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md)
+[Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md)
 
 ## Choosing and keeping
 

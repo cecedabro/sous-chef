@@ -33,13 +33,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [cinnamon](../ingredients/cinnamon.md) + [orange blossom water](../ingredients/orange-blossom-water.md) + [rosewater](../ingredients/rosewater.md): 3 recipes
 - [orange blossom water](../ingredients/orange-blossom-water.md) + [pistachio](../ingredients/pistachio.md) + [rosewater](../ingredients/rosewater.md): 3 recipes
 
-## In spice mixes and flavour bases
-
-[Cinnamon sugar](../mixes/w-cinnamon-sugar.md)
-
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 5 of 179 recipes
+- [indian](../cuisines/indian.md): in 5 of 180 recipes
 
 ## Nutrition per 100 g
 

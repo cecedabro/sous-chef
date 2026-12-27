@@ -25,10 +25,6 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[montreal steak seasoning](../ingredients/montreal-steak-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
-## In spice mixes and flavour bases
-
-[Persillade](../mixes/w-persillade.md)
-
 ## Nutrition per 100 g
 
 Sauce, steak, tomato based (as-sold; same food).

@@ -32,10 +32,6 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[potato flakes](../ingredients/potato-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
-## Cuisines that use it most
-
-- [american](../cuisines/american.md): in 3 of 492 recipes
-
 ## Nutrition per 100 g
 
 Flour, wheat, bread/strong, white (as-sold; same food).

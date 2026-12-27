@@ -10,7 +10,7 @@ Source: [Qâlat daqqa](../../catalogue/mixes/qalat-daqqa.md). A script picked th
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cloves, nutmeg, cinnamon, black pepper
 - [Quatre épices](../mixes/w-quatre-epices.md): shares cloves, nutmeg, cinnamon, black pepper
 - [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md): shares cloves, nutmeg, cinnamon
-- [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md): shares cloves, nutmeg, cinnamon
+- [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md): shares cloves, nutmeg, cinnamon
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

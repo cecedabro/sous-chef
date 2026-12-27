@@ -7,9 +7,9 @@ Source: [Homemade Garam Masala](../../catalogue/recipes/h/homemade-garam-masala.
 ## Looks like
 
 - [Thuna paha](../mixes/w-thuna-paha.md): shares cinnamon, cloves, coriander seed, cumin, fennel seed, black pepper
+- [Garam masala](../mixes/w-garam-masala.md): shares bay leaf, cinnamon, cloves, cumin, black pepper
 - [Xawaash](../mixes/w-xawaash.md): shares cinnamon, cloves, coriander seed, cumin, black pepper
 - [Bafat](../mixes/w-bafat.md): shares cinnamon, cloves, coriander seed, cumin, black pepper
-- [Garam masala](../mixes/w-garam-masala.md): shares bay leaf, cinnamon, cloves, cumin, black pepper
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cinnamon, cloves, coriander seed, cumin, black pepper
 
 ---

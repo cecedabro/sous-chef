@@ -58,7 +58,7 @@ AWAY = re.compile(r'(?i)\b(?:substitut\w+|replace\w*|stand in|used|swapped|excha
 SAYS_SWAP = re.compile(r"(?i)substitut|replac|\bswap|\binstead\b|\balternative|\bin place of|\bwork(?:s)?\b|\bstand in|can't (?:get|find)|\bone-to-one\b|\bequal amounts?\b|\bused similarly|\bused (?:pretty much )?identically|\blooking for another\b|\bpotential options?\b")
 OTHER_POINT = re.compile(r'(?i)\bmade (?:with|from|by)\b|\bbased on\b|\bexamples? of\b|\blower in\b|\bdue to the\b|\bcomponent of\b|\bcooking with\b|\bin the texture\b|\bin the wine\b')
 TOO_VAGUE = {'sweetener', 'savory', 'seaweed', 'fish', 'meat', 'spice', 'herb', 'corn', 'orange', 'water', 'fondant'}
-NOT = re.compile(r"(?i)\b(?:not|never|n't|no good|poor|cannot|avoid|unlike|different from|nothing|losing|lose)\b")
+NOT = re.compile(r"(?i)\b(?:not|never|(?:is|are|was|do|does|did|should|wo|would|could)n't|can't (?:be|simply|just|always)|no good|poor|cannot|avoid|unlike|different from|nothing|losing|lose)\b")
 
 
 def swaps(guides, matcher):

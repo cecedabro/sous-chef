@@ -61,7 +61,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Chermoula](../mixes/w-chermoula.md), [Merkén](../mixes/w-merken.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Sofrito](../mixes/w-sofrito.md), [Svan salt](../mixes/w-svan-salt.md), [Zhug](../mixes/w-zhug.md)
+[Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Sofrito](../mixes/w-sofrito.md)
 
 ## Nutrition per 100 g
 

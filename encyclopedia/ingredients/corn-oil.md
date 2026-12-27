@@ -18,10 +18,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
-## In spice mixes and flavour bases
-
-[Sofrito](../mixes/w-sofrito.md)
-
 ## Nutrition per 100 g
 
 Oil, corn (as-sold; same food).

@@ -51,7 +51,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Ajika](../mixes/w-ajika.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Merkén](../mixes/w-merken.md), [Mirepoix](../mixes/w-mirepoix.md), [Shichimi](../mixes/w-shichimi.md), [Sofrito](../mixes/w-sofrito.md)
+[Ajika](../mixes/w-ajika.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Sofrito](../mixes/w-sofrito.md)
 
 ## Choosing and keeping
 

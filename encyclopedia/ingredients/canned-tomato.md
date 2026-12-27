@@ -51,10 +51,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 4 of 26 recipes
-- [mexican](../cuisines/mexican.md): in 5 of 52 recipes
-- [italian](../cuisines/italian.md): in 9 of 136 recipes
-- [american](../cuisines/american.md): in 29 of 492 recipes
-- [indian](../cuisines/indian.md): in 7 of 179 recipes
+- [mexican](../cuisines/mexican.md): in 7 of 57 recipes
+- [italian](../cuisines/italian.md): in 10 of 138 recipes
+- [american](../cuisines/american.md): in 26 of 463 recipes
+- [indian](../cuisines/indian.md): in 7 of 180 recipes
 
 ## Nutrition per 100 g
 

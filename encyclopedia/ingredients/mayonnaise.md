@@ -62,10 +62,6 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 - [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [mayonnaise](../ingredients/mayonnaise.md): 3 recipes
 - [carrot](../ingredients/carrot.md) + [mayonnaise](../ingredients/mayonnaise.md) + [pea](../ingredients/pea.md): 3 recipes
 
-## In spice mixes and flavour bases
-
-[Tatbila](../mixes/w-tatbila.md)
-
 ## Choosing and keeping
 
 Though it does contain a high proportion of oil and has a low pH, mayonnaise is still a perishable food. As a result, fresh and opened mayonnaise products should be stored in the refrigerator for safety. Fresh mayonnaise will typically not keep as long as commercial varieties, the latter of which are very stable and can be kept in the fridge on the order of months. If exposed to extreme cold, heat, or agitation, mayonnaise can begin to separate; as a result, avoid freezing it.
@@ -74,7 +70,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mayonnaise)
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 22 of 492 recipes
+- [american](../cuisines/american.md): in 22 of 463 recipes
 
 ## Nutrition per 100 g
 

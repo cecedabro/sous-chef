@@ -55,12 +55,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Zhug](../mixes/w-zhug.md)
+[Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md)
 
 ## Cuisines that use it most
 
 - [spanish](../cuisines/spanish.md): in 4 of 26 recipes
-- [american](../cuisines/american.md): in 24 of 492 recipes
+- [american](../cuisines/american.md): in 22 of 463 recipes
 
 ## Nutrition per 100 g
 

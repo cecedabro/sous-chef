@@ -10,10 +10,6 @@ Deep-fried potatoes. [Wikipedia](https://en.wikipedia.org/wiki/French_fries) · 
 
 - **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
-## In spice mixes and flavour bases
-
-[Kroeung](../mixes/w-kroeung.md), [Sofrito](../mixes/w-sofrito.md)
-
 ## Nutrition per 100 g
 
 French fries (baked in the oven), unsalted (as-sold; same food).

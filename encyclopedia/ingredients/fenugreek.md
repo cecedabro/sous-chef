@@ -51,7 +51,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Awaze](../mixes/w-awaze.md), [Berbere](../mixes/w-berbere.md), [Curry powder](../mixes/w-curry-powder.md), [Hawaij](../mixes/w-hawaij.md), [Masala dabba](../mixes/w-masala-dabba.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Panch phoron](../mixes/w-panch-phoron.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Vadouvan](../mixes/w-vadouvan.md)
+[Awaze](../mixes/w-awaze.md), [Berbere](../mixes/w-berbere.md), [Curry powder](../mixes/w-curry-powder.md), [Hawaij](../mixes/w-hawaij.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Panch phoron](../mixes/w-panch-phoron.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Vadouvan](../mixes/w-vadouvan.md)
 
 ## Choosing and keeping
 
@@ -61,7 +61,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fenugreek),
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 7 of 179 recipes
+- [indian](../cuisines/indian.md): in 7 of 180 recipes
 
 ## Nutrition per 100 g
 

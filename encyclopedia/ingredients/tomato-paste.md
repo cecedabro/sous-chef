@@ -38,13 +38,13 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## In spice mixes and flavour bases
 
-[Chermoula](../mixes/w-chermoula.md), [Mirepoix](../mixes/w-mirepoix.md)
+[Mirepoix](../mixes/w-mirepoix.md)
 
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 4 of 26 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 4 of 36 recipes
-- [italian](../cuisines/italian.md): in 14 of 136 recipes
+- [italian](../cuisines/italian.md): in 14 of 138 recipes
 
 ## Nutrition per 100 g
 

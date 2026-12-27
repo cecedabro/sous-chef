@@ -10,7 +10,7 @@ Words we look for: chill, refrigerate, freeze. Named in 493 of 3674 recipes.
 
 ## Cuisines that do it most
 
-[chinese](../cuisines/chinese.md) (24%), [mexican](../cuisines/mexican.md) (21%), [french](../cuisines/french.md) (18%), [american](../cuisines/american.md) (17%), [spanish](../cuisines/spanish.md) (12%)
+[chinese](../cuisines/chinese.md) (24%), [mexican](../cuisines/mexican.md) (19%), [french](../cuisines/french.md) (18%), [american](../cuisines/american.md) (18%), [spanish](../cuisines/spanish.md) (12%)
 
 ## Read more
 

@@ -48,7 +48,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Sugar), CC 
 ## Instead of it
 
 - **[fructose](../ingredients/fructose.md)**: "However, using fructose as a substitute for sugar in a baked cake will produce a similarly sweet product but with a different texture." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Fructose))
-- **[honey](../ingredients/honey.md)**: "Because honey is sweeter than and contains more water than table sugar, it can't be substituted for sugar one-to-one without making other changes." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Honey))
+- **[honey](../ingredients/honey.md)**: "Another guideline says to substitute honey equally for sugar by volume and reduce the amount of liquid in the recipe by 25% of that volume." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Honey))
 - **[brown sugar](../ingredients/brown-sugar.md)**: "Swapping white and brown sugars will result in significant flavor and color differences, and sometimes textural differences due to varying moisture and acidity." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Sugar))
 
 ## Cuisines that use it most

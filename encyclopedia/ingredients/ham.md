@@ -56,7 +56,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ham), CC BY
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 5 of 136 recipes
+- [italian](../cuisines/italian.md): in 5 of 138 recipes
 
 ## Nutrition per 100 g
 

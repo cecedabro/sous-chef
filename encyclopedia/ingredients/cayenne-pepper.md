@@ -53,7 +53,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cayenne_Pep
 
 - [ethiopian](../cuisines/ethiopian.md): in 16 of 36 recipes
 - [egyptian](../cuisines/egyptian.md): in 4 of 26 recipes
-- [american](../cuisines/american.md): in 45 of 492 recipes
+- [american](../cuisines/american.md): in 43 of 463 recipes
 
 ## Nutrition per 100 g
 

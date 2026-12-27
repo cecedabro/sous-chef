@@ -20,7 +20,7 @@ Source: [Montreal Steak Seasoning](../../catalogue/recipes/m/montreal-steak-seas
 - [Seasoned Pepper](../mixes/s-seasoned-pepper.md): shares garlic powder, coriander seed, salt, black pepper
 - [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md): shares garlic powder, salt, paprika, black pepper
 - [Grill Seasoning](../mixes/g-grill-seasoning.md): shares garlic powder, salt, paprika, chile flakes, black pepper
-- [Firecracker Rub](../mixes/f-firecracker-rub.md): shares garlic powder, coriander seed, salt, black pepper
+- [Merkén](../mixes/w-merken.md): shares coriander seed, salt, black pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

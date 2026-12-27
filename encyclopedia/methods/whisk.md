@@ -10,7 +10,7 @@ Words we look for: whisk, beat, whip. Named in 700 of 3674 recipes.
 
 ## Cuisines that do it most
 
-[french](../cuisines/french.md) (31%), [spanish](../cuisines/spanish.md) (31%), [british](../cuisines/british.md) (30%), [austrian](../cuisines/austrian.md) (25%), [italian](../cuisines/italian.md) (21%)
+[french](../cuisines/french.md) (31%), [spanish](../cuisines/spanish.md) (31%), [british](../cuisines/british.md) (30%), [austrian](../cuisines/austrian.md) (25%), [mexican](../cuisines/mexican.md) (21%)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

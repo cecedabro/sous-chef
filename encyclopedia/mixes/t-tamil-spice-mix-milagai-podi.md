@@ -15,10 +15,10 @@ Source: [Tamil Spice Mix (Milagai Podi)](../../catalogue/recipes/t/tamil-spice-m
 ## Looks like
 
 - [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md): shares salt, turmeric, garlic
-- [Garlic salt](../mixes/w-garlic-salt.md): shares salt, garlic
-- [Adobo](../mixes/w-adobo.md): shares salt, garlic
 - [Gochujang](../mixes/w-gochujang.md): shares chile powder, salt
+- [Adobo](../mixes/w-adobo.md): shares salt, garlic
 - [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md): shares salt, garlic
+- [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md): shares salt, garlic
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

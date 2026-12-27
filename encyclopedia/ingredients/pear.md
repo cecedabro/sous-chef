@@ -32,10 +32,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
-## In spice mixes and flavour bases
-
-[Cinnamon sugar](../mixes/w-cinnamon-sugar.md)
-
 ## Nutrition per 100 g
 
 Pear, flesh and skin, raw (raw; same food).

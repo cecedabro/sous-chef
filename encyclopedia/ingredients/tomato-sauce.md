@@ -46,7 +46,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 7 of 136 recipes
+- [italian](../cuisines/italian.md): in 7 of 138 recipes
 
 ## Nutrition per 100 g
 

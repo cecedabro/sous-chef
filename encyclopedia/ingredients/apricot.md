@@ -24,10 +24,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
-## In spice mixes and flavour bases
-
-[Cinnamon sugar](../mixes/w-cinnamon-sugar.md)
-
 ## Choosing and keeping
 
 Fresh apricots are best when they are locally grown. Otherwise, they will be picked for shipping before ripe and will lack flavor. They should be golden-orange and plump, but not mushy.

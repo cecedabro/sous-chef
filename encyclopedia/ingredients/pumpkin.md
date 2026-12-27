@@ -42,10 +42,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - [paprika](../ingredients/paprika.md) + [pumpkin](../ingredients/pumpkin.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
-## In spice mixes and flavour bases
-
-[Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md)
-
 ## Nutrition per 100 g
 
 Pumpkin, raw (raw; same food).

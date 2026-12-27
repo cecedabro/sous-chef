@@ -50,9 +50,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chile_Flake
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 52 recipes
-- [italian](../cuisines/italian.md): in 5 of 136 recipes
-- [american](../cuisines/american.md): in 14 of 492 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 57 recipes
+- [italian](../cuisines/italian.md): in 5 of 138 recipes
+- [american](../cuisines/american.md): in 14 of 463 recipes
 
 ## Nutrition per 100 g
 

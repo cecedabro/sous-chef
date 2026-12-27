@@ -7,10 +7,10 @@ Source: [Panch phoron](../../catalogue/mixes/panch-phoron.md). A script picked t
 ## Looks like
 
 - [Vadouvan](../mixes/w-vadouvan.md): shares fenugreek, cumin, mustard seed
-- [Masala dabba](../mixes/w-masala-dabba.md): shares fenugreek, cumin
+- [Curry powder](../mixes/w-curry-powder.md): shares fenugreek, cumin, mustard seed
 - [Bafat](../mixes/w-bafat.md): shares cumin, mustard seed
 - [Berbere](../mixes/w-berbere.md): shares fenugreek, nigella
-- [Curry powder](../mixes/w-curry-powder.md): shares fenugreek, cumin, mustard seed
+- [Hawaij](../mixes/w-hawaij.md): shares fenugreek, cumin, fennel seed
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -56,7 +56,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 5 of 136 recipes
+- [italian](../cuisines/italian.md): in 5 of 138 recipes
 
 ## Nutrition per 100 g
 

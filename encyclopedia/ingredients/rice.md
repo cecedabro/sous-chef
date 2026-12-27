@@ -53,6 +53,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - [egyptian](../cuisines/egyptian.md): in 9 of 26 recipes
 - [thai](../cuisines/thai.md): in 4 of 36 recipes
+- [mexican](../cuisines/mexican.md): in 4 of 57 recipes
 
 ## Nutrition per 100 g
 

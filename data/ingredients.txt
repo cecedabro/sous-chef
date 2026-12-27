@@ -1,4 +1,4 @@
-// The ingredient list. One line per ingredient, edited by hand; tools/build_knowledge.py turns it into tables.
+// The ingredient list. One line per ingredient, edited by hand; python3 -m pipeline build turns it into tables.
 //   English name = Dutch name ; other names for THE SAME thing ; relations and allergens
 //   <x   is a kind of x: a recipe asking for x is met by this one, not the other way round
 //   ~x   is made from x or is a part of x: a hint only, never an automatic match

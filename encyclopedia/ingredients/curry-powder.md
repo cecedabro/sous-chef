@@ -59,7 +59,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Curry_Powde
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 7 of 179 recipes
+- [indian](../cuisines/indian.md): in 7 of 180 recipes
 - [nigerian](../cuisines/nigerian.md): in 3 of 152 recipes
 
 ## Nutrition per 100 g

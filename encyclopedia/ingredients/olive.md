@@ -28,7 +28,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Merkén](../mixes/w-merken.md), [Sofrito](../mixes/w-sofrito.md)
+[Sofrito](../mixes/w-sofrito.md)
 
 ## Nutrition per 100 g
 

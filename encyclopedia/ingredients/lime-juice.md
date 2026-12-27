@@ -52,13 +52,13 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Baharat](../mixes/w-baharat.md), [Chile Lime Marinade](../mixes/c-chile-lime-marinade.md), [Lunumiris](../mixes/w-lunumiris.md), [Mexican Tequila Marinade](../mixes/m-mexican-tequila-marinade.md), [Nam phrik](../mixes/w-nam-phrik.md), [Pork Marinade](../mixes/p-pork-marinade.md), [Sambal](../mixes/w-sambal.md)
+[Chile Lime Marinade](../mixes/c-chile-lime-marinade.md), [Lunumiris](../mixes/w-lunumiris.md), [Mexican Tequila Marinade](../mixes/m-mexican-tequila-marinade.md), [Nam phrik](../mixes/w-nam-phrik.md), [Pork Marinade](../mixes/p-pork-marinade.md), [Sambal](../mixes/w-sambal.md)
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 9 of 52 recipes
+- [mexican](../cuisines/mexican.md): in 9 of 57 recipes
 - [thai](../cuisines/thai.md): in 3 of 36 recipes
-- [american](../cuisines/american.md): in 17 of 492 recipes
+- [american](../cuisines/american.md): in 14 of 463 recipes
 
 ## Nutrition per 100 g
 

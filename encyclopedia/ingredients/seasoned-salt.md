@@ -33,6 +33,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 ## Cuisines that use it most
 
 - [nigerian](../cuisines/nigerian.md): in 3 of 152 recipes
+- [american](../cuisines/american.md): in 5 of 463 recipes
 
 ## Nutrition per 100 g
 

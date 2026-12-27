@@ -48,7 +48,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cottage_Che
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 4 of 136 recipes
+- [italian](../cuisines/italian.md): in 4 of 138 recipes
 
 ## Nutrition per 100 g
 

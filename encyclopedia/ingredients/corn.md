@@ -47,10 +47,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [corn](../ingredients/corn.md) + [lemon juice](../ingredients/lemon-juice.md) + [potato](../ingredients/potato.md): 3 recipes
 - [corn](../ingredients/corn.md) + [pea](../ingredients/pea.md) + [potato](../ingredients/potato.md): 3 recipes
 
-## In spice mixes and flavour bases
-
-[Recado rojo](../mixes/w-recado-rojo.md)
-
 ## Choosing and keeping
 
 When selecting fresh corn, look for green husks with no browning, sliminess, or mold. The silk will have some browning at the top, but it should not be excessive or decaying. The kernels should be plump and juicy. Avoid husked corn if you can. The corn can be stored for a few days in the fridge, but its sweetness will decrease as you let it sit, and it's best fresh. Frozen and canned sweetcorn is also available.
@@ -59,7 +55,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Corn), CC B
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 16 of 492 recipes
+- [american](../cuisines/american.md): in 16 of 463 recipes
 - [nigerian](../cuisines/nigerian.md): in 4 of 152 recipes
 
 ## Nutrition per 100 g

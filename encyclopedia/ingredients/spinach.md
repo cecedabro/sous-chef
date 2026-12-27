@@ -68,8 +68,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Spinach), C
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 52 recipes
-- [italian](../cuisines/italian.md): in 7 of 136 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 57 recipes
+- [italian](../cuisines/italian.md): in 7 of 138 recipes
 
 ## Nutrition per 100 g
 

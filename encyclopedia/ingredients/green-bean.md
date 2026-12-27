@@ -74,6 +74,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Green_Bean)
 ## Cuisines that use it most
 
 - [ethiopian](../cuisines/ethiopian.md): in 4 of 36 recipes
+- [american](../cuisines/american.md): in 5 of 463 recipes
 
 ## Nutrition per 100 g
 

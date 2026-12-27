@@ -7,10 +7,10 @@ Source: [Garlic Lemon Marinade](../../catalogue/recipes/g/garlic-lemon-marinade.
 ## Looks like
 
 - [Firecracker Marinade](../mixes/f-firecracker-marinade.md): shares lemon juice, garlic, salt, black pepper
-- [Spice rub](../mixes/w-spice-rub.md): shares garlic, salt, black pepper, vegetable oil
 - [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md): shares garlic, salt, black pepper
 - [Tandoori Masala](../mixes/t-tandoori-masala.md): shares lemon juice, garlic, salt, vegetable oil
-- [Garlic salt](../mixes/w-garlic-salt.md): shares garlic, salt
+- [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md): shares garlic, salt, black pepper
+- [Merkén](../mixes/w-merken.md): shares salt, black pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

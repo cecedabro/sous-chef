@@ -47,7 +47,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Kala masala](../mixes/w-kala-masala.md), [Sambal](../mixes/w-sambal.md)
+[Kala masala](../mixes/w-kala-masala.md)
 
 ## Choosing and keeping
 
@@ -64,7 +64,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Coconut), C
 ## Cuisines that use it most
 
 - [thai](../cuisines/thai.md): in 3 of 36 recipes
-- [indian](../cuisines/indian.md): in 13 of 179 recipes
+- [indian](../cuisines/indian.md): in 13 of 180 recipes
 - [nigerian](../cuisines/nigerian.md): in 4 of 152 recipes
 
 ## Nutrition per 100 g

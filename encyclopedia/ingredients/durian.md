@@ -10,10 +10,6 @@ Fruit of several tree species belonging to the genus Durio. [Wikipedia](https://
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
-## In spice mixes and flavour bases
-
-[Sambal](../mixes/w-sambal.md)
-
 ## Choosing and keeping
 
 In Southeast Asia, durian is widely available fresh. A few recommendations are given for evaluation of a durian's ripeness. One is to knock on the fruit and select those with a hollow sound, while another is to examine the rind and see if it has started to crack—this is cited as a sign of ripeness. The stem should look solid and not overly dried, which would indicate lack of freshness. In general, the durian will become overripe by 1 week after falling from the tree. The aroma of durian becomes more pronounced with increasing ripeness, and different individuals may prefer the fruit at different stages of ripening. Once opened, a durian should be eaten quickly.

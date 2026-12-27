@@ -54,7 +54,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - [indonesian](../cuisines/indonesian.md): in 4 of 26 recipes
 - [thai](../cuisines/thai.md): in 3 of 36 recipes
-- [indian](../cuisines/indian.md): in 9 of 179 recipes
+- [indian](../cuisines/indian.md): in 9 of 180 recipes
 
 ## Nutrition per 100 g
 

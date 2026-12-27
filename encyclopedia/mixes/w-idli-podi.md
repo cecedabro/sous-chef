@@ -1,6 +1,6 @@
 # Idli podi
 
-Named in the article, without amounts: [chutney](../ingredients/chutney.md), [chili pepper](../ingredients/chili-pepper.md), [sesame seed](../ingredients/sesame-seed.md), [sesame oil](../ingredients/sesame-oil.md).
+Named in the article, without amounts: [chili pepper](../ingredients/chili-pepper.md), [sesame seed](../ingredients/sesame-seed.md), [sesame oil](../ingredients/sesame-oil.md).
 
 Source: [Idli podi](../../catalogue/mixes/idli-podi.md). A script picked the names from the text, so read the article for the details and variants.
 

@@ -48,7 +48,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Habanero), 
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 5 of 52 recipes
+- [mexican](../cuisines/mexican.md): in 5 of 57 recipes
 - [nigerian](../cuisines/nigerian.md): in 9 of 152 recipes
 
 ## Nutrition per 100 g

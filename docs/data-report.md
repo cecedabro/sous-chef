@@ -12,14 +12,14 @@
 | with a number in Wikidata | 1,311 | 76% |
 | with numbers in other databases | 770 | 45% |
 | with a page in the open cookbook | 366 | 21% |
-| with something that can replace it | 52 | 3% |
+| with something that can replace it | 49 | 3% |
 | in the season calendar | 25 |  |
 | on the list of EFSA | 92 |  |
 | with a footprint | 541 | 31% |
 | with a measured taste | 134 | 8% |
 | with vegan or vegetarian known | 1,207 | 70% |
 | recipes | 3,699 |  |
-| claims with a source | 12,789 |  |
+| claims with a source | 12,786 |  |
 
 Of the 32,194 ingredient lines in the recipes we understand 88% with confidence.
 

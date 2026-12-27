@@ -39,6 +39,9 @@ def words(s): return [singular(w) for w in re.findall(r"[a-z]+(?:'[a-z]+)?", fol
 def key(s): return ' '.join(words(s))
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', fold(s)).strip('-')
 
+STORAGE = ('staple', 'fresh', 'fridge', 'freezer', 'drink')
+ALLERGENS = ('gluten', 'crustacean', 'egg', 'fish', 'peanut', 'soy', 'milk', 'nut', 'celery', 'mustard', 'sesame', 'sulphite', 'lupin', 'mollusc')
+
 def load_list():
     ing, alias, rel, allerg, seen = [], {}, [], [], {}
     grp = storage = None; errors = []
@@ -47,8 +50,13 @@ def load_list():
         if not line or line.startswith('//'): continue
         if line.startswith('#'):
             grp, storage = [x.strip() for x in line[1:].split('|')]; continue
-        head, *rest = [x.strip() for x in line.split(' ;')]
-        en, nl = [x.strip() for x in head.split(' = ')]
+        head, *rest = [x.strip() for x in line.split(';')]
+        if len(both := [x.strip() for x in head.split(' = ')]) != 2 or not all(both):
+            errors.append(f'line {n}: write "English name = Dutch name": {line[:60]}'); continue
+        en, nl = both
+        if len(rest) > 2: errors.append(f'line {n}: more than two ";" in {en}')
+        if rest and re.search(r'[<~!?]', rest[0]): errors.append(f'line {n}: {en} has a < ~ ! or ? between the names. Those belong after the second ";"')
+        if storage not in STORAGE: errors.append(f'line {n}: "{storage}" is not a way to keep food. Use one of: {", ".join(STORAGE)}')
         i = slug(en)
         if i in seen: errors.append(f'line {n}: {en} is already on line {seen[i]}')
         seen[i] = n
@@ -64,6 +72,7 @@ def load_list():
         for m in re.finditer(r'([<~!?])([^<~!?]+)', rest[1] if len(rest) > 1 else ''):
             op, val = m[1], m[2].strip()
             if op in '<~': rel.append((i, slug(val), {'<': 'kind_of', '~': 'made_from'}[op], n))
+            elif val not in ALLERGENS: errors.append(f'line {n}: "{val}" is not one of the 14 allergens: {", ".join(ALLERGENS)}')
             else: allerg.append((i, val, {'!': 'contains', '?': 'may_contain'}[op]))
     ids = {x[0] for x in ing}
     errors += [f'line {n}: {f} points to {t}, which does not exist' for f, t, _, n in rel if t not in ids]
@@ -76,7 +85,7 @@ def load_list():
             p = todo.pop()
             if p == i: errors.append(f'{i} is a kind of itself'); break
             if p not in path: path.add(p); todo += up[p]
-    if errors: sys.exit('\n'.join(errors))
+    if errors: sys.exit('data/ingredients.txt\n' + '\n'.join(errors))
     return ing, alias, [r[:3] for r in rel], allerg
 
 class Matcher:

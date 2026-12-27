@@ -6,11 +6,11 @@ Source: [Harissa](../../catalogue/mixes/harissa.md). A script picked the names f
 
 ## Looks like
 
+- [Zhug](../mixes/w-zhug.md): shares chili pepper, black pepper, caraway, coriander seed, olive oil
 - [Bafat](../mixes/w-bafat.md): shares chili pepper, black pepper, coriander seed, cumin
+- [Merkén](../mixes/w-merken.md): shares chili pepper, black pepper, coriander seed
 - [Pilpelchuma](../mixes/w-pilpelchuma.md): shares chili pepper, black pepper, garlic paste
 - [Meat Masala](../mixes/m-meat-masala.md): shares chili pepper, black pepper, coriander seed, cumin
-- [Curry powder](../mixes/w-curry-powder.md): shares chili pepper, black pepper, coriander seed, cumin, vegetable oil
-- [Zhug](../mixes/w-zhug.md): shares chili pepper, black pepper, caraway, coriander seed, olive oil
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

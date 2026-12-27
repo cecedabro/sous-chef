@@ -58,10 +58,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [cloves](../ingredients/cloves.md) + [lemon](../ingredients/lemon.md) + [orange](../ingredients/orange.md): 3 recipes
 - [lemon](../ingredients/lemon.md) + [nutmeg](../ingredients/nutmeg.md) + [orange](../ingredients/orange.md): 3 recipes
 
-## In spice mixes and flavour bases
-
-[Mitmita](../mixes/w-mitmita.md)
-
 ## Nutrition per 100 g
 
 Orange, flesh without skin, without seeds, raw (raw; same food).

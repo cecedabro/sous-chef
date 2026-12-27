@@ -208,5 +208,5 @@ def usa():
 
 # The order is the order of preference: French first (most nutrients), the rest of Europe next, America last.
 _ALL = {'ciqual': ciqual, 'german-food-table': germany, 'norwegian-food-table': norway, 'cofid': britain, 'swiss-food-table': switzerland, 'swedish-food-table': sweden, 'usda-sr-legacy': usa}
-READERS = {t: _ALL[t] for t in TABLES}                                  # the order is in engine/knowledge.py
+READERS = {t: _ALL[t] for t in TABLES if t in _ALL or exit(f'{t} is in TABLES (engine/knowledge.py) but has no reader in pipeline/tables.py')}                                  # the order is in engine/knowledge.py
 PREFIX = {'ciqual': '', 'german-food-table': 'de:', 'norwegian-food-table': 'no:', 'cofid': 'uk:', 'swiss-food-table': 'ch:', 'swedish-food-table': 'se:', 'usda-sr-legacy': 'us:'}

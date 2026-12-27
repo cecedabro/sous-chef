@@ -11,10 +11,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[egg white](../ingredients/egg-white.md)**: 3 of our 5 recipes with mixed berries have it, 31.5 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 5 recipes with mixed berries have it, 18.2 times as often as by chance
 
-## In spice mixes and flavour bases
-
-[Ras el hanout](../mixes/w-ras-el-hanout.md)
-
 ## Nutrition per 100 g
 
 Berries, mixed, frozen (raw; same food).

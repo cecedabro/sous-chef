@@ -52,7 +52,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Baharat](../mixes/w-baharat.md), [Duqqa](../mixes/w-duqqa.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Khmeli suneli](../mixes/w-khmeli-suneli.md)
+[Baharat](../mixes/w-baharat.md), [Duqqa](../mixes/w-duqqa.md), [Khmeli suneli](../mixes/w-khmeli-suneli.md)
 
 ## Choosing and keeping
 
@@ -63,7 +63,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mint), CC B
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 5 of 26 recipes
-- [indian](../cuisines/indian.md): in 15 of 179 recipes
+- [indian](../cuisines/indian.md): in 15 of 180 recipes
 
 ## Nutrition per 100 g
 

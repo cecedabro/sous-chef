@@ -23,8 +23,8 @@ Source: [Indian Curry Marinade](../../catalogue/recipes/i/indian-curry-marinade.
 - [Tandoori Masala](../mixes/t-tandoori-masala.md): shares coriander seed, cumin, yogurt, curry powder, salt, cilantro
 - [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md): shares coriander seed, cumin, curry powder, salt, white pepper
 - [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md): shares coriander seed, salt, cayenne pepper
-- [Dry Rub](../mixes/d-dry-rub.md): shares cumin, salt, cayenne pepper
 - [Chana masala](../mixes/w-chana-masala.md): shares coriander seed, cumin, ginger, cilantro
+- [Dry Rub](../mixes/d-dry-rub.md): shares cumin, salt, cayenne pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

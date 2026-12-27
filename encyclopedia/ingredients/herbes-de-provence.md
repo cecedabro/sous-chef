@@ -10,10 +10,6 @@ Herb mix from the Provence. [Wikipedia](https://en.wikipedia.org/wiki/Herbes_de_
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
-## In spice mixes and flavour bases
-
-[Spice mix](../mixes/w-spice-mix.md)
-
 ## Nutrition per 100 g
 
 Herbes de Provence, dried (dried; same food).

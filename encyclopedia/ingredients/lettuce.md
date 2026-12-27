@@ -68,8 +68,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lettuce), C
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 52 recipes
-- [american](../cuisines/american.md): in 8 of 492 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 57 recipes
+- [american](../cuisines/american.md): in 7 of 463 recipes
 
 ## Nutrition per 100 g
 

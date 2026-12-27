@@ -15,8 +15,8 @@ Source: [Sesame Ginger Marinade](../../catalogue/recipes/s/sesame-ginger-marinad
 
 ## Looks like
 
-- [Teriyaki](../mixes/w-teriyaki.md): shares soy sauce, ginger
 - [Idli podi](../mixes/w-idli-podi.md): shares sesame oil, sesame seed
+- [Teriyaki](../mixes/w-teriyaki.md): shares soy sauce, ginger
 - [Tandoori masala](../mixes/w-tandoori-masala.md): shares ginger, garlic
 - [Berbere](../mixes/w-berbere.md): shares ginger, garlic
 - [Awaze](../mixes/w-awaze.md): shares ginger, garlic

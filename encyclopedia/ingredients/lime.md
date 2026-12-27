@@ -52,7 +52,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Chana masala](../mixes/w-chana-masala.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Tajín seasoning](../mixes/w-tajin-seasoning.md)
+[Mrs. Dash](../mixes/w-mrs-dash.md), [Tajín seasoning](../mixes/w-tajin-seasoning.md)
 
 ## Choosing and keeping
 
@@ -63,7 +63,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lime), CC B
 ## Cuisines that use it most
 
 - [thai](../cuisines/thai.md): in 3 of 36 recipes
-- [mexican](../cuisines/mexican.md): in 3 of 52 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 57 recipes
 
 ## Nutrition per 100 g
 

@@ -14,10 +14,6 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 - allergen: may contain celery
 
-## In spice mixes and flavour bases
-
-[Italian seasoning](../mixes/w-italian-seasoning.md)
-
 ## Nutrition per 100 g
 
 Bolognese sauce (with meat), homemade (as-sold; same food).

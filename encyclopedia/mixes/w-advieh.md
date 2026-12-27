@@ -9,8 +9,8 @@ Source: [Advieh](../../catalogue/mixes/advieh.md). A script picked the names fro
 - [Hawaij](../mixes/w-hawaij.md): shares turmeric, cinnamon, cardamom, cloves, cumin, ginger, saffron, nutmeg, black pepper, coriander seed
 - [Xawaash](../mixes/w-xawaash.md): shares turmeric, cinnamon, cardamom, cloves, cumin, black pepper, coriander seed
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cinnamon, cardamom, cloves, cumin, nutmeg, black pepper, coriander seed
+- [Curry powder](../mixes/w-curry-powder.md): shares turmeric, cinnamon, cardamom, cumin, ginger, saffron, black pepper, coriander seed
 - [Meat Masala](../mixes/m-meat-masala.md): shares turmeric, cinnamon, cardamom, cloves, cumin, black pepper, coriander seed
-- [Mixed spice](../mixes/w-mixed-spice.md): shares cinnamon, cardamom, cloves, ginger, nutmeg, black pepper, coriander seed
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

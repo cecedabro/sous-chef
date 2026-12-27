@@ -24,10 +24,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[cumin](../ingredients/cumin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
-## In spice mixes and flavour bases
-
-[Mrs. Dash](../mixes/w-mrs-dash.md)
-
 ## Choosing and keeping
 
 As a dried food, chipotles keep well at room temperature when kept away from light, heat, air, and moisture. Under ideal conditions, they can last for a couple years. Canned chiles in adobo can last for days to weeks in the fridge after opening.
@@ -36,7 +32,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chipotle_Pe
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 5 of 492 recipes
+- [american](../cuisines/american.md): in 5 of 463 recipes
 
 ## Nutrition per 100 g
 

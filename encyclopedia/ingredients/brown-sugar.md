@@ -49,8 +49,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Brown_Sugar
 
 ## Cuisines that use it most
 
+- [american](../cuisines/american.md): in 46 of 463 recipes
 - [british](../cuisines/british.md): in 8 of 82 recipes
-- [american](../cuisines/american.md): in 46 of 492 recipes
 - [thai](../cuisines/thai.md): in 3 of 36 recipes
 
 ## Nutrition per 100 g

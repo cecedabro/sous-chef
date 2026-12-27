@@ -42,7 +42,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Corn_Syrup)
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 6 of 492 recipes
+- [american](../cuisines/american.md): in 6 of 463 recipes
 
 ## Nutrition per 100 g
 

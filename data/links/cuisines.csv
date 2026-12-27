@@ -1,0 +1,31 @@
+# Dishes whose cuisine the cookbook has wrong or too wide: it calls much of the Americas "American". Replaces what the recipe says. DRAFT: chosen by the AI, not yet checked by a person.
+recipe,cuisine,why
+g/gallo-pinto-costa-rican-rice-and-beans,costa-rican,the dish comes from there
+g/guacamole-i,mexican,the dish comes from there
+g/guacamole-dip,mexican,the dish comes from there
+c/chunky-guacamole,mexican,the dish comes from there
+m/mexican-rice-i,mexican,the dish comes from there
+p/pico-de-gallo,mexican,the dish comes from there
+s/salsa-fresca,mexican,the dish comes from there
+e/enchiladas-rojas,mexican,the dish comes from there
+c/cheese-enchilada,mexican,the dish comes from there
+h/huevos-rancheros,mexican,the dish comes from there
+h/homemade-corn-tortillas,mexican,the dish comes from there
+c/chalupa,mexican,the dish comes from there
+t/tres-leches-cake-i,mexican,the dish comes from there
+r/refried-beans,mexican,the dish comes from there
+c/churros-i,mexican,the dish comes from there
+b/bunuelos-sweet-fried-pastry,mexican,the dish comes from there
+s/sweet-mole-with-vanilla-bean-ice-cream,mexican,the dish comes from there
+r/red-chile-sauce,mexican,the dish comes from there
+t/tortilla-soup,mexican,the dish comes from there
+a/adobo-sauce,mexican,the dish comes from there
+f/focaccia-genovese,italian,the dish comes from there
+b/bolognese-sauce,italian,the dish comes from there
+i/italian-marinated-chicken,italian,the dish comes from there
+p/pumpkin-risotto,italian,the dish comes from there
+s/spinach-and-ricotta-lasagna,italian,the dish comes from there
+g/galician-garbanzo-soup,spanish,the dish comes from there
+c/chicken-tagine-with-lemon-and-olives,moroccan,the dish comes from there
+s/spicy-miso-udon,japanese,the dish comes from there
+i/indian-ice-cream,indian,the dish comes from there

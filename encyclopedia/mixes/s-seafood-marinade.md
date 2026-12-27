@@ -10,7 +10,7 @@ Source: [Seafood Marinade](../../catalogue/recipes/s/seafood-marinade.md).
 - [Chicken Marinade](../mixes/c-chicken-marinade.md): shares lemon zest, olive oil, black pepper, white wine, rosemary, thyme
 - [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md): shares olive oil, black pepper, rosemary, parsley
 - [Steakhouse Marinade](../mixes/s-steakhouse-marinade.md): shares olive oil, rosemary, thyme
-- [Chimichurri](../mixes/w-chimichurri.md): shares lemon juice, olive oil, parsley
+- [Italian seasoning](../mixes/w-italian-seasoning.md): shares black pepper, rosemary, thyme, parsley
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

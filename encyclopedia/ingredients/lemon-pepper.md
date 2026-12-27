@@ -36,7 +36,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Barbecue Chicken Rub](../mixes/b-barbecue-chicken-rub.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Country Roast Chicken Seasoning](../mixes/c-country-roast-chicken-seasoning.md), [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Poultry Shake](../mixes/p-poultry-shake.md)
+[Barbecue Chicken Rub](../mixes/b-barbecue-chicken-rub.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Country Roast Chicken Seasoning](../mixes/c-country-roast-chicken-seasoning.md), [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Poultry Shake](../mixes/p-poultry-shake.md)
 
 ## Choosing and keeping
 
@@ -46,7 +46,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lemon_Peppe
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 492 recipes
+- [american](../cuisines/american.md): in 4 of 463 recipes
 
 ## Nutrition per 100 g
 

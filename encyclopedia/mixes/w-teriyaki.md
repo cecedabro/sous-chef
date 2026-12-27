@@ -7,7 +7,6 @@ Source: [Teriyaki](../../catalogue/mixes/teriyaki.md). A script picked the names
 ## Looks like
 
 - [Sesame Ginger Marinade](../mixes/s-sesame-ginger-marinade.md): shares soy sauce, ginger
-- [Mirepoix](../mixes/w-mirepoix.md): shares ginger, spring onion
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

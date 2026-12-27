@@ -40,8 +40,8 @@ slice: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 4 of 136 recipes
-- [american](../cuisines/american.md): in 3 of 492 recipes
+- [italian](../cuisines/italian.md): in 4 of 138 recipes
+- [american](../cuisines/american.md): in 3 of 463 recipes
 
 ## Nutrition per 100 g
 

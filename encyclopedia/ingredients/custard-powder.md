@@ -23,10 +23,6 @@ Store custard powder in an airtight container at room temperature.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Custard_Powder), CC BY-SA 4.0.
 
-## Instead of it
-
-- **[cornstarch](../ingredients/cornstarch.md)**: "If you don't have custard powder, you can substitute cornstarch plus a little vanilla and yellow food coloring." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Custard_Powder))
-
 ## Nutrition per 100 g
 
 Custard powder (as-sold; same food).

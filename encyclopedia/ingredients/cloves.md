@@ -64,7 +64,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Clove), CC 
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 16 of 179 recipes
+- [indian](../cuisines/indian.md): in 16 of 180 recipes
 - [french](../cuisines/french.md): in 4 of 77 recipes
 
 ## Nutrition per 100 g

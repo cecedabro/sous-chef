@@ -16,10 +16,10 @@ Source: [Seasoned Pepper](../../catalogue/recipes/s/seasoned-pepper.md).
 ## Looks like
 
 - [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md): shares black pepper, coriander seed, salt, garlic powder
+- [Merkén](../mixes/w-merken.md): shares black pepper, coriander seed, salt
 - [Firecracker Rub](../mixes/f-firecracker-rub.md): shares black pepper, coriander seed, salt, garlic powder
 - [Salmon Seasoning](../mixes/s-salmon-seasoning.md): shares black pepper, salt, garlic powder, sugar
-- [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md): shares black pepper, coriander seed, salt
-- [Pork Marinade](../mixes/p-pork-marinade.md): shares black pepper, salt, garlic powder
+- [Garlic salt](../mixes/w-garlic-salt.md): shares salt, garlic powder
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

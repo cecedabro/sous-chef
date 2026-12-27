@@ -45,7 +45,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Barbecue Chicken Rub](../mixes/b-barbecue-chicken-rub.md), [Barbecue Rub](../mixes/b-barbecue-rub.md), [Chaat masala](../mixes/w-chaat-masala.md), [Chili Mix](../mixes/c-chili-mix.md), [Fred Steak Marinade](../mixes/f-fred-steak-marinade.md), [Masala dabba](../mixes/w-masala-dabba.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Spice mix](../mixes/w-spice-mix.md), [Spice rub](../mixes/w-spice-rub.md), [Steak Rub](../mixes/s-steak-rub.md)
+[Barbecue Chicken Rub](../mixes/b-barbecue-chicken-rub.md), [Barbecue Rub](../mixes/b-barbecue-rub.md), [Chaat masala](../mixes/w-chaat-masala.md), [Chili Mix](../mixes/c-chili-mix.md), [Fred Steak Marinade](../mixes/f-fred-steak-marinade.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Steak Rub](../mixes/s-steak-rub.md)
 
 ## Choosing and keeping
 
@@ -57,8 +57,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chili_Powde
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 5 of 52 recipes
-- [american](../cuisines/american.md): in 32 of 492 recipes
+- [mexican](../cuisines/mexican.md): in 6 of 57 recipes
+- [american](../cuisines/american.md): in 30 of 463 recipes
 
 ## Nutrition per 100 g
 

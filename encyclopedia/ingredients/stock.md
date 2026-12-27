@@ -35,7 +35,7 @@ Flavored liquid that can be served as a drink or used in cooking. [Wikipedia](ht
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 10 of 136 recipes
+- [italian](../cuisines/italian.md): in 11 of 138 recipes
 - [nigerian](../cuisines/nigerian.md): in 5 of 152 recipes
 
 ## Nutrition per 100 g

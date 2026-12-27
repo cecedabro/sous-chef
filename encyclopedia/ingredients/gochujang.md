@@ -40,10 +40,6 @@ Gochujang is typically available in tubs at East Asian grocery stores. Beware of
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Gochujang), CC BY-SA 4.0.
 
-## Cuisines that use it most
-
-- [american](../cuisines/american.md): in 3 of 492 recipes
-
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.

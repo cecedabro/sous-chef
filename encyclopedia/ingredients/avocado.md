@@ -55,8 +55,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Avocado), C
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 5 of 52 recipes
-- [american](../cuisines/american.md): in 6 of 492 recipes
+- [mexican](../cuisines/mexican.md): in 5 of 57 recipes
 
 ## Nutrition per 100 g
 

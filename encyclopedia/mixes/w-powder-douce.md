@@ -6,11 +6,11 @@ Source: [Powder-douce](../../catalogue/mixes/powder-douce.md). A script picked t
 
 ## Looks like
 
-- [Qâlat daqqa](../mixes/w-qalat-daqqa.md): shares grains of paradise, cinnamon, nutmeg, cloves
 - [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md): shares ginger, cinnamon, nutmeg, cloves
+- [Qâlat daqqa](../mixes/w-qalat-daqqa.md): shares grains of paradise, cinnamon, nutmeg, cloves
+- [Mixed spice](../mixes/w-mixed-spice.md): shares ginger, cinnamon, nutmeg, cloves
 - [Quatre épices](../mixes/w-quatre-epices.md): shares ginger, cinnamon, nutmeg, cloves
 - [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md): shares cinnamon, nutmeg, cloves
-- [Mixed spice](../mixes/w-mixed-spice.md): shares ginger, cinnamon, nutmeg, cloves
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

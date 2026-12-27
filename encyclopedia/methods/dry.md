@@ -10,7 +10,7 @@ Words we look for: pat. Named in 78 of 3674 recipes.
 
 ## Cuisines that do it most
 
-[japanese](../cuisines/japanese.md) (11%), [austrian](../cuisines/austrian.md) (6%), [spanish](../cuisines/spanish.md) (4%), [mexican](../cuisines/mexican.md) (4%), [egyptian](../cuisines/egyptian.md) (4%)
+[japanese](../cuisines/japanese.md) (11%), [austrian](../cuisines/austrian.md) (6%), [spanish](../cuisines/spanish.md) (4%), [egyptian](../cuisines/egyptian.md) (4%), [mexican](../cuisines/mexican.md) (4%)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

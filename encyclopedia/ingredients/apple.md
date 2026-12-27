@@ -50,10 +50,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 4 recipes
 - [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [walnut](../ingredients/walnut.md): 4 recipes
 
-## In spice mixes and flavour bases
-
-[Cinnamon sugar](../mixes/w-cinnamon-sugar.md), [Mixed spice](../mixes/w-mixed-spice.md), [Mulling spices](../mixes/w-mulling-spices.md)
-
 ## Choosing and keeping
 
 Select apples with no breaks in their skin or dented/bruised spots. They should be firm and crisp, with no soft spots or mealiness. Avoid any signs of decay or rot. Summer apples keep poorly and should be used relatively quickly. At home, fall varieties will store well in a cold place for 6 weeks. Air circulation will delay spoilage.

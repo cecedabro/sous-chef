@@ -8,8 +8,8 @@ Source: [Berbere](../../catalogue/mixes/berbere.md). A script picked the names f
 
 - [Awaze](../mixes/w-awaze.md): shares coriander seed, garlic, ginger, fenugreek
 - [Chana masala](../mixes/w-chana-masala.md): shares chili pepper, coriander seed, garlic, ginger
-- [Tempering (spices)](../mixes/w-tempering-spices.md): shares chili pepper, ginger
 - [Curry powder](../mixes/w-curry-powder.md): shares chili pepper, coriander seed, ginger, fenugreek
+- [Merkén](../mixes/w-merken.md): shares chili pepper, coriander seed
 - [Pilpelchuma](../mixes/w-pilpelchuma.md): shares chili pepper, garlic
 
 ---

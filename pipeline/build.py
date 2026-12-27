@@ -7,7 +7,7 @@ import yaml
 from engine import mixes
 from engine.matching import Matcher, ingredient_lines, key, load_list
 from engine.methods import Methods
-from . import botanicals, cards, footprint, guides, link, season, tables
+from . import botanicals, cards, check_links, footprint, guides, link, season, tables
 from .cards import LINKS, ROOT, SOURCES
 
 SCHEMA, DB = ROOT/'data/schema.sql', ROOT/'data/knowledge.db'
@@ -165,11 +165,12 @@ def add_mixes(db, alias, log):
         if len(items) < 2: continue
         db.execute("INSERT INTO mix VALUES (?,?,'recipe',?,'wikibooks')", (rid, title, 'catalogue/' + file)); n += 1
         db.executemany('INSERT INTO mix_ingredient VALUES (?,?,?)', [(rid, i, round(share[i], 4) if all_known and i in share else None) for i in items])
+    never = {(r['mix'], r['ingredient']) for r in link.read(LINKS/'never-mixes.csv')}
     names, group = {a: i for (a, l), i in alias.items() if l == 'en'}, dict(db.execute('SELECT id, grp FROM ingredient'))
     for f in sorted((ROOT/'catalogue/mixes').glob('*.md')):
         if f.stem == 'README': continue
-        text = f.read_text(encoding='utf-8'); items = mixes.named_in(text, names, group)
-        if len(items) < 2: continue
+        text = f.read_text(encoding='utf-8'); items = [i for i in mixes.named_in(text, names, group) if ('w/' + f.stem, i) not in never]
+        if len(items) < 2 or ('w/' + f.stem, '') in never: continue
         db.execute("INSERT INTO mix VALUES (?,?,'article',?,'wikipedia-food')", ('w/' + f.stem, re.search(r'^# (.+)$', text, re.M)[1], f'catalogue/mixes/{f.name}')); n += 1
         db.executemany('INSERT INTO mix_ingredient VALUES (?,?,NULL)', [('w/' + f.stem, i) for i in items])
     log['mixes'] = n
@@ -186,13 +187,16 @@ def add_external_ids(db):
 def add_recipes(db, alias, log):
     """Every recipe, its lines, and which ingredient each line means. Then: what is used together more often than chance."""
     methods = Methods()
+    other = collections.defaultdict(list)
+    for r in link.read(LINKS/'cuisines.csv'):
+        other[r['recipe']].append(r['cuisine'])
     M = Matcher(alias); stat = collections.Counter(); miss = collections.Counter(); use = collections.Counter(); pair = collections.Counter(); n = 0; ids = set()
     for r in map(json.loads, RECIPES.open(encoding='utf-8')):
         rid = re.sub(r'^recipes/|\.md$', '', r['file'])
         if rid in ids: raise SystemExit(f'recipe {rid} appears twice')
         ids.add(rid)
         db.execute('INSERT INTO recipe VALUES (?,?,?,?,?,?,?,?,?)', (rid, r['title'], r['file'], r.get('category'), r.get('servings'), r.get('time'), r.get('quality'), 'wikibooks', r['source']))
-        db.executemany('INSERT INTO recipe_cuisine VALUES (?,?)', [(rid, c) for c in dict.fromkeys(r.get('cuisines', []))])
+        db.executemany('INSERT INTO recipe_cuisine VALUES (?,?)', [(rid, c) for c in dict.fromkeys(other.get(rid) or r.get('cuisines', []))])
         steps = (ROOT/'catalogue'/r['file']).read_text(encoding='utf-8')
         db.executemany('INSERT INTO recipe_method VALUES (?,?)', [(rid, x) for x in methods.in_recipe(steps)])
         sure = set()
@@ -234,6 +238,14 @@ def build(log=None):
     sources = cards.load()
     ing, alias, rel, allergens = load_list()
     group = {i: g for i, _, _, g, _ in ing}
+    foods = {t: list(read()) for t, read in tables.READERS.items() if t in sources}
+    for t, some in foods.items():
+        if not any(f.values for f in some):
+            raise SystemExit(f'{t}: not one number came out. Are its names for the nutrients in knowledge/nutrients.yaml, under `called`?')
+    recipes = [json.loads(x)['file'] for x in RECIPES.open(encoding='utf-8')]
+    mistakes = check_links.check(group, foods, [re.sub(r'^recipes/|\.md$', '', r) for r in recipes], ['w/' + f.stem for f in (ROOT/'catalogue/mixes').glob('*.md')])
+    if mistakes:
+        raise SystemExit('Nothing is built. First repair this:\n' + '\n'.join(mistakes))
     fresh = DB.with_suffix('.new')
     fresh.unlink(missing_ok=True)
     db = sqlite3.connect(fresh)
@@ -243,7 +255,6 @@ def build(log=None):
     db.executemany('INSERT INTO alias VALUES (?,?,?)', [(n, l, i) for (n, l), i in alias.items()])
     db.executemany('INSERT INTO relation VALUES (?,?,?)', rel)
     db.executemany('INSERT INTO allergen(ingredient_id, allergen, level) VALUES (?,?,?)', allergens)
-    foods = {t: list(read()) for t, read in tables.READERS.items() if t in sources}
     matcher = add_recipes(db, alias, log)
     add_flavorgraph(db, matcher, log)
     add_taste(db)

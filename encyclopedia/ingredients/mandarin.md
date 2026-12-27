@@ -33,10 +33,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
-## In spice mixes and flavour bases
-
-[Húng lìu](../mixes/w-hung-liu.md)
-
 ## Nutrition per 100 g
 
 Mandarin raw (raw; same food).

@@ -27,13 +27,9 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 - **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pastrami](../ingredients/pastrami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
-## In spice mixes and flavour bases
-
-[Chermoula](../mixes/w-chermoula.md), [Curry powder](../mixes/w-curry-powder.md), [Sambal](../mixes/w-sambal.md), [Seeni sambol](../mixes/w-seeni-sambol.md)
-
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 492 recipes
+- [american](../cuisines/american.md): in 3 of 463 recipes
 
 ## Nutrition per 100 g
 

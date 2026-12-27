@@ -36,10 +36,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [beetroot](../ingredients/beetroot.md) + [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md): 3 recipes
 - [beetroot](../ingredients/beetroot.md) + [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md): 3 recipes
 
-## In spice mixes and flavour bases
-
-[Mirepoix](../mixes/w-mirepoix.md)
-
 ## Choosing and keeping
 
 Whatever size of beets you choose, look for smooth, hard, uniformly round beets that are free of cuts and bruises. If applicable, remove the beet greens and use immediately. Store beets with their tops chopped off in individual plastic bags in the coolest part of the refrigerator—these should last up to one week. Once cooked, beets can be frozen with their peels removed.

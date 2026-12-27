@@ -25,13 +25,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [garlic salt](../ingredients/garlic-salt.md): 3 recipes
 
-## In spice mixes and flavour bases
-
-[Italian seasoning](../mixes/w-italian-seasoning.md), [Recado rojo](../mixes/w-recado-rojo.md), [Spice mix](../mixes/w-spice-mix.md), [Zhug](../mixes/w-zhug.md)
-
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 492 recipes
+- [american](../cuisines/american.md): in 4 of 463 recipes
 
 ## Nutrition per 100 g
 

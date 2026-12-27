@@ -52,17 +52,13 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## In spice mixes and flavour bases
 
-[Garum](../mixes/w-garum.md), [Nam phrik](../mixes/w-nam-phrik.md)
+[Nam phrik](../mixes/w-nam-phrik.md)
 
 ## Choosing and keeping
 
 The first step to selecting fish sauce is to make sure you're looking for the right thing, since a few things can be translated to "fish sauce" in English. You'll want to steer clear of any pastes or thick sauces, which are not used in the same way as the translucent fish sauce described here. Country of origin is not usually important, but most fish sauces are made in Southeast Asia. Next, you'll want to choose a high quality brand. Generally, quality fish sauce should contain only water, fish or fish "extract", salt, and sugar.**' It should also contain relatively high amounts of protein, which indicates that it has been less diluted—the recommendation is to select a brand with at least 2 g protein per tablespoon.**'
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fish_Sauce), CC BY-SA 4.0.
-
-## Instead of it
-
-- **[soy sauce](../ingredients/soy-sauce.md)**: "Soy sauce can be tried, though it has a different flavor profile and won't work in a dish where fish sauce contributes most of the flavor." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Fish_Sauce))
 
 ## Cuisines that use it most
 

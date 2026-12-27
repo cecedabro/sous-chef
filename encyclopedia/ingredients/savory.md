@@ -35,7 +35,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Bouquet garni](../mixes/w-bouquet-garni.md), [Five-spice powder](../mixes/w-five-spice-powder.md), [Gochujang](../mixes/w-gochujang.md), [Herbes de Provence](../mixes/w-herbes-de-provence.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Khmeli suneli](../mixes/w-khmeli-suneli.md), [Sharena sol](../mixes/w-sharena-sol.md)
+[Bouquet garni](../mixes/w-bouquet-garni.md), [Herbes de Provence](../mixes/w-herbes-de-provence.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Khmeli suneli](../mixes/w-khmeli-suneli.md), [Sharena sol](../mixes/w-sharena-sol.md)
 
 ## Nutrition per 100 g
 

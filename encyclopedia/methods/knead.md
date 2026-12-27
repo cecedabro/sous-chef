@@ -10,7 +10,7 @@ Words we look for: knead. Named in 200 of 3674 recipes.
 
 ## Cuisines that do it most
 
-[austrian](../cuisines/austrian.md) (28%), [chinese](../cuisines/chinese.md) (14%), [french](../cuisines/french.md) (9%), [indian](../cuisines/indian.md) (9%), [mexican](../cuisines/mexican.md) (8%)
+[austrian](../cuisines/austrian.md) (28%), [chinese](../cuisines/chinese.md) (14%), [french](../cuisines/french.md) (9%), [indian](../cuisines/indian.md) (9%), [mexican](../cuisines/mexican.md) (7%)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

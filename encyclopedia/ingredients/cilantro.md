@@ -67,9 +67,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cilantro), 
 ## Cuisines that use it most
 
 - [ethiopian](../cuisines/ethiopian.md): in 26 of 36 recipes
-- [mexican](../cuisines/mexican.md): in 15 of 52 recipes
-- [indian](../cuisines/indian.md): in 45 of 179 recipes
+- [mexican](../cuisines/mexican.md): in 16 of 57 recipes
 - [thai](../cuisines/thai.md): in 9 of 36 recipes
+- [indian](../cuisines/indian.md): in 45 of 180 recipes
 - [egyptian](../cuisines/egyptian.md): in 5 of 26 recipes
 
 ## Nutrition per 100 g

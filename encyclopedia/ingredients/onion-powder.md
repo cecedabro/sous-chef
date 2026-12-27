@@ -46,11 +46,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Spice rub](../mixes/w-spice-rub.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md)
+[Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md)
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 8 of 492 recipes
+- [american](../cuisines/american.md): in 8 of 463 recipes
 
 ## Nutrition per 100 g
 

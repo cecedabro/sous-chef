@@ -51,7 +51,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chicken), C
 - [chinese](../cuisines/chinese.md): in 5 of 29 recipes
 - [thai](../cuisines/thai.md): in 5 of 36 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 3 of 36 recipes
-- [indian](../cuisines/indian.md): in 10 of 179 recipes
+- [indian](../cuisines/indian.md): in 10 of 180 recipes
 
 ## Nutrition per 100 g
 

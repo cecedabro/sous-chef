@@ -6,11 +6,11 @@ Source: [Montreal steak seasoning](../../catalogue/mixes/montreal-steak-seasonin
 
 ## Looks like
 
+- [Merkén](../mixes/w-merken.md): shares coriander seed, black pepper, salt
 - [Firecracker Rub](../mixes/f-firecracker-rub.md): shares coriander seed, black pepper, cayenne pepper, salt
 - [Balsamic Marinade](../mixes/b-balsamic-marinade.md): shares black pepper, cayenne pepper, salt
 - [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md): shares garlic, black pepper, salt
 - [Prime Rib Seasoning](../mixes/p-prime-rib-seasoning.md): shares coriander seed, black pepper, salt
-- [Seasoned Pepper](../mixes/s-seasoned-pepper.md): shares coriander seed, black pepper, salt
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

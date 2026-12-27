@@ -37,8 +37,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 3 of 136 recipes
-- [indian](../cuisines/indian.md): in 3 of 179 recipes
+- [italian](../cuisines/italian.md): in 3 of 138 recipes
+- [indian](../cuisines/indian.md): in 3 of 180 recipes
 
 ## Nutrition per 100 g
 

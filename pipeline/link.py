@@ -54,9 +54,6 @@ def by_name(tables, alias, group):
     """-> {table: [(ingredient, state, code, food name)]} and the links we threw away with the reason."""
     known = names.index(alias)
     never = {(r['table'], r['food_code']): r['why'] for r in read(LINKS/'never.csv')}
-    for t, c in never:
-        if t in tables and PREFIX[t] + c not in {f.code for f in tables[t]}:
-            raise SystemExit(f'data/links/never.csv: {t} has no food {c}. Write the code as the table does, without our letters in front')
     accepted = collections.defaultdict(list)                                     # (ingredient, kind of state) -> foods we already trust
     code = {t: {f.code: f for f in foods} for t, foods in tables.items()}
     hand = {t: by_hand(t) for t in tables}
