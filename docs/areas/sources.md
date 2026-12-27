@@ -7,7 +7,7 @@ You decide what is true, and you can prove it. Every fact in the app leads back 
 | You want to change | File |
 |---|---|
 | Advice and daily amounts | `knowledge/guidelines.yaml`, `daily-intake.yaml`, `reference-intakes.yaml` |
-| The rules for a weekly goal: energy, protein, sport, upper limits, and pretend people to test with | [weekly-goals.yaml](../../knowledge/weekly-goals.yaml) |
+| The rules for a weekly goal: energy, protein, sport, upper limits, the percent in the dish filter, and pretend people to test with | [weekly-goals.yaml](../../knowledge/weekly-goals.yaml) |
 | Safety rules, and where they come from | `safety/rules.yaml`, `safety/sources.yaml` |
 | The ingredients, their other names and allergens | [ingredients.txt](../../data/ingredients.txt) |
 | Which food in a table is our ingredient | `data/links/*.csv`; what must never be linked: `never.csv`, `never-values.csv` |
@@ -41,3 +41,5 @@ You decide what is true, and you can prove it. Every fact in the app leads back 
 | S4 | 2026-12-27 | No sex given: energy is the middle of the formula for men and women, shown with both ends. Other nutrients take the highest | Proposed, our own choice |
 | S5 | 2026-12-27 | Outside a healthy weight the energy is still calculated, with a warning. Under 18, pregnant, breastfeeding or ill: nothing is filled in | Proposed, our own choice |
 | S6 | 2026-12-27 | Vitamin D, iodine, B3, B5, E, phosphorus, manganese and selenium are no weekly goal. The first screen shows energy, protein, fibre and saturated fat | Proposed. Reasons in the file; for five of them the Health Council itself advises against using the number |
+| S7 | 2026-12-27 | "15% of goal" in the dish filter is one serving next to the EFSA amount for one day, by sex and age, not the food label. Vitamin D, E and selenium may be in it, each with a short note | Proposed. EFSA follows S1. A filter says what is in a dish, not that you lack something |
+| S8 | 2026-12-27 | Over 100% is called "more than a whole day", not better. Above the upper limit there is a calm warning, for seven nutrients; for vitamin A only retinol counts | Proposed. Words and the list: `dish_filter` in weekly-goals.yaml |
