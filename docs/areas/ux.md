@@ -156,6 +156,12 @@ Cédric chose [round 11](../../mockup/journey/11-the-quiet-cabinet/index.html) a
 | D17 | 2 | A check of the allergens for the most used ingredients | They are still an unchecked draft, and this filter leans on them |
 | D18 | 3 | Cuisines over borders, such as Mediterranean, and regional kitchens, with a source and the recipes that belong to them | 105 cuisines have a dish, but regional is almost only Scottish. 2,108 recipes name no cuisine |
 
+**Answered by sources on 27 December 2026** (S7 and S8, proposed; on their branch, not merged yet):
+
+- D13: the EFSA amount for one day, by sex and age; not known = the highest. So not the food label numbers of the mock-up. Vitamin D, E and selenium may be in the list, each with a short note.
+- D14: above 100% the page says "More than a whole day", never that it is better. Seven nutrients have an upper limit; for vitamin A only retinol counts. Without a limit the page says nothing about it.
+- Never "source of", "rich in" or "high in" because of this filter. A missing number is unknown, never little.
+
 For D15, of the 694 dishes with numbers, this many have a value for every food of 25 g or more per serving:
 
 | Nutrient | Complete | Missing most often in |
