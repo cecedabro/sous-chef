@@ -1,0 +1,8 @@
+# Pages of the cookbook that are about something else than our ingredient. Read by pipeline/guides.py. topic empty = the whole page.
+ingredient,topic,why
+blue-cheese,,the page is about gorgonzola
+endive,use,about chicory root coffee
+konjac,,about noodles made from it
+moringa-leaf,what-it-is,about the pods
+asafoetida,use,repeats a health claim without proof
+capers,swap,about caper berries

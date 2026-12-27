@@ -18,23 +18,24 @@
 {% if d.care %}<section class="card"><h2 style="margin-top:0">Good to know</h2><ul class="lines">{% for f in d.care %}<li><span class="first">{{ f.text }}<br><span class="soft">{{ f.because|cite }}</span></span></li>{% endfor %}</ul></section>{% endif %}
 
 <nav class="jump" aria-label="On this page">
-{% if d.goes_with or d.mixes %}<a href="#pairs">Goes with</a>{% endif %}{% if d.guides %}<a href="#guide">Choose and keep</a>{% endif %}{% if d.swaps or d.replaces %}<a href="#swaps">Instead of it</a>{% endif %}{% if d.nutrition %}<a href="#food">Nutrition</a>{% endif %}{% if d.tastes %}<a href="#taste">Taste</a>{% endif %}{% if d.weights %}<a href="#weight">Weights</a>{% endif %}{% if d.recipes %}<a href="#dishes">Dishes</a>{% endif %}<a href="#proof">Sources</a>
+{% if d.guides %}<a href="#guide">Choose and use</a>{% endif %}{% if d.goes_with or d.mixes %}<a href="#pairs">Goes with</a>{% endif %}{% if d.swaps or d.instead %}<a href="#swaps">Instead of it</a>{% endif %}{% if d.nutrition %}<a href="#food">Nutrition</a>{% endif %}{% if d.tastes %}<a href="#taste">Taste</a>{% endif %}{% if d.weights %}<a href="#weight">Weights</a>{% endif %}{% if d.recipes %}<a href="#dishes">Dishes</a>{% endif %}<a href="#proof">Sources</a>
 </nav>
-
-{% if d.goes_with or d.mixes %}
-<section id="pairs"><h2>Goes with</h2>
-<ul class="lines pairs">{% for i, n, why in d.goes_with[:12] %}<li>{{ pic(i) }}<span><a href="/learn/ingredients/{{ i }}"><b>{{ n }}</b></a><small>{{ why[0] }}</small></span></li>{% endfor %}</ul>
-{% if d.mixes %}<h3>In these mixes</h3><div class="chips">{% for m in d.mixes[:16] %}<a class="chip" href="/learn/mixes/{{ m.id|replace('/', '-') }}">{{ m.title }}</a>{% endfor %}</div>{% endif %}
-{% if d.cuisines %}<h3>Used more than elsewhere in</h3><div class="chips">{% for c, n, all in d.cuisines %}<a class="chip" href="/learn/cuisines/{{ c }}">{{ c|title }} <small>{{ n }} of {{ all }} recipes</small></a>{% endfor %}</div>{% endif %}
-</section>
-{% endif %}
 
 {% if d.guides %}
 <section id="guide">{% for title, (text, url) in d.guides.items() %}<h2>{{ title }}</h2><div class="text">{{ text|metric|markdown }}</div><p class="proof">{{ out(url, 'Wikibooks Cookbook') }}, CC BY-SA 4.0</p>{% endfor %}</section>
 {% endif %}
 
-{% if d.swaps or d.replaces %}
-<section id="swaps">{% if d.swaps %}<h2>Instead of it</h2>{% for i, n, text, url in d.swaps %}<div class="quote"><a href="/learn/ingredients/{{ i }}"><b class="first">{{ n }}</b></a><br>"{{ text }}" <span class="proof">{{ out(url, 'Wikibooks') }}</span></div>{% endfor %}{% endif %}
+{% if d.goes_with or d.mixes %}
+<section id="pairs"><h2>Goes with</h2>
+<ul class="lines pairs">{% for i, n, why in d.goes_with[:12] %}<li>{{ pic(i) }}<span><a href="/learn/ingredients/{{ i }}"><b>{{ n }}</b></a><small>{{ why[0]|plain }}</small></span></li>{% endfor %}</ul>
+{% if d.mixes %}<h3>In these mixes</h3><div class="chips">{% for m in d.mixes[:16] %}<a class="chip" href="/learn/mixes/{{ m.id|replace('/', '-') }}">{{ m.title }}</a>{% endfor %}</div>{% endif %}
+{% if d.cuisines %}<h3>Used more than elsewhere in</h3><div class="chips">{% for c, n, all in d.cuisines %}<a class="chip" href="/learn/cuisines/{{ c }}">{{ c|title }} <small>{{ n }} of {{ all }} recipes</small></a>{% endfor %}</div>{% endif %}
+</section>
+{% endif %}
+
+{% if d.swaps or d.replaces or d.instead %}
+<section id="swaps">{% if d.swaps or d.instead %}<h2>Instead of it</h2>{% for text, url in d.instead %}<div class="text">{{ text|metric|markdown }}</div><p class="proof">{{ out(url, 'Wikibooks Cookbook') }}, CC BY-SA 4.0</p>{% endfor %}
+{% for i, n, text, url in d.swaps %}<div class="quote"><a href="/learn/ingredients/{{ i }}"><b class="first">{{ n }}</b></a><br>"{{ text }}" <span class="proof">{{ out(url, 'Wikibooks') }}</span></div>{% endfor %}{% endif %}
 {% if d.replaces %}<h3>It can stand in for</h3><div class="chips">{% for i, n, text, url in d.replaces %}<a class="chip" href="/learn/ingredients/{{ i }}#swaps">{{ n }}</a>{% endfor %}</div>{% endif %}</section>
 {% endif %}
 

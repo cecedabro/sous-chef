@@ -1,0 +1,31 @@
+"""The same recipe for more or fewer people: "1 1/2 cups flour" for twice as many -> "3 cups flour"."""
+import re
+
+from .amounts import NUMBER, number
+
+NICE = ((0, ''), (.125, '⅛'), (.25, '¼'), (1/3, '⅓'), (.5, '½'), (2/3, '⅔'), (.75, '¾'), (1, ''))
+
+
+def nice(x):
+    """1.5 -> 1½, 340.2 -> 340"""
+    if x >= 10:
+        return f'{x:.0f}'
+    part, sign = min(NICE, key=lambda n: abs(x - int(x) - n[0]))
+    whole = int(x) + (part == 1)
+    return f'{whole or ""}{sign}' or f'{x:.2g}'
+
+
+def scale(text, factor):
+    """Only the amounts change, never the words. A range keeps both ends. "2 (400 g) cans" stays 400 g for each can."""
+    if factor == 1:
+        return text
+    m = re.match(r'(\s*(?:about |ca\.? |approximately )?)' + r'(?P<first>' + NUMBER + r')(?:(?P<to>\s*(?:-|–|to)\s*)(?P<last>' + NUMBER + r'))?', text, re.I)
+    if not m:
+        return text
+    grow = lambda part: nice(number(re.fullmatch(NUMBER, part)) * factor)
+    out = m[1] + grow(m['first']) + (m['to'] + grow(m['last']) if m['last'] else '')
+    rest = text[m.end():]
+    if re.match(r'\s*-?\s*\(', rest):                                      # "2 (400 g) cans": the size of one can
+        return out + rest
+    either = re.compile(r'(\(|/|\bor\s)(\s*)(' + NUMBER + r')(\s*-?\s*(?:g|kg|ml|cl|dl|l|grams?|ounces?|oz|pounds?|lbs?|cups?|tablespoons?|tbsp|teaspoons?|tsp)\b)', re.I)
+    return out + either.sub(lambda e: e[1] + e[2] + grow(e[3]) + e[e.lastindex], rest)          # "4 cups (500 g) flour": both

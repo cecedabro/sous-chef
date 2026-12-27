@@ -1,3 +1,53 @@
 # Foods whose name looks like one of our ingredients, but is something else. Read by pipeline/link.py.
 table,food_code,ingredient,why
 cofid,17-117,peppermint,sweets not a herb
+norwegian-food-table,no:10.202,hot-sauce,"another sauce, with 15% fat"
+norwegian-food-table,no:04.246,catfish,this is wolffish
+norwegian-food-table,no:04.037,catfish,this is wolffish
+usda-sr-legacy,us:175258,peanut-oil,these are peanuts
+usda-sr-legacy,us:167567,dark-chocolate,unsweetened baking chocolate
+swedish-food-table,se:362,squash,a summer squash
+usda-sr-legacy,us:168412,endive,"frisee, not witlof"
+swiss-food-table,ch:467,endive,"probably frisee, not witlof"
+cofid,uk:13-240,endive,"probably frisee, not witlof"
+cofid,uk:13-510,white-cabbage,green cabbage
+cofid,uk:13-511,white-cabbage,green cabbage
+swedish-food-table,se:1443,beef-tongue,veal
+norwegian-food-table,no:03.345,beef-tallow,"raw fat, not melted"
+cofid,uk:18-005,beef-tallow,"raw fat, not melted"
+swiss-food-table,ch:928,puff-pastry,baked sticks
+usda-sr-legacy,us:167785,mango-juice,nectar
+swedish-food-table,se:194,bread-roll,hot dog bun
+usda-sr-legacy,us:170685,buckwheat,"dry, not cooked"
+usda-sr-legacy,us:174666,fig,stewed
+cofid,uk:14-094,fig,stewed
+cofid,uk:14-033,apricot,stewed
+ciqual,5006,cider,dry cider is not dried
+swiss-food-table,ch:417,tuna,tinned
+norwegian-food-table,no:04.098,shrimp,in brine
+swedish-food-table,se:1742,apple,stewed with sugar
+swedish-food-table,se:1740,blackcurrant,stewed with sugar
+swedish-food-table,se:1729,rhubarb,stewed with sugar
+swiss-food-table,ch:1027,canned-tomato,cooked fresh tomato
+usda-sr-legacy,us:170052,tomato,stewed with other things
+usda-sr-legacy,us:175190,cannellini-bean,great northern bean
+usda-sr-legacy,us:175191,cannellini-bean,great northern bean
+usda-sr-legacy,us:175192,cannellini-bean,great northern bean
+usda-sr-legacy,us:168809,ice-cream,chocolate
+usda-sr-legacy,us:169642,jam,jelly
+usda-sr-legacy,us:168413,curly-endive,escarole
+cofid,uk:12-512,milk,1% fat
+swiss-food-table,ch:20,chicken-breast,with skin
+usda-sr-legacy,us:167682,pectin,liquid
+usda-sr-legacy,us:168170,hibiscus-flower,"fresh, we mean dried"
+usda-sr-legacy,us:167654,smelt,dried
+usda-sr-legacy,us:170500,carrot,dehydrated
+ciqual,20101,mixed-vegetables,"fried, with fat and salt"
+cofid,uk:17-062,powdered-sugar,carbohydrate counted as single sugars
+ciqual,20316,chicory-coffee,the vegetable
+rivm-footprint,nl:143,endive,"andijvie, another vegetable"
+agribalyse,fr:18011,coconut-water,a drink with coconut
+rivm-footprint,nl:34,beef,meat for bread
+agribalyse,fr:30300,sausage,dry sausage
+rivm-footprint,nl:348,tea,12 kg for a kilo of tea to drink cannot be right
+cofid,16-007,catfish,in Britain this is wolffish

@@ -5,7 +5,8 @@ The words are theirs, cut out of catalogue/ingredients/*.md, and every piece kee
 import collections, re
 from dataclasses import dataclass
 from engine.matching import key
-from .cards import ROOT
+from .cards import LINKS, ROOT
+from .link import read as rows
 
 TOPICS = {
     'choose-and-keep': r'selection(?: and storage)?|storage|buying|purchasing',
@@ -35,6 +36,7 @@ def sections(text):
 
 def read(alias):
     """Every article whose title is exactly one of our names"""
+    never = {(r['ingredient'], r['topic']) for r in rows(LINKS/'never-guides.csv')}
     out, seen = [], set()
     for f in sorted((ROOT/'catalogue/ingredients').glob('*.md')):
         text = f.read_text(encoding='utf-8')
@@ -44,7 +46,8 @@ def read(alias):
             continue
         for heading, body in sections(text):
             topic = next((t for t, pattern in TOPICS.items() if re.fullmatch(pattern, heading.strip(), re.I)), None)
-            if topic and len(body) > 30 and (ingredient, topic) not in seen:
+            if topic and len(body) > 30 and (ingredient, topic) not in seen and not {(ingredient, topic), (ingredient, '')} & never:
+                body = re.sub(r"\*'\*'|\*'|'\*", "'", body)                    # leftovers of the wiki marks
                 seen.add((ingredient, topic))
                 out.append(Guide(ingredient, topic, body, f'catalogue/ingredients/{f.name}', head['source'], head.get('revision', '')))
     return out
@@ -62,6 +65,7 @@ def swaps(guides, matcher):
     """Ingredients named in the text about swaps: (ingredient, can be replaced by, the sentence, guide). Only clear sentences."""
     names = sorted(matcher.names, key=len, reverse=True)
     pattern = re.compile(r'\b(' + '|'.join(re.escape(n) for n in names if len(n) > 2) + r')\b')
+    never = {(r['ingredient'], r['instead']) for r in rows(LINKS/'never-swaps.csv')}
     out = {}
     for g in guides:
         if g.topic != 'swap':
@@ -86,5 +90,7 @@ def swaps(guides, matcher):
             else:
                 pairs = [(g.ingredient, o) for o in others]
             for a, b in pairs:
+                if (a, b) in never:
+                    continue
                 out.setdefault((a, b), (sentence.strip(' -'), g))
     return [(a, b, s, g) for (a, b), (s, g) in out.items()]

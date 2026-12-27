@@ -1,0 +1,53 @@
+"""Understanding what somebody types in the kitchen: "3 uien", "500 g gehakt", "cherrytomaatjes", "brocoli"."""
+import difflib
+import re
+
+from engine.matching import key
+
+AMOUNT = re.compile(r'''^\s*(?:(?:\d+(?:[.,/]\d+)?\s*[½¼¾]?|[½¼¾]|half|halve|een|a|an|wat|some|few|paar)\s+|\d+(?=\s*[a-z]))*
+                        (?:(?:g|gr|gram|grams|kg|kilo|ml|cl|dl|l|liter|litre|el|tl|x|stuks?|pak(?:jes?|ken)?|zak(?:jes?|ken)?|blik(?:jes?|ken)?|pot(?:jes?|ten)?|fles(?:jes?|sen)?|bos(?:jes?)?|teen|tenen|pack(?:s|et)?|cans?|tins?|jars?|bottles?|bunch|bags?)\b\s*)?(?:of\s+|a\s+|an\s+|een\s+)?''', re.I | re.X)
+
+
+def singles(word):
+    """What a Dutch plural or small form can come from: uien -> ui, tomaatjes -> tomaat, boontjes -> boon"""
+    out = [word]
+    for end in ("'s", 'tjes', 'pjes', 'jes', 'etjes', 'tje', 'pje', 'je', 'eren', 'en', 'n', 's'):
+        if word.endswith(end) and len(word) > len(end) + 1:
+            out.append(word[:-len(end)])
+    for w in out[:]:
+        if re.search(r'([bdfgklmnprst])\1$', w):                                       # kippen -> kip
+            out.append(w[:-1])
+        if w[-1] in 'vz':                                                              # druiv -> druif
+            out.append(w[:-1] + {'v': 'f', 'z': 's'}[w[-1]])
+        if m := re.fullmatch(r'(.*[^aeiou])([aeou])([bdfgklmnprstvz])', w):            # tomat -> tomaat, dijv -> dijf
+            out.append(m[1] + m[2] * 2 + {'v': 'f', 'z': 's'}.get(m[3], m[3]))
+    return list(dict.fromkeys(out))
+
+
+class Words:
+    def __init__(self, k):
+        self.k = k
+        self.every = sorted({n for n, _ in k.aliases})
+
+    def _known(self, name):
+        return self.k.aliases.get((name, 'nl')) or self.k.aliases.get((name, 'en'))
+
+    def find(self, text):
+        """-> the ingredient, or None"""
+        if text in self.k.names:
+            return text
+        for t in dict.fromkeys((text, AMOUNT.sub('', text, count=1))):
+            hit = self._known(key(t))
+            if hit:
+                return hit
+            *before, last = t.lower().split() or ['']
+            for w in singles(last):
+                hit = self._known(key(' '.join([*before, w])))
+                if hit:
+                    return hit
+        return None
+
+    def guess(self, text):
+        """'brocoli' -> 'broccoli': only to ask, never to fill in by itself"""
+        near = difflib.get_close_matches(key(AMOUNT.sub('', text, count=1)), self.every, 1, .8)
+        return self.k.names[self._known(near[0])] if near else None

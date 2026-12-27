@@ -14,37 +14,37 @@ sqlite3 data/knowledge.db "SELECT what, says, source_id, url FROM claim WHERE in
 
 ## ingredient
 
-1,726 rows. Columns: `id`, `name_en`, `name_nl`, `grp`, `storage`, `status`.
+1,727 rows. Columns: `id`, `name_en`, `name_nl`, `grp`, `storage`, `status`.
 
 ## alias
 
 SAME THING, other name. One name, one language, one ingredient.
 
-5,726 rows. Columns: `name`, `lang`, `ingredient_id`.
+5,739 rows. Columns: `name`, `lang`, `ingredient_id`.
 
 ## relation
 
 How two ingredients relate. The direction matters. kind_of    : cheddar -> cheese. Cheddar satisfies "cheese"; "cheese" does not satisfy "cheddar". made_from  : lemon juice -> lemon. A hint to show ("you have lemons"), never an automatic match.
 
-780 rows. Columns: `from_id`, `to_id`, `type`.
+781 rows. Columns: `from_id`, `to_id`, `type`.
 
 ## substitute
 
 A swap is not a match: it changes the dish, so it says how.
 
-112 rows. Columns: `from_id`, `to_id`, `effect`, `source_id`, `url`.
+86 rows. Columns: `from_id`, `to_id`, `effect`, `source_id`, `url`.
 
 ## guide
 
 What the open cookbook says about choosing, keeping, season and use. Their words, never ours.
 
-1,252 rows. Columns: `ingredient_id`, `topic`, `text`, `file`, `url`, `revision`, `source_id`.
+1,246 rows. Columns: `ingredient_id`, `topic`, `text`, `file`, `url`, `revision`, `source_id`.
 
 ## allergen
 
 No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "no row" mean "no".
 
-745 rows. Columns: `ingredient_id`, `allergen`, `level`, `source_id`.
+746 rows. Columns: `ingredient_id`, `allergen`, `level`, `source_id`.
 
 ## recipe
 
@@ -68,7 +68,7 @@ More than one row for a line means "or": butter OR margarine.
 
 What goes together, with the evidence kept apart per source.
 
-36,911 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`.
+36,910 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`.
 
 ## recipe_method
 
@@ -104,17 +104,17 @@ Nutrition per 100 g. A missing row means NOT KNOWN, never zero. "trace" and "bel
 
 ## nutrition_value
 
-761,606 rows. Columns: `code`, `nutrient`, `amount`, `note`.
+761,686 rows. Columns: `code`, `nutrient`, `amount`, `note`.
 
 ## nutrition_link
 
-3,470 rows. Columns: `ingredient_id`, `state`, `code`, `match`, `how`.
+3,467 rows. Columns: `ingredient_id`, `state`, `code`, `match`, `how`.
 
 ## portion
 
 What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 
-878 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
+863 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
 
 ## identity
 
@@ -146,7 +146,7 @@ What a kilo of it costs the planet. NOT for comparing one food with another: RIV
 
 ## footprint_link
 
-636 rows. Columns: `ingredient_id`, `code`, `how`.
+624 rows. Columns: `ingredient_id`, `code`, `how`.
 
 ## external_id
 
@@ -158,5 +158,5 @@ The same thing in other databases, by way of Wikidata: species, plant registers,
 
 LINEAGE. Every single thing we claim about an ingredient, with who says it and where to look it up.
 
-12,594 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+12,533 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
 

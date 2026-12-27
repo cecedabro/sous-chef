@@ -8,13 +8,13 @@ from .cards import LINKS, ROOT
 
 
 def ask(host, **p):
-    from .fetch import get
+    from .fetch import Trouble, get
     for n in range(6):
         r = json.loads(get(f'https://{host}/w/api.php?' + urllib.parse.urlencode({**p, 'format': 'json', 'formatversion': 2, 'maxlag': 5})))
         if 'error' not in r:
             return r
         time.sleep(15 * (n + 1))                                 # "maxlag": their servers are busy, wait
-    raise SystemExit(f'{host} is too busy. Run it again later.')
+    raise Trouble(f'{host} is too busy. Run it again later.')
 
 
 def item(e, schemes):
@@ -49,3 +49,21 @@ def fetch(target):
     from .link import read
     got = items([r['item'] for r in read(LINKS/'wikidata.csv') if r['item']])
     target.write_text(json.dumps({q: got[q] for q in sorted(got, key=lambda q: int(q[1:]))}, ensure_ascii=False, indent=0, sort_keys=True) + '\n', encoding='utf-8')
+
+
+def suggest(names):
+    """Possible items for ingredients that have none. Prints them; you choose, and add a line "ingredient,item,hand" to data/links/wikidata.csv.
+
+    Slow on purpose: one question at a time.
+    """
+    import sqlite3
+    from .build import DB
+    db = sqlite3.connect(f'file:{DB}?mode=ro', uri=True)
+    todo = db.execute('''SELECT i.id, i.name_en, (SELECT count(DISTINCT recipe_id) FROM recipe_line_ingredient WHERE ingredient_id = i.id) AS n FROM ingredient i
+                         WHERE i.id NOT IN (SELECT ingredient_id FROM identity) ORDER BY n DESC, i.id''').fetchall()
+    for i, name, _ in todo:
+        if names and i not in names:
+            continue
+        hits = ask('www.wikidata.org', action='wbsearchentities', search=name, language='en', uselang='en', type='item', limit=5)['search']
+        print(i, *(f"{h['id']} {h.get('label', '')}: {h.get('description', '?')}" for h in hits), sep=' | ', flush=True)
+        time.sleep(1.5)

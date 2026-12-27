@@ -1,5 +1,5 @@
 """Read data/knowledge.db. The rest of the engine asks its questions here and never writes SQL itself."""
-import collections, sqlite3
+import collections, sqlite3, threading
 from dataclasses import dataclass
 from functools import cached_property
 from pathlib import Path
@@ -65,8 +65,14 @@ class Mix:
 
 class Knowledge:
     def __init__(self, path=DB):
-        if not Path(path).exists(): raise SystemExit('data/knowledge.db is missing. Run: python3 tools/build_knowledge.py')
-        self.db = sqlite3.connect(f'file:{path}?mode=ro', uri=True, check_same_thread=False)        # read only, so threads cannot spoil it
+        if not Path(path).exists(): raise SystemExit('data/knowledge.db is missing. Run: python3 -m pipeline build')
+        self._path, self._own = path, threading.local()
+
+    @property
+    def db(self):
+        """A read-only connection for each thread: two pages at the same time must not share one"""
+        if not hasattr(self._own, 'db'): self._own.db = sqlite3.connect(f'file:{self._path}?mode=ro', uri=True)
+        return self._own.db
 
     @cached_property
     def names(self): return dict(self.db.execute('SELECT id, name_en FROM ingredient'))
@@ -178,10 +184,12 @@ class Knowledge:
         return [Taste(*r) for r in self.db.execute(q, (ingredient,))]
 
     def portions(self, ingredient):
-        """[(piece, 160.0, food, table)]: what one of it weighs. Nothing of its own: a spoon or cup of its family (a red onion as an onion). Empty = not known."""
+        """[(piece, 160.0, food, table)]: what one of it weighs. Nothing of its own: that of its family (a red onion as an onion).
+        Not a piece of meat or fish: a wing is no whole chicken. Empty = not known."""
         out, seen = [], set()
         for i in self.family(ingredient):
             for unit, g, food, source in self.db.execute('SELECT unit, grams, name_en, source_id FROM portion JOIN nutrition_food USING (code) WHERE ingredient_id = ? ORDER BY portion.rowid', (i,)):
+                if i != ingredient and self.group[i] in ('meat', 'fish') and unit not in ('decilitre', 'tablespoon', 'teaspoon', 'slice'): continue
                 if unit not in seen:
                     seen.add(unit); out.append((unit, g, food, source))
         return out
@@ -263,7 +271,7 @@ class Knowledge:
         for i in self.family(ingredient):
             got = [r for r in self.db.execute('SELECT state, code, match, source_id, name_en FROM nutrition_link JOIN nutrition_food USING (code) WHERE ingredient_id = ?', (i,)) if state in (None, r[0])]
             if not got: continue
-            s, code, match, source, food = min(got, key=lambda r: (r[2] == 'close', STATES.index(r[0]), TABLES.index(r[3]), r[1]))
+            s, code, match, source, food = min(got, key=lambda r: (r[0] not in ('raw', 'as-sold'), r[2] == 'close', STATES.index(r[0]), TABLES.index(r[3]), r[1]))
             note = f'borrowed from {self.names[i]}' if i != ingredient else 'the closest food in the table' if match == 'close' else 'same food'
             values = {n: (name, a, unit, q) for n, name, a, unit, q in self.db.execute('SELECT id, name, amount, unit, note FROM nutrition_value JOIN nutrient ON nutrient = id WHERE code = ? ORDER BY pos', (code,))}
             return Nutrition(food, code, s, note, values, source)

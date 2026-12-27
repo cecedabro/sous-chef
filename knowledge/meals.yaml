@@ -1,0 +1,13 @@
+# Which kind of meal a recipe is, by the category the cookbook gives it. Read by app/find.py.
+# A category that is in no list counts as dinner. Our own division, not a fact.
+meals:
+  sweet: [dessert, cake, cookie, confection, pastry, pudding, pie, tart, custard, frosting, icing, muffin, meringue, cheesecake, scone, mousse, fudge, marshmallow, brownie, cobbler, caramel, confectionery, chocolate, apple, peach, rhubarb, banana]
+  drink: [beverage, smoothie, cocktail, tea, wine, juice, milk]
+  bread: [bread, flatbread, dough, cornbread, biscuit, baking]
+  breakfast: [breakfast, pancake, porridge, waffle, oat]
+  extra: [sauce, spice, dressing, dip, marinade, condiment, chutney, filling, broth, stock, salsa, pickle, mayonnaise, syrup, butter, batter, stuffing, jam, cream, flour, fermented, cheese]
+  small: [snack, appetizer, side]
+
+# Left out when you type a wish in the search box; every other word must be in the title.
+words that say nothing: [ik, wil, mijn, een, de, het, met, en, of, op, opmaken, maken, koken, eten, iets, wat, vanavond, snel, lekker, makkelijk, recept, voor, van, i, want, my, a, an, the, with, and, or, use, up, make, cook, something, tonight, quick,
+  quickly, easy, nice, recipe, dish, for, to, some, dinner, me, eat]

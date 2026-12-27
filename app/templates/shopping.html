@@ -1,14 +1,19 @@
 {% extends 'base.html' %}{% from 'parts.html' import pic with context %}{% block title %}Shopping list{% endblock %}
 {% block main %}
-<h1>Shopping list</h1>
+<h1>Plan and shop</h1>
+<h2 style="margin-top:14px">What you want to cook</h2>
+{% if plan %}<ul class="lines">{% for p in plan %}<li><a class="row one" href="/recipe/{{ p.recipe }}?x={{ p.factor }}"><span style="width:48px;flex:none">{% for i in faces(p.recipe, 1) %}{{ pic(i) }}{% endfor %}</span><span><b>{{ p.title }}</b><br><span class="soft">{% if p.people %}for {{ '%g'|format(p.people) }}{% else %}{{ 'the recipe once' if p.factor == 1 else '%g times the recipe'|format(p.factor) }}{% endif %}</span></span></a><form method="post" action="/plan/drop"><input type="hidden" name="recipe" value="{{ p.recipe }}"><button class="plain">Take out</button></form></li>{% endfor %}</ul>
+<form method="post" action="/plan/shop" style="margin-top:12px"><button class="main">Put everything that is missing on the list</button></form>
+{% else %}<p class="soft">Nothing planned yet. Open a dish and press "Plan this dish", a few for the week. Then one button here makes the shopping list.</p>{% endif %}
+<h2>Shopping list</h2>
 <form class="row" method="post" action="/shopping"><div class="grow"><input name="name" data-suggest autocomplete="off" aria-label="What to buy" placeholder="Eggs, prei, washing-up liquid"></div><button class="main">Add</button></form>
 {% if low %}<form class="row" method="post" action="/shopping" style="margin-top:10px"><span class="soft">Running low at home: {% for i in low %}{{ names[i] }}{{ ', ' if not loop.last }}<input type="hidden" name="ingredient" value="{{ i }}">{% endfor %}</span><button>Add these</button></form>{% endif %}
 {% if shelves %}
 <form method="post" action="/shopping/bought">
-{% for shelf, items in shelves %}<h2>{{ shelf }}</h2><ul class="lines">
-{% for x in items %}<li><label class="row" style="flex:1"><input type="checkbox" name="item" value="{{ x.id }}">{% if x.ingredient %}<span style="width:44px">{{ pic(x.ingredient) }}</span>{% endif %}<span>{{ x.text }}{% if x.recipe and x.recipe in titles %}<br><span class="soft">for {{ titles[x.recipe] }}</span>{% endif %}</span></label></li>{% endfor %}
+{% for shelf, items in shelves %}<h3>{{ shelf }}</h3><ul class="lines">
+{% for x in items %}<li><label class="row" style="flex:1;flex-wrap:nowrap"><input type="checkbox" name="item" value="{{ x.ids|join(',') }}">{% if x.ingredient %}<span style="width:44px;flex:none">{{ pic(x.ingredient) }}</span>{% endif %}<span><b>{{ x.text }}</b>{% if x.grams and x.needs|length > 1 %} <span class="soft">about {{ x.grams|number }} g together</span>{% endif %}{% for amount, r, title in x.needs %}<br><span class="soft">{{ amount|metric }} · {{ title }}</span>{% endfor %}</span></label></li>{% endfor %}
 </ul>{% endfor %}
 <p class="row"><button class="main">Bought: put in my kitchen</button><button name="only_remove" value="1">Take off the list</button></p>
 </form>
-{% else %}<section class="card"><p>Nothing to buy. Open a dish and press "Put the missing on my list".</p><p><a class="btn main" href="/cook">Find a dish</a></p></section>{% endif %}
+{% else %}<p class="soft">Nothing to buy.</p>{% endif %}
 {% endblock %}

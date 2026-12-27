@@ -2,7 +2,7 @@
 {% macro due(days) %}{{ 'date passed' if days < 0 else 'today' if days == 0 else 'tomorrow' if days == 1 else days ~ ' days' }}{% endmacro %}
 {% block main %}
 <h1>Your kitchen</h1>
-<form class="row" method="post" action="/stock"><div class="grow"><input name="name" data-suggest autocomplete="off" aria-label="Add food" placeholder="Add food: zalm, lemon, eggs"></div><button class="main">Add</button></form>
+<form class="row" method="post" action="/stock"><div class="grow"><input name="name" data-suggest autocomplete="off" aria-label="Add food" value="{{ again }}" placeholder="Add food: zalm, lemon, eggs"></div><button class="main">Add</button></form>
 
 {% if not stock %}
 <section class="card"><h2 style="margin-top:0">Start with what you always have</h2><p class="soft">Take off what you do not have, then save. After that the app can tell what you can cook.</p>
@@ -16,6 +16,8 @@
 <details><summary class="soft">Why this?</summary><ul class="soft">{% for b in nudge.because %}<li>{{ b }}</li>{% endfor %}</ul></details>
 </div>{% if nudge.picture %}{{ pic(nudge.picture) }}{% endif %}</section>
 {% endif %}
+
+{% if passed %}<p class="card warn">The use-by date has passed: {% for i in passed %}{{ names[i] }}{{ ', ' if not loop.last }}{% endfor %}. Do not eat it.</p>{% endif %}
 
 {% if first %}
 <h2>Use first</h2>

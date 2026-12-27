@@ -3,8 +3,10 @@
 <h1>What shall we cook?</h1>
 <form action="/cook">
 <div class="row"><div class="grow"><input name="q" value="{{ q }}" data-suggest autocomplete="off" aria-label="What do you feel like" placeholder="An ingredient or a dish: zalm, risotto"></div><button class="main">Find</button></div>
-<div class="row" style="margin-top:9px">
+<div class="row filters">
+<select name="meal" aria-label="What kind"><option value="">every kind</option>{% for v, t in kinds.items() %}<option value="{{ v }}"{{ ' selected' if v == meal }}>{{ t }}</option>{% endfor %}</select>
 <select name="most" aria-label="How much may be missing">{% for v, t in (('', 'any number missing'), ('0', 'nothing missing'), ('2', 'at most 2 missing'), ('4', 'at most 4 missing')) %}<option value="{{ v }}"{{ ' selected' if v == most }}>{{ t }}</option>{% endfor %}</select>
+<select name="minutes" aria-label="How long">{% for v, t in (('', 'any time'), ('30', 'half an hour'), ('60', 'one hour')) %}<option value="{{ v }}"{{ ' selected' if v == minutes }}>{{ t }}</option>{% endfor %}</select>
 <select name="cuisine" aria-label="Cuisine"><option value="">every cuisine</option>{% for x in k.cuisines|sort %}<option value="{{ x }}"{{ ' selected' if x == cuisine }}>{{ x|title }}</option>{% endfor %}</select>
 <select name="diet" aria-label="Diet"><option value="">with and without meat</option><option{{ ' selected' if diet == 'vegetarian' }}>vegetarian</option><option{{ ' selected' if diet == 'vegan' }}>vegan</option></select>
 </div></form>
@@ -14,18 +16,19 @@
 {% endif %}
 
 {% if hits %}
-<h2>{{ total }} dishes{% if want %} with {% for i in want %}{{ names[i] }}{{ ' and ' if not loop.last }}{% endfor %}{% endif %}</h2>
+<h2>{{ total }} dishes{% if want %} with {% for i in want %}{{ names[i] }}{{ (' or ' if either else ' and ') if not loop.last }}{% endfor %}{% endif %}</h2>
+{% if note %}<p>{{ note }}</p>{% endif %}
 {% if stock %}<p class="soft">What you need least extra for comes first.</p>{% endif %}
 <div class="dishes">
 {% for h in hits %}{% call dish(h.id, h.title) %}
-{% if cuisines_of[h.id] %}<p class="soft">{{ cuisines_of[h.id]|map('title')|join(', ') }}</p>{% endif %}
-{% if h.missing %}<p><b class="missing">Missing {{ h.missing|length }}:</b> <span class="soft">{{ h.missing[:4]|join(', ') }}{{ ' and more' if h.missing|length > 4 }}</span></p>{% elif not h.unsure %}<p class="have"><b>You have everything</b></p>{% else %}<p class="have"><b>Nothing missing that we recognise</b></p>{% endif %}
+{% if cuisines_of[h.id] or times[h.id] %}<p class="soft">{{ cuisines_of[h.id]|map('title')|join(', ') }}{% if times[h.id] %}{{ ', ' if cuisines_of[h.id] }}{{ times[h.id]|round|int }} min{% endif %}</p>{% endif %}
+{% if h.missing %}<p><b class="missing">Missing {{ h.missing|length }}:</b> <span class="soft">{{ h.missing[:4]|join(', ') }}{{ ' and more' if h.missing|length > 4 }}</span></p>{% elif h.almost %}<p class="have"><b>Nearly everything at home</b></p>{% elif not h.unsure %}<p class="have"><b>You have everything</b></p>{% endif %}
 {% if h.almost %}<p class="soft">Maybe: {{ h.almost[:3]|join('; ') }}</p>{% endif %}
 {% if h.soon %}<p><span class="tag">uses {{ names[h.soon[0]] }} in time</span></p>{% endif %}
-{% if h.unsure %}<p class="soft">{{ h.unsure }} line{{ 's' if h.unsure > 1 }} to check yourself</p>{% endif %}
+{% if h.unsure %}<p class="low">Check yourself: {% for t in h.unsure[:2] %}{{ t|truncate(38) }}{{ '; ' if not loop.last }}{% endfor %}{{ ' and ' ~ (h.unsure|length - 2) ~ ' more' if h.unsure|length > 2 }}</p>{% endif %}
 {% endcall %}{% endfor %}
 </div>
-{% if more %}<p class="row" style="justify-content:center;margin-top:20px"><a class="btn" href="/cook?q={{ q|urlencode }}&most={{ most }}&cuisine={{ cuisine }}&diet={{ diet }}&page={{ more }}">Show more</a></p>{% endif %}
+{% if more %}<p class="row" style="justify-content:center;margin-top:20px"><a class="btn" href="/cook?q={{ q|urlencode }}&most={{ most }}&cuisine={{ cuisine }}&diet={{ diet }}&meal={{ meal }}&minutes={{ minutes }}&page={{ more }}">Show more</a></p>{% endif %}
 {% elif q or cuisine or diet or stock %}
 <section class="card"><p><b>No dish found.</b> Try fewer words, another cuisine, or allow more missing.</p></section>
 {% else %}
@@ -33,7 +36,8 @@
 <div class="tiles" style="margin-top:18px">{% for x in ('italian', 'thai', 'french', 'indian', 'mexican', 'japanese') if x in k.cuisines %}<a class="btn" href="/cook?cuisine={{ x }}">{{ x|title }}</a>{% endfor %}</div>
 {% endif %}
 
+{% if minutes %}<p class="soft">Only dishes that say how long they take; most recipes do not.</p>{% endif %}
 {% if diet %}<p class="soft">Only dishes where we recognise every line and know that it fits. So some that do fit are not shown.</p>{% endif %}
-{% if mine %}<p class="soft">Dishes with {{ mine|join(', ') }} are left out where we recognise it. This is no proof that the others are free from it. Always read the labels.</p>{% endif %}
+{% if mine %}<p class="soft">Dishes with {{ mine|join(', ') }} are left out where we recognise it, also when it is only a choice or often in it. This is no proof that the others are free from it. Always read the labels.</p>{% endif %}
 <h2>With exact steps and a time plan</h2><div class="chips">{% for n, r in exact.items() %}<a class="chip" href="/exact/{{ n }}">{{ r.title }}</a>{% endfor %}</div>
 {% endblock %}

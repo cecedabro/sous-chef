@@ -13,6 +13,7 @@ from .context import HERE, Context
 from .pages import cook, kitchen as kitchen_page, learn, settings, shopping, sources, week
 
 HOSTS = {'127.0.0.1', 'localhost'} | set(os.environ.get('SOUS_CHEF_HOSTS', '').split())          # the names this app answers to
+MOST = 100_000                                                             # bytes of one form; nothing here is ever that long
 HEADERS = {
     'Content-Security-Policy': "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; form-action 'self'; base-uri 'none'",
     'X-Content-Type-Options': 'nosniff',
@@ -30,13 +31,21 @@ def create(kitchen=None, send=None):
     @app.middleware('http')
     async def only_here(request: Request, call_next):
         """No other website may read or change your kitchen through your browser"""
-        if request.url.path == '/healthz':                                 # for the server; says nothing about you
+        if request.scope['path'] == '/healthz':                                 # for the server; says nothing about you
             return PlainTextResponse('ok')
-        if urlsplit('//' + request.headers.get('host', '')).hostname not in HOSTS:
+        try:
+            host = urlsplit('//' + request.headers.get('host', '')).hostname
+        except ValueError:
+            host = None
+        if host not in HOSTS:
             return PlainTextResponse('Not under this name.', 403)
         origin = request.headers.get('origin') or ''
         if request.method != 'GET' and urlsplit(origin).netloc != request.headers['host']:
             return PlainTextResponse('This did not come from the app itself.', 403)
+        if request.method != 'GET':
+            size = request.headers.get('content-length', '')
+            if not size.isdecimal() or int(size) > MOST:                   # the server itself holds a body to the length it says
+                return PlainTextResponse('Too much at once.', 413)
         response = await call_next(request)
         response.headers.update(HEADERS)
         if request.url.path.startswith('/static/art/'):

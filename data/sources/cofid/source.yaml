@@ -12,6 +12,7 @@ limits: >
   Code 13-669 is used twice in the original (roasted aubergine and raw watercress); we call the second one 13-669-2.
   We do not use foods "weighed with skin" or "fat only".
 version: "2021"
+fixed: true            # the address below is this version for ever
 fetch:
   - {file: cofid-2021.xlsx, page: "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid", find: 'https://assets\.publishing\.service\.gov\.uk/[^"]+Integrated_Dataset[^"]*\.xlsx'}
 files:

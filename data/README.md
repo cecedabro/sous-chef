@@ -8,6 +8,8 @@ Everything the app knows comes from here, and can be traced back to here. **You 
 | `links/<name>.csv` | Which item in that dataset is which ingredient of ours | By hand. These always win |
 | `links/auto/<name>.csv` | The same, found by comparing names | Only the script. Never edit |
 | `links/never.csv` | Links the script may not make, with the reason | By hand |
+| `links/never-weights.csv` | Weights in a table that belong to something else: a sugar cube is no "piece" of sugar | By hand |
+| `links/never-swaps.csv`, `never-guides.csv` | Sentences and pages of the cookbook that we read wrongly, or that are about something else | By hand |
 | `ingredients.txt` | Our own ingredient list | By hand |
 | `schema.sql` | The tables of the database | With the build |
 | `knowledge.db` | The database. Built from all of the above, not in git | Only `python3 -m pipeline build` |
@@ -22,10 +24,15 @@ python3 -m pipeline news            # is there something newer? changes nothing
 python3 -m pipeline update          # get what is new, build, check, write the reports and the encyclopedia, run the tests
 ```
 
-A new file is only taken over when our reader understands it, when it has not lost more than 5% of its foods, and when every food we linked by hand is still in it.
-Otherwise the old file stays and the script says why. After an update, look at `git diff --stat` and at [the report](../docs/data-report.md), then commit.
+A new file is only taken over when our reader understands it, when it has not lost more than 5% of its foods or of the values of any nutrient, and when every food we linked by hand is still in it.
+Otherwise the old file stays and the script says why. One source that does not answer does not stop the others; at the end you read which ones were not renewed.
+Some addresses always give the same version. `news` says so and tells you where to look for a newer one. Did something go wrong half way? `git restore data/sources` and build again. After an update, look at `git diff --stat` and at [the report](../docs/data-report.md), then commit.
 
 Other steps, one at a time: `fetch`, `build`, `check`, `report`. The last one also writes [what we have and what is missing](../docs/data-report.md) and [every table and column](../docs/data-dictionary.md).
+
+**An ingredient without a number in Wikidata?** `python3 -m pipeline suggest [name]` prints what it could be. Add the right one to `links/wikidata.csv` as `ingredient,Q-number,hand`, then `fetch wikidata` and `report`.
+
+**A wrong link?** Put it in one of the `never` files with a reason, or the right one in `links/<name>.csv`, and run `report`.
 
 Two sources say "by hand" in `status`: there the makers have no fixed address to download from. Their card says where to look.
 
@@ -72,6 +79,15 @@ How many ingredients have what: [data report](../docs/data-report.md). The links
 
 One nutrition profile always comes from one table; we never mix tables. No clear match means "not known", never zero.
 
+## How we use the numbers
+
+- **"Less than 2"** counts as nothing in a sum, so a sum says "at least". It never makes a food "rich in" something.
+- **Vitamin A** is not counted the same way everywhere: France and Sweden count 12 parts of beta-carotene as one, Norway, Switzerland and our sum for America count 6. For carrots that can be a factor two. We show what the table says.
+- **Salt** that does not fit the sodium in the same row of the French table is calculated from the sodium, and marked as calculated.
+- **Spoons and cups** in the recipes are American. So we calculate from the weight of a decilitre, and only use the weight of a (smaller, Norwegian) spoon when there is nothing else.
+- **A piece** of meat or fish is never borrowed: a wing does not weigh as much as a chicken.
+- **Raw or as sold** goes before cooked or dried, also when the raw one is only the closest food.
+
 *Measured*, *counted* and *written* are different kinds of proof. The app always shows which one it is.
 
 ## Adding a dataset
@@ -80,7 +96,7 @@ One nutrition profile always comes from one table; we never mix tables. No clear
 2. Make `sources/<name>/` with the original files and a `source.yaml`. Copy an existing card; **`limits` is required**: what can this data not tell us?
 3. Put the checksum of each file on the card: `shasum -a 256 <file>`.
 4. Make `links/<name>.csv` if it has foods. Leave out what is not a clear match.
-5. A food table: add a reader in `pipeline/tables.py` and its name to `READERS`, the names are then linked by themselves. Something else: one `add_...` function in `pipeline/build.py` and a table in `schema.sql`.
+5. A food table: add a reader and a prefix in `pipeline/tables.py`, and its name to `TABLES` in `engine/knowledge.py` (the order there is the order of preference); the names are then linked by themselves. Something else: one `add_...` function in `pipeline/build.py` and a table in `schema.sql`.
 6. Can a script get the next version? Then add a `fetch:` line to the card, like the others.
 7. Build, and add a test with a value you read by hand in the original.
 

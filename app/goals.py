@@ -48,6 +48,8 @@ def eaten(kitchen, days):
 
 def amount_of(nutrition, nutrient):
     """Per 100 g, or None when not known. EPA and DHA are advised together."""
+    if nutrition.values.get(nutrient, (0, 0, 0, None))[3] == 'below':          # "less than 2": may be nothing
+        return 0
     if nutrient == 'epa-and-dha':
         parts = [nutrition.values[x] for x in ('epa', 'dha') if x in nutrition.values]
         return sum(v[1] for v in parts) * (1000 if parts[0][2] == 'g' else 1) if len(parts) == 2 else None

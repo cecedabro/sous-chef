@@ -53,7 +53,7 @@ class Pages(unittest.TestCase):
         for o in ('http://evil.example', 'null', ''): self.assertEqual(C.post('/stock', data={'name': 'salmon'}, headers={'origin': o}).status_code, 403)
     def test_private_files_stay_closed(self):
         for f in ('%2e%2e/private/kitchen.db', 'private/ai.yaml', 'README.md', 'catalogue/%2e%2e/private/ai.yaml', 'catalogue/%2e%2e/app/web.py'): self.assertEqual(C.get('/read/' + f).status_code, 404, f)
-    def test_no_way_out(self): self.assertTrue(C.post('/undo', data={'batch': 0, 'back': '//evil.example'}, follow_redirects=False).headers['location'].startswith('/?'))
+    def test_no_way_out(self): self.assertTrue(C.post('/undo', data={'batch': 1, 'back': '//evil.example'}, follow_redirects=False).headers['location'].startswith('/?'))
     def test_text_is_not_html(self): self.assertNotIn('<script>alert', C.get('/cook', params={'q': '<script>alert(1)</script>'}).text)
     def test_add_cook_and_week(self):
         c = client(); r = c.post('/stock', data={'name': 'zalm, lemon, blorf'}); self.assertIn('blorf', r.text)

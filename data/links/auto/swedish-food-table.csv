@@ -22,14 +22,12 @@ beef-chuck,raw,953,Beef chuck raw trimmed
 beef-kidney,raw,1446,Beef kidney raw
 beef-liver,raw,1445,Beef liver raw
 beef-shank,raw,955,Beef shank raw
-beef-tallow,as-sold,1,Beef tallow
 beef-tongue,raw,1443,Veal tongue raw
 beetroot,as-sold,294,Beetroot
 bell-pepper,cooked,6442,Bell pepper grilled
 bilberry,as-sold,555,Bilberries (European blueberries)
 black-cardamom,as-sold,7195,Cardamom black
 black-pudding,as-sold,1430,Black pudding 10% fat
-black-pudding,cooked,5968,Black pudding cooked
 blackberry,as-sold,554,Blackberries
 blackcurrant,as-sold,586,Black currant
 blackcurrant,cooked,1740,Stewed blackcurrants
@@ -187,7 +185,6 @@ lettuce,as-sold,4946,Leaf lettuce
 lime,as-sold,572,Lime
 liquorice-candy,as-sold,7000,Liquorice candies
 lobster,cooked,1393,Lobster boiled
-lobster,tinned,1396,Lobster canned or boiled
 long-grain-rice,dried,2481,Rice long-grain dried uncooked
 lychee,as-sold,2569,Lychee
 macadamia,as-sold,7024,Macadamia nuts

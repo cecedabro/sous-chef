@@ -1,0 +1,24 @@
+# Weights in a food table that belong to something else. Read by pipeline/build.py. grams empty = every weight of this unit.
+ingredient,unit,grams,why
+lime,piece,17,a slice of it
+chili-pepper,piece,45,a very large chili
+thai-chili,piece,45,these are tiny
+caster-sugar,piece,,a sugar cube
+sugar,piece,,a sugar cube
+lemon-juice,piece,,the juice of a lemon
+lime-juice,piece,,the juice of a lime
+shrimp,decilitre,70,shrimp in brine
+oregano,teaspoon,,dried
+parsley,teaspoon,,dried
+basil,teaspoon,,dried
+oregano,decilitre ground,,dried
+parsley,decilitre ground,,dried
+basil,decilitre ground,,dried
+spinach,cube,,frozen
+egg,piece large,,American sizes
+egg,piece medium,,American sizes
+egg,piece (large),,American sizes
+egg,piece (medium),,American sizes
+fig,decilitre,,stewed
+sourdough-bread,slice,139,no slice weighs that
+carrot,decilitre,31.3,dehydrated

@@ -13,7 +13,6 @@ from markupsafe import Markup
 from engine import recipe as recipes
 from engine.encyclopedia import Encyclopedia
 from engine.knowledge import Knowledge
-from engine.matching import key
 from engine.methods import Methods
 from engine.safety import Safety
 from engine.units import metric
@@ -22,6 +21,7 @@ from .helper import config
 from .kitchen import Kitchen
 from .links import links
 from .looks import DEFAULT, LOOKS, Pictures
+from .words import Words
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -38,6 +38,12 @@ def cite(reasons):
     return out
 
 
+def plain(reason):
+    """'18 of our 134 recipes with lemon have it, 14.1 times as often as by chance' -> without the statistics. Those are in the sources."""
+    m = re.match(r'(\d+) of our (\d+) recipes', reason)
+    return f'together in {m[1]} of {m[2]} recipes' if m else 'often together in other recipe collections' if 'FlavorGraph' in reason else reason
+
+
 def number(x):
     """12.4 -> 12, 1.24 -> 1.2, 0.0312 -> 0.03: enough to read, not more exact than it is"""
     return f'{x:,.0f}' if abs(x) >= 10 else f'{x:.1f}'.removesuffix('.0') if abs(x) >= 1 else f'{x:.2g}'
@@ -52,6 +58,7 @@ class Context:
         self.kitchen = kitchen or Kitchen()
         self.book = Encyclopedia(self.k, self.safety, self.methods)
         self.pictures = Pictures()
+        self.words = Words(self.k)                                         # reads what somebody types
         self.send = send                                                   # only for the tests: a pretend AI
         self.mixes = {m.id.replace('/', '-'): m for m in self.k.mixes.values()}
         self.exact = {f.stem: recipes.load(f.stem, self.k.names, self.methods) for f in sorted(recipes.FOLDER.glob('*.yaml'))}
@@ -63,7 +70,7 @@ class Context:
         self._markdown = MarkdownIt('commonmark', {'html': False}).enable('table')
         self._pages = Jinja2Templates(HERE/'templates')
         self._pages.env.trim_blocks = self._pages.env.lstrip_blocks = True
-        self._pages.env.filters.update(cite=cite, number=number, metric=metric, markdown=self.markdown)
+        self._pages.env.filters.update(cite=cite, plain=plain, number=number, metric=metric, markdown=self.markdown)
         self._faces = {}
 
     @property
@@ -86,17 +93,19 @@ class Context:
         return self._pages.TemplateResponse(request, template + '.html', dict(
             k=self.k, names=self.k.names, here=request.url.path, look=look, looks=LOOKS,
             picture=lambda i: self.pictures.url(i, look), faces=self.faces,
-            undo=request.query_params.get('undo'), said=request.query_params.get('said', '')[:200],
-            to_buy=len(self.kitchen.shopping()), ai=config() is not None or self.send is not None, **more), status_code=status)
+            undo=request.query_params.get('undo'), said=request.query_params.get('said', '')[:300], again=request.query_params.get('again', '')[:200],
+            to_buy=len({x['ingredient'] or x['text'] for x in self.kitchen.shopping()}), ai=config() is not None or self.send is not None, **more), status_code=status)
 
     @staticmethod
-    def go(to, said='', undo=None):
-        """Back to a page of this app, never to another website, with a line about what happened"""
+    def go(to, said='', undo=None, again=''):
+        """Back to a page of this app, never to another website, with a line about what happened. again: words to put back in the box"""
         to = to if re.match(r'/(?![/\\])', to) else '/'
         path, _, tail = to.partition('?')
-        query = [x for x in tail.split('&') if x and not x.startswith(('said=', 'undo='))]
+        query = [x for x in tail.split('&') if x and not x.startswith(('said=', 'undo=', 'again='))]
         if said:
             query.append(f'said={quote(said)}')
+        if again:
+            query.append(f'again={quote(again)}')
         if undo:
             query.append(f'undo={undo}')
         return RedirectResponse(path + ('?' + '&'.join(query) if query else ''), 303)
@@ -107,14 +116,20 @@ class Context:
         return ingredient
 
     def by_name(self, name):
-        """'zalm' or 'salmon' -> salmon. None when we do not know it."""
-        n = key(name)
-        return self.k.aliases.get((n, 'nl')) or self.k.aliases.get((n, 'en')) or (name if name in self.k.names else None)
+        """'3 uien' or 'onion' -> onion. None when we do not know it."""
+        return self.words.find(name)
+
+    def unknown(self, names):
+        """What to say about words we do not know, with a guess where there is one"""
+        if not names:
+            return ''
+        guess = [f'{n[:40]} (do you mean {g}?)' if (g := self.words.guess(n)) else n[:40] for n in names[:5]]
+        return f"I do not know: {', '.join(guess)}. Try another word."
 
     def soon(self):
-        """What has a date within three days"""
+        """What must be used within three days. Not what is past its date"""
         today = self.kitchen.today()
-        return {i for i, x in self.kitchen.stock().items() if x.days(today) is not None and x.days(today) <= 3}
+        return {i for i, x in self.kitchen.stock().items() if x.days(today) is not None and 0 <= x.days(today) <= 3}
 
     def faces(self, recipe, n=3):
         """The ingredients that show what a dish is, for the picture on its card: the salmon and the leek, not the salt"""

@@ -32,13 +32,15 @@ NEVER = re.compile(r'(?i)\bin [^,]*\b(?:sauce|syrup|oil|juice|vinegar|batter|sug
 
 def plain(name):
     """The name without brackets and noise."""
-    return NOISE.sub(' ', re.sub(r'\([^)]*\)', ' ', name))
+    name = re.sub(r'(?i)\bdry[- ](?:roasted|grilled|heat|fried)\b', 'roasted', re.sub(r'\([^)]*\)', ' ', name))           # that is not dried
+    return NOISE.sub(' ', name)
 
 
 def read(name):
     """-> (the words that name the food, the state or None)"""
     said = words(plain(name))
-    return [w for w in said if w not in STATE], next((STATE[w] for w in said if w in STATE), None)
+    states = [STATE[w] for w in said if w in STATE]
+    return [w for w in said if w not in STATE], 'cooked' if 'cooked' in states else next(iter(states), None)               # stewed dried figs are cooked
 
 
 def index(alias):

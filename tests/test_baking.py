@@ -34,7 +34,7 @@ class Rules(unittest.TestCase):
 class Amounts(unittest.TestCase):
     def test_known(self):
         for i, line, want in (('onion', '2 onions, chopped', 320), ('garlic', '3 garlic cloves', 9), ('garlic', '2 cloves garlic', 6), ('salmon', '4 ea. (24 ounces) salmon fillets', 680.4), ('potato', '1½ kg potatoes', 1500), ('water', '1 cup water', 236.6),
-                              ('olive-oil', '2-3 tbsp olive oil', 20), ('egg', '1 egg', 55), ('flour', '1 1/2 cups flour', 195.2), ('tomato', '2 (400 g) cans tomatoes', 800)): self.assertEqual(grams(i, line), want, line)
+                              ('olive-oil', '2-3 tbsp olive oil', 26.6), ('egg', '1 egg', 55), ('flour', '1 1/2 cups flour', 195.2), ('tomato', '2 (400 g) cans tomatoes', 800)): self.assertEqual(grams(i, line), want, line)
     def test_unknown_stays_unknown(self):
         for i, line in (('salt', 'Salt to taste'), ('lemon', '1 lemon wedge'), ('tomato', '2 cans (400 g) tomatoes'), ('onion', '1 bunch onions'), ('saffron', '3 saffron')): self.assertIsNone(grams(i, line), line)
     def test_a_nutrient_counts_how_many_it_knows(self): n = amounts.nutrition(K, [('salmon', 100), ('onion', 100)]); self.assertEqual(n['protein'][3], 2); self.assertGreater(n['protein'][1], 20.5)

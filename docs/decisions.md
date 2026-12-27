@@ -72,6 +72,10 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 65 | 2026-12-27 | The week is compared with the advice of the Dutch Health Council in grams of food, not only with nutrients | Food groups are what the advice is about, and easier to act on | Proposed |
 | 66 | 2026-12-27 | Footprint numbers are shown but never ranked or compared | RIVM asks this for its own numbers | Proposed |
 | 67 | 2026-12-27 | A shopping list, filled from a recipe or from what is low | The missing step between "what can I cook" and cooking | Proposed |
+| 68 | 2026-12-27 | Fresh AI readers review the app, the data and the code; what we do with each point is written in [reviews/](reviews/) | Cédric asked for rounds of feedback, and for a judgement on each point | Agreed |
+| 69 | 2026-12-27 | "Plan this dish": a few dishes, one shopping list with the amount for each dish | The biggest thing the home cook missed | Proposed |
+| 70 | 2026-12-27 | An allergen counts when it is in any choice of a line, "often in it", or in the title | Leaving out a dish too many is better than one too few | Proposed |
+| 71 | 2026-12-27 | Lists of what must not be linked (`never-*.csv`), each with a reason | A script that runs again must not bring back a mistake that somebody corrected | Proposed |
 
 ## Still open
 

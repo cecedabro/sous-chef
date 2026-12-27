@@ -2,7 +2,7 @@
 
 Stock is a list of events. The newest one per ingredient says what you have, so everything can be undone.
 """
-import datetime as dt, json, os, sqlite3
+import datetime as dt, json, os, sqlite3, threading
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -17,7 +17,8 @@ CREATE TABLE IF NOT EXISTS event (id INTEGER PRIMARY KEY, at TEXT NOT NULL, batc
 CREATE TABLE IF NOT EXISTS meal (id INTEGER PRIMARY KEY, day TEXT NOT NULL, recipe TEXT NOT NULL, title TEXT NOT NULL, eaten REAL NOT NULL, servings REAL, rating INTEGER, note TEXT, batch INTEGER);
 CREATE TABLE IF NOT EXISTS meal_item (meal INTEGER NOT NULL REFERENCES meal(id) ON DELETE CASCADE, ingredient TEXT NOT NULL, grams REAL);
 CREATE TABLE IF NOT EXISTS idea (id INTEGER PRIMARY KEY, at TEXT NOT NULL, question TEXT NOT NULL, data TEXT NOT NULL);
-CREATE TABLE IF NOT EXISTS shopping (id INTEGER PRIMARY KEY, at TEXT NOT NULL, ingredient TEXT, text TEXT NOT NULL, recipe TEXT);
+CREATE TABLE IF NOT EXISTS shopping (id INTEGER PRIMARY KEY, at TEXT NOT NULL, ingredient TEXT, text TEXT NOT NULL, recipe TEXT, amount TEXT NOT NULL DEFAULT '', bought INTEGER);
+CREATE TABLE IF NOT EXISTS plan (id INTEGER PRIMARY KEY, recipe TEXT NOT NULL, factor REAL NOT NULL DEFAULT 1);
 CREATE TABLE IF NOT EXISTS setting (key TEXT PRIMARY KEY, value TEXT NOT NULL);'''
 
 @dataclass(frozen=True)
@@ -29,17 +30,45 @@ class Item:
     date_kind: str | None
     def days(self, today): return (dt.date.fromisoformat(self.date) - today).days if self.date and self.place != 'freezer' else None
 
+class Rows(list):
+    """What a question gave back, already read, so nobody else can disturb it"""
+    lastrowid = None
+    def fetchall(self): return self
+    def fetchone(self): return self[0] if self else None
+
+class Store:
+    """One database for all pages that are open at the same time: one at a time, please."""
+    def __init__(self, path): self.lock, self.db = threading.RLock(), sqlite3.connect(path, check_same_thread=False)
+    def execute(self, query, values=()):
+        with self.lock: got = self.db.execute(query, values); out = Rows(got.fetchall()); out.lastrowid = got.lastrowid; return out
+    def executemany(self, query, many):
+        with self.lock: self.db.executemany(query, many)
+    def __enter__(self): self.lock.acquire(); return self.db.__enter__()
+    def __exit__(self, *error):
+        try: return self.db.__exit__(*error)
+        finally: self.lock.release()
+
 class Kitchen:
     def __init__(self, path=DB):
         if path != ':memory:': Path(path).parent.mkdir(exist_ok=True)
-        self.db = sqlite3.connect(path, check_same_thread=False); self.db.executescript(SCHEMA); self.db.execute('PRAGMA foreign_keys = ON')
+        self.db = Store(path); self._renew(); self.db.execute('PRAGMA foreign_keys = ON')
+
+    def _renew(self):
+        """Make the tables, and give a kitchen from an older version the columns it does not have yet. Nothing is ever removed."""
+        self.db.db.executescript(SCHEMA)
+        fresh = sqlite3.connect(':memory:'); fresh.executescript(SCHEMA)
+        for (table,) in fresh.execute("SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%'").fetchall():
+            have = {r[1] for r in self.db.execute(f'PRAGMA table_info({table})')}
+            for _, name, kind, needed, default, _ in fresh.execute(f'PRAGMA table_info({table})').fetchall():
+                if name not in have: self.db.db.execute(f"ALTER TABLE {table} ADD COLUMN {name} {kind}{' NOT NULL' if needed else ''}{f' DEFAULT {default}' if default is not None else ''}")
+        self.db.db.commit(); fresh.close()
 
     def today(self): return dt.date.today()
     def stock(self):
         """ingredient -> Item, without what is gone"""
         q = 'SELECT ingredient, level, place, date, date_kind FROM event WHERE id IN (SELECT max(id) FROM event WHERE undone = 0 GROUP BY ingredient) ORDER BY id'
         return {r[0]: Item(*r) for r in self.db.execute(q) if r[1] != 'gone'}
-    def _batch(self): return self.db.execute('SELECT coalesce(max(batch), 0) + 1 FROM event').fetchone()[0]
+    def _batch(self): return self.db.execute('SELECT max((SELECT coalesce(max(batch), 0) FROM event), (SELECT coalesce(max(batch), 0) FROM meal)) + 1').fetchone()[0]
     def put(self, ingredient, level='have', place='cupboard', date=None, date_kind=None, batch=None):
         if date: dt.date.fromisoformat(date)
         batch = batch or self._batch()
@@ -47,13 +76,13 @@ class Kitchen:
         return batch
     def undo(self, batch):
         """Takes back everything that was done at once. Also the meal that caused it."""
-        with self.db: self.db.execute('UPDATE event SET undone = 1 WHERE batch = ?', (batch,)); self.db.execute('DELETE FROM meal WHERE batch = ?', (batch,))
+        with self.db: self.db.execute('UPDATE event SET undone = 1 WHERE batch = ?', (batch,)); self.db.execute('DELETE FROM meal WHERE batch = ?', (batch,)); self.db.execute('UPDATE shopping SET bought = NULL WHERE bought = ?', (batch,))
 
-    def cooked(self, recipe, title, items, used, eaten=1, servings=None):
+    def cooked(self, recipe, title, items, used, eaten=1, servings=None, day=None):
         """items: [(ingredient, grams or None)] of the whole dish. used: the ingredients that go one level down in the kitchen."""
         batch, stock = self._batch(), self.stock()
         with self.db:
-            meal = self.db.execute('INSERT INTO meal (day, recipe, title, eaten, servings, batch) VALUES (?,?,?,?,?,?)', (self.today().isoformat(), recipe, title, eaten, servings, batch)).lastrowid
+            meal = self.db.execute('INSERT INTO meal (day, recipe, title, eaten, servings, batch) VALUES (?,?,?,?,?,?)', (day or self.today().isoformat(), recipe, title, eaten, servings, batch)).lastrowid
             self.db.executemany('INSERT INTO meal_item VALUES (?,?,?)', [(meal, i, g) for i, g in items])
         for i in dict.fromkeys(used):
             x = stock.get(i)
@@ -71,16 +100,31 @@ class Kitchen:
     def idea(self, n):
         r = self.db.execute('SELECT data FROM idea WHERE id = ?', (n,)).fetchone(); return json.loads(r[0]) if r else None
 
+    def correct(self, meal, eaten, servings, day):
+        with self.db: self.db.execute('UPDATE meal SET eaten = ?, servings = ?, day = ? WHERE id = ?', (eaten, servings, day, meal))
+    def forget(self, meal):
+        with self.db: self.db.execute('DELETE FROM meal WHERE id = ?', (meal,))
+
     def shopping(self):
-        """What is on the list: [dict(id, ingredient or None, text, recipe or None)]"""
-        return [dict(zip(('id', 'ingredient', 'text', 'recipe'), r)) for r in self.db.execute('SELECT id, ingredient, text, recipe FROM shopping ORDER BY id')]
-    def want(self, ingredient, text, recipe=None):
-        """Put something on the list. False when it was there already."""
-        if any(x['ingredient'] == ingredient if ingredient else x['text'].lower() == text.lower() for x in self.shopping()): return False
-        with self.db: self.db.execute('INSERT INTO shopping (at, ingredient, text, recipe) VALUES (?,?,?,?)', (dt.datetime.now().isoformat(timespec='seconds'), ingredient, text, recipe))
+        """What is on the list: [dict(id, ingredient or None, text, recipe or None, amount)]"""
+        return [dict(zip(('id', 'ingredient', 'text', 'recipe', 'amount'), r)) for r in self.db.execute('SELECT id, ingredient, text, recipe, amount FROM shopping WHERE bought IS NULL ORDER BY id')]
+    def want(self, ingredient, text, recipe=None, amount=''):
+        """Put something on the list. False when it was there already for the same dish."""
+        same = [x for x in self.shopping() if (x['ingredient'] == ingredient if ingredient else x['text'].lower() == text.lower())]
+        if any(x['recipe'] == recipe or not recipe for x in same): return False
+        with self.db: self.db.execute('INSERT INTO shopping (at, ingredient, text, recipe, amount) VALUES (?,?,?,?,?)', (dt.datetime.now().isoformat(timespec='seconds'), ingredient, text, recipe, amount))
         return True
-    def unwant(self, n):
-        with self.db: self.db.execute('DELETE FROM shopping WHERE id = ?', (n,))
+    def buy(self, some, batch=None):
+        """Off the list. With a batch it comes back when you undo that batch."""
+        with self.db: self.db.executemany('UPDATE shopping SET bought = ? WHERE id = ?', [(batch or 0, n) for n in some])
+
+    def plan(self):
+        """The dishes you want to make: [dict(id, recipe, factor)]. factor 2 = twice the recipe."""
+        return [dict(zip(('id', 'recipe', 'factor'), r)) for r in self.db.execute('SELECT id, recipe, factor FROM plan ORDER BY id')]
+    def add_plan(self, recipe, factor=1):
+        with self.db: self.db.execute('DELETE FROM plan WHERE recipe = ?', (recipe,)); self.db.execute('INSERT INTO plan (recipe, factor) VALUES (?,?)', (recipe, factor))
+    def drop_plan(self, recipe):
+        with self.db: self.db.execute('DELETE FROM plan WHERE recipe = ?', (recipe,))
 
     def get(self, key, default=None):
         r = self.db.execute('SELECT value FROM setting WHERE key = ?', (key,)).fetchone(); return json.loads(r[0]) if r else default

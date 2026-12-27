@@ -6,18 +6,18 @@
 
 | What | How many | Of all |
 |---|---|---|
-| ingredients | 1,726 |  |
-| with a nutrition profile of their own | 1,180 | 68% |
-| with a weight for a piece or a spoon | 526 | 30% |
+| ingredients | 1,727 |  |
+| with a nutrition profile of their own | 1,183 | 69% |
+| with a weight for a piece or a spoon | 525 | 30% |
 | with a number in Wikidata | 1,311 | 76% |
 | with numbers in other databases | 770 | 45% |
-| with a page in the open cookbook | 367 | 21% |
-| with something that can replace it | 61 | 4% |
-| with a footprint | 551 | 32% |
+| with a page in the open cookbook | 366 | 21% |
+| with something that can replace it | 52 | 3% |
+| with a footprint | 541 | 31% |
 | with a measured taste | 134 | 8% |
 | with vegan or vegetarian known | 1,054 | 61% |
 | recipes | 3,699 |  |
-| claims with a source | 12,086 |  |
+| claims with a source | 12,024 |  |
 
 Of the 32,194 ingredient lines in the recipes we understand 88% with confidence.
 
@@ -27,12 +27,12 @@ A profile always comes from one table. The first table that has the food wins; w
 
 | Table | Foods | Links by hand | Links by name |
 |---|---|---|---|
-| Ciqual French food composition table 2025 | 3484 | 858 | 39 |
-| McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID) | 2887 | 652 | 41 |
+| Ciqual French food composition table 2025 | 3484 | 857 | 36 |
+| McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID) | 2887 | 649 | 42 |
 | Norwegian Food Composition Table (Matvaretabellen) 2026 | 2121 | 517 | 26 |
-| Swedish Food Composition Database (Livsmedelsdatabasen) | 2606 | 0 | 353 |
-| Swiss Food Composition Database 7.1 | 1215 | 3 | 347 |
-| USDA FoodData Central, SR Legacy 2018 | 7793 | 164 | 470 |
+| Swedish Food Composition Database (Livsmedelsdatabasen) | 2606 | 1 | 350 |
+| Swiss Food Composition Database 7.1 | 1215 | 4 | 345 |
+| USDA FoodData Central, SR Legacy 2018 | 7793 | 169 | 471 |
 
 ## Sources
 
@@ -59,11 +59,11 @@ Nothing.
 
 ## Still missing, most used first
 
-**No nutrition:** seasoned-salt (58), dijon-mustard (50), barbecue-rub (43), food-coloring (28), rice-vinegar (26), plum-tomato (24), berbere (23), ginger-paste (18), italian-seasoning (18), lemon-pepper (18), garlic-paste (15), palm-sugar (15), pandan-leaf (15), rosewater (15), garlic-salt (14), ginger-garlic-paste (14), mixed-spice (13), shrimp-paste (13), star-anise (13), chipotle-powder (12), citric-acid (12), locust-bean (12), malt-vinegar (12), orange-blossom-water (12), almond-extract (11), banana-leaf (11), chipotle-in-adobo (11), potash (11), sambal (11), adobo-sauce (10).
+**No nutrition:** seasoned-salt (58), dijon-mustard (50), barbecue-rub (43), ground-crayfish (41), food-coloring (28), rice-vinegar (26), plum-tomato (24), berbere (23), ginger-paste (18), italian-seasoning (18), lemon-pepper (18), garlic-paste (15), palm-sugar (15), pandan-leaf (15), rosewater (15), garlic-salt (14), ginger-garlic-paste (14), mixed-spice (13), shrimp-paste (13), star-anise (13), chipotle-powder (12), citric-acid (12), locust-bean (12), malt-vinegar (12), orange-blossom-water (12), almond-extract (11), banana-leaf (11), chipotle-in-adobo (11), potash (11), sambal (11).
 
-**No weight:** water (1029), tomato-paste (138), beef (118), stock-cube (107), bacon (103), cheese (102), ground-beef (91), mixed-meat (86), chile-powder (82), white-wine (78), stock (72), fish (65), vegetable-stock (62), chile-flakes (60), seasoned-salt (58), mixed-vegetables (57), mozzarella (56), chocolate-chips (52), pork (52), crayfish (51), tomato-sauce (51), bean (50), chocolate (50), dijon-mustard (50), smoked-paprika (49), self-rising-flour (47), allspice (46), hard-boiled-egg (45), yeast (45), ice (44).
+**No weight:** water (1029), tomato-paste (138), beef (118), stock-cube (107), oregano (106), bacon (103), cheese (102), ground-beef (91), mixed-meat (86), chile-powder (82), white-wine (78), stock (72), fish (65), vegetable-stock (62), chile-flakes (60), seasoned-salt (58), shrimp (58), mixed-vegetables (57), mozzarella (56), chocolate-chips (52), pork (52), tomato-sauce (51), bean (50), chocolate (50), dijon-mustard (50), smoked-paprika (49), self-rising-flour (47), allspice (46), hard-boiled-egg (45), yeast (45).
 
-**No wikidata number:** egg (734), brown-sugar (209), mixed-meat (86), dry-yeast (77), chile-flakes (60), red-chili-pepper (50), smoked-paprika (49), barbecue-rub (43), mixed-herbs (43), desiccated-coconut (35), lamb (29), hamburger-bun (23), zucchini (23), ginger-paste (18), tabasco (18), mixed-minced-meat (17), bacon-fat (14), ginger-garlic-paste (14), sliced-almond (14), corn-flour (13), chipotle-powder (12), hot-dog (12), locust-bean (12), squash (12), chipotle-in-adobo (11), stewing-beef (11), adobo-sauce (10), whipped-topping (10), yellow-bell-pepper (9), chana-dal (8).
+**No wikidata number:** egg (734), brown-sugar (209), mixed-meat (86), dry-yeast (77), chile-flakes (60), red-chili-pepper (50), smoked-paprika (49), barbecue-rub (43), mixed-herbs (43), ground-crayfish (41), desiccated-coconut (35), lamb (29), hamburger-bun (23), zucchini (23), ginger-paste (18), tabasco (18), mixed-minced-meat (17), bacon-fat (14), ginger-garlic-paste (14), sliced-almond (14), corn-flour (13), chipotle-powder (12), hot-dog (12), locust-bean (12), squash (12), chipotle-in-adobo (11), stewing-beef (11), adobo-sauce (10), whipped-topping (10), yellow-bell-pepper (9).
 
 ## Numbers to look at
 
@@ -87,15 +87,19 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 
 | Table | Food | Would be | Why not |
 |---|---|---|---|
+| ciqual | Mixed vegetables, frozen, raw | mixed-vegetables | fried, with fat and salt |
+| ciqual | Cider, dry | cider | dry cider is not dried |
 | ciqual | Liquid caramel | caramel | fat is 0, the others say about 22 |
 | norwegian-food-table | Coriander, raw | coriander-seed | a raw spice is a fresh plant, not what is in the jar |
 | norwegian-food-table | Chicken, thigh (leg without drumstick), with skin, raw | chicken-thigh | energy-kcal is 194, the others say about 116 |
 | norwegian-food-table | Coriander, dried | coriander-seed | protein is 21.9, the others say about 12.4 |
+| norwegian-food-table | Pepper sauce | hot-sauce | energy-kcal is 158, the others say about 12 |
 | norwegian-food-table | Jam, without added sugar | jam | energy-kcal is 22, the others say about 235 |
 | norwegian-food-table | Salad dressing, no fat | salad-dressing | energy-kcal is 61, the others say about 303 |
+| cofid | Catfish, raw | catfish | in Britain this is wolffish |
 | cofid | Peppermints | peppermint | sweets not a herb |
 | cofid | Beef, fillet steak, raw, lean | beef-steak | energy-kcal is 140, the others say about 229 |
-| cofid | Beef, fat, average, raw | beef-tallow | energy-kcal is 558, the others say about 891 |
+| cofid | Beef, fat, average, raw | beef-tallow | energy-kcal is 558, the others say about 884 |
 | cofid | Pork, fat, average, raw | pork-back-fat | water is 33.6, the others say about 7.69 |
 | swiss-food-table | Banana, dried | banana | water is 28, the others say about 3 |
 | swiss-food-table | Black pudding | black-pudding | energy-kcal is 149, the others say about 277 |
@@ -122,6 +126,7 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | swiss-food-table | Yeast, dried | yeast | energy-kcal is 354, the others say about 169 |
 | swedish-food-table | Agar dried | agar | energy-kcal is 165, the others say about 16 |
 | swedish-food-table | Bearnaise sauce 8% fat | bearnaise | energy-kcal is 112, the others say about 455 |
+| swedish-food-table | Black pudding cooked | black-pudding | fat is 9.4, the others say about 21.5 |
 | swedish-food-table | Caramel | caramel | water is 8.6, the others say about 34 |
 | swedish-food-table | Butterscotch sauce | caramel-sauce | fat is 18.5, the others say about 0 |
 | swedish-food-table | Cheese hard 10% fat | cheese | energy-kcal is 226, the others say about 400 |
@@ -129,7 +134,7 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | swedish-food-table | Sausage chorizo 9% fat | chorizo | energy-kcal is 160, the others say about 360 |
 | swedish-food-table | Cream cheese 5% fat | cream-cheese | energy-kcal is 116, the others say about 278 |
 | swedish-food-table | Duck breast raw | duck-breast | energy-kcal is 119, the others say about 337 |
-| swedish-food-table | Pepper sauce | hot-sauce | energy-kcal is 60, the others say about 158 |
+| swedish-food-table | Pepper sauce | hot-sauce | protein is 12.9, the others say about 1.29 |
 | swedish-food-table | Instant coffee powder | instant-coffee | protein is 22.5, the others say about 11.2 |
 | swedish-food-table | Mango chutney | mango-chutney | energy-kcal is 110, the others say about 189 |
 | swedish-food-table | Milk powder 1% fat | milk-powder | fat is 0.8, the others say about 26.2 |
@@ -157,12 +162,12 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | usda-sr-legacy | Pork, fresh, ground, raw | ground-pork | energy-kcal is 263, the others say about 164 |
 | usda-sr-legacy | Sauce, horseradish | horseradish-sauce | energy-kcal is 503, the others say about 153 |
 | usda-sr-legacy | Mustard, prepared, yellow | mustard | energy-kcal is 60, the others say about 151 |
-| usda-sr-legacy | Peanuts, all types, cooked, boiled, with salt | peanut | energy-kcal is 318, the others say about 631 |
 | usda-sr-legacy | Pork, fresh, separable fat, cooked | pork | energy-kcal is 626, the others say about 207 |
 | usda-sr-legacy | Pork, fresh, separable fat, raw | pork | energy-kcal is 632, the others say about 160 |
 | usda-sr-legacy | Pork, fresh, belly, raw | pork-belly | energy-kcal is 518, the others say about 253 |
-| usda-sr-legacy | Prunes, dehydrated (low-moisture), stewed | prune | energy-kcal is 113, the others say about 227 |
+| usda-sr-legacy | Prunes, dehydrated (low-moisture), uncooked | prune | water is 4, the others say about 34.9 |
 | usda-sr-legacy | Rice noodles, cooked | rice-noodle | energy-kcal is 108, the others say about 180 |
+| usda-sr-legacy | Soybeans, mature seeds, dry roasted | soybean | energy-kcal is 449, the others say about 157 |
 | usda-sr-legacy | Cake, sponge, commercially prepared | sponge-cake | energy-kcal is 290, the others say about 463 |
 | usda-sr-legacy | Wasabi | wasabi | energy-kcal is 292, the others say about 103 |
 | usda-sr-legacy | Beans, yellow, mature seeds, cooked, boiled, without salt | wax-bean | energy-kcal is 144, the others say about 35 |

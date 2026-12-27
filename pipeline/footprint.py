@@ -6,7 +6,8 @@ Agribalyse uses the codes of the French food table, so those links need no guess
 import csv, gzip, io, re
 from dataclasses import dataclass
 from . import names
-from .cards import SOURCES
+from .cards import LINKS, SOURCES
+from .link import read
 from .tables import sheet
 
 
@@ -39,15 +40,16 @@ def agribalyse():
 
 def link(rivm_foods, french, ciqual_links, alias):
     """-> [(ingredient, code, how)]. RIVM by name, Agribalyse by the code of the French table."""
+    never = {r['food_code'] for r in read(LINKS/'never.csv')}
     known, out, seen = names.index(alias), [], set()
     for f in sorted(rivm_foods, key=lambda f: ('raw' not in f.name, len(f.name), f.code)):
         hit = names.find(f.name, known)
-        if hit and hit[0] not in seen:
+        if hit and hit[0] not in seen and hit[1] != 'tinned' and f.code not in never:
             seen.add(hit[0])
             out.append((hit[0], f.code, 'name'))
     codes, done = {f.code.removeprefix('fr:') for f in french}, set()
     for i, state, code, match in ciqual_links:
-        if match == 'same' and code in codes and i not in done:
+        if match == 'same' and code in codes and i not in done and state != 'tinned' and 'fr:' + code not in never:
             done.add(i)
             out.append((i, 'fr:' + code, 'code'))
     return out

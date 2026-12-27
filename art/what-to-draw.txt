@@ -720,6 +720,7 @@ eel=long dark eel, curled
 [from the sea: {x}]
 shrimp=four pink cooked shrimps with shells
 crayfish=a whole red cooked crayfish
+ground-crayfish=a small heap of coarse reddish-brown dried crayfish powder with two small dried crayfish
 salmon=a thick raw salmon fillet with its skin
 crab=a whole red-brown crab
 anchovy=a few small silver anchovies

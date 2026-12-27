@@ -5,6 +5,7 @@ A value that is missing stays missing. It never becomes zero. What the source ca
 import csv, functools, gzip, io, json, re, warnings, zipfile
 from dataclasses import dataclass, field
 import yaml
+from engine.knowledge import TABLES
 from .cards import ROOT, SOURCES
 
 warnings.filterwarnings('ignore', module='openpyxl')         # it complains about the header of the original files
@@ -34,9 +35,9 @@ def called(table):
 def number(text):
     """'<0,5' -> (0.5, 'below'), 'traces' -> (0, 'trace'), 'n.d.' -> None"""
     t = str(text if text is not None else '').strip().replace(',', '.')
-    if t.lower() in ('traces', 'tr', 'tr.'):
+    if t.lower() in ('trace', 'traces', 'tr', 'tr.'):
         return 0.0, 'trace'
-    m = re.fullmatch(r'(<?) ?(-?\d+(?:\.\d+)?(?:[eE]-?\d+)?)', t)
+    m = re.fullmatch(r'(<?)\s*(-?\d+(?:\.\d+)?(?:[eE]-?\d+)?)', t)
     return (max(0.0, float(m[2])), 'below' if m[1] else None) if m else None
 
 
@@ -45,6 +46,10 @@ def fill_in(food):
     v = food.values
     if 'salt' not in v and 'sodium' in v:                    # the rule for EU labels, Regulation 1169/2011
         v['salt'] = (round(v['sodium'][0] * 2.5 / 1000, 4), 'calculated')
+    if v.get('salt', (0, ''))[1] != 'calculated' and v.get('sodium', (0, 'x'))[1] is None:      # a few salt values do not fit the sodium in the same row: then the sodium counts
+        from_sodium = v['sodium'][0] * 2.5 / 1000
+        if 'salt' in v and v['salt'][0] > 2 * from_sodium + .1:
+            v['salt'] = (round(from_sodium, 4), 'calculated')
     return food
 
 
@@ -62,7 +67,7 @@ def ciqual():
         heading = ' '.join(rows[0][n].replace('(vitamine E)(', '(').split())
         m = re.match(r'(.*?) ?\((kJ|kcal|g|mg|µg) 100 ?m?g\)$', heading)
         if not m:
-            raise SystemExit(f'CIQUAL: I cannot read the heading "{heading}"')
+            raise ValueError(f'CIQUAL: I cannot read the heading "{heading}"')
         i = re.sub(r'[^a-z0-9]+', '-', f'{m[1]} {m[2] if m[2] in ("kJ", "kcal") else ""}'.lower()).strip('-')
         if i in names:
             column[n] = names[i]
@@ -183,5 +188,6 @@ def usa():
 
 
 # The order is the order of preference: French first (most nutrients), the rest of Europe next, America last.
-READERS = {'ciqual': ciqual, 'norwegian-food-table': norway, 'cofid': britain, 'swiss-food-table': switzerland, 'swedish-food-table': sweden, 'usda-sr-legacy': usa}
+_ALL = {'ciqual': ciqual, 'norwegian-food-table': norway, 'cofid': britain, 'swiss-food-table': switzerland, 'swedish-food-table': sweden, 'usda-sr-legacy': usa}
+READERS = {t: _ALL[t] for t in TABLES}                                  # the order is in engine/knowledge.py
 PREFIX = {'ciqual': '', 'norwegian-food-table': 'no:', 'cofid': 'uk:', 'swiss-food-table': 'ch:', 'swedish-food-table': 'se:', 'usda-sr-legacy': 'us:'}

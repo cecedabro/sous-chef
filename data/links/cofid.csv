@@ -89,7 +89,6 @@ lettuce,raw,13-520,same
 mixed-salad-greens,as-sold,15-648,same
 arugula,raw,13-522,same
 watercress,raw,13-669-2,same
-endive,raw,13-240,same
 mushroom,cooked,13-506,same
 mushroom,raw,13-505,same
 shiitake,cooked,13-295,same
@@ -340,7 +339,6 @@ red-snapper,raw,16-126,same
 sardine,cooked,16-438,same
 sardine,raw,16-401,same
 catfish,cooked,16-008,same
-catfish,raw,16-007,same
 tilapia,raw,16-154,same
 sea-bass,cooked,16-386,same
 sea-bass,raw,16-385,same
@@ -603,7 +601,6 @@ cream-of-mushroom-soup,tinned,17-713,same
 cream-of-chicken-soup,tinned,17-695,same
 tomato-soup,as-sold,17-636,same
 sugar,as-sold,17-063,same
-powdered-sugar,as-sold,17-062,same
 brown-sugar,as-sold,17-060,same
 honey,as-sold,17-050,same
 golden-syrup,as-sold,17-065,same

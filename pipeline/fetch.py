@@ -2,31 +2,39 @@
 
 A new file first goes to a folder on its own (.staging/, not in git). It replaces the old one when
   - it can be read by our reader,
-  - it has at least 95% of the foods it had, and
+  - it has at least 95% of the foods, and of the values of each nutrient, that it had, and
   - every food that we linked by hand is still there.
 Otherwise nothing changes and you read why. The card gets the new checksum and date, so git shows exactly what came in.
 """
+import collections
 import datetime as dt
-import gzip, html, json, re, shutil, sys, time, urllib.error, urllib.parse, urllib.request
+import gzip, html, http.client, json, re, shutil, sys, time, urllib.error, urllib.parse, urllib.request
 import yaml
-from . import cards, link, tables
+from . import cards, footprint, link, tables
 from .cards import ROOT, SOURCES
 
 STAGING = ROOT/'.staging'
 AGENT = {'User-Agent': 'CookbookCatalogueBot/0.1 (generic research client)'}      # no names of people or projects
 
 
-def get(url, tries=4):
+WAIT = 5                                                         # seconds before trying again
+
+
+class Trouble(Exception):
+    """This source cannot be fetched now. The others still can."""
+
+
+def get(url, tries=3):
     for n in range(tries):
         try:
             return urllib.request.urlopen(urllib.request.Request(url, headers=AGENT), timeout=120).read()
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504):
-                raise SystemExit(f'{url} answers {e.code}. Has it moved? Look at the page of the source and correct its card.')
-        except (urllib.error.URLError, TimeoutError):
+                raise Trouble(f'{url} answers {e.code}. Has it moved? Look at the page of the source and correct its card.')
+        except (OSError, http.client.HTTPException):                        # no internet, cut off half way
             pass
-        time.sleep(10 * (n + 1))
-    raise SystemExit(f'{url} does not answer. Try again later.')
+        time.sleep(WAIT * (n + 1))
+    raise Trouble(f'{url} does not answer. Try again later.')
 
 
 def address(way):
@@ -36,7 +44,7 @@ def address(way):
     page = html.unescape(get(way['page']).decode('utf-8', 'replace'))
     found = re.search(way['find'], page)
     if not found:
-        raise SystemExit(f'No link like {way["find"]} on {way["page"]}. Look there and correct the card.')
+        raise Trouble(f'No link like {way["find"]} on {way["page"]}. Look there and correct the card.')
     return found[0]
 
 
@@ -86,27 +94,51 @@ def wikidata(target):
     w.fetch(target)
 
 
+FOOTPRINTS = {'rivm-footprint': footprint.rivm, 'agribalyse': footprint.agribalyse}
 STEPS = {'sweden': sweden, 'wikidata': wikidata}
 
 
-def sound(source, folder):
-    """What is wrong with the new files of a food table? Empty = take it."""
-    if source not in tables.READERS:
-        return []
-    before = {f.code for f in tables.READERS[source]()}
-    real, tables.SOURCES = tables.SOURCES, folder.parent
+def measure(source, folder):
+    """How much is in the files of a source: {what: how many}. Fails when our reader cannot read them."""
+    real = tables.SOURCES, footprint.SOURCES
+    tables.SOURCES = footprint.SOURCES = folder.parent
     try:
-        after = {f.code for f in tables.READERS[source]()}
-    except Exception as e:                                       # any error means: the layout changed
-        return [f'our reader cannot read it: {type(e).__name__}: {e}']
+        if source in tables.READERS:
+            foods = list(tables.READERS[source]())
+            return {'foods': len(foods), **{f'values of {n}': c for n, c in collections.Counter(n for f in foods for n in f.values).items()}}
+        if source in FOOTPRINTS:
+            return {'foods': len(list(FOOTPRINTS[source]()))}
     finally:
+        tables.SOURCES, footprint.SOURCES = real
+    out = {}
+    for f in folder.iterdir():
+        if f.name in ('source.yaml', 'README.md'):
+            continue
+        data = content(f)
+        if data.lstrip()[:15].lower().startswith((b'<!doctype', b'<html')):
+            raise ValueError(f'{f.name} is a web page')
+        if '.json' in f.suffixes:
+            out[f'items in {f.name}'] = len(json.loads(data))
+        else:
+            out[f'lines in {f.name}'] = data.count(b'\n')
+    return out
+
+
+def sound(source, folder):
+    """What is wrong with the new files? Empty = take them. They may not have lost more than 5% of anything."""
+    before = measure(source, SOURCES/source)
+    try:
+        after = measure(source, folder)
+    except Exception as e:                                       # any error means: the layout changed, or it is no data at all
+        return [f'our reader cannot read it: {type(e).__name__}: {e}']
+    out = [f'{after.get(what, 0):,} {what}, the old one has {n:,}' for what, n in before.items() if after.get(what, 0) < .95 * n]
+    if source in tables.READERS:
+        real, tables.SOURCES = tables.SOURCES, folder.parent
+        codes = {f.code for f in tables.READERS[source]()}
         tables.SOURCES = real
-    out = []
-    if len(after) < .95 * len(before):
-        out.append(f'it has {len(after)} foods, the old one {len(before)}')
-    lost = sorted({f'{c} ({i})' for i, _, c, _ in link.by_hand(source)} - {f'{c} ({i})' for i, _, c, _ in link.by_hand(source) if c in after})
-    if lost:
-        out.append(f'{len(lost)} foods that we linked by hand are gone: {", ".join(lost[:10])}')
+        lost = sorted({f'{c} ({i})' for i, _, c, _ in link.by_hand(source) if c not in codes})
+        if lost:
+            out.append(f'{len(lost)} foods that we linked by hand are gone: {", ".join(lost[:10])}')
     return out
 
 
@@ -129,7 +161,7 @@ def update(source, card, take=True):
         else:
             data = get(address(way))
             target.write_bytes(packed(data) if way.get('gzip') else data)
-        if not (old/way['file']).exists() or content(target) != content(old/way['file']):
+        if not (old/way['file']).exists() or content(target) != content(old/way['file']) or cards.checksum(old/way['file']) != card['files'].get(way['file']):
             changed.append(way['file'])
     if not changed:
         shutil.rmtree(new)
@@ -156,5 +188,16 @@ def main(names=(), take=True):
     all_cards = {f.parent.name: yaml.safe_load(f.read_text(encoding='utf-8')) for f in sorted(SOURCES.glob('*/source.yaml'))}
     if unknown := set(names) - set(all_cards):
         sys.exit(f'I do not know {", ".join(sorted(unknown))}. There are: {", ".join(all_cards)}')
+    failed = []
     for source in names or all_cards:
-        print(f'{source}: {update(source, all_cards[source], take)}', flush=True)
+        try:
+            said = update(source, all_cards[source], take)
+        except Trouble as e:
+            said = f'FAILED: {e}'
+        if said.startswith(('FAILED', 'NEW VERSION NOT')):
+            failed.append(source)
+        fixed = all_cards[source].get('fixed')
+        print(f'{source}: {said}{f". This address is always the same version; look for a newer one at {all_cards[source]["url"]}" if fixed else ""}', flush=True)
+    if failed:
+        print(f'\nNot renewed: {", ".join(failed)}. We keep what we had, so everything still works.')
+    return failed

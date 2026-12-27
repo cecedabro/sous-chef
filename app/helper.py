@@ -100,7 +100,7 @@ class Helper:
         except (KeyError, TypeError, AttributeError) as e: return {'repair': [f'a field is missing or has the wrong form: {e}']}
         except ValueError as e: return {'repair': [str(e)]}
         if not r.ingredients: return {'repair': ['there are no ingredients in it']}
-        bad = [f'{self.k.names[i]} contains {a}, and the cook must not have that' for i in r.ingredients for a, level in self.k.allergens(i) if a in self.kitchen.get('allergies', []) and level == 'contains']
+        bad = [f'{self.k.names[i]} contains {a} or often does, and the cook must not have that' for i in r.ingredients for a, _ in self.k.allergens(i) if a in self.kitchen.get('allergies', [])]
         safety = self.safety.check(r, self.kitchen.get('vulnerable', False)); bad += [f'{f.text}. {f.because[-1]}' for f in safety if f.status == 'problem']
         if bad: return {'repair': bad}
         removed = 0

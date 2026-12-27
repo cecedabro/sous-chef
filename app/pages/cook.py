@@ -1,17 +1,19 @@
 """Finding a dish, one recipe, the exact recipes with a time plan, ideas, and the AI box."""
 import asyncio
+import datetime as dt
 import re
 
 from fastapi import Form, HTTPException, Request
 from fastapi.responses import JSONResponse
 
 from engine import baking, cooking, ideas, questions
-from engine.matching import key
+from engine.scale import scale
 from .. import goals
 from ..find import FREE, minutes, servings
 from ..helper import Helper, Off
 
 SHOWN = 24
+KINDS = {'dinner': 'dinner', 'breakfast': 'breakfast', 'small': 'small dishes', 'bread': 'bread', 'sweet': 'sweet', 'drink': 'drinks', 'extra': 'sauces and extras'}
 
 
 def add(app, c):
@@ -19,18 +21,27 @@ def add(app, c):
     busy = asyncio.Lock()
 
     @app.get('/cook')
-    def cook(request: Request, q: str = '', most: str = '', cuisine: str = '', diet: str = '', page: int = 1):
+    def cook(request: Request, q: str = '', most: str = '', cuisine: str = '', diet: str = '', meal: str = 'dinner', minutes: str = '', page: int = 1):
         q, stock = q[:200], kitchen.stock()
         cuisine = cuisine if cuisine in k.cuisines else ''
         diet = diet if diet in ('vegetarian', 'vegan') else ''
-        want = finder.named(q)
+        meal = meal if meal in KINDS else ''
+        want, rest, either = finder.read(q)
         shown = SHOWN * max(1, min(page, 20))
-        hits = []
+
+        def search(text, meal):
+            hits = finder.find(stock, want, ' '.join(text), c.mine, c.soon(), None, int(most[:3]) if most.isdecimal() else None, either, meal, int(minutes[:4]) if minutes.isdecimal() else None)
+            return [h for h in hits if (not cuisine or h.id in k.cuisines[cuisine]) and (not diet or finder.fits(h.id, diet))]
+
+        hits, note = [], ''
         if q or stock or cuisine or diet:
-            hits = finder.find(stock, want, '' if want else q, c.mine, c.soon(), None, int(most) if most.isdigit() else None)
-            hits = [h for h in hits if (not cuisine or h.id in k.cuisines[cuisine]) and (not diet or finder.fits(h.id, diet))]
-        return c.show(request, 'cook', q=q, want=want, hits=hits[:shown], total=len(hits), more=page + 1 if len(hits) > shown else None,
-                      stock=stock, most=most, cuisine=cuisine, diet=diet, mine=c.mine, exact=c.exact, cuisines_of=c.cuisines_of)
+            hits = search(rest, meal)
+            if q and not hits and meal:                                    # somebody who types "cake" wants cake
+                hits, meal = search(rest, ''), ''
+            if want and rest and not hits:
+                hits, note = search((), ''), f"No dish has \"{' '.join(rest)}\" in its name, so these are all dishes with the food you named."
+        return c.show(request, 'cook', q=q, want=want, either=either, note=note, hits=hits[:shown], total=len(hits), more=page + 1 if len(hits) > shown else None, stock=stock,
+                      most=most, cuisine=cuisine, diet=diet, meal=meal, minutes=minutes, kinds=KINDS, mine=c.mine, exact=c.exact, cuisines_of=c.cuisines_of, times=finder.minutes)
 
     @app.post('/ask')
     async def ask(question: str = Form(...)):
@@ -49,7 +60,7 @@ def add(app, c):
 
     @app.get('/idea/{n}')
     def idea(request: Request, n: int):
-        d = kitchen.idea(n)
+        d = kitchen.idea(n) if 0 < n < 2**31 else None
         if not d:
             raise HTTPException(404)
         return c.show(request, 'idea', d=d, title={s['id']: s['id'].replace('-', ' ') for s in d['steps']})
@@ -94,7 +105,9 @@ def add(app, c):
         return out
 
     @app.get('/recipe/{r:path}')
-    def recipe(request: Request, r: str):
+    def recipe(request: Request, r: str, x: float = 1):
+        """x: how many times the recipe"""
+        x = x if 0 < x <= 20 else 1
         if r not in finder.info:
             raise HTTPException(404)
         page, stock = finder.page(r), kitchen.stock()
@@ -102,12 +115,12 @@ def add(app, c):
         lines = []
         for line, weight in page['lines']:
             state, mine, maybe = line_state(line, stock, home)
-            lines.append(dict(text=line.text, state=state, options=line.options if line.sure else (), home=mine, maybe=maybe, weight=weight,
-                              estimate=weight and state != 'free' and not re.search(r'\d\s*(?:g|kg|grams?|kilos?)\b', line.text)))
+            lines.append(dict(text=scale(line.text, x), state=state, options=line.options if line.sure else (), home=mine, maybe=maybe, weight=weight,
+                              grams=weight and weight.grams * x, estimate=weight and state != 'free' and not re.search(r'\d\s*(?:g|kg|grams?|kilos?)\b', line.text)))
         food, counted, total = goals.of_recipe(k, page['lines'])
         shown = [(x, food[x]) for x in ('energy-kcal', 'protein', 'carbohydrate', 'fat', 'fat-saturated', 'fibre', 'salt') if x in food]
         return c.show(request, 'recipe', p=page, lines=lines, care=safety_of([l for l, _ in page['lines']], kitchen.get('vulnerable', False)),
-                      bad=finder.allergens(r, c.mine), mine=c.mine, food=shown, counted=counted, total=total, sv=servings(page['servings']), minutes=minutes,
+                      bad=finder.allergens(r, c.mine), mine=c.mine, food=shown, counted=counted, total=total, sv=servings(page['servings']), x=x, planned=r in {p['recipe'] for p in kitchen.plan()}, today=kitchen.today().isoformat(), minutes=minutes,
                       cuisines=c.cuisines_of.get(r, []), exact=next((n for n, e in c.exact.items() if e.source == r), None), fits=[d for d in ('vegan', 'vegetarian') if finder.fits(r, d)][:1])
 
     @app.post('/cooked')
@@ -122,10 +135,20 @@ def add(app, c):
             raise HTTPException(400)
         if not (0 < eaten < 50 and 0 <= serves < 500):
             raise HTTPException(400)
+        day = form.get('day') or None
+        try:
+            x = float(form.get('x') or 1)                                   # how many times the recipe
+            if not 0 < x <= 20:
+                raise ValueError
+            if day and dt.date.fromisoformat(day) > kitchen.today():
+                raise ValueError
+        except ValueError:
+            raise HTTPException(400, 'That number or date cannot be right')
         page = finder.page(r)
-        items = [(l.options[0], w.grams if w else None) for l, w in page['lines'] if l.sure and l.options]
+        items = [(l.options[0], w.grams * x if w else None) for l, w in page['lines'] if l.sure and l.options]
         used = [i for i in form.getlist('used') if i in k.names]
-        batch, _ = kitchen.cooked(r, page['title'], items, used, eaten, serves or None)
+        batch, _ = kitchen.cooked(r, page['title'], items, used, eaten, serves or None, day)
+        kitchen.drop_plan(r)
         return c.go('/week', f"Logged: {page['title']}", batch)
 
     # ---- bread and other exact recipes
@@ -136,7 +159,7 @@ def add(app, c):
             raise HTTPException(404)
         moments, unknown = baking.plan(r)
         end, at = max(m.end for m in moments), None
-        if re.fullmatch(r'[0-2]\d:[0-5]\d', ready):
+        if re.fullmatch(r'(?:[01]\d|2[0-3]):[0-5]\d', ready):
             hours, mins = map(int, ready.split(':'))
             at = hours * 60 + mins - end
         return c.show(request, 'exact', r=r, name=name, d=baking.dough(k, r), moments=moments, unknown=unknown, at=at, ready=ready, clock=clock,

@@ -36,7 +36,7 @@ def grams(k, ingredient, line):
     known = {u: (g, f'"{food}", {k.sources[source][0]}') for u, g, food, source in k.portions(ingredient)}
     if unit in VOLUME:
         if ingredient == 'water': return Weight(n * VOLUME[unit] * 100, f'{n:g} {first[9]} of water, 100 g per decilitre')
-        if 'tablespoon' in known and unit in ('tablespoon', 'tbsp', 'teaspoon', 'tsp'):
+        if 'tablespoon' in known and 'decilitre' not in known and unit in ('tablespoon', 'tbsp', 'teaspoon', 'tsp'):
             g, food = known['tablespoon']; part = 1 if unit in ('tablespoon', 'tbsp') else 1/3
             return Weight(n * g * part, f'{n:g} {first[9]}; a tablespoon is {g:g} g ({food})')
         if 'decilitre' in known:
@@ -59,5 +59,5 @@ def nutrition(k, weighed):
         n = k.nutrition(i)
         for x, (name, v, unit, how) in (n.values if n else {}).items():
             a, c = out.get(x, (name, 0, unit, 0))[1::2]
-            out[x] = (name, a + v * g / 100, unit, c + 1)
+            out[x] = (name, a + (0 if how == 'below' else v) * g / 100, unit, c + 1)               # "less than 2" adds nothing: the sum is "at least"
     return out

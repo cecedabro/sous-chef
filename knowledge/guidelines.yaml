@@ -19,25 +19,25 @@ sources:
 food:
   vegetables:
     {name: Vegetables, grams: 1400, more: true, said: "at least 200 g a day", source: gr-2015, groups: [vegetable],
-     not: [potato, sweet-potato, cassava, yam, taro, cocoyam, potato-chips, french-fries, hash-browns, mashed-potato, fried-onion, seaweed, purple-potato]}
+     not: [potato, sweet-potato, cassava, yam, taro, cocoyam, potato-chips, french-fries, hash-browns, mashed-potato, fried-onion, seaweed, purple-potato, nori, kombu, wakame, banana-leaf, capers, truffle], also: [stinging-nettle, nettle, dandelion, purslane, burdock, glasswort]}
   fruit:
     {name: Fruit, grams: 1400, more: true, said: "at least 200 g a day", source: gr-2015, groups: [fruit],
-     not: [lemon-juice, lime-juice, orange-juice, pineapple-juice, grapefruit-juice, lemon-zest, orange-zest, lime-zest, candied-peel, candied-orange-peel, candied-citron, candied-cherry, maraschino-cherry, guacamole, cherry-pie-filling, apple-syrup, pomegranate-molasses, banana-chips, plantain, kaffir-lime-leaf]}
+     not: [lemon-juice, lime-juice, orange-juice, pineapple-juice, grapefruit-juice, lemon-zest, orange-zest, lime-zest, candied-peel, candied-orange-peel, candied-citron, candied-cherry, maraschino-cherry, guacamole, cherry-pie-filling, apple-syrup, pomegranate-molasses, banana-chips, plantain, kaffir-lime-leaf, candied-ginger, coconut, desiccated-coconut, coconut-flakes, amchoor, elderflower, preserved-lemon, umeboshi, dried-lime], also: [elderberry, sea-buckthorn, crab-apple]}
   whole-grain:
     {name: Whole grain, grams: 630, more: true, said: "at least 90 g a day", source: gr-2015, groups: [],
-     also: [whole-wheat-bread, whole-wheat-flour, whole-wheat-pasta, rolled-oats, quick-oats, steel-cut-oats, oat-flour, brown-rice, wild-rice, black-rice, red-rice, rye-bread, bulgur, freekeh, spelt, buckwheat, quinoa, teff, teff-flour, millet, sorghum, amaranth, wheat-berry, crispbread, muesli]}
+     also: [whole-wheat-bread, whole-wheat-flour, whole-wheat-pasta, rolled-oats, quick-oats, steel-cut-oats, oat-flour, brown-rice, wild-rice, black-rice, red-rice, rye-bread, bulgur, freekeh, spelt, buckwheat, quinoa, teff, teff-flour, millet, sorghum, amaranth, wheat-berry, crispbread, muesli, farro, einkorn, kamut, rye, fonio, job-s-tears, popcorn, wheat-biscuits, sorghum-flour, millet-flour]}
   pulses:
     {name: "Beans, lentils and peas", grams: 250, more: true, said: "250 g a week, cooked", source: gr-2025, groups: [plant protein and pulse],
-     not: [carob-powder, locust-bean, textured-vegetable-protein, seitan, veggie-burger]}
+     not: [carob-powder, locust-bean, textured-vegetable-protein, seitan, veggie-burger, red-bean-paste, fermented-black-bean, pea-protein, soy-flour, okara]}
   nuts:
     {name: Unsalted nuts, grams: 105, more: true, said: "15 to 30 g a day", source: gr-2025, groups: [],
-     also: [almond, sliced-almond, walnut, hazelnut, ground-hazelnut, cashew, pecan, pistachio, macadamia, brazil-nut, pine-nut, peanut, mixed-nuts, peanut-butter, almond-butter, cashew-butter]}
+     also: [almond, sliced-almond, walnut, hazelnut, ground-hazelnut, cashew, pecan, pistachio, macadamia, brazil-nut, pine-nut, peanut, mixed-nuts, peanut-butter, almond-butter, cashew-butter, hickory-nut]}
   fish:
     {name: Fish, grams: 100, more: true, said: "100 g a week, sustainable, oily fish by preference", source: gr-2025, groups: [fish], not: [bonito-flakes, squid-ink, seaweed]}
   red-meat:
-    {name: Red meat, grams: 200, more: false, said: "no more than 200 g a week", source: gr-2025, groups: [], also: [beef, pork, lamb, mutton, goat, veal, venison, ground-beef, ground-pork, ground-lamb, ground-veal, mixed-minced-meat, horse-meat, bison, elk, reindeer, roe-deer, wild-boar, hare]}
+    {name: Red meat, grams: 200, more: false, said: "no more than 200 g a week", source: gr-2025, groups: [], also: [beef, pork, lamb, mutton, goat, veal, venison, ground-beef, ground-pork, ground-lamb, ground-veal, mixed-minced-meat, horse-meat, bison, elk, reindeer, roe-deer, wild-boar, hare, hamburger-patty, roast-beef, meatball, mixed-meat]}
   processed-meat:
-    {name: Processed meat, grams: 0, more: false, said: "as little as possible", source: gr-2025, groups: [], also: [bacon, ham, sausage, salami, chorizo, hot-dog, pancetta, pepperoni, prosciutto, corned-beef, pastrami, mortadella, smoked-sausage, breakfast-sausage, italian-sausage, liver-pate, canned-luncheon-meat, speck, lardons]}
+    {name: Processed meat, grams: 0, more: false, said: "as little as possible", source: gr-2025, groups: [], also: [bacon, ham, sausage, salami, chorizo, hot-dog, pancetta, pepperoni, prosciutto, corned-beef, pastrami, mortadella, smoked-sausage, breakfast-sausage, italian-sausage, liver-pate, canned-luncheon-meat, speck, lardons, beef-jerky, bresaola, coppa, guanciale, nduja, chinese-sausage, black-pudding, smoked-turkey, salt-pork]}
 
 # Advice we cannot count, shown as text.
 habits:

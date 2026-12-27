@@ -10,6 +10,7 @@ gives: Greenhouse gases per kilo for 2,451 foods, with the same food codes as th
 limits: >
   For France: other farms, other transport. Counted up to the plate, so with cooking; do not put it next to the RIVM numbers. Many foods share one average model.
   Version 4 exists but has no licence on it yet, so we stay on 3.1.
+fixed: true            # the address below is this version for ever
 fetch:
   - {file: agribalyse-3.1-synthese.csv.gz, url: "https://data.ademe.fr/data-fair/api/v1/datasets/agribalyse-31-synthese/raw", gzip: true}
 files:

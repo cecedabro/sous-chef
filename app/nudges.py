@@ -53,6 +53,6 @@ def _nutrient(k, finder, kitchen, stock, mine, rnd, _):
     if not low: return None
     r = rnd.choice(low); foods = [k.names[i] for i in goals.rich_in(k, r['id'], 4, stock) if not any(a in mine for a, _ in k.allergens(i))]
     if not foods: return None
-    return dict(text=f"From what you logged, {r['name'].lower()} is on the low side. Rich in it: {', '.join(foods[:4])}.", because=[f"{r['percent']:.0f}% of the EU label amount for a week, from {w['meals']} logged meals", f"counted {w['counted']} of {w['lines']} ingredient lines; meals you did not log are not in it"], picture=r['best'][0] if r['best'] else None, link='/week', link_text='See your week')
+    return dict(text=f"From what you logged, {r['name'].lower()} is on the low side. Rich in it: {', '.join(foods[:4])}.", because=[f"{r['percent']:.0f}% of a week of {goals.reference(kitchen)['name']}, from {w['meals']} logged meals", f"counted {w['counted']} of {w['lines']} ingredient lines; meals you did not log are not in it"], picture=r['best'][0] if r['best'] else None, link='/week', link_text='See your week')
 
 MAKE = {'new_cuisine': _new_cuisine, 'new_method': _new_method, 'surprise': _surprise, 'nutrient': _nutrient}

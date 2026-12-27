@@ -152,7 +152,7 @@ CREATE VIEW claim AS
   UNION ALL SELECT ingredient_id, 'what it is', label || coalesce(': ' || description, ''), source_id, wikidata, 'https://www.wikidata.org/wiki/' || wikidata, 'by name' FROM identity
   UNION ALL SELECT ingredient_id, 'allergen', allergen || ' (' || level || ')', coalesce(source_id, 'our own draft'), NULL, NULL, CASE WHEN source_id IS NULL THEN 'not checked by a person' ELSE 'also in our draft or added by them' END FROM allergen
   UNION ALL SELECT ingredient_id, diet, answer, source_id, NULL, NULL, 'by name' FROM diet
-  UNION ALL SELECT ingredient_id, 'footprint', co2 || ' kg CO2e per kg, up to the ' || stage, source_id, code, NULL, 'by ' || how FROM footprint_link JOIN footprint_food USING (code)
+  UNION ALL SELECT ingredient_id, 'footprint', name_en || ': ' || co2 || ' kg CO2e per kg, up to the ' || stage, source_id, code, NULL, 'by ' || how FROM footprint_link JOIN footprint_food USING (code)
   UNION ALL SELECT ingredient_id, topic, substr(text, 1, 120), source_id, file, url, 'the title of the page is our name' FROM guide
   UNION ALL SELECT from_id, 'can be replaced by ' || to_id, effect, source_id, NULL, url, 'named in the text about swaps' FROM substitute
   UNION ALL SELECT ingredient_id, 'number in ' || name, value, source_id, value, url, 'by way of Wikidata' FROM external_id;

@@ -2,11 +2,13 @@
 
 The encyclopedia (engine/encyclopedia.py) writes the same facts as text files; this gives them as data.
 """
+import re
 from dataclasses import dataclass, field
 
 from . import questions
 from .encyclopedia import first_part
 
+INSTEAD = re.compile(r'(?i)\b(?:substitut|don.t have|instead of|in place of|replace[ds]? (?:by|with))')
 COMPARE = ('energy-kcal', 'protein', 'fat', 'carbohydrate', 'fibre')
 TOPICS = {'choose-and-keep': 'Choosing and keeping', 'season': 'Season', 'use': 'How to use it', 'prepare': 'Preparing', 'what-it-is': 'What it is like'}
 GROUPS = {'energy': 'The big parts', 'main': 'The big parts', 'fat': 'Kinds of fat', 'sugar': 'Kinds of sugar', 'mineral': 'Minerals', 'vitamin': 'Vitamins', 'other': 'Other'}
@@ -32,6 +34,7 @@ class Dossier:
     guides: dict                          # title -> (text, url)
     swaps: list                           # [(id, name, sentence, url)]
     replaces: list
+    instead: list                         # [(text, url)]: paragraphs of the cookbook about what to use when you do not have it
     nutrition: object | None
     nutrients: dict = field(default_factory=dict)      # group -> [row]
     tables: list = field(default_factory=list)
@@ -77,6 +80,7 @@ def dossier(book, i, daily):
         guides={title: (first_part(guides[t][0], 900), guides[t][1]) for t, title in TOPICS.items() if t in guides},
         swaps=[(x, name[x], text, url) for x, text, url in k.swaps(i)],
         replaces=[(x, name[x], text, url) for x, text, url in k.replaces(i)],
+        instead=[(p, url) for text, url in guides.values() for p in text.split('\n\n') if INSTEAD.search(p)][:2],
         nutrition=nutrition,
         nutrients=nutrient_rows(k, nutrition, daily),
         tables=k.tables_say(i, COMPARE),

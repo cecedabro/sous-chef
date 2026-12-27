@@ -259,7 +259,6 @@ herring,cooked,04.383,same
 herring,raw,04.382,same
 trout,cooked,04.257,same
 trout,raw,04.256,same
-catfish,raw,04.037,same
 anchovy,tinned,04.075,same
 stockfish,dried,04.041,same
 dried-fish,dried,04.041,close
@@ -518,3 +517,4 @@ passion-fruit-juice,as-sold,06.683,same
 carrot-juice,as-sold,13.148,same
 espresso,as-sold,13.069,same
 non-alcoholic-beer,as-sold,13.026,same
+brown-cheese,as-sold,01.186,same

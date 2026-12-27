@@ -91,6 +91,8 @@ def add(app, c):
     @app.get('/read/{f:path}')
     def read(request: Request, f: str):
         """An article, or a page from docs and knowledge. Nothing else on this computer can be opened."""
+        if '\0' in f or len(f) > 300:
+            raise HTTPException(404)
         path = (ROOT/f).resolve()
         if not any(path.is_relative_to(ROOT/d) for d in MAY_READ) or path.suffix not in ('.md', '.yaml') or not path.is_file():
             raise HTTPException(404)

@@ -25,14 +25,30 @@ $$('[data-suggest]').forEach(input => {
 $$('[data-open]').forEach(b => b.addEventListener('click', () => $('#' + b.dataset.open).showModal()));
 $$('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-close]')) d.close() }));
 
-// timers: they keep the end time, so a locked screen does not make them late
+// the line about what just happened is for once: not again when you go back
+if (/[?&](said|undo|again)=/.test(location.search)) { const u = new URL(location); ['said', 'undo', 'again'].forEach(x => u.searchParams.delete(x)); history.replaceState(null, '', u) }
+
+// what this browser remembers. Private windows may refuse: then it works, but forgets
+const recall = (k, other) => { try { return JSON.parse(localStorage.getItem(k)) ?? other } catch { return other } }, store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} };
+
+// timers keep their END time, so a locked screen or another page does not stop them
 let ringing;
 const beep = () => { try { const a = ringing ||= new AudioContext(); [0, .35, .7].forEach(t => { const o = a.createOscillator(), g = a.createGain(); o.frequency.value = 880; g.gain.value = .15; o.connect(g).connect(a.destination); o.start(a.currentTime + t); o.stop(a.currentTime + t + .2) }) } catch {} };
-$$('[data-timer]').forEach(b => { let end = 0, id; const text = b.textContent;
-  const stop = () => { clearInterval(id); end = 0; b.textContent = text; b.classList.remove('on', 'done') };
-  b.addEventListener('click', () => { if (end) return stop(); ringing ||= new AudioContext(); end = Date.now() + b.dataset.timer * 60000; b.classList.add('on');
-    const tick = () => { const s = Math.round((end - Date.now()) / 1000); if (s <= 0) { clearInterval(id); b.textContent = 'Time is up'; b.classList.add('done'); beep() } else b.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` }; tick(); id = setInterval(tick, 500) }) });
-$$('.steps li').forEach(l => l.addEventListener('click', e => { if (!e.target.closest('button,a')) l.classList.toggle('past') }));
+const shelf = make('div', '', 'timers'); document.body.append(shelf);
+const left = end => { const s = Math.max(0, Math.round((end - Date.now()) / 1000)); return s ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` : 'Time is up' };
+const here = $('h1')?.textContent || '';
+function tick() { const all = recall('timers', []);
+  shelf.replaceChildren(...all.map(t => { const a = make('a', `${left(t.end)}  ${t.name}`, t.end <= Date.now() ? 'done' : ''); a.href = t.page; const x = make('button', '×'); x.setAttribute('aria-label', 'Stop this timer');
+    x.onclick = e => { e.preventDefault(); store('timers', recall('timers', []).filter(o => o.id !== t.id)); tick() }; a.append(x);
+    if (t.end <= Date.now() && !t.rung) { t.rung = true; store('timers', all); beep() } return a })) }
+$$('[data-timer]').forEach((b, n) => b.addEventListener('click', () => { ringing ||= new AudioContext(); const id = location.pathname + '#' + n, all = recall('timers', []).filter(t => t.id !== id);
+  store('timers', [...all, {id, name: here.slice(0, 26), page: location.pathname + location.search, end: Date.now() + b.dataset.timer * 60000}]); tick() }));
+tick(); setInterval(tick, 1000);
+
+// steps you ticked stay ticked for half a day
+$$('[data-remember]').forEach(list => { const k = 'steps ' + location.pathname, was = recall(k, {}), done = new Set(Date.now() - (was.at || 0) < 432e5 ? was.done : []);
+  $$('li', list).forEach((l, i) => { l.classList.toggle('past', done.has(i)); l.addEventListener('click', e => { if (e.target.closest('button,a')) return; l.classList.toggle('past') ? done.add(i) : done.delete(i); store(k, {at: Date.now(), done: [...done]}) }) }) });
+$$('.steps:not([data-remember]) li').forEach(l => l.addEventListener('click', e => { if (!e.target.closest('button,a')) l.classList.toggle('past') }));
 if ($('[data-awake]') && 'wakeLock' in navigator) { const hold = () => { if (document.visibilityState === 'visible') navigator.wakeLock.request('screen').catch(() => {}) }; hold(); document.addEventListener('visibilitychange', hold) }
 
 // the AI

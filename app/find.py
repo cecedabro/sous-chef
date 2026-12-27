@@ -1,98 +1,224 @@
 """Find a dish in the catalogue. Plain code, no AI: it counts what you have and what is missing."""
-import collections, re
+import collections
+import re
 from dataclasses import dataclass
+from pathlib import Path
+
+import yaml
 
 from engine import amounts
 from engine.knowledge import DB
 from engine.matching import words
 
-FREE = {'water', 'ice'}                 # everybody has these
-QUALITY = {'A': 0, 'B': 1, 'C': 2}
+ROOT = Path(__file__).resolve().parent.parent
+FREE = {'water', 'ice'}                                 # everybody has these
+QUALITY = {'A': 0, 'B': 1, 'C': 2}                      # how well we could read the recipe
+MEALS = yaml.safe_load((ROOT/'knowledge/meals.yaml').read_text(encoding='utf-8'))
+NOISE = set(MEALS['words that say nothing'])
+EITHER = re.compile(r'\b(?:or|of)\b', re.I)             # "kip of zalm"
+
 
 @dataclass(frozen=True)
 class Line:
+    """One ingredient line of a recipe"""
     text: str
-    sure: bool
-    options: tuple      # ingredients. More than one = or
+    sure: bool                                          # did we understand it?
+    options: tuple                                      # ingredients. More than one = or
+
 
 @dataclass(frozen=True)
 class Hit:
+    """A dish, seen from your kitchen"""
     id: str
     title: str
     have: int
-    missing: tuple      # the texts of the ingredients that you do not have
-    almost: tuple       # "lemon juice: you have lemon"
-    unsure: int         # lines the app did not understand
-    soon: tuple         # uses something that must be used soon
-    allergens: tuple    # why it is not for you
+    missing: tuple                                      # names of what you do not have
+    almost: tuple                                       # "lemon juice: you have lemon"
+    unsure: tuple                                       # lines the app did not understand
+    soon: tuple                                         # uses something that must be used soon
+
 
 class Finder:
     def __init__(self, k):
-        self.k = k; self.lines = collections.defaultdict(list); self.info = k.recipe_info()
-        for r, _, text, sure, options in k.recipe_lines(): self.lines[r].append(Line(text, sure, options))
-        self.search = {i: ' '.join(re.findall(r'\w+', x['title'].lower())) for i, x in self.info.items()}
+        self.k = k
+        self.info = k.recipe_info()
+        self.lines = collections.defaultdict(list)      # recipe -> its lines
+        for recipe, _, text, sure, options in k.recipe_lines():
+            self.lines[recipe].append(Line(text, sure, options))
+        self.title_words = {i: set(words(x['title'])) for i, x in self.info.items()}
+        self.meal = {i: meal_of(x['category']) for i, x in self.info.items()}
+        self.minutes = {i: total_minutes(x['time']) for i, x in self.info.items()}
+        self._named = {}                                # recipe -> every ingredient that its words name
+
+    # ---- reading what somebody types
+    def read(self, text):
+        """'kip of zalm curry' -> (ingredients, the other words, is one of the ingredients enough?)"""
+        found, rest, said, at = [], [], words(text), 0
+        while at < len(said):
+            for size in range(min(4, len(said) - at), 0, -1):
+                name = ' '.join(said[at:at + size])
+                hit = self.k.aliases.get((name, 'nl')) or self.k.aliases.get((name, 'en'))
+                if hit:
+                    found.append(hit)
+                    at += size
+                    break
+            else:
+                if said[at] not in NOISE:
+                    rest.append(said[at])
+                at += 1
+        return list(dict.fromkeys(found)), rest, bool(EITHER.search(text))
 
     def named(self, text):
-        """The ingredients somebody names in a sentence, in Dutch or English: "ik wil mijn zalm opmaken" -> [salmon]"""
-        out, w = [], words(text); at = 0
-        while at < len(w):
-            for size in range(min(4, len(w) - at), 0, -1):
-                n = ' '.join(w[at:at + size]); i = self.k.aliases.get((n, 'nl')) or self.k.aliases.get((n, 'en'))
-                if i: out.append(i); at += size; break
-            else: at += 1
-        return list(dict.fromkeys(out))
+        """The ingredients in a sentence, in Dutch or English: "ik wil mijn zalm opmaken" -> [salmon]"""
+        return self.read(text)[0]
+
+    # ---- comparing with your kitchen
+    def home(self, stock):
+        """What you have, each with its family: cheddar is also cheese"""
+        return {i: set(self.k.family(i)) for i in stock}
 
     def at_home(self, options, home):
-        """The thing in your kitchen that fits this line, or None. Cheddar is cheese, but cheese is not cheddar."""
-        for h, family in home.items():
-            if set(options) & family: return h
-        return None
-    def maybe(self, options, stock): return next((s for o in options for s in self.k.made_from.get(o, ()) if s in stock), None)
-    def home(self, stock): return {i: set(self.k.family(i)) for i in stock}
+        """The thing in your kitchen that fits this line, or None. Cheddar is cheese, but cheese is not cheddar.
 
+        Not for meat: a chicken breast is a kind of chicken, but no whole chicken. That is a "maybe".
+        """
+        for mine, family in home.items():
+            fits = set(options) & family
+            if mine in fits or any(self.k.group[o] != 'meat' for o in fits):
+                return mine
+        return None
+
+    def maybe(self, options, stock):
+        """What you have that may do: it is made from it, it is a part of it, or it is the plain kind (rice for jasmine rice)"""
+        for o in options:
+            near = [*self.k.made_from.get(o, ()), *self.k.family(o)[1:]]
+            near += [s for s in stock if self.k.group[s] == 'meat' and o in self.k.family(s)]
+            for s in near:
+                if s in stock:
+                    return s
+        return None
+
+    # ---- what you must not have
     def allergens(self, recipe, mine):
-        """[(ingredient, allergen)] that this recipe certainly has. Empty is no proof that it is safe."""
-        if not mine: return ()
-        return tuple((self.k.names[l.options[0]], a) for l in self.lines[recipe] if l.options for a, level in self.k.allergens(l.options[0]) if a in mine and level == 'contains')
+        """[(ingredient, allergen)] that this recipe has or may have. Empty is no proof that it is safe.
+
+        Strict on purpose: every choice in "tahini or peanut butter" counts, "often contains" counts, and so does an ingredient
+        that is only named in the title or in a line we did not understand.
+        """
+        if not mine:
+            return ()
+        if recipe not in self._named:
+            texts = [self.info[recipe]['title'], *(l.text for l in self.lines[recipe])]
+            ids = [o for l in self.lines[recipe] for o in l.options] + [i for t in texts for i in self.named(t)]
+            ids += [i for t in texts for w in words(t) if (i := self.k.aliases.get((w, 'en'))) and w in ALLERGEN_WORDS]
+            self._named[recipe] = tuple(dict.fromkeys(ids))
+        return tuple((self.k.names[i], a) for i in self._named[recipe] for a in dict.fromkeys(a for a, _ in self.k.allergens(i)) if a in mine)
 
     def fits(self, recipe, diet):
-        """vegan or vegetarian, as far as we can see: every line understood, and every ingredient known to fit. One doubt = no."""
-        return all(l.sure and l.options and self.k.diet(l.options[0]).get(diet) == 'yes' for l in self.lines[recipe] if not FREE & set(l.options))
+        """vegan or vegetarian, as far as we can see: every line understood, and every choice known to fit. One doubt = no."""
+        return all(l.sure and l.options and all(self.k.diet(o).get(diet) == 'yes' for o in l.options) for l in self.lines[recipe] if not FREE & set(l.options))
 
-    def find(self, stock, want=(), text='', mine=(), soon=(), limit=24, most_missing=None):
-        """Best first: has what you ask for, least missing, uses what must go soon, best quality."""
-        home, out = self.home(stock), []; asked = [w for w in re.findall(r'\w+', text.lower())]
-        for r, lines in self.lines.items():
-            if self.info[r]['quality'] == 'C': continue
-            if want and not all(any(w in self.k.family(o) for l in lines if l.sure for o in l.options) for w in want): continue
-            if asked and not all(w in self.search[r].split() for w in asked): continue
-            need = [l for l in lines if l.sure and not FREE & set(l.options)]
-            if len(need) < 2: continue
-            got = [(l, self.at_home(l.options, home)) for l in need]; hint = {l: self.maybe(l.options, stock) for l, h in got if not h}
-            missing = tuple(' or '.join(self.k.names[o] for o in l.options) for l, h in hint.items() if not h); almost = tuple(f'{self.k.names[l.options[0]]}: you have {self.k.names[h]}' for l, h in hint.items() if h)
-            if most_missing is not None and len(missing) > most_missing: continue
-            bad = self.allergens(r, mine)
-            if bad: continue
-            out.append(Hit(r, self.info[r]['title'], len(need) - len(hint), tuple(dict.fromkeys(missing)), tuple(dict.fromkeys(almost)), sum(not l.sure for l in lines), tuple(dict.fromkeys(h for _, h in got if h in soon)), bad))
-        return sorted(out, key=lambda h: (len(h.missing) + len(h.almost) / 4 + h.unsure / 2 - len(h.soon) - .2 * min(h.have, 8), QUALITY[self.info[h.id]['quality']], h.title))[:limit]
+    # ---- the search itself
+    def compare(self, recipe, home, stock, soon=()):
+        """-> Hit, or None when we understand too little of the recipe"""
+        needed = [l for l in self.lines[recipe] if l.sure and not FREE & set(l.options)]
+        if len(needed) < 2:
+            return None
+        have, missing, almost, used = 0, [], [], []
+        for line in needed:
+            mine = self.at_home(line.options, home)
+            near = None if mine else self.maybe(line.options, stock)
+            if mine:
+                have += 1
+                used.append(mine)
+            elif near:
+                almost.append(f'{self.k.names[line.options[0]]}: you have {self.k.names[near]}')
+            else:
+                missing.append(' or '.join(self.k.names[o] for o in line.options))
+        once = lambda some: tuple(dict.fromkeys(some))
+        return Hit(recipe, self.info[recipe]['title'], have, once(missing), once(almost), tuple(l.text for l in self.lines[recipe] if not l.sure), once(i for i in used if i in soon))
+
+    def wanted(self, recipe, want, either):
+        """Does it use the ingredients you ask for? A kind of it is fine."""
+        there = {f for l in self.lines[recipe] if l.sure for o in l.options for f in self.k.family(o)}
+        return (any if either else all)(w in there for w in want)
+
+    def find(self, stock, want=(), text='', mine=(), soon=(), limit=24, most_missing=None, either=False, meal='', minutes=None):
+        """Best first: has what you ask for, least missing, uses what must go soon, best quality.
+
+        want: ingredients. text: words of the title. meal: 'dinner', 'sweet' ... minutes: at most this long, where the recipe says it.
+        """
+        home, asked, out = self.home(stock), set(words(text)), []
+        for r, info in self.info.items():
+            if info['quality'] == 'C' or (meal and self.meal[r] != meal) or not asked <= self.title_words[r]:
+                continue
+            if minutes and not (self.minutes[r] and self.minutes[r] <= minutes):
+                continue
+            if want and not self.wanted(r, want, either):
+                continue
+            hit = self.compare(r, home, stock, soon)
+            if not hit or (most_missing is not None and len(hit.missing) > most_missing) or self.allergens(r, mine):
+                continue
+            out.append(hit)
+        return sorted(out, key=self.order)[:limit]
+
+    def order(self, hit):
+        """Low = first. A missing thing weighs most; a line we did not understand is half a missing thing."""
+        points = len(hit.missing) + len(hit.almost) / 4 + len(hit.unsure) / 2 - len(hit.soon) - .2 * min(hit.have, 8)
+        return points, QUALITY[self.info[hit.id]['quality']], hit.title
 
     def page(self, recipe):
-        """Everything of one recipe: the original text and what we understand of it."""
-        text = (DB.parent.parent/'catalogue'/self.info[recipe]['file']).read_text(encoding='utf-8')
-        body = re.sub(r'^---.*?^---', '', text, flags=re.S | re.M); part = re.search(r'^## (?:Procedure|Method|Preparation|Directions|Instructions)\b.*?$(.*?)(?=^## |\Z)', body, re.M | re.S)
-        plain = lambda s: re.sub(r'\*\*?|\[([^\]]*)\]\([^)]*\)', lambda m: m[1] or '', s).strip()
-        steps, head = [], ''
-        for l in (part[1] if part else body).split('\n'):
-            if m := re.match(r'^#+ (.+)', l): head = m[1] if part else ''
-            elif m := re.match(r'^\s*\d+\.\s+(.+)', l): steps.append((head, plain(m[1])))
-        intro = re.search(r'^# .+?\n+([^#|\n-][^\n]{30,})', body, re.M)
-        return {**self.info[recipe], 'steps': steps, 'intro': plain(intro[1]) if intro else '', 'lines': [(l, amounts.grams(self.k, l.options[0], l.text) if l.sure and l.options else None) for l in self.lines[recipe]]}
+        """Everything of one recipe: the original text and what we understand of it"""
+        info = self.info[recipe]
+        intro, steps = read_recipe((DB.parent.parent/'catalogue'/info['file']).read_text(encoding='utf-8'))
+        lines = [(l, amounts.grams(self.k, l.options[0], l.text) if l.sure and l.options else None) for l in self.lines[recipe]]
+        return {**info, 'intro': intro, 'steps': steps, 'lines': lines}
+
+
+ALLERGEN_WORDS = {'peanut', 'groundnut', 'satay', 'nut', 'almond', 'walnut', 'cashew', 'hazelnut', 'pistachio', 'egg', 'fish', 'shrimp', 'prawn', 'crab', 'lobster', 'milk', 'cheese', 'butter', 'cream', 'yogurt',
+                  'soy', 'tofu', 'wheat', 'flour', 'bread', 'pasta', 'noodle', 'sesame', 'tahini', 'mustard', 'celery', 'mussel', 'oyster', 'clam', 'squid', 'lupin'}      # counted even inside a longer name
+
+
+def meal_of(category):
+    """'Cake recipes' -> sweet. What is in no list is dinner; without a category we do not know."""
+    said = set(words((category or '').replace('Recipes for', '').replace('recipes', '')))
+    if not said:
+        return 'unknown'
+    return next((meal for meal, some in MEALS['meals'].items() if said & set(some)), 'dinner')
+
+
+def total_minutes(text):
+    """'Prep: 20 minutes; Baking: 1½ hours' -> 110. None when the recipe does not say. Of 15–20 it takes the 20."""
+    total = 0
+    for whole, half, unit in re.findall(r'(\d*)\s*([½¼¾]?)\s*(minutes?|mins?|hours?|hrs?)\b', text or ''):
+        total += ((int(whole or 0)) + {'½': .5, '¼': .25, '¾': .75}.get(half, 0)) * (60 if unit.startswith('h') else 1)
+    return total or None
+
+
+def read_recipe(text):
+    """-> (the introduction, [(heading, step)])"""
+    plain = lambda s: re.sub(r'\*\*?|\[([^\]]*)\]\([^)]*\)', lambda m: m[1] or '', s).strip()
+    body = re.sub(r'^---.*?^---', '', text, count=1, flags=re.S | re.M)
+    part = re.search(r'^## (?:Procedure|Method|Preparation|Directions|Instructions)\b.*?$(.*?)(?=^## |\Z)', body, re.M | re.S)
+    steps, heading = [], ''
+    for line in (part[1] if part else body).split('\n'):
+        if m := re.match(r'^#+ (.+)', line):
+            heading = m[1] if part else ''
+        elif m := re.match(r'^\s*\d+\.\s+(.+)', line):
+            steps.append((heading, plain(m[1])))
+    intro = re.search(r'^# .+?\n+([^#|\n-][^\n]{30,})', body, re.M)
+    return plain(intro[1]) if intro else '', steps
+
 
 def servings(text):
     """'6–8' -> 6. None when the recipe does not say how many people it is for."""
-    m = re.match(r'\s*(\d+)(?:\s*[–-]\s*\d+)?\s*(?:servings?|persons?|people|portions?)?\s*$', text or ''); return int(m[1]) if m and int(m[1]) else None
+    m = re.match(r'\s*(\d+)(?:\s*[–-]\s*\d+)?\s*(?:servings?|persons?|people|portions?)?\s*$', text or '')
+    return int(m[1]) or None if m else None
+
 
 def minutes(text):
-    """'bake for 25–30 minutes' -> 25, for the timer. The first time in the step."""
-    m = re.search(r'(\d+)(½)?(?:\s*(?:-|–|to)\s*\d+½?)?\s*(minutes?|mins?|hours?|hrs?)\b', text)
-    return (int(m[1]) + (.5 if m[2] else 0)) * (60 if m[3].startswith('h') else 1) if m else None
+    """'bake for 25–30 minutes' -> 25, for the timer. None when the time depends on something: "20 minutes per 450 g"."""
+    m = re.search(r'(?<![\d./])(\d+(?:\.\d+)?)(½)?(?:\s*(?:-|–|to)\s*\d+(?:\.\d+)?½?)?\s*(minutes?|mins?|hours?|hrs?)\b(?!\s*(?:per|for each|for every|a pound|a side|on each|each|/))', text)
+    if not m or re.search(r'\b(?:minutes?|mins?|hours?|hrs?)\s*(?:per|for each|for every|a pound|/)', text):
+        return None
+    return (float(m[1]) + (.5 if m[2] else 0)) * (60 if m[3].startswith('h') else 1)

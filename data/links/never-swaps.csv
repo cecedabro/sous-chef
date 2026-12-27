@@ -1,0 +1,31 @@
+# Swaps that our reading of the cookbook text got wrong. Read by pipeline/guides.py. "a,b": b can NOT simply replace a, whatever the sentence seems to say.
+ingredient,instead,why
+masa-harina,corn-flour,the text says the opposite
+flour-tortilla,corn-flour,the text says the opposite
+flour,almond-flour,about something else
+flour,ground-hazelnut,about something else
+cornstarch,potato-chips,a misread word
+daikon,potato-chips,a misread word
+cream,shortening,a misread word
+creme-fraiche,shortening,a misread word
+egg,seasoned-salt,a misread word
+cottage-cheese,yogurt,a misread word
+date,sugar,a misread word
+ham,pork,a misread word
+crayfish,tuna,a misread word
+emmental,cheese,too general
+feta,cheese,too general
+cheddar,cheese,too general
+custard-powder,food-coloring,part of a mixture
+custard-powder,vanilla-extract,part of a mixture
+creme-fraiche,buttermilk,part of a mixture
+cream,milk,part of a mixture
+capers,caper-berry,about caper berries
+capers,nasturtium,means the pickled seeds
+egg,egg-white,about aquafaba
+flour,all-purpose-gluten-free-flour,doubtful
+crayfish,shrimp-paste,about ground crayfish
+crayfish,bonito-flakes,about ground crayfish
+hazelnut,almond-flour,about hazelnut meal
+hazelnut,ground-hazelnut,about hazelnut meal
+ground-crayfish,tuna,a misread word

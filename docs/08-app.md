@@ -13,7 +13,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 | Kitchen | What you have, low or gone, on shelves. What must be used first on top. Every change can be undone. One small push a day, with the reason |
 | Cook | Type "ik wil mijn zalm opmaken" or a dish, or choose a cuisine or diet. Least missing first, and first what must be used. Plain code, no AI |
 | Recipe | The original text, with Celsius and centimetres behind Fahrenheit and inches. What you have and miss, safety, nutrition with how much of it was counted, timers, "I cooked this" |
-| Shop | The shopping list, in the order of a shop. What is missing for a dish goes on it with one button; what you bought goes into the kitchen |
+| Shop | What you plan to cook, and the shopping list, in the order of a shop, with the amount for each dish. What is missing for a dish goes on it with one button; what you bought goes into the kitchen |
 | Exact steps | Five recipes as exact steps. For bread: the dough in baker's percentages, and a time plan back from "ready at" |
 | Learn | 1,726 ingredients with what goes with them, how to choose and keep them, what can replace them, nutrition, taste, weights and footprint. Also spice mixes, cuisines, methods, wild plants and articles |
 | Sources | Where everything comes from. Each ingredient page ends with every claim on it, with the record it came from |
@@ -31,6 +31,8 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 | `app/static/app.css` | One stylesheet; the first part has the colours of each look |
 | `app/looks.py`, `app/static/art/` | The pictures, see [art/](../art/README.md). No picture yet: `static/drawings.js` draws one |
 | `app/kitchen.py` | Personal data in `private/kitchen.db` (never in git). The stock is a list of events; the newest one counts |
+| `app/words.py` | Reads what somebody types: "3 uien", "500 g gehakt", a typo |
+| `engine/scale.py` | A line of a recipe for more or fewer people |
 | `app/find.py` | Searches the catalogue with the stock. Cheddar counts as cheese, cheese does not count as cheddar |
 | `app/helper.py` | The AI on a short lead, see below |
 | `app/nudges.py`, `app/goals.py` | The daily push, the week next to the advice |

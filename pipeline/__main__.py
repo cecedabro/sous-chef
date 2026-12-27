@@ -5,12 +5,13 @@
   fetch [source]  take over new versions that are sound
   build           make data/knowledge.db again from the files (about 15 seconds)
   check           is the database right? stops with an error when it is not
+  suggest [name]  possible Wikidata items for ingredients that have none, for you to choose from
   report          build, check, and write docs/data-report.md and docs/data-dictionary.md
   update          fetch + report + write the encyclopedia again + all tests. This is the one you want
 """
 import subprocess, sys
 import yaml
-from . import build, cards, fetch, quality, report
+from . import build, cards, fetch, quality, report, wikidata
 
 
 def status():
@@ -53,6 +54,7 @@ def main():
     elif what == 'fetch': fetch.main(names)
     elif what == 'build': show(build.build())
     elif what == 'check': check()
+    elif what == 'suggest': wikidata.suggest(names)
     elif what == 'report': make_report()
     elif what == 'update':
         fetch.main(names)

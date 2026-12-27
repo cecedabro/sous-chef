@@ -191,7 +191,6 @@ mixed-meat,dried,709,"Dried meat (Hobel-, Bündner-, Walliser-, Tessiner- dried 
 mixed-meat,raw,1111,"Meat (average excluding offal), raw"
 mixed-minced-meat,raw,1105,"Minced meat (average of beef, veal, pork, chicken), raw"
 mixed-vegetables,cooked,14193,"Vegetables (average), boiled (without addition of salt and fat)"
-mixed-vegetables,raw,1152,"Vegetables (average), raw"
 molasses,as-sold,732,Molasses
 morel,as-sold,457,"Morel, fresh"
 morel,cooked,1039,"Morel, stewed (without addition of fat and salt)"
@@ -316,8 +315,7 @@ tea,as-sold,803,"Tea, no sugar added"
 tempeh,as-sold,14251,"Tempeh, plain"
 thyme,as-sold,460,"Thyme, fresh"
 tofu,as-sold,13437,"Tofu, firm, plain (average)"
-tofu,cooked,14167,"Tofu, firm, plain (average), roasted (without addition of fat and salt)"
-tofu,smoked,14168,"Tofu, smoked (average), roasted (without addition of fat and salt)"
+tofu,cooked,14168,"Tofu, smoked (average), roasted (without addition of fat and salt)"
 tomato,dried,13463,"Tomato, dried"
 tomato,raw,348,"Tomato, raw"
 tomato-juice,as-sold,564,Tomato juice
