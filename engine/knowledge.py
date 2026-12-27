@@ -82,6 +82,10 @@ class Knowledge:
     @cached_property
     def dutch(self): return dict(self.db.execute('SELECT id, name_nl FROM ingredient'))
     @cached_property
+    def checked(self):
+        """The ingredients of which a person checked the allergens. Only for these does "no allergen" mean no"""
+        return {i for i, in self.db.execute("SELECT id FROM ingredient WHERE status = 'checked'")}
+    @cached_property
     def mixes(self):
         out = {i: Mix(i, t, kind, f, {}) for i, t, kind, f in self.db.execute('SELECT id, title, kind, file FROM mix ORDER BY id')}
         for m, i, s in self.db.execute('SELECT mix_id, ingredient_id, share FROM mix_ingredient ORDER BY rowid'): out[m].items[i] = s

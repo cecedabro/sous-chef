@@ -18,11 +18,11 @@ Change only the rows of your own part. State: open, busy, ready (with the functi
 | # | First | What | Needs | State |
 |---|---|---|---|---|
 | D1 | 1 | Date added and last used | | ready: `kitchen.dates()` |
-| D4 | 1 | More cuisines at once, a region, a continent | | open |
-| D5 | 1 | Allergies in the filter. Never "free from" | D17 | open |
-| D6 | 1 | "I do not like" | | open |
-| D7 | 1 | Own quick picks | | open |
-| D8 | 1 | Own standard for energy and macros | | open |
+| D4 | 1 | More cuisines at once, a region, a continent | | ready: `Wish(cuisine=...)`, `tree(k)` in `engine/cuisines.py`. 2,159 of 4,267 recipes name a cuisine |
+| D5 | 1 | Allergies in the filter. Never "free from" | D17 | ready: `Wish(allergies=...)`. All 1,734 allergen lists are still a draft, and the answer says so. A dish with an unclear line is unknown: for milk 689 of the 3,643 dishes the search looks at |
+| D6 | 1 | "I do not like" | | ready: `Wish(without=...)`, `kitchen.dislike()`. Unknown for 448 of 3,643 dishes with tomato. The search by name is `/suggest` |
+| D7 | 1 | Own quick picks | | ready: `kitchen.save_pick()`, `Filters.choices()`, `Filters.pick()` |
+| D8 | 1 | Own standard for energy and macros | | ready: `kitchen.per_serving()`. The filter that uses it is D3 |
 | D2 | 1 | Nutrition per serving, complete or not | D13 | open |
 | D3 | 1 | The nutrition filter, "over my goal" too | D2, D13, D14 | open |
 | D9 | 1 | Fast enough while a slider moves | all above | open |

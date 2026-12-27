@@ -55,6 +55,9 @@ class Finder:
         self.minutes = {i: total_minutes(x['time']) for i, x in self.info.items()}
         self.words = Words(k)
         self._diets = {}                                # (recipe, diet) -> Answer
+        self.allergens_in = {i: tuple(dict.fromkeys(a for a, _ in k.allergens(i))) for i in k.names}
+        self.all_allergens = {a for some in self.allergens_in.values() for a in some}
+        self._like = {}                                 # ingredient -> everything that is a kind of it, or made from it
         self._named = {}                                # recipe -> every ingredient that its words name
 
     # ---- reading what somebody types
@@ -116,6 +119,14 @@ class Finder:
             return True
         return any(self.comes_from(there, i) for there in self.all_named(recipe) for i in ingredients)
 
+    def contains(self, recipe, i):
+        """has_any for one ingredient, quick enough to ask of every recipe"""
+        if i == 'pork' or i in ANY_MEAT:
+            return self.has_any(recipe, [i])
+        if i not in self._like:
+            self._like[i] = {there for there in self.k.names if self.comes_from(there, i)}
+        return not self._like[i].isdisjoint(self.all_named(recipe))
+
     def comes_from(self, there, i):
         """Is it a kind of i, made from i, or named after it? Garlic powder has garlic, and chicken stock has chicken. Coconut milk has no milk."""
         k = self.k
@@ -170,7 +181,7 @@ class Finder:
             return ()
         self.all_named(recipe)
         spoken = self.k.recipe_words.get(recipe, ())
-        return tuple(('a word in the recipe', a) for a in sorted(spoken) if a in mine) + tuple((self.k.names[i], a) for i in self._named[recipe] for a in dict.fromkeys(a for a, _ in self.k.allergens(i)) if a in mine)
+        return tuple(('a word in the recipe', a) for a in sorted(spoken) if a in mine) + tuple((self.k.names[i], a) for i in self._named[recipe] for a in self.allergens_in[i] if a in mine)
 
     def all_named(self, recipe):
         """Every ingredient of the recipe, every choice, and what its title and its unclear lines name"""

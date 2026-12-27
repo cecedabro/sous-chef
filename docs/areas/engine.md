@@ -34,6 +34,7 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | 2 | Weekly profiles: filled in from body and lifestyle, changed by hand, saved under a name | Sources: the rules |
 | 11 | Share of the week for a recipe | Weekly profiles |
 | D1 | **Built:** when each thing in the kitchen came in, and when you last cooked with it: `Kitchen.dates()` | UX: the kitchen box |
+| D4–D8 | **Built:** more cuisines, regions and continents; allergies; "I do not like"; own quick picks; own standard for one serving. The state of all points is in [filter-data.md](filter-data.md) | UX: the filter |
 
 ## Decisions
 
@@ -48,3 +49,8 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | E7 | 2026-12-27 | Tonight follows the standard diet and leaves out dishes that need a tool you said no to. Nothing changes until you fill them in | Proposed |
 | E8 | 2026-12-27 | Congolese and Korean light up two countries; Jewish is counted but has no country | Proposed |
 | E9 | 2026-12-27 | "Added" starts again when a thing was gone, or was bought from the shopping list. "Last used" is a dish you logged since then; eating leftovers does not count | Proposed |
+| E10 | 2026-12-27 | An allergy filter hides a dish with one line that we do not fully understand. "I do not like" is milder: it only doubts a line that we do not understand at all | Proposed |
+| E11 | 2026-12-27 | "I do not like tomato" also leaves out what is made from it, and a dish where it is one of two choices | Proposed |
+| E12 | 2026-12-27 | A quick pick keeps only what you ticked, or else what differs from Me, and never allergies or tools. So a new allergy also holds for an old quick pick | Proposed |
+| E13 | 2026-12-27 | Tonight leaves out what you do not like | Proposed |
+| E14 | 2026-12-27 | Allergy filter: a dish with factory-made food that differs per brand, such as bacon, is shown with "check the label: bacon" when we know of no such allergen in it. Not built yet: it needs `knowledge/allergen-checks.yaml` | Agreed |

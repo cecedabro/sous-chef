@@ -133,7 +133,7 @@ class Picker:
         self.dishes, self.finder, self.k, self.kitchen, self.soon = dishes, dishes.finder, dishes.k, kitchen, soon
         self.stock, self.today, self.chosen = kitchen.stock(), kitchen.today(), []
         self.home, self.avoid, self.no_meat = self.finder.home(self.stock), self.finder.avoid(kitchen), kitchen.get('no_meat', False)
-        self.diet, self.tools = kitchen.diet(), kitchen.tools()
+        self.diet, self.tools, self.dislikes = kitchen.diet(), kitchen.tools(), [i for i in kitchen.dislikes() if i in self.k.names]
         shown = kitchen.get('shown', {})
         shown = set(shown['dishes']) if shown.get('day') == self.today.isoformat() else set()          # you asked for others
         self.done = {m['recipe'] for m in kitchen.meals(21)} | shown | set(kitchen.get('never_dish', []))
@@ -156,6 +156,8 @@ class Picker:
         if any(self.avoid(i) for i in everything) or self.no_meat and any(self.k.group[i] in ('meat', 'fish') for i in everything):
             return False
         if self.diet and self.finder.suits(h.id, self.diet).says != YES or self.tools and tools.enough(self.k.recipe_tools.get(h.id), self.tools).says == NO:
+            return False
+        if any(self.finder.contains(h.id, i) for i in self.dislikes):
             return False
         return self.dishes.can_start(h.id, self.stock, self.home)
 

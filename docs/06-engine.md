@@ -363,6 +363,16 @@ Known limits: "grill" can mean a grill pan or the grill in an oven; the word alo
 `app/logic/filters.py`. Each filter says yes, no or unknown for a dish, with the reason. Only yes is shown. For each filter you get how many dishes it hides by itself, "no" apart from "unknown".
 The search leaves out 624 of the 4,267 recipes before any filter, because we understand too little of them. That was so already.
 
+One model: a filter is a field in `Wish` and a method with `@filter` above it, that gives yes, no or unknown with a reason. Counting, hiding and explaining are the same for all, and a test fails when one of the two is missing.
+
+| Filter | Yes means | Not known |
+|---|---|---|
+| cuisine | the recipe names one of them, or one in that region or continent | it names no cuisine |
+| allergies | we found nothing. That is no proof and never "free from": the allergen lists are an unchecked draft, and the reason says so | one line that we do not fully understand |
+| without | no line names it, or something made from it | one line that we do not understand at all |
+
+**Quick picks** keep only the filters you ticked, or else what differs from Me; the other filters stay as they are on the screen. Allergies and tools always come from Me, so an old quick pick cannot hide a new allergy. A choice that no longer exists is left out and named.
+
 ### Map
 
 `engine/cuisines.py`, `world_map`. Countries and regions follow the [list of the United Nations](https://unstats.un.org/unsd/methodology/m49/overview/), in [cuisine-places.yaml](../knowledge/cuisine-places.yaml). 2,108 recipes name no cuisine and are not on it.

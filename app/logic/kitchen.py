@@ -13,6 +13,7 @@ DB = PRIVATE/'kitchen.db'
 LEVELS = ('have', 'low', 'gone')
 PLACES = ('fridge', 'cupboard', 'freezer')
 DIETS = ('no meat', 'vegetarian', 'vegan')      # no meat: fish is fine
+PER_SERVING = {'energy-kcal': 5000, 'protein': 500, 'carbohydrate': 500, 'fat': 500, 'fibre': 200}      # what you can set a standard for, and the highest number that makes sense: kcal, and grams
 SCHEMA = '''
 CREATE TABLE IF NOT EXISTS event (id INTEGER PRIMARY KEY, at TEXT NOT NULL, batch INTEGER NOT NULL, ingredient TEXT NOT NULL,
   level TEXT NOT NULL CHECK (level IN ('have','low','gone')), place TEXT NOT NULL CHECK (place IN ('fridge','cupboard','freezer')),
@@ -211,6 +212,35 @@ class Kitchen:
     def set_diet(self, diet):
         if diet and diet not in DIETS: raise ValueError(f'no such diet: {diet}')
         self.set('diet', diet or '')
+
+    def dislikes(self):
+        """Ingredients you never want to see, in the order you said so. No allergy: those are apart"""
+        return self.get('dislikes', [])
+    def dislike(self, ingredient, on=True):
+        """on=False: take it off again"""
+        self.set('dislikes', [i for i in self.dislikes() if i != ingredient] + [ingredient] * bool(on))
+    def per_serving(self):
+        """{nutrient: (at least or None, at most or None)}: your own standard for one serving. Not in it = any"""
+        return {n: tuple(x) for n, x in self.get('per_serving', {}).items() if n in PER_SERVING}
+    def set_per_serving(self, some):
+        """{nutrient: (at least, at most)}. Changes only these; (None, None) takes one off."""
+        for n, (least, most) in some.items():
+            if n not in PER_SERVING: raise ValueError(f'no standard for {n}')
+            if not all(x is None or 0 <= x <= PER_SERVING[n] for x in (least, most)) or None not in (least, most) and least > most: raise ValueError(f'{n}: from {least} to {most} cannot be right')
+        self.set('per_serving', {n: x for n, x in {**self.get('per_serving', {}), **some}.items() if tuple(x) != (None, None)})
+    def picks(self):
+        """Your own quick picks: {name: {choices, picture}}, the oldest first. Filters.pick opens the choices"""
+        return self.get('picks', {})
+    def save_pick(self, name, choices, picture=None, old=None):
+        """choices: from Filters.choices. picture: an ingredient. old: the name it had, to change one; it keeps its place."""
+        name, some = ' '.join(name.split()), self.picks()
+        if not 0 < len(name) <= 40: raise ValueError('a name of 1 to 40 letters, please')
+        taken = {n.lower(): n for n in some if n != old}
+        if name.lower() in taken: raise ValueError(f'there is a quick pick {taken[name.lower()]} already')
+        if old is not None and old not in some: raise ValueError(f'no quick pick {old}')
+        new = dict(choices=choices, picture=picture)
+        self.set('picks', {(name if n == old else n): (new if n == old else x) for n, x in some.items()} if old is not None else {**some, name: new})
+    def drop_pick(self, name): self.set('picks', {n: x for n, x in self.picks().items() if n != name})
 
     def get(self, key, default=None):
         r = self.db.execute('SELECT value FROM setting WHERE key = ?', (key,)).fetchone(); return json.loads(r[0]) if r else default

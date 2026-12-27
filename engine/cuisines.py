@@ -46,6 +46,36 @@ def world_map(k):
                     (f'{named:,} of our {total:,} recipes name a cuisine, the other {total - named:,} do not', 'countries and regions: United Nations, standard M49'))
 
 
+@dataclass(frozen=True)
+class Group:
+    """A continent, a region or a cuisine, with what is in it"""
+    name: str                       # what a filter takes: 'Europe', 'Southern Europe' or 'greek'
+    dishes: int                     # each dish once, so not the sum of what is inside
+    inside: tuple = ()              # Groups, most dishes first
+    place: str = ''                 # only for a cuisine: Greece, Scotland
+    country: str = ''               # only for a cuisine: United Kingdom. Another word than the place: a regional kitchen
+
+
+def tree(k):
+    """-> (continents with their regions with their cuisines, the cuisines without a place), only what has a dish of ours"""
+    def group(name, some, **more):
+        return Group(name, len(set().union(*(k.dishes_of.get(c, ()) for c in inside(k, name)))), tuple(sorted(some, key=lambda g: (-g.dishes, g.name))), **more)
+
+    world = {}
+    for c, rows in k.places.items():
+        if k.dishes_of.get(c):
+            for region, continent in {row[3:5] for row in rows}:
+                world.setdefault(continent, {}).setdefault(region, []).append(group(c, (), place=rows[0][2], country=' and '.join(row[1] for row in rows)))
+    by_size = lambda g: (-g.dishes, g.name)
+    return (tuple(sorted((group(continent, [group(r, some) for r, some in regions.items()]) for continent, regions in world.items()), key=by_size)),
+            tuple(sorted((group(c, ()) for c, some in k.dishes_of.items() if some and c not in k.places), key=by_size)))
+
+
+def inside(k, name):
+    """'Southern Europe' -> {greek, italian, ...}, with a dish of ours or not. A cuisine is itself."""
+    return {c for c, rows in k.places.items() if any(name in row[3:5] for row in rows)} or {name}
+
+
 def look_alike(k, items, without=None, soften=SOFTEN):
     """-> [(cuisine, share from 0 to 1, [ingredients that point to it most])], highest first"""
     cuisines = {c: r for c, r in k.cuisines.items() if c not in NO_FINGERPRINT}
