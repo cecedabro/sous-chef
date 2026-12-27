@@ -31,7 +31,7 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 
 | # | What | State |
 |---|---|---|
-| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, first for the kitchen, later the same one on Cook | Busy: [mock-up round 10](../../mockup/journey/10-the-cabinet/index.html), the cabinet, with a [material for each kind of button](#a-material-for-each-kind-of-button). Waits for his opinion |
+| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, first for the kitchen, later the same one on Cook | Busy: [mock-up round 11](../../mockup/journey/11-the-quiet-cabinet/index.html), the cabinet without wood. Waits for his opinion |
 | 2 | **A kitchen that feels real** (5, 7): fridge, freezer, pantry, spice rack with the food in them, your food first, ideas at the bottom | After 1. Mock-up first |
 | 3 | Timer that covers the Ingredients button (12), tables that break words on a phone (13) | Done, in the pull request of this chat |
 | 4 | Smooth (14): pages loaded ahead, soft changes | Nothing needed first |
@@ -46,6 +46,11 @@ Newest on top, short and close to his words. Feedback on a mock-up also gets one
 
 | Date | About | What he said |
 |---|---|---|
+| 2026-12-27 | Round 10, the looks | The wood does not look good, drop it. A texture only if the picture generator on his computer makes it properly. "Show 4 dishes" is ugly, the font does not work there |
+| 2026-12-27 | Round 10, the buttons | "Show, sort" is nice, but with a filter sign instead of the dot. It goes below the row of places, on Cook below the switch; the top right is for the profile. The signs for each section are great, the dots there are crowding. "Start again" becomes "Reset filter" |
+| 2026-12-27 | Round 10, food | The text under the food looks like one long sentence. Different colours, something between, or on the picture |
+| 2026-12-27 | Round 10, nutrition | Sliders must all go the same way. Micros get a list to choose from, like "100% of goal" and "more than goal". "Most" maybe out |
+| 2026-12-27 | Round 10, moving | Everything smooth: changing section, changing options, ticking |
 | 2026-12-27 | Round 9, which one | First A, then on second thought mainly C on Cook: "the big filter page is nice on the cook side". In the kitchen C too, but as a square under the row of places, not the whole page |
 | 2026-12-27 | Round 9, the looks | In A not everything fits. Use different textures, colours and kinds of buttons that explain their function: "now it all looks the same" |
 | 2026-12-27 | Round 9, nutrition | Comes from the profile by default and can be changed. Macros: sliders with a number. Micros: a list of what is included, and a "most included" button that orders the recipes by that one. "A nerdy feature, but I'd be curious myself" |
@@ -81,21 +86,25 @@ Real example: Allerhande (seen 27 December 2026, only the list of filters, then 
 
 Not found: a test of filters written as a sentence (B), or of panels from the top against panels from below. Reaching the top of a phone with a thumb is harder, so closing is always possible lower on the screen.
 
-## A material for each kind of button
+## A look for each kind of button
 
-Made for round 10. Proposed.
+Made for round 10, without the wood since round 11. Flat colours, no texture. Proposed.
 
 | It does | It looks like | Where |
 |---|---|---|
-| Opens something | A wooden drawer with a brass knob. The wood is a piece of table from our own paintings | Filter, the names on the left |
-| One of these | A block that slides in a groove, or a round tick | At home, macros or micros, diet |
-| As many as you like | A square box with a tick | Cuisine, micros, tools |
-| An amount | A brass knob on a rail. The brass part of the rail is what is allowed | Duration, macros |
-| Is on now, tap to take off | A paper label, like on a jar | Under the title on Cook |
-| Puts in order | Delft blue | "Most" iron, sort by, the numbers 1, 2, 3 |
+| Opens the filter | A brass line around a filter sign and a word; filled when it is open | Under the row of places, under the switch on Cook |
+| Goes to a section | A sign and a name; the lit block slides to the one you are in | Left in the filter |
+| One of these | A block that slides, or a round tick | At home, macros or micros, diet |
+| As many as you like | A square box with a tick | Cuisine, tools |
+| An amount | A slider with a box to type in. Left is always "any" | Duration, macros |
+| One from a short list | A field with an arrow; a brass line when it is set | Micros |
+| Is on now, tap to take off | A cream label with a cross | Under the title on Cook |
+| Puts in order | Blue round ticks | Sort by |
 | Leaves out | Red clay with a cross | Allergies, what I do not like |
-| A ready-made choice | A small framed painting | Quick picks |
-| Go | Solid brass, only one in sight | Show 12 dishes, Save |
+| A ready-made choice | A small painting | Quick picks |
+| Go | Solid cream, only one in sight | Show 12 dishes, Save |
+
+Facts with a food: days left and the amount are on the picture, days in red or yellow when it is urgent. Date added and last used are below the name, each with the same sign as in "Show with each".
 
 Why, read on 27 December 2026:
 
@@ -109,11 +118,11 @@ Why, read on 27 December 2026:
 About the numbers in the nutrition part:
 
 - "It is in the dish" means at least 15% of a day in one serving. That comes from the [European rule for food labels](https://www.legislation.gov.uk/eur/2011/1169/annex/XIII), which counts it for 100 g. Using it for a serving is our own choice.
-- "Most" for one serving favours big plates, so there is also "for 100 kcal". [Cronometer](https://support.cronometer.com/hc/en-us/articles/360018510531) ranks foods by gram and by calorie too, according to a search result; the page itself was not read.
-- Only 694 of 4,267 recipes have nutrition we dare to show. If the profile limits everything by default, most dishes would be gone. So dishes without numbers stay in sight by default, and say so.
+- Only 694 of 4,267 recipes have nutrition we dare to show. If the profile limits everything by default, most dishes would be gone. So dishes without numbers stay in sight by default, and say so. Ask for a vitamin and they go, because then it is about the number.
+- A whole daily goal in one serving is rare, so the list also has 15% and 50%. "100%" means at least 100, "over my goal" means more than 100: nearly the same.
 - Folate is not in the tables for most of the foods in this mock-up, so it is not in the list yet.
 
-Needs from the other chats, for Cédric to take along: own aims for macros in the profile (today it only keeps which official table he compares with), a place to keep own quick picks, and recipes ordered by one nutrient.
+Needs from the other chats, for Cédric to take along: own aims for macros in the profile (today it only keeps which official table he compares with), a place to keep own quick picks, and recipes filtered by part of the daily goal.
 
 ## Plan for the filter, round 8
 
@@ -144,4 +153,6 @@ Needs, for Cédric to take to the other chats. **Engine:** more cuisines at once
 | U4 | 2026-12-27 | The filter comes from the top of the screen and has sections that open one by one | Agreed |
 | U5 | 2026-12-27 | Changes in a list stay animated, like in round 7 | Agreed |
 | U6 | 2026-12-27 | Cook gets the cabinet: a big filter page, names on the left, choices on the right. The kitchen gets the same as a small box under the row of places | Agreed |
-| U7 | 2026-12-27 | Every kind of button has its own material and colour, see the table above. Which ones exactly | Proposed |
+| U7 | 2026-12-27 | Every kind of button has its own look and colour, see the table above. Which ones exactly | Proposed |
+| U8 | 2026-12-27 | No wood or other texture for now. Only if the picture generator makes it | Agreed |
+| U9 | 2026-12-27 | The profile is at the top right, the filter button below the row of places or the switch | Agreed |

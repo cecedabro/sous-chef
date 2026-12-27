@@ -75,7 +75,7 @@ Made after [research](../../docs/areas/ux.md#what-the-research-says-about-filter
 
 ## 10. The cabinet (27 December 2026)
 
-C worked out, with [a material for each kind of button](../../docs/areas/ux.md#a-material-for-each-kind-of-button): [clickable](10-the-cabinet/index.html). Nutrition comes from the profile: macros with sliders, micros with ticks and a "Most" button that puts the dishes in order. A + makes your own quick pick. The kitchen has a small box under the row. Dishes, amounts and profile are examples; what is in each food comes from our own tables. **Cédric:** not seen yet.
+C worked out, with [a look for each kind of button](../../docs/areas/ux.md#a-look-for-each-kind-of-button): [clickable](10-the-cabinet/index.html). Nutrition comes from the profile: macros with sliders, micros with ticks and a "Most" button that puts the dishes in order. A + makes your own quick pick. The kitchen has a small box under the row. Dishes, amounts and profile are examples; what is in each food comes from our own tables. **Cédric:** the signs are great, the wood goes, the text under the food needs air, sliders the same way round, everything smoother.
 
 ![Cook](10-the-cabinet/01-cook.png)
 ![Quick picks](10-the-cabinet/02-quick-picks.png)
@@ -84,6 +84,18 @@ C worked out, with [a material for each kind of button](../../docs/areas/ux.md#a
 ![Micros](10-the-cabinet/05-micros.png)
 ![Most iron first](10-the-cabinet/06-most-iron.png)
 ![The kitchen](10-the-cabinet/10-kitchen.png)
+
+## 11. The quiet cabinet (27 December 2026)
+
+Round 10 without wood: [clickable](11-the-quiet-cabinet/index.html). The filter button has a sign and sits below the row; the profile is at the top right. Facts about the food are on the picture and below the name, apart from each other. Sliders all start at "any" on the left. Micros have a list: 15, 50 or 100% of the daily goal, or more. Only what changes is redrawn, so ticks, blocks and lists move softly. **Cédric:** not seen yet.
+
+![The kitchen](11-the-quiet-cabinet/01-kitchen.png)
+![Show with each](11-the-quiet-cabinet/02-kitchen-show.png)
+![Cook](11-the-quiet-cabinet/04-cook.png)
+![Quick picks](11-the-quiet-cabinet/05-quick-picks.png)
+![Macros](11-the-quiet-cabinet/06-macros.png)
+![Micros](11-the-quiet-cabinet/07-micros.png)
+![The goal on a dish](11-the-quiet-cabinet/08-goal-on-a-dish.png)
 
 ## Adding a round
 
