@@ -17,7 +17,7 @@ class Filter(unittest.TestCase):
     def setUp(self):
         for i in ('salmon', 'leek', 'potato', 'butter', 'rice', 'egg', 'onion', 'lemon'):
             self.k.put(i)
-        for key, value in (('allergies', ['peanut']), ('dislikes', ['olive']), ('diet', ''), ('tools', {}), ('picks', {}), ('look', {})):
+        for key, value in (('allergies', ['peanut']), ('dislikes', ['olive']), ('diet', ''), ('tools', {}), ('picks', {}), ('look', {}), ('per_serving', {})):
             self.k.set(key, value)
 
     def get(self, **query):
@@ -88,6 +88,45 @@ class Filter(unittest.TestCase):
         self.assertIs(self.k.tools()['oven'], True)
         self.assertEqual(self.here(self.get()), '/cook')
         self.assertEqual(self.web.post('/cook/standard', data={'keep': 'allergies'}).status_code, 400)
+
+    def test_nutrition_in_the_address(self):
+        form = dict(f=1, allergy='peanut', without='olive', maybe='per_serving')
+        self.assertEqual(self.here(self.get(**form, protein='20', **{'protein-is': 'least', 'energy-kcal': '700', 'energy-kcal-is': 'most'}, iron='15')), '/cook?energy-kcal=most-700&protein=least-20&iron=15')
+        self.assertEqual(self.here(self.get(protein='least-20')), '/cook?protein=least-20')
+        for one in (dict(protein='x'), dict(protein='least-²'), dict(protein='least-'), dict(iron='16'), dict(maybe='allergies', also='milk'), dict(maybe='x'), dict(sure='x'), dict(part='x')):
+            self.get(**one)
+
+    def test_dishes_without_numbers_stay_until_he_says_no(self):
+        with_them, sure = self.get(protein='least-20'), self.get(protein='least-20', sure='per_serving')
+        self.assertGreater(self.total(with_them), self.total(sure))
+        self.assertGreater(self.total(sure), 0)
+        self.assertRegex(with_them, r'name="maybe" value="per_serving" checked')
+        self.assertLess(self.total(self.get(iron='15')), self.total(self.get(iron='15', maybe='of_day')))
+
+    def test_also_show_is_never_there_for_an_allergy(self):
+        page = self.get(also='milk')
+        self.assertNotIn('value="allergies"', page)
+        self.assertEqual(self.total(page), self.total(self.get(also='milk', maybe='allergies')))
+
+    def test_my_standard_for_one_serving(self):
+        self.web.post('/cook/standard', data={'f': 1, 'protein': '20', 'protein-is': 'least', 'maybe': 'per_serving', 'keep': 'per_serving'})
+        self.assertEqual(self.k.per_serving(), {'protein': (20, None)})
+        page = self.get()
+        self.assertEqual(self.here(page), '/cook')
+        self.assertIn('≥ 20 g protein', page)
+        self.assertEqual(self.here(self.get(protein='any')), '/cook?protein=any')
+
+    def test_a_quick_pick_with_nutrition(self):
+        self.web.post('/cook/pick', data={'f': 1, 'iron': '15', 'maybe': 'of_day', 'pick-name': 'Iron', 'pick-keep': 'of_day', 'pick-art': 'rice', 'pick-do': 'keep'})
+        self.assertEqual(self.k.picks()['Iron']['choices'], {'of_day': {'iron': 15}, 'maybe': ['of_day']})
+        page = self.get(iron='15', maybe='of_day')
+        self.assertRegex(page, r'data-key="Iron"><a href="/cook" data-soft aria-current="true"')
+        self.assertIn('href="/cook?iron=15&amp;maybe=of_day"', self.get())
+
+    def test_a_number_that_is_not_complete_says_so(self):
+        page = self.get(iron='15')
+        self.assertNotRegex(page, r'(?i)source of|rich in|high in')
+        self.assertIn('class="goal"', page)
 
     def test_the_box_in_the_kitchen(self):
         self.web.post('/look', data={'show': ['days', 'x'], 'sort': 'name'})

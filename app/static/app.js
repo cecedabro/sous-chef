@@ -118,11 +118,11 @@ if (chosen) {
   const send = (ms = 0) => { turn++; clearTimeout(wait); wait = setTimeout(() => visit('/cook?' + said()), ms) };
   const withOpen = href => { const u = new URL(href, location); if (cab.open && !u.searchParams.has('open')) u.searchParams.set('open', openNow()); return u.pathname + u.search };
   // the slider and the box beside it say the same
-  const show = (slide, minutes) => { const steps = slide.dataset.steps.split(' ').map(Number), range = $('[type=range]', slide), word = $('[data-now]', slide), at = minutes ? steps.findIndex(s => s >= minutes) : -1, pos = at < 0 ? steps.length : at;
-    if (range !== document.activeElement || +range.value !== pos) range.value = pos; range.setAttribute('style', `--share:${pos / steps.length * 100}%`); word.textContent = minutes ? word.dataset.text.replace('#', minutes) : word.dataset.any;
+  const show = (slide, minutes) => { const steps = slide.dataset.steps.split(' ').map(Number), range = $('[type=range]', slide), word = $('[data-now]', slide), at = steps.findIndex(s => s >= minutes), pos = !minutes ? 0 : at < 0 ? steps.length : at + 1; slide.classList.toggle('set', !!minutes);
+    if (range !== document.activeElement || +range.value !== pos) range.value = pos; range.setAttribute('style', `--share:${pos / steps.length * 100}%`); if (word) word.textContent = minutes ? word.dataset.text.replace('#', minutes) : word.dataset.any;
     $$('[data-set]', slide).forEach(b => +b.dataset.set === minutes ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')) };
   chosen.addEventListener('input', e => { const slide = e.target.closest('.slide'); if (!slide) return; const box = $('.number input', slide);
-    if (e.target.type === 'range') { box.value = slide.dataset.steps.split(' ')[e.target.value] || ''; show(slide, +box.value); send(140) } else { show(slide, parseInt(box.value) || 0); send(350) } });
+    if (e.target.type === 'range') { box.value = slide.dataset.steps.split(' ')[e.target.value - 1] || ''; show(slide, +box.value); send(140) } else { show(slide, parseInt(box.value) || 0); send(350) } });
   chosen.addEventListener('change', e => { const t = e.target; if (t.closest('.slide') || t.name === 'q' || t.name?.startsWith('pick-')) return;
     if (t.name === 'cuisine') { const branch = t.closest('.branch'), fold = branch.nextElementSibling; if (fold?.matches('.fold')) $$('input', fold).forEach(i => i.checked = t.checked);
       if (!t.checked) for (let f = branch.closest('.fold'); f; f = f.parentElement.closest('.fold')) $('input', f.previousElementSibling).checked = false; settle() }
@@ -132,8 +132,9 @@ if (chosen) {
     if (b?.hasAttribute('data-show-all')) return cab.close(); document.activeElement?.blur(); visit('/cook?' + said()) });
   chosen.addEventListener('keydown', e => { if (e.key !== 'Enter' || !e.target.matches('.cabinet input')) return; e.preventDefault();
     if (e.target.name === 'pick-name') $('[name=pick-do][value=keep]').click(); else if (e.target.name === 'add') send(); else e.target.blur() });
-  chosen.addEventListener('click', e => { const b = e.target.closest('button[data-section]'), a = e.target.closest('a[data-soft]'), set = e.target.closest('[data-set]'), fold = e.target.closest('[data-unfold]');
+  chosen.addEventListener('click', e => { const b = e.target.closest('button[data-section]'), a = e.target.closest('a[data-soft]'), set = e.target.closest('[data-set]'), side = e.target.closest('[data-side]'), fold = e.target.closest('[data-unfold]');
     if (set) { const slide = set.closest('.slide'); $('.number input', slide).value = set.dataset.set; show(slide, +set.dataset.set); send() }
+    if (side) { const is = side.nextElementSibling; is.value = is.value === 'least' ? 'most' : 'least'; side.textContent = 'at ' + is.value; if ($('.number input', side.parentElement).value) send() }
     if (fold) { const box = $('#' + fold.dataset.unfold), on = !box.hasAttribute('data-open-now'); box.toggleAttribute('data-open-now', on); fold.setAttribute('aria-expanded', on) }
     if (b) { const from = openNow(), to = b.dataset.section; if (!cab.open) unfold(); section(to, cab); if (to === 'new' && from) send() }
     if (a && !(e.metaKey || e.ctrlKey || e.shiftKey)) { e.preventDefault(); visit(withOpen(a.getAttribute('href'))) } });

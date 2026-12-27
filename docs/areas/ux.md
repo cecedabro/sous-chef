@@ -32,7 +32,7 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 
 | # | What | State |
 |---|---|---|
-| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, on Cook and in the kitchen | Built like round 11: [pictures](../../mockup/journey/13-the-filter-in-the-app/after-cook.png). Not in it yet: nutrition, "also show the ones we do not know" and the number of dishes on a quick pick, all three from the next pull request of engine |
+| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, on Cook and in the kitchen | Built like round 11: [pictures](../../mockup/journey/13-the-filter-in-the-app/after-cook.png). [Nutrition](../../mockup/journey/13-the-filter-in-the-app/after-nutrition.png) is in it, with "also show the ones we do not know" and the number of dishes on a quick pick. Mediterranean waits for D18, sex and age for the page Me |
 | 2 | **A kitchen that feels real** (5, 7): fridge, freezer, pantry, spice rack with the food in them, your food first, ideas at the bottom | Built like [round 11](../../mockup/journey/11-the-quiet-cabinet/index.html): places, four facts, your food first. [Pictures](../../mockup/journey/12-the-kitchen-in-the-app/after.png). The button "Show, sort" comes with the filter |
 | 3 | Timer that covers the Ingredients button (12), tables that break words on a phone (13) | Done, in the pull request of this chat |
 | 4 | Smooth (14): pages loaded ahead, soft changes | Nothing needed first |
@@ -225,3 +225,5 @@ What it needs from the other chats: see [the list above](#what-version-1-of-the-
 | U15 | 2026-12-27 | "What kind" (dinner, breakfast, bread) is a part of the filter too. Round 11 did not have it, and the old list next to the search box went away | Proposed |
 | U16 | 2026-12-27 | An allergy that is off for now always shows above the dishes, and the web address holds only what differs from Me, so an old link never hides a new allergy | Proposed |
 | U17 | 2026-12-27 | "Sort by" in the kitchen sorts inside each place. Round 11 made one long list, but the places are what makes it a kitchen | Proposed |
+| U18 | 2026-12-27 | Every slider starts at the left with "any", also the time. Protein and fibre are "at least", the rest "at most"; a tap turns it around | Proposed |
+| U19 | 2026-12-27 | Calories and protein stand on every dish card that we can count. Bars only for the vitamins and minerals you asked for | Proposed |

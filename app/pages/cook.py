@@ -15,6 +15,7 @@ from engine.scale import scale, scale_step
 from engine.tools import TOOLS
 from ..logic import goals
 from ..logic.find import ANY_MEAT, FREE
+from ..logic.kitchen import PER_SERVING
 from ..logic.tonight import LESSONS, lesson_for, named
 from ..logic.helper import Helper, Off
 from .filter import ART, EFFORT, Chooser
@@ -31,7 +32,7 @@ def add(app, c):
     chooser, busy = Chooser(c), asyncio.Lock()
 
     @app.get('/cook')
-    def cook(request: Request, page: int = 1, open: str = '', edit: str = ''):
+    def cook(request: Request, page: int = 1, open: str = '', edit: str = '', part: str = ''):
         choice, strange = chooser.read(request.query_params, kitchen)
         q, stock, wish = choice.q, kitchen.stock(), choice.wish
         text, out, no_allergens, unknown = finder.without(q)
@@ -50,9 +51,9 @@ def add(app, c):
         wish = dataclasses.replace(wish, allergies=(*wish.allergies, *no_allergens))
         shown = SHOWN * max(1, min(page, 20))
 
-        def search(text, meal, want=want):
+        def search(text, meal, want=want, wish=wish):
             some = c.filters.find(stock, wish, want=want, text=' '.join(text), soon=c.soon(), either=either, meal=meal)
-            return dataclasses.replace(some, hits=tuple(h for h in some.hits if not finder.has_any(h.id, out)), hidden={}) if out else some
+            return dataclasses.replace(some, hits=tuple(h for h in some.hits if not finder.has_any(h.id, out))) if out else some
 
         note = ''
         leaves = ['meat' if i in ANY_MEAT else k.names[i] for i in out] + [a for a in no_allergens if a not in {k.names[i] for i in out}]
@@ -72,10 +73,12 @@ def add(app, c):
         if want and rest and not some.hits:
             some, note = search((), ''), f"{note} No dish has \"{' '.join(rest)}\" in its name, so these are all dishes with the food you named."
         asked = chooser.query(choice, kitchen) or page > 1
+        typed = dict(allergies=tuple(dict.fromkeys((*choice.wish.allergies, *no_allergens))))       # "without nuts" in the search box counts for the numbers too
+        look = lambda w: search(rest, choice.meal, wish=dataclasses.replace(w, **typed))
         tonight = c.tonight.picks(kitchen, c.mine, c.soon()) if len(stock) >= 5 and not asked else []
         meant = c.words.guess(q) if q and not some.hits else None
         return c.show(request, 'cook', meant=meant, tonight=tonight, q=q, want=want, either=either, note=note, hits=some.hits[:shown] if asked or stock else (), total=len(some.hits), stock=stock, asked=asked,
-                      more=chooser.url(choice, kitchen, page=page + 1) if len(some.hits) > shown else None, f=chooser.view(choice, kitchen, open, some, edit, strange),
+                      more=chooser.url(choice, kitchen, page=page + 1) if len(some.hits) > shown else None, f=chooser.view(choice, kitchen, open, some, edit, strange, look, part), on_card=lambda h: chooser.on_card(h, wish),
                       exact=c.exact, cuisines_of=c.cuisines_of, times=finder.minutes, effort_of=c.filters.effort, efforts=EFFORT)
 
     @app.post('/cook/pick')
@@ -88,9 +91,9 @@ def add(app, c):
             kitchen.drop_pick(old)
             return c.go(chooser.url(choice, kitchen, open='quick'), f'{old} is gone')
         was = kitchen.picks().get(old)
-        choices = {n: x for n, x in was['choices'].items() if n in keep} if was else c.filters.choices(choice.wish, kitchen, only=keep)
+        choices = {n: x for n, x in was['choices'].items() if n in keep or n == 'maybe'} if was else c.filters.choices(choice.wish, kitchen, only=keep)
         again = lambda why: c.go(chooser.url(choice, kitchen, open='new', edit=old), why, again=name)
-        if not choices:
+        if not {*choices} - {'maybe'}:
             return again('Tick at least one thing to keep')
         try:
             kitchen.save_pick(name, choices, form.get('pick-art') if form.get('pick-art') in ART else ART[0], old)
@@ -100,7 +103,7 @@ def add(app, c):
 
     @app.post('/cook/standard')
     async def standard(request: Request):
-        """What is chosen now becomes your standard in Me: the diet, what you do not like, or your tools. Allergies only change in Me"""
+        """What is chosen now becomes your standard in Me: the diet, the numbers for one serving, what you do not like, or your tools. Allergies only change in Me"""
         form = await request.form()
         choice, _ = chooser.read(form, kitchen)
         what, wish = form.get('keep'), choice.wish
@@ -111,11 +114,13 @@ def add(app, c):
                 kitchen.dislike(i, i in wish.without)
             for i in wish.without:
                 kitchen.dislike(i)
+        elif what == 'per_serving':
+            kitchen.set_per_serving({n: wish.per_serving.get(n, (None, None)) for n in PER_SERVING})
         elif what == 'tools':
             kitchen.set_tools({t: wish.tools.get(t, True) for t in TOOLS})
         else:
             raise HTTPException(400)
-        return c.go(chooser.url(choice, kitchen, open={'diet': 'diet', 'without': 'allergies', 'tools': 'effort'}[what]), 'This is your standard now')
+        return c.go(chooser.url(choice, kitchen, open={'diet': 'diet', 'per_serving': 'nutrition', 'without': 'allergies', 'tools': 'effort'}[what]), 'This is your standard now')
 
     @app.post('/ask')
     async def ask(question: str = Form(...)):

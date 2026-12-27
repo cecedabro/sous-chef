@@ -112,10 +112,11 @@ No mock-up but the real page, with pretend food: the kitchen of round 11, still 
 
 ## 13. The filter in the app (27 December 2026)
 
-Not a mock-up: round 11 built, with pretend food and the real recipes. Also the new sign for the amount and the small "I cooked this". Nutrition follows.
+Not a mock-up: round 11 built, with pretend food and the real recipes. Also the new sign for the amount and the small "I cooked this". Nutrition came a little later, with the functions of engine.
 
 ![Before: Cook, Kitchen, a recipe](13-the-filter-in-the-app/before.png)
 ![Cook with the filter](13-the-filter-in-the-app/after-cook.png)
+![Nutrition: macros, micros, and on the dishes](13-the-filter-in-the-app/after-nutrition.png)
 ![Kitchen and a recipe](13-the-filter-in-the-app/after-kitchen-and-recipe.png)
 
 ## 14. Learn, Me and the why of an idea (27 December 2026)

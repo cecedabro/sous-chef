@@ -1,7 +1,9 @@
 {# The filter of Cook: a big page from the top, with the names on the left and the choices on the right. Mock-up round 11.
    Everything in it is a normal field of the form around it. `f` comes from app/pages/filter.py. app.js sends each change and puts the answer in its place. #}
-{% from 'parts.html' import icon, names_of, pic, tick with context %}
-{% macro doubt(name) %}{% set h = f.hidden.get(name) %}{% if h and h.unknown %}<p class="hint">{{ h.unknown }} more would fit, but they {{ h.why }}.</p>{% endif %}{% endmacro %}
+{% from 'parts.html' import icon, names_of, pic, switch, tick with context %}
+{% macro doubt(name) %}{% if name in f.doubts %}{% set n, why, shown, _ = f.doubts[name] %}{% if name == 'allergies' %}<p class="hint">{{ n }} more would fit, but they {{ why }}.</p>{% else %}<div class="also">{{ tick('maybe', name, 'Also show ' ~ '{:,}'.format(n) ~ ' that ' ~ why, shown) }}</div>{% endif %}{% elif name in f.asleep_doubts %}<input type="hidden" name="maybe" value="{{ name }}">{% endif %}{% endmacro %}
+{% macro slider(x, words='') %}
+<input type="range" min="0" max="{{ x.steps|length }}" value="{{ x.step }}" style="--share:{{ (x.step / x.steps|length * 100)|round|int }}%" aria-label="{{ words }}">{% endmacro %}
 {% macro standard(what, on) %}{% if on %}<p class="hint">Only for now. <button class="plain" formaction="/cook/standard" formmethod="post" name="keep" value="{{ what }}">Make this my standard</button></p>{% endif %}{% endmacro %}
 {% macro from_me() %}<p class="hint who">{{ icon('me') }}From your profile</p>{% endmacro %}
 {% macro branch(g) %}
@@ -16,7 +18,7 @@
 {% if said and f.open %}<p class="hint" role="status">{{ said }}</p>{% endif %}
 
 <section data-pane="quick"{{ ' hidden' if (f.open or 'quick') != 'quick' }}><h3>Quick picks</h3>
-<div class="picks">{% for p in f.picks %}<div class="pick" data-key="{{ p.name }}"><a href="{{ p.url }}" data-soft{% if p.on %} aria-current="true"{% endif %}>{{ pic(p.picture) }}<b>{{ p.name }}</b>{% if p.gone %}<small>partly gone</small>{% endif %}</a>{% if p.own %}<a class="edit" href="{{ f.here }}{{ '&' if '?' in f.here else '?' }}open=new&edit={{ p.name|urlencode }}" data-soft>Change</a>{% endif %}</div>{% endfor %}
+<div class="picks">{% for p in f.picks %}<div class="pick" data-key="{{ p.name }}"><a href="{{ p.url }}" data-soft{% if p.on %} aria-current="true"{% endif %}>{{ pic(p.picture) }}<b>{{ p.name }}</b>{% if p.dishes is not none %}<small>{{ '{:,}'.format(p.dishes) }} dish{{ 'es' if p.dishes != 1 }}</small>{% endif %}{% if p.gone %}<small>partly gone</small>{% endif %}</a>{% if p.own %}<a class="edit" href="{{ f.here }}{{ '&' if '?' in f.here else '?' }}open=new&edit={{ p.name|urlencode }}" data-soft>Change</a>{% endif %}</div>{% endfor %}
 <div class="pick"><button type="button" class="plus" data-section="new"><i>+</i>Make your own</button></div></div></section>
 
 <section data-pane="new"{{ ' hidden' if f.open != 'new' }}><h3>{{ 'Change this quick pick' if f.edit else 'Your own quick pick' }}</h3>
@@ -32,8 +34,8 @@
 
 <section data-pane="minutes"{{ ' hidden' if f.open != 'minutes' }}><h3>Time to prepare</h3>
 <div class="slide" data-steps="{{ f.minutes|join(' ') }}"><div class="row"><b data-now data-any="Any time" data-text="Up to # min">{{ 'Up to ' ~ f.wish.minutes ~ ' min' if f.wish.minutes else 'Any time' }}</b><label class="number"><input name="minutes" inputmode="numeric" autocomplete="off" placeholder="any" value="{{ f.wish.minutes or '' }}" aria-label="At most this many minutes"> min</label></div>
-<input type="range" min="0" max="{{ f.minutes|length }}" value="{{ f.step }}" style="--share:{{ (f.step / f.minutes|length * 100)|round|int }}%" aria-label="At most this many minutes">
-<div class="stops">{% for m in f.marks %}<button type="button" data-set="{{ m }}"{{ ' aria-current="true"' if f.wish.minutes == m }}>{{ m }}</button>{% endfor %}<button type="button" data-set=""{{ ' aria-current="true"' if not f.wish.minutes }}>any</button></div></div>
+{{ slider({'steps': f.minutes, 'step': f.step}, 'At most this many minutes') }}
+<div class="stops"><button type="button" data-set=""{{ ' aria-current="true"' if not f.wish.minutes }}>any</button>{% for m in f.marks %}<button type="button" data-set="{{ m }}"{{ ' aria-current="true"' if f.wish.minutes == m }}>{{ m }}</button>{% endfor %}</div></div>
 {{ doubt('minutes') }}</section>
 
 <section data-pane="diet"{{ ' hidden' if f.open != 'diet' }}><h3>Diet</h3>{% for v, t in f.diets.items() %}{{ tick('diet', v, t, v == f.wish.diet, kind='radio') }}{% endfor %}
@@ -47,6 +49,16 @@
 <section data-pane="map"{{ ' hidden' if f.open != 'map' }}><div class="row"><h3>Where dishes come from</h3><button type="button" class="plain" data-section="cuisine">Back to the list</button></div>
 <div class="world">{% for name, dishes, at, warm in f.lands %}<label for="c-{{ name|replace(' ', '-')|lower }}" class="land{{ ' strong' if warm > 68 }}{{ ' on' if name in f.wish.cuisine }}" style="--at:{{ at }};--warm:{{ warm }}%"><b>{{ dishes }}</b>{{ name|replace(' and ', ', ') }}</label>{% endfor %}</div>
 <p class="hint">Tap a part of the world to choose it. The warmer the colour, the more dishes. {{ '{:,}'.format(f.named) }} of our {{ '{:,}'.format(f.all_dishes) }} recipes name a cuisine; the others are not on the map.</p></section>
+
+<section data-pane="nutrition"{{ ' hidden' if f.open != 'nutrition' }}><h3>In one serving</h3>{{ switch('part', {'': 'Macros', 'micros': 'Micros'}, f.part, 'Macros or micros') }}
+<div class="macros">{% if f.me.per_serving and not f.changed.per_serving %}{{ from_me() }}{% endif %}
+{% for x in f.macros %}<div class="slide{{ ' set' if x.now }}" data-steps="{{ x.steps|join(' ') }}"><div class="row"><b>{{ x.name }}</b><button type="button" class="side" data-side aria-label="{{ x.name }}: {{ f.sides[x.side] }}. Tap to turn around">{{ f.sides[x.side] }}</button><input type="hidden" name="{{ x.id }}-is" value="{{ x.side }}"><label class="number"><input name="{{ x.id }}" inputmode="numeric" autocomplete="off" placeholder="any" value="{{ x.now or '' }}" aria-label="{{ x.name }}, {{ x.unit }}"> {{ x.unit }}</label></div>
+{{ slider(x, x.name) }}</div>{% endfor %}
+{{ standard('per_serving', f.changed.per_serving) }}{{ doubt('per_serving') }}</div>
+<div class="micros"><p class="hint who">{{ icon('me') }}{{ 'Part of what you need in a day, ' ~ f.about if f.about else 'Part of what an adult needs in a day. We take the highest amounts' }}</p>
+{% for n, (name, note) in f.micros.items() %}<label class="micro{{ ' set' if n in f.wish.of_day }}"><span>{{ name }}</span><select name="{{ n }}"><option value="">any</option>{% for v, t in f.micro_steps.items() %}<option value="{{ v }}"{{ ' selected' if f.wish.of_day.get(n) == v }}>{{ t }}</option>{% endfor %}</select>{% if note %}<small>{{ note }}</small>{% endif %}</label>{% endfor %}
+{{ doubt('of_day') }}</div>
+<p class="hint">Counted from the recipe, before cooking. The amounts for a day come from EFSA, see <a href="/sources">the sources</a>.</p></section>
 
 <section data-pane="allergies"{{ ' hidden' if f.open != 'allergies' }}><h3>Leave out</h3><div class="leave">{% for a, name, such, on, mine in f.allergens %}{{ tick('allergy', a, name, on, ('profile' if on else 'off now') if mine else such) }}{% endfor %}</div>
 {% if f.me.allergies|reject('in', f.wish.allergies)|list %}<p class="hint warn">Off for now. It is back on next time.</p>{% endif %}
