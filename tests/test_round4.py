@@ -11,7 +11,8 @@ from unittest import mock
 
 from fastapi.testclient import TestClient
 
-from app.find import Finder, minutes, total_minutes as minutes_of
+from app.find import Finder
+from engine.recipe_text import minutes, total_minutes as minutes_of
 from app.kitchen import Kitchen
 from app.pages.kitchen import place_of, with_date
 from app.tonight import time_of

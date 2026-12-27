@@ -11,7 +11,7 @@ from unittest.mock import patch
 
 from fastapi.testclient import TestClient
 
-from app import find
+from engine import recipe_text
 from app.kitchen import Kitchen
 from app.web import create
 from engine.words import Words
@@ -56,8 +56,8 @@ class Safety(unittest.TestCase):
         self.assertEqual([r for r in peanut if not F.allergens(r, ['peanut'])], [])
 
     def test_time_per_weight_is_no_timer(self):
-        self.assertIsNone(find.minutes('Roast for 20 minutes per 450 g'))
-        self.assertEqual(find.minutes('Simmer for 1.5 hours'), 90)
+        self.assertIsNone(recipe_text.minutes('Roast for 20 minutes per 450 g'))
+        self.assertEqual(recipe_text.minutes('Simmer for 1.5 hours'), 90)
 
 
 class Together(unittest.TestCase):

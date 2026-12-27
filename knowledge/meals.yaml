@@ -1,4 +1,4 @@
-# Which kind of meal a recipe is, by the category the cookbook gives it. Read by app/find.py.
+# Which kind of meal a recipe is, by the category the cookbook gives it. Read by engine/recipe_text.py.
 # A category that is in no list counts as dinner. Our own division, not a fact.
 meals:
   sweet: [dessert, cake, cookie, confection, pastry, pudding, pie, tart, custard, frosting, icing, muffin, meringue, cheesecake, scone, mousse, fudge, marshmallow, brownie, cobbler, caramel, confectionery, chocolate, apple, peach, rhubarb, banana]

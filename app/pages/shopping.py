@@ -4,9 +4,10 @@ import re
 from fastapi import Form, HTTPException, Request
 
 from engine.amounts import grams
+from engine.recipe_text import servings
 from engine.scale import scale
 from engine.words import pieces
-from ..find import FREE, servings
+from ..find import FREE
 from .kitchen import MOST, SHELF, SHELVES, place_of
 
 

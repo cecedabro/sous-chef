@@ -112,7 +112,7 @@ class Tonight(unittest.TestCase):
             self.assertFalse(F.allergens(p['id'], ['fish', 'milk']))
 
     def test_a_sauce_is_no_dinner(self):
-        from app.find import meal_of
+        from engine.recipe_text import meal_of
         self.assertEqual(meal_of('Egg recipes', 'Egg Butter'), 'extra')
         self.assertEqual(meal_of('Pasta recipes', 'Spaghetti with Butter and Cheese Sauce'), 'dinner')
 

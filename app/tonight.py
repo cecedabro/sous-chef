@@ -9,7 +9,8 @@ from pathlib import Path
 
 import yaml
 
-from .find import FREE, servings, times
+from engine.recipe_text import servings, times
+from .find import FREE
 
 ROOT = Path(__file__).resolve().parent.parent
 LESSONS = yaml.safe_load((ROOT/'knowledge/lessons.yaml').read_text(encoding='utf-8'))['lessons']

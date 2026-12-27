@@ -37,6 +37,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 | `app/helper.py` | The AI on a short lead, see below |
 | `app/nudges.py`, `app/goals.py` | The daily push, the week next to the advice |
 | `engine/dossier.py` | Everything about one ingredient, each part with its source |
+| `engine/recipe_text.py` | Reads one recipe: for how many, which meal, its steps and the times in them |
 | `engine/amounts.py`, `engine/units.py`, `engine/baking.py` | "2 onions" to grams, 350 °F to 175 °C, dough percentages and the time plan |
 
 ## The AI on a short lead

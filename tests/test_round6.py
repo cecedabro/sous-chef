@@ -4,7 +4,7 @@ import re
 import unittest
 
 from app import goals
-from app.find import times
+from engine.recipe_text import times
 from app.kitchen import Kitchen
 from app.web import create
 from engine import amounts

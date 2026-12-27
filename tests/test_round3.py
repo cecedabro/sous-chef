@@ -7,7 +7,8 @@ import unittest
 from fastapi.testclient import TestClient
 
 from app import goals
-from app.find import Finder, in_digits, minutes
+from app.find import Finder
+from engine.recipe_text import in_digits, minutes
 from app.kitchen import Kitchen
 from app.tonight import MAIN, Tonight, a_dish, time_of
 from app.web import create
