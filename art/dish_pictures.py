@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ROUNDS, SEEDS = (1, 2), (7, 8)
-AROUND = ("{item} The dish stands alone in the middle of a dark wooden table, large, filling most of the picture, seen from slightly above. "
+AROUND = ("{item} It stands alone in the middle of a dark wooden table, all of it in view, large, filling most of the picture, seen from slightly above. "
           "17th-century Dutch oil painting on panel with visible brushstrokes and warm glazes, one soft light from the left, plain very dark brown background.")
 WAIT = 1000                                                      # seconds: a chat of the owner goes first, and a model may have to load
 
@@ -103,6 +103,12 @@ def some(what, least=0, most=8): return {'type': 'array', 'items': what, 'minIte
 def one_of(*x): return {'type': 'string', 'enum': list(x)}
 
 
+def servings():
+    """{name: {for, words}}: what a dish can be served in, art/servings.yaml"""
+    import yaml
+    return yaml.safe_load((ROOT/'art/servings.yaml').read_text(encoding='utf-8'))
+
+
 # ---- step 2
 def recipe_text(d):
     text = (ROOT/d['recipe']).read_text(encoding='utf-8')
@@ -110,6 +116,7 @@ def recipe_text(d):
 
 
 def look(folder):
+    ware = servings()
     for dish in dishes(folder):
         d = read(dish/'dish.json')
         if (dish/'look-1.json').exists() or not d['photos']:
@@ -152,10 +159,12 @@ It must fit OUR recipe, which gives: {json.dumps(ours, ensure_ascii=False)}. Eve
 1. not_ours: every food in the description that our recipe does not have, or has in another form (chunks of meat where we use minced meat). What the recipe says to serve with it is ours.
 2. forgotten: foods of our recipe that anybody would see in the finished dish and that the description does not name. Not what melts or dissolves, such as salt, oil, garlic or spices.
 3. finished: does our recipe end with a dish or a sauce that is ready to eat, and does the description show that? false for a dough, or when it shows something that our recipe only is a part of.
-4. looks: the description again, three or four sentences, without not_ours and with forgotten. OUR RECIPE says WHICH foods, THE PHOTO says HOW they are served: keep the plate or pan, its handles, the shape and number of pieces, and what lies next to, on or under what. A food that is cut or shaped is described by its shape first, "straight rectangular bars with a golden crumb crust, white inside", never by the name of the animal alone, or a painter paints the whole animal. Say how thick, smooth, coarse or runny things are, as our recipe makes them. Every food by its plain name and shape. No name of the dish, no table, no background, no camera words, and do not say what is absent.
+4. looks: the description again, three or four sentences, without not_ours and with forgotten. OUR RECIPE says WHICH foods, THE PHOTO says HOW they are served: keep the shape and number of pieces, and what lies next to, on or under what. Only the food: the plate or pan is chosen in 7. A food that is cut or shaped is described by its shape first, "straight rectangular bars with a golden crumb crust, white inside", never by the name of the animal alone, or a painter paints the whole animal. Say how thick, smooth, coarse or runny things are, as our recipe makes them. Every food by its plain name and shape. No name of the dish, no table, no background, no camera words, and do not say what is absent.
 5. must: three to five things that must be visible, the most important first. ONE food each, with its shape or surface, such as "short pasta tubes" or "smooth white dome". Never two foods in one line, no plates.
-6. served: in one sentence how it is served in the photo: in or on what, and what lies where. Only our foods.""",
-                    [('The photo', dish/a['photo'])], {'not_ours': some(TEXT), 'forgotten': some(TEXT), 'finished': YES, 'looks': TEXT, 'must': some(TEXT, 3, 5), 'served': TEXT})
+6. served: in one sentence what lies where in the photo. Only our foods, not the plate or pan.
+7. ware: what it is served in or on. Choose what the photo shows, or else what fits this dish best. Never nothing: food does not lie on a table.
+{chr(10).join(f"{name}: {w['for']}" for name, w in ware.items())}""",
+                    [('The photo', dish/a['photo'])], {'not_ours': some(TEXT), 'forgotten': some(TEXT), 'finished': YES, 'looks': TEXT, 'must': some(TEXT, 3, 5), 'served': TEXT, 'ware': one_of(*ware)})
             if b is None:
                 print(f'{dish.name}: no good answer, skipped this time', flush=True)
                 continue
@@ -166,9 +175,10 @@ It must fit OUR recipe, which gives: {json.dumps(ours, ensure_ascii=False)}. Eve
 
 # ---- steps 3 and 5
 def paint(folder):
+    ware = servings()
     for n in ROUNDS:
         for seed in SEEDS:
-            todo = [(dish, a['looks']) for dish in dishes(folder) if (a := read(dish/f'look-{n}.json')) and a['photo'] and not painting(dish, n, seed).exists()]
+            todo = [(dish, f"{ware[a['ware']]['words']}, and in or on it: {a['looks']}") for dish in dishes(folder) if (a := read(dish/f'look-{n}.json')) and a['photo'] and not painting(dish, n, seed).exists()]
             if not todo:
                 continue
             with tempfile.NamedTemporaryFile('w', suffix='.txt', encoding='utf-8') as f:
@@ -182,18 +192,19 @@ def paint(folder):
 # ---- steps 4 and 6
 def compare(picture, photo, a):
     """The painting next to the photo: only the form. Which foods are in it is for our recipe, not for the photo. -> [what is wrong], or None"""
+    ware = servings()[a['ware']]['words'] if a.get('ware') else 'one plate, bowl or pan'
     c = ask(f"""Left a real photo of a dish, right a painting of the same dish. Compare only the FORM. Forget style, light, colours of plates, background, garnish and amounts.
 The painting follows our own recipe, so these may differ: {json.dumps(a.get('not_ours', []) + a.get('forgotten', []), ensure_ascii=False)}. It should be served like this: {json.dumps(a.get('served', ''), ensure_ascii=False)}
 1. photo_form and painting_form: the shape of the main food in each, and how it lies: next to, on or under the rest.
 2. shape: does the main food have the same shape? A closed roll and an open pastry: "no". Straight bars and whole fish: "no".
 3. served: do the parts lie in the same way? Rice next to the sauce and rice under the sauce: "no".
-4. pan: is it the same kind of thing to serve in, such as a pan, a bowl or a plate, and painted as it exists?""", [('The photo', photo), ('The painting', picture)],
+4. pan: the photo does not matter here. The painting must show: {json.dumps(ware, ensure_ascii=False)}. Does it, is there only one, is it painted as it exists, and is all the food in or on it?""", [('The photo', photo), ('The painting', picture)],
             {'photo_form': TEXT, 'painting_form': TEXT, 'shape': one_of('yes', 'partly', 'no'), 'served': one_of('yes', 'partly', 'no'), 'pan': one_of('yes', 'partly', 'no')}, 500)
     if c is None:
         return None
     named = {'shape': 'the shape', 'served': 'how it is served', 'pan': 'the pan or plate'}
-    # Another shape or another way of serving is wrong. Another bowl, or something in between, only counts as "not clear"
-    return [f'{"not like the photo" if c[x] == "no" and x != "pan" else "not clear"}: {name}: {c["painting_form"]}' for x, name in named.items() if c[x] != 'yes']
+    # Something in between only counts as "not clear"
+    return [f'{"not good" if c[x] == "no" else "not clear"}: {name}: {c["painting_form"]}' for x, name in named.items() if c[x] != 'yes']
 
 
 def judge(picture, must, photo=None, look=None):
@@ -243,7 +254,7 @@ def check(folder):
 Description: {a['looks']}
 Must be visible: {json.dumps(a['must'], ensure_ascii=False)}
 Wrong in the first: {json.dumps(seen[str(SEEDS[0])]['wrong'], ensure_ascii=False)}. Wrong in the second: {json.dumps(seen[str(SEEDS[1])]['wrong'], ensure_ascii=False)}.
-The photo shows how the dish really looks. Write "looks" again in three or four sentences: begin with what went wrong, simpler and more exact. It must be served like this: {json.dumps(a.get('served', ''), ensure_ascii=False)}. Describe a cut or shaped food by its shape, "straight rectangular bars", not by the name of the animal. Name every food of the list again. Only what must be there, never what must not. No name of the dish, no table, no background, no camera words.""",
+The photo shows how the dish really looks. Write "looks" again in three or four sentences: begin with what went wrong, simpler and more exact. It must be served like this: {json.dumps(a.get('served', ''), ensure_ascii=False)}. Describe a cut or shaped food by its shape, "straight rectangular bars", not by the name of the animal. Name every food of the list again. Only what must be there, never what must not. Only the food, not the plate or pan. No name of the dish, no table, no background, no camera words.""",
                              [('The photo', dish/a['photo'])], {'looks': TEXT})
                 if not better or not better['looks'].strip():
                     print(f'{dish.name}: no better description, skipped this time', flush=True)

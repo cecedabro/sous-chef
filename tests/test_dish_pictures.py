@@ -21,7 +21,7 @@ class Pretend(BaseHTTPRequestHandler):
     answers, asked = [], []
     blind, fits = {'details': 'brown', 'what': 'a stew', 'real': True}, {'fits': 'yes'}
     made = {'made': 'a stew', 'visible': ['stew']}
-    ours = {'not_ours': [], 'forgotten': [], 'finished': True, 'looks': 'A brown stew in a bowl.', 'must': ['stew', 'bowl'], 'served': 'in a bowl'}
+    ours = {'not_ours': [], 'forgotten': [], 'finished': True, 'looks': 'A brown stew in a bowl.', 'must': ['stew', 'bowl'], 'served': 'in the middle', 'ware': 'soup-bowl'}
     form = {'photo_form': 'a stew', 'painting_form': 'a stew', 'shape': 'yes', 'served': 'yes', 'pan': 'yes'}
     def do_POST(self):
         form = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
@@ -110,7 +110,7 @@ for line in open(sys.argv[2]): Image.new('RGB', (64, 64), 'brown').save(to/(line
 
     def test_the_form_comes_from_the_photo(self):
         photo = self.f/'stew/photo-1.jpg'
-        for change, good in (({}, True), ({'shape': 'no'}, False), ({'served': 'no'}, False), ({'pan': 'no'}, True), ({'served': 'partly'}, True), ({'served': 'partly', 'shape': 'partly'}, False)):
+        for change, good in (({}, True), ({'shape': 'no'}, False), ({'served': 'no'}, False), ({'pan': 'no'}, False), ({'served': 'partly'}, True), ({'served': 'partly', 'shape': 'partly'}, False)):
             with mock.patch.object(Pretend, 'form', {**Pretend.form, **change}):
                 Pretend.answers = [GOOD]
                 self.assertEqual(d.judge(photo, ['stew', 'bowl'], photo, {})['good'], good, change)
@@ -122,6 +122,16 @@ for line in open(sys.argv[2]): Image.new('RGB', (64, 64), 'brown').save(to/(line
         Pretend.answers = ['no json', '{}', 'no json']
         d.look(self.f)
         self.assertFalse((self.f/'stew/look-1.json').exists())
+
+    def test_every_dish_gets_something_to_be_served_in(self):
+        ware = d.servings()
+        self.assertTrue(all(set(w) == {'for', 'words'} and w['words'].startswith('One ') for w in ware.values()))
+        Pretend.answers = [LOOK, GOOD, GOOD]
+        with mock.patch.object(d.subprocess, 'run', wraps=d.subprocess.run) as run, mock.patch.object(d.tempfile, 'NamedTemporaryFile', wraps=d.tempfile.NamedTemporaryFile):
+            lists = []
+            run.side_effect = lambda cmd, **k: lists.append(Path(cmd[2]).read_text()) or mock.DEFAULT
+            d.everything(self.f)
+        self.assertIn(ware['soup-bowl']['words'], lists[0])
 
     def test_the_photo_never_goes_to_the_painter(self):
         self.assertNotIn('--photo', (ROOT/'art/dish_pictures.py').read_text())

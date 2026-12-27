@@ -58,7 +58,8 @@ The rules of the loop:
 2. The painting is made from words, never from somebody's photo. The photos are only to look at and stay out of git and out of the app.
 3. The model says what it sees, first without a hint. The script decides if that is good.
 4. The painting is held next to the photo: the same shape, served in the same way?
-5. What fails gets a better description and one more try. After that: no picture. No photo: no picture either.
+5. Every dish is served in one thing from a fixed list: [servings.yaml](servings.yaml), from a pewter plate to a bamboo steamer.
+6. What fails gets a better description and one more try. After that: no picture. No photo: no picture either.
 
 All dishes go through one step before the next begins, so the two models change about four times in a run and not for every dish. It saves after each dish: stop it, and the same command goes on.
 
