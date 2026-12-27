@@ -4,6 +4,7 @@ language: "nl"
 source: "https://nl.wikibooks.org/wiki/Kookboek/Moqueca"
 revision: 426146
 license: "CC BY-SA 4.0"
+cuisines: ["brazilian"]
 category: "Seafood recipes"
 quality: "B"
 ---

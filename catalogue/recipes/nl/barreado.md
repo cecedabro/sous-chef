@@ -4,6 +4,7 @@ language: "nl"
 source: "https://nl.wikibooks.org/wiki/Kookboek/Barreado"
 revision: 426136
 license: "CC BY-SA 4.0"
+cuisines: ["brazilian"]
 category: "Meat recipes"
 quality: "B"
 ---

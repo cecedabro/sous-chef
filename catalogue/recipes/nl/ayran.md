@@ -4,7 +4,7 @@ language: "nl"
 source: "https://nl.wikibooks.org/wiki/Kookboek/Ayran"
 revision: 426674
 license: "CC BY-SA 4.0"
-cuisines: ["turkish"]
+cuisines: ["turkish", "bulgarian"]
 category: "Beverage recipes"
 quality: "B"
 ---

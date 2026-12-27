@@ -4,6 +4,7 @@ language: "nl"
 source: "https://nl.wikibooks.org/wiki/Kookboek/Chimarr%C3%A3o"
 revision: 426915
 license: "CC BY-SA 4.0"
+cuisines: ["brazilian"]
 category: "Beverage recipes"
 quality: "B"
 ---

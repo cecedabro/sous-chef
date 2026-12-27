@@ -4,6 +4,7 @@ language: "nl"
 source: "https://nl.wikibooks.org/wiki/Kookboek/%C3%98llebr%C3%B8d"
 revision: 426823
 license: "CC BY-SA 4.0"
+cuisines: ["danish"]
 category: "Bread recipes"
 quality: "B"
 ---

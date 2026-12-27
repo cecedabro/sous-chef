@@ -4,6 +4,7 @@ language: "nl"
 source: "https://nl.wikibooks.org/wiki/Kookboek/Kavarma"
 revision: 426818
 license: "CC BY-SA 4.0"
+cuisines: ["bulgarian"]
 category: "Meat recipes"
 servings: "1 portie"
 quality: "A"

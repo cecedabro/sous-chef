@@ -4,6 +4,7 @@ language: "nl"
 source: "https://nl.wikibooks.org/wiki/Kookboek/P%C3%A3o_de_queijo"
 revision: 426858
 license: "CC BY-SA 4.0"
+cuisines: ["brazilian"]
 category: "Snack recipes"
 quality: "B"
 ---
