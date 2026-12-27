@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from engine import amounts
+from engine import amounts, portion
 from engine.knowledge import Knowledge
 from pipeline import fill, link, tables
 
@@ -42,6 +42,14 @@ class Reading(unittest.TestCase):
         for i, line, g in (('butter', '1 stick butter', 113), ('bacon', '6 strips bacon', 168), ('bacon', '8 slices cooked bacon', None), ('stock-cube', '2 chicken stock cubes', 8), ('cumin', '1 teaspoon cumin', 3), ('cumin', '1 tbsp cumin', 9)):
             got = amounts.grams(K2, i, line)
             self.assertEqual(got and got.grams, g, line)
+
+
+class Shells(unittest.TestCase):
+    def test_mussels(self):
+        def plate(text, i='mussel'):
+            (l, w), = portion.weigh(K, 'x', [portion.Line(text, True, (i,))], [])[0]
+            return w and round(portion.on_the_plate(K, l, w))
+        self.assertEqual([plate(t) for t in ('2 kg mosselen', '2 kg mosselen met schelp', '450 g (1 lb) mussels, rinsed and scrubbed', '200 g gekookte mosselen (alleen mosselen, zonder schelpen)', '100 g mussels')], [640, 640, 144, 200, None])
 
 
 @unittest.skipUnless(VALUES, 'data/fill/fill.csv is not here yet')

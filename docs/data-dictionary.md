@@ -166,7 +166,7 @@ What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 
 How much is left after peeling, boning or shelling. Worked out by us from one table that has the food with and without (pipeline/edible.py).
 
-41 rows. Columns: `ingredient_id`, `away`, `share`, `code_with`, `code_without`.
+42 rows. Columns: `ingredient_id`, `away`, `share`, `code_with`, `code_without`.
 
 ## cuisine
 
@@ -242,5 +242,5 @@ LINEAGE. Every single thing we claim about an ingredient, with who says it and w
 
 ## claim
 
-14,587 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+14,588 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
 

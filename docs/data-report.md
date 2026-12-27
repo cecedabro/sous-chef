@@ -25,7 +25,7 @@
 | recipes that name a pan or tray that matters | 1,390 |  |
 | recipes with nutrition in one serving | 708 |  |
 | cuisines on the map | 132 |  |
-| claims with a source | 13,319 |  |
+| claims with a source | 13,320 |  |
 
 Of the 36,922 ingredient lines in the recipes we understand 87% with confidence.
 
