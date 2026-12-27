@@ -25,20 +25,194 @@ A new element must be added there. [test_elements.py](../../tests/test_elements.
 - Respect `prefers-reduced-motion`; buttons at least 44 px high.
 - Mock-ups: cheap, one small HTML file per round, saved as [described here](../../mockup/journey/README.md).
 
-## To do, from [the feedback of 12:26](../feedback/2026-12-27-1226.md)
+## The list
 
-Mock-up round 6 was **not good**, said Cédric. Ask him what he missed, and start again with one screen: the kitchen.
+The one place for what this chat still has to do. Numbers in brackets are the points of [the feedback of 12:26](../feedback/2026-12-27-1226.md). A finished line stays, with "done".
 
-| Point | What | Needs first |
+| # | What | State |
 |---|---|---|
-| 5, 6, 7 | A kitchen that looks like a real one, with filters; your own food first | His yes to a mock-up |
-| 2, 3, 4 | Me: goals that fill themselves in, "I must not have" without the long list, no save button | Engine: profiles |
-| 8, 9 | Cook: filters and the map | Engine: tools, effort, numbers for the map |
-| 11 | Recipe: share of your week | Engine: weekly goals |
-| 12, 13 | The timer that covers the Ingredients button; tables that break words on a phone | Nothing |
-| 14 | Smooth: pages loaded ahead, soft changes | Nothing |
+| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, first for the kitchen, later the same one on Cook | Busy: [mock-up round 11](../../mockup/journey/11-the-quiet-cabinet/index.html), the cabinet without wood, is version 1. The [list of what it needs](#what-version-1-of-the-filter-needs) is with the other chats |
+| 2 | **A kitchen that feels real** (5, 7): fridge, freezer, pantry, spice rack with the food in them, your food first, ideas at the bottom | After 1. Mock-up first |
+| 3 | Timer that covers the Ingredients button (12), tables that break words on a phone (13) | Done, in the pull request of this chat |
+| 4 | Smooth (14): pages loaded ahead, soft changes | Nothing needed first |
+| 5 | Me: "I must not have" without the long list (3), no save button (4) | Mock-up first |
+| 6 | Cook: the filter of 1 with cuisine, at home, time, effort, diet, tools (8, 10) | Engine has tools, effort and filters since pull request 2. The rest is in the plan below |
+| 7 | Cook: the map (9) | The numbers are there. Thinking about it comes later, the button is in the filter |
+| 8 | Me: weekly goals that fill themselves in (2). Recipe: share of your week (11) | Needs engine: weekly goals |
+
+## What Cédric said
+
+Newest on top, short and close to his words. Feedback on a mock-up also gets one line in [the journey](../../mockup/journey/README.md).
+
+| Date | About | What he said |
+|---|---|---|
+| 2026-12-27 | Round 10, the looks | The wood does not look good, drop it. A texture only if the picture generator on his computer makes it properly. "Show 4 dishes" is ugly, the font does not work there |
+| 2026-12-27 | Round 10, the buttons | "Show, sort" is nice, but with a filter sign instead of the dot. It goes below the row of places, on Cook below the switch; the top right is for the profile. The signs for each section are great, the dots there are crowding. "Start again" becomes "Reset filter" |
+| 2026-12-27 | Round 10, food | The text under the food looks like one long sentence. Different colours, something between, or on the picture |
+| 2026-12-27 | Round 10, nutrition | Sliders must all go the same way. Micros get a list to choose from, like "100% of goal" and "more than goal". "Most" maybe out |
+| 2026-12-27 | Round 10, moving | Everything smooth: changing section, changing options, ticking |
+| 2026-12-27 | Round 9, which one | First A, then on second thought mainly C on Cook: "the big filter page is nice on the cook side". In the kitchen C too, but as a square under the row of places, not the whole page |
+| 2026-12-27 | Round 9, the looks | In A not everything fits. Use different textures, colours and kinds of buttons that explain their function: "now it all looks the same" |
+| 2026-12-27 | Round 9, nutrition | Comes from the profile by default and can be changed. Macros: sliders with a number. Micros: a list of what is included, and a "most included" button that orders the recipes by that one. "A nerdy feature, but I'd be curious myself" |
+| 2026-12-27 | Round 9, quick picks | A + button to make your own filter preset |
+| 2026-12-27 | Mock-up round 8 | Asked for real research, with sources and real filters, and three other options that still fit the app |
+| 2026-12-27 | Mock-up round 7, in general | "I don't really like it." Keep the smooth animations, "that's great". It is a big list of items and nothing more, "sad", but the kitchen comes later. The row of words for the places is fine for now |
+| 2026-12-27 | Round 7, the filter box | It comes from the top, not from below. Great looking, clear, in theme, "not random AI slop". Big sections, each its own box that opens; never all options at once. Different functions get different controls: a switch is a switch, a tick is a tick. The buttons are too big and too in your face |
+| 2026-12-27 | Round 7, the kitchen | "Under the name" becomes a list of boxes to tick: date added, amount, last used, days until spoiled. The order follows one of those. "By place" says nothing |
+| 2026-12-27 | Round 7, Cook | Any, all in stock and buy up to 3 are solid, but is this the place? "Duration" with a slider and a box you can type in. Diet comes from the profile, visible, and can be changed here |
+| 2026-12-27 | Round 7, cuisine | More than one. All by default, or from the profile. Layers that open: continent, then Greek or Indian, then regional ones like Scottish or from the Pyrenees, and Mediterranean has a place too. A map button next to it, a heat map to choose a region with |
+| 2026-12-27 | Round 7, new sections | Nutrients per serving with a minimum. Allergies and preferences, from the profile and changeable, also for "I do not like tomatoes" |
+| 2026-12-27 | How we work | The filter is made hand in hand with the engine chat, which knows what data there is |
+| 2026-12-27 | Mock-up round 6 | "It didn't feel like a real kitchen, and the rounded crop with glow just doesn't fit the aesthetic" |
+| 2026-12-27 | What comes first | Most important is how we build in the filter: "good looking, functional, smooth" |
+| 2026-12-27 | How we work | Keep a list of what is left, start with the first item, and write feedback in one sensible place, not scattered over the repo |
+
+## What the research says about filters
+
+Read on 27 December 2026, for round 9. "Tested" means they watched people use it. Nobody tested a filter for one household, so this is about shops and government sites.
+
+| What they found | Source | What round 9 does with it |
+|---|---|---|
+| Keep results in sight while filtering, and the number of results always visible | [NN/g, 2015](https://www.nngroup.com/articles/mobile-faceted-search/), advice from their tests | A and B leave dishes in view; all three have "Show 12 dishes" |
+| Show the chosen filters above the list, each easy to remove. Otherwise people forget them and think there is nothing more | [Baymard, 2026](https://baymard.com/research-articles/how-to-design-applied-filters), tested | Labels with a cross in A and C. In B the sentence itself |
+| Put the most used filters in the open: saves a trip into the panel | [Baymard, 2023](https://baymard.com/research-articles/promoting-product-filters), tested | The row in A, the quick picks in C |
+| A slider is hard to put on an exact number, and a thumb hides what is below it | [NN/g, 2015](https://www.nngroup.com/articles/gui-slider-controls/), advice | The value and the marks are above the slider, and marks can be tapped |
+| Most sliders have an even scale while most things sit at one end. Always add a box to type in | [Baymard, 2015](https://baymard.com/research-articles/slider-interfaces), tested | Small steps up to 50 minutes, bigger ones after. The box stays |
+| Sections that fold open save room, but a long open one makes people lose their place | [NN/g, 2015](https://www.nngroup.com/articles/mobile-accordions/), observed | No long folding list any more: one section at a time, its name stays in view |
+| Do not hide choices behind menus; use round ticks instead of a drop-down | [DWP, British government](https://design-system.dwp.gov.uk/contribute/filters), their own research | Allergies are ticks now, no menu |
+| Wait for an "Apply" button, or change at once? They say wait on a phone, because pages load slowly | [NN/g, 2016](https://www.nngroup.com/articles/applying-filters/) and DWP | We change at once: the server is in the house. To check with the real 4,267 recipes |
+
+Real example: Allerhande (seen 27 December 2026, only the list of filters, then the site blocked the browser) starts with a mixed group of popular ones, such as easy, main course, vegetarian and quick, and has the number of recipes behind every choice.
+
+Not found: a test of filters written as a sentence (B), or of panels from the top against panels from below. Reaching the top of a phone with a thumb is harder, so closing is always possible lower on the screen.
+
+## A look for each kind of button
+
+Made for round 10, without the wood since round 11. Flat colours, no texture. Proposed.
+
+| It does | It looks like | Where |
+|---|---|---|
+| Opens the filter | A brass line around a filter sign and a word; filled when it is open | Under the row of places, under the switch on Cook |
+| Goes to a section | A sign and a name; the lit block slides to the one you are in | Left in the filter |
+| One of these | A block that slides, or a round tick | At home, macros or micros, diet |
+| As many as you like | A square box with a tick | Cuisine, tools |
+| An amount | A slider with a box to type in. Left is always "any" | Duration, macros |
+| One from a short list | A field with an arrow; a brass line when it is set | Micros |
+| Is on now, tap to take off | A cream label with a cross | Under the title on Cook |
+| Puts in order | Blue round ticks | Sort by |
+| Leaves out | Red clay with a cross | Allergies, what I do not like |
+| A ready-made choice | A small painting | Quick picks |
+| Go | Solid cream, only one in sight | Show 12 dishes, Save |
+
+Facts with a food: days left and the amount are on the picture, days in red or yellow when it is urgent. Date added and last used are below the name, each with the same sign as in "Show with each".
+
+Why, read on 27 December 2026:
+
+- Buttons that hardly look like buttons took people 22% longer, measured with 71 people: [NN/g, 2017](https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/).
+- Few colours, one meaning for each, and the strongest one only for the main button: [NN/g, 2021](https://www.nngroup.com/articles/color-enhance-design/), advice. Real research on what a colour "means" hardly exists, they say.
+- Never colour alone: always a shape, sign or word too, and lines and signs need a contrast of 3 to 1: [W3C on colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html) and [on contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html), the official web standard.
+- Real materials help when they explain what something does. As decoration they are clutter: [NN/g, 2024](https://www.nngroup.com/articles/skeuomorphism/), advice.
+- Round is one choice, square is as many as you like: [NN/g, 2004](https://www.nngroup.com/articles/checkboxes-vs-radio-buttons/), advice.
+- Own presets: a clear name, and apart from the ready-made ones: [Cloudscape](https://cloudscape.design/patterns/general/filter-patterns/saved-filter-sets/), [Pencil & Paper](https://www.pencilandpaper.io/articles/ux-pattern-analysis-enterprise-filtering). Only advice, no test found.
+
+About the numbers in the nutrition part:
+
+- "It is in the dish" means at least 15% of a day in one serving. That comes from the [European rule for food labels](https://www.legislation.gov.uk/eur/2011/1169/annex/XIII), which counts it for 100 g. Using it for a serving is our own choice.
+- Only 694 of 4,267 recipes have nutrition we dare to show. If the profile limits everything by default, most dishes would be gone. So dishes without numbers stay in sight by default, and say so. Ask for a vitamin and they go, because then it is about the number.
+- A whole daily goal in one serving is rare, so the list also has 15% and 50%. "100%" means at least 100, "over my goal" means more than 100: nearly the same.
+- Folate is not in the tables for most of the foods in this mock-up, so it is not in the list yet.
+
+## What version 1 of the filter needs
+
+Cédric chose [round 11](../../mockup/journey/11-the-quiet-cabinet/index.html) as the first version. Counted on 27 December 2026 on our 4,267 recipes. **1** = version 1 does not work without it, **2** = makes it much better, **3** = later.
+
+**Already there, thank you:** days left and amount in the kitchen; at home, time, effort, diet, tools and one cuisine in `app/logic/filters.py`; allergies in the kitchen settings; continent and region per cuisine.
+
+The state of each point is kept in [filter-data.md](filter-data.md), the shared list.
+
+### Engine and data model
+
+| # | First | What | What the page needs back |
+|---|---|---|---|
+| D1 | 1 | Date added and last used for each thing in the kitchen. The log has the raw facts | Per item two dates, or "not yet". Only changing the amount is not "added" |
+| D2 | 1 | Nutrition per serving for a dish: energy, protein, carbohydrate, fat, fibre, and the vitamins and minerals | Per nutrient: amount, unit, part of the daily goal, and yes or no for "complete". Or unknown, with the reason |
+| D3 | 1 | A nutrition filter in `Wish`: at most or at least for energy and macros; for vitamins and minerals at least 15, 50 or 100% of the daily goal, or above it | Yes, no or unknown, like the other filters, with how many it hides. The page can choose to show the unknown ones too |
+| D4 | 1 | More cuisines at once, and a whole continent or region | A dish fits when one of them fits, with the number of dishes per cuisine, region and continent |
+| D5 | 1 | Allergies in `Wish` | The same three answers. Never "free from" |
+| D6 | 1 | "I do not like": ingredients to leave out, for now or always | A place to keep them, and a search by name |
+| D7 | 1 | Own quick picks: a name and a set of choices | Save, change, remove. A choice that no longer exists must not break it |
+| D8 | 1 | Own standard for energy and macros in the profile | The numbers the sliders start with. Empty = "any" |
+| D9 | 1 | How many dishes fit, while he moves a slider | Fast enough for each change. Now about 0.15 s on the Mac; not measured on the server |
+| D10 | 2 | More recipes with nutrition. Only 694 have numbers we dare to show. 2,641 do not say for how many people, and for 1,102 that is the only thing missing | An idea how to handle those, for example an estimate that says it is one. Not a silent guess |
+| D11 | 2 | Heavy ingredients without a weight: 1,889 recipes, for 365 the only problem. Most often flour, cheese, bacon, potato, chicken, butter, sugar, rice, beef, bread | Fewer of them |
+| D12 | 2 | More recipes with a time: 1,788 have one | A time from the steps, marked as an estimate |
+
+### Guidelines, sources and lineage
+
+| # | First | What | Why |
+|---|---|---|---|
+| D13 | 1 | Which daily goal belongs to "15% of goal" for iron, calcium, magnesium, zinc, potassium, selenium and vitamins A, C, D, E and B12 | The mock-up uses the EU food label numbers. S6 says D, E and selenium are no weekly goal. May they be in this list, with which number and which words? |
+| D14 | 1 | What to say at "over my goal", and for which nutrients there is an upper limit | More is not always better, and "over" must not look like advice |
+| D15 | 2 | Missing values in the food tables, for the foods that are used most. See below | One missing food makes the whole dish uncertain |
+| D16 | 2 | Weights for a cup, a piece or a slice of the foods in D11, from a source | Without a weight no nutrition |
+| D17 | 2 | A check of the allergens for the most used ingredients | They are still an unchecked draft, and this filter leans on them |
+| D18 | 3 | Cuisines over borders, such as Mediterranean, and regional kitchens, with a source and the recipes that belong to them | 105 cuisines have a dish, but regional is almost only Scottish. 2,108 recipes name no cuisine |
+
+**Built by engine on 27 December 2026** (branch `claude/kitchen-dates`, not merged yet): D1, `kitchen.dates()`. "Last used" is the last dish he logged with it. When that branch is in: pass `leftovers=True` to `kitchen.cooked(...)` on the `/leftover` page in `app/pages/kitchen.py`, or eating leftovers counts as using the food again. Not before, because the function does not know the word yet.
+
+**Answered by sources on 27 December 2026** (S7 and S8, proposed; on their branch, not merged yet):
+
+- D13: the EFSA amount for one day, by sex and age; not known = the highest. So not the food label numbers of the mock-up. Vitamin D, E and selenium may be in the list, each with a short note.
+- D14: above 100% the page says "More than a whole day", never that it is better. Seven nutrients have an upper limit; for vitamin A only retinol counts. Without a limit the page says nothing about it.
+- Never "source of", "rich in" or "high in" because of this filter. A missing number is unknown, never little.
+
+For D15, of the 694 dishes with numbers, this many have a value for every food of 25 g or more per serving:
+
+| Nutrient | Complete | Missing most often in |
+|---|---|---|
+| Folate | 162 | onion, water, milk, flour, sugar, potato. Left out of the filter for now |
+| Selenium | 301 | flour, sugar, potato, tomato, chicken stock |
+| Vitamin D | 541 | tomato, butter, chicken stock |
+| Vitamin B12 | 574 | tomato, chicken, basmati rice |
+| Vitamin A | 597 | cheese, spaghetti, shrimp |
+| Vitamin C | 625 | chicken breast, cheese, basmati rice |
+| Iron | 628 | rice, chicken, leek |
+| Vitamin E, zinc | 629, 634 | basmati rice; butter |
+| Magnesium, potassium, calcium | 661, 669, 671 | basmati rice, self-raising flour |
+| Fibre, salt, protein, carbohydrate, fat | 677 to 694 | almost complete |
+
+Some gaps may be a real zero that the table leaves empty, such as B12 in a tomato or folate in water. Only fill in zero when a source says so.
+
+## Plan for the filter, round 8
+
+**He said yes to a mock-up of this plan.** That there is too little data for some filters comes later; he takes that up with the engine chat himself. One panel that comes down from the top, the same on Kitchen and Cook, with other sections in it. Closed, each section is one line with its choice behind it, so the closed panel is also the summary. One section open at a time. Results change at once, with the animation of round 7.
+
+| Section | Control | What the data can do today (counted on 4,267 recipes) |
+|---|---|---|
+| Kitchen: show with each item | Tick boxes: days until spoiled, amount, date added, last used. One of them, or the name, is the order | First two: ready. Added and last used: the log has it, engine makes the function |
+| Cook: at home | A small switch outside the panel: any, all in stock, buy up to 3 | Ready |
+| Cook: duration | Slider with a box to type in. The end of the slider is "no limit" | 1,788 have a time |
+| Cook: diet | One line, "from your profile", to change for now or for good | Ready. No meat fits 1,285 for sure and is unknown for 1,334; vegetarian 535 and 1,776; vegan 133 and 640 |
+| Cook: cuisine | A tree with ticks: continent, region, cuisine, regional kitchen. Groups over borders, such as Mediterranean, apart. A map button | 2,159 name a cuisine, 105 cuisines have a dish. Continent and region: ready. Regional: almost only Scottish. Groups: not there. The filter takes one cuisine now, must take more |
+| Cook: nutrition per serving | A line for each wish: nutrient, at least or at most, a number. "+ Add" for more | 694 have numbers we dare to show |
+| Cook: allergies and preferences | Allergies from the profile; "I do not like" with a search field | Allergies: ready, a draft. Dislikes: not kept anywhere yet |
+| Cook: effort and tools | Ticks | Ready |
+
+Two rules for all sections: what comes from the profile says so, and a change here is only for now, unless you press "make this my standard". Every section can say how many dishes it hides because we do not know.
+
+What it needs from the other chats: see [the list above](#what-version-1-of-the-filter-needs).
 
 ## Decisions
 
 | # | Date | Decision | Status |
 |---|---|---|---|
+| U1 | 2026-12-27 | No rounded cut-outs and no glow around the food pictures | Agreed |
+| U2 | 2026-12-27 | The filter comes first, then the look of the kitchen | Agreed |
+| U3 | 2026-12-27 | The list and the feedback of this chat live in this file, nowhere else | Proposed |
+| U4 | 2026-12-27 | The filter comes from the top of the screen and has sections that open one by one | Agreed |
+| U5 | 2026-12-27 | Changes in a list stay animated, like in round 7 | Agreed |
+| U6 | 2026-12-27 | Cook gets the cabinet: a big filter page, names on the left, choices on the right. The kitchen gets the same as a small box under the row of places | Agreed |
+| U7 | 2026-12-27 | Every kind of button has its own look and colour, see the table above. Which ones exactly | Proposed |
+| U8 | 2026-12-27 | No wood or other texture for now. Only if the picture generator makes it | Agreed |
+| U9 | 2026-12-27 | The profile is at the top right, the filter button below the row of places or the switch | Agreed |
+| U10 | 2026-12-27 | Round 11 is the first version of the filter | Agreed |

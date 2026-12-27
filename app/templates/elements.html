@@ -23,7 +23,8 @@
 <div class="chips"><a class="chip" href="#buttons">Chip</a><a class="chip on" href="#buttons">Chosen <small>12</small></a><a class="chip" href="#buttons">{% if picture('lemon') %}<img src="{{ picture('lemon') }}" alt="">{% endif %}With a picture</a><label class="chip pickme"><input type="checkbox" checked> Tap to leave out</label></div>
 <p class="row center"><button>In the middle</button></p>
 <details class="never"><summary class="soft">Opens a few choices</summary><form><button type="button" class="plain">One of them</button></form></details></div>
-<div class="sample floats"><p class="soft">These float above the page. Timers that run, and on a phone the Ingredients button and the bar.</p><button class="float">Ingredients</button><div class="timers"><a href="#buttons">6:58 Step 7, Omelette<button>×</button></a><a class="done" href="#buttons">Time is up<button>×</button></a></div></div>
+<div class="sample floats"><p class="soft">These float above the page. On a phone: the Ingredients button and the bar.</p><button class="float">Ingredients</button></div>
+<h3>Timers that run</h3><p class="soft">On every page they stand in the bar on top.</p><div class="sample"><div class="bar-top"><div class="timers"><div><a href="#buttons"><b>6:58</b><span>Step 7</span></a><button aria-label="Stop this timer">×</button></div><div class="done"><a href="#buttons"><b>Time is up</b><span>Step 2 · Omelette</span></a><button aria-label="Stop this timer">×</button></div></div></div></div>
 
 <h2 id="fields">Fields</h2>
 <div class="sample"><div class="row"><div class="grow"><input placeholder="A word" aria-label="A word"><div class="suggest"><button class="at">{% if picture('leek') %}<img src="{{ picture('leek') }}" alt="">{% endif %}<span>leek</span><small>prei</small></button><button><span>lemon</span><small>citroen</small></button></div></div><button class="main">Add</button></div>
@@ -66,5 +67,6 @@
 <h2 id="numbers">Numbers</h2>
 <div class="sample"><table class="facts"><tr><th>What</th><th>Of a day</th><th class="n">Amount</th></tr><tr><td class="name">More is good</td><td class="graph">{{ level(60) }}</td><td class="n">30 g</td></tr><tr><td class="name">Less is good</td><td class="graph">{{ level(40, 'limit') }}</td><td class="n">8 g</td></tr><tr><td class="name">Too much</td><td class="graph">{{ level(130, 'over') }}</td><td class="n">26 g</td></tr></table>
 <div class="nutri"><div><h3>In two columns</h3><p>one</p></div><div><h3>on a wide screen</h3><p>two</p></div></div><div class="scroll"><table class="facts"><tr><td>A wide table can be moved sideways</td></tr></table></div>
+<h3>Much text: on a phone each row is a block</h3><table class="facts stack"><tr><th>Food</th><th>Protein</th><th>Source</th></tr><tr><td>Salmon</td><td class="n" data-label="protein">20 g</td><td class="proof">Where it comes from</td></tr></table>
 <div class="row"><span class="thumb">{{ pic('leek') }}</span><span>A small picture. {{ out('https://www.efsa.europa.eu/', 'A link to another website') }}</span></div></div>
 {% endblock %}

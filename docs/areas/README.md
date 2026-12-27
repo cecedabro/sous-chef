@@ -34,3 +34,5 @@ Example, "protein for somebody of 75 kg": sources puts the rule with its source 
 - Tests the pull requests together, merges them, makes the release and puts it on the server.
 - Is the only one that makes pictures: they are made on one computer, one list at a time. UX asks for them in its hand-over, in words.
 - Keeps `README.md`, `AGENTS.md`, `docs/decisions.md` and `docs/feedback/`.
+
+**Busy now:** [what the filter needs](filter-data.md), one list for all chats.

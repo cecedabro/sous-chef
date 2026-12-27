@@ -38,17 +38,21 @@ const recall = (k, other) => { try { return JSON.parse(localStorage.getItem(k)) 
 // timers keep their END time, so a locked screen or another page does not stop them
 let ringing;
 const beep = () => { try { const a = ringing ||= new AudioContext(); [0, .35, .7].forEach(t => { const o = a.createOscillator(), g = a.createGain(); o.frequency.value = 880; g.gain.value = .15; o.connect(g).connect(a.destination); o.start(a.currentTime + t); o.stop(a.currentTime + t + .2) }) } catch {} };
-const shelf = make('div', '', 'timers'); document.body.append(shelf);
+// They stand in the bar on top, so they never cover the page. On the page of the dish itself only the step is named
+const shelf = make('div', '', 'timers'); $('.bar-top')?.append(shelf); let shown = '';
 const left = end => { const s = Math.max(0, Math.round((end - Date.now()) / 1000)); return s ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` : 'Time is up' };
 const here = $('h1')?.textContent || '';
 function tick() { const all = recall('timers', []).filter(t => Date.now() - t.end < 30 * 60000);   // a bell nobody answered goes away after half an hour
 
   document.body.classList.toggle('has-timers', all.length > 0);
-  shelf.replaceChildren(...all.map(t => { const a = make('a', `${left(t.end)}  ${t.name}`, t.end <= Date.now() ? 'done' : ''); a.href = t.page; const x = make('button', '×'); x.setAttribute('aria-label', 'Stop this timer');
-    x.onclick = e => { e.preventDefault(); store('timers', recall('timers', []).filter(o => o.id !== t.id)); tick() }; a.append(x);
-    if (t.end <= Date.now() && !t.rung) { t.rung = true; store('timers', all); beep() } return a })) }
+  const now = all.map(t => t.id + t.end).join();   // the same timers: only the numbers change, so a tap is never lost
+  if (now !== shown) { shown = now; shelf.replaceChildren(...all.map(t => { const box = make('div'), a = make('a'), x = make('button', '×'); a.href = t.page; x.setAttribute('aria-label', 'Stop this timer');
+    const own = t.page.split(/[?#]/)[0] === location.pathname; a.append(make('b'), make('span', own && t.step ? t.step : [t.step, t.name].filter(Boolean).join(' · ')));
+    x.onclick = () => { store('timers', recall('timers', []).filter(o => o.id !== t.id)); tick() }; box.append(a, x); return box })) }
+  all.forEach((t, i) => { const box = shelf.children[i], over = t.end <= Date.now(); $('b', box).textContent = left(t.end); box.classList.toggle('done', over);
+    if (over && !t.rung) { t.rung = true; store('timers', all); beep() } }) }
 $$('[data-timer]').forEach((b, n) => b.addEventListener('click', () => { ringing ||= new AudioContext(); const id = location.pathname + '#' + n, all = recall('timers', []).filter(t => t.id !== id);
-  store('timers', [...all, {id, name: (b.dataset.step ? 'Step ' + b.dataset.step + ', ' : '') + here.slice(0, 20), page: location.pathname + location.search + (b.dataset.step ? '#step-' + b.dataset.step : ''), end: Date.now() + b.dataset.timer * 60000}]); tick() }));
+  store('timers', [...all, {id, step: b.dataset.step ? 'Step ' + b.dataset.step : '', name: here, page: location.pathname + location.search + (b.dataset.step ? '#step-' + b.dataset.step : ''), end: Date.now() + b.dataset.timer * 60000}]); tick() }));
 tick(); setInterval(tick, 1000);
 
 // steps you ticked stay ticked for half a day

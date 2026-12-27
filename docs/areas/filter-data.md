@@ -1,0 +1,60 @@
+# What the filter needs: one list for all chats
+
+Cédric, 27 December 2026: engine makes the data model fit for everything the filter filters on, sources gets the missing data from real official sources with our own copy, and when that is done UX builds the filter.
+The filter is [round 11](../../mockup/journey/11-the-quiet-cabinet/index.html). The details of each point, with the counts, are in [ux.md](ux.md#what-version-1-of-the-filter-needs). **The state is only kept here.**
+
+## The order
+
+1. **Now, at the same time.** Engine: its points with a 1. Sources: copies of what we already use, then its points. UX: checks this list against round 11, then builds the new kitchen page (not the filter).
+2. **Check.** The main chat checks every point below: it has its data, or the app says "not known".
+3. **UX builds the filter.** Cédric tries it. Then it goes live.
+
+## The list
+
+Change only the rows of your own part. State: open, busy, ready (with the function or file, and how many of the 4,267 recipes or 1,734 ingredients it covers), or not possible (with why).
+
+### Engine
+
+| # | First | What | Needs | State |
+|---|---|---|---|---|
+| D1 | 1 | Date added and last used | | ready: `kitchen.dates()` |
+| D4 | 1 | More cuisines at once, a region, a continent | | open |
+| D5 | 1 | Allergies in the filter. Never "free from" | D17 | open |
+| D6 | 1 | "I do not like" | | open |
+| D7 | 1 | Own quick picks | | open |
+| D8 | 1 | Own standard for energy and macros | | open |
+| D2 | 1 | Nutrition per serving, complete or not | D13 | open |
+| D3 | 1 | The nutrition filter, "over my goal" too | D2, D13, D14 | open |
+| D9 | 1 | Fast enough while a slider moves | all above | open |
+| D10 | 2 | Recipes that do not say for how many people | | open |
+| D11 | 2 | Heavy ingredients without a weight | D16 | open |
+| D12 | 2 | A time from the steps, marked as an estimate | | open |
+
+### Sources
+
+| # | First | What | State |
+|---|---|---|---|
+| D0 | 1 | Our own copy of every source behind `knowledge/weekly-goals.yaml` and `safety/`, see the rules below | open |
+| D13 | 1 | Which daily goal belongs to "15% of goal" | ready: `dish_filter` in `knowledge/weekly-goals.yaml`; S7 proposed |
+| D14 | 1 | What to say above the goal, and the upper limits | ready: the same place; S8 proposed |
+| D17 | 1 | Allergens of the 100 most used ingredients, then the next | open |
+| D15 | 1 | Missing values, the foods in most recipes first | open |
+| D16 | 1 | Weights of a cup, a piece, a slice | open |
+| D18 | 3 | Cuisines over borders and regional kitchens | open |
+
+### UX
+
+| # | First | What | State |
+|---|---|---|---|
+| D19 | 1 | Compare this list with every choice in round 11. Is something missing? Add it here with a new number, and tell its owner | open |
+
+## Rules for a source and its copy
+
+- **Dutch official first, then European** (EFSA, the EU, national food tables of European countries). USDA only when none of them has it, and then say so. "Official" is the body that publishes it; food data has no certificate.
+- **Read it in the source itself.** Every value leads back to a source, a table or page, and a date. Never a number from an AI. Not found = "not known". An empty cell is not a zero.
+- **The licence decides where the copy goes.** This repo is public.
+  - May be shared again: the original file in `data/sources/<name>/`, never edited, with a `source.yaml` that also has the licence, the link where that licence is written, the date and the SHA-256.
+  - May not, or not clear: the file goes to `~/sous-chef-sources/<name>/` on the Mac of Cédric, never in git. Git gets the same `source.yaml`, with `copy: not in git` and why.
+- **Conditions, accounts and payment** are for Cédric only (NEVO asks for that). Write down what he would accept and what it would give us, and go on with something else.
+- Files over 20 MB: ask the main chat first. No personal details in a web request.
+- A test checks that each copy in git still has its SHA-256.

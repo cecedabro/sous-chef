@@ -39,9 +39,63 @@ Each ingredient in three styles: flat, Dutch master and old print. Here are 60 o
 
 ## 6. Feedback on 0.5.0: one look (27 December 2026)
 
-Cédric chose Dutch master as the only look. [Clickable](06-feedback-one-look/index.html): a real fridge, pantry and spice rack, filters, a map, his own week, and a timer that covers nothing. His words and the plan: [feedback of 12:26](../../docs/feedback/2026-12-27-1226.md). **He does not like it.** The UX chat starts again, first with the kitchen.
+Cédric chose Dutch master as the only look. [Clickable](06-feedback-one-look/index.html): a real fridge, pantry and spice rack, filters, a map, his own week, and a timer that covers nothing. His words and the plan: [feedback of 12:26](../../docs/feedback/2026-12-27-1226.md). **He does not like it:** "it didn't feel like a real kitchen, and the rounded crop with glow just doesn't fit the aesthetic."
 
 ![Kitchen](06-feedback-one-look/01-kitchen.png)
+
+## 7. The filter (27 December 2026)
+
+One filter for the kitchen and for Cook, drawn in three ways to choose from: [clickable](07-the-filter/index.html). Tabs with a sheet, a sentence with words you tap, and a row that opens. Every choice says how many things are left. The food pictures are whole now, side by side, so their tables make one shelf. The kitchen itself is the next round. **Cédric:** "I don't really like it", but keep the smooth animations. The filter must come from the top, in sections that open, with other controls for other functions. All his points: [the guide of UX](../../docs/areas/ux.md#what-cédric-said).
+
+![Tabs](07-the-filter/01-tabs.png)
+![Tabs, the sheet](07-the-filter/02-tabs-sheet.png)
+![A sentence](07-the-filter/04-sentence.png)
+![A row that opens](07-the-filter/05-row.png)
+
+## 8. The filter from the top (27 December 2026)
+
+One panel that comes down, with sections that open one by one: [clickable](08-filter-from-the-top/index.html). Ticks for what to show with each item, a slider with a box for the duration, cuisines in layers with a map button, nutrition per serving, allergies and preferences from the profile. The dishes and the profile are examples; the numbers on the map are real. The map is only blocks for now. **Cédric:** asked for research and three other options.
+
+![Kitchen, the filter](08-filter-from-the-top/02-kitchen-filter.png)
+![Cook, the filter closed](08-filter-from-the-top/04-cook-filter.png)
+![Duration](08-filter-from-the-top/05-duration.png)
+![Cuisine](08-filter-from-the-top/06-cuisine.png)
+![Map](08-filter-from-the-top/07-map.png)
+
+## 9. Three filters (27 December 2026)
+
+Made after [research](../../docs/areas/ux.md#what-the-research-says-about-filters): [clickable](09-three-filters/index.html), switch between them on top. **A Labels:** a row of labels, one opens at a time, the dishes stay in view. **B Sentence:** the filter is a sentence, tap a word to change it. **C Cabinet:** names on the left, choices on the right, starting with quick picks as paintings. Same pretend dishes in all three. **Cédric:** C for Cook, C as a small box for the kitchen; not everything should look the same; nutrition from the profile; own quick picks.
+
+![A, duration](09-three-filters/02-a-duration.png)
+![A, cuisine](09-three-filters/03-a-cuisine.png)
+![B, nutrition](09-three-filters/05-b-nutrition.png)
+![B, the kitchen](09-three-filters/06-b-kitchen.png)
+![C, quick picks](09-three-filters/07-c-cabinet.png)
+![C, cuisine](09-three-filters/08-c-cuisine.png)
+
+## 10. The cabinet (27 December 2026)
+
+C worked out, with [a look for each kind of button](../../docs/areas/ux.md#a-look-for-each-kind-of-button): [clickable](10-the-cabinet/index.html). Nutrition comes from the profile: macros with sliders, micros with ticks and a "Most" button that puts the dishes in order. A + makes your own quick pick. The kitchen has a small box under the row. Dishes, amounts and profile are examples; what is in each food comes from our own tables. **Cédric:** the signs are great, the wood goes, the text under the food needs air, sliders the same way round, everything smoother.
+
+![Cook](10-the-cabinet/01-cook.png)
+![Quick picks](10-the-cabinet/02-quick-picks.png)
+![Make your own](10-the-cabinet/03-make-your-own.png)
+![Macros](10-the-cabinet/04-macros.png)
+![Micros](10-the-cabinet/05-micros.png)
+![Most iron first](10-the-cabinet/06-most-iron.png)
+![The kitchen](10-the-cabinet/10-kitchen.png)
+
+## 11. The quiet cabinet (27 December 2026)
+
+Round 10 without wood: [clickable](11-the-quiet-cabinet/index.html). The filter button has a sign and sits below the row; the profile is at the top right. Facts about the food are on the picture and below the name, apart from each other. Sliders all start at "any" on the left. Micros have a list: 15, 50 or 100% of the daily goal, or more. Only what changes is redrawn, so ticks, blocks and lists move softly. **Cédric:** this is the first version of the filter.
+
+![The kitchen](11-the-quiet-cabinet/01-kitchen.png)
+![Show with each](11-the-quiet-cabinet/02-kitchen-show.png)
+![Cook](11-the-quiet-cabinet/04-cook.png)
+![Quick picks](11-the-quiet-cabinet/05-quick-picks.png)
+![Macros](11-the-quiet-cabinet/06-macros.png)
+![Micros](11-the-quiet-cabinet/07-micros.png)
+![The goal on a dish](11-the-quiet-cabinet/08-goal-on-a-dish.png)
 
 ## Adding a round
 
