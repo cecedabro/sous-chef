@@ -140,6 +140,7 @@ def state_of(line):
     """"2 cans of chickpeas" are not dry chickpeas: that differs a factor three. None = as the recipe says nothing about it."""
     if re.search(r'(?i)\b(?:cans?|tins?|canned|tinned|drained|blik(?:jes?)?|potjes?|uitgelekte?)\b', line): return 'tinned'
     if re.search(r'(?i)(?<!pre-)\b(?:cooked|leftover|boiled|gekookte?)\b', line): return 'cooked'
+    line = re.sub(r'(?i)\b(?:washed|rinsed|cleaned|drained|patted)\b[\s,]*(?:and |then )?(?:\w+ )?(?:dried|dry)\b', '', line)                     # parsley that you washed and dried is fresh
     return 'dried' if re.search(r'(?i)\b(?:dry|dried|gedroogde?|droge)\b', line) else None
 
 

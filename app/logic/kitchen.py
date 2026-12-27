@@ -228,6 +228,16 @@ class Kitchen:
             if n not in PER_SERVING: raise ValueError(f'no standard for {n}')
             if not all(x is None or 0 <= x <= PER_SERVING[n] for x in (least, most)) or None not in (least, most) and least > most: raise ValueError(f'{n}: from {least} to {most} cannot be right')
         self.set('per_serving', {n: x for n, x in {**self.get('per_serving', {}), **some}.items() if tuple(x) != (None, None)})
+    def about(self):
+        """{sex: 'women' or 'men', age, after_menopause}, only what you told. {} = nothing told: then the goals are the highest for an adult"""
+        said = self.get('about', {})
+        return {**({'sex': said['sex']} if said.get('sex') else {}), **({'age': self.today().year - said['born']} if said.get('born') else {}), **({'after_menopause': True} if said.get('after_menopause') else {})}
+    def set_about(self, **some):
+        """sex: 'women', 'men' or None. born: a year or None. after_menopause: True or False. Changes only what you give."""
+        if wrong := set(some) - {'sex', 'born', 'after_menopause'}: raise ValueError(f'we do not ask for {", ".join(sorted(wrong))}')
+        if some.get('sex') not in (None, 'women', 'men'): raise ValueError('the official amounts are for women or for men; leave it empty for the highest')
+        if some.get('born') is not None and not 18 <= self.today().year - some['born'] <= 120: raise ValueError('the amounts are for adults, from 18 years: give the year you were born, or leave it empty')
+        self.set('about', {**self.get('about', {}), **some})
     def picks(self):
         """Your own quick picks: {name: {choices, picture}}, the oldest first. Filters.pick opens the choices"""
         return self.get('picks', {})

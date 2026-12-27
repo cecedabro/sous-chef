@@ -19,16 +19,16 @@ Change only the rows of your own part. State: open, busy, ready (with the functi
 |---|---|---|---|---|
 | D1 | 1 | Date added and last used | | ready: `kitchen.dates()` |
 | D4 | 1 | More cuisines at once, a region, a continent | | ready: `Wish(cuisine=...)`, `tree(k)` in `engine/cuisines.py`. 2,159 of 4,267 recipes name a cuisine |
-| D5 | 1 | Allergies in the filter. Never "free from" | D17 | ready: `Wish(allergies=...)`. All 1,734 allergen lists are still a draft, and the answer says so. A dish with an unclear line is unknown: for milk 689 of the 3,643 dishes the search looks at |
+| D5 | 1 | Allergies in the filter. Never "free from" | D17 | ready: `Wish(allergies=...)`. No person checked the allergen lists; 100 foods are compared with official sources, and the answer says so. Factory-made food gives "check the label: bacon" (E14). A dish with an unclear line is unknown: for milk 689 of the 3,643 dishes the search looks at |
 | D6 | 1 | "I do not like" | | ready: `Wish(without=...)`, `kitchen.dislike()`. Unknown for 448 of 3,643 dishes with tomato. The search by name is `/suggest` |
 | D7 | 1 | Own quick picks | | ready: `kitchen.save_pick()`, `Filters.choices()`, `Filters.pick()` |
 | D8 | 1 | Own standard for energy and macros | | ready: `kitchen.per_serving()`. The filter that uses it is D3 |
-| D2 | 1 | Nutrition per serving, complete or not | D13 | open |
-| D3 | 1 | The nutrition filter, "over my goal" too | D2, D13, D14 | open |
-| D9 | 1 | Fast enough while a slider moves | all above | open |
-| D20 | 1 | Sex, age and "after menopause" in the profile, so that "15% of goal" is his own. Today the app only keeps which official table he compares with. Empty = the highest amount, as D13 says | D13 | open |
-| D21 | 1 | "Also show the ones we do not know", for each filter apart and not only for nutrition. Today only a sure yes is shown. Never for allergies | | open |
-| D22 | 1 | How many dishes each quick pick gives: the page asks for 5 to 15 whole filters at once | D7, D9 | open |
+| D2 | 1 | Nutrition per serving, complete or not | D13 | ready: `filters.serving(recipe, you)`, counted when the database is built. 694 of 4,267 recipes have numbers; energy is complete for about 500 of them, protein 550, iron 490, selenium 150. The others say why not: 2,641 do not say for how many people |
+| D3 | 1 | The nutrition filter, "over my goal" too | D2, D13, D14 | ready: `Wish(per_serving=..., of_day=...)`. Of the 3,643 dishes the search looks at: at most 700 kcal is a sure yes for 438, at least 15% iron for 178, unknown for about 3,100 |
+| D9 | 1 | Fast enough while a slider moves | all above | ready: `filters.count()`. The first search takes 0.3 s on the Mac, each step of a slider after that less than 0.01 s. Not measured on the server |
+| D20 | 1 | Sex, age and "after menopause" in the profile, so that "15% of goal" is his own. Today the app only keeps which official table he compares with. Empty = the highest amount, as D13 says | D13 | ready: `kitchen.about()`, `kitchen.set_about()`. Year of birth, not age, so it stays right |
+| D21 | 1 | "Also show the ones we do not know", for each filter apart and not only for nutrition. Today only a sure yes is shown. Never for allergies | | ready: `Wish(maybe=(...))`, and `filters.notes()` for what to say on the card |
+| D22 | 1 | How many dishes each quick pick gives: the page asks for 5 to 15 whole filters at once | D7, D9 | ready: `filters.count(stock, [wishes])`, 15 whole filters in 0.05 s after the first search |
 | D10 | 2 | Recipes that do not say for how many people | | open |
 | D11 | 2 | Heavy ingredients without a weight | D16 | open |
 | D12 | 2 | A time from the steps, marked as an estimate | | open |

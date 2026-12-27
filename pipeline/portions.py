@@ -1,0 +1,27 @@
+"""The last step of the build: what is in one serving of each recipe. It asks the database that was just made, like the app does."""
+import collections
+import json
+
+from engine.knowledge import Knowledge
+from engine.portion import Line, count, weigh
+from engine.recipe_text import read_recipe
+from .cards import ROOT
+
+
+def add(db, path):
+    """path: the file of db, with everything else in it"""
+    k, lines, rows, numbers = Knowledge(path), collections.defaultdict(list), [], []
+    for recipe, _, text, sure, options in k.recipe_lines():
+        lines[recipe].append(Line(text, sure, options))
+    for recipe, info in k.recipe_info().items():
+        steps = read_recipe((ROOT/'catalogue'/info['file']).read_text(encoding='utf-8'))[1]
+        c = count(k, info['servings'], weigh(k, recipe, lines[recipe], steps)[0])
+        rows.append((recipe, c.servings, c.why or None, c.lines, as_text(c.left_out)))
+        numbers += [(recipe, n, amount, as_text(missing)) for n, (amount, missing) in c.amounts.items()]
+    k.db.close()
+    db.executemany('INSERT INTO recipe_serving VALUES (?,?,?,?,?)', rows)
+    db.executemany('INSERT INTO recipe_nutrition VALUES (?,?,?,?)', numbers)
+
+
+def as_text(some):
+    return json.dumps(some, ensure_ascii=False)

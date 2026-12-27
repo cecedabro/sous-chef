@@ -13,6 +13,8 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | Which words name a kitchen tool, in English and Dutch | `knowledge/tools.yaml`, read by `engine/tools.py`. Check it by hand: `tools/sample_tools.py` |
 | When a dish is easy, some work or a project | `engine/effort.py`, the borders are on top |
 | A filter for dishes, and what it hides | `app/logic/filters.py` |
+| What is in one serving, and when we say that we do not know | `engine/portion.py`, counted by `pipeline/portions.py` |
+| What you need in a day, by sex and age | `of_a_day` in `app/logic/goals.py`; the numbers are in `knowledge/weekly-goals.yaml` |
 | The country of a cuisine | `knowledge/cuisine-places.yaml` |
 | How the data is built from the sources | `pipeline/`, everything with `python3 -m pipeline` |
 
@@ -35,6 +37,20 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | 11 | Share of the week for a recipe | Weekly profiles |
 | D1 | **Built:** when each thing in the kitchen came in, and when you last cooked with it: `Kitchen.dates()` | UX: the kitchen box |
 | D4–D8 | **Built:** more cuisines, regions and continents; allergies; "I do not like"; own quick picks; own standard for one serving. The state of all points is in [filter-data.md](filter-data.md) | UX: the filter |
+| D2, D3, D9, D20–D22 | **Built:** nutrition in one serving, the filters on it, your sex and year of birth, "also show what we do not know", and fast counts. See [06-engine.md](../06-engine.md) | UX: the filter |
+
+## What the nutrition functions give
+
+| Name | Input | Example answer |
+|---|---|---|
+| `filters.serving(recipe, you)` | a recipe, and `kitchen.about()` | `Serving(known=True, because=('counted before cooking, for 4 people', ...), servings=4, parts={'iron': Part(name='Iron', amount=4.1, unit='mg', complete=True, missing=(), goal=16, percent=26, note='', say='')})`. Or `known=False`, with the reason in `because` |
+| `Wish(per_serving={'energy-kcal': (None, 700)})` | at least, at most. Energy, protein, carbohydrate, fat, fibre | `Answer('no', ('Energy: 812 kcal in one serving',))` |
+| `Wish(of_day={'iron': 15})` | 15, 50, 100 or `'over'`, from `goals.STEPS` | `Answer('unknown', ('Iron: at least 9% of a day in one serving, no number for rice',))` |
+| `Wish(maybe=('per_serving',))` | filters of which the unknown dishes are shown too. Never allergies | |
+| `goals.of_a_day(you)` | | `{'iron': Goal(name='Iron', amount=16, unit='mg', note='', because='EFSA: women, 40 years', url='https://...'), ...}` |
+| `kitchen.set_about(sex='women', born=1986, after_menopause=False)` | only what changes; `None` takes it off | `kitchen.about()` → `{'sex': 'women', 'age': 40}` |
+| `filters.count(stock, [wish, ...], **search)` | whole wishes | `[Count(shown=214, unsure=160), ...]` |
+| `filters.notes(hit, wish)` | a dish that is shown | `{'allergies': ('check the label: bacon',)}` |
 
 ## Decisions
 
@@ -53,4 +69,7 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | E11 | 2026-12-27 | "I do not like tomato" also leaves out what is made from it, and a dish where it is one of two choices | Proposed |
 | E12 | 2026-12-27 | A quick pick keeps only what you ticked, or else what differs from Me, and never allergies or tools. So a new allergy also holds for an old quick pick | Proposed |
 | E13 | 2026-12-27 | Tonight leaves out what you do not like | Proposed |
-| E14 | 2026-12-27 | Allergy filter: a dish with factory-made food that differs per brand, such as bacon, is shown with "check the label: bacon" when we know of no such allergen in it. Not built yet: it needs `knowledge/allergen-checks.yaml` | Agreed |
+| E14 | 2026-12-27 | Allergy filter: a dish with factory-made food that differs per brand, such as bacon, is shown with "check the label: bacon" when we know of no such allergen in it. Built | Agreed |
+| E15 | 2026-12-27 | A number with a food missing is "at least". Enough for a sure yes on "at least" or a sure no on "at most", never the other way round | Proposed |
+| E16 | 2026-12-27 | A food without a number is named from 25 g in one serving. A line without a weight is named, except seasoning, or when 25 g of it has less than 5% of a day | Proposed |
+| E17 | 2026-12-27 | Your own standard for one serving never hides the dishes that we cannot count: they stay and say so. Ask for a vitamin, and they go | Proposed |

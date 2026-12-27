@@ -1,10 +1,11 @@
 """Read data/knowledge.db. The rest of the engine asks its questions here and never writes SQL itself."""
-import collections, itertools, sqlite3, threading
+import collections, itertools, json, sqlite3, threading
 from dataclasses import dataclass
 from functools import cached_property
 from pathlib import Path
 
 from .effort import Work
+from .portion import Counted
 from .tools import Need
 
 DB = Path(__file__).resolve().parent.parent/'data/knowledge.db'
@@ -69,7 +70,7 @@ class Mix:
 class Knowledge:
     def __init__(self, path=DB):
         if not Path(path).exists(): raise SystemExit('data/knowledge.db is missing. Run: python3 -m pipeline build')
-        self._path, self._own = path, threading.local()
+        self._path, self._own, self._nutrition = path, threading.local(), {}
 
     @property
     def db(self):
@@ -146,6 +147,14 @@ class Knowledge:
         out = {r: [] for r in self.recipe_work}
         for r, *rest in self.db.execute('SELECT recipe_id, tool, need, one_of, how, place, sentence FROM recipe_tool ORDER BY rowid'): out[r].append(Need(*rest))
         return {r: tuple(some) for r, some in out.items()}
+    @cached_property
+    def recipe_servings(self):
+        """recipe -> Counted: what is in one serving, or why we do not know"""
+        numbers, read = collections.defaultdict(dict), {}                          # read: the same few lists stand there many times
+        for r, n, amount, missing in self.db.execute('SELECT recipe_id, nutrient, amount, missing FROM recipe_nutrition'):
+            if missing not in read: read[missing] = tuple(json.loads(missing))
+            numbers[r][n] = (amount, read[missing])
+        return {r: Counted(people, why or '', lines, tuple(json.loads(out)), numbers.get(r, {})) for r, people, why, lines, out in self.db.execute('SELECT recipe_id, servings, why, lines, left_out FROM recipe_serving')}
     @cached_property
     def places(self):
         """cuisine -> [(country code, country, place, region, continent)]"""
@@ -372,6 +381,9 @@ class Knowledge:
 
     def nutrition(self, ingredient, state=None):
         """The profile in this state. Without a state: raw, else as it is sold; one with calories before one without. Nothing of its own: that of its family, and it says so. None = not known."""
+        if (ingredient, state) not in self._nutrition: self._nutrition[ingredient, state] = self._find_nutrition(ingredient, state)
+        return self._nutrition[ingredient, state]
+    def _find_nutrition(self, ingredient, state):
         for i in self.family(ingredient):
             got = [r for r in self.db.execute("SELECT state, code, match, source_id, name_en, EXISTS (SELECT 1 FROM nutrition_value v WHERE v.code = nutrition_link.code AND nutrient = 'energy-kcal') FROM nutrition_link JOIN nutrition_food USING (code) WHERE ingredient_id = ?", (i,)) if state in (None, r[0])]
             if not got: continue

@@ -1,11 +1,12 @@
 """Your week next to official advice: nutrients and food groups. It counts only what you logged, and says so."""
 import collections
-import re
+from dataclasses import dataclass
 from pathlib import Path
 
 import yaml
 
 from engine import amounts
+from engine.portion import of_recipe, on_the_plate      # noqa: F401, the pages ask them here
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 
@@ -17,16 +18,16 @@ def load(name):
 INTAKE = load('daily-intake.yaml')                      # EU food labels: one number for all adults
 EFSA = load('reference-intakes.yaml')                   # EFSA: men and women apart
 GUIDELINES = load('guidelines.yaml')                    # Health Council of the Netherlands: food groups
+WEEKLY = load('weekly-goals.yaml')                      # what you need in a day, by sex and age, and how a filter may use it
+DISH = WEEKLY['dish_filter']
+STEPS = {**{n: f'At least {n}% of a day' for n in DISH['at_least']}, 'over': DISH['over_goal']['name']}
 REFERENCES = {'label': 'the EU food label (one number for all adults)', 'men': 'EFSA, men', 'women': 'EFSA, women'}
 NOT_AS_SUCH = {'spice', 'herb', 'baking and sweet', 'drink and liquid', 'oil and fat', 'stock and soup', 'sauce and condiment'}       # nobody eats 100 g of these
 BY_THE_SPOON = {'lemongrass', 'sun-dried-tomato', 'garlic', 'horseradish', 'capers', 'tamarind', 'maraschino-cherry', 'candied-cherry', 'chili-pepper', 'green-chili-pepper', 'red-chili-pepper', 'jalapeno', 'ghee', 'suet', 'ginger', 'wheat-germ', 'tahini', 'serrano-chili', 'wasabi',
                 'desiccated-coconut', 'marzipan', 'salt-pork', 'lardons', 'croutons', 'condensed-milk', 'evaporated-milk', 'lemon', 'parmesan', 'pecorino', 'processed-cheese', 'egg-yolk', 'butter', 'creme-fraiche', 'heavy-cream',
                 'mascarpone', 'sultana', 'currant', 'sliced-almond', 'stockfish'}      # nor of these
 EATEN_COOKED = {'plant protein and pulse', 'grain, pasta and bread'}
-HEAVY = {'meat', 'fish', 'plant protein and pulse', 'grain, pasta and bread', 'potato', 'sweet-potato', 'coconut-milk', 'cream', 'cheese'}      # without these a total says nothing
-RICH = {'flour', 'sugar', 'butter'}                     # the same, when the recipe names an amount that we cannot weigh
 NAMES = {'epa-and-dha': 'Omega 3 from fish (EPA and DHA)', 'vitamin-b5': 'Vitamin B5'}
-BONELESS = re.compile(r'(?i)boneless|filet|fillet|ontbeend|zonder (?:been|bot)|meat|vlees|cooked|gekookt|peeled|gepeld|shelled|minced|gehakt|breast|borst')
 NO_GOAL = {'energy-kcal', 'energy-kj', 'energy', 'carbohydrate', 'fat', 'water'}      # a range or a means, not something to get more of
 SALT = {'iodine'}                                       # comes mostly from salt, and "salt to taste" has no amount: we would always say too little
 WHOLE_DAY = 60                                          # percent of a day's energy. With less, breakfast and lunch are not logged
@@ -55,20 +56,55 @@ def advice(kitchen):
     return out
 
 
-def on_the_plate(k, line, weight):
-    """The grams without bones, by the British table, when the line does not say that they are out already"""
-    share = k.edible(line.options[0])
-    return weight.grams * share[1] if share and 'bone' in share[0] and not BONELESS.search(line.text) else weight.grams
+# ---- one serving next to one day
+@dataclass(frozen=True)
+class Goal:
+    """What an adult needs in a day"""
+    name: str
+    amount: float
+    unit: str
+    note: str                                           # show it with the nutrient
+    because: str
+    url: str
 
 
-def of_recipe(k, lines):
-    """lines: [(Line, Weight or None)] -> (nutrients of the whole dish, how many lines counted, how many lines, names of the heavy things that are not in it)"""
-    known = [(l.options[0], on_the_plate(k, l, w), amounts.state_of(l.text)) for l, w in lines if l.sure and w and k.nutrition(l.options[0])]
-    heavy = [k.names[l.options[0]] for l, w in lines if l.options and not (l.sure and w and k.nutrition(l.options[0])) and (k.group[l.options[0]] in HEAVY or set(k.family(l.options[0])) & HEAVY or set(k.family(l.options[0])) & RICH and re.search(r'\d', l.text))]
-    heavy += [re.sub(r'^[\d\W]+|\(.*', '', l.text)[:40].strip() for l, w in lines if not l.options and (said := amounts.said_weight(l.text)) and (said is amounts.UNSURE or said.grams >= 100)]
-    return amounts.nutrition(k, known), len(known), len(lines), list(dict.fromkeys(heavy))
+def of_a_day(you=None):
+    """{nutrient: Goal} for the vitamins and minerals of the filter. you: Kitchen.about(). What we do not know of you gives the highest amount, so that nobody gets too little."""
+    you, out = you or {}, {}
+    sexes, age = [you['sex']] if you.get('sex') else ['women', 'men'], you.get('age')
+    who = f'{you["sex"] if you.get("sex") else "the highest for women and men"}{f", {age} years" if age else ", all ages"}'
+    source = WEEKLY['sources']['efsa-drv']
+    for n in DISH['nutrients']:
+        rule = WEEKLY['nutrients'][n]
+        rows = [r for r in rule['efsa'] if age is None or r['from'] <= age <= (r.get('to') or 200)]
+        amount, why = max(r[s] for r in rows for s in sexes), who
+        if sexes == ['women'] and you.get('after_menopause') and 'after_menopause' in rule:
+            amount, why = rule['after_menopause'], f'{who}, after menopause'
+        out[n] = Goal(n.replace('-', ' ').capitalize(), amount, rule['unit'], DISH['notes'].get(n, ''), f'EFSA: {why}', source['url'])
+    return out
 
 
+def percent(amount, goal):
+    """Whole percents, and half goes up. The filter compares these, so that a page never says 15% of a dish that the filter thinks has less."""
+    return int(100 * amount / goal + .5)
+
+
+def too_much(nutrient, amounts, goal):
+    """The sentence for more than a whole day in one serving, or ''. amounts: {nutrient: (amount, the foods without a number)}"""
+    amount, rule = amounts[nutrient][0], DISH['over_limit']
+    if amount is None or percent(amount, goal) <= 100:
+        return ''
+    limit = WEEKLY['nutrients'][nutrient]['upper']
+    if nutrient in rule['compare'] and amount > limit['amount']:
+        counts, missing = amounts[limit.get('of', nutrient)]                    # vitamin A: only retinol counts
+        if counts is not None and counts > limit['amount']:
+            return rule.get(nutrient, rule['say'])
+        if counts is None or missing:
+            return f"{DISH['over_goal']['say']} We do not know if it is above the most that is advised for a day."
+    return DISH['over_goal']['say']
+
+
+# ---- your week
 def eaten(kitchen, days):
     """Every ingredient of every logged meal: (ingredient, grams on your plate or None, its state)"""
     for meal in kitchen.meals(days):

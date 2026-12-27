@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from app.logic.filters import ALL, Filters, Picked, Wish
+from app.logic.filters import ALL, NO_FILTER, Filters, Picked, Wish
 from app.logic.find import Finder
 from app.logic.kitchen import Kitchen
 from app.logic.tonight import Tonight
@@ -84,7 +84,7 @@ class Together(unittest.TestCase):
 
 
     def test_every_choice_has_its_filter(self):
-        self.assertEqual({f.name for f in dataclasses.fields(Wish)}, set(ALL))
+        self.assertEqual({f.name for f in dataclasses.fields(Wish)}, set(ALL) | set(NO_FILTER))
 
 
 class Cuisines(unittest.TestCase):
@@ -118,7 +118,7 @@ class NotInIt(unittest.TestCase):
         self.assertEqual(len(found.hits) + gone.no + gone.unknown, len(everything.hits))
         why = F.answers(found.hits[0], wish)['allergies'].because
         self.assertIn('That is no proof', why[0])
-        self.assertIn('nobody checked', why[1])
+        self.assertIn('no person checked', why[-1])
         self.assertNotIn('free from', ' '.join(why).lower())
 
     def test_an_allergy_we_do_not_know_is_never_ignored(self):
