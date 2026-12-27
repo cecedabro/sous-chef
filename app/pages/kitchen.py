@@ -84,12 +84,12 @@ def add(app, c):
 
     def look():
         """What stands with each food, and the order"""
-        kept = kitchen.get('look', {})
+        kept = kitchen.get('kitchen_view', {})          # not 'look': up to 0.5.0 that held the art style, a word
         return dict(show=[x for x in SHOW if x in kept.get('show', SHOW)], sort=kept.get('sort') if kept.get('sort') in SORT else 'days')
 
     @app.post('/look')
     def set_look(show: list[str] = Form([]), sort: str = Form(''), back: str = Form('/')):
-        kitchen.set('look', dict(show=[x for x in SHOW if x in show], sort=sort if sort in SORT else 'days'))
+        kitchen.set('kitchen_view', dict(show=[x for x in SHOW if x in show], sort=sort if sort in SORT else 'days'))
         return c.go(back)
 
     def left_over():
