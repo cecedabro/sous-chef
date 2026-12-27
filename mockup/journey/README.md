@@ -117,3 +117,12 @@ Not a mock-up: round 11 built, with pretend food and the real recipes. Also the 
 ![Before: Cook, Kitchen, a recipe](13-the-filter-in-the-app/before.png)
 ![Cook with the filter](13-the-filter-in-the-app/after-cook.png)
 ![Kitchen and a recipe](13-the-filter-in-the-app/after-kitchen-and-recipe.png)
+
+## 14. Learn, Me and the why of an idea (27 December 2026)
+
+One clickable page, after his feedback of 21:45. The counts on Learn and the three ideas come from our data; the person on Me is made up. Waits for his answer.
+
+![Learn](14-learn-me-idea/01-learn.png)
+![Me](14-learn-me-idea/02-me.png)
+![Me, allergies open](14-learn-me-idea/03-me-open.png)
+![An idea](14-learn-me-idea/04-idea.png)

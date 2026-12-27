@@ -36,10 +36,11 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 | 2 | **A kitchen that feels real** (5, 7): fridge, freezer, pantry, spice rack with the food in them, your food first, ideas at the bottom | Built like [round 11](../../mockup/journey/11-the-quiet-cabinet/index.html): places, four facts, your food first. [Pictures](../../mockup/journey/12-the-kitchen-in-the-app/after.png). The button "Show, sort" comes with the filter |
 | 3 | Timer that covers the Ingredients button (12), tables that break words on a phone (13) | Done, in the pull request of this chat |
 | 4 | Smooth (14): pages loaded ahead, soft changes | Nothing needed first |
-| 5 | Me: "I must not have" without the long list (3), no save button (4) | Mock-up first |
+| 5 | Me: "I must not have" without the long list (3), no save button (4) | [Mock-up 14](../../mockup/journey/14-learn-me-idea/index.html), waits for his yes |
 | 6 | Cook: the filter of 1 with cuisine, at home, time, effort, diet, tools (8, 10) | Done with 1 |
 | 7 | Cook: the map (9) | The blocks of round 11 are in the filter, with the real numbers. A real map comes later |
 | 8 | Me: weekly goals that fill themselves in (2). Recipe: share of your week (11) | Needs engine: weekly goals |
+| 9 | Learn in a better order, and the why of an idea without the wall of text (points 14 and 5 of [21:45](../feedback/2026-12-27-2145.md)) | Mock-up 14, waits for his yes |
 
 ## What Cédric said
 
