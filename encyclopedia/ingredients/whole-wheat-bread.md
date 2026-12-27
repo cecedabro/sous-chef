@@ -27,37 +27,37 @@ slice: about 32 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Nutrition per 100 g
 
-Bread, wholemeal, average (as-sold; same food).
+Wholemeal bread (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 217 kcal |
-| Protein | 9.4 g |
-| Fat | 2.5 g |
-| Saturated fat | 0.46 g |
-| Carbohydrate | 42 g |
-| Sugars | 2.8 g |
-| Fibre | 7 g |
-| Salt | below 1 g |
-| Calcium | 106 mg |
-| Iron | 2.4 mg |
-| Magnesium | 66 mg |
-| Potassium | 253 mg |
+| Energy | 210 kcal |
+| Protein | 7.16 g |
+| Fat | 1.01 g |
+| Saturated fat | 0.12 g |
+| Carbohydrate | 38 g |
+| Sugars | 0.817 g |
+| Fibre | 10.04 g |
+| Salt | 1.198 g |
+| Calcium | 25.2 mg |
+| Iron | 1.843 mg |
+| Magnesium | 57 mg |
+| Potassium | 278 mg |
 | Zinc | 1.6 mg |
-| Selenium | 7 µg |
+| Iodine | 0 µg |
 | Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0.25 mg |
-| Vitamin B2 (riboflavin) | 0.05 mg |
-| Vitamin B3 (niacin) | 3.8 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (vitamin B11) | 40 µg |
+| Vitamin B1 (thiamin) | 0.223 mg |
+| Vitamin B2 (riboflavin) | 0.086 mg |
+| Vitamin B3 (niacin) | 1.9 mg |
+| Vitamin B6 | 0.168 mg |
+| Folate (vitamin B11) | 34.8 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.28 mg |
-| Vitamin K1 | 2 µg |
+| Vitamin E | 0.433 mg |
+| Vitamin K1 | 0.798 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-981. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food B101000. A nutrient that is not listed is not known.
 
 ## Footprint
 

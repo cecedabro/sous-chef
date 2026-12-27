@@ -12,6 +12,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Safety
 
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
 - allergen: contains sulphite
 
 ## Goes with
@@ -43,36 +44,37 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Nutrition per 100 g
 
-Sherry, medium (as-sold; same food).
+Sherry dry (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 116 kcal |
+| Energy | 101 kcal |
 | Protein | 0.1 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | 5.9 g |
-| Sugars | 5.9 g |
+| Carbohydrate | 0.08 g |
+| Sugars | 0.05 g |
 | Fibre | 0 g |
-| Salt | below 0.0675 g |
+| Salt | 0.072 g |
 | Calcium | 8 mg |
-| Iron | 0.4 mg |
+| Iron | 0.42 mg |
 | Magnesium | 5 mg |
-| Potassium | 55 mg |
-| Zinc | trace |
-| Selenium | trace |
-| Vitamin A | trace |
-| Vitamin B1 (thiamin) | trace |
+| Potassium | 58 mg |
+| Zinc | 0.223 mg |
+| Iodine | 0 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0.01 mg |
 | Vitamin B3 (niacin) | 0.1 mg |
 | Vitamin B6 | 0.02 mg |
-| Folate (vitamin B11) | trace |
-| Vitamin B12 | trace |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0 mg |
+| Vitamin E | 0.013 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-236. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food P461000. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

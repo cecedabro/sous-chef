@@ -17,7 +17,7 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 ## Safety
 
 - allergen: contains egg
-- set ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+- Egg white: set ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 
 ## Goes with
 

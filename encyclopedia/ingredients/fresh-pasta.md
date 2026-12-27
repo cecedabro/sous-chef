@@ -8,7 +8,7 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
 ## Safety
 
@@ -22,37 +22,37 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Nutrition per 100 g
 
-Pasta, egg, fresh, raw (raw; same food).
+Fresh egg pasta raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 282 kcal |
-| Protein | 10.6 g |
-| Fat | 2.9 g |
-| Saturated fat | 0.71 g |
-| Carbohydrate | 57 g |
-| Sugars | 2.1 g |
-| Fibre | 3.3 g |
-| Salt | below 0.06 g |
-| Calcium | 28 mg |
-| Iron | 1.48 mg |
-| Magnesium | 31 mg |
-| Potassium | 186 mg |
-| Zinc | 1 mg |
-| Iodine | 9 µg |
-| Selenium | 11 µg |
-| Vitamin A | 17 µg |
-| Vitamin B1 (thiamin) | 0.15 mg |
-| Vitamin B2 (riboflavin) | 0.09 mg |
-| Vitamin B3 (niacin) | 2.1 mg |
-| Vitamin B6 | 0.01 mg |
-| Folate (vitamin B11) | 18 µg |
-| Vitamin B12 | trace |
+| Energy | 297 kcal |
+| Protein | 12.05 g |
+| Fat | 3.8 g |
+| Saturated fat | 0.76 g |
+| Carbohydrate | 51.8 g |
+| Sugars | 0.428 g |
+| Fibre | 3.56 g |
+| Salt | 1.002 g |
+| Calcium | 27 mg |
+| Iron | 1.3 mg |
+| Magnesium | 21 mg |
+| Potassium | 144 mg |
+| Zinc | 0.84 mg |
+| Iodine | 11 µg |
+| Vitamin A | 66 µg |
+| Vitamin B1 (thiamin) | 0.197 mg |
+| Vitamin B2 (riboflavin) | 0.162 mg |
+| Vitamin B3 (niacin) | 1.16 mg |
+| Vitamin B6 | 0.095 mg |
+| Folate (vitamin B11) | 36 µg |
+| Vitamin B12 | 0.7 µg |
 | Vitamin C | 0 mg |
-| Vitamin D | 0.3 µg |
-| Vitamin E | 0.52 mg |
+| Vitamin D | 0.4 µg |
+| Vitamin E | 0.705 mg |
+| Vitamin K1 | 1 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-726. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food E438000. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

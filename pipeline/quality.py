@@ -17,6 +17,8 @@ def coverage(db):
         'with numbers in other databases': count('external_id'),
         'with a page in the open cookbook': count('guide'),
         'with something that can replace it': count('substitute', 'from_id'),
+        'in the season calendar': count('season'),
+        'on the list of EFSA': count('botanical'),
         'with a footprint': count('footprint_link'),
         'with a measured taste': count('taste_link'),
         'with vegan or vegetarian known': count('diet'),

@@ -10,10 +10,16 @@ Balls made from fish paste which are then boiled or deep-fried. [Wikipedia](http
 
 piece: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Fish balls, industrially made").
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- allergen: may contain egg
 - allergen: contains fish
+- allergen: may contain gluten
 
 ## Nutrition per 100 g
 

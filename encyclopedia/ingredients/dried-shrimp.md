@@ -6,6 +6,10 @@
 
 Dried shrimp used as seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Dried_shrimp) · [Wikidata Q495618](https://www.wikidata.org/wiki/Q495618)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
@@ -14,7 +18,7 @@ Dried shrimp used as seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Dried_
 ## Goes with
 
 - **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 4 recipes with dried shrimp have it, 70.7 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 3 of our 4 recipes with dried shrimp have it, 58.6 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 4 recipes with dried shrimp have it, 68.9 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 4 of our 4 recipes with dried shrimp have it, 51.7 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 4 of our 4 recipes with dried shrimp have it, 12.1 times as often as by chance
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes

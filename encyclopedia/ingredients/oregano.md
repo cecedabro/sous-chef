@@ -6,10 +6,6 @@
 
 Species of flowering plant. Latin: *Origanum vulgare*. [Wikipedia](https://en.wikipedia.org/wiki/Oregano) · [Nederlands](https://nl.wikipedia.org/wiki/Wilde_marjolein) · [Wikidata Q134283](https://www.wikidata.org/wiki/Q134283)
 
-## What it weighs
-
-teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oregano, dried"); decilitre ground: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, oregano, dried").
-
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

@@ -56,22 +56,34 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Nutrition per 100 g
 
-Stock, chicken, ready made, retail (as-sold; same food).
+Chicken stock (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 12 kcal |
-| Protein | 2.3 g |
-| Fat | 0.2 g |
+| Energy | 5 kcal |
+| Protein | 0.5 g |
+| Fat | 0.3 g |
 | Saturated fat | 0.1 g |
-| Carbohydrate | 0.2 g |
-| Sugars | 0.1 g |
-| Fibre | 0.3 g |
-| Salt | below 0.5625 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.85 g |
+| Calcium | 4 mg |
+| Iron | 0.1 mg |
+| Magnesium | 1 mg |
+| Potassium | 11 mg |
+| Zinc | 0.04 mg |
+| Iodine | 0.3 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0.1 µg |
 | Vitamin C | 0 mg |
-| Vitamin D | 0 µg |
+| Vitamin E | 0.02 mg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-681. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food X411243. A nutrient that is not listed is not known.
 
 ## Recipes (136)
 

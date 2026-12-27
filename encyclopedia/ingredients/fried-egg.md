@@ -6,6 +6,10 @@
 
 Fresh eggs fried whole with minimal accompaniment. [Wikipedia](https://en.wikipedia.org/wiki/Fried_egg) · [Nederlands](https://nl.wikipedia.org/wiki/Spiegelei) · [Wikidata Q274151](https://www.wikidata.org/wiki/Q274151)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains egg
@@ -20,37 +24,37 @@ Fresh eggs fried whole with minimal accompaniment. [Wikipedia](https://en.wikipe
 
 ## Nutrition per 100 g
 
-Egg fried (as-sold; same food).
+Fried egg (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 190 kcal |
-| Protein | 13.2 g |
-| Fat | 15.3 g |
-| Saturated fat | 6 g |
-| Carbohydrate | 0 g |
-| Sugars | 0.3 g |
+| Energy | 210 kcal |
+| Protein | 13.419 g |
+| Fat | 17.193 g |
+| Saturated fat | 3.11 g |
+| Carbohydrate | 0.353 g |
+| Sugars | 0.353 g |
 | Fibre | 0 g |
-| Salt | 0.4 g |
-| Calcium | 53 mg |
-| Iron | 2 mg |
-| Magnesium | 13 mg |
-| Potassium | 154 mg |
-| Zinc | 1.4 mg |
-| Iodine | 40.5 µg |
-| Selenium | 21.8 µg |
-| Vitamin A | 132.3 µg |
-| Vitamin B1 (thiamin) | 0.09 mg |
-| Vitamin B2 (riboflavin) | 0.44 mg |
-| Vitamin B3 (niacin) | 0 mg |
-| Vitamin B6 | 0.09 mg |
-| Folate (vitamin B11) | 73.3 µg |
-| Vitamin B12 | 1.74 µg |
+| Salt | 0.962 g |
+| Calcium | 54 mg |
+| Iron | 1.9 mg |
+| Magnesium | 14 mg |
+| Potassium | 144 mg |
+| Zinc | 1.33 mg |
+| Iodine | 43 µg |
+| Vitamin A | 251 µg |
+| Vitamin B1 (thiamin) | 0.073 mg |
+| Vitamin B2 (riboflavin) | 0.442 mg |
+| Vitamin B3 (niacin) | 0.05 mg |
+| Vitamin B6 | 0.08053 mg |
+| Folate (vitamin B11) | 57 µg |
+| Vitamin B12 | 2.6 µg |
 | Vitamin C | 0 mg |
-| Vitamin D | 1.97 µg |
-| Vitamin E | 6.4 mg |
+| Vitamin D | 1.8 µg |
+| Vitamin E | 1.551 mg |
+| Vitamin K1 | 10 µg |
 
-Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 1233. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food Y710142. A nutrient that is not listed is not known.
 
 ## Footprint
 

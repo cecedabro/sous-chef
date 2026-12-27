@@ -10,6 +10,10 @@ Edible shoots of many bamboo species. [Wikipedia](https://en.wikipedia.org/wiki/
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Bamboo shoot: fresh ones never raw. They have substances that turn into cyanide: cook them through. From a tin they are ready ([FSANZ (Australia and New Zealand)](https://www.foodstandards.gov.au/consumer/chemicals/cassava))
+
 ## Goes with
 
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 5 recipes with bamboo shoot have it, 26.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)

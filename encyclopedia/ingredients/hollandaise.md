@@ -6,6 +6,10 @@
 
 Classic sauce. [Wikipedia](https://en.wikipedia.org/wiki/Hollandaise_sauce) · [Nederlands](https://nl.wikipedia.org/wiki/Hollandaisesaus) · [Wikidata Q58259](https://www.wikidata.org/wiki/Q58259)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains egg

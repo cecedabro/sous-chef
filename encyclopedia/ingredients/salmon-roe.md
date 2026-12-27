@@ -6,6 +6,10 @@
 
 Caviar made from the roe of salmon, trout, or cod. [Wikipedia](https://en.wikipedia.org/wiki/Red_caviar) · [Wikidata Q2641090](https://www.wikidata.org/wiki/Q2641090)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))

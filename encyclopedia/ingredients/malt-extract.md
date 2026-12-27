@@ -27,33 +27,34 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Syrups, malt (as-sold; same food).
+Barley malt extract (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 318 kcal |
-| Protein | 6.2 g |
+| Energy | 359 kcal |
+| Protein | 4.4 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | below 71.3 g |
-| Sugars | 71.3 g |
-| Fibre | 0 g |
-| Salt | below 0.0875 g |
-| Calcium | 61 mg |
-| Iron | 0.96 mg |
-| Magnesium | 72 mg |
-| Potassium | 320 mg |
-| Zinc | 0.14 mg |
-| Selenium | 12.3 µg |
-| Vitamin B1 (thiamin) | 0.011 mg |
-| Vitamin B2 (riboflavin) | 0.393 mg |
-| Vitamin B3 (niacin) | 8.12 mg |
-| Vitamin B6 | 0.5 mg |
-| Folate (vitamin B11) | 12 µg |
+| Carbohydrate | 73.8 g |
+| Sugars | 50.6 g |
+| Salt | 0.025 g |
+| Calcium | 22 mg |
+| Iron | 0.6 mg |
+| Magnesium | 59 mg |
+| Potassium | 415 mg |
+| Zinc | 0.1 mg |
+| Iodine | 0.5 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.31 mg |
+| Vitamin B2 (riboflavin) | 0.21 mg |
+| Vitamin B3 (niacin) | 0.681 mg |
+| Vitamin B6 | 0.1577 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 0 mg |
+| Vitamin C | 0.389 mg |
+| Vitamin D | 0 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169660. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food C549000. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

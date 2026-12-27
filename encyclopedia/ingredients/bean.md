@@ -12,13 +12,13 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Safety
 
-- dried: soak 6 hours, new water, boil 30 minutes ([EFSA](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa))
+- If they are dried bean: soak 6 hours, new water, boil 30 minutes ([EFSA](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa))
 
 ## Goes with
 
 - **[pork](../ingredients/pork.md)**: 4 of our 29 recipes with bean have it, 15.4 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 6 of our 29 recipes with bean have it, 10.7 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 3 of our 29 recipes with bean have it, 8.1 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 29 recipes with bean have it, 9.5 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 29 recipes with bean have it, 6.8 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 15 of our 29 recipes with bean have it, 6.3 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 4 of our 29 recipes with bean have it, 6.0 times as often as by chance

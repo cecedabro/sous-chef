@@ -8,6 +8,7 @@ One of the most famous varieties of huangjiu, or traditional Chinese wines. [Wik
 
 ## Safety
 
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
 - allergen: may contain gluten
 
 ## Goes with

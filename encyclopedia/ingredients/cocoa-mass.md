@@ -18,7 +18,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Cocoa mass (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 672 kcal |
+| Protein | 9.609 g |
+| Fat | 65.915 g |
+| Saturated fat | 39.7 g |
+| Carbohydrate | 4.6 g |
+| Sugars | 0.382 g |
+| Fibre | 11.186 g |
+| Salt | 0.31 g |
+| Calcium | 65 mg |
+| Iron | 19.902 mg |
+| Magnesium | 232 mg |
+| Potassium | 1084 mg |
+| Zinc | 2.911 mg |
+| Iodine | 2 µg |
+| Vitamin A | 0.002 µg |
+| Vitamin B1 (thiamin) | 0.051 mg |
+| Vitamin B2 (riboflavin) | 0.076 mg |
+| Vitamin B3 (niacin) | 0.854 mg |
+| Vitamin B6 | 0.144 mg |
+| Folate (vitamin B11) | 19 µg |
+| Vitamin B12 | 0.5 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 2.41 µg |
+| Vitamin E | 0.46 mg |
+| Vitamin K1 | 10 µg |
+
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food S790000. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

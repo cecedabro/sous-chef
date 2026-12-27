@@ -8,7 +8,7 @@ decilitre: about 85.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Safety
 
-- dried: soak 6 hours, new water, boil 30 minutes ([EFSA](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa))
+- If they are dried giant bean: soak 6 hours, new water, boil 30 minutes ([EFSA](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa))
 
 ## Nutrition per 100 g
 

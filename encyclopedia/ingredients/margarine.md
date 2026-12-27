@@ -10,6 +10,10 @@ Semi-solid oily spread often used as a butter substitute. [Wikipedia](https://en
 
 decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Margarine, hard").
 
+## Diet
+
+vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain milk

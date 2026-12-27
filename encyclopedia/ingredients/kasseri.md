@@ -6,6 +6,10 @@
 
 Greek/Turkish sheep's milk cheese. [Wikipedia](https://en.wikipedia.org/wiki/Kasseri) · [Wikidata Q532726](https://www.wikidata.org/wiki/Q532726)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

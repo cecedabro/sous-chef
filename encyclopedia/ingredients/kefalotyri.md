@@ -6,6 +6,10 @@
 
 Sheep and goat cheese of Greece and Cyprus. [Wikipedia](https://en.wikipedia.org/wiki/Kefalotyri) · [Wikidata Q1361289](https://www.wikidata.org/wiki/Q1361289)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

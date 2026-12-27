@@ -1,0 +1,16 @@
+id: eu-season-calendar
+name: Fruit and vegetables calendar of the European Commission
+makers: European Commission, Directorate-General for Agriculture and Rural Development
+url: https://agriculture.ec.europa.eu/farming/crops/fruit-and-vegetables/calendar_en
+licence: CC BY 4.0
+retrieved: 2026-12-27
+version: "2026-12"
+kind: written
+gives: Which fruit and vegetables are in season, per climate in Europe. We use the one with the Netherlands and Belgium
+limits: >
+  Four seasons, not months, and only the best known fruit and vegetables. Something that is not in the list can still be in season.
+  Also what is kept in store, such as apples in winter, counts.
+fetch:
+  - {file: calendar.json, step: season}
+files:
+  calendar.json: 4bf57050ae7a12dbedfbef01b0fbbf243ec0f5246cbd59f0425aa181f03b064a

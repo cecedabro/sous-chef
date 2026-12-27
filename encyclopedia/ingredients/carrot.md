@@ -8,7 +8,7 @@ Taproot of the domesticated carrot plant. [Wikipedia](https://en.wikipedia.org/w
 
 ## What it weighs
 
-piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Carrot, Norwegian, raw"); decilitre chopped: about 54.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carrots, raw"); decilitre grated: about 46.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carrots, raw"); piece medium: about 61 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carrots, raw"); slice: about 3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carrots, raw"); decilitre: about 31.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carrot, dehydrated").
+piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Carrot, Norwegian, raw"); decilitre chopped: about 54.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carrots, raw"); decilitre grated: about 46.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carrots, raw"); piece medium: about 61 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carrots, raw"); slice: about 3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carrots, raw").
 
 ## Diet
 

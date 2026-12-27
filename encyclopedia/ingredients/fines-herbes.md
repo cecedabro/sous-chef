@@ -19,7 +19,7 @@ Herbs, fresh (average) (raw; borrowed from mixed herbs).
 | Carbohydrate | 4.69 g |
 | Sugars | 1.89 g |
 | Fibre | 5.53 g |
-| Salt | 0.28 g |
+| Salt | below 0.08 g |
 | Calcium | 178 mg |
 | Iron | 6.53 mg |
 | Magnesium | 62.9 mg |
@@ -33,6 +33,7 @@ Herbs, fresh (average) (raw; borrowed from mixed herbs).
 | Vitamin B6 | 0.14 mg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 85.3 mg |
+| Vitamin D | below 0.0002 µg |
 | Vitamin E | 0.72 mg |
 | Vitamin K1 | 1140 µg |
 

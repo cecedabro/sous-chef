@@ -52,39 +52,33 @@ Tomato paste (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 77 kcal |
-| Protein | 4.5 g |
+| Energy | 81 kcal |
+| Protein | 3.4 g |
 | Fat | 0.2 g |
-| Saturated fat | 0 g |
-| Carbohydrate | 12.9 g |
-| Sugars | 12.4 g |
-| Fibre | 2.8 g |
-| Salt | 0.6 g |
-| Calcium | 48 mg |
-| Iron | 1.6 mg |
-| Magnesium | 48 mg |
-| Potassium | 1150 mg |
-| Zinc | 0.7 mg |
-| Iodine | 4 µg |
-| Selenium | 1 µg |
-| Vitamin A | 76 µg |
-| Vitamin B1 (thiamin) | 0.22 mg |
-| Vitamin B2 (riboflavin) | 0.12 mg |
-| Vitamin B3 (niacin) | 3.5 mg |
-| Vitamin B6 | 0.44 mg |
-| Folate (vitamin B11) | 54 µg |
+| Saturated fat | 0.04 g |
+| Carbohydrate | 13.2 g |
+| Sugars | 12.9 g |
+| Fibre | 4.7 g |
+| Salt | 0.8 g |
+| Calcium | 52 mg |
+| Iron | 3.146 mg |
+| Magnesium | 44 mg |
+| Potassium | 1114 mg |
+| Zinc | 0.46 mg |
+| Iodine | 1.1 µg |
+| Vitamin A | 141 µg |
+| Vitamin B1 (thiamin) | 0.54 mg |
+| Vitamin B2 (riboflavin) | 0.09 mg |
+| Vitamin B3 (niacin) | 2.5 mg |
+| Vitamin B6 | 0.23 mg |
+| Folate (vitamin B11) | 39 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 38 mg |
+| Vitamin C | 67.54 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 5.37 mg |
+| Vitamin E | 10.8663 mg |
+| Vitamin K1 | 3.4 µg |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 636. A nutrient that is not listed is not known.
-
-## Footprint
-
-- 2.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tomato paste, concentrated, canned"
-
-Averages with wide margins. RIVM asks not to use them to compare one food with another.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food R160000. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

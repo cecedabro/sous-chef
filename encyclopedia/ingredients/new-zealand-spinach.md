@@ -12,24 +12,25 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-New Zealand spinach, raw (raw; same food).
+New Zealand spinach raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 14 kcal |
+| Energy | 15 kcal |
 | Protein | 1.5 g |
 | Fat | 0.2 g |
-| Saturated fat | 0.032 g |
-| Carbohydrate | below 1 g |
-| Sugars | 0.29 g |
-| Fibre | 1.5 g |
-| Salt | below 0.325 g |
+| Saturated fat | 0.03 g |
+| Carbohydrate | 0.93 g |
+| Sugars | 0.75 g |
+| Fibre | 1.8 g |
+| Salt | 0.325 g |
 | Calcium | 58 mg |
 | Iron | 0.8 mg |
 | Magnesium | 39 mg |
 | Potassium | 130 mg |
 | Zinc | 0.38 mg |
-| Selenium | 0.7 µg |
+| Iodine | 4 µg |
+| Vitamin A | 741 µg |
 | Vitamin B1 (thiamin) | 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.13 mg |
 | Vitamin B3 (niacin) | 0.5 mg |
@@ -38,10 +39,10 @@ New Zealand spinach, raw (raw; same food).
 | Vitamin B12 | 0 µg |
 | Vitamin C | 30 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 1.42 mg |
-| Vitamin K1 | 337 µg |
+| Vitamin E | 2.965 mg |
+| Vitamin K1 | 456 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168440. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G213100. A nutrient that is not listed is not known.
 
 ## Footprint
 

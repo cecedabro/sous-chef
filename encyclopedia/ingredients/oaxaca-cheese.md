@@ -6,6 +6,10 @@
 
 Mexican cheese. [Wikipedia](https://en.wikipedia.org/wiki/Oaxaca_cheese) · [Wikidata Q5414737](https://www.wikidata.org/wiki/Q5414737)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

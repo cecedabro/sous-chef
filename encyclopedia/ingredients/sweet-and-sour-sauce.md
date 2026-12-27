@@ -31,7 +31,7 @@ Sweet and sour sauce, prepacked (as-sold; same food).
 | Carbohydrate | 37 g |
 | Sugars | 15.9 g |
 | Fibre | 0.97 g |
-| Salt | 3.4 g |
+| Salt | below 1.015 g |
 | Iodine | 1.2 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11163. A nutrient that is not listed is not known.

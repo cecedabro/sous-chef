@@ -2,6 +2,10 @@
 
 *cassaveblad*, vegetable. 
 
+## Safety
+
+- Cassava leaf: never raw. It has substances that turn into cyanide: peel it, soak it and cook it through. Cooking alone is not enough for every kind ([FSANZ (Australia and New Zealand)](https://www.foodstandards.gov.au/consumer/chemicals/cassava))
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.

@@ -16,37 +16,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Savoy cabbage, raw (raw; same food).
+Savoy cabbage raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 27 kcal |
-| Protein | 2 g |
-| Fat | 0.1 g |
-| Saturated fat | 0 g |
-| Carbohydrate | 3 g |
-| Sugars | 2.8 g |
-| Fibre | 3.1 g |
-| Salt | 0 g |
-| Calcium | 44 mg |
-| Iron | 0.4 mg |
-| Magnesium | 18 mg |
-| Potassium | 290 mg |
-| Zinc | 0.3 mg |
+| Energy | 37 kcal |
+| Protein | 2.779 g |
+| Fat | 0.32 g |
+| Saturated fat | 0.057 g |
+| Carbohydrate | 4.1 g |
+| Sugars | 3.5 g |
+| Fibre | 2.8 g |
+| Salt | 0.022 g |
+| Calcium | 64.222 mg |
+| Iron | 0.55 mg |
+| Magnesium | 12 mg |
+| Potassium | 236 mg |
+| Zinc | 0.34 mg |
 | Iodine | 2.6 µg |
-| Selenium | 0.9 µg |
-| Vitamin A | 25 µg |
-| Vitamin B1 (thiamin) | 0.1 mg |
-| Vitamin B2 (riboflavin) | 0.03 mg |
-| Vitamin B3 (niacin) | 0.19 mg |
-| Vitamin B6 | 0.19 mg |
-| Folate (vitamin B11) | 50.9 µg |
+| Vitamin A | 8 µg |
+| Vitamin B1 (thiamin) | 0.059 mg |
+| Vitamin B2 (riboflavin) | 0.064 mg |
+| Vitamin B3 (niacin) | 0.331 mg |
+| Vitamin B6 | 0.156 mg |
+| Folate (vitamin B11) | 163 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 66.3 mg |
+| Vitamin C | 50.735 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.08 mg |
+| Vitamin E | 2.5 mg |
+| Vitamin K1 | 68.8 µg |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 454. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G343100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

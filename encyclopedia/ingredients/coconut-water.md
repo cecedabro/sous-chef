@@ -57,12 +57,6 @@ Coconut water (as-sold; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18011. A nutrient that is not listed is not known.
 
-## Footprint
-
-- 1.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Coconut-based drink, plain, prepacked"
-
-Averages with wide margins. RIVM asks not to use them to compare one food with another.
-
 ## Recipes (2)
 
 - [Coconut Pudding I](../../catalogue/recipes/c/coconut-pudding-i.md)

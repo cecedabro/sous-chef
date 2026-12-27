@@ -14,6 +14,7 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 - allergen: contains milk
 - allergen: may contain soy
+- allergen: may contain milk
 
 ## Taste
 

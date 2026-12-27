@@ -6,6 +6,10 @@
 
 Type of Italian pasta. [Wikipedia](https://en.wikipedia.org/wiki/Gnocchi) · [Nederlands](https://nl.wikipedia.org/wiki/Gnocchi) · [Wikidata Q20063](https://www.wikidata.org/wiki/Q20063)
 
+## Diet
+
+vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain egg

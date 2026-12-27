@@ -72,6 +72,7 @@ Which plants are in this list and which part is eaten is a draft by the AI, with
 
 ## Never suggested
 
+- **bitter apricot kernels**: more than three small raw ones can already be too much cyanide for an adult, one for a toddler
 - **comfrey (smeerwortel)**: contains pyrrolizidine alkaloids, which damage the liver; also mistaken for poisonous foxglove
 - **borage (komkommerkruid)**: makes pyrrolizidine alkaloids, which damage the liver
 - **cow parsley (fluitenkruid)**: looks like poison hemlock, which kills

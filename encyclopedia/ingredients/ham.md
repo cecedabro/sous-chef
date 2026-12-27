@@ -51,7 +51,6 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ham), CC BY
 
 ## Instead of it
 
-- **[pork](../ingredients/pork.md)**: "If you can't get your hands on ham, other cured pork products (e.g." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Ham))
 - **[bacon](../ingredients/bacon.md)**: "bacon, cured dried sausages, etc) may make an acceptable substitute, depending on the variety and intended use." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Ham))
 - **[sausage](../ingredients/sausage.md)**: "bacon, cured dried sausages, etc) may make an acceptable substitute, depending on the variety and intended use." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Ham))
 

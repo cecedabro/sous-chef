@@ -25,10 +25,10 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[bell pepper](../ingredients/bell-pepper.md)**: 9 of our 69 recipes with beef have it, 8.3 times as often as by chance
 - **[marjoram](../ingredients/marjoram.md)**: 3 of our 69 recipes with beef have it, 7.6 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 10 of our 69 recipes with beef have it, 7.5 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 5 of our 69 recipes with beef have it, 6.7 times as often as by chance
 - **[pork](../ingredients/pork.md)**: 4 of our 69 recipes with beef have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 3 of our 69 recipes with beef have it, 6.1 times as often as by chance
 - **[chives](../ingredients/chives.md)**: 3 of our 69 recipes with beef have it, 6.1 times as often as by chance
-- **[peanut oil](../ingredients/peanut-oil.md)**: 4 of our 69 recipes with beef have it, 5.9 times as often as by chance
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[madeira](../ingredients/madeira.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[gravy](../ingredients/gravy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -85,7 +85,6 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 ## Footprint
 
-- 21.4 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Beef, smoked-dried"
 - 36.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beef, braised"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.

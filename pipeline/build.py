@@ -7,7 +7,7 @@ import yaml
 from engine import mixes
 from engine.matching import Matcher, ingredient_lines, key, load_list
 from engine.methods import Methods
-from . import cards, footprint, guides, link, tables
+from . import botanicals, cards, footprint, guides, link, season, tables
 from .cards import LINKS, ROOT, SOURCES
 
 SCHEMA, DB = ROOT/'data/schema.sql', ROOT/'data/knowledge.db'
@@ -106,7 +106,28 @@ def add_open_food_facts(db, alias, log):
         for d in ('vegan', 'vegetarian'):
             v = up(e, d + ':en')
             if v in ('yes', 'no', 'maybe'): db.execute('INSERT INTO diet VALUES (?,?,?,?)', (i, d, v, src))
+    strict_diet(db)
     log['open food facts'] = (f'Open Food Facts knows {len(ours)} of our ingredients; allergens that only they name (now "read the label"): {", ".join(new) or "none"}')
+
+FROM_ANIMALS = {'fish', 'crustacean', 'mollusc'}
+NOT_VEGETARIAN = {'parmesan': 'made with rennet from calves, always (the rules of the protected name)'}
+
+
+def strict_diet(db):
+    """The strictest answer wins: with milk, egg, fish, crab or mussel in it nothing is vegan, and with the last three nothing is vegetarian."""
+    level = {'yes': 2, 'maybe': 1, 'no': 0}
+    have = {(i, d): v for i, d, v in db.execute('SELECT ingredient_id, diet, answer FROM diet')}
+    cap = {(i, 'vegetarian'): 'no' for i in NOT_VEGETARIAN}
+    for i, a, how in db.execute('SELECT ingredient_id, allergen, level FROM allergen').fetchall():
+        for d, bad in (('vegan', FROM_ANIMALS | {'milk', 'egg'}), ('vegetarian', FROM_ANIMALS)):
+            if a in bad and cap.get((i, d)) != 'no':
+                cap[i, d] = 'no' if how == 'contains' else 'maybe'
+    for (i, d), most in cap.items():
+        if (i, d) not in have:
+            db.execute("INSERT INTO diet VALUES (?,?,?,'our own draft')", (i, d, most))
+        elif level[most] < level[have[i, d]]:
+            db.execute("UPDATE diet SET answer = ?, source_id = 'our own draft' WHERE ingredient_id = ? AND diet = ?", (most, i, d))
+
 
 def add_identity(db):
     """Wikidata: what it is, its Latin name, and whether our Dutch name is right."""
@@ -119,6 +140,21 @@ def add_identity(db):
         x = items[r['item']]; nl = [n for n in (x['nl'], x['article_nl'], *x['also_nl']) if n]
         same = None if not nl else 'confirmed' if {key(re.sub(r' \(.*', '', n)) for n in nl} & dutch[r['ingredient']] else 'differs'
         db.execute('INSERT INTO identity VALUES (?,?,?,?,?,?,?,?,?)', (r['ingredient'], r['item'], x['en'], x['description'], x['latin'] if (x['latin'] or 'a')[0].isupper() else None, x['article_en'], x['article_nl'], same, 'wikidata'))
+
+def add_season(db, alias, log):
+    found, unknown = season.read(alias)
+    db.executemany("INSERT INTO season VALUES (?,?,?,'eu-season-calendar')", found)
+    log['season words we could not link'] = unknown
+
+
+def add_botanicals(db):
+    """Substances of possible concern, by the Latin name of the plant"""
+    known = botanicals.read()
+    for i, latin in db.execute('SELECT ingredient_id, latin FROM identity WHERE latin IS NOT NULL').fetchall():
+        name = botanicals.species(latin)
+        for part, substances in sorted(known.get(name, {}).items()):
+            db.execute("INSERT INTO botanical VALUES (?,?,?,?,'efsa-botanicals')", (i, latin, part, '; '.join(sorted(substances, key=str.lower))))
+
 
 def add_mixes(db, alias, log):
     """From our recipes (with amounts) and from the Wikipedia articles in catalogue/mixes (names only)."""
@@ -217,6 +253,8 @@ def build(log=None):
     add_open_food_facts(db, alias, log)
     add_identity(db)
     add_external_ids(db)
+    add_season(db, alias, log)
+    add_botanicals(db)
     add_guides(db, alias)
     add_mixes(db, alias, log)
     db.commit()

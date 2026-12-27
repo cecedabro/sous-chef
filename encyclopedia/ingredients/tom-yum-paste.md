@@ -2,6 +2,10 @@
 
 *tomyampasta*, sauce and condiment. 
 
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain crustacean

@@ -34,6 +34,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[spring onion](../ingredients/spring-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 3 of our own recipes
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[crayfish](../ingredients/crayfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[pizza dough](../ingredients/pizza-dough.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

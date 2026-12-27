@@ -44,10 +44,6 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[salsa verde](../ingredients/salsa-verde.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
-## Instead of it
-
-- **[corn flour](../ingredients/corn-flour.md)**: "However, you probably don't want to use basic corn flour as a replacement for masa harina in tortillas, for example, since it will affect the texture and nutrient availability." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Corn_Flour))
-
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 7 of 52 recipes

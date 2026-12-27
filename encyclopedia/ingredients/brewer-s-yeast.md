@@ -10,6 +10,10 @@ Species of fungus. Latin: *Saccharomyces cerevisiae*. [Wikipedia](https://en.wik
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- allergen: may contain gluten
+
 ## Goes with
 
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes

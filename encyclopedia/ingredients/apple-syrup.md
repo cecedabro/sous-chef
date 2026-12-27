@@ -8,7 +8,37 @@ Highly concentrated form of apple sauce produced by long, slow cooking of apples
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Apple syrup (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 302 kcal |
+| Protein | 0.665 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 72.619 g |
+| Sugars | 65.758 g |
+| Fibre | 2.127 g |
+| Salt | 0.102 g |
+| Calcium | 34 mg |
+| Iron | 1.4 mg |
+| Magnesium | 27 mg |
+| Potassium | 624 mg |
+| Zinc | 0.21 mg |
+| Iodine | 14 µg |
+| Vitamin A | 37 µg |
+| Vitamin B1 (thiamin) | 0.019 mg |
+| Vitamin B2 (riboflavin) | 0.0309 mg |
+| Vitamin B3 (niacin) | 1.372 mg |
+| Vitamin B6 | 0.062 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.549 mg |
+| Vitamin K1 | 0.7 µg |
+
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food S155000. A nutrient that is not listed is not known.
 
 ## Footprint
 

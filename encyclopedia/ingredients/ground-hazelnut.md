@@ -20,7 +20,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Hazelnut ground (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 662 kcal |
+| Protein | 16.25 g |
+| Fat | 63.3 g |
+| Saturated fat | 5.267 g |
+| Carbohydrate | 4.2 g |
+| Sugars | 3.85 g |
+| Fibre | 5.3 g |
+| Salt | 0 g |
+| Calcium | 149 mg |
+| Iron | 3.43 mg |
+| Magnesium | 163 mg |
+| Potassium | 745 mg |
+| Zinc | 2.53 mg |
+| Iodine | 1 µg |
+| Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | 0.23 mg |
+| Vitamin B2 (riboflavin) | 0.105 mg |
+| Vitamin B3 (niacin) | 0.994 mg |
+| Vitamin B6 | 0.396 mg |
+| Folate (vitamin B11) | 44.8 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 20.9 mg |
+| Vitamin K1 | 5.6 µg |
+
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food H130400. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

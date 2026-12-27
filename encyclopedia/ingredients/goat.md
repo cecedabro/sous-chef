@@ -17,7 +17,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[crayfish](../ingredients/crayfish.md)**: 3 of our 7 recipes with goat have it, 33.5 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 7 recipes with goat have it, 39.4 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 4 of our 7 recipes with goat have it, 29.6 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 4 of our 7 recipes with goat have it, 25.0 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
@@ -37,36 +37,34 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Goat), CC B
 
 ## Nutrition per 100 g
 
-Goat (average), raw (raw; same food).
+Goat meat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 149 kcal |
-| Protein | 19.5 g |
-| Fat | 7.9 g |
-| Saturated fat | 3.6 g |
+| Energy | 127 kcal |
+| Protein | 20.55 g |
+| Fat | 5.005 g |
+| Saturated fat | 1.597 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.1 g |
-| Calcium | 10 mg |
-| Iron | 2 mg |
-| Magnesium | 20 mg |
-| Potassium | 300 mg |
-| Zinc | 3 mg |
-| Iodine | 1 µg |
-| Vitamin A | 36 µg |
+| Salt | 0.16 g |
+| Calcium | 9.5 mg |
+| Iron | 1.95 mg |
+| Magnesium | 27 mg |
+| Potassium | 289 mg |
+| Zinc | 3.84 mg |
+| Vitamin A | 37 µg |
 | Vitamin B1 (thiamin) | 0.15 mg |
 | Vitamin B2 (riboflavin) | 0.28 mg |
 | Vitamin B3 (niacin) | 4.9 mg |
 | Vitamin B6 | 0.3 mg |
-| Folate (vitamin B11) | 5 µg |
-| Vitamin B12 | 3 µg |
-| Vitamin C | 0 mg |
-| Vitamin D | trace |
-| Vitamin E | 1 mg |
+| Folate (vitamin B11) | 12 µg |
+| Vitamin B12 | 2 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.5 mg |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 687. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food V122100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

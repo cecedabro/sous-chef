@@ -14,6 +14,10 @@ piece: about 170 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- allergen: may contain mustard
+
 ## Goes with
 
 - **[sushi rice](../ingredients/sushi-rice.md)**: 3 of our 3 recipes with wasabi have it, 734.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)

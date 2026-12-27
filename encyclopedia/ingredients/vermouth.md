@@ -12,6 +12,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Safety
 
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
 - allergen: contains sulphite
 
 ## Goes with
@@ -28,36 +29,35 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Nutrition per 100 g
 
-Vermouth, dry (as-sold; same food).
+Vermouth dry (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 109 kcal |
+| Energy | 105 kcal |
 | Protein | 0.1 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
 | Carbohydrate | 3 g |
 | Sugars | 3 g |
 | Fibre | 0 g |
-| Salt | below 0.0275 g |
+| Salt | 0.028 g |
 | Calcium | 7 mg |
 | Iron | 0.3 mg |
 | Magnesium | 6 mg |
 | Potassium | 34 mg |
-| Zinc | trace |
-| Selenium | trace |
-| Vitamin A | trace |
-| Vitamin B1 (thiamin) | trace |
-| Vitamin B2 (riboflavin) | trace |
+| Zinc | 0.024 mg |
+| Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.022567 mg |
 | Vitamin B3 (niacin) | 0 mg |
 | Vitamin B6 | 0.01 mg |
-| Folate (vitamin B11) | trace |
-| Vitamin B12 | trace |
+| Folate (vitamin B11) | 1.4 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0 mg |
+| Vitamin E | 0.004 mg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-239. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food P341300. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

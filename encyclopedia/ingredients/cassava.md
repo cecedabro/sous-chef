@@ -14,6 +14,10 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Cassava: never raw. It has substances that turn into cyanide: peel it, soak it and cook it through. Cooking alone is not enough for every kind ([FSANZ (Australia and New Zealand)](https://www.foodstandards.gov.au/consumer/chemicals/cassava))
+
 ## Goes with
 
 - **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 10 recipes with cassava have it, 20.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)

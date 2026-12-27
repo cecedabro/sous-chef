@@ -6,10 +6,6 @@
 
 Food. [Wikipedia](https://en.wikipedia.org/wiki/Cracker_%28food%29) · [Nederlands](https://nl.wikipedia.org/wiki/Cracker_%28voedsel%29) · [Wikidata Q856330](https://www.wikidata.org/wiki/Q856330)
 
-## What it weighs
-
-decilitre crushed: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Crackers, saltines (includes oyster, soda, soup)").
-
 ## Safety
 
 - allergen: contains gluten
@@ -35,37 +31,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cracker), C
 
 ## Nutrition per 100 g
 
-Crackers, saltines (includes oyster, soda, soup) (as-sold; same food).
+Crackers (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 418 kcal |
-| Protein | 9.46 g |
-| Fat | 8.64 g |
-| Saturated fat | 1.653 g |
-| Carbohydrate | below 71.25 g |
-| Sugars | 1.29 g |
-| Fibre | 2.8 g |
-| Salt | below 2.3525 g |
-| Calcium | 19 mg |
-| Iron | 5.57 mg |
-| Magnesium | 23 mg |
-| Potassium | 152 mg |
-| Zinc | 0.69 mg |
-| Selenium | 10.3 µg |
-| Vitamin A | below 1 µg |
-| Vitamin B1 (thiamin) | 0.702 mg |
-| Vitamin B2 (riboflavin) | 0.487 mg |
-| Vitamin B3 (niacin) | 6.442 mg |
-| Vitamin B6 | 0.086 mg |
-| Folate (vitamin B11) | 134 µg |
-| Vitamin B12 | 0.09 µg |
-| Vitamin C | 0 mg |
-| Vitamin D | 0 µg |
-| Vitamin E | 1.15 mg |
-| Vitamin K1 | 25.4 µg |
+| Energy | 495 kcal |
+| Protein | 8.84 g |
+| Fat | 24.13 g |
+| Saturated fat | 15.07 g |
+| Carbohydrate | 58.5 g |
+| Sugars | 0.411 g |
+| Fibre | 4.31 g |
+| Salt | 0.982 g |
+| Calcium | 16 mg |
+| Iron | 0.582 mg |
+| Magnesium | 12.7 mg |
+| Potassium | 123 mg |
+| Zinc | 0.395 mg |
+| Iodine | 12 µg |
+| Vitamin A | 208.4 µg |
+| Vitamin B1 (thiamin) | 0.075 mg |
+| Vitamin B2 (riboflavin) | 0.042 mg |
+| Vitamin B3 (niacin) | 0.72 mg |
+| Vitamin B6 | 0.031 mg |
+| Folate (vitamin B11) | 6.7 µg |
+| Vitamin B12 | 0.1 µg |
+| Vitamin C | 0.057 mg |
+| Vitamin D | 0.073 µg |
+| Vitamin E | 0.625 mg |
+| Vitamin K1 | 3 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172746. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food D050000. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

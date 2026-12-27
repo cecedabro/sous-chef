@@ -10,6 +10,10 @@ piece: about 325 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- allergen: may contain mustard
+
 ## Goes with
 
 - **[beetroot](../ingredients/beetroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

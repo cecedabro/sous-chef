@@ -6,6 +6,10 @@
 
 Dry foodstuff used in baking. [Wikipedia](https://en.wikipedia.org/wiki/Baking_mix) · [Wikidata Q798465](https://www.wikidata.org/wiki/Q798465)
 
+## Diet
+
+vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain egg

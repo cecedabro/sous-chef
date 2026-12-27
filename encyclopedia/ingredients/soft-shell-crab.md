@@ -6,11 +6,15 @@
 
 Culinary term for molted crabs. [Wikipedia](https://en.wikipedia.org/wiki/Soft-shell_crab) · [Wikidata Q3001949](https://www.wikidata.org/wiki/Q3001949)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains crustacean
-- cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- Soft-shell crab: cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 
 ## Nutrition per 100 g
 

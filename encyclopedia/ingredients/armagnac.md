@@ -10,6 +10,10 @@ Style of brandy produced in France. [Wikipedia](https://en.wikipedia.org/wiki/Ar
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
+
 ## Nutrition per 100 g
 
 Brandy, Armagnac or Cognac type (as-sold; same food).

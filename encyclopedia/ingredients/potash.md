@@ -9,8 +9,8 @@ Salt mixtures that contain potassium in water-soluble form, mainly: halite, sylv
 ## Goes with
 
 - **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 9 recipes with potash have it, 31.4 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 9 recipes with potash have it, 30.6 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 6 of our 9 recipes with potash have it, 29.2 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 3 of our 9 recipes with potash have it, 26.1 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 4 of our 9 recipes with potash have it, 23.0 times as often as by chance
 - **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 9 recipes with potash have it, 13.9 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 9 recipes with potash have it, 1.9 times as often as by chance
@@ -21,7 +21,24 @@ Salt mixtures that contain potassium in water-soluble form, mainly: halite, sylv
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Potash (99 % potassium carbonate, E 501) (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 0 kcal |
+| Protein | 0 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Salt | 0.312 g |
+| Iron | trace |
+| Potassium | 44420 mg |
+| Vitamin A | 0 µg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin K1 | 0 µg |
+
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food R421300. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

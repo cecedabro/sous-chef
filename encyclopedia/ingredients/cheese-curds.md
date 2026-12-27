@@ -6,6 +6,10 @@
 
 Type of food. [Wikipedia](https://en.wikipedia.org/wiki/Cheese_curd) · [Wikidata Q3088324](https://www.wikidata.org/wiki/Q3088324)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

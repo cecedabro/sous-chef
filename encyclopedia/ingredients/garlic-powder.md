@@ -51,37 +51,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Spices, garlic powder (as-sold; same food).
+Garlic powder (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 331 kcal |
-| Protein | 16.55 g |
-| Fat | 0.73 g |
-| Saturated fat | 0.249 g |
-| Carbohydrate | below 63.73 g |
-| Sugars | 2.43 g |
-| Fibre | 9 g |
-| Salt | below 0.15 g |
-| Calcium | 79 mg |
-| Iron | 5.65 mg |
-| Magnesium | 77 mg |
-| Potassium | 1193 mg |
-| Zinc | 2.99 mg |
-| Selenium | 23.9 µg |
-| Vitamin A | below 0 µg |
-| Vitamin B1 (thiamin) | 0.435 mg |
-| Vitamin B2 (riboflavin) | 0.141 mg |
-| Vitamin B3 (niacin) | 0.796 mg |
-| Vitamin B6 | 1.654 mg |
-| Folate (vitamin B11) | 47 µg |
+| Energy | 240 kcal |
+| Protein | 15.042 g |
+| Fat | 1.044 g |
+| Saturated fat | 0.158 g |
+| Carbohydrate | 7 g |
+| Sugars | 5.1 g |
+| Fibre | 70.355 g |
+| Salt | 0.048905 g |
+| Calcium | 35.85 mg |
+| Iron | 1.73 mg |
+| Magnesium | 40.731 mg |
+| Potassium | 956.512 mg |
+| Zinc | 2.19 mg |
+| Iodine | 6.2 µg |
+| Vitamin A | 113 µg |
+| Vitamin B1 (thiamin) | 0.348 mg |
+| Vitamin B2 (riboflavin) | 0.179 mg |
+| Vitamin B3 (niacin) | 1.343 mg |
+| Vitamin B6 | 0.31 mg |
+| Folate (vitamin B11) | 101 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 1.2 mg |
+| Vitamin C | 6.962 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.67 mg |
-| Vitamin K1 | 0.4 µg |
+| Vitamin E | 0.025 mg |
+| Vitamin K1 | 0.189 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171325. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G490500. A nutrient that is not listed is not known.
 
 ## Footprint
 

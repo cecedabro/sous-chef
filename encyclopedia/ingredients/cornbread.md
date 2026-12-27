@@ -10,6 +10,10 @@ American bread made from cornmeal. [Wikipedia](https://en.wikipedia.org/wiki/Cor
 
 piece: about 65 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bread, cornbread, prepared from recipe, made with low fat (2%) milk").
 
+## Diet
+
+vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain egg

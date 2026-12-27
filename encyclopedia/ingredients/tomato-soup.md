@@ -6,6 +6,10 @@
 
 Soup with tomato pulp as a main ingredient. [Wikipedia](https://en.wikipedia.org/wiki/Tomato_soup) · [Nederlands](https://nl.wikipedia.org/wiki/Tomatensoep) · [Wikidata Q1066260](https://www.wikidata.org/wiki/Q1066260)
 
+## Diet
+
+vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain celery

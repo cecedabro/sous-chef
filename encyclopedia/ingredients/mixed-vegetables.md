@@ -41,40 +41,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Mixed vegetables, frozen, raw (raw; same food).
+Mixed vegetables (carrots, cauliflower and broccoli florets) raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 65.1 kcal |
-| Protein | 2.26 g |
-| Fat | 2.65 g |
-| Saturated fat | 0.84 g |
-| Carbohydrate | 5.71 g |
-| Sugars | 2.18 g |
-| Fibre | 4.7 g |
-| Salt | 0.6 g |
-| Calcium | 25 mg |
-| Iron | 0.95 mg |
-| Magnesium | 24 mg |
-| Potassium | 212 mg |
-| Zinc | 0.45 mg |
-| Iodine | below 5 µg |
-| Vitamin A | 41.7 µg |
-| Vitamin B1 (thiamin) | 0.12 mg |
-| Vitamin B2 (riboflavin) | 0.085 mg |
-| Vitamin B3 (niacin) | 1.25 mg |
-| Vitamin B6 | 0.096 mg |
-| Vitamin B12 | below 0.08 µg |
-| Vitamin C | 10.4 mg |
+| Energy | 37 kcal |
+| Protein | 2.309 g |
+| Fat | 0.427 g |
+| Saturated fat | 0.085 g |
+| Carbohydrate | 4.7 g |
+| Sugars | 3.28 g |
+| Fibre | 2.9 g |
+| Salt | 0.05 g |
+| Calcium | 30 mg |
+| Iron | 0.585 mg |
+| Magnesium | 18 mg |
+| Potassium | 344 mg |
+| Zinc | 0.41 mg |
+| Iodine | 2 µg |
+| Vitamin A | 664 µg |
+| Vitamin B1 (thiamin) | 0.105 mg |
+| Vitamin B2 (riboflavin) | 0.075 mg |
+| Vitamin B3 (niacin) | 0.536 mg |
+| Vitamin B6 | 0.127 mg |
+| Folate (vitamin B11) | 63 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 49.706 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 1.037 mg |
+| Vitamin K1 | 74 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20101. A nutrient that is not listed is not known.
-
-## Footprint
-
-- 1.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Mixed vegetables, frozen, raw"
-
-Averages with wide margins. RIVM asks not to use them to compare one food with another.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G090100. A nutrient that is not listed is not known.
 
 ## Recipes (26)
 

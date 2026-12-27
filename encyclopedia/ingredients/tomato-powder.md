@@ -12,33 +12,33 @@ Tomato powder (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 302 kcal |
-| Protein | 12.91 g |
-| Fat | 0.44 g |
-| Saturated fat | 0.062 g |
-| Carbohydrate | below 58.18 g |
-| Sugars | 43.9 g |
-| Fibre | 16.5 g |
-| Salt | below 0.335 g |
-| Calcium | 166 mg |
-| Iron | 4.56 mg |
-| Magnesium | 178 mg |
-| Potassium | 1927 mg |
-| Zinc | 1.71 mg |
-| Selenium | 5.3 µg |
-| Vitamin A | below 1724.7 µg |
-| Vitamin B1 (thiamin) | 0.913 mg |
-| Vitamin B2 (riboflavin) | 0.761 mg |
-| Vitamin B3 (niacin) | 9.133 mg |
-| Vitamin B6 | 0.457 mg |
-| Folate (vitamin B11) | 120 µg |
+| Energy | 314 kcal |
+| Protein | 13.84 g |
+| Fat | 1.603 g |
+| Saturated fat | 0.314 g |
+| Carbohydrate | 47.28 g |
+| Sugars | 47.28 g |
+| Fibre | 18.9 g |
+| Salt | 0.145 g |
+| Calcium | 146 mg |
+| Iron | 2.9 mg |
+| Magnesium | 175 mg |
+| Potassium | 3482 mg |
+| Zinc | 2.04 mg |
+| Iodine | 29 µg |
+| Vitamin A | 766 µg |
+| Vitamin B1 (thiamin) | 0.449 mg |
+| Vitamin B2 (riboflavin) | 0.197 mg |
+| Vitamin B3 (niacin) | 6.556 mg |
+| Vitamin B6 | 0.892 mg |
+| Folate (vitamin B11) | 189 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 116.7 mg |
+| Vitamin C | 72.144 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 12.25 mg |
-| Vitamin K1 | 48.8 µg |
+| Vitamin E | 12.966 mg |
+| Vitamin K1 | 87 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170461. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G561500. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

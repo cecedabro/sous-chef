@@ -12,6 +12,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Safety
 
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
 - allergen: contains sulphite
 
 ## Goes with
@@ -54,12 +55,6 @@ Cider (average) (as-sold; same food).
 | Vitamin C | 9.97 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 5003. A nutrient that is not listed is not known.
-
-## Footprint
-
-- 1.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cider, dry"
-
-Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## The same in other databases
 

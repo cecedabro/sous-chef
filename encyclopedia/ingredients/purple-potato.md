@@ -6,6 +6,10 @@
 
 decilitre diced: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Potatoes, flesh and skin, raw").
 
+## Safety
+
+- Purple potato: cut off green parts and sprouts generously, they have more solanine ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/aardappelen.aspx))
+
 ## Nutrition per 100 g
 
 Potato, peeled, raw (raw; borrowed from potato).

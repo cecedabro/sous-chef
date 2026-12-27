@@ -8,7 +8,7 @@ Species of crustacean. Latin: *Penaeus monodon*. [Wikipedia](https://en.wikipedi
 
 ## What it weighs
 
-piece: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "King prawns, raw"); decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shrimps, in brine, drained").
+piece: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "King prawns, raw").
 
 ## Diet
 
@@ -18,7 +18,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains crustacean
-- cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- Tiger prawn: cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 
 ## Goes with
 

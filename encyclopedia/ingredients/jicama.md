@@ -1,6 +1,6 @@
 # jicama
 
-*yambonen*, vegetable. 
+*yamboon*, vegetable. 
 
 ## What it is
 

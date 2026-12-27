@@ -33,37 +33,37 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Nutrition per 100 g
 
-Bread, rye (as-sold; same food).
+Rye bread (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 259 kcal |
-| Protein | 8.5 g |
-| Fat | 3.3 g |
-| Saturated fat | 0.626 g |
-| Carbohydrate | below 42.5 g |
-| Sugars | 3.85 g |
-| Fibre | 5.8 g |
-| Salt | below 1.5075 g |
-| Calcium | 73 mg |
-| Iron | 2.83 mg |
-| Magnesium | 40 mg |
-| Potassium | 166 mg |
-| Zinc | 1.14 mg |
-| Selenium | 30.9 µg |
-| Vitamin A | below 0.8 µg |
-| Vitamin B1 (thiamin) | 0.434 mg |
-| Vitamin B2 (riboflavin) | 0.335 mg |
-| Vitamin B3 (niacin) | 3.805 mg |
-| Vitamin B6 | 0.075 mg |
-| Folate (vitamin B11) | 110 µg |
+| Energy | 220 kcal |
+| Protein | 6 g |
+| Fat | 1.235 g |
+| Saturated fat | 0.09 g |
+| Carbohydrate | 43.04 g |
+| Sugars | 3.81 g |
+| Fibre | 6.46 g |
+| Salt | 1.12 g |
+| Calcium | 23.22 mg |
+| Iron | 1.55528 mg |
+| Magnesium | 45.76 mg |
+| Potassium | 170.51 mg |
+| Zinc | 1.51151 mg |
+| Iodine | 2.42 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.18 mg |
+| Vitamin B2 (riboflavin) | 0.051 mg |
+| Vitamin B3 (niacin) | 0.92 mg |
+| Vitamin B6 | 0.0795 mg |
+| Folate (vitamin B11) | 16 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 0.4 mg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.33 mg |
-| Vitamin K1 | 1.2 µg |
+| Vitamin E | 0.7 mg |
+| Vitamin K1 | 0.7 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172684. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food B221000. A nutrient that is not listed is not known.
 
 ## Footprint
 

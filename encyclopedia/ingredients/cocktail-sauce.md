@@ -6,6 +6,16 @@
 
 Condiment. [Wikipedia](https://en.wikipedia.org/wiki/Cocktail_sauce) · [Nederlands](https://nl.wikipedia.org/wiki/Cocktailsaus) · [Wikidata Q1105371](https://www.wikidata.org/wiki/Q1105371)
 
+## Diet
+
+vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- allergen: may contain celery
+- allergen: may contain egg
+- allergen: may contain mustard
+
 ## Nutrition per 100 g
 
 Cocktail style sauce, prepacked (as-sold; same food).

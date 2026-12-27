@@ -6,6 +6,10 @@
 
 Food sauce often made from the juices of meats. [Wikipedia](https://en.wikipedia.org/wiki/Gravy) · [Nederlands](https://nl.wikipedia.org/wiki/Jus_%28saus%29) · [Wikidata Q945934](https://www.wikidata.org/wiki/Q945934)
 
+## Diet
+
+vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain celery

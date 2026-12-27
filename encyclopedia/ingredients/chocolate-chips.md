@@ -6,6 +6,10 @@
 
 Small chunk of chocolate. [Wikipedia](https://en.wikipedia.org/wiki/Chocolate_chip) · [Wikidata Q1329680](https://www.wikidata.org/wiki/Q1329680)
 
+## Diet
+
+vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain milk

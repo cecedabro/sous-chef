@@ -14,7 +14,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains mollusc
-- cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- Oyster: cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 
 ## Goes with
 

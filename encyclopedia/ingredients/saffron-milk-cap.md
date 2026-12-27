@@ -16,41 +16,39 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Safety
 
-- heated; natural toxins partly break down ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+- Saffron milk cap: heated; natural toxins partly break down ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 
 ## Nutrition per 100 g
 
-Mushroom, all types, raw (raw; borrowed from mushroom).
+Saffron milk cap (red pine mushroom) raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 24.3 kcal |
-| Protein | 2.42 g |
-| Fat | 0.34 g |
-| Saturated fat | 0.05 g |
-| Carbohydrate | 2.25 g |
-| Sugars | 1.74 g |
-| Fibre | 1.63 g |
-| Salt | 0.012 g |
-| Calcium | 7.78 mg |
-| Iron | 0.5 mg |
-| Magnesium | 10.9 mg |
-| Potassium | 318 mg |
-| Zinc | 0.65 mg |
-| Iodine | 1.88 µg |
-| Selenium | below 2.78 µg |
-| Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0.081 mg |
-| Vitamin B2 (riboflavin) | 0.4 mg |
-| Vitamin B3 (niacin) | 3.61 mg |
-| Vitamin B6 | 0.1 mg |
-| Vitamin B12 | 0 µg |
-| Vitamin C | 2.1 mg |
-| Vitamin D | 0.2 µg |
+| Energy | 36 kcal |
+| Protein | 2.833 g |
+| Fat | 0.67 g |
+| Saturated fat | 0.117 g |
+| Carbohydrate | 2.9 g |
+| Sugars | 0.2 g |
+| Fibre | 5.53 g |
+| Salt | 0.015 g |
+| Calcium | 6 mg |
+| Iron | 1.3 mg |
+| Magnesium | 12.333 mg |
+| Potassium | 310 mg |
+| Zinc | 0.51 mg |
+| Iodine | 6.79 µg |
+| Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 2.723 mg |
+| Vitamin B6 | 0.055 mg |
+| Folate (vitamin B11) | 27 µg |
+| Vitamin C | 6 mg |
+| Vitamin D | 0.4 µg |
 | Vitamin E | 0.01 mg |
-| Vitamin K1 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20010. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food K707100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

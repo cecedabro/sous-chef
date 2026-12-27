@@ -7,6 +7,7 @@ from fastapi import Form, HTTPException, Request
 from fastapi.responses import JSONResponse
 
 from engine import baking, cooking, ideas, questions
+from engine.amounts import state_of
 from engine.scale import scale
 from .. import goals
 from ..find import FREE, minutes, servings
@@ -87,21 +88,8 @@ def add(app, c):
         """{what to do: why}, by our safety rules"""
         out = {}
         for line in lines:
-            if not line.sure or not line.options:
-                continue
-            i = line.options[0]
-            name = k.names[i]
-            heat = safety.core_temperature(i, weak)
-            if heat:
-                out[f'{name}: {heat[0]} °C in the middle'] = safety.cite(heat[1])
-            for rule in safety.find('raw_fish', i):
-                out[f"{name}, if you eat it raw or half raw: freeze it first, {rule['freeze']}"] = safety.cite(rule)
-            if re.search(r'\bdr(?:y|ied)\b', line.text, re.I):
-                for rule in safety.find('boil_dried', i):
-                    out[f"dried {name}: soak {rule['soak_hours']} hours, new water, boil {rule['boil_minutes']} minutes"] = safety.cite(rule)
-            if weak:
-                for rule in safety.find('vulnerable', i):
-                    out[f"{name}: not {rule['avoid']}"] = safety.cite(rule)
+            if line.sure and line.options:
+                out.update(safety.advice(line.options[0], weak, line.text))
         return out
 
     @app.get('/recipe/{r:path}')
@@ -145,7 +133,7 @@ def add(app, c):
         except ValueError:
             raise HTTPException(400, 'That number or date cannot be right')
         page = finder.page(r)
-        items = [(l.options[0], w.grams * x if w else None) for l, w in page['lines'] if l.sure and l.options]
+        items = [(l.options[0], w.grams * x if w else None, state_of(l.text)) for l, w in page['lines'] if l.sure and l.options]
         used = [i for i in form.getlist('used') if i in k.names]
         batch, _ = kitchen.cooked(r, page['title'], items, used, eaten, serves or None, day)
         kitchen.drop_plan(r)

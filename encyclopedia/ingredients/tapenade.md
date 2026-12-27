@@ -6,6 +6,10 @@
 
 French Provençal dish consisting of puréed or finely chopped olives, capers, and olive oil. [Wikipedia](https://en.wikipedia.org/wiki/Tapenade) · [Nederlands](https://nl.wikipedia.org/wiki/Tapenade) · [Wikidata Q129031](https://www.wikidata.org/wiki/Q129031)
 
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain fish

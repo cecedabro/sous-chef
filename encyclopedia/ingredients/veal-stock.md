@@ -2,6 +2,10 @@
 
 *kalfsbouillon*, stock and soup. Family: veal stock → stock.
 
+## Safety
+
+- allergen: may contain celery
+
 ## Goes with
 
 - **[veal shank](../ingredients/veal-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes

@@ -44,37 +44,36 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Coffee), CC
 
 ## Nutrition per 100 g
 
-Coffee brewed (as-sold; same food).
+Coffee (infusion) (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 2 kcal |
-| Protein | 0 g |
+| Energy | 1 kcal |
+| Protein | 0.12 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | 0.5 g |
+| Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Fibre | 0 g |
-| Salt | 0 g |
-| Calcium | 3 mg |
-| Iron | 0 mg |
-| Magnesium | 8 mg |
-| Potassium | 102 mg |
-| Zinc | 0 mg |
-| Iodine | 3 µg |
-| Selenium | below 0 µg |
+| Fibre | 0.31425 g |
+| Salt | 0.01 g |
+| Calcium | 7 mg |
+| Iron | 0.02 mg |
+| Magnesium | 8.3 mg |
+| Potassium | 109 mg |
+| Zinc | 0.01 mg |
 | Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | below 0 mg |
-| Vitamin B2 (riboflavin) | below 0 mg |
-| Vitamin B3 (niacin) | 0.64 mg |
-| Vitamin B6 | below 0 mg |
-| Folate (vitamin B11) | 0.1 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0.697 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0.29 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | below 0 mg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0 mg |
+| Vitamin E | 0.02 mg |
+| Vitamin K1 | trace |
 
-Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 1957. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food N410100. A nutrient that is not listed is not known.
 
 ## Footprint
 

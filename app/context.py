@@ -54,7 +54,7 @@ class Context:
         self.k = Knowledge()
         self.methods = Methods()
         self.safety = Safety(self.k)
-        self.finder = Finder(self.k)
+        self.finder = Finder(self.k, self.safety)
         self.kitchen = kitchen or Kitchen()
         self.book = Encyclopedia(self.k, self.safety, self.methods)
         self.pictures = Pictures()

@@ -37,37 +37,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chia_Seed),
 
 ## Nutrition per 100 g
 
-Chia seed (as-sold; same food).
+Chia seeds (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 482 kcal |
-| Protein | 21.4 g |
-| Fat | 34.1 g |
-| Saturated fat | 3.1 g |
-| Carbohydrate | 1.8 g |
-| Sugars | 1.8 g |
-| Fibre | 40.9 g |
-| Salt | 0 g |
-| Calcium | 550 mg |
-| Iron | 6.5 mg |
-| Magnesium | 320 mg |
-| Potassium | 640 mg |
-| Zinc | 5.1 mg |
-| Iodine | below 5 µg |
-| Selenium | 9.7 µg |
-| Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0.47 mg |
-| Vitamin B2 (riboflavin) | 0.2 mg |
-| Vitamin B3 (niacin) | 4.13 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (vitamin B11) | 70.7 µg |
+| Energy | 479 kcal |
+| Protein | 22.11 g |
+| Fat | 32.79 g |
+| Saturated fat | 3.54 g |
+| Carbohydrate | 3.66 g |
+| Sugars | 0.4732 g |
+| Fibre | 40.23 g |
+| Salt | 0.0008 g |
+| Calcium | 583.4 mg |
+| Iron | 7.5825 mg |
+| Magnesium | 306.2 mg |
+| Potassium | 716.6 mg |
+| Zinc | 5.718 mg |
+| Iodine | 2 µg |
+| Vitamin A | 8 µg |
+| Vitamin B1 (thiamin) | 0.97198 mg |
+| Vitamin B2 (riboflavin) | 0.150339 mg |
+| Vitamin B3 (niacin) | 6.37 mg |
+| Vitamin B6 | 0.43 mg |
+| Folate (vitamin B11) | 69.3 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 1.6 mg |
+| Vitamin C | trace |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.5 mg |
+| Vitamin E | 0.29 mg |
+| Vitamin K1 | 1.694 µg |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 13457. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food H480100. A nutrient that is not listed is not known.
 
 ## Footprint
 

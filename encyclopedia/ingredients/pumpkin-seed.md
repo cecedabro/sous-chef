@@ -27,32 +27,35 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Pumpkin seeds (as-sold; same food).
+Pumpkin seed (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 565 kcal |
-| Protein | 24.4 g |
-| Fat | 45.6 g |
-| Saturated fat | 7 g |
-| Carbohydrate | 15.2 g |
-| Sugars | 1.1 g |
-| Salt | below 0.045 g |
-| Calcium | 39 mg |
-| Iron | 10 mg |
-| Magnesium | 270 mg |
-| Potassium | 820 mg |
-| Zinc | 6.6 mg |
-| Selenium | 6 µg |
-| Vitamin A | 38 µg |
-| Vitamin B1 (thiamin) | 0.23 mg |
-| Vitamin B2 (riboflavin) | 0.32 mg |
-| Vitamin B3 (niacin) | 1.7 mg |
+| Energy | 588 kcal |
+| Protein | 35.49 g |
+| Fat | 46.34 g |
+| Saturated fat | 7.692 g |
+| Carbohydrate | 2.81 g |
+| Sugars | 1.34 g |
+| Fibre | 8.66 g |
+| Salt | 0.0692 g |
+| Calcium | 9.943 mg |
+| Iron | 4.8917 mg |
+| Magnesium | 284.823 mg |
+| Potassium | 570.003 mg |
+| Zinc | 6.15039 mg |
+| Iodine | 2.74 µg |
+| Vitamin A | 20 µg |
+| Vitamin B1 (thiamin) | 0.5856 mg |
+| Vitamin B2 (riboflavin) | 0.0418 mg |
+| Vitamin B6 | 0.0922 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 2.18 mg |
+| Vitamin K1 | 2.31 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-842. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food H310100. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

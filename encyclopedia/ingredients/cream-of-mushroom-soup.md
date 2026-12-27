@@ -6,6 +6,10 @@
 
 Type of soup. [Wikipedia](https://en.wikipedia.org/wiki/Cream_of_mushroom_soup) · [Wikidata Q179158](https://www.wikidata.org/wiki/Q179158)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten

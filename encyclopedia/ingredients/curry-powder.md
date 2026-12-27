@@ -30,9 +30,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[garam masala](../ingredients/garam-masala.md)**: 3 of our 47 recipes with curry powder have it, 7.3 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 5 of our 47 recipes with curry powder have it, 7.0 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 11 of our 47 recipes with curry powder have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 47 recipes with curry powder have it, 5.9 times as often as by chance
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: 6 of our 47 recipes with curry powder have it, 5.7 times as often as by chance
 - **[coconut milk](../ingredients/coconut-milk.md)**: 4 of our 47 recipes with curry powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 8 of our 47 recipes with curry powder have it, 5.6 times as often as by chance
 - **[mango chutney](../ingredients/mango-chutney.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[chutney](../ingredients/chutney.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[goat](../ingredients/goat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes

@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-decilitre: about 77.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, great northern, mature seeds, raw (Includes foods for USDA's Food Distribution Program)").
+decilitre: about 85.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, white, mature seeds, raw").
 
 ## Diet
 
@@ -12,7 +12,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Safety
 
-- dried: soak 6 hours, new water, boil 30 minutes ([EFSA](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa))
+- If they are dried cannellini bean: soak 6 hours, new water, boil 30 minutes ([EFSA](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa))
 
 ## Goes with
 
@@ -31,37 +31,36 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Beans, great northern, mature seeds, raw (Includes foods for USDA's Food Distribution Program) (raw; same food).
+Beans, cannellini, canned, re-heated, drained (tinned; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 339 kcal |
-| Protein | 21.86 g |
-| Fat | 1.14 g |
-| Saturated fat | 0.356 g |
-| Carbohydrate | below 42.17 g |
-| Sugars | 2.26 g |
-| Fibre | 20.2 g |
-| Salt | below 0.035 g |
-| Calcium | 175 mg |
-| Iron | 5.47 mg |
-| Magnesium | 189 mg |
-| Potassium | 1387 mg |
-| Zinc | 2.31 mg |
-| Selenium | 12.9 µg |
-| Vitamin A | below 0 µg |
-| Vitamin B1 (thiamin) | 0.653 mg |
-| Vitamin B2 (riboflavin) | 0.237 mg |
-| Vitamin B3 (niacin) | 1.955 mg |
-| Vitamin B6 | 0.447 mg |
-| Folate (vitamin B11) | 482 µg |
+| Energy | 104 kcal |
+| Protein | 7.6 g |
+| Fat | 1.6 g |
+| Saturated fat | 0.27 g |
+| Carbohydrate | 15.9 g |
+| Sugars | 0.7 g |
+| Fibre | 6.8 g |
+| Salt | below 0.0175 g |
+| Calcium | 93 mg |
+| Iron | 1.9 mg |
+| Magnesium | 33 mg |
+| Potassium | 299 mg |
+| Zinc | 0.78 mg |
+| Iodine | 1 µg |
+| Selenium | 5 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 1 mg |
+| Vitamin B6 | 0.06 mg |
+| Folate (vitamin B11) | 8 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 5.3 mg |
+| Vitamin C | trace |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.22 mg |
-| Vitamin K1 | 6 µg |
+| Vitamin E | 0.27 mg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 175190. A nutrient that is not listed is not known.
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-666. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

@@ -7,7 +7,7 @@ from pathlib import Path
 DB = Path(__file__).resolve().parent.parent/'data/knowledge.db'
 STRONG_LINK = 0.28       # the strongest third of the FlavorGraph links
 STATES = ('raw', 'as-sold', 'dried', 'tinned', 'cooked', 'smoked')          # which one to show first
-TABLES = ('ciqual', 'norwegian-food-table', 'cofid', 'swiss-food-table', 'swedish-food-table', 'usda-sr-legacy')      # one profile comes from one table, never mixed. The French one has the most nutrients, the American one is the last resort
+TABLES = ('ciqual', 'norwegian-food-table', 'german-food-table', 'cofid', 'swiss-food-table', 'swedish-food-table', 'usda-sr-legacy')      # one profile comes from one table, never mixed. The French one has the most nutrients, the American one is the last resort
 MIN_CUISINE = 25        # a cuisine with fewer recipes says too little
 
 @dataclass(frozen=True)
@@ -193,6 +193,17 @@ class Knowledge:
                 if unit not in seen:
                     seen.add(unit); out.append((unit, g, food, source))
         return out
+
+    @cached_property
+    def seasons(self):
+        """ingredient -> {spring, summer ...}, in the climate of the Netherlands. Not in here = not known, not "out of season"."""
+        out = collections.defaultdict(set)
+        for i, s in self.db.execute('SELECT ingredient_id, season FROM season'): out[i].add(s)
+        return dict(out)
+
+    def botanical(self, ingredient):
+        """[(part of the plant, substances)] that EFSA has on its list. No verdict about safety."""
+        return self.db.execute('SELECT part, substances FROM botanical WHERE ingredient_id = ? ORDER BY part', (ingredient,)).fetchall()
 
     def rows(self, query, *values):
         """The rows as dicts, for the pages that show where something comes from"""

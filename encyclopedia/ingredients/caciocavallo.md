@@ -6,6 +6,10 @@
 
 Italian cheese. [Wikipedia](https://en.wikipedia.org/wiki/Caciocavallo) · [Nederlands](https://nl.wikipedia.org/wiki/Caciocavallo) · [Wikidata Q293037](https://www.wikidata.org/wiki/Q293037)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

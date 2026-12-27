@@ -14,7 +14,7 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 - pregnant, very young, old or ill: not runny or raw ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx))
 - allergen: contains egg
-- white and yolk are no longer runny; most important for vulnerable people ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+- Duck egg: white and yolk are no longer runny; most important for vulnerable people ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 
 ## Nutrition per 100 g
 

@@ -2,16 +2,19 @@
 
 *alikruik*, fish. 
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains mollusc
-- cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- Periwinkle: cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 
 ## Goes with
 
 - **[smoked fish](../ingredients/smoked-fish.md)**: 3 of our 4 recipes with periwinkle have it, 306.2 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 3 of our 4 recipes with periwinkle have it, 58.6 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 3 of our 4 recipes with periwinkle have it, 32.8 times as often as by chance
 
 ## Cuisines that use it most

@@ -8,7 +8,7 @@ Strain of pepper (Capsicum). Latin: *Capsicum chinense ‘Habanero’*. [Wikiped
 
 ## What it weighs
 
-piece: about 45 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw"); decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
+decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
 
 ## Diet
 
@@ -19,8 +19,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[scent leaf](../ingredients/scent-leaf.md)**: 3 of our 31 recipes with habanero have it, 71.1 times as often as by chance
 - **[tequila](../ingredients/tequila.md)**: 4 of our 31 recipes with habanero have it, 52.7 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 12 of our 31 recipes with habanero have it, 16.9 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 6 of our 31 recipes with habanero have it, 15.1 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 9 of our 31 recipes with habanero have it, 15.0 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 5 of our 31 recipes with habanero have it, 14.8 times as often as by chance
 - **[shrimp](../ingredients/shrimp.md)**: 4 of our 31 recipes with habanero have it, 10.3 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 31 recipes with habanero have it, 6.3 times as often as by chance
 - **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 31 recipes with habanero have it, 6.1 times as often as by chance

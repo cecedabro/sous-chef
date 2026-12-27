@@ -44,11 +44,5 @@ Duck confit (conserved in rendered fat), canned (tinned; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 8110. A nutrient that is not listed is not known.
 
-## Footprint
-
-- 6.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Preserved duck"
-
-Averages with wide margins. RIVM asks not to use them to compare one food with another.
-
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

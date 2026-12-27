@@ -14,6 +14,10 @@ decilitre sliced: about 44 g ([USDA FoodData Central, SR Legacy 2018](../../data
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Taro: there is a risk, but we found no official rule yet. Look it up before you use it
+
 ## Goes with
 
 - **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); not in our own recipes

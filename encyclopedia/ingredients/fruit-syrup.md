@@ -6,10 +6,6 @@
 
 Concentrated fruit juices. [Wikipedia](https://en.wikipedia.org/wiki/Fruit_syrup) · [Wikidata Q5506416](https://www.wikidata.org/wiki/Q5506416)
 
-## What it weighs
-
-decilitre: about 141.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Fruit syrup").
-
 ## Goes with
 
 - **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -21,33 +17,33 @@ Fruit syrup (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 341 kcal |
-| Protein | 0 g |
-| Fat | 0 g |
-| Saturated fat | 0 g |
-| Carbohydrate | below 85.03 g |
-| Sugars | 53 g |
-| Fibre | 0.1 g |
-| Salt | below 0 g |
-| Calcium | 8 mg |
-| Iron | 0.04 mg |
-| Magnesium | 1 mg |
-| Potassium | 7 mg |
-| Zinc | 0.26 mg |
-| Selenium | 0.8 µg |
-| Vitamin A | below 0.2 µg |
-| Vitamin B1 (thiamin) | 0.033 mg |
-| Vitamin B2 (riboflavin) | 0.012 mg |
-| Vitamin B3 (niacin) | 0.012 mg |
-| Vitamin B6 | 0.001 mg |
-| Folate (vitamin B11) | 0 µg |
+| Energy | 249 kcal |
+| Protein | 0.6 g |
+| Fat | 0.1 g |
+| Saturated fat | 0.017 g |
+| Carbohydrate | 59.97 g |
+| Sugars | 59.97 g |
+| Fibre | 0.2 g |
+| Salt | 0.01 g |
+| Calcium | 18 mg |
+| Iron | 0.4 mg |
+| Magnesium | 11 mg |
+| Potassium | 117 mg |
+| Zinc | 0.14 mg |
+| Iodine | 1 µg |
+| Vitamin A | 5 µg |
+| Vitamin B1 (thiamin) | 0.019 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.03 mg |
+| Folate (vitamin B11) | 7 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 1.6 mg |
+| Vitamin C | 30.43 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.01 mg |
-| Vitamin K1 | 0.1 µg |
+| Vitamin E | 0.63 mg |
+| Vitamin K1 | 8 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 167953. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food S154000. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

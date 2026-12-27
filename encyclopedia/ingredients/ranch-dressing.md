@@ -10,6 +10,10 @@ Salad dressing. [Wikipedia](https://en.wikipedia.org/wiki/Ranch_dressing) · [Ne
 
 decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Salad dressing, ranch dressing, regular").
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain egg

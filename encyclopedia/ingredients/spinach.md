@@ -8,7 +8,7 @@ Species of plant. Latin: *Spinacia oleracea*. [Wikipedia](https://en.wikipedia.o
 
 ## What it weighs
 
-decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Spinach, raw"); cube: about 14 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Spinach, frozen"); leaf: about 10 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spinach, raw").
+decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Spinach, raw"); leaf: about 10 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spinach, raw").
 
 ## Diet
 
@@ -30,7 +30,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 56 recipes with spinach have it, 10.9 times as often as by chance
 - **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 56 recipes with spinach have it, 8.6 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 56 recipes with spinach have it, 8.4 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 5 of our 56 recipes with spinach have it, 7.0 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 56 recipes with spinach have it, 6.6 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 7 of our 56 recipes with spinach have it, 6.5 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 9 of our 56 recipes with spinach have it, 5.8 times as often as by chance
 - **[eggplant](../ingredients/eggplant.md)**: 3 of our 56 recipes with spinach have it, 5.8 times as often as by chance

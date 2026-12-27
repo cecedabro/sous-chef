@@ -14,6 +14,10 @@ decilitre diced: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Potato: cut off green parts and sprouts generously, they have more solanine ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/aardappelen.aspx))
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |

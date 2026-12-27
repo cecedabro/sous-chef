@@ -49,28 +49,27 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Nutrition per 100 g
 
-Sugar, icing (as-sold; same food).
+Sugars, powdered (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 393 kcal |
-| Protein | trace |
+| Energy | 389 kcal |
+| Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | 104.9 g |
-| Sugars | 103.8 g |
+| Carbohydrate | below 99.77 g |
+| Sugars | 97.81 g |
 | Fibre | 0 g |
-| Salt | below 0.03 g |
-| Calcium | 2 mg |
-| Iron | 0.5 mg |
-| Magnesium | trace |
-| Potassium | 11 mg |
-| Zinc | 0.1 mg |
-| Iodine | trace |
-| Selenium | trace |
-| Vitamin A | 0 µg |
+| Salt | below 0.005 g |
+| Calcium | 1 mg |
+| Iron | 0.06 mg |
+| Magnesium | 0 mg |
+| Potassium | 2 mg |
+| Zinc | 0.01 mg |
+| Selenium | 0.6 µg |
+| Vitamin A | below 0 µg |
 | Vitamin B1 (thiamin) | 0 mg |
-| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.019 mg |
 | Vitamin B3 (niacin) | 0 mg |
 | Vitamin B6 | 0 mg |
 | Folate (vitamin B11) | 0 µg |
@@ -78,8 +77,9 @@ Sugar, icing (as-sold; same food).
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-062. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169656. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

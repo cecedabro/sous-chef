@@ -6,10 +6,6 @@
 
 North American salad vinaigrette-type dressing. [Wikipedia](https://en.wikipedia.org/wiki/Italian_dressing) · [Wikidata Q1675036](https://www.wikidata.org/wiki/Q1675036)
 
-## What it weighs
-
-decilitre: about 99.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Salad dressing, italian dressing, commercial, regular").
-
 ## Safety
 
 - allergen: may contain egg
@@ -28,37 +24,37 @@ decilitre: about 99.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Nutrition per 100 g
 
-Salad dressing, italian dressing, commercial, regular (as-sold; same food).
+Italian dressing (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 240 kcal |
-| Protein | 0.41 g |
-| Fat | 21.12 g |
-| Saturated fat | 2.948 g |
-| Carbohydrate | below 12.12 g |
-| Sugars | 10.77 g |
-| Fibre | 0 g |
-| Salt | below 2.4825 g |
-| Calcium | 13 mg |
-| Iron | 0.26 mg |
-| Magnesium | 5 mg |
-| Potassium | 84 mg |
-| Zinc | 0.07 mg |
-| Selenium | 2 µg |
-| Vitamin A | below 3.7 µg |
-| Vitamin B1 (thiamin) | 0.02 mg |
-| Vitamin B2 (riboflavin) | 0 mg |
-| Vitamin B3 (niacin) | 0.131 mg |
-| Vitamin B6 | 0.064 mg |
-| Folate (vitamin B11) | 0 µg |
+| Energy | 547 kcal |
+| Protein | 0.075 g |
+| Fat | 59.4 g |
+| Saturated fat | 7.2 g |
+| Carbohydrate | 0.5 g |
+| Sugars | 0.5 g |
+| Fibre | 0.351 g |
+| Salt | 1.558 g |
+| Calcium | 4.8 mg |
+| Iron | 0.2 mg |
+| Magnesium | 3.1 mg |
+| Potassium | 68 mg |
+| Zinc | 0.09 mg |
+| Iodine | 0 µg |
+| Vitamin A | 24 µg |
+| Vitamin B1 (thiamin) | 0.002 mg |
+| Vitamin B2 (riboflavin) | 0.001 mg |
+| Vitamin B3 (niacin) | 0.007 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 1 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 0.4 mg |
+| Vitamin C | 0.2 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 2.19 mg |
-| Vitamin K1 | 56 µg |
+| Vitamin E | 12.022 mg |
+| Vitamin K1 | 35 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171019. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food X359912. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

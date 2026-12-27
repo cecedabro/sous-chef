@@ -51,11 +51,6 @@ Cream grading aside, if you want to know exactly how much fat is in your cream, 
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cream), CC BY-SA 4.0.
 
-## Instead of it
-
-- **[shortening](../ingredients/shortening.md)**: "Creams with a high fat content can be easily diluted with milk to substitute for a lower-fat cream." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cream))
-- **[milk](../ingredients/milk.md)**: "Creams with a high fat content can be easily diluted with milk to substitute for a lower-fat cream." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cream))
-
 ## Cuisines that use it most
 
 - [french](../cuisines/french.md): in 3 of 77 recipes

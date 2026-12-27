@@ -8,40 +8,42 @@ Type of beer. [Wikipedia](https://en.wikipedia.org/wiki/Lager) · [Nederlands](h
 
 ## Safety
 
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
 - allergen: contains gluten
 
 ## Nutrition per 100 g
 
-Lager, standard (as-sold; same food).
+Light beer (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 24 kcal |
-| Protein | 0.3 g |
-| Fat | trace |
-| Saturated fat | trace |
-| Carbohydrate | trace |
-| Sugars | trace |
-| Fibre | trace |
-| Salt | below 0.0175 g |
-| Calcium | 5 mg |
-| Iron | trace |
-| Magnesium | 7 mg |
-| Potassium | 39 mg |
-| Zinc | trace |
-| Selenium | trace |
-| Vitamin A | trace |
-| Vitamin B1 (thiamin) | trace |
-| Vitamin B2 (riboflavin) | 0.04 mg |
-| Vitamin B3 (niacin) | 0.7 mg |
-| Vitamin B6 | 0.06 mg |
-| Folate (vitamin B11) | 12 µg |
-| Vitamin B12 | trace |
+| Energy | 27 kcal |
+| Protein | 0.422 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 2.2 g |
+| Sugars | 0.1 g |
+| Fibre | 0 g |
+| Salt | 0.0038 g |
+| Calcium | 5.2 mg |
+| Iron | 0.0049 mg |
+| Magnesium | 8.6 mg |
+| Potassium | 53.6 mg |
+| Zinc | 0.0009 mg |
+| Iodine | 0.30223 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.003 mg |
+| Vitamin B2 (riboflavin) | 0.034 mg |
+| Vitamin B3 (niacin) | 1.36 mg |
+| Vitamin B6 | 0.061 mg |
+| Folate (vitamin B11) | 8.4 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
-| Vitamin K1 | trace |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-749. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food P1A4000. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

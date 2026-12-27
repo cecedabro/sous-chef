@@ -42,6 +42,8 @@ class Dossier:
     elsewhere: list = field(default_factory=list)
     recipes: list = field(default_factory=list)        # ids, the simplest first
     claims: list = field(default_factory=list)
+    seasons: list = field(default_factory=list)        # spring, summer ...; empty = not known
+    substances: list = field(default_factory=list)     # [(part, substances)]: on the list of EFSA, no verdict
 
 
 def nutrient_rows(k, nutrition, daily):
@@ -88,4 +90,6 @@ def dossier(book, i, daily):
         elsewhere=k.elsewhere(i),
         recipes=sorted(k.used_in.get(i, ()), key=lambda r: (len(k.recipes[r]), r)),
         claims=k.claims(i),
+        seasons=[s for s in ('spring', 'summer', 'autumn', 'winter') if s in k.seasons.get(i, ())],
+        substances=k.botanical(i),
     )

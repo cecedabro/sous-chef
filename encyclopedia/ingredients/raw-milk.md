@@ -10,43 +10,48 @@ Milk that has not been pasteurized, a process of heating liquid foods to kill pa
 
 decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Milk, unspecified").
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
+- Raw milk: there is a risk, but we found no official rule yet. Look it up before you use it
 
 ## Nutrition per 100 g
 
-Milk, semi-skimmed (average) (as-sold; borrowed from milk).
+Certified raw milk, min. 3.5 % fat (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 47.5 kcal |
-| Protein | 3.46 g |
-| Fat | 1.55 g |
-| Saturated fat | 0.98 g |
-| Carbohydrate | 4.97 g |
-| Sugars | 4.91 g |
+| Energy | 67 kcal |
+| Protein | 3.262 g |
+| Fat | 3.78 g |
+| Saturated fat | 2.3445 g |
+| Carbohydrate | 4.716 g |
+| Sugars | 4.716 g |
 | Fibre | 0 g |
-| Salt | 0.087 g |
-| Calcium | 121 mg |
-| Iron | 0.041 mg |
-| Magnesium | 10.7 mg |
-| Potassium | 158 mg |
-| Zinc | 0.41 mg |
-| Iodine | 23.9 µg |
-| Selenium | 2.45 µg |
-| Vitamin A | 9.88 µg |
-| Vitamin B1 (thiamin) | 0.022 mg |
-| Vitamin B2 (riboflavin) | 0.23 mg |
-| Vitamin B3 (niacin) | 0.096 mg |
-| Vitamin B6 | 0.031 mg |
-| Vitamin B12 | 0.18 µg |
-| Vitamin C | 0.99 mg |
-| Vitamin D | 0.12 µg |
-| Vitamin E | 0.049 mg |
-| Vitamin K1 | 0.11 µg |
+| Salt | 0.12 g |
+| Calcium | 120 mg |
+| Iron | 0.046 mg |
+| Magnesium | 12 mg |
+| Potassium | 157 mg |
+| Zinc | 0.38 mg |
+| Iodine | 11.7 µg |
+| Vitamin A | 94 µg |
+| Vitamin B1 (thiamin) | 0.037 mg |
+| Vitamin B2 (riboflavin) | 0.18 mg |
+| Vitamin B3 (niacin) | 0.09 mg |
+| Vitamin B6 | 0.039 mg |
+| Folate (vitamin B11) | 6.7 µg |
+| Vitamin B12 | 0.36 µg |
+| Vitamin C | 2.13 mg |
+| Vitamin D | 0.074 µg |
+| Vitamin E | 0.0837 mg |
+| Vitamin K1 | 0.243 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19033. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food M112300. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

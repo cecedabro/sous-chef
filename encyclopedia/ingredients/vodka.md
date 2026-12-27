@@ -10,6 +10,10 @@ Distilled alcoholic beverage. [Wikipedia](https://en.wikipedia.org/wiki/Vodka) Â
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
+
 ## Goes with
 
 - **[crÃ¨me de menthe](../ingredients/creme-de-menthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes

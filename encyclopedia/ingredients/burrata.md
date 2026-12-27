@@ -6,6 +6,10 @@
 
 Italian cheese. [Wikipedia](https://en.wikipedia.org/wiki/Burrata) · [Nederlands](https://nl.wikipedia.org/wiki/Burrata) · [Wikidata Q543512](https://www.wikidata.org/wiki/Q543512)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

@@ -15,13 +15,6 @@ def amount(v): return 'trace' if v[3] == 'trace' else f"{'below ' if v[3] else '
 def page(title): return re.sub(r'[ ()?%]', lambda m: {' ': '_', '(': '%28', ')': '%29', '?': '%3F', '%': '%25'}[m[0]], title)      # the title of a Wikipedia article in a link
 def table(head, rows): return '\n'.join(['| ' + ' | '.join(head) + ' |', '|' + '---|' * len(head), *('| ' + ' | '.join(str(c) for c in r) + ' |' for r in rows)])
 
-def care_text(rule):
-    """A safety rule in one sentence"""
-    if 'sign' in rule or 'text' in rule: return rule.get('sign') or rule['text']
-    if 'danger' in rule: return f"mistaken for {rule['danger']}. {rule.get('tell', '')}"
-    if 'freeze' in rule: return f"eaten raw: frozen first, {rule['freeze']}"
-    return f"dried: soak {rule['soak_hours']} hours, new water, boil {rule['boil_minutes']} minutes"
-
 def first_part(text, most=700):
     """Whole paragraphs of a long text, as many as fit. Without links and headings."""
     text = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', text); out = ''
@@ -84,8 +77,7 @@ class Encyclopedia:
 
     def care(self, i):
         """What to watch out for: our safety rules and the allergens, each with its official source"""
-        rules = [r for kind in ('cook_through', 'boil_dried', 'raw_fish', 'look_alike', 'needs_heat') for r in self.safety.find(kind, i)]
-        return questions.what_is(self.k, self.safety, i)[1:] + [questions.Finding('ok', care_text(r), self.safety.cite(r)) for r in rules]
+        return questions.what_is(self.k, self.safety, i)[1:] + [questions.Finding('ok', text[0].upper() + text[1:], cited) for text, cited in self.safety.advice(i, heat=False)]
 
     def ingredient(self, i):
         k = self.k; out = [f'# {k.names[i]}', '', f'*{self.k.dutch[i]}*, {self.k.group[i]}. ' + ('Family: ' + ' → '.join(k.names[x] for x in k.family(i)) + '.' if len(k.family(i)) > 1 else '')]

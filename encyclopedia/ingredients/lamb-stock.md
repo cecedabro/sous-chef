@@ -2,6 +2,10 @@
 
 *lamsbouillon*, stock and soup. Family: lamb stock → stock.
 
+## Safety
+
+- allergen: may contain celery
+
 ## Nutrition per 100 g
 
 Broth or stock, meat and vegetables, dehydrated and reconstituted (as-sold; borrowed from stock).

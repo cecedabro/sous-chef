@@ -36,3 +36,14 @@ bfr-pa-herbs:
   {who: BfR, title: "Opinion 017/2019, pyrrolizidine alkaloids in spices and herbs", kind: official advice, read: 2026-12-26, url: "https://www.bfr.bund.de/cm/349/pyrrolizidine-alkaloid-levels-in-dried-and-deep-frozen-spices-and-herbs-too-high.pdf"}
 ages-pa:
   {who: AGES, title: "Pyrrolizidine alkaloids", kind: official advice, read: 2026-12-26, url: "https://www.ages.at/en/human/nutrition-food/residues-contaminants-from-a-to-z/pyrrolizidine-alkaloids"}
+vc-pregnant:
+  {who: Voedingscentrum, title: "Voedingsadviezen voor zwangeren (04/2026)", kind: official advice, read: 2026-12-27, url: "https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf"}
+rivm-honey:
+  {who: RIVM, title: "Baby eet honing, is er een risico op infantiel botulisme?", kind: official advice, read: 2026-12-27, url: "https://www.rivm.nl/baby-eet-honing-is-er-risico-op-infantiel-botulisme"}
+vc-potato:
+  {who: Voedingscentrum, title: "Aardappelen", kind: official advice, read: 2026-12-27, url: "https://www.voedingscentrum.nl/encyclopedie/aardappelen.aspx"}
+efsa-apricot:
+  {who: EFSA, title: "Apricot kernels pose risk of cyanide poisoning", kind: official advice, read: 2026-12-27, url: "https://www.efsa.europa.eu/en/press/news/160427"}
+# Not European: we found no Dutch or European advice for cooks about these two.
+fsanz-cassava:
+  {why_not_european: "found no Dutch or European advice for cooks", who: FSANZ (Australia and New Zealand), title: "Cassava and bamboo shoots", kind: official advice, read: 2026-12-27, url: "https://www.foodstandards.gov.au/consumer/chemicals/cassava"}

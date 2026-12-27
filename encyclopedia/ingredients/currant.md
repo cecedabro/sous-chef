@@ -56,32 +56,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Currants (as-sold; same food).
+Currant (grape dried) (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 267 kcal |
-| Protein | 2.3 g |
-| Fat | 0.4 g |
-| Carbohydrate | 67.8 g |
-| Sugars | 67.8 g |
-| Salt | below 0.035 g |
-| Calcium | 93 mg |
-| Iron | 1.3 mg |
-| Magnesium | 30 mg |
-| Potassium | 720 mg |
-| Zinc | 0.3 mg |
-| Vitamin A | 1 µg |
-| Vitamin B1 (thiamin) | 0.16 mg |
-| Vitamin B2 (riboflavin) | 0.05 mg |
-| Vitamin B3 (niacin) | 0.9 mg |
-| Vitamin B6 | 0.23 mg |
-| Folate (vitamin B11) | 4 µg |
+| Energy | 309 kcal |
+| Protein | 2.2 g |
+| Fat | 1 g |
+| Saturated fat | 0.2 g |
+| Carbohydrate | 67.512 g |
+| Sugars | 66.62 g |
+| Fibre | 5.4 g |
+| Salt | 0.0249 g |
+| Calcium | 69.8 mg |
+| Iron | 1.88 mg |
+| Magnesium | 34.8 mg |
+| Potassium | 837.9 mg |
+| Zinc | 0.31 mg |
+| Iodine | 3 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.11 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.7 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 49.4 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | trace |
+| Vitamin C | 1 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 0.29 mg |
+| Vitamin K1 | 4 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-074. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F840300. A nutrient that is not listed is not known.
 
 ## Recipes (18)
 

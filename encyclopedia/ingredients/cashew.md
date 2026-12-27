@@ -8,7 +8,7 @@ Species of plant. Latin: *Anacardium occidentale*. [Wikipedia](https://en.wikipe
 
 ## What it weighs
 
-decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cashew nuts"); piece: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cashew nuts"); decilitre halves: about 57.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Nuts, cashew nuts, dry roasted, without salt added").
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cashew nuts"); piece: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cashew nuts").
 
 ## Diet
 

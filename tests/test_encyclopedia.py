@@ -29,7 +29,7 @@ class Nutrition(unittest.TestCase):
     def test_one_table_per_profile(self):
         for i in K.names:
             n = K.nutrition(i)
-            if n: self.assertEqual({'no:': 'norwegian-food-table', 'uk:': 'cofid', 'ch:': 'swiss-food-table', 'se:': 'swedish-food-table', 'us:': 'usda-sr-legacy'}.get(n.code[:3], 'ciqual'), n.source, i)
+            if n: self.assertEqual({'no:': 'norwegian-food-table', 'uk:': 'cofid', 'ch:': 'swiss-food-table', 'se:': 'swedish-food-table', 'us:': 'usda-sr-legacy', 'de:': 'german-food-table'}.get(n.code[:3], 'ciqual'), n.source, i)
     def test_norway(self):
         v = dict(K.db.execute("SELECT nutrient, amount FROM nutrition_value WHERE code = 'no:06.042'")); self.assertEqual(K.db.execute("SELECT name_en FROM nutrition_food WHERE code = 'no:06.042'").fetchone()[0], 'Onion, Norwegian, raw')
         self.assertEqual([(u, g) for u, g, *_ in K.portions('onion') if u == 'piece'], [('piece', 160)]); self.assertEqual(K.portions('garlic')[0][:2], ('clove', 3)); self.assertLess(v['protein'], 3)

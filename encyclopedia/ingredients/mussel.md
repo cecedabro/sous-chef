@@ -14,7 +14,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains mollusc
-- the shell opens; throw closed ones away ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+- Mussel: the shell opens; throw closed ones away ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 
 ## Goes with
 
@@ -33,7 +33,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Choosing and keeping
 
-Mussels must generally be purchased, stored, and cooked alive in the shell to prevent spoilage.***' When selecting mussels, look for those with intact shells that are either closed firmly or that close when the mussel is tapped. Avoid and discard any that smell bad or that do not close. You should also discard those that are particularly light (likely hollow) or particularly heavy (likely full of sand). Store live mussels wrapped in a damp sack or cloth and in the fridge at 32°–35°F (0°–2°C).***' Do not submerge the mussels or store them in a sealed container, which can cause them to suffocate. Cook mussels as soon as possible, since they will degrade in quality and die with prolonged storage.
+Mussels must generally be purchased, stored, and cooked alive in the shell to prevent spoilage.**' When selecting mussels, look for those with intact shells that are either closed firmly or that close when the mussel is tapped. Avoid and discard any that smell bad or that do not close. You should also discard those that are particularly light (likely hollow) or particularly heavy (likely full of sand). Store live mussels wrapped in a damp sack or cloth and in the fridge at 32°–35°F (0°–2°C).**' Do not submerge the mussels or store them in a sealed container, which can cause them to suffocate. Cook mussels as soon as possible, since they will degrade in quality and die with prolonged storage.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mussel), CC BY-SA 4.0.
 

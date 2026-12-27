@@ -1,6 +1,6 @@
 # smoked ham
 
-*rookham gerookt*, meat. Family: smoked ham → ham → pork.
+*gerookte ham*, meat. Family: smoked ham → ham → pork.
 
 ## Safety
 

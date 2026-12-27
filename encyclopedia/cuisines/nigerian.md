@@ -19,7 +19,7 @@ Counted in our own 152 open recipes, so this shows what those cooks do, not a wh
 - [stockfish](../ingredients/stockfish.md): in 5 recipes, 20.1 times as often as in all recipes
 - [yam](../ingredients/yam.md): in 10 recipes, 18.6 times as often as in all recipes
 - [utazi leaf](../ingredients/utazi-leaf.md): in 3 recipes, 18.1 times as often as in all recipes
-- [crayfish](../ingredients/crayfish.md): in 33 recipes, 17.0 times as often as in all recipes
+- [ground crayfish](../ingredients/ground-crayfish.md): in 30 recipes, 18.1 times as often as in all recipes
 - [dried fish](../ingredients/dried-fish.md): in 6 recipes, 16.1 times as often as in all recipes
 - [cassava flour](../ingredients/cassava-flour.md): in 5 recipes, 15.1 times as often as in all recipes
 - [palm oil](../ingredients/palm-oil.md): in 44 recipes, 15.0 times as often as in all recipes

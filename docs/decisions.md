@@ -76,6 +76,10 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 69 | 2026-12-27 | "Plan this dish": a few dishes, one shopping list with the amount for each dish | The biggest thing the home cook missed | Proposed |
 | 70 | 2026-12-27 | An allergen counts when it is in any choice of a line, "often in it", or in the title | Leaving out a dish too many is better than one too few | Proposed |
 | 71 | 2026-12-27 | Lists of what must not be linked (`never-*.csv`), each with a reason | A script that runs again must not bring back a mistake that somebody corrected | Proposed |
+| 72 | 2026-12-27 | Three more sources: the German food table, the season calendar of the EU, the plant list of EFSA | More ingredients with their own numbers, all from Europe, all free to use | Proposed |
+| 73 | 2026-12-27 | Dry, cooked and tinned are counted apart | A tin of chickpeas was counted as dry chickpeas: three times too much | Proposed |
+| 74 | 2026-12-27 | With "pregnant or vulnerable" on, the app never proposes liver, tuna, mackerel or alcohol, and says why on their page | Advice of the Voedingscentrum | Proposed |
+| 75 | 2026-12-27 | One safety source from outside Europe: cassava and bamboo shoots, from Australia and New Zealand | We found no Dutch or European advice for cooks, and saying nothing is worse. Its card says so | Proposed |
 
 ## Still open
 

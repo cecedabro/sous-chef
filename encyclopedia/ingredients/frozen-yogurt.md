@@ -6,6 +6,10 @@
 
 Frozen dessert. [Wikipedia](https://en.wikipedia.org/wiki/Frozen_yogurt) · [Nederlands](https://nl.wikipedia.org/wiki/Yoghurtijs) · [Wikidata Q13319](https://www.wikidata.org/wiki/Q13319)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

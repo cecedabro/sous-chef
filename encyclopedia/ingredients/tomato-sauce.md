@@ -50,36 +50,37 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Nutrition per 100 g
 
-Tomato sauce, homemade (as-sold; same food).
+Tomato sauce of fresh tomatoes (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 89 kcal |
-| Protein | 2.2 g |
-| Fat | 5.5 g |
-| Saturated fat | 1.8 g |
-| Carbohydrate | 8.6 g |
-| Sugars | 4 g |
-| Salt | below 0.85 g |
-| Calcium | 19 mg |
-| Iron | 0.6 mg |
-| Magnesium | 10 mg |
-| Potassium | 280 mg |
-| Zinc | 0.3 mg |
-| Iodine | 5 µg |
-| Selenium | 1 µg |
-| Vitamin A | 204 µg |
-| Vitamin B1 (thiamin) | 0.11 mg |
-| Vitamin B2 (riboflavin) | 0.02 mg |
-| Vitamin B3 (niacin) | 1.2 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (vitamin B11) | 9 µg |
+| Energy | 111 kcal |
+| Protein | 1.004 g |
+| Fat | 9.46 g |
+| Saturated fat | 0.69 g |
+| Carbohydrate | 4.39 g |
+| Sugars | 4.39 g |
+| Fibre | 1.4 g |
+| Salt | 0.275 g |
+| Calcium | 11 mg |
+| Iron | 0.2 mg |
+| Magnesium | 12 mg |
+| Potassium | 264 mg |
+| Zinc | 0.15 mg |
+| Iodine | 2 µg |
+| Vitamin A | 85 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.014 mg |
+| Vitamin B3 (niacin) | 0.498 mg |
+| Vitamin B6 | 0.06 mg |
+| Folate (vitamin B11) | 16 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 8 mg |
-| Vitamin D | 0.3 µg |
-| Vitamin E | 1.47 mg |
+| Vitamin C | 18.482 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 2.172 mg |
+| Vitamin K1 | 16 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 50-1173. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food X321263. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

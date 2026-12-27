@@ -92,12 +92,6 @@ Tomato purée (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.080. A nutrient that is not listed is not known.
 
-## Footprint
-
-- 0.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tomato puree, canned"
-
-Averages with wide margins. RIVM asks not to use them to compare one food with another.
-
 ## Recipes (23)
 
 - [Spaghetti Sauce](../../catalogue/recipes/s/spaghetti-sauce.md)

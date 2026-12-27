@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Egg, raw"); piece: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Egg, raw"); piece large: about 50 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Egg, whole, raw, fresh"); piece medium: about 44 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Egg, whole, raw, fresh"); piece small: about 38 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Egg, whole, raw, fresh").
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Egg, raw"); piece: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Egg, raw"); piece small: about 38 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Egg, whole, raw, fresh").
 
 ## Diet
 
@@ -14,7 +14,7 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 - pregnant, very young, old or ill: not runny or raw ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx))
 - allergen: contains egg
-- white and yolk are no longer runny; most important for vulnerable people ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+- Egg: white and yolk are no longer runny; most important for vulnerable people ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 
 ## Goes with
 
@@ -41,8 +41,6 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Egg), CC BY
 ## Instead of it
 
 - **[tofu](../ingredients/tofu.md)**: "Tofu plus seasonings are often used as a substitute for scrambled eggs." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Egg))
-- **[seasoned salt](../ingredients/seasoned-salt.md)**: "Tofu plus seasonings are often used as a substitute for scrambled eggs." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Egg))
-- **[egg white](../ingredients/egg-white.md)**: "If you want the foaming properties of egg whites, aquafaba is a reasonable substitute." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Egg))
 
 ## Cuisines that use it most
 

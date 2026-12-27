@@ -8,6 +8,7 @@ Korean fermented soybean paste. [Wikipedia](https://en.wikipedia.org/wiki/Doenja
 
 ## Safety
 
+- allergen: may contain gluten
 - allergen: contains soy
 
 ## Nutrition per 100 g

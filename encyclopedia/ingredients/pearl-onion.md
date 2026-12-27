@@ -39,37 +39,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Onion, raw (raw; the closest food in the table).
+Pearl onion raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 39 kcal |
-| Protein | 1.1 g |
-| Fat | 0.62 g |
-| Saturated fat | 0.2 g |
-| Carbohydrate | 6.25 g |
-| Sugars | 4.8 g |
-| Fibre | 1.7 g |
-| Salt | 0.098 g |
+| Energy | 34 kcal |
+| Protein | 1.156 g |
+| Fat | 0.15 g |
+| Saturated fat | 0.024 g |
+| Carbohydrate | 6.01 g |
+| Sugars | 6.01 g |
+| Fibre | 1.4 g |
+| Salt | 0.022 g |
 | Calcium | 25 mg |
-| Iron | 0.00019 mg |
-| Magnesium | 9 mg |
-| Potassium | 190 mg |
-| Zinc | 0.23 mg |
-| Iodine | below 10 µg |
-| Selenium | 2.3 µg |
-| Vitamin A | 2.08 µg |
-| Vitamin B1 (thiamin) | below 0.05 mg |
-| Vitamin B2 (riboflavin) | below 0.05 mg |
-| Vitamin B3 (niacin) | below 0.05 mg |
-| Vitamin B6 | 0.1 mg |
+| Iron | 0.685 mg |
+| Magnesium | 10 mg |
+| Potassium | 174 mg |
+| Zinc | 0.21 mg |
+| Iodine | 2 µg |
+| Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | 0.06 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.3 mg |
+| Vitamin B6 | 0.0677 mg |
+| Folate (vitamin B11) | 15 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 3.9 mg |
+| Vitamin C | 7.4 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.02 mg |
-| Vitamin K1 | 0.35 µg |
+| Vitamin E | 0.04 mg |
+| Vitamin K1 | 0.4 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20034. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G484100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

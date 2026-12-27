@@ -6,6 +6,10 @@
 
 Sea vegetable. Latin: *Sargassum fusiforme*. [Wikipedia](https://en.wikipedia.org/wiki/Hijiki) · [Wikidata Q1204264](https://www.wikidata.org/wiki/Q1204264)
 
+## Safety
+
+- Hijiki: there is a risk, but we found no official rule yet. Look it up before you use it
+
 ## Nutrition per 100 g
 
 Seaweed, wakame, raw (raw; borrowed from seaweed).

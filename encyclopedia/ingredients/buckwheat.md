@@ -22,32 +22,36 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Buckwheat),
 
 ## Nutrition per 100 g
 
-Buckwheat, groats (as-sold; same food).
+Buckwheat raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 364 kcal |
-| Protein | 8.1 g |
-| Fat | 1.5 g |
-| Carbohydrate | 84.9 g |
-| Sugars | 0.4 g |
-| Salt | below 0.0025 g |
-| Calcium | 12 mg |
-| Iron | 2 mg |
-| Magnesium | 48 mg |
-| Potassium | 220 mg |
-| Zinc | 2.6 mg |
-| Selenium | 9 µg |
-| Vitamin B1 (thiamin) | 0.28 mg |
-| Vitamin B2 (riboflavin) | 0.07 mg |
-| Vitamin B3 (niacin) | 2.8 mg |
-| Vitamin B6 | 0.4 mg |
+| Energy | 339 kcal |
+| Protein | 13.05 g |
+| Fat | 3.13 g |
+| Saturated fat | 0.534 g |
+| Carbohydrate | 61.86 g |
+| Sugars | 1.05096 g |
+| Fibre | 5.53 g |
+| Salt | 0.0008 g |
+| Calcium | 14.3 mg |
+| Iron | 2.7381 mg |
+| Magnesium | 200 mg |
+| Potassium | 447.5 mg |
+| Zinc | 2.9027 mg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.678795 mg |
+| Vitamin B2 (riboflavin) | 0.107637 mg |
+| Vitamin B3 (niacin) | 3.1 mg |
+| Vitamin B6 | 0.58 mg |
+| Folate (vitamin B11) | 43.5 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 0 mg |
+| Vitamin C | trace |
 | Vitamin D | 0 µg |
-| Vitamin E | trace |
+| Vitamin E | 0.25 mg |
+| Vitamin K1 | 1.187 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-006. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food C322000. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

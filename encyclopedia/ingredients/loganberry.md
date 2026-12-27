@@ -12,22 +12,24 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Loganberries, raw (raw; same food).
+Loganberry raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 17 kcal |
+| Energy | 36 kcal |
 | Protein | 1.1 g |
-| Fat | trace |
+| Fat | 0.3 g |
+| Saturated fat | 0.01 g |
 | Carbohydrate | 3.4 g |
 | Sugars | 3.4 g |
-| Salt | below 0.0075 g |
+| Fibre | 4.7 g |
+| Salt | 0.008 g |
 | Calcium | 35 mg |
 | Iron | 1.4 mg |
 | Magnesium | 25 mg |
 | Potassium | 260 mg |
 | Zinc | 0.3 mg |
-| Selenium | trace |
+| Iodine | 0.21 µg |
 | Vitamin A | 1 µg |
 | Vitamin B1 (thiamin) | 0.03 mg |
 | Vitamin B2 (riboflavin) | 0.05 mg |
@@ -37,9 +39,10 @@ Loganberries, raw (raw; same food).
 | Vitamin B12 | 0 µg |
 | Vitamin C | 35 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.48 mg |
+| Vitamin E | 0.79 mg |
+| Vitamin K1 | 9 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-133. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F306100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

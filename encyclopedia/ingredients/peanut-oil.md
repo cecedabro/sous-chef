@@ -21,8 +21,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## Goes with
 
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 36 recipes with peanut oil have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 36 recipes with peanut oil have it, 10.2 times as often as by chance
 - **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 36 recipes with peanut oil have it, 9.0 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 4 of our 36 recipes with peanut oil have it, 8.7 times as often as by chance
 - **[cornmeal](../ingredients/cornmeal.md)**: 4 of our 36 recipes with peanut oil have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[palm oil](../ingredients/palm-oil.md)**: 5 of our 36 recipes with peanut oil have it, 7.2 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 36 recipes with peanut oil have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)

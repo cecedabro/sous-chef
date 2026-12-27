@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-decilitre: about 20 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chicory, raw"); decilitre chopped: about 21.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Endive, raw").
+decilitre: about 20 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chicory, raw").
 
 ## Diet
 
@@ -81,7 +81,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 ## Footprint
 
-- 0.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Endive raw"
+- 0.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Chicory raw"
 - 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Chicory, raw"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.

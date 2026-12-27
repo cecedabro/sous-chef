@@ -2,6 +2,10 @@
 
 *kippencrèmesoep*, stock and soup. 
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten
@@ -29,37 +33,37 @@
 
 ## Nutrition per 100 g
 
-Soup, chicken, cream of, canned (tinned; same food).
+Cream of chicken soup (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 58 kcal |
-| Protein | 1.7 g |
-| Fat | 3.8 g |
-| Saturated fat | 0.6 g |
-| Carbohydrate | 4.5 g |
-| Sugars | 1.1 g |
-| Fibre | trace |
-| Salt | below 0.6 g |
-| Calcium | 27 mg |
-| Iron | 0.4 mg |
-| Magnesium | 5 mg |
-| Potassium | 41 mg |
-| Zinc | 0.3 mg |
-| Iodine | 2 µg |
-| Selenium | trace |
-| Vitamin A | 42 µg |
-| Vitamin B1 (thiamin) | 0.01 mg |
-| Vitamin B2 (riboflavin) | 0.03 mg |
-| Vitamin B3 (niacin) | 0.2 mg |
-| Vitamin B6 | 0.01 mg |
-| Folate (vitamin B11) | 1 µg |
-| Vitamin B12 | trace |
-| Vitamin C | 0 mg |
-| Vitamin D | trace |
-| Vitamin E | 0.55 mg |
+| Energy | 109 kcal |
+| Protein | 8.2 g |
+| Fat | 7.8 g |
+| Saturated fat | 3.1 g |
+| Carbohydrate | 1.53 g |
+| Sugars | 0.108 g |
+| Fibre | 0.1 g |
+| Salt | 0.62 g |
+| Calcium | 12 mg |
+| Iron | 0.6 mg |
+| Magnesium | 7 mg |
+| Potassium | 51 mg |
+| Zinc | 0.69 mg |
+| Iodine | 3 µg |
+| Vitamin A | 44 µg |
+| Vitamin B1 (thiamin) | 0.026 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 2.5 mg |
+| Vitamin B6 | 0.12 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 0.2 µg |
+| Vitamin C | 0.9 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.35 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-695. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food X458143. A nutrient that is not listed is not known.
 
 ## Recipes (6)
 

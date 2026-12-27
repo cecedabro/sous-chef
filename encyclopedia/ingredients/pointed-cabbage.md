@@ -24,37 +24,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Cabbage, white, Norwegian, raw (raw; borrowed from cabbage).
+Pointed cabbage raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 27 kcal |
-| Protein | 1.2 g |
-| Fat | 0 g |
-| Saturated fat | 0 g |
-| Carbohydrate | 4.5 g |
-| Sugars | 4.5 g |
-| Fibre | 2 g |
-| Salt | 0 g |
-| Calcium | 48 mg |
-| Iron | 0.2 mg |
-| Magnesium | 12 mg |
-| Potassium | 250 mg |
-| Zinc | 0.1 mg |
-| Iodine | 0 µg |
-| Selenium | 0 µg |
-| Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0.04 mg |
-| Vitamin B2 (riboflavin) | 0.08 mg |
-| Vitamin B3 (niacin) | 0.2 mg |
-| Vitamin B6 | 0.15 mg |
-| Folate (vitamin B11) | 23 µg |
+| Energy | 31 kcal |
+| Protein | 1.21 g |
+| Fat | 0.18 g |
+| Saturated fat | 0.022 g |
+| Carbohydrate | 4.54 g |
+| Sugars | 4.4 g |
+| Fibre | 3 g |
+| Salt | 0.045 g |
+| Calcium | 47 mg |
+| Iron | 0.56 mg |
+| Magnesium | 15 mg |
+| Potassium | 246 mg |
+| Zinc | 0.18 mg |
+| Iodine | 2 µg |
+| Vitamin A | 8 µg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.3 mg |
+| Vitamin B6 | 0.095 mg |
+| Folate (vitamin B11) | 57 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 14 mg |
+| Vitamin C | 46 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0 mg |
+| Vitamin E | 0.293 mg |
+| Vitamin K1 | 90 µg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.037. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G344100. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

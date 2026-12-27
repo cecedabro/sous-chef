@@ -62,9 +62,10 @@ sqlite3 data/knowledge.db "SELECT what, says, source_id, record, url, how FROM c
 |---|---|---|
 | [ciqual](sources/ciqual/source.yaml), France | Measured | Nutrition, first choice |
 | [norwegian-food-table](sources/norwegian-food-table/source.yaml) | Measured | Nutrition, second choice. Also what a piece, a clove or a spoon weighs |
-| [cofid](sources/cofid/source.yaml), Britain | Measured | Nutrition, third choice |
-| [swiss-food-table](sources/swiss-food-table/source.yaml) | Measured | Nutrition, fourth choice |
-| [swedish-food-table](sources/swedish-food-table/source.yaml) | Measured | Nutrition, fifth choice |
+| [german-food-table](sources/german-food-table/source.yaml) | Measured and calculated | Nutrition, third choice. The biggest one; per number it says how it was found |
+| [cofid](sources/cofid/source.yaml), Britain | Measured | Nutrition, fourth choice |
+| [swiss-food-table](sources/swiss-food-table/source.yaml) | Measured | Nutrition, fifth choice |
+| [swedish-food-table](sources/swedish-food-table/source.yaml) | Measured | Nutrition, sixth choice |
 | [usda-sr-legacy](sources/usda-sr-legacy/source.yaml), America | Measured | Nutrition, **only when no European table has it**. Also weights of pieces and cups |
 | [dutch-taste-database](sources/dutch-taste-database/source.yaml) | Measured | Taste of 627 foods by a trained panel |
 | [rivm-footprint](sources/rivm-footprint/source.yaml), Netherlands | Calculated | Greenhouse gas, land and water per kilo |
@@ -73,6 +74,8 @@ sqlite3 data/knowledge.db "SELECT what, says, source_id, record, url, how FROM c
 | [wikibooks](sources/wikibooks/source.yaml) | Written | 3,699 recipes, and what the cookbook says about choosing, keeping and replacing. Texts in [catalogue/](../catalogue/README.md) |
 | [wikipedia-food](sources/wikipedia-food/source.yaml) | Written | Spice mixes, flavour bases, wild plants |
 | [wikidata](sources/wikidata/source.yaml) | Written | What it is, Latin name, a check of our Dutch name, and its number in eight other databases |
+| [eu-season-calendar](sources/eu-season-calendar/source.yaml) | Written | Which fruit and vegetables are in season here, per season |
+| [efsa-botanicals](sources/efsa-botanicals/source.yaml) | Written | Plants with substances EFSA wants looked at, with the part of the plant. **No judgement** about safe or unsafe |
 | [open-food-facts](sources/open-food-facts/source.yaml) | Written | A second opinion on allergens, vegan and vegetarian |
 
 How many ingredients have what: [data report](../docs/data-report.md). The links by hand and by name are not checked by a person yet.
@@ -89,6 +92,10 @@ One nutrition profile always comes from one table; we never mix tables. No clear
 - **Raw or as sold** goes before cooked or dried, also when the raw one is only the closest food.
 
 *Measured*, *counted* and *written* are different kinds of proof. The app always shows which one it is.
+
+**Dry, cooked or from a tin** makes a factor three for beans. So a recipe line that says "can" or "cooked" gets the numbers of tinned or cooked food. For the advice of 250 g of cooked beans a week we calculate dry beans to cooked, from the water in both.
+
+**Vegan and vegetarian**: the strictest answer counts. What contains milk, egg, fish, crab or mussel by our allergen list is never vegan, whatever Open Food Facts says.
 
 ## Adding a dataset
 
@@ -110,6 +117,12 @@ the link table is ours.
 Swiss Food Composition Database 7.1, Federal Food Safety and Veterinary Office (FSVO), [naehrwertdaten.ch](https://naehrwertdaten.ch/en/). Not changed.
 
 Livsmedelsverket (Swedish Food Agency), Livsmedelsdatabasen, CC BY 4.0. Collected from their public service and put in one file; the values are not changed.
+
+Max Rubner-Institut: Bundeslebensmittelschlüssel (BLS) 4.0, 2025, [blsdb.de](https://blsdb.de), CC BY 4.0. The sheet is kept as csv; the values are not changed.
+
+European Commission: Fruit and vegetables calendar, CC BY 4.0. We keep the climate with the Netherlands and use the four seasons.
+
+EFSA (2018), Compendium of Botanicals, [doi.org/10.5281/zenodo.1212387](https://doi.org/10.5281/zenodo.1212387), CC BY 4.0. Not changed; the link by Latin name is ours.
 
 USDA SR Legacy, U.S. Department of Agriculture, public domain (CC0). Only used when no European table has the food.
 

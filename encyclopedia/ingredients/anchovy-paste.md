@@ -30,7 +30,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Anchovy_Pas
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Anchovy paste (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 305 kcal |
+| Protein | 17.109 g |
+| Fat | 26.3 g |
+| Saturated fat | 5.6 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 13.615 g |
+| Calcium | 85 mg |
+| Iron | 2.51 mg |
+| Magnesium | 20 mg |
+| Potassium | 283 mg |
+| Zinc | 0.898 mg |
+| Iodine | 47 µg |
+| Vitamin A | 66 µg |
+| Vitamin B1 (thiamin) | 0.066 mg |
+| Vitamin B2 (riboflavin) | 0.255 mg |
+| Vitamin B3 (niacin) | 11 mg |
+| Vitamin B6 | 0.473 mg |
+| Folate (vitamin B11) | 8 µg |
+| Vitamin B12 | 9.2 µg |
+| Vitamin C | 0.946 mg |
+| Vitamin D | 31 µg |
+| Vitamin E | 4.087 mg |
+| Vitamin K1 | 9 µg |
+
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food T860100. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

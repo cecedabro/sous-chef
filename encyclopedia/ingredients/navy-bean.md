@@ -8,7 +8,7 @@ decilitre: about 87.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Safety
 
-- dried: soak 6 hours, new water, boil 30 minutes ([EFSA](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa))
+- If they are dried navy bean: soak 6 hours, new water, boil 30 minutes ([EFSA](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa))
 
 ## Goes with
 

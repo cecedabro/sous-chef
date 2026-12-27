@@ -10,6 +10,10 @@ decilitre: about 11.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Taro leaf: there is a risk, but we found no official rule yet. Look it up before you use it
+
 ## Nutrition per 100 g
 
 Taro leaves, raw (raw; same food).

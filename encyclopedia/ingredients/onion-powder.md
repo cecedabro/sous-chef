@@ -54,37 +54,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Spices, onion powder (as-sold; same food).
+Onion powder (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 341 kcal |
-| Protein | 10.41 g |
-| Fat | 1.04 g |
-| Saturated fat | 0.219 g |
-| Carbohydrate | below 63.92 g |
-| Sugars | 6.63 g |
-| Fibre | 15.2 g |
-| Salt | below 0.1825 g |
-| Calcium | 384 mg |
-| Iron | 3.9 mg |
-| Magnesium | 113 mg |
-| Potassium | 985 mg |
-| Zinc | 4.05 mg |
-| Selenium | 14.3 µg |
-| Vitamin A | below 0 µg |
-| Vitamin B1 (thiamin) | 0.457 mg |
-| Vitamin B2 (riboflavin) | 0.08 mg |
-| Vitamin B3 (niacin) | 0.321 mg |
-| Vitamin B6 | 0.718 mg |
-| Folate (vitamin B11) | 64 µg |
+| Energy | 334 kcal |
+| Protein | 11.489 g |
+| Fat | 1.491 g |
+| Saturated fat | 0.249 g |
+| Carbohydrate | 59.76 g |
+| Sugars | 59.76 g |
+| Fibre | 13.9 g |
+| Salt | 0.222 g |
+| Calcium | 248 mg |
+| Iron | 6.808 mg |
+| Magnesium | 99 mg |
+| Potassium | 1729 mg |
+| Zinc | 2.09 mg |
+| Iodine | 20 µg |
+| Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.417 mg |
+| Vitamin B2 (riboflavin) | 0.179 mg |
+| Vitamin B3 (niacin) | 2.684 mg |
+| Vitamin B6 | 0.6056 mg |
+| Folate (vitamin B11) | 75 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 23.4 mg |
+| Vitamin C | 14.71 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.27 mg |
-| Vitamin K1 | 4.1 µg |
+| Vitamin E | 0.398 mg |
+| Vitamin K1 | 4 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171327. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G480500. A nutrient that is not listed is not known.
 
 ## Recipes (25)
 

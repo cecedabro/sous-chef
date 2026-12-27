@@ -6,6 +6,10 @@
 
 Scottish biscuit. [Wikipedia](https://en.wikipedia.org/wiki/Shortbread) · [Nederlands](https://nl.wikipedia.org/wiki/Shortbread) · [Wikidata Q652695](https://www.wikidata.org/wiki/Q652695)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten

@@ -10,6 +10,10 @@ Cheese in a particular form. [Wikipedia](https://en.wikipedia.org/wiki/String_ch
 
 decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, mozzarella, low moisture, part-skim"); decilitre shredded: about 47.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, mozzarella, low moisture, part-skim").
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

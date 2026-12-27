@@ -6,6 +6,10 @@
 
 Cold cucumber-yogurt dip, soup, or sauce. [Wikipedia](https://en.wikipedia.org/wiki/Tzatziki) · [Nederlands](https://nl.wikipedia.org/wiki/Tzatziki) · [Wikidata Q836538](https://www.wikidata.org/wiki/Q836538)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

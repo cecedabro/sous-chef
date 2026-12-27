@@ -8,7 +8,7 @@ Bread made with a sourdough starter. [Wikipedia](https://en.wikipedia.org/wiki/S
 
 ## What it weighs
 
-slice: about 139 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bread, french or vienna (includes sourdough)").
+slice: about 29 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bread, wheat").
 
 ## Safety
 

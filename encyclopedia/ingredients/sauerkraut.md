@@ -39,37 +39,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Sauerkraut (as-sold; same food).
+Sauerkraut drained, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 29 kcal |
-| Protein | 1.4 g |
-| Fat | 0 g |
-| Saturated fat | 0 g |
-| Carbohydrate | 5.1 g |
-| Sugars | 5.1 g |
-| Fibre | 2 g |
-| Salt | 1.5 g |
-| Calcium | 50 mg |
-| Iron | 1.2 mg |
-| Magnesium | 10 mg |
-| Potassium | 180 mg |
-| Zinc | 0.3 mg |
-| Iodine | 0.7 µg |
-| Selenium | 0 µg |
+| Energy | 23 kcal |
+| Protein | 1.125 g |
+| Fat | 0.31 g |
+| Saturated fat | 0.072 g |
+| Carbohydrate | 0.99 g |
+| Sugars | 0.77 g |
+| Fibre | 2.14 g |
+| Salt | 1.19 g |
+| Calcium | 44 mg |
+| Iron | 1.1 mg |
+| Magnesium | 14 mg |
+| Potassium | 214 mg |
+| Zinc | 0.32 mg |
+| Iodine | 0 µg |
 | Vitamin A | 3 µg |
-| Vitamin B1 (thiamin) | 0.04 mg |
-| Vitamin B2 (riboflavin) | 0.01 mg |
-| Vitamin B3 (niacin) | 0.2 mg |
-| Vitamin B6 | 0.15 mg |
-| Folate (vitamin B11) | 16 µg |
-| Vitamin B12 | 0 µg |
-| Vitamin C | 10 mg |
+| Vitamin B1 (thiamin) | 0.027 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 0.17 mg |
+| Vitamin B6 | 0.21 mg |
+| Folate (vitamin B11) | 31.3 µg |
+| Vitamin B12 | 0.26 µg |
+| Vitamin C | 20 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0 mg |
+| Vitamin E | 0.029 mg |
+| Vitamin K1 | 25.1 µg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.078. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G345100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

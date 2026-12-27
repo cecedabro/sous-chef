@@ -23,7 +23,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[locust bean](../ingredients/locust-bean.md)**: 9 of our 71 recipes with palm oil have it, 42.3 times as often as by chance
 - **[scent leaf](../ingredients/scent-leaf.md)**: 4 of our 71 recipes with palm oil have it, 41.4 times as often as by chance
 - **[bitterleaf](../ingredients/bitterleaf.md)**: 4 of our 71 recipes with palm oil have it, 41.4 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 33 of our 71 recipes with palm oil have it, 36.3 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 30 of our 71 recipes with palm oil have it, 38.8 times as often as by chance
 - **[stockfish](../ingredients/stockfish.md)**: 4 of our 71 recipes with palm oil have it, 34.5 times as often as by chance
 - **[smoked fish](../ingredients/smoked-fish.md)**: 6 of our 71 recipes with palm oil have it, 34.5 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 15 of our 71 recipes with palm oil have it, 32.3 times as often as by chance

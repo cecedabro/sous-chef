@@ -24,7 +24,7 @@ class Sources(unittest.TestCase):
                 self.assertTrue(r['sources'], r)
                 for x in r['sources']: self.assertIn(S.sources[x]['kind'], ('law', 'official advice'))
                 for i in r.get('applies_to', []): self.assertTrue(i in K.names or i[6:] in K.group.values(), i)
-    def test_only_dutch_and_european_sources(self): self.assertLessEqual({s['who'] for s in S.sources.values()}, {'Voedingscentrum', 'RIVM', 'NVWA', 'NVIC', 'Staatsbosbeheer', 'European Union', 'EFSA', 'BfR', 'AGES'})
+    def test_only_dutch_and_european_sources(self): self.assertLessEqual({s['who'] for s in S.sources.values() if not s.get('why_not_european')}, {'Voedingscentrum', 'RIVM', 'NVWA', 'NVIC', 'Staatsbosbeheer', 'European Union', 'EFSA', 'BfR', 'AGES'})
     def test_every_rule_has_code_and_known_words(self):
         for name in cooking.RULES: self.assertTrue(callable(getattr(cooking, name)))
         for items in cooking.LISTS.values(): self.assertLessEqual(items, set(K.names))

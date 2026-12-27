@@ -6,6 +6,10 @@
 
 Turkish and Balkan cheese. [Wikipedia](https://en.wikipedia.org/wiki/Kashkaval) · [Wikidata Q7220270](https://www.wikidata.org/wiki/Q7220270)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

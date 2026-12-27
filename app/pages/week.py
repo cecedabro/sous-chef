@@ -12,10 +12,9 @@ def add(app, c):
     @app.get('/week')
     def week(request: Request):
         w = goals.week(k, kitchen)
-        rows = [r for r in w['rows'] if not r['limit'] and not r['id'].startswith('energy') and r['id'] != 'carbohydrate']
-        low = sorted(rows, key=lambda r: r['percent'])[:4] if w['meals'] >= nudges.ENOUGH else []
+        low = goals.on_the_low_side(w)
         return c.show(request, 'week', w=w, plate=goals.plate(k, kitchen), meals=kitchen.meals(28), enough=nudges.ENOUGH, recipes=c.finder.info,
-                      low=[(r, goals.rich_in(k, r['id'], 5, kitchen.stock())) for r in low], reference=goals.reference(kitchen), guidelines=goals.GUIDELINES)
+                      low=[(r, goals.rich_in(k, r['id'], 5, kitchen.stock(), c.finder.avoid(kitchen))) for r in low], reference=goals.reference(kitchen), guidelines=goals.GUIDELINES)
 
     @app.post('/meal')
     def meal(meal: int = Form(...), eaten: float = Form(1), servings: str = Form(''), day: str = Form(''), forget: str = Form('')):

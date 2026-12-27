@@ -10,6 +10,10 @@ Salt-cured fish-eggs of the Acipenseridae family. [Wikipedia](https://en.wikiped
 
 decilitre: about 108.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Fish, caviar, black and red, granular").
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
@@ -37,37 +41,36 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Caviar), CC
 
 ## Nutrition per 100 g
 
-Fish, caviar, black and red, granular (as-sold; same food).
+Caviar (sturgeon) (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 264 kcal |
-| Protein | 24.6 g |
-| Fat | 17.9 g |
-| Saturated fat | 4.06 g |
-| Carbohydrate | below 4 g |
+| Energy | 244 kcal |
+| Protein | 26.1 g |
+| Fat | 15.5 g |
+| Saturated fat | 2.157 g |
+| Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 3.75 g |
-| Calcium | 275 mg |
-| Iron | 11.88 mg |
-| Magnesium | 300 mg |
-| Potassium | 181 mg |
+| Salt | 4.85 g |
+| Calcium | 51 mg |
+| Iron | 1.4 mg |
+| Magnesium | 11 mg |
+| Potassium | 164 mg |
 | Zinc | 0.95 mg |
-| Selenium | 65.5 µg |
-| Vitamin A | below 271 µg |
-| Vitamin B1 (thiamin) | 0.19 mg |
-| Vitamin B2 (riboflavin) | 0.62 mg |
-| Vitamin B3 (niacin) | 0.12 mg |
-| Vitamin B6 | 0.32 mg |
-| Folate (vitamin B11) | 50 µg |
-| Vitamin B12 | 20 µg |
-| Vitamin C | 0 mg |
-| Vitamin D | 2.9 µg |
-| Vitamin E | 1.89 mg |
-| Vitamin K1 | 0.6 µg |
+| Iodine | 140 µg |
+| Vitamin A | 561 µg |
+| Vitamin B1 (thiamin) | 0.82 mg |
+| Vitamin B2 (riboflavin) | 0.57 mg |
+| Vitamin B3 (niacin) | 1.1 mg |
+| Vitamin B6 | 0.29 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 14.8 µg |
+| Vitamin C | 19.3 mg |
+| Vitamin D | 5.87 µg |
+| Vitamin E | 8.2 mg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174188. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food T861100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

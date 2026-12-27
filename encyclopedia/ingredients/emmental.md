@@ -39,7 +39,6 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Emmental_Ch
 ## Instead of it
 
 - **[gruyère](../ingredients/gruyere.md)**: "If you can't get your hands on Emmental, Gruyère makes a reasonable substitute as another Swiss-type cheese, though the flavor is different." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Emmental_Cheese))
-- **[cheese](../ingredients/cheese.md)**: "If you can't get your hands on Emmental, Gruyère makes a reasonable substitute as another Swiss-type cheese, though the flavor is different." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Emmental_Cheese))
 
 ## Cuisines that use it most
 

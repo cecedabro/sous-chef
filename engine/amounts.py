@@ -52,11 +52,33 @@ def grams(k, ingredient, line):
         g, food = known['piece']; return Weight(n * g, f'{n:g} of about {g:g} g ({food})')
     return None
 
+def state_of(line):
+    """"2 cans of chickpeas" are not dry chickpeas: that differs a factor three. None = as the recipe says nothing about it."""
+    if re.search(r'(?i)\b(?:cans?|tins?|canned|tinned|drained)\b', line): return 'tinned'
+    if re.search(r'(?i)(?<!pre-)\b(?:cooked|leftover|boiled)\b', line): return 'cooked'
+    return 'dried' if re.search(r'(?i)\bdr(?:y|ied)\b', line) else None
+
+
+def profile(k, ingredient, state=None):
+    """The nutrition of this food in this state. Tinned and cooked may stand in for each other; a borrowed profile only when there is nothing else."""
+    for s in {'tinned': ('tinned', 'cooked'), 'cooked': ('cooked', 'tinned'), 'dried': ('dried',)}.get(state, ()):
+        n = k.nutrition(ingredient, s)
+        if n and not n.note.startswith('borrowed'): return n
+    return k.nutrition(ingredient)
+
+
+def when_cooked(k, ingredient, state=None):
+    """How many grams one gram of this becomes in the pan: dry lentils drink water. From the water in both profiles; the dry part stays the same."""
+    now, cooked = profile(k, ingredient, state), k.nutrition(ingredient, 'cooked')
+    if not now or not cooked or now.state in ('cooked', 'tinned') or 'water' not in now.values or 'water' not in cooked.values: return 1
+    return max(1, (100 - now.values['water'][1]) / (100 - cooked.values['water'][1]))
+
+
 def nutrition(k, weighed):
-    """[(ingredient, grams)] -> {nutrient: (name, amount, unit, how many of them we know it for)}. A missing value is not zero, so the count matters."""
+    """[(ingredient, grams)] or [(ingredient, grams, state)] -> {nutrient: (name, amount, unit, how many of them we know it for)}. A missing value is not zero, so the count matters."""
     out = {}
-    for i, g in weighed:
-        n = k.nutrition(i)
+    for i, g, *state in weighed:
+        n = profile(k, i, *state)
         for x, (name, v, unit, how) in (n.values if n else {}).items():
             a, c = out.get(x, (name, 0, unit, 0))[1::2]
             out[x] = (name, a + (0 if how == 'below' else v) * g / 100, unit, c + 1)               # "less than 2" adds nothing: the sum is "at least"

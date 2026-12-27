@@ -31,37 +31,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Oat flour, partially debranned (as-sold; same food).
+Oat flour (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 404 kcal |
-| Protein | 14.66 g |
-| Fat | 9.12 g |
-| Saturated fat | 1.607 g |
-| Carbohydrate | below 59.2 g |
-| Sugars | 0.8 g |
-| Fibre | 6.5 g |
-| Salt | below 0.0475 g |
-| Calcium | 55 mg |
-| Iron | 4 mg |
-| Magnesium | 144 mg |
-| Potassium | 371 mg |
-| Zinc | 3.2 mg |
-| Selenium | 34 µg |
-| Vitamin A | below 0 µg |
-| Vitamin B1 (thiamin) | 0.692 mg |
-| Vitamin B2 (riboflavin) | 0.125 mg |
-| Vitamin B3 (niacin) | 1.474 mg |
-| Vitamin B6 | 0.125 mg |
-| Folate (vitamin B11) | 32 µg |
+| Energy | 360 kcal |
+| Protein | 14.238 g |
+| Fat | 7.15 g |
+| Saturated fat | 1.37 g |
+| Carbohydrate | 53.2 g |
+| Sugars | 0.61 g |
+| Fibre | 12.8 g |
+| Salt | 0.015 g |
+| Calcium | 54.7 mg |
+| Iron | 4.2 mg |
+| Magnesium | 131 mg |
+| Potassium | 268 mg |
+| Zinc | 3.64214 mg |
+| Iodine | 4.2 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.56 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 0.93 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 92.8 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 0 mg |
+| Vitamin C | trace |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.7 mg |
-| Vitamin K1 | 3.2 µg |
+| Vitamin E | 0.8 mg |
+| Vitamin K1 | 4 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169741. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food C233000. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

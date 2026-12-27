@@ -28,7 +28,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[chipotle powder](../ingredients/chipotle-powder.md)**: 5 of our 222 recipes with cayenne pepper have it, 6.9 times as often as by chance
 - **[croutons](../ingredients/croutons.md)**: 4 of our 222 recipes with cayenne pepper have it, 6.6 times as often as by chance
 - **[horseradish](../ingredients/horseradish.md)**: 3 of our 222 recipes with cayenne pepper have it, 6.2 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 3 of our own recipes
+- **[crayfish](../ingredients/crayfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
 

@@ -16,32 +16,33 @@ Wheat starch (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 348 kcal |
-| Protein | 0.4 g |
-| Fat | 0.1 g |
-| Saturated fat | 0 g |
-| Carbohydrate | 85.8 g |
+| Energy | 335 kcal |
+| Protein | 0.431 g |
+| Fat | 0.14 g |
+| Saturated fat | 0.017 g |
+| Carbohydrate | 82.5 g |
 | Sugars | 0 g |
 | Fibre | 1.2 g |
-| Salt | 0 g |
-| Calcium | 0 mg |
-| Iron | 0 mg |
-| Magnesium | 4 mg |
+| Salt | 0.005 g |
+| Calcium | trace |
+| Iron | trace |
+| Magnesium | 2 mg |
 | Potassium | 16 mg |
-| Zinc | 0.1 mg |
-| Iodine | 0 µg |
+| Zinc | 0.06 mg |
+| Iodine | 2.5 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0 mg |
-| Vitamin B2 (riboflavin) | 0 mg |
-| Vitamin B3 (niacin) | 0.01 mg |
-| Vitamin B6 | 0 mg |
+| Vitamin B2 (riboflavin) | 0.008 mg |
+| Vitamin B3 (niacin) | 0.03 mg |
+| Vitamin B6 | 0.005 mg |
 | Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 897. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food C216000. A nutrient that is not listed is not known.
 
 ## Footprint
 

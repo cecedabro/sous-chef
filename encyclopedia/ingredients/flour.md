@@ -51,12 +51,6 @@ When selecting flour, some individuals may care about how it was ground. Commerc
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Flour), CC BY-SA 4.0.
 
-## Instead of it
-
-- **[almond flour](../ingredients/almond-flour.md)**: "For example, almond flour and hazelnut flour are reasonably similar and can be substituted with little difference aside from flavor." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Flour))
-- **[ground hazelnut](../ingredients/ground-hazelnut.md)**: "For example, almond flour and hazelnut flour are reasonably similar and can be substituted with little difference aside from flavor." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Flour))
-- **[all-purpose gluten-free flour](../ingredients/all-purpose-gluten-free-flour.md)**: "The claim here is that an equal volume of the gluten-free blend can be substituted for the wheat flour in any recipe that contains it." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Gluten-Free_Flour))
-
 ## Cuisines that use it most
 
 - [austrian](../cuisines/austrian.md): in 21 of 32 recipes

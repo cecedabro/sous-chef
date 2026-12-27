@@ -6,6 +6,10 @@
 
 Preserved fruit food product. [Wikipedia](https://en.wikipedia.org/wiki/Dried_mango) · [Wikidata Q105044482](https://www.wikidata.org/wiki/Q105044482)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes

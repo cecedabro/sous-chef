@@ -124,7 +124,8 @@ CREATE TABLE identity (
 -- Vegan or vegetarian, by the source. No row = unknown.
 CREATE TABLE diet (
   ingredient_id TEXT NOT NULL REFERENCES ingredient(id), diet TEXT NOT NULL CHECK (diet IN ('vegan','vegetarian')), answer TEXT NOT NULL CHECK (answer IN ('yes','no','maybe')),
-  source_id TEXT NOT NULL REFERENCES source(id), PRIMARY KEY (ingredient_id, diet));
+  source_id TEXT NOT NULL,     -- a source, or 'our own draft' when our allergen list is stricter than the source
+  PRIMARY KEY (ingredient_id, diet));
 
 -- Spice mixtures, marinades and flavour bases. A share only when the source gives amounts we can compare; otherwise the source only names the ingredient.
 CREATE TABLE mix (id TEXT PRIMARY KEY, title TEXT NOT NULL, kind TEXT NOT NULL CHECK (kind IN ('recipe','article')), file TEXT NOT NULL, source_id TEXT NOT NULL REFERENCES source(id));
@@ -138,6 +139,16 @@ CREATE TABLE footprint_food (
 CREATE TABLE footprint_link (
   ingredient_id TEXT NOT NULL REFERENCES ingredient(id), code TEXT NOT NULL REFERENCES footprint_food(code),
   how TEXT NOT NULL CHECK (how IN ('name','code')), PRIMARY KEY (ingredient_id, code));
+
+-- When it is in season in the climate of the Netherlands.
+CREATE TABLE season (
+  ingredient_id TEXT NOT NULL REFERENCES ingredient(id), season TEXT NOT NULL CHECK (season IN ('spring','summer','autumn','winter')), word TEXT NOT NULL,
+  source_id TEXT NOT NULL REFERENCES source(id), PRIMARY KEY (ingredient_id, season));
+
+-- Substances of possible concern in a part of the plant. This is no verdict: the list helps experts to look further.
+CREATE TABLE botanical (
+  ingredient_id TEXT NOT NULL REFERENCES ingredient(id), latin TEXT NOT NULL, part TEXT NOT NULL, substances TEXT NOT NULL,
+  source_id TEXT NOT NULL REFERENCES source(id), PRIMARY KEY (ingredient_id, part));
 
 -- The same thing in other databases, by way of Wikidata: species, plant registers, food vocabularies.
 CREATE TABLE external_id (
@@ -153,6 +164,8 @@ CREATE VIEW claim AS
   UNION ALL SELECT ingredient_id, 'allergen', allergen || ' (' || level || ')', coalesce(source_id, 'our own draft'), NULL, NULL, CASE WHEN source_id IS NULL THEN 'not checked by a person' ELSE 'also in our draft or added by them' END FROM allergen
   UNION ALL SELECT ingredient_id, diet, answer, source_id, NULL, NULL, 'by name' FROM diet
   UNION ALL SELECT ingredient_id, 'footprint', name_en || ': ' || co2 || ' kg CO2e per kg, up to the ' || stage, source_id, code, NULL, 'by ' || how FROM footprint_link JOIN footprint_food USING (code)
+  UNION ALL SELECT ingredient_id, 'in season', group_concat(season, ', '), source_id, word, 'https://agriculture.ec.europa.eu/farming/crops/fruit-and-vegetables/calendar_en', 'by name' FROM season GROUP BY ingredient_id, source_id
+  UNION ALL SELECT ingredient_id, 'substances of possible concern, ' || part, substances, source_id, latin, 'https://doi.org/10.5281/zenodo.1212387', 'by the Latin name' FROM botanical
   UNION ALL SELECT ingredient_id, topic, substr(text, 1, 120), source_id, file, url, 'the title of the page is our name' FROM guide
   UNION ALL SELECT from_id, 'can be replaced by ' || to_id, effect, source_id, NULL, url, 'named in the text about swaps' FROM substitute
   UNION ALL SELECT ingredient_id, 'number in ' || name, value, source_id, value, url, 'by way of Wikidata' FROM external_id;

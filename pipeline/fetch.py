@@ -7,10 +7,11 @@ A new file first goes to a folder on its own (.staging/, not in git). It replace
 Otherwise nothing changes and you read why. The card gets the new checksum and date, so git shows exactly what came in.
 """
 import collections
+import csv
 import datetime as dt
-import gzip, html, http.client, json, re, shutil, sys, time, urllib.error, urllib.parse, urllib.request
+import gzip, html, http.client, io, json, zipfile, re, shutil, sys, time, urllib.error, urllib.parse, urllib.request
 import yaml
-from . import cards, footprint, link, tables
+from . import cards, footprint, link, season, tables
 from .cards import ROOT, SOURCES
 
 STAGING = ROOT/'.staging'
@@ -89,13 +90,37 @@ def swedish_values(values):
     return {x['euroFIRkod'] + (f':{x["enhet"]}' if x['euroFIRkod'] == 'ENERC' else ''): [x['varde'], x['enhet'], x.get('vardetypkod')] for x in values if x.get('varde') is not None}
 
 
+def germany(target):
+    """A zip with one very wide sheet. We keep that sheet, all rows and columns, as csv: it opens in a second instead of ten."""
+    import openpyxl
+    page = html.unescape(get('https://blsdb.de/download').decode('utf-8', 'replace'))
+    found = re.search(r'/assets/uploads/BLS_[^"?]+\.zip', page)
+    if not found:
+        raise Trouble('No zip on https://blsdb.de/download. Look there and correct germany() in pipeline/fetch.py.')
+    box = zipfile.ZipFile(io.BytesIO(get('https://blsdb.de' + found[0])))
+    name = next(n for n in box.namelist() if 'Daten' in n and n.endswith('.xlsx'))
+    sheet = openpyxl.load_workbook(io.BytesIO(box.read(name)), read_only=True).worksheets[0]
+    out = io.StringIO()
+    csv.writer(out, lineterminator='\n').writerows(['' if c is None else str(c) for c in row] for row in sheet.iter_rows(values_only=True))
+    target.write_bytes(packed(out.getvalue().encode()))
+
+
+def season_calendar(target):
+    page = get('https://agriculture.ec.europa.eu/farming/crops/fruit-and-vegetables/calendar_en').decode('utf-8', 'replace')
+    try:
+        calendar = season.parse(page)
+    except ValueError as e:
+        raise Trouble(f'The page of the season calendar looks different: {e}')
+    target.write_text(json.dumps(calendar, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+
+
 def wikidata(target):
     from . import wikidata as w
     w.fetch(target)
 
 
 FOOTPRINTS = {'rivm-footprint': footprint.rivm, 'agribalyse': footprint.agribalyse}
-STEPS = {'sweden': sweden, 'wikidata': wikidata}
+STEPS = {'sweden': sweden, 'germany': germany, 'season': season_calendar, 'wikidata': wikidata}
 
 
 def measure(source, folder):

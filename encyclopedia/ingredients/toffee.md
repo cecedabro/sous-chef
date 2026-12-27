@@ -6,6 +6,10 @@
 
 Caramel confections. [Wikipedia](https://en.wikipedia.org/wiki/Toffee) · [Nederlands](https://nl.wikipedia.org/wiki/Toffee) · [Wikidata Q927904](https://www.wikidata.org/wiki/Q927904)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

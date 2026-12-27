@@ -14,7 +14,7 @@ Species of plant. Latin: *Rumex acetosella*. [Wikipedia](https://en.wikipedia.or
 
 ## Safety
 
-- mistaken for arum (lords-and-ladies), poisonous.  ([BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/poisonous-plants-how-to-protect-yourself-and-what-to-do-in-case-of-poisoning/))
+- Sheep's sorrel, picked yourself: it is mistaken for arum (lords-and-ladies), poisonous. ([BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/poisonous-plants-how-to-protect-yourself-and-what-to-do-in-case-of-poisoning/))
 
 ## Nutrition per 100 g
 

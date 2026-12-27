@@ -6,6 +6,10 @@
 
 Turkish gelatinous candy. [Wikipedia](https://en.wikipedia.org/wiki/Turkish_delight) · [Nederlands](https://nl.wikipedia.org/wiki/Turks_fruit_%28snoepgoed%29) · [Wikidata Q182339](https://www.wikidata.org/wiki/Q182339)
 
+## Safety
+
+- allergen: may contain nut
+
 ## Nutrition per 100 g
 
 Turkish delight, without nuts (as-sold; same food).

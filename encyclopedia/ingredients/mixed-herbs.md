@@ -19,7 +19,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Choosing and keeping
 
-When choosing fresh herbs, look for those with bright green foliage, with no wilting, rotting, or discoloration. They should generally be stored in the fridge, where it's important to keep them moist without allowing them to rot. One way to do this is to place the stems in a cup of water; you can also wrap the herbs in a damp towel.***' They will keep for up to 3 weeks.***' Freezing will extend the shelf life of fresh herbs, but it will ruin the texture and appearance—this is typically fine when adding the herbs to a cooked dish, but do not freeze herbs destined for use as a garnish. Freezing the herbs in water or oil will help shield them from oxidative damage.
+When choosing fresh herbs, look for those with bright green foliage, with no wilting, rotting, or discoloration. They should generally be stored in the fridge, where it's important to keep them moist without allowing them to rot. One way to do this is to place the stems in a cup of water; you can also wrap the herbs in a damp towel.**' They will keep for up to 3 weeks.**' Freezing will extend the shelf life of fresh herbs, but it will ruin the texture and appearance—this is typically fine when adding the herbs to a cooked dish, but do not freeze herbs destined for use as a garnish. Freezing the herbs in water or oil will help shield them from oxidative damage.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Herbs_and_Spices), CC BY-SA 4.0.
 
@@ -36,7 +36,7 @@ Herbs, fresh (average) (raw; same food).
 | Carbohydrate | 4.69 g |
 | Sugars | 1.89 g |
 | Fibre | 5.53 g |
-| Salt | 0.28 g |
+| Salt | below 0.08 g |
 | Calcium | 178 mg |
 | Iron | 6.53 mg |
 | Magnesium | 62.9 mg |
@@ -50,6 +50,7 @@ Herbs, fresh (average) (raw; same food).
 | Vitamin B6 | 0.14 mg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 85.3 mg |
+| Vitamin D | below 0.0002 µg |
 | Vitamin E | 0.72 mg |
 | Vitamin K1 | 1140 µg |
 

@@ -10,6 +10,10 @@ Fruit brandy made of morello cherries. [Wikipedia](https://en.wikipedia.org/wiki
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
+
 ## Goes with
 
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: 3 of our 5 recipes with kirsch have it, 38.7 times as often as by chance

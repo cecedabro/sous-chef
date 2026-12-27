@@ -26,8 +26,6 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Custard_Pow
 ## Instead of it
 
 - **[cornstarch](../ingredients/cornstarch.md)**: "If you don't have custard powder, you can substitute cornstarch plus a little vanilla and yellow food coloring." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Custard_Powder))
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: "If you don't have custard powder, you can substitute cornstarch plus a little vanilla and yellow food coloring." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Custard_Powder))
-- **[food coloring](../ingredients/food-coloring.md)**: "If you don't have custard powder, you can substitute cornstarch plus a little vanilla and yellow food coloring." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Custard_Powder))
 
 ## Nutrition per 100 g
 

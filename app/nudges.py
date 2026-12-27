@@ -7,7 +7,7 @@ from engine import ideas
 from . import goals
 
 KINDS = {'use_soon': 'food that must be used', 'new_cuisine': 'a cuisine you have not tried', 'new_method': 'a method you have not used', 'surprise': 'an unusual combination', 'nutrient': 'nutrients you got little of'}
-ENOUGH = 5          # meals logged in a week before we say anything about nutrients
+ENOUGH = goals.ENOUGH
 
 def of_the_day(k, finder, kitchen, recipe_cuisine):
     """-> dict(kind, text, because, link, link_text, picture: an ingredient) or None"""
@@ -48,10 +48,9 @@ def _surprise(k, finder, kitchen, stock, mine, rnd, _):
 
 def _nutrient(k, finder, kitchen, stock, mine, rnd, _):
     w = goals.week(k, kitchen)
-    if w['meals'] < ENOUGH or not w['lines'] or w['counted'] / w['lines'] < .6: return None
-    low = sorted((r for r in w['rows'] if not r['limit'] and r['id'] not in ('energy-kcal', 'carbohydrate')), key=lambda r: r['percent'])[:3]
+    low = goals.on_the_low_side(w)
     if not low: return None
-    r = rnd.choice(low); foods = [k.names[i] for i in goals.rich_in(k, r['id'], 4, stock) if not any(a in mine for a, _ in k.allergens(i))]
+    r = rnd.choice(low); foods = [k.names[i] for i in goals.rich_in(k, r['id'], 4, stock, finder.avoid(kitchen)) if not any(a in mine for a, _ in k.allergens(i))]
     if not foods: return None
     return dict(text=f"From what you logged, {r['name'].lower()} is on the low side. Rich in it: {', '.join(foods[:4])}.", because=[f"{r['percent']:.0f}% of a week of {goals.reference(kitchen)['name']}, from {w['meals']} logged meals", f"counted {w['counted']} of {w['lines']} ingredient lines; meals you did not log are not in it"], picture=r['best'][0] if r['best'] else None, link='/week', link_text='See your week')
 

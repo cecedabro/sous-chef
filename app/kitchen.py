@@ -15,7 +15,7 @@ CREATE TABLE IF NOT EXISTS event (id INTEGER PRIMARY KEY, at TEXT NOT NULL, batc
   level TEXT NOT NULL CHECK (level IN ('have','low','gone')), place TEXT NOT NULL CHECK (place IN ('fridge','cupboard','freezer')),
   date TEXT, date_kind TEXT CHECK (date_kind IN ('use_by','best_before')), undone INTEGER NOT NULL DEFAULT 0);
 CREATE TABLE IF NOT EXISTS meal (id INTEGER PRIMARY KEY, day TEXT NOT NULL, recipe TEXT NOT NULL, title TEXT NOT NULL, eaten REAL NOT NULL, servings REAL, rating INTEGER, note TEXT, batch INTEGER);
-CREATE TABLE IF NOT EXISTS meal_item (meal INTEGER NOT NULL REFERENCES meal(id) ON DELETE CASCADE, ingredient TEXT NOT NULL, grams REAL);
+CREATE TABLE IF NOT EXISTS meal_item (meal INTEGER NOT NULL REFERENCES meal(id) ON DELETE CASCADE, ingredient TEXT NOT NULL, grams REAL, state TEXT);
 CREATE TABLE IF NOT EXISTS idea (id INTEGER PRIMARY KEY, at TEXT NOT NULL, question TEXT NOT NULL, data TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS shopping (id INTEGER PRIMARY KEY, at TEXT NOT NULL, ingredient TEXT, text TEXT NOT NULL, recipe TEXT, amount TEXT NOT NULL DEFAULT '', bought INTEGER);
 CREATE TABLE IF NOT EXISTS plan (id INTEGER PRIMARY KEY, recipe TEXT NOT NULL, factor REAL NOT NULL DEFAULT 1);
@@ -79,11 +79,11 @@ class Kitchen:
         with self.db: self.db.execute('UPDATE event SET undone = 1 WHERE batch = ?', (batch,)); self.db.execute('DELETE FROM meal WHERE batch = ?', (batch,)); self.db.execute('UPDATE shopping SET bought = NULL WHERE bought = ?', (batch,))
 
     def cooked(self, recipe, title, items, used, eaten=1, servings=None, day=None):
-        """items: [(ingredient, grams or None)] of the whole dish. used: the ingredients that go one level down in the kitchen."""
+        """items: [(ingredient, grams or None, tinned, cooked, dried or None)] of the whole dish. used: the ingredients that go one level down in the kitchen."""
         batch, stock = self._batch(), self.stock()
         with self.db:
             meal = self.db.execute('INSERT INTO meal (day, recipe, title, eaten, servings, batch) VALUES (?,?,?,?,?,?)', (day or self.today().isoformat(), recipe, title, eaten, servings, batch)).lastrowid
-            self.db.executemany('INSERT INTO meal_item VALUES (?,?,?)', [(meal, i, g) for i, g in items])
+            self.db.executemany('INSERT INTO meal_item (meal, ingredient, grams, state) VALUES (?,?,?,?)', [(meal, i, g, *(state or (None,))) for i, g, *state in items])
         for i in dict.fromkeys(used):
             x = stock.get(i)
             if x: self.put(i, 'low' if x.level == 'have' else 'gone', x.place, x.date, x.date_kind, batch)
@@ -93,7 +93,7 @@ class Kitchen:
     def meals(self, days=None):
         since = (self.today() - dt.timedelta(days=days - 1)).isoformat() if days else ''
         return [dict(zip(('id', 'day', 'recipe', 'title', 'eaten', 'servings', 'rating', 'batch'), r)) for r in self.db.execute('SELECT id, day, recipe, title, eaten, servings, rating, batch FROM meal WHERE day >= ? ORDER BY id DESC', (since,))]
-    def eaten(self, meal): return self.db.execute('SELECT ingredient, grams FROM meal_item WHERE meal = ?', (meal,)).fetchall()
+    def eaten(self, meal): return self.db.execute('SELECT ingredient, grams, state FROM meal_item WHERE meal = ?', (meal,)).fetchall()
 
     def save_idea(self, question, data):
         with self.db: return self.db.execute('INSERT INTO idea (at, question, data) VALUES (?,?,?)', (dt.datetime.now().isoformat(timespec='seconds'), question, json.dumps(data))).lastrowid

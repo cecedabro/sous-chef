@@ -14,6 +14,10 @@ tablespoon: about 22 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Honey: not for children under 1 year: it can cause infant botulism ([RIVM](https://www.rivm.nl/baby-eet-honing-is-er-risico-op-infantiel-botulisme))
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |

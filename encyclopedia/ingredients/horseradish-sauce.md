@@ -2,6 +2,17 @@
 
 *mierikswortelsaus*, sauce and condiment. 
 
+## Diet
+
+vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- allergen: may contain egg
+- allergen: may contain milk
+- allergen: may contain mustard
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[roast beef](../ingredients/roast-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

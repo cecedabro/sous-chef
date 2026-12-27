@@ -12,6 +12,7 @@ energy-kj:
   unit: kJ
   group: energy
   called:
+    german-food-table: "ENERCJ"
     ciqual: energy-regulation-eu-no-1169-2011-kj
     norwegian-food-table: energy
     cofid: KJ
@@ -25,6 +26,7 @@ energy-kcal:
   unit: kcal
   group: energy
   called:
+    german-food-table: "ENERCC"
     ciqual: energy-regulation-eu-no-1169-2011-kcal
     norwegian-food-table: calories
     cofid: KCALS
@@ -38,6 +40,7 @@ water:
   unit: g
   group: main
   called:
+    german-food-table: "WATER"
     ciqual: water
     norwegian-food-table: Vann
     cofid: WATER
@@ -51,6 +54,7 @@ protein:
   unit: g
   group: main
   called:
+    german-food-table: "PROT625"
     ciqual: protein
     norwegian-food-table: Protein
     cofid: PROT
@@ -64,6 +68,7 @@ carbohydrate:
   unit: g
   group: main
   called:
+    german-food-table: "CHO"
     ciqual: carbohydrate
     norwegian-food-table: Karbo
     cofid: CHO
@@ -76,6 +81,7 @@ sugars:
   unit: g
   group: main
   called:
+    german-food-table: "SUGAR"
     ciqual: sugars
     norwegian-food-table: "Mono+Di"
     cofid: TOTSUG
@@ -89,6 +95,7 @@ starch:
   unit: g
   group: main
   called:
+    german-food-table: "STARCH"
     ciqual: starch
     norwegian-food-table: Stivel
     cofid: STAR
@@ -100,6 +107,7 @@ fibre:
   unit: g
   group: main
   called:
+    german-food-table: "FIBT"
     ciqual: fibres
     norwegian-food-table: Fiber
     cofid: AOACFIB
@@ -113,6 +121,7 @@ fat:
   unit: g
   group: main
   called:
+    german-food-table: "FAT"
     ciqual: fat
     norwegian-food-table: Fett
     cofid: FAT
@@ -126,6 +135,7 @@ salt:
   unit: g
   group: main
   called:
+    german-food-table: "NACL"
     ciqual: salt
     norwegian-food-table: NaCl
     swedish-food-table: NACL
@@ -137,6 +147,7 @@ alcohol:
   unit: g
   group: main
   called:
+    german-food-table: "ALC"
     ciqual: alcohol
     norwegian-food-table: Alko
     cofid: ALCO
@@ -150,6 +161,7 @@ fat-saturated:
   unit: g
   group: fat
   called:
+    german-food-table: "FASAT"
     ciqual: fa-saturated
     norwegian-food-table: Mettet
     cofid: SATFOD
@@ -163,6 +175,7 @@ fat-mono:
   unit: g
   group: fat
   called:
+    german-food-table: "FAMS"
     ciqual: fa-mono
     norwegian-food-table: Enumet
     cofid: MONOFOD
@@ -176,6 +189,7 @@ fat-poly:
   unit: g
   group: fat
   called:
+    german-food-table: "FAPU"
     ciqual: fa-poly
     norwegian-food-table: Flerum
     cofid: POLYFOD
@@ -189,6 +203,7 @@ linoleic-acid:
   unit: g
   group: fat
   called:
+    german-food-table: "F18:2CN6"
     ciqual: fa-18-2-9c-12c-n-6
     norwegian-food-table: "C18:2n-6Linolsyre"
     swiss-food-table: "Linoleic acid (g)"
@@ -200,6 +215,7 @@ alpha-linolenic-acid:
   unit: g
   group: fat
   called:
+    german-food-table: "F18:3CN3"
     ciqual: fa-18-3-c9-c12-c15-n-3
     norwegian-food-table: "C18:3n-3AlfaLinolensyre"
     swiss-food-table: "Alpha-linolenic acid (g)"
@@ -211,6 +227,7 @@ epa:
   unit: g
   group: fat
   called:
+    german-food-table: "F20:5CN3"
     ciqual: fa-20-5-5c-8c-11c-14c-17c-n-3-epa
     norwegian-food-table: "C20:5n-3Eikosapentaensyre"
     swedish-food-table: "F20:5"
@@ -223,6 +240,7 @@ dha:
   unit: g
   group: fat
   called:
+    german-food-table: "F22:6CN3"
     ciqual: fa-22-6-4c-7c-10c-13c-16c-19c-n-3-dha
     norwegian-food-table: "C22:6n-3Dokosaheksaensyre"
     swedish-food-table: "F22:6"
@@ -235,6 +253,7 @@ cholesterol:
   unit: mg
   group: fat
   called:
+    german-food-table: "CHORL"
     ciqual: cholesterol
     norwegian-food-table: Kolest
     cofid: CHOL
@@ -248,6 +267,7 @@ glucose:
   unit: g
   group: sugar
   called:
+    german-food-table: "GLUS"
     ciqual: glucose
     usda-sr-legacy: "1011"
 
@@ -257,6 +277,7 @@ fructose:
   unit: g
   group: sugar
   called:
+    german-food-table: "FRUS"
     ciqual: fructose
     usda-sr-legacy: "1012"
 
@@ -266,6 +287,7 @@ galactose:
   unit: g
   group: sugar
   called:
+    german-food-table: "GALS"
     ciqual: galactose
     usda-sr-legacy: "1075"
 
@@ -275,6 +297,7 @@ sucrose:
   unit: g
   group: sugar
   called:
+    german-food-table: "SUCS"
     ciqual: sucrose
     swedish-food-table: SUCS
     usda-sr-legacy: "1010"
@@ -285,6 +308,7 @@ lactose:
   unit: g
   group: sugar
   called:
+    german-food-table: "LACS"
     ciqual: lactose
     usda-sr-legacy: "1013"
 
@@ -294,6 +318,7 @@ maltose:
   unit: g
   group: sugar
   called:
+    german-food-table: "MALS"
     ciqual: maltose
     usda-sr-legacy: "1014"
 
@@ -303,6 +328,7 @@ polyols:
   unit: g
   group: sugar
   called:
+    german-food-table: "POLYL"
     ciqual: polyols
 
 sodium:
@@ -311,6 +337,7 @@ sodium:
   unit: mg
   group: mineral
   called:
+    german-food-table: "NA"
     ciqual: sodium
     norwegian-food-table: Na
     cofid: NA
@@ -324,6 +351,7 @@ potassium:
   unit: mg
   group: mineral
   called:
+    german-food-table: "K"
     ciqual: potassium
     norwegian-food-table: K
     cofid: K
@@ -337,6 +365,7 @@ calcium:
   unit: mg
   group: mineral
   called:
+    german-food-table: "CA"
     ciqual: calcium
     norwegian-food-table: Ca
     cofid: CA
@@ -350,6 +379,7 @@ magnesium:
   unit: mg
   group: mineral
   called:
+    german-food-table: "MG"
     ciqual: magnesium
     norwegian-food-table: Mg
     cofid: MG
@@ -363,6 +393,7 @@ phosphorus:
   unit: mg
   group: mineral
   called:
+    german-food-table: "P"
     ciqual: phosphorus
     norwegian-food-table: P
     cofid: P
@@ -376,6 +407,7 @@ iron:
   unit: mg
   group: mineral
   called:
+    german-food-table: "FE"
     ciqual: iron
     norwegian-food-table: Fe
     cofid: FE
@@ -389,6 +421,7 @@ zinc:
   unit: mg
   group: mineral
   called:
+    german-food-table: "ZN"
     ciqual: zinc
     norwegian-food-table: Zn
     cofid: ZN
@@ -402,6 +435,7 @@ copper:
   unit: mg
   group: mineral
   called:
+    german-food-table: "CU"
     ciqual: copper
     norwegian-food-table: Cu
     cofid: CU
@@ -413,6 +447,7 @@ manganese:
   unit: mg
   group: mineral
   called:
+    german-food-table: "MN"
     ciqual: manganese
     cofid: MN
     usda-sr-legacy: "1101"
@@ -436,6 +471,7 @@ iodine:
   unit: µg
   group: mineral
   called:
+    german-food-table: "ID"
     ciqual: iodine
     norwegian-food-table: I
     cofid: I
@@ -448,6 +484,7 @@ chloride:
   unit: mg
   group: mineral
   called:
+    german-food-table: "CLD"
     ciqual: chloride
     cofid: CL
     swiss-food-table: "Chloride (Cl) (mg)"
@@ -458,6 +495,7 @@ vitamin-a:
   unit: µg
   group: vitamin
   called:
+    german-food-table: "VITA"
     ciqual: vitamin-a-activity-retinol-equivalent
     norwegian-food-table: Vit A RE
     cofid: RETEQU
@@ -470,6 +508,7 @@ retinol:
   unit: µg
   group: vitamin
   called:
+    german-food-table: "RETOL"
     ciqual: retinol
     norwegian-food-table: Retinol
     cofid: RET
@@ -483,6 +522,7 @@ beta-carotene:
   unit: µg
   group: vitamin
   called:
+    german-food-table: "CARTB"
     ciqual: beta-carotene
     norwegian-food-table: B-karo
     swedish-food-table: CARTBTOT
@@ -495,6 +535,7 @@ vitamin-b1:
   unit: mg
   group: vitamin
   called:
+    german-food-table: "THIA"
     ciqual: vitamin-b1-or-thiamin
     norwegian-food-table: Vit B1
     cofid: THIA
@@ -508,6 +549,7 @@ vitamin-b2:
   unit: mg
   group: vitamin
   called:
+    german-food-table: "RIBF"
     ciqual: vitamin-b2-or-riboflavin
     norwegian-food-table: Vit B2
     cofid: RIBO
@@ -521,6 +563,7 @@ vitamin-b3:
   unit: mg
   group: vitamin
   called:
+    german-food-table: "NIA"
     ciqual: vitamin-b3-or-niacin
     norwegian-food-table: Niacin
     cofid: NIAC
@@ -534,6 +577,7 @@ vitamin-b5:
   unit: mg
   group: vitamin
   called:
+    german-food-table: "PANTAC"
     ciqual: vitamin-b5-or-pantothenic-acid
     cofid: PANTO
     swiss-food-table: "Pantothenic acid (mg)"
@@ -545,6 +589,7 @@ vitamin-b6:
   unit: mg
   group: vitamin
   called:
+    german-food-table: "VITB6"
     ciqual: vitamin-b6
     norwegian-food-table: Vit B6
     cofid: VITB6
@@ -558,6 +603,7 @@ folate:
   unit: µg
   group: vitamin
   called:
+    german-food-table: "FOL"
     ciqual: vitamin-b9-or-total-folates
     norwegian-food-table: Folat
     cofid: FOLT
@@ -571,6 +617,7 @@ vitamin-b12:
   unit: µg
   group: vitamin
   called:
+    german-food-table: "VITB12"
     ciqual: vitamin-b12
     norwegian-food-table: Vit B12
     cofid: VITB12
@@ -584,6 +631,7 @@ vitamin-c:
   unit: mg
   group: vitamin
   called:
+    german-food-table: "VITC"
     ciqual: vitamin-c
     norwegian-food-table: Vit C
     cofid: VITC
@@ -597,6 +645,7 @@ vitamin-d:
   unit: µg
   group: vitamin
   called:
+    german-food-table: "VITD"
     ciqual: vitamin-d
     norwegian-food-table: Vit D
     cofid: VITD
@@ -610,6 +659,7 @@ vitamin-e:
   unit: mg
   group: vitamin
   called:
+    german-food-table: "VITE"
     ciqual: vitamin-e
     norwegian-food-table: Vit E
     cofid: VITE
@@ -623,6 +673,7 @@ vitamin-k1:
   unit: µg
   group: vitamin
   called:
+    german-food-table: "VITK1"
     ciqual: vitamin-k1
     cofid: VITK1
     usda-sr-legacy: "1185"
@@ -633,6 +684,7 @@ vitamin-k2:
   unit: µg
   group: vitamin
   called:
+    german-food-table: "VITK2"
     ciqual: vitamin-k2
 
 caffeine:

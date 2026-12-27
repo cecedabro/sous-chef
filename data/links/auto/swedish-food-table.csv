@@ -4,7 +4,6 @@ alaska-pollock,raw,4615,Alaska pollock raw
 alfalfa,as-sold,376,Alfalfa sprouts
 almond-flour,as-sold,6087,Almond flour
 almond-paste,as-sold,7180,Almond paste
-apple,cooked,1742,Stewed apples
 apple,tinned,629,Apple canned
 apricot,as-sold,552,Apricot
 arctic-char,raw,1244,Arctic char raw
@@ -22,7 +21,6 @@ beef-chuck,raw,953,Beef chuck raw trimmed
 beef-kidney,raw,1446,Beef kidney raw
 beef-liver,raw,1445,Beef liver raw
 beef-shank,raw,955,Beef shank raw
-beef-tongue,raw,1443,Veal tongue raw
 beetroot,as-sold,294,Beetroot
 bell-pepper,cooked,6442,Bell pepper grilled
 bilberry,as-sold,555,Bilberries (European blueberries)
@@ -30,13 +28,11 @@ black-cardamom,as-sold,7195,Cardamom black
 black-pudding,as-sold,1430,Black pudding 10% fat
 blackberry,as-sold,554,Blackberries
 blackcurrant,as-sold,586,Black currant
-blackcurrant,cooked,1740,Stewed blackcurrants
 blue-cheese,as-sold,102,Blue cheese 43% fat
 blueberry,dried,601,Blueberries dried
 bok-choy,as-sold,7192,Pak choi
 bolognese-sauce,as-sold,5756,Bolognese sauce
 brazil-nut,as-sold,1568,Brazil nuts
-bread-roll,as-sold,194,Hot dog bun
 breakfast-sausage,raw,7015,Sausage 73% meat uncooked
 broccoli,as-sold,325,Broccoli
 brown-bean,dried,875,Brown beans dried
@@ -279,7 +275,6 @@ red-cabbage,tinned,500,Red cabbage canned
 red-currant,as-sold,585,Red currant
 red-onion,as-sold,4947,Onion red
 remoulade,as-sold,25,Rémoulade
-rhubarb,cooked,1729,Stewed rhubarb
 rice-noodle,dried,4447,Rice noodles dry
 romaine-lettuce,as-sold,2559,Romaine lettuce
 rutabaga,as-sold,288,Swede
@@ -288,6 +283,7 @@ safflower-oil,as-sold,37,Safflower oil
 saithe,raw,1202,Saithe raw
 salad-dressing,as-sold,26,Vinaigrette 45% fat
 savoy-cabbage,as-sold,357,Savoy cabbage
+scallop,as-sold,4600,Scallop
 sea-bass,cooked,4617,Sea bass grilled
 sea-bass,raw,4613,Sea bass raw
 sea-buckthorn,as-sold,4456,Sea Buckthorn
@@ -308,7 +304,6 @@ soybean,dried,887,Soy beans dried
 soybean-oil,as-sold,39,Soybean oil
 sparkling-water,as-sold,1949,Soda water
 spinach,raw,4941,Spinach raw
-squash,as-sold,362,Squash
 squid,raw,1384,Squid raw
 strawberry,as-sold,526,Strawberries
 strawberry-jam,as-sold,1801,Strawberry jam

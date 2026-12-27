@@ -12,37 +12,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Tangerines, (mandarin oranges), raw (raw; same food).
+Tangerine raw (raw; same food).
 
 | What | Amount |
 |---|---|
 | Energy | 53 kcal |
-| Protein | 0.81 g |
-| Fat | 0.31 g |
-| Saturated fat | 0.039 g |
-| Carbohydrate | below 11.54 g |
-| Sugars | 10.58 g |
-| Fibre | 1.8 g |
-| Salt | below 0.005 g |
-| Calcium | 37 mg |
-| Iron | 0.15 mg |
-| Magnesium | 12 mg |
-| Potassium | 166 mg |
+| Protein | 1 g |
+| Fat | 0.3 g |
+| Saturated fat | 0.042 g |
+| Carbohydrate | 10.1 g |
+| Sugars | 10.1 g |
+| Fibre | 1.12 g |
+| Salt | 0.0072 g |
+| Calcium | 26 mg |
+| Iron | 0.158 mg |
+| Magnesium | 11 mg |
+| Potassium | 140 mg |
 | Zinc | 0.07 mg |
-| Selenium | 0.1 µg |
-| Vitamin A | below 68.2 µg |
-| Vitamin B1 (thiamin) | 0.058 mg |
-| Vitamin B2 (riboflavin) | 0.036 mg |
-| Vitamin B3 (niacin) | 0.376 mg |
-| Vitamin B6 | 0.078 mg |
-| Folate (vitamin B11) | 16 µg |
+| Iodine | 0.8 µg |
+| Vitamin A | 59 µg |
+| Vitamin B1 (thiamin) | 0.006 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.023 mg |
+| Folate (vitamin B11) | 17 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 26.7 mg |
+| Vitamin C | 30 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.2 mg |
-| Vitamin K1 | 0 µg |
+| Vitamin E | 0.15 mg |
+| Vitamin K1 | 0.1 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169105. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F609100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

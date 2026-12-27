@@ -73,7 +73,6 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 ## Footprint
 
 - 9.5 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Sausage, pork (braadworst)"
-- 7.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Dry sausage"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 

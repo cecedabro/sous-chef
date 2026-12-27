@@ -26,33 +26,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Nuts, cashew butter, plain, without salt added (as-sold; same food).
+Cashew butter (100 % pure) (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 587 kcal |
-| Protein | 17.56 g |
-| Fat | 49.41 g |
-| Saturated fat | 9.763 g |
-| Carbohydrate | below 25.57 g |
+| Energy | 623 kcal |
+| Protein | 17.6 g |
+| Fat | 49.4 g |
+| Saturated fat | 9.8 g |
+| Carbohydrate | 26 g |
+| Sugars | 6.15 g |
 | Fibre | 2 g |
-| Salt | below 0.0375 g |
+| Salt | 0.038 g |
 | Calcium | 43 mg |
 | Iron | 5.03 mg |
 | Magnesium | 258 mg |
 | Potassium | 546 mg |
 | Zinc | 5.16 mg |
-| Selenium | 11.5 µg |
+| Iodine | 5 µg |
+| Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.312 mg |
 | Vitamin B2 (riboflavin) | 0.187 mg |
-| Vitamin B3 (niacin) | 1.599 mg |
+| Vitamin B3 (niacin) | 1.6 mg |
 | Vitamin B6 | 0.252 mg |
 | Folate (vitamin B11) | 68 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 0.29 mg |
+| Vitamin K1 | 34.8 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170163. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F960800. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

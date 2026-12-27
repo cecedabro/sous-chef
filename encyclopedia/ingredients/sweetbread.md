@@ -9,37 +9,36 @@
 
 ## Nutrition per 100 g
 
-Veal, sweetbread, raw (raw; same food).
+Veal sweetbread, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 96 kcal |
+| Energy | 99 kcal |
 | Protein | 17.2 g |
-| Fat | 3 g |
-| Saturated fat | 1.3 g |
+| Fat | 3.4 g |
+| Saturated fat | 1.725 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.2 g |
-| Calcium | 4 mg |
-| Iron | 1.9 mg |
-| Magnesium | 16 mg |
-| Potassium | 430 mg |
-| Zinc | 1.9 mg |
-| Iodine | 4 µg |
-| Selenium | 6 µg |
+| Salt | 0.218 g |
+| Calcium | 0.5 mg |
+| Iron | 2 mg |
+| Magnesium | 18 mg |
+| Potassium | 386 mg |
+| Zinc | 1.4 mg |
+| Iodine | 1.8 µg |
 | Vitamin A | 5 µg |
-| Vitamin B1 (thiamin) | 0.08 mg |
-| Vitamin B2 (riboflavin) | 0.17 mg |
-| Vitamin B3 (niacin) | 2.58 mg |
-| Vitamin B6 | 0.03 mg |
-| Folate (vitamin B11) | 15 µg |
-| Vitamin B12 | 6 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 2.5 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (vitamin B11) | 13 µg |
+| Vitamin B12 | 4 µg |
 | Vitamin C | 56 mg |
-| Vitamin D | trace |
-| Vitamin E | 0.2 mg |
+| Vitamin D | 0.1 µg |
+| Vitamin E | 0.48 mg |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 672. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food V582100. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

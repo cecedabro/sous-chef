@@ -35,43 +35,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Artichoke),
 
 ## Nutrition per 100 g
 
-Artichokes, (globe or french), raw (raw; same food).
+Artichokes raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 47 kcal |
-| Protein | 3.27 g |
-| Fat | 0.15 g |
-| Saturated fat | 0.036 g |
-| Carbohydrate | below 5.11 g |
-| Sugars | 0.99 g |
-| Fibre | 5.4 g |
-| Salt | below 0.235 g |
-| Calcium | 44 mg |
-| Iron | 1.28 mg |
-| Magnesium | 60 mg |
-| Potassium | 370 mg |
-| Zinc | 0.49 mg |
-| Selenium | 0.2 µg |
-| Vitamin A | below 1.3 µg |
-| Vitamin B1 (thiamin) | 0.072 mg |
-| Vitamin B2 (riboflavin) | 0.066 mg |
-| Vitamin B3 (niacin) | 1.046 mg |
-| Vitamin B6 | 0.116 mg |
-| Folate (vitamin B11) | 68 µg |
+| Energy | 44 kcal |
+| Protein | 2.4 g |
+| Fat | 0.12 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 2.69 g |
+| Sugars | 2.51 g |
+| Fibre | 10.79 g |
+| Salt | 0.118 g |
+| Calcium | 53 mg |
+| Iron | 1.5 mg |
+| Magnesium | 26 mg |
+| Potassium | 353 mg |
+| Zinc | 0.47 mg |
+| Iodine | 4 µg |
+| Vitamin A | 42 µg |
+| Vitamin B1 (thiamin) | 0.14 mg |
+| Vitamin B2 (riboflavin) | 0.012 mg |
+| Vitamin B3 (niacin) | 0.9 mg |
+| Vitamin B6 | 0.08128 mg |
+| Folate (vitamin B11) | 152 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 11.7 mg |
+| Vitamin C | 7.6 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.19 mg |
-| Vitamin K1 | 14.8 µg |
+| Vitamin K1 | 16.2 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169205. A nutrient that is not listed is not known.
-
-## Footprint
-
-- 2.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Artichoke, canned, drained"
-
-Averages with wide margins. RIVM asks not to use them to compare one food with another.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G410100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

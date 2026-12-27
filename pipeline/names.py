@@ -33,6 +33,7 @@ NEVER = re.compile(r'(?i)\bin [^,]*\b(?:sauce|syrup|oil|juice|vinegar|batter|sug
 def plain(name):
     """The name without brackets and noise."""
     name = re.sub(r'(?i)\bdry[- ](?:roasted|grilled|heat|fried)\b', 'roasted', re.sub(r'\([^)]*\)', ' ', name))           # that is not dried
+    name = re.sub(r'(?i)\b(wine|sherry|vermouth|cider)\b(.*?)\bdry\b', r'\1\2', name)                                                # nor is this
     return NOISE.sub(' ', name)
 
 

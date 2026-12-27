@@ -8,7 +8,7 @@ Species of flowering plant in the celery family Apiaceae cultivated as an herb. 
 
 ## What it weighs
 
-decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Parsley, herb, Norwegian, raw"); teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Parsley, dried"); decilitre chopped: about 25.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Parsley, fresh").
+decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Parsley, herb, Norwegian, raw"); decilitre chopped: about 25.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Parsley, fresh").
 
 ## Diet
 
@@ -75,7 +75,7 @@ Parsley, fresh (raw; same food).
 | Carbohydrate | 4.1 g |
 | Sugars | 0.85 g |
 | Fibre | 4.3 g |
-| Salt | 0.59 g |
+| Salt | below 0.1288 g |
 | Calcium | 138 mg |
 | Iron | 6.2 mg |
 | Magnesium | 50 mg |

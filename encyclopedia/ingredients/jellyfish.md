@@ -9,6 +9,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- Jellyfish: there is a risk, but we found no official rule yet. Look it up before you use it
 
 ## Nutrition per 100 g
 

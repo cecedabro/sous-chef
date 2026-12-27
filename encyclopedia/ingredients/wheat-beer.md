@@ -8,6 +8,7 @@ Beer brewed in part with wheat. [Wikipedia](https://en.wikipedia.org/wiki/Wheat_
 
 ## Safety
 
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
 - allergen: contains gluten
 
 ## Nutrition per 100 g

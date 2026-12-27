@@ -6,6 +6,10 @@
 
 Asian flatbread. [Wikipedia](https://en.wikipedia.org/wiki/Naan) · [Nederlands](https://nl.wikipedia.org/wiki/Naan) · [Wikidata Q689950](https://www.wikidata.org/wiki/Q689950)
 
+## Diet
+
+vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten

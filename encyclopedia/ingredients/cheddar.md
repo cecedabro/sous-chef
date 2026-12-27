@@ -51,10 +51,6 @@ Cheddar cheese should always be stored in the fridge in paper or plastic to keep
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cheddar_Cheese), CC BY-SA 4.0.
 
-## Instead of it
-
-- **[cheese](../ingredients/cheese.md)**: "Mild, well-melting cheeses can substitute for mild cheddar, while other well-aged cheeses (e.g." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cheddar_Cheese))
-
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 23 of 492 recipes

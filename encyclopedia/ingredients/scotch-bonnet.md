@@ -8,7 +8,7 @@ Cultivar of chili pepper. Latin: *Capsicum chinense ‘Scotch Bonnet’*. [Wikip
 
 ## What it weighs
 
-piece: about 45 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw"); decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
+decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
 
 ## Diet
 
@@ -16,7 +16,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[crayfish](../ingredients/crayfish.md)**: 11 of our 24 recipes with scotch bonnet have it, 35.8 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 10 of our 24 recipes with scotch bonnet have it, 38.3 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 15 of our 24 recipes with scotch bonnet have it, 32.3 times as often as by chance
 - **[okra](../ingredients/okra.md)**: 4 of our 24 recipes with scotch bonnet have it, 22.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 24 recipes with scotch bonnet have it, 19.6 times as often as by chance

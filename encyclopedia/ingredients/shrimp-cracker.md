@@ -6,6 +6,10 @@
 
 Prawn-flavored cracker. [Wikipedia](https://en.wikipedia.org/wiki/Prawn_cracker) · [Wikidata Q16305809](https://www.wikidata.org/wiki/Q16305809)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains crustacean

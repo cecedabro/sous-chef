@@ -8,7 +8,12 @@ Dehydrated mashed potatoes. [Wikipedia](https://en.wikipedia.org/wiki/Instant_ma
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Safety
+
+- allergen: may contain milk
+- allergen: may contain sulphite
 
 ## Goes with
 

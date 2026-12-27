@@ -8,37 +8,37 @@ decilitre shredded: about 23.2 g ([USDA FoodData Central, SR Legacy 2018](../../
 
 ## Nutrition per 100 g
 
-Butterhead lettuce, raw (raw; same food).
+Butterhead lettuce raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 16 kcal |
-| Protein | 1.3 g |
-| Fat | 0.4 g |
-| Saturated fat | 0.1 g |
-| Carbohydrate | 1.1 g |
-| Sugars | 0.7 g |
-| Fibre | 1.3 g |
-| Salt | 0 g |
-| Calcium | 41 mg |
-| Iron | 0.5 mg |
-| Magnesium | 12 mg |
-| Potassium | 230 mg |
+| Energy | 18 kcal |
+| Protein | 1.5 g |
+| Fat | 0.22 g |
+| Saturated fat | 0.038 g |
+| Carbohydrate | 1.7 g |
+| Sugars | 1.7 g |
+| Fibre | 1.4 g |
+| Salt | 0.078 g |
+| Calcium | 60 mg |
+| Iron | 0.749 mg |
+| Magnesium | 20 mg |
+| Potassium | 306 mg |
 | Zinc | 0.3 mg |
-| Iodine | 0.6 µg |
-| Selenium | 0.1 µg |
-| Vitamin A | 184 µg |
-| Vitamin B1 (thiamin) | 0.07 mg |
-| Vitamin B2 (riboflavin) | 0.1 mg |
-| Vitamin B3 (niacin) | 0.5 mg |
-| Vitamin B6 | 0.05 mg |
-| Folate (vitamin B11) | 50.1 µg |
+| Iodine | 1.817 µg |
+| Vitamin A | 365 µg |
+| Vitamin B1 (thiamin) | 0.047 mg |
+| Vitamin B2 (riboflavin) | 0.032 mg |
+| Vitamin B3 (niacin) | 0.32 mg |
+| Vitamin B6 | 0.056 mg |
+| Folate (vitamin B11) | 69 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 8.2 mg |
+| Vitamin C | 11 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.3 mg |
+| Vitamin E | 0.237 mg |
+| Vitamin K1 | 116 µg |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 448. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G105100. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

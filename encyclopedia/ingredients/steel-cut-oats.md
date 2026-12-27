@@ -22,34 +22,37 @@ Groats of whole oats cut into pieces. [Wikipedia](https://en.wikipedia.org/wiki/
 
 ## Nutrition per 100 g
 
-Oat, raw (raw; the closest food in the table).
+Oat groats (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 378 kcal |
-| Protein | 16.9 g |
-| Fat | 6.9 g |
-| Saturated fat | 1.22 g |
-| Carbohydrate | 55.7 g |
-| Sugars | 1.2 g |
-| Fibre | 10.6 g |
-| Salt | 0.005 g |
-| Calcium | 54 mg |
-| Iron | 4.72 mg |
-| Magnesium | 177 mg |
-| Potassium | 429 mg |
-| Zinc | 3.97 mg |
-| Selenium | 9 µg |
-| Vitamin B1 (thiamin) | 0.76 mg |
-| Vitamin B2 (riboflavin) | 0.14 mg |
-| Vitamin B3 (niacin) | 0.96 mg |
-| Vitamin B6 | 0.12 mg |
+| Energy | 351 kcal |
+| Protein | 15.9 g |
+| Fat | 5.84 g |
+| Saturated fat | 1.179 g |
+| Carbohydrate | 53.3 g |
+| Sugars | 0.74 g |
+| Fibre | 10.689 g |
+| Salt | 0.0158 g |
+| Calcium | 67 mg |
+| Iron | 3.9 mg |
+| Magnesium | 71 mg |
+| Potassium | 308 mg |
+| Zinc | 3.64214 mg |
+| Iodine | 4.5 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.6 mg |
+| Vitamin B2 (riboflavin) | 0.22 mg |
+| Vitamin B3 (niacin) | 1 mg |
+| Vitamin B6 | 0.098 mg |
+| Folate (vitamin B11) | 92.8 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 1.09 mg |
+| Vitamin E | 0.8 mg |
+| Vitamin K1 | 2.1 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9310. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food C137000. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

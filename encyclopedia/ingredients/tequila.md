@@ -10,6 +10,10 @@ Alcoholic beverage originating from Mexico. [Wikipedia](https://en.wikipedia.org
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
+
 ## Goes with
 
 - **[habanero](../ingredients/habanero.md)**: 4 of our 9 recipes with tequila have it, 52.7 times as often as by chance

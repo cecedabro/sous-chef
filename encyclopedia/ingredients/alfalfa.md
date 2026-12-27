@@ -10,6 +10,10 @@ Species of plant, alfalfa. Latin: *Medicago sativa*. [Wikipedia](https://en.wiki
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Alfalfa: dipped in boiling water or stir-fried well ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+
 ## Goes with
 
 - **[hummus](../ingredients/hummus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

@@ -48,11 +48,6 @@ The nuts may be sold in the shell or out, blanched, chopped, sliced, or processe
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Hazelnut), CC BY-SA 4.0.
 
-## Instead of it
-
-- **[ground hazelnut](../ingredients/ground-hazelnut.md)**: "However, hazelnut meal can be readily substituted by almond meal, which is sometimes more commonly available and similar in all properties except flavor." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Hazelnut))
-- **[almond flour](../ingredients/almond-flour.md)**: "However, hazelnut meal can be readily substituted by almond meal, which is sometimes more commonly available and similar in all properties except flavor." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Hazelnut))
-
 ## Nutrition per 100 g
 
 Hazelnut, no added salt (as-sold; same food).

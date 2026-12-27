@@ -12,7 +12,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Choosing and keeping
 
-Leaves can be individually trimmed from the plant for use throughout its growth period. It will keep for a couple days but is best when fresh.*'*'
+Leaves can be individually trimmed from the plant for use throughout its growth period. It will keep for a couple days but is best when fresh.'
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Malabar_Spinach), CC BY-SA 4.0.
 

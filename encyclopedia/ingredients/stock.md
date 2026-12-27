@@ -6,6 +6,10 @@
 
 Flavored liquid that can be served as a drink or used in cooking. [Wikipedia](https://en.wikipedia.org/wiki/Broth) · [Nederlands](https://nl.wikipedia.org/wiki/Bouillon_%28voedsel%29) · [Wikidata Q275068](https://www.wikidata.org/wiki/Q275068)
 
+## Safety
+
+- allergen: may contain celery
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -27,7 +31,7 @@ Flavored liquid that can be served as a drink or used in cooking. [Wikipedia](ht
 - **[pork](../ingredients/pork.md)**: 3 of our 51 recipes with stock have it, 6.5 times as often as by chance
 - **[ground ginger](../ingredients/ground-ginger.md)**: 5 of our 51 recipes with stock have it, 6.0 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 51 recipes with stock have it, 5.5 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 5 of our 51 recipes with stock have it, 5.4 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 51 recipes with stock have it, 5.4 times as often as by chance
 
 ## Cuisines that use it most
 

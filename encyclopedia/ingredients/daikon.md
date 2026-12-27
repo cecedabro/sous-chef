@@ -34,7 +34,6 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:White_Radis
 ## Instead of it
 
 - **[jicama](../ingredients/jicama.md)**: "If you can't find any variety of white radish, jicama will provide a similar crisp and watery texture, though the flavor is quite different." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:White_Radish))
-- **[potato chips](../ingredients/potato-chips.md)**: "If you can't find any variety of white radish, jicama will provide a similar crisp and watery texture, though the flavor is quite different." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:White_Radish))
 
 ## Nutrition per 100 g
 

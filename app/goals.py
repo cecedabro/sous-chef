@@ -17,7 +17,10 @@ INTAKE = load('daily-intake.yaml')                      # EU food labels: one nu
 EFSA = load('reference-intakes.yaml')                   # EFSA: men and women apart
 GUIDELINES = load('guidelines.yaml')                    # Health Council of the Netherlands: food groups
 REFERENCES = {'label': 'the EU food label (one number for all adults)', 'men': 'EFSA, men', 'women': 'EFSA, women'}
-NOT_AS_SUCH = {'spice', 'herb', 'baking and sweet', 'drink and liquid', 'oil and fat', 'stock and soup'}       # nobody eats 100 g of these
+NOT_AS_SUCH = {'spice', 'herb', 'baking and sweet', 'drink and liquid', 'oil and fat', 'stock and soup', 'sauce and condiment'}       # nobody eats 100 g of these
+EATEN_COOKED = {'plant protein and pulse', 'grain, pasta and bread'}
+NO_GOAL = {'energy-kcal', 'energy-kj', 'energy', 'carbohydrate', 'fat', 'water'}      # a range or a means, not something to get more of
+ENOUGH = 5                                              # meals logged in a week before we say anything about nutrients
 
 
 def reference(kitchen):
@@ -34,16 +37,16 @@ def reference(kitchen):
 
 def of_recipe(k, lines):
     """lines: [(Line, Weight or None)] -> (nutrients of the whole dish, how many lines counted, how many lines)"""
-    known = [(l.options[0], w.grams) for l, w in lines if w and k.nutrition(l.options[0])]
+    known = [(l.options[0], w.grams, amounts.state_of(l.text)) for l, w in lines if w and k.nutrition(l.options[0])]
     return amounts.nutrition(k, known), len(known), len(lines)
 
 
 def eaten(kitchen, days):
-    """Every ingredient of every logged meal: (ingredient, grams on your plate or None)"""
+    """Every ingredient of every logged meal: (ingredient, grams on your plate or None, its state)"""
     for meal in kitchen.meals(days):
         share = meal['eaten'] / meal['servings'] if meal['servings'] else None
-        for i, grams in kitchen.eaten(meal['id']):
-            yield i, grams * share if grams is not None and share is not None else None
+        for i, grams, state in kitchen.eaten(meal['id']):
+            yield i, grams * share if grams is not None and share is not None else None, state
 
 
 def amount_of(nutrition, nutrient):
@@ -52,29 +55,39 @@ def amount_of(nutrition, nutrient):
         return 0
     if nutrient == 'epa-and-dha':
         parts = [nutrition.values[x] for x in ('epa', 'dha') if x in nutrition.values]
-        return sum(v[1] for v in parts) * (1000 if parts[0][2] == 'g' else 1) if len(parts) == 2 else None
+        return sum(0 if v[3] == 'below' else v[1] for v in parts) * (1000 if parts[0][2] == 'g' else 1) if len(parts) == 2 else None
     return nutrition.values[nutrient][1] if nutrient in nutrition.values else None
 
 
 def week(k, kitchen, days=7):
-    """-> rows (name, amount, unit, percent of the daily amount times 7, foods that give most) and how complete it is"""
+    """-> rows (name, amount, unit, percent of the daily amount for the days you logged, foods that give most) and how complete it is"""
     daily, total, best = reference(kitchen)['daily'], collections.Counter(), collections.defaultdict(collections.Counter)
-    lines = counted = 0
-    for i, grams in eaten(kitchen, days):
+    lines, counted, knows = 0, 0, collections.Counter()
+    for i, grams, state in eaten(kitchen, days):
         lines += 1
-        nutrition = k.nutrition(i)
+        nutrition = amounts.profile(k, i, state)
         if grams is None or not nutrition:
             continue
         counted += 1
         for n in daily:
             per_100 = amount_of(nutrition, n)
             if per_100 is not None:
+                knows[n] += 1
                 total[n] += per_100 * grams / 100
                 best[n][i] += per_100 * grams / 100
-    rows = [dict(id=n, name=name, amount=total[n], unit=unit, goal=per_day * days, percent=100 * total[n] / (per_day * days), limit=n in INTAKE['limits'],
-                 best=[i for i, v in best[n].most_common(3) if v]) for n, (per_day, unit, name) in daily.items() if n in total]
     meals = kitchen.meals(days)
-    return dict(rows=rows, meals=len(meals), days=len({m['day'] for m in meals}), lines=lines, counted=counted)
+    logged = len({m['day'] for m in meals}) or 1                                # a week with two days in it is compared with two days
+    rows = [dict(id=n, name=name, amount=total[n], unit=unit, goal=per_day * logged, percent=100 * total[n] / (per_day * logged), limit=n in INTAKE['limits'], known=knows[n],
+                 best=[i for i, v in best[n].most_common(3) if v]) for n, (per_day, unit, name) in daily.items() if n in total]
+    return dict(rows=rows, meals=len(meals), days=logged if meals else 0, lines=lines, counted=counted)
+
+
+def on_the_low_side(result, n=3):
+    """The nutrients you got least of: under two thirds of the advice, and only when we knew the number for most of the foods. No opinion otherwise."""
+    if result['meals'] < ENOUGH or not result['lines'] or result['counted'] / result['lines'] < .6:
+        return []
+    rows = [r for r in result['rows'] if not r['limit'] and r['id'] not in NO_GOAL and r['percent'] < 67 and r['known'] >= .7 * result['counted']]
+    return sorted(rows, key=lambda r: r['percent'])[:n]
 
 
 def food_group(k, ingredient):
@@ -93,21 +106,24 @@ def food_group(k, ingredient):
 def plate(k, kitchen, days=7):
     """-> the guidelines with how many grams you had of each, and from what"""
     grams, foods = collections.Counter(), collections.defaultdict(collections.Counter)
-    for i, g in eaten(kitchen, days):
+    for i, g, state in eaten(kitchen, days):
         for name in food_group(k, i) if g else ():
-            grams[name] += g
-            foods[name][i] += g
+            real = g * amounts.when_cooked(k, i, state) if name == 'pulses' else g      # the advice is about cooked beans
+            grams[name] += real
+            foods[name][i] += real
     return [dict(id=name, **rule, had=grams[name], percent=100 * grams[name] / rule['grams'] if rule['grams'] else None, foods=[i for i, _ in foods[name].most_common(4)])
             for name, rule in GUIDELINES['food'].items()]
 
 
-def rich_in(k, nutrient, n=8, stock=()):
-    """Foods with the most of it per 100 g, what you have at home first. Only foods people eat by the plate."""
+def rich_in(k, nutrient, n=8, stock=(), avoid=lambda i: False):
+    """Foods with the most of it per 100 g as you eat them, what you have at home first. avoid: what must not be proposed to you."""
     got = []
     for i in k.names:
-        if k.group[i] in NOT_AS_SUCH or len(k.used_in.get(i, ())) < 5:
+        if k.group[i] in NOT_AS_SUCH or i.endswith(('-zest', '-peel', '-powder', '-flour')) or len(k.used_in.get(i, ())) < 5 or avoid(i):
             continue
-        nutrition = k.nutrition(i)
+        nutrition = amounts.profile(k, i, 'cooked') if k.group[i] in EATEN_COOKED else k.nutrition(i)
+        if k.group[i] in EATEN_COOKED and nutrition and nutrition.state not in ('cooked', 'tinned', 'as-sold'):
+            continue
         per_100 = nutrition and nutrition.note == 'same food' and nutrition.state != 'dried' and amount_of(nutrition, nutrient)
         if per_100:
             got.append((per_100, i))

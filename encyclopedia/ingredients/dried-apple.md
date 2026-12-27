@@ -14,6 +14,10 @@ decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[cornbread](../ingredients/cornbread.md)**: 5 of our 10 recipes with dried apple have it, 183.7 times as often as by chance

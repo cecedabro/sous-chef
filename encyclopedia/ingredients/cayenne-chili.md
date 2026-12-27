@@ -1,10 +1,10 @@
 # cayenne chili
 
-*cayennepeper vers*, vegetable. Family: cayenne chili → chili pepper.
+*verse cayennepeper*, vegetable. Family: cayenne chili → chili pepper.
 
 ## What it weighs
 
-piece: about 45 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw"); decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
+decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
 
 ## Nutrition per 100 g
 

@@ -8,40 +8,46 @@ Liqueur containing cream. [Wikipedia](https://en.wikipedia.org/wiki/Cream_liqueu
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
 ## Safety
 
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
 - allergen: contains milk
 
 ## Nutrition per 100 g
 
-Liqueurs, cream (as-sold; same food).
+Cream liqueur (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 305 kcal |
-| Protein | 3 g |
-| Fat | 13 g |
-| Saturated fat | 8.2 g |
-| Carbohydrate | 21.8 g |
-| Sugars | 21.8 g |
-| Fibre | 0 g |
-| Salt | below 0.2225 g |
-| Calcium | 18 mg |
-| Iron | 0.1 mg |
-| Magnesium | 2 mg |
-| Potassium | 19 mg |
-| Zinc | 0.2 mg |
-| Selenium | trace |
-| Vitamin A | 205 µg |
-| Folate (vitamin B11) | trace |
-| Vitamin B12 | trace |
-| Vitamin C | 0 mg |
-| Vitamin D | trace |
-| Vitamin E | 0.57 mg |
+| Energy | 262 kcal |
+| Protein | 0.75 g |
+| Fat | 10.178 g |
+| Saturated fat | 5.421 g |
+| Carbohydrate | 18 g |
+| Sugars | 18 g |
+| Fibre | 0.03153 g |
+| Salt | 0.03 g |
+| Calcium | 27 mg |
+| Iron | 0.04 mg |
+| Magnesium | 4 mg |
+| Potassium | 48 mg |
+| Zinc | 0.11 mg |
+| Iodine | 1 µg |
+| Vitamin A | 111 µg |
+| Vitamin B1 (thiamin) | 0.011 mg |
+| Vitamin B2 (riboflavin) | 0.049 mg |
+| Vitamin B3 (niacin) | 0.12 mg |
+| Vitamin B6 | 0.005 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0.1 µg |
+| Vitamin C | 0.321 mg |
+| Vitamin D | 0.03 µg |
+| Vitamin E | 0.23 mg |
+| Vitamin K1 | 1.6 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-768. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food P5A1000. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

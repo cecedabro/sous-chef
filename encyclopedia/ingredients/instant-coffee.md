@@ -25,36 +25,35 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Coffee, instant, powder (as-sold; same food).
+Coffee instant powder (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 283 kcal |
-| Protein | 11.2 g |
-| Fat | trace |
-| Saturated fat | trace |
-| Carbohydrate | 42.6 g |
-| Sugars | 3.6 g |
-| Fibre | 34.1 g |
-| Salt | 0.1 g |
-| Calcium | 170 mg |
-| Iron | 4.4 mg |
-| Magnesium | 390 mg |
-| Potassium | 4380 mg |
-| Zinc | 0.5 mg |
-| Iodine | 20 µg |
+| Energy | 150 kcal |
+| Protein | 19.5 g |
+| Fat | 1.2 g |
+| Carbohydrate | 4.1 g |
+| Sugars | 0 g |
+| Fibre | 22.3 g |
+| Salt | 0.12 g |
+| Calcium | 156 mg |
+| Iron | 3.8 mg |
+| Magnesium | 368 mg |
+| Potassium | 3540 mg |
+| Zinc | 0.7 mg |
 | Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0.01 mg |
-| Vitamin B2 (riboflavin) | 0.11 mg |
-| Vitamin B3 (niacin) | 22 mg |
+| Vitamin B1 (thiamin) | 0.008 mg |
+| Vitamin B2 (riboflavin) | 0.092 mg |
+| Vitamin B3 (niacin) | 25.1 mg |
 | Vitamin B6 | 0.03 mg |
-| Folate (vitamin B11) | 1 µg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
+| Vitamin K1 | 1.9 µg |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 983. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food N420900. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

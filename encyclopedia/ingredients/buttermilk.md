@@ -65,32 +65,33 @@ Buttermilk (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 34 kcal |
-| Protein | 3.4 g |
-| Fat | 0.5 g |
-| Saturated fat | 0.3 g |
-| Carbohydrate | 4 g |
-| Sugars | 4 g |
+| Energy | 39 kcal |
+| Protein | 3.23 g |
+| Fat | 0.56 g |
+| Saturated fat | 0.39 g |
+| Carbohydrate | 4.73 g |
+| Sugars | 4.73 g |
 | Fibre | 0 g |
-| Salt | 0.1 g |
-| Calcium | 110 mg |
-| Iron | 0.1 mg |
-| Magnesium | 16 mg |
-| Potassium | 150 mg |
-| Zinc | 0.5 mg |
-| Iodine | 7.3 µg |
-| Vitamin A | 10 µg |
-| Vitamin B1 (thiamin) | 0.03 mg |
-| Vitamin B2 (riboflavin) | 0.16 mg |
-| Vitamin B3 (niacin) | 0.1 mg |
+| Salt | 0.094 g |
+| Calcium | 103 mg |
+| Iron | 0.07 mg |
+| Magnesium | 10.6 mg |
+| Potassium | 158 mg |
+| Zinc | 0.28 mg |
+| Iodine | 13 µg |
+| Vitamin A | 3.9 µg |
+| Vitamin B1 (thiamin) | 0.064 mg |
+| Vitamin B2 (riboflavin) | 0.179 mg |
+| Vitamin B3 (niacin) | 0.598 mg |
 | Vitamin B6 | 0.04 mg |
-| Folate (vitamin B11) | 5 µg |
-| Vitamin B12 | 0.2 µg |
-| Vitamin C | 0.6 mg |
+| Folate (vitamin B11) | 7.8 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.4 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.02 mg |
+| Vitamin E | 0.022 mg |
+| Vitamin K1 | trace |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 529. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food M150000. A nutrient that is not listed is not known.
 
 ## Footprint
 

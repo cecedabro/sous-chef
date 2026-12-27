@@ -22,7 +22,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Safety
 
-- Never raw or unripe: that causes stomach pain and vomiting ([BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/poisonous-plants-how-to-protect-yourself-and-what-to-do-in-case-of-poisoning/))
+- Elderberry: never raw or unripe: that causes stomach pain and vomiting ([BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/poisonous-plants-how-to-protect-yourself-and-what-to-do-in-case-of-poisoning/))
 
 ## Nutrition per 100 g
 

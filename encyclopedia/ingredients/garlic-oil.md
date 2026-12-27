@@ -10,6 +10,10 @@ Oil from Allium sativum. [Wikipedia](https://en.wikipedia.org/wiki/Garlic_oil) Â
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Garlic oil: do not keep home-made garlic oil: the bacterium of botulism can grow in it ([RIVM](https://www.rivm.nl/baby-eet-honing-is-er-risico-op-infantiel-botulisme))
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.

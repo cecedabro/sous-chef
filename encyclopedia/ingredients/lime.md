@@ -8,7 +8,7 @@ Green and acidic citrus fruit of various Citrus species. [Wikipedia](https://en.
 
 ## What it weighs
 
-piece: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lime, raw"); slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lime, raw").
+slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lime, raw").
 
 ## Diet
 

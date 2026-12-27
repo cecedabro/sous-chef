@@ -10,6 +10,10 @@ Sauce. [Wikipedia](https://en.wikipedia.org/wiki/Bolognese_sauce) · [Nederlands
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- allergen: may contain celery
+
 ## In spice mixes and flavour bases
 
 [Italian seasoning](../mixes/w-italian-seasoning.md)

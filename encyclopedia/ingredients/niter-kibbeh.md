@@ -6,6 +6,10 @@
 
 Seasoned clarified butter used in Ethiopian and Eritrean cuisine. [Wikipedia](https://en.wikipedia.org/wiki/Niter_kibbeh) · [Wikidata Q2697883](https://www.wikidata.org/wiki/Q2697883)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

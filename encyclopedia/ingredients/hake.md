@@ -15,7 +15,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains fish
-- eaten raw: frozen first, 24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish ([European Union](https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx))
+- Hake, if you eat it raw or half raw: freeze it first, 24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish ([European Union](https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx))
 
 ## Choosing and keeping
 
@@ -25,26 +25,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Hake), CC B
 
 ## Nutrition per 100 g
 
-Hake, flesh only, raw (raw; same food).
+Hake raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 92 kcal |
-| Protein | 18 g |
-| Fat | 2.2 g |
-| Saturated fat | 0.3 g |
+| Energy | 86 kcal |
+| Protein | 17.2 g |
+| Fat | 1.93 g |
+| Saturated fat | 0.338 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Salt | below 0.25 g |
-| Calcium | 14 mg |
-| Iron | 0.5 mg |
-| Magnesium | 23 mg |
-| Potassium | 270 mg |
-| Zinc | 0.3 mg |
-| Vitamin C | trace |
-| Vitamin D | trace |
+| Fibre | 0 g |
+| Salt | 0.252 g |
+| Calcium | 41 mg |
+| Iron | 0.0685 mg |
+| Magnesium | 21 mg |
+| Potassium | 294 mg |
+| Zinc | 0.291 mg |
+| Iodine | 12 µg |
+| Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | 0.1 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 2.3 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 5.6 µg |
+| Vitamin B12 | 1.155 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.32 mg |
+| Vitamin K1 | 0.01 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-070. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food T209100. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

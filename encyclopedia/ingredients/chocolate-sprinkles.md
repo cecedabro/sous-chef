@@ -6,6 +6,10 @@
 
 Candy topping. [Wikipedia](https://en.wikipedia.org/wiki/Hagelslag) · [Nederlands](https://nl.wikipedia.org/wiki/Hagelslag) · [Wikidata Q152547](https://www.wikidata.org/wiki/Q152547)
 
+## Diet
+
+vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain milk
@@ -32,7 +36,37 @@ Candy topping. [Wikipedia](https://en.wikipedia.org/wiki/Hagelslag) · [Nederlan
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Chocolate sprinkles (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 475 kcal |
+| Protein | 4.062 g |
+| Fat | 19.7 g |
+| Saturated fat | 11.9 g |
+| Carbohydrate | 68 g |
+| Sugars | 66.2 g |
+| Fibre | 4.728 g |
+| Salt | 0.14 g |
+| Calcium | 28 mg |
+| Iron | 8.522 mg |
+| Magnesium | 98 mg |
+| Potassium | 460 mg |
+| Zinc | 1.231 mg |
+| Iodine | 1 µg |
+| Vitamin A | 0.001 µg |
+| Vitamin B1 (thiamin) | 0.022 mg |
+| Vitamin B2 (riboflavin) | 0.032 mg |
+| Vitamin B3 (niacin) | 0.361 mg |
+| Vitamin B6 | 0.061 mg |
+| Folate (vitamin B11) | 8 µg |
+| Vitamin B12 | 0.2 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.74 µg |
+| Vitamin E | 0.145 mg |
+| Vitamin K1 | 3 µg |
+
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food S660000. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

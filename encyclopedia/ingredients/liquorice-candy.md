@@ -6,6 +6,11 @@
 
 Flavored with the extract of the roots of the licorice plant. [Wikipedia](https://en.wikipedia.org/wiki/Liquorice_%28confectionery%29) · [Nederlands](https://nl.wikipedia.org/wiki/Drop) · [Wikidata Q138811](https://www.wikidata.org/wiki/Q138811)
 
+## Safety
+
+- Pregnant? Not too much liquorice ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
+- allergen: may contain gluten
+
 ## Nutrition per 100 g
 
 Liquorice candies (as-sold; same food).

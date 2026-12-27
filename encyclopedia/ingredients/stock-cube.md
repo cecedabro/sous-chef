@@ -6,6 +6,10 @@
 
 Dehydrated broth or stock formed into a small cube. [Wikipedia](https://en.wikipedia.org/wiki/Bouillon_cube) · [Nederlands](https://nl.wikipedia.org/wiki/Bouillonblokje) · [Wikidata Q937013](https://www.wikidata.org/wiki/Q937013)
 
+## Diet
+
+vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain celery
@@ -20,12 +24,12 @@ Dehydrated broth or stock formed into a small cube. [Wikipedia](https://en.wikip
 - **[potash](../ingredients/potash.md)**: 6 of our 84 recipes with stock cube have it, 29.2 times as often as by chance
 - **[locust bean](../ingredients/locust-bean.md)**: 7 of our 84 recipes with stock cube have it, 27.8 times as often as by chance
 - **[scent leaf](../ingredients/scent-leaf.md)**: 3 of our 84 recipes with stock cube have it, 26.2 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 27 of our 84 recipes with stock cube have it, 25.1 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 23 of our 84 recipes with stock cube have it, 25.1 times as often as by chance
 - **[goat](../ingredients/goat.md)**: 4 of our 84 recipes with stock cube have it, 25.0 times as often as by chance
 - **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 84 recipes with stock cube have it, 24.3 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 38 of our 84 recipes with stock cube have it, 23.4 times as often as by chance
+- **[crayfish](../ingredients/crayfish.md)**: 4 of our 84 recipes with stock cube have it, 21.9 times as often as by chance
 - **[habanero](../ingredients/habanero.md)**: 12 of our 84 recipes with stock cube have it, 16.9 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 9 of our 84 recipes with stock cube have it, 16.4 times as often as by chance
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[beef bone](../ingredients/beef-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

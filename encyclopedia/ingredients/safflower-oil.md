@@ -21,37 +21,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Oil, safflower (as-sold; same food).
+Safflower oil (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 899 kcal |
-| Protein | trace |
-| Fat | 99.9 g |
-| Saturated fat | 9.7 g |
+| Energy | 900 kcal |
+| Protein | 0 g |
+| Fat | 100 g |
+| Saturated fat | 9.18 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Salt | below 0 g |
-| Calcium | trace |
-| Iron | trace |
-| Magnesium | trace |
-| Potassium | trace |
-| Zinc | trace |
-| Iodine | trace |
-| Selenium | trace |
-| Vitamin A | trace |
-| Vitamin B1 (thiamin) | trace |
-| Vitamin B2 (riboflavin) | trace |
-| Vitamin B3 (niacin) | trace |
-| Vitamin B6 | trace |
-| Folate (vitamin B11) | trace |
+| Fibre | 0 g |
+| Salt | 0.00412 g |
+| Calcium | 0.441701 mg |
+| Iron | 0.115572 mg |
+| Magnesium | 0.445471 mg |
+| Potassium | 0.678015 mg |
+| Zinc | 0.04011 mg |
+| Iodine | 0.01 µg |
+| Vitamin A | 21 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 40.68 mg |
-| Vitamin K1 | 3.4 µg |
+| Vitamin E | 38.7 mg |
+| Vitamin K1 | 7.4 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-042. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food Q340000. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

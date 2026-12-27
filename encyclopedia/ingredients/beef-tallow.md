@@ -16,37 +16,36 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Nutrition per 100 g
 
-Beef, trimmed fat, raw (raw; same food).
+Dripping, beef (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 732 kcal |
-| Protein | 3 g |
-| Fat | 80 g |
-| Saturated fat | 37.4 g |
-| Carbohydrate | 0 g |
+| Energy | 891 kcal |
+| Protein | trace |
+| Fat | 99 g |
+| Saturated fat | 50.62 g |
+| Carbohydrate | trace |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0 g |
-| Calcium | 2 mg |
-| Iron | 0.9 mg |
-| Magnesium | 6 mg |
-| Potassium | 132 mg |
-| Zinc | 1 mg |
-| Iodine | 0 µg |
-| Selenium | 5 µg |
-| Vitamin A | 25 µg |
-| Vitamin B1 (thiamin) | 0.01 mg |
-| Vitamin B2 (riboflavin) | 0.02 mg |
-| Vitamin B3 (niacin) | 1.1 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (vitamin B11) | 1 µg |
-| Vitamin B12 | 0.7 µg |
+| Salt | below 0.0125 g |
+| Calcium | 1 mg |
+| Iron | 0.2 mg |
+| Magnesium | trace |
+| Potassium | 4 mg |
+| Iodine | 5 µg |
+| Selenium | trace |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | trace |
+| Vitamin B6 | trace |
+| Folate (vitamin B11) | trace |
+| Vitamin B12 | trace |
 | Vitamin C | 0 mg |
-| Vitamin D | 0.6 µg |
-| Vitamin E | 1.3 mg |
+| Vitamin D | trace |
+| Vitamin E | 0.4 mg |
+| Vitamin K1 | 24.5 µg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.345. A nutrient that is not listed is not known.
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-487. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

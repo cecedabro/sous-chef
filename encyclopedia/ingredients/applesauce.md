@@ -34,37 +34,37 @@ Puréed apples. [Wikipedia](https://en.wikipedia.org/wiki/Apple_sauce) · [Neder
 
 ## Nutrition per 100 g
 
-Apple sauce, homemade (as-sold; same food).
+Apple sauce (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 79 kcal |
-| Protein | 0.3 g |
-| Fat | 0.2 g |
-| Saturated fat | 0.05 g |
-| Carbohydrate | 20.2 g |
-| Sugars | 20.2 g |
-| Fibre | 1.4 g |
-| Salt | below 0.005 g |
+| Energy | 59 kcal |
+| Protein | 0.338 g |
+| Fat | 0.399 g |
+| Saturated fat | 0.16 g |
+| Carbohydrate | 12.5 g |
+| Sugars | 11.558 g |
+| Fibre | 1.815 g |
+| Salt | 0.002 g |
 | Calcium | 5 mg |
-| Iron | 0.11 mg |
-| Magnesium | 3 mg |
-| Potassium | 75 mg |
-| Zinc | 0 mg |
-| Iodine | 3 µg |
-| Selenium | trace |
-| Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0.03 mg |
-| Vitamin B2 (riboflavin) | 0.01 mg |
-| Vitamin B3 (niacin) | 0.1 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (vitamin B11) | 1 µg |
+| Iron | 0.1 mg |
+| Magnesium | 4 mg |
+| Potassium | 89 mg |
+| Zinc | 0.03 mg |
+| Iodine | 2 µg |
+| Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.007 mg |
+| Vitamin B2 (riboflavin) | 0.032 mg |
+| Vitamin B3 (niacin) | 0.072 mg |
+| Vitamin B6 | 0.04137 mg |
+| Folate (vitamin B11) | 3 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 9 mg |
+| Vitamin C | 5.675 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.1 mg |
+| Vitamin E | 0.137 mg |
+| Vitamin K1 | 4 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-851. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food Y843143. A nutrient that is not listed is not known.
 
 ## Footprint
 

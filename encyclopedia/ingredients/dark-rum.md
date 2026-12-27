@@ -10,6 +10,10 @@
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
+
 ## Goes with
 
 - **[allspice](../ingredients/allspice.md)**: 3 of our 16 recipes with dark rum have it, 15.3 times as often as by chance

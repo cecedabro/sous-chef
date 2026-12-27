@@ -10,6 +10,10 @@ Ice cream flavored with vanilla. [Wikipedia](https://en.wikipedia.org/wiki/Vanil
 
 decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ice cream, dairy, vanilla").
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

@@ -10,6 +10,10 @@ Distilled alcoholic beverage made from sugarcane. [Wikipedia](https://en.wikiped
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
+
 ## Goes with
 
 - **[apple](../ingredients/apple.md)**: 3 of our 14 recipes with rum have it, 13.1 times as often as by chance

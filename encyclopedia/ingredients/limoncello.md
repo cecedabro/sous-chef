@@ -10,6 +10,10 @@ Italian lemon liqueur. [Wikipedia](https://en.wikipedia.org/wiki/Limoncello) · 
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
+
 ## Goes with
 
 - **[lemon curd](../ingredients/lemon-curd.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

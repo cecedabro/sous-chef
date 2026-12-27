@@ -10,6 +10,10 @@ Brown sauce for seasoning of steaks. [Wikipedia](https://en.wikipedia.org/wiki/S
 
 decilitre: about 114.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sauce, steak, tomato based").
 
+## Diet
+
+vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain fish

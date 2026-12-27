@@ -47,10 +47,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cr%C3%A8me_
 
 ## Instead of it
 
-- **[buttermilk](../ingredients/buttermilk.md)**: "If you can't get your hands on crème fraîche, you can make it yourself by mixing cultured buttermilk into heavy cream (about 5–20% buttermilk by volume) and letting it sit at room temperature (~70°F/22°C) for 12–36 hours until soured and thickened to your preference." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cr%C3%A8me_Fraiche))
 - **[heavy cream](../ingredients/heavy-cream.md)**: "If you can't get your hands on crème fraîche, you can make it yourself by mixing cultured buttermilk into heavy cream (about 5–20% buttermilk by volume) and letting it sit at room temperature (~70°F/22°C) for 12–36 hours until soured and thickened to your preference." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cr%C3%A8me_Fraiche))
 - **[sour cream](../ingredients/sour-cream.md)**: "Sour cream also makes a reasonable substitute, though you should note that the fat and moisture contents can differ between sour cream and crème fraîche." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cr%C3%A8me_Fraiche))
-- **[shortening](../ingredients/shortening.md)**: "Sour cream also makes a reasonable substitute, though you should note that the fat and moisture contents can differ between sour cream and crème fraîche." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cr%C3%A8me_Fraiche))
 
 ## Nutrition per 100 g
 

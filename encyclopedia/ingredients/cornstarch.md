@@ -49,7 +49,6 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cornstarch)
 
 ## Instead of it
 
-- **[potato chips](../ingredients/potato-chips.md)**: "When a recipe uses cornstarch to make a crisp coating, you can often substitute cornmeal, some variety of flour, or another starch." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cornstarch))
 - **[cornmeal](../ingredients/cornmeal.md)**: "When a recipe uses cornstarch to make a crisp coating, you can often substitute cornmeal, some variety of flour, or another starch." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cornstarch))
 - **[flour](../ingredients/flour.md)**: "When a recipe uses cornstarch to make a crisp coating, you can often substitute cornmeal, some variety of flour, or another starch." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cornstarch))
 

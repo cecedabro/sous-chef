@@ -10,6 +10,10 @@ French pastry. [Wikipedia](https://en.wikipedia.org/wiki/Croissant) · [Nederlan
 
 piece (small): about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Croissant, plain, industrially made"); piece (large): about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Croissant, plain, industrially made").
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten

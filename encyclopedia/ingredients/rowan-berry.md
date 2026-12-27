@@ -20,6 +20,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 **Only eat it when you are completely sure which plant it is.** See [picking wild plants](../wild/README.md).
 
+## Safety
+
+- Rowan berry: there is a risk, but we found no official rule yet. Look it up before you use it
+
 ## Nutrition per 100 g
 
 Rowan-berries, raw (raw; same food).

@@ -10,6 +10,10 @@ Sweet beverage made by mixing milk with cocoa or chocolate powder. [Wikipedia](h
 
 decilitre: about 105.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Milk, chocolate, fluid, commercial, whole, with added vitamin A and vitamin D").
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

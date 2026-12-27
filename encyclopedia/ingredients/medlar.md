@@ -24,26 +24,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Medlar), CC
 
 ## Nutrition per 100 g
 
-Medlars, flesh only (as-sold; same food).
+Medlar raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 42 kcal |
+| Energy | 45 kcal |
 | Protein | 0.5 g |
-| Fat | trace |
-| Saturated fat | trace |
-| Carbohydrate | 10.6 g |
-| Sugars | 10.6 g |
-| Salt | below 0.015 g |
-| Calcium | 30 mg |
-| Iron | 0.5 mg |
+| Fat | 0.2 g |
+| Saturated fat | 0.038 g |
+| Carbohydrate | 9.2 g |
+| Sugars | 8.58 g |
+| Fibre | 2.07 g |
+| Salt | 0.01 g |
+| Calcium | 22 mg |
+| Iron | 0.36 mg |
 | Magnesium | 11 mg |
-| Potassium | 250 mg |
+| Potassium | 260 mg |
+| Zinc | 0.05 mg |
+| Iodine | 2 µg |
+| Vitamin A | 133 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.027 mg |
+| Vitamin B3 (niacin) | 0.19 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 14 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 2 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 0.172 mg |
+| Vitamin K1 | 5 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-152. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F150100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

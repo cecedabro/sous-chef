@@ -8,7 +8,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[crayfish](../ingredients/crayfish.md)**: 6 of our 11 recipes with locust bean have it, 42.6 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 6 of our 11 recipes with locust bean have it, 50.1 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 9 of our 11 recipes with locust bean have it, 42.3 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 7 of our 11 recipes with locust bean have it, 27.8 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 11 recipes with locust bean have it, 25.7 times as often as by chance

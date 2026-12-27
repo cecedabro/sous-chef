@@ -39,37 +39,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Mandarin, fresh (as-sold; same food).
+Mandarin raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 45 kcal |
-| Protein | 0.8 g |
-| Fat | 0.2 g |
-| Saturated fat | 0 g |
-| Carbohydrate | 9.2 g |
-| Sugars | 8.6 g |
-| Fibre | 1.7 g |
-| Salt | 0 g |
-| Calcium | 23 mg |
-| Iron | 0.1 mg |
-| Magnesium | 9.3 mg |
+| Energy | 53 kcal |
+| Protein | 1 g |
+| Fat | 0.3 g |
+| Saturated fat | 0.042 g |
+| Carbohydrate | 10.1 g |
+| Sugars | 10.1 g |
+| Fibre | 1.12 g |
+| Salt | 0.0072 g |
+| Calcium | 26 mg |
+| Iron | 0.158 mg |
+| Magnesium | 11 mg |
 | Potassium | 140 mg |
-| Zinc | 0.1 mg |
-| Iodine | 1 µg |
-| Selenium | 2.4 µg |
-| Vitamin A | 30 µg |
-| Vitamin B1 (thiamin) | 0.09 mg |
+| Zinc | 0.07 mg |
+| Iodine | 0.8 µg |
+| Vitamin A | 140 µg |
+| Vitamin B1 (thiamin) | 0.006 mg |
 | Vitamin B2 (riboflavin) | 0.03 mg |
-| Vitamin B3 (niacin) | 0.32 mg |
-| Vitamin B6 | 0.06 mg |
-| Folate (vitamin B11) | 18.1 µg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.023 mg |
+| Folate (vitamin B11) | 18 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 39.4 mg |
+| Vitamin C | 30 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.21 mg |
+| Vitamin E | 0.15 mg |
+| Vitamin K1 | 0.1 µg |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 397. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F606100. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

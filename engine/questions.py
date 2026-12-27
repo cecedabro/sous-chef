@@ -8,7 +8,7 @@ def what_is(k, safety, ingredient):
     out = [Finding('ok', ' → '.join(line), ('ingredient list, data/ingredients.txt',))]
     got = safety.core_temperature(ingredient)
     if got: out.append(Finding('ok', f'heat it to {got[0]} °C in the middle', (*safety.why(ingredient, got[1]), *safety.cite(got[1]))))
-    for r in safety.find('vulnerable', ingredient): out.append(Finding('ok', f"pregnant, very young, old or ill: not {r['avoid']}", (*safety.why(ingredient, r), *safety.cite(r))))
+    for r in safety.find('vulnerable', ingredient): out.append(Finding('ok', r.get('text') or f"pregnant, very young, old or ill: not {r['avoid']}", (*safety.why(ingredient, r), *safety.cite(r))))
     for a, level in k.allergens(ingredient): out.append(Finding('ok', f"allergen: {level.replace('_', ' ')} {a}", ('Open Food Facts, made by volunteers, says so too; still an unchecked draft' if a in k.confirmed(ingredient) else 'only our own unchecked draft',)))
     return out
 

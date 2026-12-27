@@ -6,6 +6,10 @@
 
 Traditional Asian dish common in several regions. [Wikipedia](https://en.wikipedia.org/wiki/Salted_duck_egg) · [Wikidata Q2902203](https://www.wikidata.org/wiki/Q2902203)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains egg

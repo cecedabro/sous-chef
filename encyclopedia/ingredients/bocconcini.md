@@ -2,6 +2,10 @@
 
 *mozzarellabolletjes*, dairy and egg. Family: bocconcini → mozzarella → cheese.
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

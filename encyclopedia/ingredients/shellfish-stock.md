@@ -2,9 +2,14 @@
 
 *schaaldierbouillon*, stock and soup. Family: shellfish stock → stock.
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains crustacean
+- allergen: may contain celery
 
 ## Goes with
 

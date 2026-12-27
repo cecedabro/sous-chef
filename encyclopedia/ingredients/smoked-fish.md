@@ -6,6 +6,10 @@
 
 Fish preserved by smoking. [Wikipedia](https://en.wikipedia.org/wiki/Smoked_fish) · [Wikidata Q70608](https://www.wikidata.org/wiki/Q70608)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
@@ -15,7 +19,7 @@ Fish preserved by smoking. [Wikipedia](https://en.wikipedia.org/wiki/Smoked_fish
 
 - **[periwinkle](../ingredients/periwinkle.md)**: 3 of our 9 recipes with smoked fish have it, 306.2 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 9 recipes with smoked fish have it, 52.3 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 4 of our 9 recipes with smoked fish have it, 34.7 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 9 recipes with smoked fish have it, 40.8 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 6 of our 9 recipes with smoked fish have it, 34.5 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 5 of our 9 recipes with smoked fish have it, 24.3 times as often as by chance
 

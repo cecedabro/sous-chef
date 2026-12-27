@@ -2,6 +2,10 @@
 
 *colatura*, sauce and condiment. 
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains fish

@@ -2,6 +2,10 @@
 
 *kokosrum*, drink and liquid. 
 
+## Safety
+
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
+
 ## Goes with
 
 - **[pineapple juice](../ingredients/pineapple-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes

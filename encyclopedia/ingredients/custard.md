@@ -6,6 +6,10 @@
 
 Variety of culinary preparations based on a cooked mixture of milk or cream and egg yolk. [Wikipedia](https://en.wikipedia.org/wiki/Custard) · [Nederlands](https://nl.wikipedia.org/wiki/Custard) · [Wikidata Q625825](https://www.wikidata.org/wiki/Q625825)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain egg

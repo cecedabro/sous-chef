@@ -10,6 +10,10 @@ Cracker confectionery usually sweetened with honey. [Wikipedia](https://en.wikip
 
 decilitre crushed: about 35.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cookies, graham crackers, plain or honey (includes cinnamon)").
 
+## Diet
+
+vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains gluten

@@ -26,7 +26,22 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:MSG), CC BY
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Monosodium glutamate (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 0 kcal |
+| Protein | 0 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Salt | 34 g |
+| Vitamin A | 0 µg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin K1 | 0 µg |
+
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food R172000. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

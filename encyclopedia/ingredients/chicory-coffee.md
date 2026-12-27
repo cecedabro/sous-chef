@@ -12,35 +12,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Chicory, roasted/baked (cooked; same food).
+Chicory coffee (infusion) (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 22 kcal |
-| Protein | 1.13 g |
-| Fat | below 0.3 g |
-| Saturated fat | below 0.01 g |
-| Carbohydrate | 4.38 g |
-| Sugars | 3.2 g |
-| Fibre | below 0.5 g |
-| Salt | below 0.013 g |
-| Calcium | 27 mg |
-| Iron | 0.23 mg |
-| Magnesium | 10 mg |
-| Potassium | 180 mg |
-| Zinc | 0.18 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
-| Vitamin A | 1.38 µg |
-| Vitamin B1 (thiamin) | 0.032 mg |
-| Vitamin B2 (riboflavin) | below 0.01 mg |
-| Vitamin B3 (niacin) | 0.21 mg |
-| Vitamin B6 | 0.028 mg |
-| Vitamin C | below 0.5 mg |
-| Vitamin E | below 0.08 mg |
-| Vitamin K1 | 2.09 µg |
+| Energy | 6 kcal |
+| Protein | 0.129 g |
+| Fat | 0.03 g |
+| Saturated fat | 0.002 g |
+| Carbohydrate | 0.97 g |
+| Sugars | 0.144 g |
+| Fibre | 0.543 g |
+| Salt | 0.012 g |
+| Calcium | 7 mg |
+| Iron | 0.1 mg |
+| Magnesium | 2 mg |
+| Potassium | 1 mg |
+| Zinc | 0 mg |
+| Iodine | 0.5 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 0.4 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20316. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food N540100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

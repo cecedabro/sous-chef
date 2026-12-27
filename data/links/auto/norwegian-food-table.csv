@@ -1,8 +1,5 @@
 # Made by python3 -m pipeline build, by comparing names. Do not edit: put corrections in ../never.csv or in the file by hand.
 ingredient,state,food_code,food
-beef-tallow,raw,03.345,"Beef, trimmed fat, raw"
-catfish,cooked,04.246,"Catfish, fillet, simmered"
-catfish,raw,04.037,"Catfish, raw"
 cheddar,as-sold,01.027,"Cheese, hard, Cheddar"
 chicken,raw,03.006,"Chicken, with skin, raw"
 chicken-leg,cooked,03.244,"Chicken, leg (thigh and drumstick), with skin, roasted"
@@ -18,7 +15,6 @@ red-bell-pepper,cooked,06.717,"Sweet pepper, red, cooked"
 red-bell-pepper,raw,06.048,"Sweet pepper, red, raw"
 redfish,cooked,04.266,"Redfish, fillet, simmered"
 rice,cooked,05.336,"Rice, cooked, with salt"
-shrimp,as-sold,04.098,"Shrimps, in brine, drained"
 skate,raw,04.119,"Skate (ray), raw"
 smoked-salmon,smoked,04.018,"Salmon, smoked"
 smoked-trout,smoked,04.260,"Trout fillet, smoked"

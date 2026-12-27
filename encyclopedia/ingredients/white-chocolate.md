@@ -8,12 +8,13 @@ Confection based on cocoa butter extracted from cacao. [Wikipedia](https://en.wi
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
 ## Safety
 
 - allergen: contains milk
 - allergen: may contain soy
+- allergen: may contain milk
 
 ## Taste
 

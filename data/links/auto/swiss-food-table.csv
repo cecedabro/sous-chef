@@ -20,6 +20,7 @@ avocado,as-sold,380,"Avocado, fresh"
 bacon,raw,707,"Bacon, raw"
 baguette,as-sold,845,Baguette
 balsamic-vinegar,as-sold,13455,Balsamic vinegar
+banana,dried,741,"Banana, dried"
 banana,raw,381,"Banana, raw"
 barbecue-sauce,as-sold,13937,Barbecue sauce
 basil,raw,464,"Basil, raw"
@@ -50,7 +51,6 @@ buttermilk,as-sold,529,Buttermilk
 calf-liver,raw,10,"Veal, liver, raw"
 candied-orange-peel,as-sold,855,Candied orange peel
 canned-luncheon-meat,as-sold,1084,Luncheon meat
-canned-tomato,cooked,1027,"Tomato, stewed (without addition of fat and salt)"
 canned-tomato,tinned,637,"Tomato, peeled (pelati), canned"
 carrot,cooked,1002,"Carrot, steamed (without addition of salt)"
 carrot,raw,355,"Carrot, raw"
@@ -73,7 +73,7 @@ chestnut,raw,272,"Chestnut, raw"
 chia-seed,as-sold,13457,Chia seed
 chicken,cooked,13309,"Chicken, whole with skin, roasted (without addition of fat and salt)"
 chicken,raw,711,"Chicken, whole, with skin, raw"
-chicken-breast,raw,20,"Chicken, breast, with skin, raw"
+chicken-breast,raw,22,"Chicken, breast, without skin, raw"
 chicken-leg,cooked,13310,"Chicken, leg with skin, roasted (without addition of fat and salt)"
 chicken-leg,raw,24,"Chicken, leg, with skin, raw"
 chickpea,cooked,1059,"Chickpea, cooked (without addition of fat and salt)"
@@ -115,7 +115,7 @@ eggplant,cooked,1653,"Eggplant, steamed (without addition of salt)"
 eggplant,raw,349,"Eggplant, raw"
 elderberry,raw,436,"Elderberry, raw"
 endive,cooked,1006,"Chicory, steamed (without addition of salt)"
-endive,raw,467,"Endive, raw"
+endive,raw,447,"Chicory, raw"
 fennel,cooked,1008,"Fennel, steamed (without addition of salt)"
 fennel,raw,352,"Fennel, raw"
 fig,as-sold,386,"Fig, fresh"
@@ -145,7 +145,6 @@ green-bell-pepper,raw,359,"Bell pepper, green, raw"
 green-olive,as-sold,492,"Olive, green, in brine, drained"
 ground-beef,raw,14237,"Beef, minced, raw"
 ground-pork,raw,7,"Pork, minced, raw"
-ground-veal,raw,11,"Veal, minced, raw"
 ham-hock,cooked,13289,"Pork, knuckle, braised (without addition of fat and salt)"
 ham-hock,raw,678,"Pork, knuckle, raw"
 hare,as-sold,486,"Hare, fresh"
@@ -154,7 +153,6 @@ hazelnut,as-sold,270,Hazelnut
 hazelnut-oil,as-sold,14108,Hazelnut oil
 hummus,as-sold,14055,Hummus
 iceberg-lettuce,raw,459,"Iceberg lettuce, raw"
-instant-coffee,as-sold,983,"Coffee, instant, powder"
 jam,as-sold,696,Jam
 jerusalem-artichoke,cooked,13442,"Jerusalem artichoke, cooked (without addition of salt)"
 jerusalem-artichoke,raw,13441,"Jerusalem artichoke, raw"
@@ -250,7 +248,6 @@ potato,raw,813,"Potato, peeled, raw"
 potato-starch,as-sold,497,Potato starch
 pretzel,as-sold,14296,Pretzel sticks (dry lye pretzel)
 prune,dried,475,"Prune, dried"
-puff-pastry,as-sold,928,Puff pastry sticks
 pumpkin,cooked,1020,"Pumpkin, steamed (without addition of salt)"
 pumpkin,raw,480,"Pumpkin, raw"
 pumpkin-seed,as-sold,276,Pumpkin seeds
@@ -323,12 +320,10 @@ tomato-paste,as-sold,636,Tomato paste
 tomato-sauce,as-sold,667,Tomato sauce
 tomato-soup,as-sold,670,Tomato soup
 trout,raw,289,"Trout, raw"
-tuna,as-sold,417,"Tuna in water, drained"
 turkey-breast,raw,713,"Turkey, breast (schnitzel, ground), raw"
 vacherin,as-sold,536,Vacherin Fribourgeois
 veal,raw,1106,"Veal (average excluding offal, chop), raw"
 vinegar,as-sold,1693,Vinegar
-waffle,as-sold,14016,"Waffle, fresh"
 walnut,as-sold,271,Walnut
 walnut-oil,as-sold,13402,Walnut oil
 watermelon,as-sold,402,"Watermelon, fresh"

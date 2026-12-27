@@ -7,7 +7,7 @@
 <p class="soft">{{ d.dutch }} (Dutch){% if d.identity and d.identity.latin %} · <i>{{ d.identity.latin }}</i>{% endif %}</p>
 {% if d.identity and d.identity.description %}<p class="first">{{ d.identity.description }}</p>{% endif %}
 <p>{% if d.diet.get('vegan') == 'yes' %}<span class="tag">vegan</span>{% elif d.diet.get('vegetarian') == 'yes' %}<span class="tag">vegetarian</span>{% endif %}
-{% for a, level, sure in d.allergens %}<span class="tag{{ ' hot' if a in mine }}">{{ level.replace('_', ' ') }} {{ a }}</span> {% endfor %}{% if wild %}<span class="tag">wild plant</span>{% endif %}</p>
+{% for a, level, sure in d.allergens %}<span class="tag{{ ' hot' if a in mine }}">{{ level.replace('_', ' ') }} {{ a }}</span> {% endfor %}{% if d.seasons %}<span class="tag">{{ 'in season now' if season in d.seasons else 'season: ' ~ d.seasons|join(', ') }}</span> {% endif %}{% if wild %}<span class="tag">wild plant</span>{% endif %}</p>
 <div class="row">
 <form method="post" action="/stock"><input type="hidden" name="ingredient" value="{{ d.id }}"><input type="hidden" name="back" value="{{ here }}">{% if d.id in stock %}<span class="tag">at home{{ ', low' if stock[d.id].level == 'low' }}</span>{% else %}<button>I have this</button>{% endif %}</form>
 <form method="post" action="/shopping"><input type="hidden" name="ingredient" value="{{ d.id }}"><input type="hidden" name="back" value="{{ here }}"><button>Buy</button></form>
@@ -63,6 +63,9 @@
 {% if d.kinds %}<h2>Kinds of {{ d.name }}</h2><div class="strip">{% for i, n in d.kinds[:20] %}{{ tile(i) }}{% endfor %}</div>{% endif %}
 
 {% if d.recipes %}<section id="dishes"><h2>Dishes with it</h2><p class="soft">{{ d.recipes|length }} in our collection, the simplest first.</p><div class="dishes">{% for r in d.recipes[:6] %}{% call dish(r, titles[r]) %}{% endcall %}{% endfor %}</div></section>{% endif %}
+
+{% if d.seasons %}<p class="soft">Season in our climate: {{ d.seasons|join(', ') }}. {{ source('eu-season-calendar') }}.</p>{% endif %}
+{% if d.substances %}<details><summary>What EFSA has on its list about this plant</summary><p>{% for part, some in d.substances %}{{ part|capitalize }}: {{ some }}.<br>{% endfor %}</p><p class="soft">This is no judgement that it is safe or unsafe. Everyday food is on the list too, and it says nothing about how much. {{ source('efsa-botanicals') }}.</p></details>{% endif %}
 
 <section id="proof"><h2>Where this comes from</h2>
 {% if d.elsewhere or d.identity %}<p>The same in other databases: {% if d.identity %}{{ out('https://www.wikidata.org/wiki/' ~ d.identity.wikidata, 'Wikidata ' ~ d.identity.wikidata) }}{% if d.identity.article_en %}, {{ out('https://en.wikipedia.org/wiki/' ~ d.identity.article_en|replace(' ', '_')|urlencode, 'Wikipedia') }}{% endif %}{% if d.identity.article_nl %}, {{ out('https://nl.wikipedia.org/wiki/' ~ d.identity.article_nl|replace(' ', '_')|urlencode, 'Wikipedia in Dutch') }}{% endif %}{% endif %}{% for name, value, url in d.elsewhere %}, {{ out(url, name) }}{% endfor %}.</p>{% endif %}

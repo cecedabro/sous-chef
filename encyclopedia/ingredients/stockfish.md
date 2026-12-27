@@ -6,6 +6,10 @@
 
 Unsalted fish preserved by drying in cold air and wind. [Wikipedia](https://en.wikipedia.org/wiki/Stockfish) · [Nederlands](https://nl.wikipedia.org/wiki/Stokvis_%28voedsel%29) · [Wikidata Q213725](https://www.wikidata.org/wiki/Q213725)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
@@ -14,7 +18,7 @@ Unsalted fish preserved by drying in cold air and wind. [Wikipedia](https://en.w
 ## Goes with
 
 - **[dried fish](../ingredients/dried-fish.md)**: 3 of our 6 recipes with stockfish have it, 204.1 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 5 of our 6 recipes with stockfish have it, 65.1 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 6 recipes with stockfish have it, 61.2 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 5 of our 6 recipes with stockfish have it, 36.4 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 4 of our 6 recipes with stockfish have it, 34.5 times as often as by chance
 
@@ -24,36 +28,37 @@ Unsalted fish preserved by drying in cold air and wind. [Wikipedia](https://en.w
 
 ## Nutrition per 100 g
 
-Stockfish, dried fish (dried; same food).
+Stockfish (cod unsalted, dried) (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 327 kcal |
-| Protein | 78.5 g |
-| Fat | 1.4 g |
-| Saturated fat | 0.2 g |
+| Energy | 339 kcal |
+| Protein | 79.2 g |
+| Fat | 2.5 g |
+| Saturated fat | 0.584 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.1 g |
-| Calcium | 160 mg |
-| Iron | 2.5 mg |
-| Magnesium | 8 mg |
+| Salt | 5.082 g |
+| Calcium | 70 mg |
+| Iron | 0.5 mg |
+| Magnesium | 12 mg |
+| Potassium | 78 mg |
 | Zinc | 0.4 mg |
-| Iodine | 155 µg |
-| Selenium | 25 µg |
+| Iodine | 230 µg |
 | Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0.01 mg |
-| Vitamin B2 (riboflavin) | 0.24 mg |
-| Vitamin B3 (niacin) | 7.5 mg |
-| Vitamin B6 | 0.02 mg |
+| Vitamin B1 (thiamin) | 0.087 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 2 mg |
+| Vitamin B6 | 0.2 mg |
 | Folate (vitamin B11) | 0 µg |
-| Vitamin B12 | 10 µg |
+| Vitamin B12 | 0.9 µg |
 | Vitamin C | 0 mg |
-| Vitamin D | 0.4 µg |
-| Vitamin E | 0.1 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.5 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.041. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food T800200. A nutrient that is not listed is not known.
 
 ## Recipes (6)
 

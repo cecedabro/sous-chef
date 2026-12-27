@@ -35,35 +35,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Millet), CC
 
 ## Nutrition per 100 g
 
-Millet, raw (raw; same food).
+Millet raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 378 kcal |
-| Protein | 11.02 g |
-| Fat | 4.22 g |
-| Saturated fat | 0.723 g |
-| Carbohydrate | below 64.35 g |
-| Fibre | 8.5 g |
-| Salt | below 0.0125 g |
-| Calcium | 8 mg |
-| Iron | 3.01 mg |
-| Magnesium | 114 mg |
-| Potassium | 195 mg |
-| Zinc | 1.68 mg |
-| Selenium | 2.7 µg |
-| Vitamin B1 (thiamin) | 0.421 mg |
-| Vitamin B2 (riboflavin) | 0.29 mg |
-| Vitamin B3 (niacin) | 4.72 mg |
-| Vitamin B6 | 0.384 mg |
-| Folate (vitamin B11) | 85 µg |
+| Energy | 352 kcal |
+| Protein | 11.79 g |
+| Fat | 3.13 g |
+| Saturated fat | 0.608 g |
+| Carbohydrate | 67.6 g |
+| Sugars | 0.55507 g |
+| Fibre | 3.3 g |
+| Salt | 0.001 g |
+| Calcium | 8.2 mg |
+| Iron | 2.7308 mg |
+| Magnesium | 94.2 mg |
+| Potassium | 169.5 mg |
+| Zinc | 2.9047 mg |
+| Iodine | 2.5 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.415564 mg |
+| Vitamin B2 (riboflavin) | 0.061053 mg |
+| Vitamin B3 (niacin) | 0.38 mg |
+| Vitamin B6 | 0.519 mg |
+| Folate (vitamin B11) | 34 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 0 mg |
+| Vitamin C | trace |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.05 mg |
-| Vitamin K1 | 0.9 µg |
+| Vitamin E | 0.1 mg |
+| Vitamin K1 | trace |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169702. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food C332000. A nutrient that is not listed is not known.
 
 ## Footprint
 

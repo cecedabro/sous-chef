@@ -6,10 +6,6 @@
 
 Section of a chicken. [Wikidata Q7196602](https://www.wikidata.org/wiki/Q7196602)
 
-## What it weighs
-
-piece: about 990 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chicken, with skin, raw").
-
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

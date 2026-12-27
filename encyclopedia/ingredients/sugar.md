@@ -41,7 +41,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Choosing and keeping
 
-Select the sugar most appropriate for your application. It is stable at room temperature, though it is ideally stored in an airtight container to prevent it from either drying out or attracting too much moisture.*'*'
+Select the sugar most appropriate for your application. It is stable at room temperature, though it is ideally stored in an airtight container to prevent it from either drying out or attracting too much moisture.'
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Sugar), CC BY-SA 4.0.
 

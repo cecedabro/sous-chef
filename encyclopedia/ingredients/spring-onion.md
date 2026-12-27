@@ -56,7 +56,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Choosing and keeping
 
-When choosing scallions, make sure they are bright green with no wilting, browning, or sliminess. The bottoms of the stalks should be thin and firm. For the most part, scallions are best stored in the fridge for up to a couple weeks. To prolong their life, remove any rubber bands or ties, and wrap them in a damp towel or place them with their roots in a cup of water within the fridge.*'*' Discard when you notice wilting and sliminess.
+When choosing scallions, make sure they are bright green with no wilting, browning, or sliminess. The bottoms of the stalks should be thin and firm. For the most part, scallions are best stored in the fridge for up to a couple weeks. To prolong their life, remove any rubber bands or ties, and wrap them in a damp towel or place them with their roots in a cup of water within the fridge.' Discard when you notice wilting and sliminess.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Green_Onion), CC BY-SA 4.0.
 

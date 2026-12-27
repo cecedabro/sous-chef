@@ -10,6 +10,10 @@ Milk with lactose removed. [Wikipedia](https://en.wikipedia.org/wiki/Lactose-fre
 
 decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Milk, whole, 3,5 % fat, lactose free").
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

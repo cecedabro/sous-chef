@@ -9,6 +9,7 @@ Class of echinoderms. Latin: *Holothuroidea*. [Wikipedia](https://en.wikipedia.o
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- Sea cucumber: there is a risk, but we found no official rule yet. Look it up before you use it
 
 ## Nutrition per 100 g
 

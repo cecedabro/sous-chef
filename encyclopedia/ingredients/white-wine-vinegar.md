@@ -31,35 +31,36 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Vinegar, red wine (as-sold; the closest food in the table).
+Wine vinegar (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 20.6 kcal |
-| Protein | 0.25 g |
+| Energy | 25 kcal |
+| Protein | 0 g |
 | Fat | 0 g |
-| Carbohydrate | trace |
-| Sugars | trace |
+| Saturated fat | 0 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.013 g |
-| Calcium | 10 mg |
-| Iron | 0.41 mg |
-| Magnesium | 5.9 mg |
-| Potassium | 74 mg |
-| Zinc | 0.08 mg |
-| Selenium | below 20 µg |
-| Vitamin A | 0.75 µg |
-| Vitamin B1 (thiamin) | below 0.015 mg |
-| Vitamin B2 (riboflavin) | below 0.01 mg |
-| Vitamin B3 (niacin) | below 0.1 mg |
+| Salt | 0.208 g |
+| Calcium | 9.9 mg |
+| Iron | 0.2 mg |
+| Magnesium | 6.3 mg |
+| Potassium | 161 mg |
+| Zinc | 0.13 mg |
+| Vitamin A | 1.49 µg |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | trace |
 | Vitamin B6 | 0.015 mg |
-| Folate (vitamin B11) | below 5 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin D | below 0.25 µg |
-| Vitamin E | below 0.08 mg |
-| Vitamin K1 | below 0.8 µg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.2 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | trace |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11220. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food R121000. A nutrient that is not listed is not known.
 
 ## Recipes (16)
 

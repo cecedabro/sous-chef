@@ -6,6 +6,10 @@
 
 Fish preserved by drying. [Wikipedia](https://en.wikipedia.org/wiki/Dried_fish) · [Wikidata Q5307391](https://www.wikidata.org/wiki/Q5307391)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
@@ -14,7 +18,7 @@ Fish preserved by drying. [Wikipedia](https://en.wikipedia.org/wiki/Dried_fish) 
 ## Goes with
 
 - **[stockfish](../ingredients/stockfish.md)**: 3 of our 9 recipes with dried fish have it, 204.1 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 6 of our 9 recipes with dried fish have it, 52.1 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 5 of our 9 recipes with dried fish have it, 51.0 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 8 of our 9 recipes with dried fish have it, 46.0 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 9 recipes with dried fish have it, 41.9 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 7 of our 9 recipes with dried fish have it, 34.0 times as often as by chance

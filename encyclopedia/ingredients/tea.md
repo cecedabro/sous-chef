@@ -70,12 +70,6 @@ Tea, black, infusion (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 13.010. A nutrient that is not listed is not known.
 
-## Footprint
-
-- 12.0 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Tea"
-
-Averages with wide margins. RIVM asks not to use them to compare one food with another.
-
 ## The same in other databases
 
 [Britannica topic/tea-beverage](https://www.britannica.com/topic/tea-beverage)

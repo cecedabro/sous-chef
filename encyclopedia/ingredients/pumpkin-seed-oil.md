@@ -23,30 +23,23 @@ Pumpkin seed oil (as-sold; same food).
 | Energy | 900 kcal |
 | Protein | 0 g |
 | Fat | 100 g |
-| Saturated fat | 16.4 g |
+| Saturated fat | 16.6 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0 g |
-| Calcium | 0 mg |
-| Iron | 0 mg |
-| Magnesium | 0 mg |
-| Potassium | 0 mg |
-| Zinc | 0 mg |
-| Iodine | 0 µg |
-| Selenium | 0 µg |
-| Vitamin A | 777 µg |
-| Vitamin B1 (thiamin) | 0 mg |
-| Vitamin B2 (riboflavin) | 0 mg |
-| Vitamin B3 (niacin) | 0 mg |
-| Vitamin B6 | 0 mg |
+| Salt | 0.001108 g |
+| Calcium | 0.8301 mg |
+| Iron | 0.1522 mg |
+| Magnesium | 2.0965 mg |
+| Potassium | 1.5438 mg |
+| Zinc | 0.00525 mg |
+| Vitamin A | 0 µg |
 | Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 9.1 mg |
+| Vitamin K1 | 112 µg |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 13404. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food Q250000. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

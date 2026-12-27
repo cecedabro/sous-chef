@@ -6,6 +6,10 @@
 
 American salad dressing and condiment. [Wikipedia](https://en.wikipedia.org/wiki/Thousand_Island_dressing) · [Wikidata Q1199019](https://www.wikidata.org/wiki/Q1199019)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains egg

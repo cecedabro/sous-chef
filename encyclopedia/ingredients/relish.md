@@ -10,6 +10,10 @@ Cooked, pickled, or chopped vegetable or fruit food item typically used as a con
 
 decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pickle relish, sweet").
 
+## Safety
+
+- allergen: may contain mustard
+
 ## Goes with
 
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

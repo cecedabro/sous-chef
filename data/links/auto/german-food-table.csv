@@ -1,0 +1,666 @@
+# Made by python3 -m pipeline build, by comparing names. Do not edit: put corrections in ../never.csv or in the file by hand.
+ingredient,state,food_code,food
+aioli,as-sold,X344260,Aioli
+ajvar,tinned,G898400,Ajvar canned
+alaska-pollock,raw,T213100,Alaska pollock raw
+almond-oil,as-sold,Q190000,Almond oil
+amaranth,cooked,C335032,Amaranth boiled
+amaranth,raw,C335000,Amaranth raw
+amaretto,as-sold,P540100,Almond liqueur
+ammonium-bicarbonate,as-sold,R421200,"Hartshorn (ammonium bicarbonate, E 503)"
+anchovy,cooked,T104172,Anchovy grilled
+anchovy-paste,as-sold,T860100,Anchovy paste
+apple,cooked,F110152,Apple stewed
+apple,raw,F110100,Apple raw
+apple-cider-vinegar,as-sold,R123100,Apple cider vinegar
+apple-juice,as-sold,F110600,Apple juice
+apple-syrup,as-sold,S155000,Apple syrup
+applesauce,as-sold,Y843143,Apple sauce
+apricot,cooked,F201152,Apricot stewed
+apricot,raw,F201100,Apricot raw
+artichoke,cooked,G410132,Artichokes boiled
+artichoke,raw,G410100,Artichokes raw
+artichoke,tinned,G410902,"Artichokes canned, drained"
+arugula,raw,G130100,Rocket raw
+ascorbic-acid,as-sold,R553000,Ascorbic acid (E 300)
+asparagus,cooked,G450162,Asparagus baked
+asparagus,raw,G450100,Asparagus raw
+asparagus,tinned,G450902,"Asparagus canned, drained"
+balsamic-vinegar,as-sold,R125000,Balsamic vinegar
+bamboo-shoot,cooked,H610132,Bamboo shoots boiled
+bamboo-shoot,raw,H610100,Bamboo shoots raw
+bamboo-shoot,tinned,H610902,"Bamboo shoots canned, drained"
+banana,dried,F503400,Banana dried
+banana,raw,F503100,Banana raw
+barbecue-sauce,as-sold,X384143,Barbecue sauce
+barley-flour,as-sold,C243000,Barley flour
+basil,dried,R231000,Basil dried
+basil,raw,G061000,Basil raw
+bean-sprout,raw,H650100,Mung bean sprouts raw
+bean-sprout,tinned,H650902,"Mung bean sprouts canned, drained"
+bechamel,as-sold,X320243,Bechamel sauce
+beef,cooked,Y180512,Beef boiled
+beef-heart,cooked,V511142,"Beef heart, braised without fat"
+beef-heart,raw,V511100,"Beef heart, raw"
+beef-kidney,raw,V571100,"Beef kidney, raw"
+beef-liver,raw,V531100,"Beef liver, raw"
+beef-roast,raw,U281100,"Beef round, raw"
+beef-steak,cooked,Y135432,Beef steak grilled
+beef-stock,as-sold,Y183013,Beef stock
+beef-stock,tinned,U985200,Beef stock canned
+beef-tenderloin,raw,U211100,Beef fillet (tenderloin) raw
+beef-tongue,cooked,V591132,"Beef tongue, boiled"
+beef-tongue,raw,V591100,"Beef tongue, raw"
+beetroot,cooked,G613132,Beetroot boiled
+beetroot,raw,G613100,Beetroot raw
+beetroot-juice,as-sold,G613600,Beetroot juice
+black-pepper,dried,R258100,"Pepper black, dried"
+blackberry,cooked,F303152,Blackberry stewed
+blackberry,dried,F303400,Blackberry dried
+blackberry,raw,F303100,Blackberry raw
+blackcurrant,cooked,F323152,Black currant stewed
+blackcurrant,raw,F323100,Black currant raw
+blueberry,cooked,F304152,Blueberry stewed
+blueberry,raw,F304100,Blueberry raw
+bok-choy,cooked,G324132,Pak choi boiled
+bok-choy,raw,G324100,Pak choi raw
+bone-marrow,raw,U205300,"Beef marrow, raw"
+boysenberry,raw,F307100,Boysenberry raw
+brazil-nut,as-sold,H180100,Brazil nut
+brazil-nut,cooked,H180610,Brazil nut roasted without fat
+breadcrumbs,as-sold,B821000,Bread crumbs
+breadfruit,raw,F523100,Breadfruit raw
+broad-bean,cooked,H750132,"Broad bean mature, boiled"
+broccoli,cooked,G312162,Broccoli baked
+broccoli,raw,G312100,Broccoli raw
+brown-rice,cooked,C351032,Brown rice boiled
+brown-rice,raw,C351000,Brown rice raw
+brown-sugar,as-sold,S112000,Sugar brown (candyfarin/raw sugar)
+brussels-sprout,cooked,G332162,Brussels sprouts baked
+brussels-sprout,raw,G332100,Brussels sprouts raw
+brussels-sprout,tinned,G332902,"Brussels sprouts canned, drained"
+buckwheat,as-sold,C327000,Buckwheat groats
+buckwheat,cooked,C320032,Buckwheat boiled
+buckwheat,raw,C322000,Buckwheat raw
+buckwheat-flour,as-sold,C424000,Buckwheat flour
+bulgur,cooked,C119132,Bulgur (durum wheat) boiled
+bulgur,raw,C119100,Bulgur (durum wheat) raw
+butter,as-sold,Q6A4000,Butter salted
+butterhead-lettuce,raw,G105100,Butterhead lettuce raw
+buttermilk,as-sold,M150000,Buttermilk
+caesar-dressing,as-sold,X354040,Caesar dressing
+calf-liver,raw,V532100,"Veal liver, raw"
+calvados,as-sold,P640000,Calvados
+candied-ginger,as-sold,S478100,Ginger candied
+candied-orange-peel,as-sold,R381100,Candied orange peel
+candy,as-sold,S311000,Hard candy
+canned-luncheon-meat,as-sold,W255600,Luncheon meat
+canned-luncheon-meat,tinned,W872800,Luncheon meat canned
+canned-salmon,tinned,T410902,"Salmon canned, drained"
+canned-tomato,tinned,G560900,Tomato canned
+canned-tuna,tinned,T121902,"Tuna canned, drained"
+cape-gooseberry,raw,F552100,Cape gooseberry raw
+cardoon,cooked,G414132,Cardoon boiled
+cardoon,raw,G414100,Cardoon raw
+carp,cooked,T501152,Carp stewed
+carp,raw,T501100,Carp raw
+carp,smoked,T501600,Carp smoked
+carrot,cooked,G620162,Carrot baked
+carrot,raw,G620100,Carrot raw
+carrot,tinned,G620902,"Carrot canned, drained"
+carrot-juice,as-sold,G620600,Carrot juice
+cashew,as-sold,H170100,Cashew nut
+cashew,cooked,H170610,Cashew nut roasted without fat
+cashew-butter,as-sold,F960800,Cashew butter (100 % pure)
+cauliflower,cooked,G311162,Cauliflower baked
+cauliflower,raw,G311100,Cauliflower raw
+caviar,as-sold,T861100,Caviar (sturgeon)
+celeriac,cooked,G660162,Celeriac baked
+celeriac,raw,G660100,Celeriac raw
+celery,cooked,G220162,Stalk celery baked
+celery,raw,G220100,Stalk celery raw
+chanterelle,cooked,K713062,Chanterelle baked
+chanterelle,dried,K713400,Chanterelle dried
+chanterelle,raw,K713100,Chanterelle raw
+chanterelle,tinned,K713902,"Chanterelle canned, drained"
+chayote,cooked,G583132,Chayote boiled
+chayote,raw,G583100,Chayote raw
+cherimoya,raw,F524100,Cherimoya raw
+cherry,cooked,F211152,Sweet cherry stewed
+cherry,dried,F211400,Sweet cherry dried
+cherry,raw,F211100,Sweet cherry raw
+chia-seed,as-sold,H480100,Chia seeds
+chicken,cooked,Y560312,Chicken grilled
+chicken,raw,V414100,"Chicken whole, boneless, with skin, raw"
+chicken-breast,cooked,V416132,"Chicken breast fillet, boiled"
+chicken-breast,raw,V416100,"Chicken breast fillet, raw"
+chicken-drumstick,cooked,V4B5172,"Chicken drumstick, with skin, grilled"
+chicken-drumstick,raw,V4B5100,"Chicken drumstick, with skin, raw"
+chicken-fat,as-sold,Q830000,Chicken fat
+chicken-heart,raw,V614100,"Chicken heart, raw"
+chicken-liver,raw,V634100,"Chicken liver, raw"
+chicken-stock,as-sold,X411243,Chicken stock
+chicken-wing,cooked,V417172,"Chicken wings, with skin, grilled"
+chicken-wing,raw,V417100,"Chicken wings, with skin, raw"
+chickpea,tinned,H720902,"Chickpea mature, canned, drained"
+chickpea-flour,as-sold,H720400,Chickpea flour
+chicory-coffee,as-sold,N540100,Chicory coffee (infusion)
+chives,dried,G081400,Chives dried
+chives,raw,G081100,Chives raw
+chocolate,as-sold,S500000,Chocolate
+chocolate-sprinkles,as-sold,S660000,Chocolate sprinkles
+cider,as-sold,P353100,Cider
+citric-acid,as-sold,R552000,Citric acid (E 330)
+clementine,raw,F607100,Clementine raw
+cloudberry,raw,F408000,Cloudberry raw
+cocoa-butter,as-sold,Q530000,Cocoa butter
+cocoa-mass,as-sold,S790000,Cocoa mass
+coconut,raw,H150100,"Coconut meat, raw"
+coconut-milk,as-sold,H154000,Coconut milk
+coconut-oil,as-sold,Q550000,Coconut oil
+coconut-water,as-sold,H151000,Coconut water (liquid from coconuts)
+cod,cooked,T204152,Cod stewed
+cod,raw,T204100,Cod raw
+cod-liver,raw,T045100,Cod liver raw
+cod-roe,raw,T093100,Cod roe raw
+coffee,as-sold,N410100,Coffee (infusion)
+cognac,as-sold,P610000,Cognac
+corn,cooked,G570162,Sweetcorn baked
+corn,raw,G570100,Sweetcorn raw
+corn,tinned,G570902,"Sweetcorn canned, drained"
+corn-oil,as-sold,Q260000,Corn oil
+corn-salad,raw,G104100,Lamb's lettuce raw
+corned-beef,as-sold,W520000,Corned beef
+corned-beef,cooked,W520032,Corned beef boiled
+couscous,cooked,C119232,Couscous (durum wheat) boiled
+couscous,raw,C119200,Couscous (durum wheat) raw
+cracker,as-sold,D050000,Crackers
+crayfish,cooked,T710132,Crayfish boiled
+crayfish,raw,T710100,Crayfish raw
+crayfish,tinned,T710902,"Crayfish canned, drained"
+cream-liqueur,as-sold,P5A1000,Cream liqueur
+cream-of-chicken-soup,as-sold,X458143,Cream of chicken soup
+creme-fraiche,as-sold,M176800,Creme fraiche 30 % fat
+cucumber,cooked,G520062,Cucumber baked
+cucumber,raw,G520100,Cucumber raw
+currant,as-sold,F840300,Currant (grape dried)
+dandelion,raw,G262100,Dandelion raw
+dark-chocolate,as-sold,S570000,Dark chocolate
+date,dried,F504400,Date dried
+date,raw,F504100,Date raw
+decaf-coffee,as-sold,N415000,Coffee (infusion) decaffeinated
+dried-apple,dried,F110400,Apple dried
+dried-apricot,dried,F201400,Apricot dried
+dried-fig,dried,F505400,Fig dried
+dried-mango,dried,F516400,Mango dried
+dried-pear,dried,F130400,Pear dried
+duck-breast,cooked,V466172,"Duck breast, with skin, grilled"
+duck-egg,cooked,E131132,Duck egg boiled
+duck-egg,raw,E131100,Duck egg raw
+duck-fat,as-sold,Q810000,Duck fat
+duck-leg,cooked,V465172,"Duck leg, with skin, grilled"
+duck-liver,raw,V635100,"Duck liver, raw"
+eel,raw,T041100,Eel raw
+egg,cooked,Y740842,Eggs poached
+egg,raw,E111100,Chicken egg raw
+elderberry,raw,F406100,Elderberry raw
+espresso,as-sold,N411100,Espresso (infusion)
+evaporated-milk,as-sold,M182500,Evaporated milk 10 % fat
+fennel,cooked,X543063,Fennel stewed
+fig,raw,F505100,Fig raw
+fish-stock,as-sold,X4A1000,Fish stock
+flaxseed-oil,as-sold,Q160000,Linseed oil
+flounder,cooked,T311152,Flounder stewed
+flounder,raw,T311100,Flounder raw
+flounder,smoked,T311600,Flounder smoked
+flour,as-sold,C213100,"Wheat flour, Type 812"
+fresh-pasta,cooked,E438032,Fresh egg pasta boiled
+fresh-pasta,raw,E438000,Fresh egg pasta raw
+freshwater-bream,cooked,T502132,Common bream poached
+freshwater-bream,raw,T502100,Common bream raw
+freshwater-bream,smoked,T502600,Common bream smoked
+fried-egg,as-sold,Y710142,Fried egg
+fried-onion,as-sold,X5A9030,Fried onions
+fructose,as-sold,S118000,Fructose
+fruit-syrup,as-sold,S154000,Fruit syrup
+garden-cress,raw,G280100,Garden cress raw
+garfish,cooked,T061152,Garfish stewed
+garfish,raw,T061100,Garfish raw
+garlic,cooked,G490162,Garlic baked
+garlic,dried,G490400,Garlic dried
+garlic,raw,G490100,Garlic raw
+garlic-powder,as-sold,G490500,Garlic powder
+gelatin,as-sold,R468000,Gelatine
+gin,as-sold,P722000,Gin
+ginger,raw,R211200,Ginger root raw
+ginger-ale,as-sold,N315000,Ginger Ale
+gnocchi,cooked,K270032,Gnocchi boiled
+gnocchi,raw,K270000,Gnocchi raw
+goat,cooked,V122142,"Goat meat, braised without fat"
+goat,raw,V122100,"Goat meat, raw"
+goose-egg,cooked,E141132,Goose egg boiled
+goose-egg,raw,E141100,Goose egg raw
+gooseberry,cooked,F305152,Gooseberry stewed
+gooseberry,raw,F305100,Gooseberry raw
+grape,raw,F310100,Grape raw
+grape-juice,as-sold,F310600,Grape juice
+grapefruit,raw,F604100,Grapefruit raw
+grapefruit-juice,as-sold,F604600,Grapefruit juice
+grapeseed-oil,as-sold,Q330000,Grapeseed oil
+green-bean,cooked,G710162,"Bean green, baked"
+green-bean,raw,G710100,"Bean green, raw"
+green-bean,tinned,G710902,"Bean green, canned, drained"
+green-tea,as-sold,N610100,Green tea (infusion)
+greengage,cooked,F225152,Greengage stewed
+greengage,raw,F225100,Greengage raw
+ground-beef,cooked,U010132,"Beef mince, boiled"
+ground-beef,raw,U010100,"Beef mince, raw"
+ground-hazelnut,as-sold,H130400,Hazelnut ground
+ground-veal,cooked,U030132,"Veal mince, boiled"
+ground-veal,raw,U030100,"Veal mince, raw"
+guava,raw,F513100,Guava raw
+haddock,cooked,T206152,Haddock stewed
+haddock,raw,T206100,Haddock raw
+hake,cooked,T209152,Hake stewed
+hake,raw,T209100,Hake raw
+hamburger-patty,cooked,U013172,"Beef patty, grilled"
+hamburger-patty,raw,U013100,"Beef patty, raw"
+hard-boiled-egg,cooked,Y740162,Eggs boiled
+hazelnut,as-sold,H130100,Hazelnut
+hazelnut,cooked,H130610,Hazelnut roasted without fat
+hazelnut-oil,as-sold,Q140000,Hazelnut oil
+heart-of-palm,cooked,G440132,"Palm heart, boiled"
+heart-of-palm,raw,G440100,"Palm heart, raw"
+heart-of-palm,tinned,G440902,"Palm heart, canned, drained"
+herbal-tea,as-sold,N720100,Herbal tea (infusion)
+herring,cooked,T102132,Herring poached
+herring,raw,T102100,Herring raw
+hoki,raw,T200100,Grenadier raw
+hollandaise,tinned,U990400,"Sauce Hollandaise, canned"
+honey,as-sold,S120000,Honey
+honeydew,raw,F533100,Honeydew melon raw
+horse-meat,cooked,V112142,"Horse meat, braised without fat"
+horse-meat,raw,V112100,"Horse meat, raw"
+horseradish,cooked,G630132,Horseradish boiled
+horseradish,raw,G630100,Horseradish raw
+horseradish,tinned,G898100,Horseradish (unsalted) canned
+horseradish-sauce,tinned,U990200,Horseradish sauce canned
+iceberg-lettuce,raw,G103100,Iceberg lettuce raw
+instant-coffee,as-sold,N420900,Coffee instant powder
+italian-dressing,as-sold,X359912,Italian dressing
+jackfruit,raw,F549100,Jackfruit raw
+kale,cooked,G322132,Curly kale boiled
+kale,raw,G322100,Curly kale raw
+kale,tinned,G322902,"Curly kale canned, drained"
+ketchup,as-sold,R141100,Tomato ketchup
+kidney-bean,as-sold,H742100,Kidney bean mature
+kidney-bean,cooked,X5A8020,Kidney beans stewed
+kidney-bean,tinned,H742902,"Kidney bean mature, canned, drained"
+kipper,smoked,T102600,Herring smoked
+kiwi,cooked,F514152,Kiwi stewed
+kiwi,raw,F514100,Kiwi fruit raw
+kohlrabi,cooked,G331162,Kohlrabi baked
+kohlrabi,raw,G331100,Kohlrabi raw
+kohlrabi,tinned,G331902,"Kohlrabi canned, drained"
+kumquat,raw,F613100,Kumquat raw
+lactic-acid,as-sold,R551000,Lactic acid 80 % (E 270)
+lactose,as-sold,S116000,Lactose
+lager,as-sold,P1A4000,Light beer
+lamb-chop,cooked,U727172,Lamb chop (loin) grilled
+lamb-chop,raw,U727100,Lamb chop (loin) raw
+lamb-kidney,cooked,V575142,"Lamb kidney, braised without fat"
+lamb-kidney,raw,V575100,"Lamb kidney, raw"
+lamb-liver,raw,V535100,"Lamb liver, raw"
+lamb-shoulder,cooked,U867132,"Lamb shoulder, boiled"
+leek,cooked,G470162,Leek baked
+leek,raw,G470100,Leek raw
+lemon,raw,F601100,Lemon raw
+lemon-juice,as-sold,F601600,Lemon juice
+lentil,as-sold,H725100,Lentil mature
+lentil,cooked,H730132,"Lentil mature, boiled"
+lentil,tinned,H730902,"Lentil mature, canned, drained"
+lime,raw,F602100,Lime raw
+lime-juice,as-sold,F602600,Lime juice
+ling,cooked,T202152,Ling stewed
+ling,raw,T202100,Ling raw
+lingonberry,raw,F401100,Lingonberry raw
+liver-pate,as-sold,W395000,Liver pate
+lobster,cooked,T730132,Lobster boiled
+lobster,raw,T730100,Lobster raw
+loganberry,raw,F306100,Loganberry raw
+lychee,raw,F515100,Lychee raw
+macadamia,as-sold,H190100,Macadamia nut
+macadamia,cooked,H190600,Macadamia nut roasted without fat
+madeira,as-sold,P432000,Madeira wine
+malt-extract,as-sold,C549000,Barley malt extract
+mandarin,raw,F606100,Mandarin raw
+mango,raw,F516100,Mango raw
+mango-juice,as-sold,F516600,Mango juice
+mangosteen,raw,F564100,Mangosteen raw
+maple-syrup,as-sold,S151100,Maple syrup
+marmalade,as-sold,S135000,Marmalade
+marshmallow,as-sold,S372000,Marshmallow
+mashed-potato,as-sold,X631042,Potatoes mashed
+mayonnaise,as-sold,Q991000,Mayonnaise (ready-made product)
+medlar,raw,F150100,Medlar raw
+meringue,as-sold,D610200,Meringue
+milk,as-sold,M111200,"Milk low-fat, fresh, 1.5 % fat, pasteurised"
+millet,cooked,C334032,Millet boiled
+millet,raw,C332000,Millet raw
+millet-flour,as-sold,C433000,Millet flour
+mineral-water,as-sold,N160000,Spring water
+mirabelle,cooked,F224152,Mirabelle plum stewed
+mirabelle,raw,F224100,Mirabelle plum raw
+mixed-fruit,dried,F090400,Mixed fruit dried
+mixed-vegetables,cooked,X518053,Mixed vegetables stewed
+mixed-vegetables,raw,G090100,"Mixed vegetables (carrots, cauliflower and broccoli florets) raw"
+monkfish,raw,T070100,Anglerfish raw
+morel,cooked,K703152,Morel stewed
+morel,dried,K703400,Morel dried
+morel,raw,K703100,Morel raw
+morel,tinned,K703902,"Morel canned, drained"
+msg,as-sold,R172000,Monosodium glutamate
+mulberry,raw,F331100,Mulberry raw
+mullet,cooked,T633152,Grey mullet stewed
+mullet,raw,T633100,Grey mullet raw
+mung-bean,as-sold,H770100,Mung bean mature
+mung-bean,cooked,H770132,"Mung bean mature, boiled"
+mushroom,cooked,K701162,Button mushroom baked
+mushroom,dried,K701400,Button mushroom dried
+mushroom,raw,K701100,Button mushroom raw
+mushroom,tinned,K701902,"Button mushroom canned, drained"
+navy-bean,as-sold,H739400,Haricot bean mature
+navy-bean,cooked,H740132,"Haricot bean mature, boiled"
+navy-bean,tinned,H740902,"Haricot bean mature, canned, drained"
+nectarine,cooked,F202152,Nectarine stewed
+nectarine,raw,F202100,Nectarine raw
+new-zealand-spinach,cooked,G213132,New Zealand spinach boiled
+new-zealand-spinach,raw,G213100,New Zealand spinach raw
+nougat,as-sold,S450000,Nougat
+nutritional-yeast,as-sold,K762400,Yeast flakes/nutritional yeast
+oat-flour,as-sold,C233000,Oat flour
+okra,cooked,G530132,Okra boiled
+okra,raw,G530100,Okra raw
+okra,tinned,G530902,"Okra canned, drained"
+olive-oil,as-sold,Q120000,Olive oil
+onion,cooked,G480162,Onion baked
+onion,dried,G480400,Onion dried
+onion,raw,G480100,Onion raw
+onion-powder,as-sold,G480500,Onion powder
+orange,raw,F603100,Orange raw
+orange-juice,as-sold,F603600,Orange juice
+oyster-mushroom,cooked,K740152,Oyster mushroom stewed
+oyster-mushroom,dried,K740400,Oyster mushroom dried
+oyster-mushroom,raw,K740100,Oyster mushroom raw
+papaya,dried,F517400,Papaya dried
+papaya,raw,F517100,Papaya raw
+parboiled-rice,cooked,C359032,"Rice parboiled, boiled"
+parboiled-rice,raw,C359000,"Rice parboiled, raw"
+parsley,dried,G250400,Parsley leaf dried
+parsley,raw,G250100,Parsley leaf raw
+parsley-root,cooked,G670162,Parsley root baked
+parsley-root,dried,G670400,Parsley root dried
+parsley-root,raw,G670100,Parsley root raw
+parsnip,cooked,G640162,Parsnip baked
+parsnip,raw,G640100,Parsnip raw
+passion-fruit,raw,F508100,Passion fruit raw
+passion-fruit-juice,as-sold,F508600,Passion fruit juice
+pea,cooked,G760162,"Pea green, baked"
+pea,raw,G760100,"Pea green, raw"
+pea,tinned,G760902,"Pea green, canned, drained"
+peach,cooked,F203152,Peach stewed
+peach,dried,F203400,Peach dried
+peach,raw,F203100,Peach raw
+peach-nectar,as-sold,F203700,Peach nectar
+peanut,cooked,H110600,Peanut roasted
+peanut-butter,as-sold,H880200,Peanut butter
+peanut-oil,as-sold,Q210000,Peanut oil
+pear,cooked,F130152,Pear stewed
+pear,raw,F130100,Pear raw
+pear-juice,as-sold,F130600,Pear juice
+pearl-barley,as-sold,C148000,Pearl barley
+pearl-barley,cooked,C148032,"Pearl barley, boiled"
+pearl-onion,cooked,G484162,Pearl onion baked
+pearl-onion,raw,G484100,Pearl onion raw
+pecan,as-sold,H160100,Pecan
+pecan,cooked,H160600,Pecan roasted without fat
+persimmon,raw,F507100,Persimmon raw
+pickled-ginger,tinned,R912000,Sushi ginger (Gari) canned
+pig-s-blood,raw,U609100,"Pork blood, raw"
+pike,cooked,T064152,Pike stewed
+pike,raw,T064100,Pike raw
+pike-perch,cooked,T603152,Pike-perch stewed
+pike-perch,raw,T603100,Pike-perch raw
+pike-perch,smoked,T603600,Pike-perch smoked
+pine-nut,as-sold,H320100,Pine nut
+pine-nut,cooked,H320600,Pine nut roasted without fat
+pineapple,cooked,F501152,Pineapple stewed
+pineapple,dried,F501400,Pineapple dried
+pineapple,raw,F501100,Pineapple raw
+pineapple-juice,as-sold,F501600,Pineapple juice
+pistachio,as-sold,H250100,Pistachio nut
+pistachio,cooked,H250600,Pistachio nut roasted without fat
+plaice,cooked,T305152,Plaice stewed
+plaice,raw,T305100,Plaice raw
+plantain,cooked,F545162,Plantain baked
+plantain,dried,F545400,Plantain dried
+plantain,raw,F545100,Plantain raw
+plum,cooked,F220152,Plum stewed
+plum,raw,F220100,Plum raw
+pointed-cabbage,cooked,G344162,Pointed cabbage baked
+pointed-cabbage,raw,G344100,Pointed cabbage raw
+polenta,cooked,C526062,"Polenta (Maize semolina prepared with water, fat and salt) boiled, baked"
+pomegranate,raw,F506100,Pomegranate raw
+pomelo,raw,F605100,Pomelo raw
+poppy-seed,as-sold,H450100,Poppy seed
+porcini,cooked,K718162,Porcini mushroom baked
+porcini,dried,K718400,Porcini mushroom dried
+porcini,raw,K718100,Porcini mushroom raw
+porcini,tinned,K718902,"Porcini mushroom canned, drained"
+pork-belly,cooked,Y381352,Pork belly boiled
+pork-belly,raw,U642100,Pork belly (untrimmed) raw
+pork-chop,cooked,U522172,Pork chop (loin) grilled
+pork-chop,raw,U522100,Pork chop (loin) raw
+pork-escalope,cooked,U541172,Pork schnitzel (topside) grilled
+pork-escalope,raw,U541100,Pork schnitzel (topside) raw
+pork-kidney,cooked,V573142,"Pork kidney, braised without fat"
+pork-kidney,raw,V573100,"Pork kidney, raw"
+pork-liver,raw,V533100,"Pork liver, raw"
+pork-neck,cooked,U632172,"Pork neck, grilled"
+pork-neck,raw,U632100,"Pork neck, raw"
+pork-shoulder,raw,U665100,Pork shoulder (without fat and rind) raw
+pork-tenderloin,cooked,Y311522,Pork fillet stewed
+pork-tenderloin,raw,U611100,"Pork tenderloin, raw"
+port,as-sold,P431000,Port wine
+potash,as-sold,R421300,"Potash (99 % potassium carbonate, E 501)"
+potato-starch,as-sold,K230000,Potato starch (potato flour)
+prickly-pear,raw,F556100,Prickly pear raw
+prosciutto,as-sold,W441000,Parma ham
+prune,dried,F220400,Plum dried (prunes)
+pumpkin,cooked,X5A7010,Pumpkin baked
+pumpkin,raw,G581100,Pumpkin (C. pepo) raw
+pumpkin-seed,as-sold,H310100,Pumpkin seed
+pumpkin-seed,cooked,H310600,Pumpkin seed roasted without fat
+pumpkin-seed-oil,as-sold,Q250000,Pumpkin seed oil
+purslane,cooked,G460152,Purslane stewed
+purslane,raw,G460100,Purslane raw
+quail-egg,cooked,E101132,Quail egg boiled
+quail-egg,raw,E106100,Quail egg raw
+quince,cooked,F140132,Quince boiled
+quince,raw,F140100,Quince raw
+radish,cooked,G680152,Radish stewed
+radish,raw,G680100,Radish raw
+rambutan,raw,F559100,Rambutan raw
+raspberry,cooked,F302152,Raspberry stewed
+raspberry,dried,F302400,Raspberry dried
+raspberry,raw,F302100,Raspberry raw
+red-bell-pepper,cooked,G543162,"Sweet pepper red, baked"
+red-bell-pepper,raw,G543100,"Sweet pepper red, raw"
+red-cabbage,cooked,G341162,Red cabbage baked
+red-cabbage,raw,G341100,Red cabbage raw
+red-chili-pepper,cooked,G554132,"Chilli pepper red, boiled"
+red-chili-pepper,raw,G554100,"Chilli pepper red, raw"
+red-currant,cooked,F321152,Red currant stewed
+red-currant,raw,F321100,Red currant raw
+red-kuri-squash,cooked,G581062,Hokkaido pumpkin baked
+red-kuri-squash,raw,G581000,Hokkaido pumpkin raw
+red-lentil,as-sold,H730000,Lentil red mature
+red-lentil,cooked,H730032,"Lentil red, mature, boiled"
+red-wine,as-sold,P2A3000,Red wine dry
+redfish,cooked,Y693842,Redfish fillet grilled
+remoulade,as-sold,Q999000,Remoulade (ready-made product)
+rhubarb,raw,F081100,Rhubarb raw
+rice,cooked,X820162,Rice boiled
+rice,raw,C352000,White rice raw
+rice-bran,as-sold,C457000,Rice bran
+rice-flour,as-sold,C453000,Rice flour
+rice-noodle,raw,C559000,Rice noodles raw
+rice-starch,as-sold,C456000,Rice starch
+rolled-oats,as-sold,C133000,Oat flakes
+rolled-oats,cooked,C133032,"Oat flakes, boiled"
+romanesco,cooked,G350162,Romanesco broccoli baked
+romanesco,raw,G350100,Romanesco broccoli raw
+rooibos,as-sold,N601000,Rooibos tea (infusion)
+rose-hip,raw,F402100,Rose hip raw
+rose-wine,as-sold,P273000,Rose wine dry
+rutabaga,cooked,G611132,Swede boiled
+rutabaga,raw,G611100,Swede raw
+rye-bread,as-sold,B221000,Rye bread
+rye-flour,as-sold,C223100,"Rye flour, Type 815"
+safflower-oil,as-sold,Q340000,Safflower oil
+saffron-milk-cap,cooked,K707152,Saffron milk cap (red pine mushroom) stewed
+saffron-milk-cap,raw,K707100,Saffron milk cap (red pine mushroom) raw
+salami,as-sold,W140000,Salami
+salmon,cooked,T410052,Salmon stewed
+salmon,raw,T410100,Salmon raw
+salsa-verde,as-sold,X3A7020,Salsa verde
+salt,as-sold,R112000,Sea salt
+sardine,cooked,T105172,Sardine grilled
+sardine,raw,T105100,Sardine raw
+sauerkraut,cooked,X530353,Sauerkraut stewed
+sauerkraut,raw,G345100,"Sauerkraut drained, raw"
+sauerkraut,tinned,G345902,"Sauerkraut canned, drained"
+savoy-cabbage,cooked,G343162,Savoy cabbage baked
+savoy-cabbage,raw,G343100,Savoy cabbage raw
+savoy-cabbage,tinned,G343902,"Savoy cabbage canned, drained"
+scallop,cooked,T793172,Scallop grilled
+scallop,raw,T793100,Scallop raw
+seasoned-salt,as-sold,R115000,Seasoned salt/herb salt
+sesame-oil,as-sold,Q230000,Sesame oil
+sesame-seed,as-sold,H420100,Sesame seed
+sesame-seed,cooked,H420610,Sesame seeds roasted without fat
+shallot,cooked,G485142,Shallot braised without fat
+shallot,raw,G485100,Shallot raw
+sherry,as-sold,P461000,Sherry dry
+shiitake,cooked,K724152,Shiitake mushroom stewed
+shiitake,raw,K724100,Shiitake mushroom raw
+shiitake,tinned,K724902,"Shiitake mushroom canned, drained"
+silken-tofu,as-sold,H861100,Silken tofu
+silken-tofu,cooked,H861132,Silken tofu poached
+sloe,raw,F403100,Sloe raw
+smoked-eel,smoked,T041600,Eel smoked
+smoked-haddock,smoked,T206600,Haddock smoked
+smoked-mackerel,smoked,T107600,Mackerel smoked
+smoked-salmon,smoked,T410600,Salmon smoked
+smoked-trout,smoked,T422600,Trout smoked
+sole,cooked,T309152,Sole stewed
+sole,raw,T309100,Sole raw
+sorrel,cooked,G263132,Sorrel boiled
+sorrel,raw,G263100,Sorrel raw
+sour-cherry,cooked,F212152,Sour cherry stewed
+sour-cherry,raw,F212100,Sour cherry raw
+soybean-oil,as-sold,Q270000,Soya oil
+spelt-flour,as-sold,C234000,"Spelt flour, Type 630"
+spinach,cooked,G211162,Spinach baked
+spinach,raw,G211100,Spinach raw
+spinach,tinned,G210902,"Spinach canned, drained"
+sprat,raw,T106100,Sprat raw
+sprat,smoked,T106600,Sprat smoked
+spring-onion,cooked,G482162,Spring onion baked
+spring-onion,raw,G482100,Spring onion raw
+sprinkles,as-sold,S461000,Nonpareil
+steel-cut-oats,as-sold,C137000,Oat groats
+steel-cut-oats,cooked,C137032,"Oat groats, boiled"
+stinging-nettle,cooked,G261132,Stinging nettle boiled
+stinging-nettle,raw,G261100,Stinging nettle raw
+stockfish,as-sold,T800200,"Stockfish (cod unsalted, dried)"
+stout,as-sold,P177000,Stout
+strawberry,cooked,F301152,Strawberry stewed
+strawberry,dried,F301400,Strawberry dried
+strawberry,raw,F301100,Strawberry raw
+sugar,as-sold,S111000,Sugar white (refined sugar)
+sunflower-oil,as-sold,Q320000,Sunflower oil
+sunflower-seed,as-sold,H430100,Sunflower seed
+sunflower-seed,cooked,H430610,Sunflower seeds roasted without fat
+surimi,as-sold,T890100,Surimi (crab meat imitation)
+sweetbread,cooked,V582132,"Veal sweetbread, boiled"
+sweetbread,raw,V582100,"Veal sweetbread, raw"
+sweetener,as-sold,S171000,"Table sweetener liquid (cyclamate, saccharin)"
+swordfish,raw,T612100,Swordfish raw
+tangerine,raw,F609100,Tangerine raw
+tapioca-pearls,as-sold,K512000,Tapioca (granulated cassava starch)
+tea,as-sold,N630000,Black tea (infusion)
+tofu,as-sold,H861000,Tofu
+tofu,cooked,H861062,Tofu baked
+tomato,cooked,G561162,Tomato baked
+tomato,dried,G560400,Tomato dried
+tomato,raw,G561100,Tomato raw
+tomato-juice,as-sold,G560600,Tomato juice with salt
+tomato-paste,as-sold,R160000,Tomato paste
+tomato-powder,as-sold,G561500,Tomato powder
+tomato-puree,as-sold,R161200,Tomato puree
+tomato-sauce,as-sold,X321263,Tomato sauce of fresh tomatoes
+tortilla-chips,as-sold,C546000,Tortilla chips (Nachos)
+trout,cooked,T420152,Trout stewed
+trout,raw,T422100,Trout raw
+truffle,cooked,K702152,Black truffle (Perigord black truffle) stewed
+truffle,dried,K702400,Black truffle (Perigord black truffle) dried
+truffle,raw,K702100,Black truffle (Perigord black truffle) raw
+truffle,tinned,K702902,"Black truffle (Perigord black truffle) canned, drained"
+tuna,raw,T121100,Tuna raw
+turbot,cooked,T302152,Turbot stewed
+turbot,raw,T302100,Turbot raw
+turkey-breast,cooked,V486132,"Turkey breast, without skin, boiled"
+turkey-breast,raw,V486100,"Turkey breast, without skin, raw"
+turkey-leg,cooked,V485172,"Turkey leg, without skin, grilled"
+turkey-leg,raw,V485100,"Turkey leg, without skin, raw"
+turnip,cooked,G614132,Turnip boiled
+turnip,raw,G614100,Turnip raw
+vanilla-ice-cream,as-sold,S241000,Vanilla ice cream
+vanilla-sugar,as-sold,S114000,Vanilla sugar
+veal,raw,U411100,Veal fillet (tenderloin) raw
+veal-shank,raw,U471100,"Veal shank, raw"
+veal-stock,as-sold,X411563,Veal stock
+vegetable-stock,as-sold,X416243,Vegetable stock
+vermouth,as-sold,P341300,Vermouth dry
+vinegar,as-sold,R122000,Distilled vinegar
+vodka,as-sold,P712000,Vodka
+waffle,as-sold,D621000,Waffles (cake batter)
+walnut,as-sold,H120100,Walnut
+walnut,cooked,H120610,Walnut roasted without fat
+walnut-oil,as-sold,Q310000,Walnut oil
+wasabi,tinned,R913000,Wasabi paste canned
+watermelon,raw,F535100,Watermelon raw
+wax-bean,cooked,G720132,Wax bean boiled
+wax-bean,raw,G720100,Wax bean raw
+wax-bean,tinned,G720902,"Wax bean canned, drained"
+wheat-bran,as-sold,C217000,Wheat bran
+wheat-germ,as-sold,C114000,Wheat germ
+wheat-starch,as-sold,C216000,Wheat starch
+white-cabbage,cooked,G342162,White cabbage baked
+white-cabbage,raw,G342100,White cabbage raw
+white-chocolate,as-sold,S580000,Chocolate white
+white-currant,raw,F322100,White currant raw
+white-grape-juice,as-sold,F312600,Grape white juice
+white-wine,as-sold,P210000,White wine dry
+white-wine-vinegar,as-sold,R121000,Wine vinegar
+whiting,cooked,T208152,Whiting stewed
+whiting,raw,T208100,Whiting raw
+whole-milk,as-sold,M111300,"Whole milk, fresh, 3.5 % fat, pasteurised"
+whole-wheat-bread,as-sold,B101000,Wholemeal bread
+wild-garlic,raw,G492100,Wild garlic raw
+wild-rice,cooked,C353132,Wild rice boiled
+wild-rice,raw,C353100,Wild rice raw
+wild-strawberry,raw,F409100,Wild strawberry raw
+yam,cooked,K440162,Yam baked
+yam,raw,K440100,Yam raw

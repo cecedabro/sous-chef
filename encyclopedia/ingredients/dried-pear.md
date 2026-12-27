@@ -2,6 +2,10 @@
 
 *gedroogde peer*, fruit. 
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Nutrition per 100 g
 
 Pears, dried (as-sold; same food).

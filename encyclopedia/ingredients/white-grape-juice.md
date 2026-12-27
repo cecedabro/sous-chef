@@ -23,37 +23,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Grape juice (as-sold; borrowed from grape juice).
+Grape white juice (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 66 kcal |
-| Protein | 0.3 g |
-| Fat | 0.1 g |
-| Saturated fat | 0 g |
-| Carbohydrate | 16 g |
-| Sugars | 16 g |
-| Fibre | 0 g |
-| Salt | 0 g |
-| Calcium | 19 mg |
-| Iron | 0.9 mg |
-| Magnesium | 7 mg |
-| Potassium | 55 mg |
-| Zinc | 0.1 mg |
-| Iodine | 0.1 µg |
-| Selenium | 1 µg |
-| Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0 mg |
-| Vitamin B2 (riboflavin) | 0.01 mg |
-| Vitamin B3 (niacin) | 0.1 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (vitamin B11) | 1 µg |
+| Energy | 64 kcal |
+| Protein | 0.63 g |
+| Fat | 0.16 g |
+| Saturated fat | 0.036 g |
+| Carbohydrate | 13.99 g |
+| Sugars | 13.99 g |
+| Fibre | 0.06 g |
+| Salt | 0.010775 g |
+| Calcium | 3.62 mg |
+| Iron | 0.044 mg |
+| Magnesium | 6.9 mg |
+| Potassium | 182 mg |
+| Zinc | 0.018 mg |
+| Iodine | 1 µg |
+| Vitamin A | 1.1 µg |
+| Vitamin B1 (thiamin) | 0.022 mg |
+| Vitamin B2 (riboflavin) | 0.008 mg |
+| Vitamin B3 (niacin) | 0.16 mg |
+| Vitamin B6 | 0.02634 mg |
+| Folate (vitamin B11) | 4 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 0 mg |
+| Vitamin C | 2.52 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0 mg |
+| Vitamin E | 0.18 mg |
+| Vitamin K1 | 19 µg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.728. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F312600. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

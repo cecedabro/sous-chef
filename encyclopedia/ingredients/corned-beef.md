@@ -40,36 +40,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Corned_Beef
 
 ## Nutrition per 100 g
 
-Corned-beef, canned (tinned; same food).
+Corned beef (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 191 kcal |
-| Protein | 23.2 g |
-| Fat | 10.9 g |
-| Saturated fat | 4.47 g |
-| Carbohydrate | below 0.1 g |
+| Energy | 142 kcal |
+| Protein | 21.7 g |
+| Fat | 6 g |
+| Saturated fat | 2.518 g |
+| Carbohydrate | 0.28 g |
 | Sugars | 0 g |
-| Fibre | 0 g |
-| Salt | 2.8 g |
-| Calcium | 14.5 mg |
-| Iron | 2.24 mg |
-| Magnesium | 14 mg |
-| Potassium | 244 mg |
-| Zinc | 3.57 mg |
-| Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0.055 mg |
-| Vitamin B2 (riboflavin) | 0.19 mg |
-| Vitamin B3 (niacin) | 3.32 mg |
-| Vitamin B6 | 0.13 mg |
-| Folate (vitamin B11) | 9 µg |
-| Vitamin B12 | 1.62 µg |
-| Vitamin C | 0 mg |
-| Vitamin D | 0.2 µg |
-| Vitamin E | 0.15 mg |
-| Vitamin K1 | 1.6 µg |
+| Fibre | 0.09 g |
+| Salt | 2.2 g |
+| Calcium | 33 mg |
+| Iron | 2.1 mg |
+| Magnesium | 15 mg |
+| Potassium | 131 mg |
+| Zinc | 3.8 mg |
+| Iodine | 3 µg |
+| Vitamin A | 16 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 3.1 mg |
+| Vitamin B6 | 0.06 mg |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | 3 µg |
+| Vitamin C | 12 mg |
+| Vitamin D | 0.35 µg |
+| Vitamin E | 0.35 mg |
+| Vitamin K1 | 1.118 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28505. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food W520000. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

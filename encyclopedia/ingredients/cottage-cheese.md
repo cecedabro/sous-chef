@@ -44,7 +44,6 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cottage_Che
 
 ## Instead of it
 
-- **[yogurt](../ingredients/yogurt.md)**: "A particularly dry and/or curd-y quark may also make a reasonable substitute for cottage cheese if required." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cottage_Cheese))
 - **[quark](../ingredients/quark.md)**: "A particularly dry and/or curd-y quark may also make a reasonable substitute for cottage cheese if required." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cottage_Cheese))
 
 ## Cuisines that use it most

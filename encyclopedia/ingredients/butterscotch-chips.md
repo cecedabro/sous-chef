@@ -2,6 +2,10 @@
 
 *butterscotchchips*, baking and sweet. 
 
+## Diet
+
+vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain milk

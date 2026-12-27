@@ -21,6 +21,11 @@ FACE = {'vegetable': 'tomato', 'fruit': 'lemon', 'herb': 'basil', 'spice': 'star
         'drink and liquid': 'red-wine', 'wild plant': 'dandelion'}
 
 
+def season_of(day):
+    """The season in the Netherlands, by whole months, as the weather service counts them"""
+    return ('winter', 'spring', 'summer', 'autumn')[day.month % 12 // 3]
+
+
 def read_articles():
     """[(path, title, folder)] of the open cookbook in this repo"""
     out = []
@@ -76,7 +81,7 @@ def add(app, c):
         d = dossier(book, i, goals.INTAKE['amounts'])
         rows = [r for some in d.nutrients.values() for r in some if r['percent'] and r['id'] not in goals.INTAKE['limits'] and not r['id'].startswith(('energy', 'carbohydrate'))]
         wild = book.wild.get(i)
-        return c.show(request, 'ingredient', d=d, stock=c.kitchen.stock(), rich=sorted(rows, key=lambda r: -r['percent'])[:5], cards=k.cards, titles=k.titles,
+        return c.show(request, 'ingredient', d=d, season=season_of(c.kitchen.today()), stock=c.kitchen.stock(), rich=sorted(rows, key=lambda r: -r['percent'])[:5], cards=k.cards, titles=k.titles,
                       wild=wild, wild_page=f"catalogue/wild/{book.articles[wild['article']]}" if wild and wild['article'] in book.articles else None, mine=c.mine, label=goals.INTAKE)
 
     @app.get('/learn/{kind}/{name}')

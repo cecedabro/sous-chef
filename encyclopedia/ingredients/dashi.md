@@ -6,6 +6,10 @@
 
 Class of soup and cooking stock used in Japanese cuisines. [Wikipedia](https://en.wikipedia.org/wiki/Dashi) · [Nederlands](https://nl.wikipedia.org/wiki/Dashi_%28gerecht%29) · [Wikidata Q851746](https://www.wikidata.org/wiki/Q851746)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains fish

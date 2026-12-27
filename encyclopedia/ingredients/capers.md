@@ -49,11 +49,6 @@ Capers are typically stored in cans or jars with their pickling liquid. These ca
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Caper), CC BY-SA 4.0.
 
-## Instead of it
-
-- **[caper berry](../ingredients/caper-berry.md)**: "Caper berries can be substituted with pickled unripe nasturtium seeds, which have a very similar texture and flavour." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Caper))
-- **[nasturtium](../ingredients/nasturtium.md)**: "Caper berries can be substituted with pickled unripe nasturtium seeds, which have a very similar texture and flavour." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Caper))
-
 ## Cuisines that use it most
 
 - [italian](../cuisines/italian.md): in 4 of 136 recipes

@@ -6,10 +6,6 @@
 
 Decapod crustaceans. [Wikipedia](https://en.wikipedia.org/wiki/Shrimp) · [Wikidata Q1517781](https://www.wikidata.org/wiki/Q1517781)
 
-## What it weighs
-
-decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shrimps, in brine, drained").
-
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -18,7 +14,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains crustacean
-- cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- Shrimp: cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 
 ## Taste
 
@@ -37,11 +33,11 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[pork](../ingredients/pork.md)**: 4 of our 46 recipes with shrimp have it, 9.7 times as often as by chance
 - **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 46 recipes with shrimp have it, 7.3 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 46 recipes with shrimp have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[crayfish](../ingredients/crayfish.md)**: 4 of our 46 recipes with shrimp have it, 6.8 times as often as by chance
 - **[pea](../ingredients/pea.md)**: 4 of our 46 recipes with shrimp have it, 6.7 times as often as by chance
 - **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 46 recipes with shrimp have it, 6.7 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 11 of our 46 recipes with shrimp have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[cucumber](../ingredients/cucumber.md)**: 4 of our 46 recipes with shrimp have it, 6.0 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 6 of our 46 recipes with shrimp have it, 5.7 times as often as by chance
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[cocktail sauce](../ingredients/cocktail-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

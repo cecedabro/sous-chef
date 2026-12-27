@@ -18,7 +18,36 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Sloe raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 52 kcal |
+| Protein | 0.75 g |
+| Fat | 0.22 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 7.82 g |
+| Sugars | 7.82 g |
+| Fibre | 3.5 g |
+| Salt | 0.00282 g |
+| Calcium | 52 mg |
+| Iron | 1.07 mg |
+| Magnesium | 23 mg |
+| Potassium | 306 mg |
+| Zinc | 0.25 mg |
+| Iodine | 1 µg |
+| Vitamin A | 10 µg |
+| Vitamin B1 (thiamin) | 0.051 mg |
+| Vitamin B2 (riboflavin) | 0.044 mg |
+| Vitamin B3 (niacin) | 0.28 mg |
+| Vitamin B6 | 0.08 mg |
+| Folate (vitamin B11) | 14 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.82 mg |
+| Vitamin K1 | 30 µg |
+
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F403100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

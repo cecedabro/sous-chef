@@ -6,6 +6,10 @@
 
 Broth obtained from clams. [Wikipedia](https://en.wikipedia.org/wiki/Clam_juice) · [Wikidata Q25141669](https://www.wikidata.org/wiki/Q25141669)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains mollusc

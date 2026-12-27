@@ -26,36 +26,37 @@
 
 ## Nutrition per 100 g
 
-Veal, mince, raw (raw; same food).
+Veal mince, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 144 kcal |
-| Protein | 20.3 g |
-| Fat | 7 g |
-| Saturated fat | 2.9 g |
+| Energy | 189 kcal |
+| Protein | 19.112 g |
+| Fat | 12.515 g |
+| Saturated fat | 5.63 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Salt | below 0.2075 g |
-| Calcium | 9 mg |
-| Iron | 0.8 mg |
-| Magnesium | 17 mg |
-| Potassium | 260 mg |
-| Zinc | 3 mg |
-| Iodine | 10 µg |
-| Selenium | 7 µg |
-| Vitamin A | trace |
-| Vitamin B1 (thiamin) | 0.06 mg |
-| Vitamin B2 (riboflavin) | 0.14 mg |
-| Vitamin B3 (niacin) | 5.9 mg |
-| Vitamin B6 | 0.49 mg |
-| Folate (vitamin B11) | 14 µg |
-| Vitamin B12 | 2 µg |
+| Fibre | 0 g |
+| Salt | 0.208 g |
+| Calcium | 11 mg |
+| Iron | 1.875 mg |
+| Magnesium | 14 mg |
+| Potassium | 316 mg |
+| Zinc | 3.21 mg |
+| Iodine | 2.1 µg |
+| Vitamin A | 8 µg |
+| Vitamin B1 (thiamin) | 0.123 mg |
+| Vitamin B2 (riboflavin) | 0.237 mg |
+| Vitamin B3 (niacin) | 5.652 mg |
+| Vitamin B6 | 0.342 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 1.9 µg |
 | Vitamin C | 0 mg |
-| Vitamin D | 1.2 µg |
-| Vitamin E | 0.17 mg |
+| Vitamin D | 0.55 µg |
+| Vitamin E | 0.8 mg |
+| Vitamin K1 | 0.87 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-094. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food U030100. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

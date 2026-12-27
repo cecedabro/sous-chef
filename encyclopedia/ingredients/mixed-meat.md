@@ -17,7 +17,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 39 recipes with mixed meat have it, 52.3 times as often as by chance
 - **[dried fish](../ingredients/dried-fish.md)**: 4 of our 39 recipes with mixed meat have it, 41.9 times as often as by chance
 - **[potash](../ingredients/potash.md)**: 3 of our 39 recipes with mixed meat have it, 31.4 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 14 of our 39 recipes with mixed meat have it, 28.1 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 13 of our 39 recipes with mixed meat have it, 30.6 times as often as by chance
 - **[locust bean](../ingredients/locust-bean.md)**: 3 of our 39 recipes with mixed meat have it, 25.7 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 15 of our 39 recipes with mixed meat have it, 19.9 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 39 recipes with mixed meat have it, 19.6 times as often as by chance

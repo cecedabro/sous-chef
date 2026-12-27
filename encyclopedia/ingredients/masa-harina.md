@@ -24,10 +24,6 @@ decilitre: about 48.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[cotija](../ingredients/cotija.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
-## Instead of it
-
-- **[corn flour](../ingredients/corn-flour.md)**: "However, you probably don't want to use basic corn flour as a replacement for masa harina in tortillas, for example, since it will affect the texture and nutrient availability." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Corn_Flour))
-
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 3 of 492 recipes

@@ -30,37 +30,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Potatoes, mashed, ready-to-eat (as-sold; same food).
+Potatoes mashed (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 106 kcal |
-| Protein | 1.97 g |
-| Fat | 5.01 g |
-| Saturated fat | 2.632 g |
-| Carbohydrate | below 11.39 g |
-| Sugars | 1.76 g |
-| Fibre | 1.9 g |
-| Salt | below 0.745 g |
-| Calcium | 34 mg |
-| Iron | 0.27 mg |
-| Magnesium | 14 mg |
-| Potassium | 274 mg |
-| Zinc | 0.3 mg |
-| Selenium | 26.9 µg |
-| Vitamin A | below 55.2 µg |
-| Vitamin B1 (thiamin) | 0.085 mg |
-| Vitamin B2 (riboflavin) | 0.088 mg |
-| Vitamin B3 (niacin) | 1.02 mg |
-| Vitamin B6 | 0.109 mg |
-| Folate (vitamin B11) | 6 µg |
-| Vitamin B12 | 0.22 µg |
-| Vitamin C | 0.1 mg |
-| Vitamin D | 0.1 µg |
-| Vitamin E | 0.29 mg |
-| Vitamin K1 | 2.4 µg |
+| Energy | 96 kcal |
+| Protein | 1.99 g |
+| Fat | 2.06 g |
+| Saturated fat | 0.59 g |
+| Carbohydrate | 16.7 g |
+| Sugars | 0.88 g |
+| Fibre | 1.36 g |
+| Salt | 0.2205 g |
+| Calcium | 10 mg |
+| Iron | 0.806 mg |
+| Magnesium | 19.7 mg |
+| Potassium | 313.4 mg |
+| Zinc | 0.39 mg |
+| Iodine | 3 µg |
+| Vitamin A | 6 µg |
+| Vitamin B1 (thiamin) | 0.061 mg |
+| Vitamin B2 (riboflavin) | 0.007 mg |
+| Vitamin B3 (niacin) | 0.257 mg |
+| Vitamin B6 | 0.131 mg |
+| Folate (vitamin B11) | 9 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 12.921 mg |
+| Vitamin D | 0.11 µg |
+| Vitamin E | 0.289 mg |
+| Vitamin K1 | 4 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169768. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food X631042. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

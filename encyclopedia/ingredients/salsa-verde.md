@@ -21,7 +21,37 @@ Spicy Mexican sauce based on tomatillos. [Wikipedia](https://en.wikipedia.org/wi
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Salsa verde (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 480 kcal |
+| Protein | 2.18 g |
+| Fat | 50.7 g |
+| Saturated fat | 6 g |
+| Carbohydrate | 2 g |
+| Sugars | 0.38 g |
+| Fibre | 2.06 g |
+| Salt | 1.215 g |
+| Calcium | 45 mg |
+| Iron | 1.3 mg |
+| Magnesium | 14 mg |
+| Potassium | 151 mg |
+| Zinc | 0.34 mg |
+| Iodine | 3 µg |
+| Vitamin A | 248 µg |
+| Vitamin B1 (thiamin) | 0.017 mg |
+| Vitamin B2 (riboflavin) | 0.101 mg |
+| Vitamin B3 (niacin) | 1 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 40 µg |
+| Vitamin B12 | 0.3 µg |
+| Vitamin C | 40.2 mg |
+| Vitamin D | 1 µg |
+| Vitamin E | 10.49 mg |
+| Vitamin K1 | 174 µg |
+
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food X3A7020. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

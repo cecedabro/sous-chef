@@ -10,7 +10,37 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Ginger candied (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 215 kcal |
+| Protein | 1.01 g |
+| Fat | 0.39 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 51.1 g |
+| Sugars | 47.78 g |
+| Fibre | 1 g |
+| Salt | 0.022 g |
+| Calcium | 9 mg |
+| Iron | 0.6 mg |
+| Magnesium | 17 mg |
+| Potassium | 196 mg |
+| Zinc | 0.17 mg |
+| Iodine | 0.21 µg |
+| Vitamin A | 4 µg |
+| Vitamin B1 (thiamin) | 0.014 mg |
+| Vitamin B2 (riboflavin) | 0.027 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Vitamin B6 | 0.08 mg |
+| Folate (vitamin B11) | 8 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.462 mg |
+| Vitamin K1 | 0.254 µg |
+
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food S478100. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

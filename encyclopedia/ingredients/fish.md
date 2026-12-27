@@ -15,14 +15,14 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains fish
-- eaten raw: frozen first, 24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish ([European Union](https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx))
+- Fish, if you eat it raw or half raw: freeze it first, 24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish ([European Union](https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx))
 
 ## Goes with
 
-- **[crayfish](../ingredients/crayfish.md)**: 6 of our 37 recipes with fish have it, 12.7 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 3 of our 37 recipes with fish have it, 12.4 times as often as by chance
 - **[plantain](../ingredients/plantain.md)**: 3 of our 37 recipes with fish have it, 12.4 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 37 recipes with fish have it, 10.2 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 37 recipes with fish have it, 9.9 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 7 of our 37 recipes with fish have it, 9.8 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 5 of our 37 recipes with fish have it, 5.9 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 37 recipes with fish have it, 5.4 times as often as by chance

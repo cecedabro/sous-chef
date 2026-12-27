@@ -12,25 +12,24 @@ piece: about 6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usd
 
 ## Nutrition per 100 g
 
-Candies, hard (as-sold; same food).
+Hard candy (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 394 kcal |
+| Energy | 421 kcal |
 | Protein | 0 g |
 | Fat | 0.2 g |
 | Saturated fat | 0 g |
-| Carbohydrate | below 98 g |
-| Sugars | 62.9 g |
+| Carbohydrate | 92.8 g |
+| Sugars | 69 g |
 | Fibre | 0 g |
-| Salt | below 0.095 g |
+| Salt | 0.095 g |
 | Calcium | 3 mg |
 | Iron | 0.3 mg |
 | Magnesium | 3 mg |
 | Potassium | 5 mg |
 | Zinc | 0.01 mg |
-| Selenium | 0.6 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.004 mg |
 | Vitamin B2 (riboflavin) | 0.003 mg |
 | Vitamin B3 (niacin) | 0.007 mg |
@@ -40,9 +39,8 @@ Candies, hard (as-sold; same food).
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin K1 | 0 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 167990. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food S311000. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

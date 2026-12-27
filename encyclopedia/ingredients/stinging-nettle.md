@@ -37,31 +37,31 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Nettle), CC
 
 ## Nutrition per 100 g
 
-Stinging Nettles, blanched (Northern Plains Indians) (cooked; same food).
+Stinging nettle raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 42 kcal |
-| Protein | 2.71 g |
-| Fat | 0.11 g |
-| Carbohydrate | below 0.59 g |
-| Sugars | 0.25 g |
-| Fibre | 6.9 g |
-| Salt | below 0.01 g |
-| Calcium | 481 mg |
-| Iron | 1.64 mg |
-| Magnesium | 57 mg |
-| Potassium | 334 mg |
-| Zinc | 0.34 mg |
-| Selenium | 0.3 µg |
-| Vitamin B1 (thiamin) | 0.008 mg |
-| Vitamin B2 (riboflavin) | 0.16 mg |
-| Vitamin B3 (niacin) | 0.388 mg |
-| Vitamin B6 | 0.103 mg |
-| Folate (vitamin B11) | 14 µg |
-| Vitamin K1 | 498.6 µg |
+| Energy | 46 kcal |
+| Protein | 7.37 g |
+| Fat | 0.61 g |
+| Saturated fat | 0.091 g |
+| Carbohydrate | 1.309 g |
+| Sugars | 0.847 g |
+| Fibre | 3.11 g |
+| Salt | 0 g |
+| Calcium | 713 mg |
+| Iron | 4.12 mg |
+| Magnesium | 80 mg |
+| Potassium | 475 mg |
+| Zinc | 1.02 mg |
+| Vitamin A | 0 µg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 333 mg |
+| Vitamin D | 0 µg |
+| Vitamin K1 | 499 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169819. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G261100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

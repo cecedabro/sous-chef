@@ -8,7 +8,7 @@ Type of sauce. [Wikipedia](https://en.wikipedia.org/wiki/Cheese_sauce) · [Neder
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
 ## Safety
 

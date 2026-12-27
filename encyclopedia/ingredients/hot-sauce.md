@@ -8,7 +8,7 @@ Chili pepper-based condiment. [Wikipedia](https://en.wikipedia.org/wiki/Hot_sauc
 
 ## What it weighs
 
-decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pepper sauce").
+decilitre: about 95.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sauce, ready-to-serve, pepper, TABASCO").
 
 ## Diet
 
@@ -55,37 +55,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Hot_Sauce),
 
 ## Nutrition per 100 g
 
-Pepper sauce (as-sold; same food).
+Sauce, ready-to-serve, pepper, TABASCO (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 158 kcal |
-| Protein | 1.5 g |
-| Fat | 15.5 g |
-| Saturated fat | 9.8 g |
-| Carbohydrate | 3 g |
-| Sugars | 1.6 g |
-| Fibre | 0.5 g |
-| Salt | 1.2 g |
-| Calcium | 38 mg |
-| Iron | 0.2 mg |
-| Magnesium | 6 mg |
-| Potassium | 64 mg |
-| Zinc | 0.1 mg |
-| Iodine | 11 µg |
-| Selenium | 1 µg |
-| Vitamin A | 157 µg |
-| Vitamin B1 (thiamin) | 0.01 mg |
-| Vitamin B2 (riboflavin) | 0.08 mg |
-| Vitamin B3 (niacin) | 0.09 mg |
-| Vitamin B6 | 0.02 mg |
-| Folate (vitamin B11) | 2 µg |
-| Vitamin B12 | 0.1 µg |
-| Vitamin C | 0 mg |
-| Vitamin D | 0.6 µg |
-| Vitamin E | 0.2 mg |
+| Energy | 12 kcal |
+| Protein | 1.29 g |
+| Fat | 0.76 g |
+| Saturated fat | 0.106 g |
+| Carbohydrate | below 0.2 g |
+| Sugars | 0.13 g |
+| Fibre | 0.6 g |
+| Salt | below 1.5825 g |
+| Calcium | 12 mg |
+| Iron | 1.16 mg |
+| Magnesium | 12 mg |
+| Potassium | 128 mg |
+| Zinc | 0.16 mg |
+| Selenium | 0.5 µg |
+| Vitamin A | below 164 µg |
+| Vitamin B1 (thiamin) | 0.032 mg |
+| Vitamin B2 (riboflavin) | 0.084 mg |
+| Vitamin B3 (niacin) | 0.178 mg |
+| Vitamin B6 | 0.154 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4.5 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.01 mg |
+| Vitamin K1 | 0.2 µg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.202. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174528. A nutrient that is not listed is not known.
 
 ## Recipes (34)
 

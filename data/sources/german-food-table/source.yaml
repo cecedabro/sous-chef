@@ -1,0 +1,16 @@
+id: german-food-table
+name: Bundeslebensmittelschlüssel (BLS) 4.0
+makers: Max Rubner-Institut, Karlsruhe, Germany
+url: https://blsdb.de/download
+licence: CC BY 4.0
+retrieved: 2026-12-27
+version: "4.0 (2025)"
+kind: measured
+gives: Nutrition of 7,140 foods and dishes per 100 g, and for every single number where it comes from
+limits: >
+  Foods as eaten in Germany. Many values are calculated (German: Formelberechnung) or come from books and other tables; the file says so for each value.
+  Folate is counted as folate equivalents. "-" means not known, never zero. Selenium is not in it. We keep the sheet as csv, all rows and columns, nothing changed.
+fetch:
+  - {file: foods.csv.gz, step: germany}
+files:
+  foods.csv.gz: b9432ed2944f6991f729f6c00dbab5b1465c02d75c4e793814b516542fad7b4e

@@ -6,6 +6,10 @@
 
 Type of cheese. [Wikipedia](https://en.wikipedia.org/wiki/Processed_cheese) · [Nederlands](https://nl.wikipedia.org/wiki/Smeltkaas) · [Wikidata Q1570052](https://www.wikidata.org/wiki/Q1570052)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

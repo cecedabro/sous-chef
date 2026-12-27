@@ -8,28 +8,35 @@ Species of plant. Latin: *Garcinia mangostana*. [Wikipedia](https://en.wikipedia
 
 ## Nutrition per 100 g
 
-Mangosteen, flesh only (as-sold; same food).
+Mangosteen raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 73 kcal |
+| Energy | 67 kcal |
 | Protein | 0.6 g |
-| Fat | 0.5 g |
-| Carbohydrate | 16.4 g |
-| Sugars | 16.1 g |
-| Salt | below 0.0025 g |
-| Calcium | 14 mg |
-| Iron | 0.3 mg |
-| Potassium | 130 mg |
-| Vitamin A | 0 µg |
+| Fat | 0.6 g |
+| Saturated fat | 0.179 g |
+| Carbohydrate | 14.125 g |
+| Sugars | 14.125 g |
+| Fibre | 1.4 g |
+| Salt | 0.002 g |
+| Calcium | 15 mg |
+| Iron | 0.4 mg |
+| Magnesium | 8 mg |
+| Potassium | 188 mg |
+| Zinc | 0.07 mg |
+| Vitamin A | 36 µg |
 | Vitamin B1 (thiamin) | 0.05 mg |
-| Vitamin B2 (riboflavin) | 0.01 mg |
-| Vitamin B3 (niacin) | 0.3 mg |
+| Vitamin B2 (riboflavin) | 0.015 mg |
+| Vitamin B3 (niacin) | trace |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 8 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 3 mg |
+| Vitamin C | 2.7 mg |
 | Vitamin D | 0 µg |
+| Vitamin K1 | 2.6 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-151. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F564100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

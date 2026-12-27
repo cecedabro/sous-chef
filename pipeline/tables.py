@@ -128,6 +128,25 @@ def switzerland():
                            weighs={'decilitre': round(density[0] * 100, 1)} if density and density[0] else {}))
 
 
+def germany():
+    """Germany. Every nutrient has three columns: the amount, where it comes from (measured, calculated, a book ...) and the reference."""
+    names = called('german-food-table')
+    text = gzip.decompress((SOURCES/'german-food-table/foods.csv.gz').read_bytes()).decode('utf-8')
+    rows = csv.reader(io.StringIO(text))
+    column = {}
+    for n, heading in enumerate(next(rows)):
+        m = re.match(r'(\S+) .*\[(\S+)/100 ?g\]$', heading)
+        if m and m[1] in names:
+            column[n] = names[m[1]], .001 if (m[2], nutrients()[names[m[1]]]['unit']) == ('µg', 'mg') else 1
+    for r in rows:
+        values = {}
+        for n, (i, size) in column.items():
+            v = (0.0, 'trace') if r[n].startswith('<') and not r[n][1:].strip()[:1].isdigit() else number(r[n])        # <LOD, <LOQ: too little to measure
+            if v:
+                values[i] = (round(v[0] * size, 6), v[1])
+        yield fill_in(Food('de:' + r[0], ' '.join(r[2].split()), url='https://blsdb.de/bls', values=values))
+
+
 def sweden():
     """Sweden. Collected from their public service by pipeline/fetch.py."""
     names = called('swedish-food-table')
@@ -188,6 +207,6 @@ def usa():
 
 
 # The order is the order of preference: French first (most nutrients), the rest of Europe next, America last.
-_ALL = {'ciqual': ciqual, 'norwegian-food-table': norway, 'cofid': britain, 'swiss-food-table': switzerland, 'swedish-food-table': sweden, 'usda-sr-legacy': usa}
+_ALL = {'ciqual': ciqual, 'german-food-table': germany, 'norwegian-food-table': norway, 'cofid': britain, 'swiss-food-table': switzerland, 'swedish-food-table': sweden, 'usda-sr-legacy': usa}
 READERS = {t: _ALL[t] for t in TABLES}                                  # the order is in engine/knowledge.py
-PREFIX = {'ciqual': '', 'norwegian-food-table': 'no:', 'cofid': 'uk:', 'swiss-food-table': 'ch:', 'swedish-food-table': 'se:', 'usda-sr-legacy': 'us:'}
+PREFIX = {'ciqual': '', 'german-food-table': 'de:', 'norwegian-food-table': 'no:', 'cofid': 'uk:', 'swiss-food-table': 'ch:', 'swedish-food-table': 'se:', 'usda-sr-legacy': 'us:'}

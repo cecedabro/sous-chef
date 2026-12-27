@@ -4,7 +4,7 @@
 
 ## Goes with
 
-- **[crayfish](../ingredients/crayfish.md)**: 4 of our 5 recipes with bitterleaf have it, 62.5 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 5 recipes with bitterleaf have it, 73.5 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 4 of our 5 recipes with bitterleaf have it, 41.4 times as often as by chance
 - **[spinach](../ingredients/spinach.md)**: 3 of our 5 recipes with bitterleaf have it, 39.4 times as often as by chance
 
@@ -16,8 +16,8 @@ Not known: no clear match in our nutrition tables.
 
 - [Miyan Shuwaka (Hausa Bitter Leaf Soup)](../../catalogue/recipes/m/miyan-shuwaka-hausa-bitter-leaf-soup.md)
 - [Egusi soup](../../catalogue/recipes/e/egusi-soup.md)
-- [Ekwang (Cameroonian Taro Leaf Stew)](../../catalogue/recipes/e/ekwang-cameroonian-taro-leaf-stew.md)
 - [Ndole (Cameroonian Bitter Leaf and Peanut Soup)](../../catalogue/recipes/n/ndole-cameroonian-bitter-leaf-and-peanut-soup.md)
+- [Ekwang (Cameroonian Taro Leaf Stew)](../../catalogue/recipes/e/ekwang-cameroonian-taro-leaf-stew.md)
 - [Sauce Feuilles (Greens Stew)](../../catalogue/recipes/s/sauce-feuilles-greens-stew.md)
 
 ---

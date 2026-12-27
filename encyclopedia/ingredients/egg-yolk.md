@@ -17,7 +17,7 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 ## Safety
 
 - allergen: contains egg
-- no longer runny ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+- Egg yolk: no longer runny ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/eieren.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 
 ## Goes with
 

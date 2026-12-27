@@ -6,46 +6,50 @@
 
 Cod which has been preserved by drying after salting. [Wikipedia](https://en.wikipedia.org/wiki/Dried_and_salted_cod) · [Wikidata Q2428509](https://www.wikidata.org/wiki/Q2428509)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 60 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains fish
-- eaten raw: frozen first, 24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish ([European Union](https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx))
+- Salt cod, if you eat it raw or half raw: freeze it first, 24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish ([European Union](https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx))
 
 ## Nutrition per 100 g
 
-Cod, raw (raw; borrowed from cod).
+Fish, cod, Atlantic, dried and salted (dried; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 77.4 kcal |
-| Protein | 18.1 g |
-| Fat | 0.57 g |
-| Saturated fat | 0.1 g |
-| Carbohydrate | trace |
-| Sugars | trace |
-| Fibre | below 0.2 g |
-| Salt | 0.23 g |
-| Calcium | 4.43 mg |
-| Iron | 0.49 mg |
-| Magnesium | 25.6 mg |
-| Potassium | 357 mg |
-| Zinc | 0.39 mg |
-| Iodine | 101 µg |
-| Selenium | 136 µg |
-| Vitamin A | 1 µg |
-| Vitamin B1 (thiamin) | below 0.04 mg |
-| Vitamin B2 (riboflavin) | 0.049 mg |
-| Vitamin B3 (niacin) | 2.18 mg |
-| Vitamin B6 | 0.16 mg |
-| Folate (vitamin B11) | 21.2 µg |
-| Vitamin B12 | 1.32 µg |
-| Vitamin C | 1 mg |
-| Vitamin E | 0.44 mg |
-| Vitamin K1 | 0.1 µg |
+| Energy | 290 kcal |
+| Protein | 62.82 g |
+| Fat | 2.37 g |
+| Saturated fat | 0.462 g |
+| Carbohydrate | below 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | below 17.5675 g |
+| Calcium | 160 mg |
+| Iron | 2.5 mg |
+| Magnesium | 133 mg |
+| Potassium | 1458 mg |
+| Zinc | 1.59 mg |
+| Selenium | 147.8 µg |
+| Vitamin A | below 42 µg |
+| Vitamin B1 (thiamin) | 0.268 mg |
+| Vitamin B2 (riboflavin) | 0.24 mg |
+| Vitamin B3 (niacin) | 7.5 mg |
+| Vitamin B6 | 0.864 mg |
+| Folate (vitamin B11) | 25 µg |
+| Vitamin B12 | 10 µg |
+| Vitamin C | 3.5 mg |
+| Vitamin D | 4 µg |
+| Vitamin E | 2.84 mg |
+| Vitamin K1 | 0.4 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26043. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174190. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

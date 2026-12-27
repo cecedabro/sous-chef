@@ -10,6 +10,10 @@ Batter- or dough-based food cooked between two patterned, shaped plates. [Wikipe
 
 piece (large): about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Waffles, prepared from powder"); piece (small): about 20 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Waffles, prepared from powder").
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains egg
@@ -18,37 +22,37 @@ piece (large): about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2
 
 ## Nutrition per 100 g
 
-Waffles, homemade (as-sold; same food).
+Waffles (cake batter) (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 335 kcal |
-| Protein | 9 g |
-| Fat | 15.3 g |
-| Saturated fat | 8.96 g |
-| Carbohydrate | 43 g |
-| Sugars | 3.4 g |
-| Fibre | 1.9 g |
-| Salt | below 0.765 g |
-| Calcium | 150 mg |
-| Iron | 1.25 mg |
-| Magnesium | 21 mg |
-| Potassium | 217 mg |
-| Zinc | 0.9 mg |
-| Iodine | 34 µg |
-| Selenium | 6 µg |
-| Vitamin A | 190 µg |
-| Vitamin B1 (thiamin) | 0.13 mg |
-| Vitamin B2 (riboflavin) | 0.23 mg |
-| Vitamin B3 (niacin) | 0.9 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (vitamin B11) | 12 µg |
-| Vitamin B12 | 1.1 µg |
-| Vitamin C | 1 mg |
-| Vitamin D | 0.7 µg |
-| Vitamin E | 0.81 mg |
+| Energy | 459 kcal |
+| Protein | 8.19 g |
+| Fat | 24.83 g |
+| Saturated fat | 14.69 g |
+| Carbohydrate | 49.8 g |
+| Sugars | 24.14 g |
+| Fibre | 1.61 g |
+| Salt | 0.37 g |
+| Calcium | 43 mg |
+| Iron | 0.9 mg |
+| Magnesium | 11 mg |
+| Potassium | 114 mg |
+| Zinc | 0.62 mg |
+| Iodine | 23 µg |
+| Vitamin A | 268 µg |
+| Vitamin B1 (thiamin) | 0.057 mg |
+| Vitamin B2 (riboflavin) | 0.184 mg |
+| Vitamin B3 (niacin) | 0.35 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 19 µg |
+| Vitamin B12 | 0.9 µg |
+| Vitamin C | 0.145 mg |
+| Vitamin D | 0.6 µg |
+| Vitamin E | 0.868 mg |
+| Vitamin K1 | 2 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-1130. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food D621000. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

@@ -2,6 +2,10 @@
 
 *ricotta salata*, dairy and egg. Family: ricotta salata → cheese.
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk

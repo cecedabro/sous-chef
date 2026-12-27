@@ -8,6 +8,7 @@ Traditional Tuscan dessert wine made from dried grapes and aged in small wooden 
 
 ## Safety
 
+- Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
 - allergen: may contain sulphite
 - allergen: contains sulphite
 
@@ -24,7 +25,7 @@ Wine (average) (as-sold; borrowed from wine).
 | Carbohydrate | 0.96 g |
 | Sugars | 0.83 g |
 | Fibre | below 0.61 g |
-| Salt | 0.61 g |
+| Salt | below 0.0056 g |
 | Calcium | 7.71 mg |
 | Iron | 0.47 mg |
 | Magnesium | 9.22 mg |

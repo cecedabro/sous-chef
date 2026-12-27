@@ -2,6 +2,10 @@
 
 *kalkoenbouillon*, stock and soup. Family: turkey stock → stock.
 
+## Safety
+
+- allergen: may contain celery
+
 ## Goes with
 
 - **[turkey](../ingredients/turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes

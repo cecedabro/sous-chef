@@ -6,6 +6,10 @@
 
 Frozen dessert made from frozen milk or cream, sugar, and a flavour. [Wikipedia](https://en.wikipedia.org/wiki/Ice_cream) · [Nederlands](https://nl.wikipedia.org/wiki/Consumptie-ijs) · [Wikidata Q13233](https://www.wikidata.org/wiki/Q13233)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: may contain egg

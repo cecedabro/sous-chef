@@ -47,10 +47,6 @@ Store feta cheese in the fridge, ideally submerged in its brine. Kept this way, 
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Feta_Cheese), CC BY-SA 4.0.
 
-## Instead of it
-
-- **[cheese](../ingredients/cheese.md)**: "If you have access to it, teleme cheese from the Balkans is a similar brined variety that makes a good substitute." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Feta_Cheese))
-
 ## Nutrition per 100 g
 
 Feta or Feta-type cheese, 100% from ewe's milk (as-sold; same food).

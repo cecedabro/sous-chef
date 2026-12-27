@@ -6,6 +6,10 @@
 
 Type of cake. [Wikipedia](https://en.wikipedia.org/wiki/Sponge_cake) · [Nederlands](https://nl.wikipedia.org/wiki/Sponscake) · [Wikidata Q1049852](https://www.wikidata.org/wiki/Q1049852)
 
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains egg

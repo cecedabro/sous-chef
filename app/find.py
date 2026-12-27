@@ -9,6 +9,8 @@ import yaml
 from engine import amounts
 from engine.knowledge import DB
 from engine.matching import words
+from engine.safety import Safety
+from .words import Words
 
 ROOT = Path(__file__).resolve().parent.parent
 FREE = {'water', 'ice'}                                 # everybody has these
@@ -39,8 +41,8 @@ class Hit:
 
 
 class Finder:
-    def __init__(self, k):
-        self.k = k
+    def __init__(self, k, safety=None):
+        self.k, self.safety = k, safety or Safety(k)
         self.info = k.recipe_info()
         self.lines = collections.defaultdict(list)      # recipe -> its lines
         for recipe, _, text, sure, options in k.recipe_lines():
@@ -48,16 +50,17 @@ class Finder:
         self.title_words = {i: set(words(x['title'])) for i, x in self.info.items()}
         self.meal = {i: meal_of(x['category']) for i, x in self.info.items()}
         self.minutes = {i: total_minutes(x['time']) for i, x in self.info.items()}
+        self.words = Words(k)
         self._named = {}                                # recipe -> every ingredient that its words name
 
     # ---- reading what somebody types
-    def read(self, text):
+    def read(self, text, plurals=True):
         """'kip of zalm curry' -> (ingredients, the other words, is one of the ingredients enough?)"""
         found, rest, said, at = [], [], words(text), 0
         while at < len(said):
             for size in range(min(4, len(said) - at), 0, -1):
                 name = ' '.join(said[at:at + size])
-                hit = self.k.aliases.get((name, 'nl')) or self.k.aliases.get((name, 'en'))
+                hit = self.k.aliases.get((name, 'nl')) or self.k.aliases.get((name, 'en')) or (plurals and self.words.find(name))          # also uien, tomaten
                 if hit:
                     found.append(hit)
                     at += size
@@ -99,6 +102,11 @@ class Finder:
         return None
 
     # ---- what you must not have
+    def avoid(self, kitchen):
+        """-> a function: may we never propose this ingredient to this person?"""
+        mine, weak = set(kitchen.get('allergies', [])), kitchen.get('vulnerable', False)
+        return lambda i: bool(mine & {a for a, _ in self.k.allergens(i)}) or (weak and self.safety.leave_out(i))
+
     def allergens(self, recipe, mine):
         """[(ingredient, allergen)] that this recipe has or may have. Empty is no proof that it is safe.
 
@@ -109,7 +117,7 @@ class Finder:
             return ()
         if recipe not in self._named:
             texts = [self.info[recipe]['title'], *(l.text for l in self.lines[recipe])]
-            ids = [o for l in self.lines[recipe] for o in l.options] + [i for t in texts for i in self.named(t)]
+            ids = [o for l in self.lines[recipe] for o in l.options] + [i for t in texts for i in self.read(t, plurals=False)[0]]
             ids += [i for t in texts for w in words(t) if (i := self.k.aliases.get((w, 'en'))) and w in ALLERGEN_WORDS]
             self._named[recipe] = tuple(dict.fromkeys(ids))
         return tuple((self.k.names[i], a) for i in self._named[recipe] for a in dict.fromkeys(a for a, _ in self.k.allergens(i)) if a in mine)

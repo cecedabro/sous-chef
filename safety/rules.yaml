@@ -14,7 +14,7 @@ follow_the_label: [ham, prosciutto, salami, pepperoni, corned-beef, smoked-sausa
   canned-tuna, canned-salmon, canned-sardine, soused-herring, pickled-herring, anchovy, anchovy-paste, stockfish, dried-fish, bonito-flakes, dried-shrimp, ground-crayfish, smoked-eel, smoked-mackerel, smoked-trout, kipper, smoked-oyster,
   salmon-roe, caviar, tobiko, bottarga, cod-liver, fish-sticks, surimi, fish-ball, squid-ink]   # cured, smoked or already cooked: the table above is not about these
 
-no_rule_yet: [raw-milk, sea-urchin, sea-cucumber, jellyfish, cod-roe]      # we know there is a risk, but have no official rule in here yet: the app says so
+no_rule_yet: [raw-milk, sea-urchin, sea-cucumber, jellyfish, cod-roe, hijiki, kombu, taro, taro-leaf, rowan-berry, sweet-woodruff]      # we know there is a risk, but have no official rule in here yet: the app says so
 
 cook_through:               # no official number found: heat it, and look at the sign
   - {applies_to: [mussel], sign: "the shell opens; throw closed ones away", sources: [vc-heating]}
@@ -23,9 +23,9 @@ cook_through:               # no official number found: heat it, and look at the
   - {applies_to: [egg, quail-egg, duck-egg, goose-egg], sign: "white and yolk are no longer runny; most important for vulnerable people", sources: [vc-eggs, vc-heating]}
   - {applies_to: [egg-yolk], sign: "no longer runny", sources: [vc-eggs, vc-heating]}
   - {applies_to: [egg-white], sign: "set", sources: [vc-eggs, vc-heating]}
-  - {applies_to: [bean-sprout], sign: "dipped in boiling water or stir-fried well", sources: [vc-heating]}
+  - {applies_to: [bean-sprout, alfalfa], sign: "dipped in boiling water or stir-fried well", sources: [vc-heating]}
   - {applies_to: [mushroom], sign: "heated; natural toxins partly break down", sources: [vc-heating]}
-  - {applies_to: [green-bean], sign: "cooked; natural toxins partly break down", sources: [vc-heating, vc-pulses]}
+  - {applies_to: [green-bean, flat-bean, runner-bean], sign: "cooked; natural toxins partly break down", sources: [vc-heating, vc-pulses]}
 
 boil_dried:                 # soak, throw the water away, boil in fresh water
   - {applies_to: [bean, black-bean, kidney-bean, white-bean, pinto-bean, lima-bean, soybean], soak_hours: 6, boil_minutes: 30, sources: [efsa-lectins], note: "Then cook until soft. Steaming, roasting or a microwave work less well. Beans from a tin are ready."}
@@ -36,7 +36,19 @@ raw_fish:
 vulnerable:                 # pregnant, young children, older people, people with low resistance
   - {applies_to: ["group:meat"], avoid: raw or rosé, sources: [vc-heating]}
   - {applies_to: ["group:fish"], avoid: "raw, or smoked and not heated through", sources: [vc-fish]}
+  - {applies_to: [liver, chicken-liver, duck-liver], text: "Pregnant? Do not eat liver, also not when it is cooked", never: true, sources: [vc-pregnant]}
+  - {applies_to: [liver-pate, foie-gras], text: "Pregnant? Do not eat much of it: it is made of liver", never: true, sources: [vc-pregnant]}
+  - {applies_to: [tuna, canned-tuna, mackerel, smoked-mackerel], text: "Pregnant? Better not: it has too much of some harmful substances", never: true, sources: [vc-pregnant]}
+  - {applies_to: [liquorice-root, liquorice-candy], text: "Pregnant? Not too much liquorice", sources: [vc-pregnant]}
+  - {applies_to: [wine, white-wine, red-wine, sparkling-wine, port, sherry, marsala, vermouth, rice-wine, sake, mirin, beer, cider, brandy, cognac, rum, whisky, vodka, gin, tequila, coffee-liqueur, orange-liqueur, rose-wine, champagne, prosecco, cava, dessert-wine, madeira, vin-santo, shaoxing-wine, soju, shochu, mead, stout, lager, wheat-beer, perry, calvados, armagnac, kirsch, grappa, pisco, cachaca, bourbon, scotch, dark-rum, genever, aquavit, absinthe, pastis, ouzo, arak, raki, mezcal, amaretto, limoncello, creme-de-cassis, creme-de-menthe, cream-liqueur, maraschino-liqueur, advocaat, sambuca, campari, aperol, elderflower-liqueur, chartreuse, benedictine, peach-schnapps, coconut-rum, everclear], text: "Pregnant? No alcohol", never: true, sources: [vc-pregnant]}
   - {applies_to: [egg, quail-egg, duck-egg, goose-egg], avoid: runny or raw, sources: [vc-eggs]}
+
+warn:                       # shown to everybody, on the page of the ingredient and of every dish with it
+  - {applies_to: [honey], text: "Not for children under 1 year: it can cause infant botulism", sources: [rivm-honey]}
+  - {applies_to: [garlic-oil], text: "Do not keep home-made garlic oil: the bacterium of botulism can grow in it", sources: [rivm-honey]}
+  - {applies_to: [potato], text: "Cut off green parts and sprouts generously, they have more solanine", sources: [vc-potato]}
+  - {applies_to: [cassava, cassava-leaf], text: "Never raw. It has substances that turn into cyanide: peel it, soak it and cook it through. Cooking alone is not enough for every kind", sources: [fsanz-cassava]}
+  - {applies_to: [bamboo-shoot], text: "Fresh ones never raw. They have substances that turn into cyanide: cook them through. From a tin they are ready", sources: [fsanz-cassava]}
 
 storage:                    # shown with every recipe
   - {text: "In the fridge within 2 hours, at 4 °C", sources: [vc-grains, efsa-handling]}
@@ -59,6 +71,7 @@ needs_heat:
   - {applies_to: [elderberry], text: "Never raw or unripe: that causes stomach pain and vomiting", sources: [bfr-poisonous-plants]}
 
 never_suggest:              # some people do eat these. The app never proposes them
+  - {name: bitter apricot kernels, latin: Prunus armeniaca, why: "more than three small raw ones can already be too much cyanide for an adult, one for a toddler", sources: [efsa-apricot]}
   - {name: comfrey (smeerwortel), latin: Symphytum officinale, why: "contains pyrrolizidine alkaloids, which damage the liver; also mistaken for poisonous foxglove", sources: [ages-pa, bfr-poisonous-plants]}
   - {name: borage (komkommerkruid), latin: Borago officinalis, why: "makes pyrrolizidine alkaloids, which damage the liver", sources: [ages-pa, bfr-pa-herbs]}
   - {name: cow parsley (fluitenkruid), latin: Anthriscus sylvestris, why: "looks like poison hemlock, which kills", sources: [bfr-poisonous-plants]}

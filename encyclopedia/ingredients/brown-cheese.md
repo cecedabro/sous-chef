@@ -6,41 +6,50 @@
 
 Norwegian cheese. [Wikipedia](https://en.wikipedia.org/wiki/Brunost) · [Nederlands](https://nl.wikipedia.org/wiki/Brunost) · [Wikidata Q629718](https://www.wikidata.org/wiki/Q629718)
 
+## What it weighs
+
+slice: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, whey, unspecified").
+
+## Diet
+
+vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - allergen: contains milk
 
 ## Nutrition per 100 g
 
-Cheese (average) (as-sold; borrowed from cheese).
+Cheese, whey, unspecified (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 324 kcal |
-| Protein | 21.1 g |
-| Fat | 26.3 g |
-| Saturated fat | 18 g |
-| Carbohydrate | 0.71 g |
-| Sugars | 0.42 g |
-| Fibre | 0.015 g |
-| Salt | 1.44 g |
-| Calcium | 553 mg |
-| Iron | 0.23 mg |
-| Magnesium | 25.3 mg |
-| Potassium | 129 mg |
-| Zinc | 2.63 mg |
-| Iodine | 24 µg |
-| Selenium | 7.44 µg |
-| Vitamin B1 (thiamin) | 0.032 mg |
-| Vitamin B2 (riboflavin) | 0.43 mg |
-| Vitamin B3 (niacin) | 1.56 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (vitamin B11) | 53.7 µg |
-| Vitamin B12 | 1.32 µg |
-| Vitamin D | 0.35 µg |
-| Vitamin E | 0.55 mg |
+| Energy | 410 kcal |
+| Protein | 11.3 g |
+| Fat | 27 g |
+| Saturated fat | 17.2 g |
+| Carbohydrate | 30.3 g |
+| Sugars | 30.3 g |
+| Fibre | 0 g |
+| Salt | 0.8 g |
+| Calcium | 518 mg |
+| Iron | 0.2 mg |
+| Magnesium | 82 mg |
+| Potassium | 1444 mg |
+| Zinc | 1.1 mg |
+| Iodine | 202 µg |
+| Selenium | 8 µg |
+| Vitamin A | 287 µg |
+| Vitamin B1 (thiamin) | 0.16 mg |
+| Vitamin B2 (riboflavin) | 1.18 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 28 µg |
+| Vitamin B12 | 1.3 µg |
+| Vitamin C | 0 mg |
+| Vitamin E | 0.8 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12999. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 01.186. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -1,6 +1,6 @@
 # wheat biscuits
 
-*tarweontbijtkoek weetabix*, grain, pasta and bread. 
+*weetabix*, grain, pasta and bread. 
 
 ## What it weighs
 

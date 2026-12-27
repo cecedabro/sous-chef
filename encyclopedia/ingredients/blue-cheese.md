@@ -24,14 +24,6 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 - **[iceberg lettuce](../ingredients/iceberg-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
-## Choosing and keeping
-
-Before purchasing gorgonzola, decide whether you prefer a milder or sharper flavor. For the former, look for a paler color, which may be labeled as "dolce". For the latter, aim for a darker color or "picante" labeling. No matter what, the cheese should never be brown, which means it's gone bad and should be avoided.
-
-Store gorgonzola in the fridge for up to a couple weeks—note that it will continue to age and become stronger in flavor during this time. Make sure to keep it well wrapped to prevent it from drying out.
-
-From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Gorgonzola_Cheese), CC BY-SA 4.0.
-
 ## Nutrition per 100 g
 
 Blue cheese, from cow's milk (as-sold; same food).

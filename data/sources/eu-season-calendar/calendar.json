@@ -1,0 +1,270 @@
+{
+ "mediterranean": {
+  "countries": [
+   "Spain",
+   "Italy",
+   "Greece",
+   "Southern France",
+   "Eastern Portugal",
+   "Malta",
+   "Cyprus",
+   "Southern Croatia"
+  ],
+  "Fruit": {
+   "spring": [
+    "strawberries",
+    "oranges",
+    "cherries",
+    "apricots",
+    "lemons",
+    "grapefruits",
+    "pears",
+    "apples"
+   ],
+   "summer": [
+    "apricots",
+    "nectarines",
+    "peaches",
+    "plums",
+    "watermelons",
+    "melons",
+    "figs"
+   ],
+   "autumn": [
+    "kakis",
+    "apples",
+    "pears",
+    "pomegranates",
+    "table grapes",
+    "kiwis"
+   ],
+   "winter": [
+    "raspberries",
+    "strawberries",
+    "kiwis",
+    "lemons",
+    "mandarins",
+    "oranges",
+    "apples",
+    "pears",
+    "grapefruits"
+   ]
+  },
+  "Vegetables": {
+   "spring": [
+    "chards",
+    "artichokes",
+    "broccoli",
+    "asparagus",
+    "spinach",
+    "peas",
+    "broad beans",
+    "green onions",
+    "green garlic",
+    "leeks"
+   ],
+   "summer": [
+    "tomatoes",
+    "aubergines",
+    "courgettes",
+    "cucumbers",
+    "peppers",
+    "radishes",
+    "carrots",
+    "chards",
+    "leeks",
+    "lettuces"
+   ],
+   "autumn": [
+    "endives",
+    "cauliflowers",
+    "green beans",
+    "chards",
+    "pumpkins",
+    "beetroots",
+    "lettuces",
+    "cabbages"
+   ],
+   "winter": [
+    "chards",
+    "artichokes",
+    "celeries",
+    "broccoli",
+    "cauliflowers",
+    "squash",
+    "pumpkins",
+    "escaroles",
+    "spinach",
+    "lettuces"
+   ]
+  }
+ },
+ "temperate": {
+  "countries": [
+   "France",
+   "Germany",
+   "Austria",
+   "Hungary",
+   "Poland",
+   "Czechia",
+   "Slovakia",
+   "Slovenia",
+   "Bulgaria",
+   "Romania",
+   "Luxembourg"
+  ],
+  "Fruit": {
+   "spring": [
+    "kiwis",
+    "apples",
+    "pears",
+    "grapefruits",
+    "strawberries"
+   ],
+   "summer": [
+    "apricots",
+    "nectarines",
+    "peaches",
+    "plums",
+    "watermelons",
+    "melons",
+    "cherries",
+    "figs"
+   ],
+   "autumn": [
+    "raspberries",
+    "apples",
+    "pears",
+    "table grapes"
+   ],
+   "winter": [
+    "kakis",
+    "mandarins",
+    "oranges",
+    "apples",
+    "pears",
+    "grapefruits",
+    "kiwis"
+   ]
+  },
+  "Vegetables": {
+   "spring": [
+    "carrots",
+    "celeries",
+    "spinach",
+    "lettuces",
+    "asparagus",
+    "broad beans",
+    "leeks",
+    "endives"
+   ],
+   "summer": [
+    "tomatoes",
+    "artichokes",
+    "aubergines",
+    "chards",
+    "broccoli",
+    "cucumber",
+    "courgettes",
+    "squash",
+    "green beans",
+    "lettuces",
+    "bell peppers",
+    "sweetcorn"
+   ],
+   "autumn": [
+    "endives",
+    "cauliflowers",
+    "green beans",
+    "chards",
+    "beetroots",
+    "broccoli",
+    "squash",
+    "pumpkins",
+    "carrots",
+    "cabbages"
+   ],
+   "winter": [
+    "endives",
+    "cauliflowers",
+    "green beans",
+    "chards",
+    "beetroots",
+    "broccoli",
+    "squash",
+    "pumpkins",
+    "carrots",
+    "leeks"
+   ]
+  }
+ },
+ "oceanic": {
+  "countries": [
+   "Netherlands",
+   "Belgium",
+   "Ireland",
+   "Denmark",
+   "Western France",
+   "Southern Finland",
+   "Southern Sweden",
+   "Latvia",
+   "Estonia",
+   "Lithuania"
+  ],
+  "Fruit": {
+   "spring": [
+    "strawberries",
+    "apples",
+    "pears"
+   ],
+   "summer": [
+    "gooseberries",
+    "cherries"
+   ],
+   "autumn": [
+    "apples",
+    "pears"
+   ],
+   "winter": [
+    "apples"
+   ]
+  },
+  "Vegetables": {
+   "spring": [
+    "beetroots",
+    "spinach",
+    "leeks",
+    "asparagus",
+    "carrots",
+    "radishes",
+    "celeriac",
+    "green onions",
+    "lettuces"
+   ],
+   "summer": [
+    "tomatoes",
+    "aubergines",
+    "cucumbers",
+    "courgettes",
+    "radishes",
+    "asparagus",
+    "peas",
+    "sweetcorn"
+   ],
+   "autumn": [
+    "beetroots",
+    "carrots",
+    "pumpkins",
+    "kales",
+    "broccolis",
+    "cauliflowers"
+   ],
+   "winter": [
+    "kales",
+    "carrots",
+    "leeks",
+    "cabbages"
+   ]
+  }
+ }
+}

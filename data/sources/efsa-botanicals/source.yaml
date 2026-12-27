@@ -1,0 +1,17 @@
+id: efsa-botanicals
+name: Compendium of Botanicals (2018)
+makers: European Food Safety Authority (EFSA)
+url: https://doi.org/10.5281/zenodo.1212387
+licence: CC BY 4.0
+retrieved: 2026-12-27
+version: "2018-04-04"
+kind: written
+gives: Plants that are reported to contain substances of possible concern, in which part, with the study
+limits: >
+  EFSA says it is NOT a judgement that a plant is safe or unsafe, and nothing about how much. Also normal food is in it, such as nutmeg and parsley.
+  A plant that is not in it is not proven safe.
+fixed: true
+fetch:
+  - {file: BOTANIC.xls, url: "https://zenodo.org/api/records/1212388/files/BOTANIC.xls/content"}
+files:
+  BOTANIC.xls: 4740159211bd5cb02aedf778c8c828f99a0c3e372cdea6f556b21d1e1a73133b
