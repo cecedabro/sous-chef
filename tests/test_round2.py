@@ -137,6 +137,17 @@ class Tonight(unittest.TestCase):
         self.assertEqual(self.kitchen.learned()['flat'][1:], ('r', 'Soup'))
 
 
+class Helper(unittest.TestCase):
+    def test_no_wine_for_somebody_who_is_pregnant(self):
+        from app.helper import Tools
+        from engine.methods import Methods
+        kitchen = Kitchen(':memory:')
+        dish = dict(title='Mussels', steps=[dict(id='pan', method='boil', text='Boil', uses=[{'item': 'white-wine'}, {'item': 'leek'}])])
+        self.assertIn('ok', Tools(K, F, S, Methods(), kitchen).propose_dish(**dish))
+        kitchen.set('vulnerable', True)
+        self.assertIn('white wine is not for', str(Tools(K, F, S, Methods(), kitchen).propose_dish(**dish)))
+
+
 class Cooking(unittest.TestCase):
     def test_amounts_in_the_steps(self):
         from engine.scale import scale_step
