@@ -8,7 +8,7 @@ Latin: *Persea americana*. [Wikipedia](https://en.wikipedia.org/wiki/Avocado) ·
 
 ## What it weighs
 
-piece large: about 220 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Avocado, raw"); piece small: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Avocado, raw"); decilitre cubes: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Avocados, raw, all commercial varieties"); decilitre sliced: about 61.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Avocados, raw, all commercial varieties").
+piece large: about 220 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Avocado, raw"); piece small: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Avocado, raw"); decilitre cubes: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Avocados, raw, all commercial varieties"); decilitre sliced: about 61.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Avocados, raw, all commercial varieties"); decilitre: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Avocados, raw, all commercial varieties").
 
 ## Diet
 
@@ -78,11 +78,13 @@ Avocado, flesh without skin, pitted, raw (raw; same food).
 | Potassium | 430 mg |
 | Zinc | 0.43 mg |
 | Iodine | below 20 µg |
+| Selenium | 0 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.052 mg |
 | Vitamin B2 (riboflavin) | 0.037 mg |
 | Vitamin B3 (niacin) | 1.56 mg |
 | Vitamin B6 | 0.17 mg |
+| Folate (vitamin B11) | 31 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | 0 µg |
@@ -90,6 +92,8 @@ Avocado, flesh without skin, pitted, raw (raw; same food).
 | Vitamin K1 | 14.5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13004. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Avocado, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Avocado, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

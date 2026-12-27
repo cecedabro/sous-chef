@@ -35,8 +35,16 @@ Spring water, bottled (as-sold; same food).
 | Potassium | 0.99 mg |
 | Zinc | 0.011 mg |
 | Selenium | below 10 µg |
+| Vitamin A | 0 µg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18430. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Spring water ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin C: Spring water ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin D: Spring water ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin E: Spring water ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin B12: Spring water ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Folate (vitamin B11): Spring water ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

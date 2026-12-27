@@ -61,10 +61,14 @@ Squid, raw (raw; same food).
 | Vitamin B6 | 0.096 mg |
 | Folate (vitamin B11) | 11 µg |
 | Vitamin B12 | 3.15 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 | Vitamin E | 1.39 mg |
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10001. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin C: Squid, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Squid, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

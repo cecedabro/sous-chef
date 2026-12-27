@@ -6,6 +6,10 @@
 
 Spirit produced by distilling fermented grape juice. [Wikipedia](https://en.wikipedia.org/wiki/Pisco) · [Nederlands](https://nl.wikipedia.org/wiki/Pisco_%28drank%29) · [Wikidata Q388502](https://www.wikidata.org/wiki/Q388502)
 
+## What it weighs
+
+decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Alcoholic beverage, distilled, rum, 80 proof").
+
 ## Safety
 
 - Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))

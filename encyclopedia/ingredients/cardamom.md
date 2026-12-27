@@ -8,7 +8,7 @@ Spice used in the kitchen. [Wikipedia](https://en.wikipedia.org/wiki/Cardamom) Â
 
 ## What it weighs
 
-teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cardamom, ground"); decilitre ground: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, cardamom").
+teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cardamom, ground"); decilitre ground: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, cardamom"); decilitre: about 39.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, cardamom").
 
 ## Diet
 

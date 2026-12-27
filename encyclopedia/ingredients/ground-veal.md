@@ -49,6 +49,7 @@ Veal mince, raw (raw; same food).
 | Potassium | 316 mg |
 | Zinc | 3.21 mg |
 | Iodine | 2.1 µg |
+| Selenium | 7 µg |
 | Vitamin A | 8 µg |
 | Vitamin B1 (thiamin) | 0.123 mg |
 | Vitamin B2 (riboflavin) | 0.237 mg |
@@ -62,6 +63,8 @@ Veal mince, raw (raw; same food).
 | Vitamin K1 | 0.87 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food U030100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Veal, mince, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Recipes (3)
 

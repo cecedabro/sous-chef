@@ -53,20 +53,26 @@ Rice, white, long-grain, uncooked (raw; same food).
 | Sugars | 0.1 g |
 | Fibre | 1 g |
 | Salt | 0 g |
+| Calcium | 16 mg |
+| Iron | 0.26 mg |
 | Magnesium | 9 mg |
 | Potassium | 52 mg |
 | Zinc | 1.3 mg |
 | Iodine | 2 µg |
+| Selenium | 13 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.05 mg |
 | Vitamin B3 (niacin) | 0.5 mg |
 | Folate (vitamin B11) | 9 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.212. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Rice, white, long grain, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Calcium: Rice, white, long grain, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Selenium: Rice, white, long grain, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin C: Rice, white, long grain, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Recipes (21)
 

@@ -79,11 +79,14 @@ Chicken, breast, without skin, raw (raw; same food).
 | Vitamin B6 | 0.41 mg |
 | Folate (vitamin B11) | 14.6 µg |
 | Vitamin B12 | 0.17 µg |
+| Vitamin C | 2.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.36 mg |
 | Vitamin K1 | 1.3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36017. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin C: Chicken breast fillet, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

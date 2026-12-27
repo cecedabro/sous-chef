@@ -41,6 +41,7 @@ Melon, honeydew, flesh without skin, without seeds, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.012 mg |
 | Vitamin B3 (niacin) | 0.42 mg |
 | Vitamin B6 | 0.088 mg |
+| Folate (vitamin B11) | 19 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 18 mg |
 | Vitamin D | 0 µg |
@@ -48,6 +49,8 @@ Melon, honeydew, flesh without skin, without seeds, raw (raw; same food).
 | Vitamin K1 | 2.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13742. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Melon, honeydew, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

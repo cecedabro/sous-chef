@@ -6,6 +6,10 @@
 
 Runny paste made by diluting tamarind pulp with water. [Wikidata Q67207722](https://www.wikidata.org/wiki/Q67207722)
 
+## What it weighs
+
+decilitre: about 50.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tamarinds, raw").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

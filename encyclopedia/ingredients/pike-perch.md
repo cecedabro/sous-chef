@@ -39,15 +39,20 @@ Pike-perch, raw (raw; same food).
 | Zinc | 0.4 mg |
 | Iodine | 21.5 µg |
 | Selenium | 20 µg |
+| Vitamin A | 6.2 µg |
 | Vitamin B1 (thiamin) | 0.16 mg |
 | Vitamin B2 (riboflavin) | 0.25 mg |
 | Vitamin B3 (niacin) | 2.31 mg |
+| Folate (vitamin B11) | 13.7 µg |
+| Vitamin B12 | 3.8 µg |
 | Vitamin C | 1 mg |
 | Vitamin D | 0.7 µg |
 | Vitamin E | 1.35 mg |
 | Vitamin K1 | 0.13 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 27024. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Pike-perch raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin B12: Pike-perch raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Folate (vitamin B11): Pike-perch raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## The same in other databases
 

@@ -57,17 +57,21 @@ Mineral sparkling water, bottled (average) (as-sold; same food).
 | Potassium | 1.25 mg |
 | Zinc | 0.0039 mg |
 | Iodine | below 0 µg |
+| Selenium | 0 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
 | Vitamin B3 (niacin) | 0 mg |
 | Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18046. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Water, distilled ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Water, distilled ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Recipes (26)
 

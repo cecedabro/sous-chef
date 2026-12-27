@@ -36,6 +36,7 @@ Frog, leg, raw (raw; same food).
 | Potassium | 302 mg |
 | Zinc | 1.5 mg |
 | Iodine | 6 µg |
+| Selenium | 14.1 µg |
 | Vitamin A | 15 µg |
 | Vitamin B1 (thiamin) | 0.15 mg |
 | Vitamin B2 (riboflavin) | 0.19 mg |
@@ -49,6 +50,8 @@ Frog, leg, raw (raw; same food).
 | Vitamin K1 | 0.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 34500. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Frog legs, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Recipes (1)
 

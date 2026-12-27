@@ -39,6 +39,7 @@ Pollack, raw (raw; same food).
 | Zinc | 0.4 mg |
 | Iodine | 80 µg |
 | Selenium | 35 µg |
+| Vitamin A | 2 µg |
 | Vitamin B1 (thiamin) | 0.085 mg |
 | Vitamin B2 (riboflavin) | 0.08 mg |
 | Vitamin B3 (niacin) | 1.65 mg |
@@ -51,6 +52,8 @@ Pollack, raw (raw; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26129. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Pollack, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

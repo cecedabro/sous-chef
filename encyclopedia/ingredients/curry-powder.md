@@ -83,11 +83,13 @@ Curry, powder (as-sold; same food).
 | Potassium | 1170 mg |
 | Zinc | 4.7 mg |
 | Iodine | 0.5 µg |
+| Selenium | 40 µg |
 | Vitamin A | 0.92 µg |
 | Vitamin B1 (thiamin) | 0.18 mg |
 | Vitamin B2 (riboflavin) | 0.2 mg |
 | Vitamin B3 (niacin) | 3.26 mg |
 | Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 56 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0.7 mg |
 | Vitamin D | 0 µg |
@@ -95,6 +97,8 @@ Curry, powder (as-sold; same food).
 | Vitamin K1 | 99.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11005. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Curry powder ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Curry powder ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

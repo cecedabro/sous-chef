@@ -8,7 +8,7 @@ Species of grass cultivated as a food crop. Latin: *Zea mays*. [Wikipedia](https
 
 ## What it weighs
 
-decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sweet corn, frozen").
+decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sweet corn, frozen"); piece: about 140 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sweet corn, Norwegian, raw").
 
 ## Diet
 

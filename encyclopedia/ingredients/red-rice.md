@@ -20,6 +20,7 @@ Rice, red, raw (raw; same food).
 | Energy | 352 kcal |
 | Protein | 7.97 g |
 | Fat | 3 g |
+| Saturated fat | 0.53 g |
 | Carbohydrate | 70.6 g |
 | Sugars | trace |
 | Fibre | 4.5 g |
@@ -36,9 +37,15 @@ Rice, red, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.06 mg |
 | Vitamin B3 (niacin) | 1.7 mg |
 | Vitamin B6 | 0.12 mg |
+| Folate (vitamin B11) | 23 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 | Vitamin E | 0.7 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9109. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Saturated fat: Rice, red, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin C: Rice, red, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin D: Rice, red, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin B12: Rice, red, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Rice, red, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

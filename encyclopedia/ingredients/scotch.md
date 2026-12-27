@@ -6,6 +6,10 @@
 
 Malt or grain whisky (or a blend of the two), made in Scotland in a manner specified by law. [Wikipedia](https://en.wikipedia.org/wiki/Scotch_whisky) · [Wikidata Q382947](https://www.wikidata.org/wiki/Q382947)
 
+## What it weighs
+
+decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Alcoholic beverage, distilled, whiskey, 86 proof").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

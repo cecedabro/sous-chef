@@ -40,16 +40,22 @@ Jam, strawberry (as-sold; same food).
 | Potassium | 77 mg |
 | Zinc | below 0.05 mg |
 | Iodine | below 20 µg |
+| Selenium | 0 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | below 0.1 mg |
 | Vitamin B6 | below 0.01 mg |
+| Folate (vitamin B11) | 12 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 11.4 mg |
+| Vitamin D | 0 µg |
 | Vitamin E | 0.28 mg |
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31024. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Strawberry jam ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Strawberry jam ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin B12: Strawberry jam ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Strawberry jam ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

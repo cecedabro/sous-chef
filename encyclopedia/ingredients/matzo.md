@@ -33,11 +33,22 @@ Bread, unleavened, prepacked (as-sold; same food).
 | Sugars | 3.14 g |
 | Fibre | 5.41 g |
 | Salt | 0.076 g |
+| Calcium | 13 mg |
 | Iron | 3.3 mg |
 | Magnesium | 110 mg |
 | Potassium | 190 mg |
+| Zinc | 0.68 mg |
+| Selenium | 36.9 µg |
+| Vitamin A | 0 µg (calculated) |
+| Folate (vitamin B11) | 17 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.06 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7114. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Calcium: Crackers, matzo, plain ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Zinc: Crackers, matzo, plain ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Selenium: Crackers, matzo, plain ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Vitamin A: Crackers, matzo, plain ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Vitamin C: Crackers, matzo, plain ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Vitamin D: Crackers, matzo, plain ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Vitamin E: Crackers, matzo, plain ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Vitamin B12: Crackers, matzo, plain ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Folate (vitamin B11): Crackers, matzo, plain ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## The same in other databases
 

@@ -37,6 +37,7 @@ Tempeh (as-sold; same food).
 | Magnesium | 60 mg |
 | Potassium | 310 mg |
 | Zinc | 1.3 mg |
+| Selenium | 2.7 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.03 mg |
 | Vitamin B2 (riboflavin) | 0.18 mg |
@@ -50,6 +51,8 @@ Tempeh (as-sold; same food).
 | Vitamin K1 | 20.3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20917. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Tempeh, plain ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

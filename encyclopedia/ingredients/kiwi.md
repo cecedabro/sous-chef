@@ -69,11 +69,13 @@ Kiwi fruit, flesh without skin, with seeds, raw (raw; same food).
 | Magnesium | 12 mg |
 | Potassium | 290 mg |
 | Zinc | 0.12 mg |
+| Selenium | 0 µg |
 | Vitamin A | 3.17 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | 0.021 mg |
 | Vitamin B3 (niacin) | 0.23 mg |
 | Vitamin B6 | 0.036 mg |
+| Folate (vitamin B11) | 16 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 81.9 mg |
 | Vitamin D | 0 µg |
@@ -81,6 +83,8 @@ Kiwi fruit, flesh without skin, with seeds, raw (raw; same food).
 | Vitamin K1 | 16.6 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13021. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Kiwi fruit, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Kiwi fruit, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

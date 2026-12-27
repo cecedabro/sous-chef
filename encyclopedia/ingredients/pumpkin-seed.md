@@ -46,17 +46,21 @@ Pumpkin seed (as-sold; same food).
 | Potassium | 570.003 mg |
 | Zinc | 6.15039 mg |
 | Iodine | 2.74 µg |
+| Selenium | 6 µg |
 | Vitamin A | 20 µg |
 | Vitamin B1 (thiamin) | 0.5856 mg |
 | Vitamin B2 (riboflavin) | 0.0418 mg |
 | Vitamin B6 | 0.0922 mg |
 | Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 1.9 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 2.18 mg |
 | Vitamin K1 | 2.31 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food H310100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Pumpkin seeds ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin C: Pumpkin seeds ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Recipes (2)
 

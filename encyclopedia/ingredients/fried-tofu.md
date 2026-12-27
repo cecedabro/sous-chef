@@ -30,13 +30,17 @@ Tofu, soya bean, steamed, fried (as-sold; same food).
 | Energy | 261 kcal |
 | Protein | 23.5 g |
 | Fat | 17.7 g |
+| Saturated fat | 2.918 g |
 | Carbohydrate | 2 g |
 | Sugars | 0.9 g |
+| Fibre | 3.9 g |
 | Salt | 0.03 g (calculated) |
+| Calcium | 372 mg |
 | Iron | 3.5 mg |
 | Magnesium | 67 mg |
 | Potassium | 180 mg |
 | Zinc | 2 mg |
+| Selenium | 28.5 µg |
 | Vitamin A | trace |
 | Vitamin B1 (thiamin) | 0.09 mg |
 | Vitamin B2 (riboflavin) | 0.02 mg |
@@ -46,8 +50,11 @@ Tofu, soya bean, steamed, fried (as-sold; same food).
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 0.04 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-571. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Tofu, fried ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Saturated fat: Tofu, fried ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Calcium: Tofu, fried ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Selenium: Tofu, fried ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Vitamin E: Tofu, fried ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Recipes (2)
 

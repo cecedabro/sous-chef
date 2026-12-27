@@ -29,6 +29,7 @@ Cod liver, raw (raw; same food).
 | Carbohydrate | 1 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
+| Salt | 0.1 g |
 | Calcium | 10 mg |
 | Iron | 4 mg |
 | Magnesium | 8 mg |
@@ -36,6 +37,7 @@ Cod liver, raw (raw; same food).
 | Zinc | 1.94 mg |
 | Iodine | 500 µg |
 | Selenium | 63.5 µg |
+| Vitamin A | 4794 µg |
 | Vitamin B1 (thiamin) | 0.1 mg |
 | Vitamin B2 (riboflavin) | 0.65 mg |
 | Vitamin B3 (niacin) | 2.5 mg |
@@ -47,6 +49,8 @@ Cod liver, raw (raw; same food).
 | Vitamin E | 20 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26141. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Salt: Cod liver, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin A: Cod liver, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

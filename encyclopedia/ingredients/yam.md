@@ -36,6 +36,7 @@ Yam, raw (raw; same food).
 | Fat | 0.2 g |
 | Saturated fat | 0.038 g |
 | Carbohydrate | 23.9 g |
+| Sugars | 0.5 g |
 | Fibre | 4.1 g |
 | Salt | 0.023 g |
 | Calcium | 17 mg |
@@ -43,15 +44,21 @@ Yam, raw (raw; same food).
 | Magnesium | 21 mg |
 | Potassium | 816 mg |
 | Zinc | 0.24 mg |
+| Selenium | 1 µg |
+| Vitamin A | 13 µg |
 | Vitamin B1 (thiamin) | 0.11 mg |
 | Vitamin B2 (riboflavin) | 0.032 mg |
 | Vitamin B3 (niacin) | 0.55 mg |
 | Vitamin B6 | 0.29 mg |
+| Folate (vitamin B11) | 23 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 0.4 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 53672. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Sugars: Yam, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Selenium: Yam, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin A: Yam, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin E: Yam, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Yam, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

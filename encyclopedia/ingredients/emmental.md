@@ -8,7 +8,7 @@ Swiss cheese. [Wikipedia](https://en.wikipedia.org/wiki/Emmental_cheese) · [Ned
 
 ## What it weighs
 
-decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, swiss"); decilitre shredded: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, swiss"); decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
+decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, swiss"); decilitre shredded: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, swiss"); slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, hard, Sveitser"); decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
 
 ## Diet
 
@@ -74,10 +74,13 @@ Emmental cheese, from cow's milk (as-sold; same food).
 | Folate (vitamin B11) | 20 µg |
 | Vitamin B12 | 1.84 µg |
 | Vitamin C | trace |
+| Vitamin D | 0.3 µg |
 | Vitamin E | 0.74 mg |
 | Vitamin K1 | 6.59 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12115. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin D: Cheese, Emmental ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

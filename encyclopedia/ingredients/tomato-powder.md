@@ -31,6 +31,7 @@ Tomato powder (as-sold; same food).
 | Potassium | 3482 mg |
 | Zinc | 2.04 mg |
 | Iodine | 29 µg |
+| Selenium | 5.3 µg |
 | Vitamin A | 766 µg |
 | Vitamin B1 (thiamin) | 0.449 mg |
 | Vitamin B2 (riboflavin) | 0.197 mg |
@@ -44,6 +45,8 @@ Tomato powder (as-sold; same food).
 | Vitamin K1 | 87 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G561500. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Tomato powder ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

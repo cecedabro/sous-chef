@@ -8,7 +8,7 @@ Subspecies of plant in the genus Brassica. Latin: *Brassica rapa subsp. pekinens
 
 ## What it weighs
 
-piece: about 735 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, Chinese, Norwegian, raw"); decilitre: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, Chinese, Norwegian, raw"); decilitre shredded: about 32.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, chinese (pe-tsai), raw"); decilitre chopped: about 37.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf large: about 33 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf medium: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf: about 15 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw").
+piece: about 735 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, Chinese, Norwegian, raw"); decilitre: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, Chinese, Norwegian, raw"); decilitre shredded: about 32.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, chinese (pe-tsai), raw"); decilitre chopped: about 37.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf large: about 33 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf medium: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf: about 15 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); head: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, white, Norwegian, raw").
 
 ## Diet
 
@@ -52,10 +52,12 @@ Chinese cabbage (nappa cabbage), raw (raw; same food).
 | Zinc | 0.11 mg |
 | Iodine | 0.3 µg |
 | Selenium | 0.29 µg |
+| Vitamin A | 11 µg |
 | Vitamin B1 (thiamin) | 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.05 mg |
 | Vitamin B3 (niacin) | 0.4 mg |
 | Vitamin B6 | 0.14 mg |
+| Folate (vitamin B11) | 28 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 21 mg |
 | Vitamin D | 0 µg |
@@ -63,6 +65,8 @@ Chinese cabbage (nappa cabbage), raw (raw; same food).
 | Vitamin K1 | 80 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20167. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Cabbage, Chinese, Norwegian, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Cabbage, Chinese, Norwegian, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

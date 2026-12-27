@@ -6,6 +6,10 @@
 
 Traditional Tuscan dessert wine made from dried grapes and aged in small wooden barrels. [Wikipedia](https://en.wikipedia.org/wiki/Vin_Santo) · [Nederlands](https://nl.wikipedia.org/wiki/Vin_santo) · [Wikidata Q1547114](https://www.wikidata.org/wiki/Q1547114)
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wine, white, dry, 10 vol-% alcohol").
+
 ## Safety
 
 - Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))

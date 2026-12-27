@@ -30,12 +30,22 @@ Beef, tenderloin, raw (raw; same food).
 | Sugars | below 0.5 g |
 | Fibre | 0 g |
 | Salt | 0.15 g |
+| Calcium | 3 mg |
 | Iron | 2.57 mg |
+| Magnesium | 23 mg |
+| Potassium | 370 mg |
 | Zinc | 3.22 mg |
 | Selenium | 8.83 µg |
+| Vitamin A | 4 µg |
+| Folate (vitamin B11) | 6 µg |
 | Vitamin B12 | 1.73 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.1 µg |
+| Vitamin E | 0.4 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6116. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Calcium: Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Magnesium: Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Potassium: Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin A: Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin C: Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin E: Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

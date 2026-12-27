@@ -56,6 +56,7 @@ Rice, wholegrain, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.05 mg |
 | Vitamin B3 (niacin) | below 0.05 mg |
 | Vitamin B6 | 0.09 mg |
+| Folate (vitamin B11) | 20.2 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
@@ -63,6 +64,8 @@ Rice, wholegrain, raw (raw; same food).
 | Vitamin K1 | 1.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9102. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Brown rice raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

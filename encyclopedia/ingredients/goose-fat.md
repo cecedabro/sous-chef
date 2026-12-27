@@ -39,6 +39,7 @@ Goose fat (as-sold; same food).
 | Potassium | 0 mg |
 | Zinc | 0 mg |
 | Iodine | 2 µg |
+| Selenium | 0.2 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
@@ -51,6 +52,8 @@ Goose fat (as-sold; same food).
 | Vitamin E | 2.7 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 16560. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Fat, goose ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Footprint
 

@@ -22,6 +22,7 @@ Sapodilla, raw (raw; same food).
 | Fat | 1.1 g |
 | Saturated fat | 0.194 g |
 | Carbohydrate | 14.66 g (calculated) |
+| Sugars | 14.7 g |
 | Fibre | 5.3 g |
 | Salt | 0.03 g (calculated) |
 | Calcium | 21 mg |
@@ -30,6 +31,7 @@ Sapodilla, raw (raw; same food).
 | Potassium | 193 mg |
 | Zinc | 0.1 mg |
 | Selenium | 0.6 µg |
+| Vitamin A | 9 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0.02 mg |
 | Vitamin B3 (niacin) | 0.2 mg |
@@ -37,8 +39,11 @@ Sapodilla, raw (raw; same food).
 | Folate (vitamin B11) | 14 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 14.7 mg |
+| Vitamin D | 0 µg |
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 167759. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Sugars: Sapodilla, flesh only ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin A: Sapodilla, flesh only ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin D: Sapodilla, flesh only ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## The same in other databases
 

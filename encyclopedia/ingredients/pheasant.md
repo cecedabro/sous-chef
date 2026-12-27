@@ -42,6 +42,7 @@ Pheasant, meat, raw (raw; same food).
 | Zinc | 1.02 mg |
 | Iodine | 5 µg |
 | Selenium | 14 µg |
+| Vitamin A | 49 µg |
 | Vitamin B1 (thiamin) | 0.075 mg |
 | Vitamin B2 (riboflavin) | 0.16 mg |
 | Vitamin B3 (niacin) | 6.36 mg |
@@ -49,9 +50,13 @@ Pheasant, meat, raw (raw; same food).
 | Folate (vitamin B11) | 6.5 µg |
 | Vitamin B12 | 0.82 µg |
 | Vitamin C | 5.83 mg |
+| Vitamin D | 0.4 µg |
+| Vitamin E | 0.1 mg |
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36401. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Pheasant raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin D: Pheasant raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin E: Pheasant raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

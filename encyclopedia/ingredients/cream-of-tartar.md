@@ -40,6 +40,7 @@ Cream of tartar (as-sold; same food).
 | Saturated fat | 0 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
+| Fibre | 0.2 g |
 | Salt | 0 g (calculated) |
 | Calcium | 0 mg |
 | Iron | 0 mg |
@@ -60,6 +61,8 @@ Cream of tartar (as-sold; same food).
 | Vitamin E | 0 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-358. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Leavening agents, cream of tartar ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## The same in other databases
 

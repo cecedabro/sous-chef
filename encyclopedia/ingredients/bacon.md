@@ -6,6 +6,10 @@
 
 Salt cured pork belly, back, or side, sometimes smoked. [Wikipedia](https://en.wikipedia.org/wiki/Bacon) · [Nederlands](https://nl.wikipedia.org/wiki/Spek) · [Wikidata Q11106](https://www.wikidata.org/wiki/Q11106)
 
+## What it weighs
+
+slice: about 28 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pork, cured, bacon, unprepared").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

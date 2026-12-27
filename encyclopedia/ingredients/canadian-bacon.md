@@ -6,6 +6,10 @@
 
 Type of bacon. [Wikipedia](https://en.wikipedia.org/wiki/Back_bacon) · [Nederlands](https://nl.wikipedia.org/wiki/Bacon_%28vlees%29) · [Wikidata Q4839219](https://www.wikidata.org/wiki/Q4839219)
 
+## What it weighs
+
+slice: about 28 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pork, cured, bacon, unprepared").
+
 ## Diet
 
 - vegan: no (our own allergen list and food groups, not checked by a person)

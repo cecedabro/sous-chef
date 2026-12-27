@@ -54,6 +54,7 @@ Mandarin raw (raw; same food).
 | Potassium | 140 mg |
 | Zinc | 0.07 mg |
 | Iodine | 0.8 µg |
+| Selenium | 2.4 µg |
 | Vitamin A | 140 µg |
 | Vitamin B1 (thiamin) | 0.006 mg |
 | Vitamin B2 (riboflavin) | 0.03 mg |
@@ -67,6 +68,8 @@ Mandarin raw (raw; same food).
 | Vitamin K1 | 0.1 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F606100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Mandarin, fresh ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Recipes (4)
 

@@ -6,6 +6,10 @@
 
 Small cube of pork fat. [Wikipedia](https://en.wikipedia.org/wiki/Lardon) · [Wikidata Q3217888](https://www.wikidata.org/wiki/Q3217888)
 
+## What it weighs
+
+slice: about 28 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pork, cured, bacon, unprepared").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

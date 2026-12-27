@@ -6,6 +6,10 @@
 
 Olive picked when it has obtained full size, while unripe. [Wikidata Q26879770](https://www.wikidata.org/wiki/Q26879770)
 
+## What it weighs
+
+decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Olives, green, pickled").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

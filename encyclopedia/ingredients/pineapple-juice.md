@@ -56,12 +56,15 @@ Pineapple juice (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.02 mg |
 | Vitamin B3 (niacin) | 0.2 mg |
 | Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 2 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 29 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.775. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Pineapple juice ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## The same in other databases
 

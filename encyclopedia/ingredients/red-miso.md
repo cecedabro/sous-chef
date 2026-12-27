@@ -30,6 +30,7 @@ Miso (as-sold; borrowed from miso).
 | Magnesium | 48 mg |
 | Potassium | 210 mg |
 | Zinc | 2.56 mg |
+| Selenium | 19 µg |
 | Vitamin A | 4.33 µg |
 | Vitamin B1 (thiamin) | 0.098 mg |
 | Vitamin B2 (riboflavin) | 0.23 mg |
@@ -43,6 +44,8 @@ Miso (as-sold; borrowed from miso).
 | Vitamin K1 | 29.3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20916. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Miso ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

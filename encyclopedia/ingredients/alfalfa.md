@@ -47,14 +47,17 @@ Alfalfa sprouts, raw (raw; same food).
 | Energy | 24 kcal |
 | Protein | 4 g |
 | Fat | 0.7 g |
+| Saturated fat | 0.1 g |
 | Carbohydrate | 0.4 g |
 | Sugars | 0.3 g |
+| Fibre | 3 g |
 | Salt | 0.015 g (calculated) |
 | Calcium | 32 mg |
 | Iron | 1 mg |
 | Magnesium | 27 mg |
 | Potassium | 79 mg |
 | Zinc | 0.9 mg |
+| Selenium | 1 µg |
 | Vitamin A | 16 µg |
 | Vitamin B1 (thiamin) | 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.06 mg |
@@ -64,8 +67,11 @@ Alfalfa sprouts, raw (raw; same food).
 | Vitamin B12 | 0 µg |
 | Vitamin C | 2 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 0.2 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-148. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Alfalfa sprouts ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Saturated fat: Alfalfa sprouts ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Selenium: Alfalfa sprouts ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin E: Alfalfa sprouts ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## The same in other databases
 

@@ -41,6 +41,7 @@ Melon, cantaloupe (ex Charentais melon), flesh without skin, without seeds, raw 
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.6 mg |
 | Vitamin B6 | 0.055 mg |
+| Folate (vitamin B11) | 21 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 8.14 mg |
 | Vitamin D | 0 µg |
@@ -48,6 +49,8 @@ Melon, cantaloupe (ex Charentais melon), flesh without skin, without seeds, raw 
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13026. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Melon, cantaloupe, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

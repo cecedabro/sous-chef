@@ -84,6 +84,7 @@ Lime juice, fresh (raw; same food).
 | Magnesium | 8 mg |
 | Potassium | 117 mg |
 | Zinc | 0.08 mg |
+| Selenium | 0.1 µg |
 | Vitamin A | 2.5 µg |
 | Vitamin B1 (thiamin) | 0.025 mg |
 | Vitamin B2 (riboflavin) | 0.015 mg |
@@ -97,6 +98,8 @@ Lime juice, fresh (raw; same food).
 | Vitamin K1 | 0.6 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 2030. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Lime juice, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Recipes (76)
 

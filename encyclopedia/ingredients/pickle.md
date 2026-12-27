@@ -8,7 +8,7 @@ Cucumber preserved in vinegar or by lactic acid fermentation. [Wikipedia](https:
 
 ## What it weighs
 
-slice: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cucumber, pickled").
+slice: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cucumber, pickled"); piece medium: about 65 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pickles, cucumber, sour"); piece large: about 135 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pickles, cucumber, sour").
 
 ## Diet
 

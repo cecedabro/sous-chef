@@ -39,15 +39,20 @@ Freshwater bream, raw (raw; same food).
 | Zinc | 0.42 mg |
 | Iodine | 7 µg |
 | Selenium | 24 µg |
+| Vitamin A | 4.2 µg |
 | Vitamin B1 (thiamin) | 0.07 mg |
 | Vitamin B2 (riboflavin) | 0.07 mg |
 | Vitamin B3 (niacin) | 4 mg |
+| Folate (vitamin B11) | 9 µg |
+| Vitamin B12 | 2 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 5.5 µg |
 | Vitamin E | 1.3 mg |
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26170. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Common bream raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin B12: Common bream raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Folate (vitamin B11): Common bream raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

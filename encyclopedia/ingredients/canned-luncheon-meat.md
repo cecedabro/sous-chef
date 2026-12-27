@@ -38,6 +38,7 @@ Luncheon meat (as-sold; same food).
 | Potassium | 212 mg |
 | Zinc | 1.38 mg |
 | Iodine | 0.16 µg |
+| Selenium | 6 µg |
 | Vitamin A | 8 µg |
 | Vitamin B1 (thiamin) | 0.05 mg |
 | Vitamin B2 (riboflavin) | 0.19 mg |
@@ -51,6 +52,8 @@ Luncheon meat (as-sold; same food).
 | Vitamin K1 | 0.497 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food W255600. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Luncheon meat ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Recipes (1)
 

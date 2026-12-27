@@ -88,11 +88,13 @@ Ginger, raw (raw; same food).
 | Magnesium | 26 mg |
 | Potassium | 320 mg |
 | Zinc | 0.24 mg |
+| Selenium | 1 µg |
 | Vitamin A | 3.58 µg |
 | Vitamin B1 (thiamin) | 0.018 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | below 0.1 mg |
 | Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 11 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
@@ -100,6 +102,8 @@ Ginger, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11074. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Ginger, root, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Ginger, root, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

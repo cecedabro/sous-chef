@@ -50,6 +50,7 @@ Potatoes mashed (as-sold; same food).
 | Potassium | 313.4 mg |
 | Zinc | 0.39 mg |
 | Iodine | 3 µg |
+| Selenium | 26.9 µg |
 | Vitamin A | 6 µg |
 | Vitamin B1 (thiamin) | 0.061 mg |
 | Vitamin B2 (riboflavin) | 0.007 mg |
@@ -63,6 +64,8 @@ Potatoes mashed (as-sold; same food).
 | Vitamin K1 | 4 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food X631042. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Potatoes, mashed, ready-to-eat ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## The same in other databases
 

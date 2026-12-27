@@ -42,6 +42,7 @@ Fresh egg pasta raw (raw; same food).
 | Potassium | 144 mg |
 | Zinc | 0.84 mg |
 | Iodine | 11 µg |
+| Selenium | 11 µg |
 | Vitamin A | 66 µg |
 | Vitamin B1 (thiamin) | 0.197 mg |
 | Vitamin B2 (riboflavin) | 0.162 mg |
@@ -55,6 +56,8 @@ Fresh egg pasta raw (raw; same food).
 | Vitamin K1 | 1 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food E438000. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Pasta, egg, fresh, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Recipes (2)
 

@@ -60,8 +60,21 @@ Rice, basmati, raw (raw; same food).
 | Sugars | 0 g |
 | Fibre | 1.06 g |
 | Salt | 0.032 g |
+| Calcium | 18 mg |
+| Iron | 0.4 mg |
+| Magnesium | 26 mg |
+| Potassium | 76 mg |
+| Zinc | 1.5 mg |
+| Selenium | 14 µg |
+| Vitamin A | 0 µg |
+| Folate (vitamin B11) | 9 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9119. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Rice, Basmati, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Calcium: Rice, Basmati, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Magnesium: Rice, Basmati, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Zinc: Rice, Basmati, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Potassium: Rice, Basmati, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Selenium: Rice, Basmati, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin A: Rice, Basmati, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin C: Rice, Basmati, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Rice, Basmati, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin B12: Rice, Basmati, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Rice, Basmati, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

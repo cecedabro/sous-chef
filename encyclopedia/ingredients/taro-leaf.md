@@ -31,12 +31,14 @@ Taro leaves, raw (raw; same food).
 | Saturated fat | 0.2 g |
 | Carbohydrate | 2.6 g |
 | Sugars | 2.2 g |
+| Fibre | 3.7 g |
 | Salt | 0.0075 g (calculated) |
 | Calcium | 110 mg |
 | Iron | 2.3 mg |
 | Magnesium | 45 mg |
 | Potassium | 650 mg |
 | Zinc | 0.9 mg |
+| Selenium | 0.9 µg |
 | Vitamin A | 1160 µg |
 | Vitamin B1 (thiamin) | 0.21 mg |
 | Vitamin B2 (riboflavin) | 0.46 mg |
@@ -45,8 +47,11 @@ Taro leaves, raw (raw; same food).
 | Vitamin B12 | 0 µg |
 | Vitamin C | 52 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 2.02 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-380. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Taro leaves, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Selenium: Taro leaves, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Vitamin E: Taro leaves, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Recipes (1)
 

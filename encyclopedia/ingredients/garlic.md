@@ -8,7 +8,7 @@ Latin: *Allium sativum*. [Wikipedia](https://en.wikipedia.org/wiki/Garlic) · [N
 
 ## What it weighs
 
-clove: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Garlic, raw"); piece: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Garlic, raw"); decilitre: about 57.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Garlic, raw").
+clove: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Garlic, raw"); piece: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Garlic, raw"); decilitre: about 57.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Garlic, raw"); head: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Garlic, raw").
 
 ## Diet
 
@@ -67,11 +67,13 @@ Garlic, raw (raw; same food).
 | Magnesium | 20 mg |
 | Potassium | 530 mg |
 | Zinc | 0.75 mg |
+| Selenium | 2 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.2 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | below 0.1 mg |
 | Vitamin B6 | 1.1 mg |
+| Folate (vitamin B11) | 5 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
@@ -79,6 +81,8 @@ Garlic, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11000. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Garlic, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Garlic, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

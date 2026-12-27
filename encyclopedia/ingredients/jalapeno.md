@@ -88,11 +88,14 @@ Jalapeño, raw (raw; same food).
 | Vitamin B3 (niacin) | 1.3 mg |
 | Vitamin B6 | 0.42 mg |
 | Folate (vitamin B11) | 14 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 119 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 3.6 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.125. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin B12: Peppers, jalapeno, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Recipes (37)
 

@@ -35,6 +35,7 @@ Jerusalem artichoke, raw (raw; same food).
 | Fibre | 1.6 g |
 | Salt | 0.01 g |
 | Calcium | 14 mg |
+| Iron | 0.6 mg |
 | Magnesium | 17 mg |
 | Potassium | 429 mg |
 | Zinc | 0.12 mg |
@@ -45,6 +46,7 @@ Jerusalem artichoke, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.06 mg |
 | Vitamin B3 (niacin) | 1.3 mg |
 | Vitamin B6 | 0.077 mg |
+| Folate (vitamin B11) | 36 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 4 mg |
 | Vitamin D | 0 µg |
@@ -52,6 +54,8 @@ Jerusalem artichoke, raw (raw; same food).
 | Vitamin K1 | 0.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20196. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Jerusalem artichoke, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Jerusalem artichoke, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

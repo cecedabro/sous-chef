@@ -37,12 +37,20 @@ Beef, oxtail, raw (raw; same food).
 | Sugars | below 0.5 g |
 | Fibre | 0 g |
 | Salt | 0.28 g |
+| Calcium | 9 mg |
 | Iron | 2.55 mg |
+| Magnesium | 20 mg |
+| Potassium | 270 mg |
 | Zinc | 4.52 mg |
 | Selenium | 5.45 µg |
+| Folate (vitamin B11) | 7 µg |
 | Vitamin B12 | 1.47 µg |
+| Vitamin C | 0 mg |
+| Vitamin E | 0.29 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6311. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Calcium: Oxtail, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Magnesium: Oxtail, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Potassium: Oxtail, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin C: Oxtail, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin E: Oxtail, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Oxtail, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

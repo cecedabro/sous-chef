@@ -8,7 +8,7 @@ Species of mint. Latin: *Mentha spicata*. [Wikipedia](https://en.wikipedia.org/w
 
 ## What it weighs
 
-decilitre: about 10.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spearmint, dried").
+decilitre: about 10.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spearmint, dried"); leaf: about 0.15 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spearmint, fresh").
 
 ## Diet
 

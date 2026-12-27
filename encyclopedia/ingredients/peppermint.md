@@ -8,7 +8,7 @@ Species of plant (peppermint). Latin: *Mentha ×piperita*. [Wikipedia](https://e
 
 ## What it weighs
 
-decilitre: about 10.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppermint, fresh").
+decilitre: about 10.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppermint, fresh"); leaf: about 0.15 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spearmint, fresh").
 
 ## Diet
 

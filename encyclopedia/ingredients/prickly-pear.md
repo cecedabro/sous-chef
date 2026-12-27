@@ -33,16 +33,19 @@ Prickly pear, flesh and skin, with seeds, raw (raw; same food).
 | Sugars | 1.02 g |
 | Fibre | 5.3 g |
 | Salt | 0.01 g |
+| Calcium | 53 mg |
 | Iron | 0.2 mg |
 | Magnesium | 69 mg |
 | Potassium | 130 mg |
 | Zinc | 0.14 mg |
 | Iodine | 1.5 µg |
+| Selenium | 1 µg |
 | Vitamin A | 5 µg |
 | Vitamin B1 (thiamin) | 0.008 mg |
 | Vitamin B2 (riboflavin) | 0.032 mg |
 | Vitamin B3 (niacin) | 0.29 mg |
 | Vitamin B6 | 0.079 mg |
+| Folate (vitamin B11) | 5 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 11 mg |
 | Vitamin D | 0 µg |
@@ -50,6 +53,8 @@ Prickly pear, flesh and skin, with seeds, raw (raw; same food).
 | Vitamin K1 | 2.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13063. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Calcium: Prickly pear, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Selenium: Prickly pear, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Prickly pear, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

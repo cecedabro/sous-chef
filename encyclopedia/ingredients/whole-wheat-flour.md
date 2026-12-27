@@ -6,6 +6,10 @@
 
 Basic food ingredient, derived by grinding or mashing the whole grain of wheat. [Wikipedia](https://en.wikipedia.org/wiki/Whole-wheat_flour) · [Nederlands](https://nl.wikipedia.org/wiki/Volkorenmeel) · [Wikidata Q13225835](https://www.wikidata.org/wiki/Q13225835)
 
+## What it weighs
+
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wheat flour, wholemeal").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

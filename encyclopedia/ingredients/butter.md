@@ -8,7 +8,7 @@ Dairy product. [Wikipedia](https://en.wikipedia.org/wiki/Butter) · [Nederlands]
 
 ## What it weighs
 
-decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Butter").
+decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Butter"); stick: about 113 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Butter, without salt").
 
 ## Diet
 
@@ -84,6 +84,7 @@ Butter, 80% fat minimum, unsalted (as-sold; same food).
 | Iron | below 0.5 mg |
 | Magnesium | 2.63 mg |
 | Potassium | 36.1 mg |
+| Zinc | 0 mg |
 | Iodine | below 13 µg |
 | Selenium | below 2 µg |
 | Vitamin A | 927 µg |
@@ -91,12 +92,16 @@ Butter, 80% fat minimum, unsalted (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.03 mg |
 | Vitamin B3 (niacin) | below 0.2 mg |
 | Vitamin B6 | below 0.04 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0.1 µg |
 | Vitamin C | 0 mg |
+| Vitamin D | 0.252 µg |
 | Vitamin E | 2.04 mg |
 | Vitamin K1 | 5.7 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 16400. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Zinc: Butter ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Butter salted ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Folate (vitamin B11): Butter ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

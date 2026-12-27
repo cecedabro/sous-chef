@@ -56,11 +56,13 @@ Fig, raw (raw; same food).
 | Potassium | 230 mg |
 | Zinc | 0.16 mg |
 | Iodine | below 20 µg |
+| Selenium | 0 µg |
 | Vitamin A | 6.13 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.37 mg |
 | Vitamin B6 | 0.059 mg |
+| Folate (vitamin B11) | 6 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | 0 µg |
@@ -68,6 +70,8 @@ Fig, raw (raw; same food).
 | Vitamin K1 | 5.22 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13012. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Figs, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Figs, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

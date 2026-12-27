@@ -46,10 +46,13 @@ Liver, pork, raw (raw; same food).
 | Folate (vitamin B11) | 212 µg |
 | Vitamin B12 | 26 µg |
 | Vitamin C | 25.3 mg |
+| Vitamin D | 0.36 µg |
 | Vitamin E | 0.4 mg |
 | Vitamin K1 | 10.5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40119. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin D: Pork liver, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

@@ -55,9 +55,11 @@ Cocoa powder, no added sugars, powder, instant (as-sold; same food).
 | Fibre | 29.5 g |
 | Salt | 0.11 g |
 | Calcium | 140 mg |
+| Iron | 11 mg |
 | Magnesium | 500 mg |
 | Potassium | 3900 mg |
 | Zinc | 6.4 mg |
+| Selenium | 1 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.076 mg |
 | Vitamin B2 (riboflavin) | 0.12 mg |
@@ -66,10 +68,13 @@ Cocoa powder, no added sugars, powder, instant (as-sold; same food).
 | Folate (vitamin B11) | 107 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
+| Vitamin D | 0 µg |
 | Vitamin E | 0.61 mg |
 | Vitamin K1 | 3.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Cocoa powder ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Selenium: Cocoa powder ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Cocoa powder ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

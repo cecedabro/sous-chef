@@ -8,7 +8,7 @@ Variety of cabbage plant. Latin: *Brassica oleracea var. sabauda*. [Wikipedia](h
 
 ## What it weighs
 
-decilitre shredded: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, savoy, raw"); piece: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, white, Norwegian, raw"); decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, white, Norwegian, raw"); decilitre chopped: about 37.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf large: about 33 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf medium: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf: about 15 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw").
+decilitre shredded: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, savoy, raw"); piece: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, white, Norwegian, raw"); decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, white, Norwegian, raw"); decilitre chopped: about 37.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf large: about 33 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf medium: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf: about 15 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); head: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, white, Norwegian, raw").
 
 ## Diet
 
@@ -35,6 +35,7 @@ Savoy cabbage raw (raw; same food).
 | Potassium | 236 mg |
 | Zinc | 0.34 mg |
 | Iodine | 2.6 µg |
+| Selenium | 0.9 µg |
 | Vitamin A | 8 µg |
 | Vitamin B1 (thiamin) | 0.059 mg |
 | Vitamin B2 (riboflavin) | 0.064 mg |
@@ -44,9 +45,12 @@ Savoy cabbage raw (raw; same food).
 | Vitamin B12 | 0 µg |
 | Vitamin C | 50.735 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 0.08 mg |
 | Vitamin K1 | 68.8 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G343100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Savoy cabbage, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin E: Savoy cabbage, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## The same in other databases
 

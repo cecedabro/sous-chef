@@ -63,19 +63,24 @@ Pecorino cheese, from ewe's milk (as-sold; same food).
 | Salt | 5.3 g |
 | Calcium | 1160 mg |
 | Iron | 1.4 mg |
+| Magnesium | 41 mg |
 | Potassium | 94 mg |
 | Zinc | 3.5 mg |
+| Selenium | 14.5 µg |
 | Vitamin A | 139 µg |
 | Vitamin B1 (thiamin) | 0.03 mg |
 | Vitamin B2 (riboflavin) | 0.47 mg |
 | Vitamin B3 (niacin) | 0.2 mg |
 | Vitamin B6 | 0.09 mg |
 | Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 1.12 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0.5 µg |
 | Vitamin E | 0.73 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12122. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Magnesium: Cheese, romano ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Selenium: Cheese, romano ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Vitamin B12: Cheese, romano ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## The same in other databases
 

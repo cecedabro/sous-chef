@@ -6,6 +6,10 @@
 
 Edible summer squash, typically green in colour, vegetable. Latin: *Cucurbita pepo var. cylindrica*. [Wikipedia](https://en.wikipedia.org/wiki/Zucchini) · [Nederlands](https://nl.wikipedia.org/wiki/Courgette) · [Wikidata Q7533](https://www.wikidata.org/wiki/Q7533)
 
+## What it weighs
+
+piece: about 285 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Squash, zucchini, raw"); decilitre chopped: about 52.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Squash, summer, zucchini, includes skin, raw"); decilitre sliced: about 47.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Squash, summer, zucchini, includes skin, raw"); slice: about 15 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Squash, zucchini, raw").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -86,6 +90,7 @@ Courgette or zucchini, flesh and skin, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.094 mg |
 | Vitamin B3 (niacin) | 0.45 mg |
 | Vitamin B6 | 0.16 mg |
+| Folate (vitamin B11) | 28.9 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 17.9 mg |
 | Vitamin D | 0 µg |
@@ -93,6 +98,8 @@ Courgette or zucchini, flesh and skin, raw (raw; same food).
 | Vitamin K1 | 4.3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20020. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Zucchini, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

@@ -61,11 +61,13 @@ Cherry, flesh and skin, pitted, raw (raw; same food).
 | Magnesium | 8.8 mg |
 | Potassium | 190 mg |
 | Zinc | 0.06 mg |
+| Selenium | 0 µg |
 | Vitamin A | 20.2 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | 0.012 mg |
 | Vitamin B3 (niacin) | below 0.1 mg |
 | Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 4 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 4.09 mg |
 | Vitamin D | 0 µg |
@@ -73,6 +75,8 @@ Cherry, flesh and skin, pitted, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13008. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Cherries, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Cherries, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

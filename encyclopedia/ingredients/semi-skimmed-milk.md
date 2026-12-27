@@ -45,6 +45,7 @@ Milk, semi-skimmed (average) (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.23 mg |
 | Vitamin B3 (niacin) | 0.096 mg |
 | Vitamin B6 | 0.031 mg |
+| Folate (vitamin B11) | 3 µg |
 | Vitamin B12 | 0.18 µg |
 | Vitamin C | 0.99 mg |
 | Vitamin D | 0.12 µg |
@@ -52,6 +53,8 @@ Milk, semi-skimmed (average) (as-sold; same food).
 | Vitamin K1 | 0.11 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19033. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Milk, semi-skimmed, unspecified ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

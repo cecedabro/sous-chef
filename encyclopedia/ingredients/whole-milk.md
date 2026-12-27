@@ -58,6 +58,7 @@ Milk, whole (average) (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.17 mg |
 | Vitamin B3 (niacin) | 0.097 mg |
 | Vitamin B6 | 0.033 mg |
+| Folate (vitamin B11) | 5.29 µg |
 | Vitamin B12 | 0.2 µg |
 | Vitamin C | 1.1 mg |
 | Vitamin D | 0.11 µg |
@@ -65,6 +66,8 @@ Milk, whole (average) (as-sold; same food).
 | Vitamin K1 | 0.15 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19016. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Milk, whole, raw ([Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml)).
 
 ## Footprint
 

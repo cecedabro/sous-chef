@@ -44,6 +44,7 @@ Hake raw (raw; same food).
 | Potassium | 294 mg |
 | Zinc | 0.291 mg |
 | Iodine | 12 µg |
+| Selenium | 20 µg |
 | Vitamin A | 2 µg |
 | Vitamin B1 (thiamin) | 0.1 mg |
 | Vitamin B2 (riboflavin) | 0.2 mg |
@@ -57,6 +58,8 @@ Hake raw (raw; same food).
 | Vitamin K1 | 0.01 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food T209100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Hake raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Recipes (1)
 

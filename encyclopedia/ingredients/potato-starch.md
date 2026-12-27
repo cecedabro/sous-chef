@@ -45,6 +45,7 @@ Potato starch (as-sold; same food).
 | Fat | 0.2 g |
 | Saturated fat | 0.039 g |
 | Carbohydrate | 86.3 g |
+| Sugars | 0 g |
 | Fibre | 0.55 g |
 | Salt | 0.0094 g |
 | Calcium | 27.5 mg |
@@ -54,16 +55,20 @@ Potato starch (as-sold; same food).
 | Zinc | 0.16 mg |
 | Iodine | 0.49 µg |
 | Selenium | 0.4 µg |
+| Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.0055 mg |
 | Vitamin B2 (riboflavin) | 0.005 mg |
 | Vitamin B3 (niacin) | 0.12 mg |
 | Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 4090. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Sugars: Potato starch ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin A: Potato starch ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Potato starch ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

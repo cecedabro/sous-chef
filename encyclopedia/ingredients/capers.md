@@ -6,6 +6,10 @@
 
 Species of plant, caper. Latin: *Capparis spinosa*. [Wikipedia](https://en.wikipedia.org/wiki/Caper) · [Nederlands](https://nl.wikipedia.org/wiki/Kappertjesplant) · [Wikidata Q156251](https://www.wikidata.org/wiki/Q156251)
 
+## What it weighs
+
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Capers, canned").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

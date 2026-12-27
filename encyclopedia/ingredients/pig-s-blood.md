@@ -31,13 +31,19 @@ Pork blood, raw (raw; same food).
 | Magnesium | 9.05 mg |
 | Potassium | 160 mg |
 | Zinc | 0.33 mg |
+| Selenium | 14 µg |
 | Vitamin A | 30 µg |
 | Vitamin B1 (thiamin) | 0.09 mg |
 | Vitamin B2 (riboflavin) | 0.03 mg |
 | Vitamin B3 (niacin) | 0.55 mg |
 | Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0.6 µg |
+| Vitamin D | 0.1 µg |
+| Vitamin E | 0.4 mg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food U609100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Pork blood raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin D: Pork blood raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin E: Pork blood raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin B12: Pork blood raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Recipes (1)
 

@@ -38,6 +38,7 @@ Limburger (Münster) cheese (as-sold; same food).
 | Potassium | 90 mg |
 | Zinc | 1.9 mg |
 | Iodine | 20 µg |
+| Selenium | 14.5 µg |
 | Vitamin A | 245 µg |
 | Vitamin B1 (thiamin) | 0.01 mg |
 | Vitamin B2 (riboflavin) | 0.46 mg |
@@ -50,6 +51,8 @@ Limburger (Münster) cheese (as-sold; same food).
 | Vitamin E | 0.38 mg |
 
 Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 531. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Cheese, limburger ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## The same in other databases
 

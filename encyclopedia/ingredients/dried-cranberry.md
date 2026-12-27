@@ -42,10 +42,12 @@ Cranberry, dried, with sugar(s) (dried; same food).
 | Magnesium | 3.9 mg |
 | Potassium | 58 mg |
 | Zinc | below 0.05 mg |
+| Selenium | 0 µg |
 | Vitamin A | 1.29 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | below 0.1 mg |
+| Folate (vitamin B11) | 2 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
@@ -53,6 +55,8 @@ Cranberry, dried, with sugar(s) (dried; same food).
 | Vitamin K1 | 5.09 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13178. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Cranberries, dried, sweetened ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Cranberries, dried, sweetened ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Recipes (6)
 

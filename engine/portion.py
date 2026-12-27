@@ -19,6 +19,8 @@ def load(name):
 HEAVY = {'meat', 'fish', 'plant protein and pulse', 'grain, pasta and bread', 'potato', 'sweet-potato', 'coconut-milk', 'cream', 'cheese'}      # without these a total says nothing
 RICH = {'flour', 'sugar', 'butter'}                     # the same, when the recipe names an amount that we cannot weigh
 BONELESS = re.compile(r'(?i)boneless|filet|fillet|ontbeend|zonder (?:been|bot)|meat|vlees|cooked|gekookt|peeled|gepeld|shelled|minced|gehakt|breast|borst')
+IN_SHELL = re.compile(r'(?i)\b(?:scrubbed|de-?bearded|beards?|live|alive|(?:met|in)(?: de| hun)? schelp\w*|in (?:the |their )?shells?)\b|^\W*[\d.,/½¼¾ ]+(?:kg|kilo\w*|lbs?|pounds?|pond)\b')     # shellfish by the kilo or pound is bought alive
+NO_SHELL = re.compile(r'(?i)\b(?:cooked|gekookte?|shucked|shelled|canned|tinned|frozen|smoked|gerookte?|zonder schelp\w*|blik\w*|meat|vlees)\b')
 HOT_OIL = re.compile(r'(?i)\bheat (?:the |some )?(?:\w+ )?oil\b|\boil .{0,30}(?:skillet|frying pan|deep)')
 MOST_KCAL = 2500                                        # in one serving. More: we read an amount wrongly
 MOST_SALT = 10                                          # grams in one serving. More: it is the brine, or an amount we read wrongly
@@ -51,9 +53,21 @@ class Counted:
 
 # ---- the whole dish
 def on_the_plate(k, line, weight):
-    """The grams without bones, by the British table, when the line does not say that they are out already"""
+    """The grams without bones or shells, by the British table, when the line does not say that they are out already"""
     share = k.edible(line.options[0])
+    if share and shellfish(k, line, share) and weight.because.endswith('in the recipe'):          # what one oyster weighs is without its shell already
+        return weight.grams if NO_SHELL.search(line.text) else weight.grams * share[1]
     return weight.grams * share[1] if share and 'bone' in share[0] and not BONELESS.search(line.text) else weight.grams
+
+
+def shellfish(k, line, share):
+    return 'shell' in share[0] and k.group[line.options[0]] == 'fish'
+
+
+def with_or_without(k, line, weight):
+    """"100 g mussels": with the shells or without? That differs a factor three, so we do not know"""
+    share = weight and k.edible(line.options[0])
+    return bool(share and shellfish(k, line, share) and weight.because.endswith('in the recipe') and not IN_SHELL.search(line.text) and not NO_SHELL.search(line.text))
 
 
 def of_recipe(k, lines):
@@ -79,7 +93,7 @@ def weigh(k, recipe, lines, steps):
     out = [(l, amounts.grams(k, l.options[0], l.text) if l.sure and l.options else None) for l in lines]
     in_the_pan = any(HOT_OIL.search(s) for _, s in steps)
     frying = [l.text for l, w in out if stays_in_the_pan(k, recipe, l, w, in_the_pan)]
-    return [(l, None if l.text in frying else w) for l, w in out], frying
+    return [(l, None if l.text in frying or with_or_without(k, l, w) else w) for l, w in out], frying
 
 
 def stays_in_the_pan(k, recipe, line, weight, in_the_pan=False):

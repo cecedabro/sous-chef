@@ -6,6 +6,10 @@
 
 An amber-coloured liquid extracted from the fermentation of fish with sea salt. [Wikipedia](https://en.wikipedia.org/wiki/Fish_sauce) · [Nederlands](https://nl.wikipedia.org/wiki/Vissaus) · [Wikidata Q545985](https://www.wikidata.org/wiki/Q545985)
 
+## What it weighs
+
+decilitre: about 121.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sauce, fish, ready-to-serve").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

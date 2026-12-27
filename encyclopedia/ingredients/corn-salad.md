@@ -50,6 +50,7 @@ Lamb's lettuce, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.066 mg |
 | Vitamin B3 (niacin) | 0.37 mg |
 | Vitamin B6 | 0.096 mg |
+| Folate (vitamin B11) | 91 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 2.38 mg |
 | Vitamin D | 0 µg |
@@ -57,6 +58,8 @@ Lamb's lettuce, raw (raw; same food).
 | Vitamin K1 | 48.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20099. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Mâche, salad ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

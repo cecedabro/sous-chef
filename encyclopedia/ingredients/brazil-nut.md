@@ -52,6 +52,7 @@ Brazil nut, no added salt (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.035 mg |
 | Vitamin B3 (niacin) | 0.3 mg |
 | Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 5 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0.7 mg |
 | Vitamin D | 0 µg |
@@ -59,6 +60,8 @@ Brazil nut, no added salt (as-sold; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15008. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Brazil nuts ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

@@ -15,6 +15,7 @@ Polenta or maize/corn semolina, pre-cooked, raw (raw; same food).
 | Energy | 350 kcal |
 | Protein | 7.88 g |
 | Fat | 1.8 g |
+| Saturated fat | 0.3 g |
 | Carbohydrate | 74 g |
 | Sugars | trace |
 | Fibre | 3.2 g |
@@ -32,9 +33,14 @@ Polenta or maize/corn semolina, pre-cooked, raw (raw; same food).
 | Vitamin B3 (niacin) | below 0.05 mg |
 | Vitamin B6 | 0.08 mg |
 | Folate (vitamin B11) | 35 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 | Vitamin E | below 1 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9614. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Saturated fat: Polenta ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin C: Polenta ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin D: Polenta ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin B12: Polenta ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

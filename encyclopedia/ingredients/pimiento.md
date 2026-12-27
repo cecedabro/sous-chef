@@ -8,7 +8,7 @@ Cultivar of Capsicum annuum. [Wikipedia](https://en.wikipedia.org/wiki/Pimiento)
 
 ## What it weighs
 
-decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw").
+decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw"); piece: about 145 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sweet pepper, red, raw").
 
 ## Diet
 

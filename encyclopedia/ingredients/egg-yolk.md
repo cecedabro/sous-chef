@@ -57,6 +57,8 @@ Egg yolk, raw (raw; same food).
 | Sugars | 0.56 g |
 | Fibre | 0 g |
 | Salt | 0.048 g |
+| Calcium | 135 mg |
+| Iron | 5.3 mg |
 | Magnesium | 1.5 mg |
 | Potassium | 43 mg |
 | Zinc | 1.1 mg |
@@ -75,6 +77,8 @@ Egg yolk, raw (raw; same food).
 | Vitamin K1 | 0.7 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 22002. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Egg yolk, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Calcium: Egg yolk, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

@@ -6,6 +6,10 @@
 
 Italian controlled designation of origin wine from Veneto and Friuli-Venezia Giulia. [Wikipedia](https://en.wikipedia.org/wiki/Prosecco) · [Nederlands](https://nl.wikipedia.org/wiki/Prosecco) · [Wikidata Q1069954](https://www.wikidata.org/wiki/Q1069954)
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wine, white, dry, 10 vol-% alcohol").
+
 ## Safety
 
 - Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))

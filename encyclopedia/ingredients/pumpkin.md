@@ -59,14 +59,17 @@ Pumpkin, raw (raw; same food).
 | Fibre | 0.5 g |
 | Salt | 0.0025 g |
 | Calcium | 20.5 mg |
+| Iron | 0.2 mg |
 | Magnesium | 12 mg |
 | Potassium | 271 mg |
 | Zinc | 0.24 mg |
+| Selenium | 0 µg |
 | Vitamin A | 279 µg |
 | Vitamin B1 (thiamin) | 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.065 mg |
 | Vitamin B3 (niacin) | 0.55 mg |
 | Vitamin B6 | 0.041 mg |
+| Folate (vitamin B11) | 31 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 10.7 mg |
 | Vitamin D | 0 µg |
@@ -74,6 +77,8 @@ Pumpkin, raw (raw; same food).
 | Vitamin K1 | 1.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20044. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Pumpkin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Selenium: Pumpkin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Pumpkin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

@@ -73,11 +73,13 @@ Strawberry, raw (raw; same food).
 | Magnesium | 12 mg |
 | Potassium | 140 mg |
 | Zinc | 0.11 mg |
+| Selenium | 0 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.21 mg |
 | Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 49 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 54 mg |
 | Vitamin D | 0 µg |
@@ -85,6 +87,8 @@ Strawberry, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13014. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Strawberries, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Strawberries, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

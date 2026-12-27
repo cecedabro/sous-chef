@@ -94,11 +94,13 @@ Apple, flesh and skin, raw (raw; same food).
 | Potassium | 119 mg |
 | Zinc | 0.031 mg |
 | Iodine | 0.37 µg |
+| Selenium | 0 µg |
 | Vitamin A | 1.78 µg |
 | Vitamin B1 (thiamin) | 0.016 mg |
 | Vitamin B2 (riboflavin) | 0.026 mg |
 | Vitamin B3 (niacin) | 0.081 mg |
 | Vitamin B6 | 0.044 mg |
+| Folate (vitamin B11) | 1 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 4.6 mg |
 | Vitamin D | 0 µg |
@@ -106,6 +108,8 @@ Apple, flesh and skin, raw (raw; same food).
 | Vitamin K1 | 1.78 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13039. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Apple, imported, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Apple, imported, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

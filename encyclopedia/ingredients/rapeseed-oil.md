@@ -53,11 +53,13 @@ Rapeseed oil (as-sold; same food).
 | Potassium | below 0.81 mg |
 | Zinc | 0.026 mg |
 | Iodine | 0.8 µg |
+| Selenium | 0 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
 | Vitamin B3 (niacin) | 0 mg |
 | Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
@@ -65,6 +67,8 @@ Rapeseed oil (as-sold; same food).
 | Vitamin K1 | 71.3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17130. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Oil, rapeseed ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Oil, rapeseed ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

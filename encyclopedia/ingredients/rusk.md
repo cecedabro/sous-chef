@@ -41,17 +41,22 @@ Rusk (as-sold; same food).
 | Magnesium | 24 mg |
 | Potassium | 160 mg |
 | Zinc | 0.79 mg |
+| Selenium | 2 µg |
+| Vitamin A | 36 µg |
 | Vitamin B1 (thiamin) | 0.12 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.7 mg |
 | Vitamin B6 | 0.081 mg |
 | Folate (vitamin B11) | 22.3 µg |
+| Vitamin B12 | 0.1 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.83 mg |
 | Vitamin K1 | 2.22 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7300. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Rusk ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin A: Rusk ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin B12: Rusk ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

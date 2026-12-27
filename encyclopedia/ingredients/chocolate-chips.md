@@ -6,6 +6,10 @@
 
 Small chunk of chocolate. [Wikipedia](https://en.wikipedia.org/wiki/Chocolate_chip) · [Wikidata Q1329680](https://www.wikidata.org/wiki/Q1329680)
 
+## What it weighs
+
+decilitre: about 71 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Candies, semisweet chocolate").
+
 ## Diet
 
 - vegan: maybe (our own allergen list and food groups, not checked by a person)

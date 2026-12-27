@@ -32,6 +32,8 @@ Herring, pickled, drained (as-sold; same food).
 | Salt | 3 g |
 | Calcium | 27 mg |
 | Iron | 0.7 mg |
+| Magnesium | 6.4 mg |
+| Potassium | 44 mg |
 | Zinc | 0.4 mg |
 | Iodine | 10 µg |
 | Selenium | 30 µg |
@@ -46,6 +48,8 @@ Herring, pickled, drained (as-sold; same food).
 | Vitamin E | 0.4 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.290. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Magnesium: Rollmops (pickled herring) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Potassium: Rollmops (pickled herring) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

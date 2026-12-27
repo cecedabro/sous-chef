@@ -70,6 +70,7 @@ Broth or stock, vegetables, dehydrated and reconstituted (as-sold; same food).
 | Iron | 0.1 mg |
 | Magnesium | 2 mg |
 | Potassium | 8 mg |
+| Zinc | 0.02 mg |
 | Vitamin A | 0.17 µg |
 | Vitamin B1 (thiamin) | 0.11 mg |
 | Vitamin B2 (riboflavin) | 0.01 mg |
@@ -80,6 +81,8 @@ Broth or stock, vegetables, dehydrated and reconstituted (as-sold; same food).
 | Vitamin C | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25948. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Zinc: Vegetable stock ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

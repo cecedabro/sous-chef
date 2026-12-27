@@ -8,7 +8,7 @@ Fruit ("seed") of the fennel plant used as herb, spice, or medicine. [Wikidata Q
 
 ## What it weighs
 
-decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, fennel seed").
+decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, fennel seed"); decilitre: about 39.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, fennel seed").
 
 ## Diet
 

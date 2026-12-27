@@ -22,6 +22,7 @@ Loquats, flesh only, raw (raw; same food).
 | Saturated fat | trace |
 | Carbohydrate | 6.3 g |
 | Sugars | 6.3 g |
+| Fibre | 1.7 g |
 | Salt | 0.0025 g (calculated) |
 | Calcium | 20 mg |
 | Iron | 0.4 mg |
@@ -33,11 +34,14 @@ Loquats, flesh only, raw (raw; same food).
 | Vitamin B1 (thiamin) | 0.02 mg |
 | Vitamin B2 (riboflavin) | 0.03 mg |
 | Vitamin B3 (niacin) | 0.2 mg |
+| Folate (vitamin B11) | 14 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 3 mg |
 | Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-140. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Loquats, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Folate (vitamin B11): Loquats, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## The same in other databases
 

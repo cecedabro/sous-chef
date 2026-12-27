@@ -40,6 +40,7 @@ Roquefort cheese, from ewe's milk (as-sold; same food).
 | Zinc | 1.83 mg |
 | Iodine | 51.2 µg |
 | Selenium | below 10 µg |
+| Vitamin A | 304 µg |
 | Vitamin B1 (thiamin) | 0.044 mg |
 | Vitamin B2 (riboflavin) | 0.67 mg |
 | Vitamin B3 (niacin) | 0.73 mg |
@@ -47,9 +48,12 @@ Roquefort cheese, from ewe's milk (as-sold; same food).
 | Folate (vitamin B11) | 29.1 µg |
 | Vitamin B12 | 0.57 µg |
 | Vitamin C | 0 mg |
+| Vitamin D | 0.7 µg |
 | Vitamin E | 0.12 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12500. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Cheese, blue mold, Roquefort ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Cheese, blue mold, Roquefort ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

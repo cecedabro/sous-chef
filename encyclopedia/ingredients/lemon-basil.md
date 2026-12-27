@@ -8,7 +8,7 @@ Latin: *Ocimum africanum*. [Wikipedia](https://en.wikipedia.org/wiki/Lemon_basil
 
 ## What it weighs
 
-decilitre: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Basil, fresh"); decilitre chopped: about 17.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Basil, fresh").
+decilitre: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Basil, fresh"); decilitre chopped: about 17.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Basil, fresh"); leaf: about 0.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Basil, fresh").
 
 ## Nutrition per 100 g
 

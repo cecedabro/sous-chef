@@ -6,6 +6,10 @@
 
 Flavored liquid that can be served as a drink or used in cooking. [Wikipedia](https://en.wikipedia.org/wiki/Broth) · [Nederlands](https://nl.wikipedia.org/wiki/Bouillon_%28voedsel%29) · [Wikidata Q275068](https://www.wikidata.org/wiki/Q275068)
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Stock, meat, from cube, prepared").
+
 ## Safety
 
 - allergen: may contain celery

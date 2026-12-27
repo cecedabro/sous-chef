@@ -6,6 +6,10 @@
 
 Egg dish. [Wikipedia](https://en.wikipedia.org/wiki/Boiled_egg) · [Nederlands](https://nl.wikipedia.org/wiki/Gekookt_ei) · [Wikidata Q1062531](https://www.wikidata.org/wiki/Q1062531)
 
+## What it weighs
+
+piece: about 56 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Egg, boiled").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

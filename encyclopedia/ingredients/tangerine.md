@@ -35,6 +35,7 @@ Tangerine raw (raw; same food).
 | Potassium | 140 mg |
 | Zinc | 0.07 mg |
 | Iodine | 0.8 µg |
+| Selenium | 0.1 µg |
 | Vitamin A | 59 µg |
 | Vitamin B1 (thiamin) | 0.006 mg |
 | Vitamin B2 (riboflavin) | 0.03 mg |
@@ -48,6 +49,8 @@ Tangerine raw (raw; same food).
 | Vitamin K1 | 0.1 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F609100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Tangerines, (mandarin oranges), raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## The same in other databases
 

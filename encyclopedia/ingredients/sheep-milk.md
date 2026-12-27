@@ -38,6 +38,7 @@ Milk, sheeps, raw (raw; same food).
 | Magnesium | 18 mg |
 | Potassium | 120 mg |
 | Zinc | 0.7 mg |
+| Selenium | 3 µg |
 | Vitamin A | 83 µg |
 | Vitamin B1 (thiamin) | 0.08 mg |
 | Vitamin B2 (riboflavin) | 0.32 mg |
@@ -50,6 +51,8 @@ Milk, sheeps, raw (raw; same food).
 | Vitamin E | 0.11 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-329. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Sheep milk, whole ([Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml)).
 
 ## Footprint
 

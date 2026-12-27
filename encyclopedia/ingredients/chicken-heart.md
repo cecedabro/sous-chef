@@ -27,6 +27,7 @@ Heart, chicken, raw (raw; same food).
 | Fat | 9.33 g |
 | Saturated fat | 2.66 g |
 | Carbohydrate | 0.71 g |
+| Sugars | 0 g |
 | Fibre | 0 g |
 | Salt | 0.19 g |
 | Calcium | 12 mg |
@@ -34,6 +35,8 @@ Heart, chicken, raw (raw; same food).
 | Magnesium | 15 mg |
 | Potassium | 176 mg |
 | Zinc | 6.59 mg |
+| Selenium | 10 µg |
+| Vitamin A | 42.7 µg |
 | Vitamin B1 (thiamin) | 0.15 mg |
 | Vitamin B2 (riboflavin) | 0.73 mg |
 | Vitamin B3 (niacin) | 4.88 mg |
@@ -41,8 +44,12 @@ Heart, chicken, raw (raw; same food).
 | Folate (vitamin B11) | 72 µg |
 | Vitamin B12 | 7.29 µg |
 | Vitamin C | 3.2 mg |
+| Vitamin D | 0.86 µg |
+| Vitamin E | 2.49 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40054. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Sugars: Chicken heart, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Selenium: Chicken heart raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin A: Chicken heart, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin D: Chicken heart, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin E: Chicken heart, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

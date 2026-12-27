@@ -67,6 +67,7 @@ Rosemary, fresh (raw; same food).
 | Fat | 5.86 g |
 | Saturated fat | 2.84 g |
 | Carbohydrate | 6.6 g |
+| Sugars | 5 g |
 | Fibre | 14.1 g |
 | Salt | 0.065 g |
 | Calcium | 317 mg |
@@ -74,15 +75,21 @@ Rosemary, fresh (raw; same food).
 | Magnesium | 91 mg |
 | Potassium | 668 mg |
 | Zinc | 0.93 mg |
+| Selenium | 1 µg |
+| Vitamin A | 91 µg |
 | Vitamin B1 (thiamin) | 0.036 mg |
 | Vitamin B2 (riboflavin) | 0.15 mg |
 | Vitamin B3 (niacin) | 0.91 mg |
 | Vitamin B6 | 0.34 mg |
+| Folate (vitamin B11) | 109 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 21.8 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 0.86 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11068. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Sugars: Rosemary, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Selenium: Rosemary, fresh ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin A: Rosemary, fresh ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin E: Rosemary, fresh ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Folate (vitamin B11): Rosemary, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

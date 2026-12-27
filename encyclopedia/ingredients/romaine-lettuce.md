@@ -8,7 +8,7 @@ Variety of lettuce. Latin: *Lactuca sativa var. longifolia*. [Wikipedia](https:/
 
 ## What it weighs
 
-decilitre: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Romaine lettuce"); decilitre shredded: about 15.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, green leaf, raw").
+decilitre: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Romaine lettuce"); head: about 626 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, cos or romaine, raw"); decilitre shredded: about 15.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, green leaf, raw"); leaf: about 24 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, green leaf, raw").
 
 ## Diet
 
@@ -59,6 +59,7 @@ Cos or romaine lettuce, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.067 mg |
 | Vitamin B3 (niacin) | 0.31 mg |
 | Vitamin B6 | 0.074 mg |
+| Folate (vitamin B11) | 114 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 4 mg |
 | Vitamin D | 0 µg |
@@ -66,6 +67,8 @@ Cos or romaine lettuce, raw (raw; same food).
 | Vitamin K1 | 103 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20171. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Romaine lettuce ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

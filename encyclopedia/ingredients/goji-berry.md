@@ -45,12 +45,16 @@ Goji berry, dried (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.15 mg |
 | Vitamin B3 (niacin) | 2.37 mg |
 | Vitamin B6 | 0.14 mg |
+| Folate (vitamin B11) | 57 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 13.2 mg |
 | Vitamin D | trace |
 | Vitamin E | 4.31 mg |
 | Vitamin K1 | 14.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13183. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin B12: Goji berries, dried ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Goji berries, dried ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## The same in other databases
 

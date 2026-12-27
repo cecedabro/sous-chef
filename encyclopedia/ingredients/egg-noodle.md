@@ -45,6 +45,8 @@ Noodles, egg, dried, raw (dried; same food).
 | Saturated fat | 0.31 g |
 | Carbohydrate | 72.6 g |
 | Sugars | 1.7 g |
+| Fibre | 2.9 g |
+| Salt | 0 g |
 | Calcium | 73 mg |
 | Iron | 2.65 mg |
 | Magnesium | 49 mg |
@@ -64,6 +66,8 @@ Noodles, egg, dried, raw (dried; same food).
 | Vitamin E | 0.53 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-719. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Egg noodles dried ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Salt: Egg noodles dried ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Recipes (5)
 

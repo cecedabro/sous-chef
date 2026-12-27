@@ -54,15 +54,21 @@ Spelt flour (as-sold; same food).
 | Potassium | 360 mg |
 | Zinc | 2.8 mg |
 | Selenium | below 20 µg |
+| Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.29 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.64 mg |
 | Vitamin B6 | 0.21 mg |
+| Folate (vitamin B11) | 28 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
+| Vitamin E | 0.5 mg |
 | Vitamin K1 | 2.87 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9480. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Spelt flour ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin E: Spelt flour ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin B12: Spelt flour ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Spelt flour ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

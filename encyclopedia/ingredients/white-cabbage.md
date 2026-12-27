@@ -8,7 +8,7 @@ Cabbage, vegetable, and food. [Nederlands](https://nl.wikipedia.org/wiki/Witteko
 
 ## What it weighs
 
-piece: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, white, Norwegian, raw"); decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, white, Norwegian, raw"); decilitre chopped: about 37.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); decilitre shredded: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf large: about 33 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf medium: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf: about 15 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw").
+head: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, white, Norwegian, raw"); piece: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, white, Norwegian, raw"); decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, white, Norwegian, raw"); decilitre chopped: about 37.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); decilitre shredded: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf large: about 33 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf medium: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf: about 15 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw").
 
 ## Diet
 
@@ -60,6 +60,7 @@ White cabbage, raw (raw; same food).
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.2 mg |
 | Vitamin B6 | 0.17 mg |
+| Folate (vitamin B11) | 49 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 8.88 mg |
 | Vitamin D | 0 µg |
@@ -67,6 +68,8 @@ White cabbage, raw (raw; same food).
 | Vitamin K1 | 9.6 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20116. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): White cabbage raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

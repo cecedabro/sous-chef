@@ -52,10 +52,16 @@ Relish, corn/cucumber/onion (as-sold; same food).
 | Magnesium | 9 mg |
 | Potassium | 110 mg |
 | Zinc | 0.2 mg |
+| Vitamin A | 121.9 µg (calculated) |
+| Folate (vitamin B11) | 1 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 0.58 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-708. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Pickle relish, sweet ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Vitamin C: Pickle relish, sweet ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Vitamin E: Pickle relish, sweet ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Folate (vitamin B11): Pickle relish, sweet ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## The same in other databases
 

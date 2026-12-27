@@ -62,11 +62,13 @@ Pine nut (as-sold; same food).
 | Magnesium | 227 mg |
 | Potassium | 662 mg |
 | Zinc | 5.6 mg |
+| Selenium | 1 µg |
 | Vitamin A | 1.42 µg |
 | Vitamin B1 (thiamin) | 0.57 mg |
 | Vitamin B2 (riboflavin) | 0.11 mg |
 | Vitamin B3 (niacin) | 3.29 mg |
 | Vitamin B6 | 0.14 mg |
+| Folate (vitamin B11) | 63 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | 0 µg |
@@ -74,6 +76,8 @@ Pine nut (as-sold; same food).
 | Vitamin K1 | 53.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15025. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Pine nuts ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Pine nuts ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

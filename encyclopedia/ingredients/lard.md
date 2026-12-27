@@ -62,6 +62,7 @@ Lard (as-sold; same food).
 | Iron | 0.1 mg |
 | Magnesium | 1 mg |
 | Potassium | 1 mg |
+| Zinc | 0.11 mg |
 | Iodine | trace |
 | Selenium | trace |
 | Vitamin A | trace |
@@ -72,9 +73,12 @@ Lard (as-sold; same food).
 | Folate (vitamin B11) | trace |
 | Vitamin B12 | trace |
 | Vitamin C | 0 mg |
+| Vitamin D | 2.5 µg |
 | Vitamin E | 1 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-010. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Zinc: Lard ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Vitamin D: Lard ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## The same in other databases
 

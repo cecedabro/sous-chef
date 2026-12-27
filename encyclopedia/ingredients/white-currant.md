@@ -31,6 +31,7 @@ White currant raw (raw; same food).
 | Potassium | 279 mg |
 | Zinc | 0.2 mg |
 | Iodine | 1 µg |
+| Selenium | 0.6 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.08 mg |
 | Vitamin B2 (riboflavin) | 0.02 mg |
@@ -44,6 +45,8 @@ White currant raw (raw; same food).
 | Vitamin K1 | 11 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F322100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: White currant ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## The same in other databases
 

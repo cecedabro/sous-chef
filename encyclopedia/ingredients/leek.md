@@ -86,6 +86,8 @@ Leek, raw (raw; same food).
 | Fibre | 1.8 g |
 | Salt | 0.05 g |
 | Calcium | 59 mg |
+| Iron | 0.4 mg |
+| Magnesium | 13 mg |
 | Potassium | 180 mg |
 | Zinc | 0.12 mg |
 | Iodine | 0.74 µg |
@@ -95,6 +97,7 @@ Leek, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.03 mg |
 | Vitamin B3 (niacin) | 0.4 mg |
 | Vitamin B6 | 0.23 mg |
+| Folate (vitamin B11) | 74 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 12 mg |
 | Vitamin D | 0 µg |
@@ -102,6 +105,8 @@ Leek, raw (raw; same food).
 | Vitamin K1 | 47 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20039. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Leek raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Magnesium: Leek, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Leek, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

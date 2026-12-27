@@ -65,6 +65,7 @@ Paprika (spice) (as-sold; same food).
 | Fat | 13 g |
 | Saturated fat | 2.1 g |
 | Carbohydrate | 34.9 g |
+| Sugars | 10.3 g |
 | Fibre | 20.9 g |
 | Salt | 0.1 g |
 | Calcium | 180 mg |
@@ -73,6 +74,7 @@ Paprika (spice) (as-sold; same food).
 | Potassium | 2340 mg |
 | Zinc | 4.1 mg |
 | Iodine | 5 µg |
+| Selenium | 6 µg |
 | Vitamin A | 6060 µg |
 | Vitamin B1 (thiamin) | 0.65 mg |
 | Vitamin B2 (riboflavin) | 1.74 mg |
@@ -85,6 +87,8 @@ Paprika (spice) (as-sold; same food).
 | Vitamin E | 0 mg |
 
 Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 663. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Sugars: Paprika ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Selenium: Paprika ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

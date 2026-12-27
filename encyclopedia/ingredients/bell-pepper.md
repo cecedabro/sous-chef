@@ -8,7 +8,7 @@ Group of fruits of Capsicum annuum. [Wikipedia](https://en.wikipedia.org/wiki/Be
 
 ## What it weighs
 
-decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw").
+decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw"); piece: about 145 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sweet pepper, red, raw").
 
 ## Diet
 
@@ -96,11 +96,15 @@ Sweet pepper, green, yellow or red, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.041 mg |
 | Vitamin B3 (niacin) | 0.74 mg |
 | Vitamin B6 | 0.38 mg |
+| Folate (vitamin B11) | 75 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 121 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 1.44 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20041. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin B12: Sweet pepper, red, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Folate (vitamin B11): Sweet pepper, red, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food.
 
 ## Footprint
 

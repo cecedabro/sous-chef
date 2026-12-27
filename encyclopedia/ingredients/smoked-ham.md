@@ -2,6 +2,10 @@
 
 *gerookte ham*, meat. Family: smoked ham → ham → pork.
 
+## What it weighs
+
+slice: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ham, boiled").
+
 ## Diet
 
 - vegan: no (our own allergen list and food groups, not checked by a person)
