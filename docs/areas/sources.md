@@ -14,6 +14,7 @@ You decide what is true, and you can prove it. Every fact in the app leads back 
 | The ingredients, their other names and allergens | [ingredients.txt](../../data/ingredients.txt) |
 | Which food in a table is our ingredient | `data/links/*.csv`; what must never be linked: `never.csv`, `never-values.csv` |
 | Which other table fills an empty number | [fill.py](../../data/fill/fill.py) has the rules, `fill.csv` is what comes out |
+| What a cup, a piece or a slice weighs | [weights.py](../../data/fill/weights.py) has the choices, `weights.csv` is what comes out |
 | A new dataset | [data/README.md](../../data/README.md). The original file is never edited |
 | Recipes and articles | `catalogue/`, made by scripts: fix the script (engine), not the text |
 
@@ -30,7 +31,8 @@ You decide what is true, and you can prove it. Every fact in the app leads back 
 
 | What | Why |
 |---|---|
-| Allergens after the first 100 ingredients, and a person who looks at the first 100 | The first 100 are checked by AI in the sources |
+| Allergens after the first 300 ingredients, and a person who looks at the first 300 | They are checked by AI in the sources |
+| Weights from Portie-online (RIVM), the Dutch list of what a slice or a piece weighs | Cédric has to accept its conditions first. Now 60 of our 101 new weights come from America |
 | Seasons: only 25 ingredients have one | Needs a better source |
 | How long food keeps: no official Dutch table found yet | The kitchen could then propose dates |
 

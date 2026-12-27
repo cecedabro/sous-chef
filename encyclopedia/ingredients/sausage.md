@@ -16,10 +16,12 @@ Food usually made from ground meat with a skin around it. [Wikipedia](https://en
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 - allergen: may contain celery
+- allergen: may contain egg
 - allergen: may contain gluten
 - allergen: may contain milk
 - allergen: may contain mustard
 - allergen: may contain soy
+- allergen: may contain sulphite
 
 ## Taste
 

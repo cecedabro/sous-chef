@@ -9,6 +9,7 @@ Tomato sauce with herbs. [Wikipedia](https://en.wikipedia.org/wiki/Marinara_sauc
 ## Safety
 
 - allergen: may contain celery
+- allergen: may contain gluten
 
 ## Goes with
 

@@ -44,7 +44,7 @@ What the open cookbook says about choosing, keeping, season and use. Their words
 
 No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "no row" mean "no".
 
-1,088 rows. Columns: `ingredient_id`, `allergen`, `level`, `source_id`, `record`.
+1,106 rows. Columns: `ingredient_id`, `allergen`, `level`, `source_id`, `record`.
 
 ## recipe
 
@@ -218,5 +218,5 @@ LINEAGE. Every single thing we claim about an ingredient, with who says it and w
 
 ## claim
 
-14,587 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+14,605 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
 

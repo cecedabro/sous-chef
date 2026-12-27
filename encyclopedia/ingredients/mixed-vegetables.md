@@ -11,6 +11,10 @@
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain celery
+
 ## Goes with
 
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 14 of our 26 recipes with mixed vegetables have it, 3.0 times as often as by chance

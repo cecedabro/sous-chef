@@ -40,9 +40,9 @@ Change only the rows of your own part. State: open, busy, ready (with the functi
 | D0 | 1 | Our own copy of every source behind `knowledge/weekly-goals.yaml` and `safety/`, see the rules below | ready: 15 cards in `data/sources/`, 6 with the file in git and 9 only on the Mac; `tests/test_sources_copies.py` |
 | D13 | 1 | Which daily goal belongs to "15% of goal" | ready: `dish_filter` in `knowledge/weekly-goals.yaml`; S7 proposed |
 | D14 | 1 | What to say above the goal, and the upper limits | ready: the same place; S8 proposed |
-| D17 | 1 | Allergens of the 100 most used ingredients, then the next | ready for the first 100: `knowledge/allergen-checks.yaml`; the other 1,634 are open. Checked by AI in the sources, not by a person |
+| D17 | 1 | Allergens of the 100 most used ingredients, then the next | ready for the first 300: `knowledge/allergen-checks.yaml`; the other 1,434 are open. Checked by AI in the sources, not by a person |
 | D15 | 1 | Missing values, the foods in most recipes first | ready: `data/fill/fill.csv`, 1,592 numbers for 512 ingredients. It works when engine reads it. Of the 694 dishes all eleven nutrients of the filter are then known for 609, was 219; folate for 679, was 162. S10 proposed |
-| D16 | 1 | Weights of a cup, a piece, a slice | open |
+| D16 | 1 | Weights of a cup, a piece, a slice | ready: `data/fill/weights.csv`, 101 weights for 92 ingredients. It works when engine reads it: the dishes with numbers go from 694 to 752. Most others are stopped by something else, see the note below |
 | D18 | 3 | Cuisines over borders and regional kitchens | open |
 
 ### UX
@@ -57,6 +57,7 @@ Notes from D19, for points that are already in the list:
 - **D7:** a quick pick also keeps a picture (the id of an ingredient) and can be changed. It keeps only the filters that he ticked, so "at home" may stay as it is.
 - **D8:** the same goes for the diet that is there already: a change is only for now, until he presses "make this my standard".
 - **D14, D15:** the upper limit of vitamin A needs retinol, so D2 has to give retinol too, or "not known".
+- **D10, D11, D16:** a missing weight is not the main reason that a dish has no numbers. 2,641 recipes do not say for how many people they are, and in 1,295 lines with a heavy food the app is not sure which food is meant ("2 cups fettuccini pasta").
 - **D18:** the quick pick "Mediterranean" of round 11 needs it. UX leaves that quick pick out until D18 is ready, so D18 may stay "later".
 - **Nothing missing for:** at home, duration, effort, tools, diet, the map, and the pictures on a dish.
 

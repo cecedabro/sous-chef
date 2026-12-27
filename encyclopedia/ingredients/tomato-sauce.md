@@ -14,6 +14,7 @@ Sauce made primarily from tomatoes. [Wikipedia](https://en.wikipedia.org/wiki/To
 ## Safety
 
 - allergen: may contain celery
+- allergen: may contain gluten
 
 ## Goes with
 

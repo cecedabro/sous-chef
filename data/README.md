@@ -10,6 +10,7 @@ Everything the app knows comes from here, and can be traced back to here. **You 
 | `links/never.csv` | Links the script may not make, with the reason | By hand |
 | `links/never-values.csv` | One number in a table that cannot be right: bay leaf that is all sugar. Left out, so the app says "not known" | By hand |
 | `fill/fill.csv` | Which food in **another** table fills an empty place in a nutrition profile. The number itself is not in it: the build reads it in that table | `.venv/bin/python data/fill/fill.py`, where the rules are. Never edit |
+| `fill/weights.csv` | What a cup, a piece or a slice weighs, where we had nothing, with the row in the table it comes from | `.venv/bin/python data/fill/weights.py`, where the choices are. Never edit |
 | `links/edible.csv` | Which British food tells how much is left after peeling or boning, where the food has no link of its own | By AI, not checked |
 | `links/checked.csv` | Which links a person looked at | By `python3 -m pipeline review`, never by the AI |
 | `links/never-weights.csv` | Weights in a table that belong to something else: a sugar cube is no "piece" of sugar | By hand |
