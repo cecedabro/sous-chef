@@ -2,6 +2,10 @@
 
 *ganzenei*, dairy and egg. 
 
+## What it is
+
+Egg from geese. [Wikipedia](https://en.wikipedia.org/wiki/Goose_egg) · [Wikidata Q110611223](https://www.wikidata.org/wiki/Q110611223)
+
 ## Diet
 
 vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -50,6 +54,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - 1.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Goose egg, raw"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[FoodOn 02020376](http://purl.obolibrary.org/obo/FOODON_02020376)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

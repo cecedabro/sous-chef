@@ -2,6 +2,10 @@
 
 *gekookte ham*, meat. Family: cooked ham → ham → pork.
 
+## What it is
+
+[Wikidata Q67187245](https://www.wikidata.org/wiki/Q67187245)
+
 ## What it weighs
 
 slice: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ham, boiled").

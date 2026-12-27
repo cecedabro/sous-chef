@@ -2,6 +2,10 @@
 
 *zwezerik*, meat. 
 
+## What it is
+
+Type of offal. [Wikipedia](https://en.wikipedia.org/wiki/Sweetbread) · [Nederlands](https://nl.wikipedia.org/wiki/Kalfszwezerik) · [Wikidata Q49951](https://www.wikidata.org/wiki/Q49951)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -43,6 +47,10 @@ Veal sweetbread, raw (raw; same food).
 | Vitamin E | 0.48 mg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food V582100. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/sweetbread](https://www.britannica.com/topic/sweetbread)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

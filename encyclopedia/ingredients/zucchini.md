@@ -2,6 +2,10 @@
 
 *courgette*, vegetable. 
 
+## What it is
+
+Edible summer squash, typically green in colour, vegetable. Latin: *Cucurbita pepo var. cylindrica*. [Wikipedia](https://en.wikipedia.org/wiki/Zucchini) · [Nederlands](https://nl.wikipedia.org/wiki/Courgette) · [Wikidata Q7533](https://www.wikidata.org/wiki/Q7533)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -90,6 +94,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - 0.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Courgette or zucchini, pulp and peel, raw"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/zucchini](https://www.britannica.com/plant/zucchini)
 
 ## Recipes (32)
 

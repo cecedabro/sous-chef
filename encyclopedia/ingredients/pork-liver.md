@@ -2,6 +2,10 @@
 
 *varkenslever*, meat. Family: pork liver → liver.
 
+## What it is
+
+[Wikidata Q18384179](https://www.wikidata.org/wiki/Q18384179)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

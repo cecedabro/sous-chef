@@ -2,6 +2,10 @@
 
 *zwartebonensaus*, sauce and condiment. 
 
+## What it is
+
+Fermented and salted black soybean. [Wikipedia](https://en.wikipedia.org/wiki/Douchi) · [Wikidata Q3242685](https://www.wikidata.org/wiki/Q3242685)
+
 ## Safety
 
 - allergen: may contain gluten

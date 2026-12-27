@@ -2,6 +2,10 @@
 
 *tofuvel*, plant protein and pulse. 
 
+## What it is
+
+Chinese and Japanese food product made from soybeans. [Wikipedia](https://en.wikipedia.org/wiki/Tofu_skin) · [Wikidata Q2141977](https://www.wikidata.org/wiki/Q2141977)
+
 ## Safety
 
 - allergen: contains soy

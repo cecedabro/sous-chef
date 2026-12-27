@@ -2,6 +2,10 @@
 
 *varkensnier*, meat. 
 
+## What it is
+
+Offal. [Wikidata Q104223737](https://www.wikidata.org/wiki/Q104223737)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

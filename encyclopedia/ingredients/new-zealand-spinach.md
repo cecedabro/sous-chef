@@ -2,6 +2,10 @@
 
 *nieuw-zeelandse spinazie*, vegetable. 
 
+## What it is
+
+Species of plant. Latin: *Tetragonia tetragonioides*. [Wikidata Q28936712](https://www.wikidata.org/wiki/Q28936712)
+
 ## What it weighs
 
 decilitre chopped: about 23.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "New Zealand spinach, raw").
@@ -49,6 +53,10 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 - 1.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "New Zealand spinach, cooked"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[GBIF 5384307](https://www.gbif.org/species/5384307) · [World Flora Online wfo-0000414976](https://www.worldfloraonline.org/taxon/wfo-0000414976)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

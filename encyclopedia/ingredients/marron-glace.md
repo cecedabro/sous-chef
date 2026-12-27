@@ -2,6 +2,10 @@
 
 *marron glacé*, baking and sweet. 
 
+## What it is
+
+Candied chestnut. [Wikipedia](https://en.wikipedia.org/wiki/Marron_glacé) · [Wikidata Q2334489](https://www.wikidata.org/wiki/Q2334489)
+
 ## Nutrition per 100 g
 
 Candied chestnut (as-sold; same food).

@@ -2,6 +2,10 @@
 
 *eendenlever*, meat. Family: duck liver → liver.
 
+## What it is
+
+Liver of a duck. [Wikidata Q57655562](https://www.wikidata.org/wiki/Q57655562)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -46,6 +50,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - 24.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Liver, duck, raw"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[FoodOn 02020136](http://purl.obolibrary.org/obo/FOODON_02020136)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

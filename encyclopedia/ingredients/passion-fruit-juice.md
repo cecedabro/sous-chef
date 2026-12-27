@@ -2,6 +2,10 @@
 
 *passievruchtsap*, drink and liquid. 
 
+## What it is
+
+Natural juice extracted from passion fruit pulp. [Wikidata Q57655614](https://www.wikidata.org/wiki/Q57655614)
+
 ## What it weighs
 
 decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Passion fruit juice"); tablespoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Passion fruit juice").

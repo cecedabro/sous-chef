@@ -120,7 +120,7 @@ What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 
 What it is, outside our own list. The number links to Wikidata, which links to everything else.
 
-1,311 rows. Columns: `ingredient_id`, `wikidata`, `label`, `description`, `latin`, `article_en`, `article_nl`, `dutch_name`, `source_id`.
+1,436 rows. Columns: `ingredient_id`, `wikidata`, `label`, `description`, `latin`, `article_en`, `article_nl`, `dutch_name`, `source_id`.
 
 ## diet
 
@@ -158,13 +158,13 @@ When it is in season in the climate of the Netherlands.
 
 Substances of possible concern in a part of the plant. This is no verdict: the list helps experts to look further.
 
-144 rows. Columns: `ingredient_id`, `latin`, `part`, `substances`, `source_id`.
+145 rows. Columns: `ingredient_id`, `latin`, `part`, `substances`, `source_id`.
 
 ## external_id
 
 The same thing in other databases, by way of Wikidata: species, plant registers, food vocabularies.
 
-1,887 rows. Columns: `ingredient_id`, `scheme`, `name`, `value`, `url`, `source_id`.
+1,948 rows. Columns: `ingredient_id`, `scheme`, `name`, `value`, `url`, `source_id`.
 
 ## number_claim
 
@@ -174,5 +174,5 @@ LINEAGE. Every single thing we claim about an ingredient, with who says it and w
 
 ## claim
 
-13,777 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+13,964 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
 

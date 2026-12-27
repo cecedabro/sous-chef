@@ -2,6 +2,10 @@
 
 *runderniertje*, meat. 
 
+## What it is
+
+Offal. [Wikidata Q104713781](https://www.wikidata.org/wiki/Q104713781)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -55,6 +59,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - 22.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Kidney, beef, raw"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[FoodOn 02020912](http://purl.obolibrary.org/obo/FOODON_02020912)
 
 ## Recipes (3)
 

@@ -2,6 +2,10 @@
 
 *gerookte forel*, fish. Family: smoked trout → smoked fish.
 
+## What it is
+
+Fish dish. [Wikidata Q68190380](https://www.wikidata.org/wiki/Q68190380)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

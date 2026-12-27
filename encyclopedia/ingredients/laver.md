@@ -2,6 +2,10 @@
 
 *purperwier*, vegetable. Family: laver → seaweed.
 
+## What it is
+
+Coldwater seaweed. Latin: *Porphyra umbilicalis*. [Wikipedia](https://en.wikipedia.org/wiki/Porphyra_umbilicalis) · [Nederlands](https://nl.wikipedia.org/wiki/Porphyra_umbilicalis) · [Wikidata Q899607](https://www.wikidata.org/wiki/Q899607)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -45,6 +49,10 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 - 11.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Laver (Porphyra sp.), dried or dehydrated"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica science/laver](https://www.britannica.com/science/laver) · [GBIF 5275705](https://www.gbif.org/species/5275705) · [NCBI taxonomy 2786](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2786)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

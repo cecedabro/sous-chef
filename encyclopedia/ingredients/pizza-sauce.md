@@ -2,6 +2,10 @@
 
 *pizzasaus*, sauce and condiment. Family: pizza sauce → tomato sauce.
 
+## What it is
+
+Type of sauce. [Wikidata Q115618436](https://www.wikidata.org/wiki/Q115618436)
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -60,6 +64,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Topping sauce for pizza"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[FoodOn 03306786](http://purl.obolibrary.org/obo/FOODON_03306786)
 
 ## Recipes (5)
 

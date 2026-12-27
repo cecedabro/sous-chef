@@ -2,6 +2,10 @@
 
 *zijden tofoe*, plant protein and pulse. Family: silken tofu → tofu.
 
+## What it is
+
+Soy-based food used as a protein source. [Wikipedia](https://en.wikipedia.org/wiki/Tofu) · [Nederlands](https://nl.wikipedia.org/wiki/Tofoe) · [Wikidata Q177378](https://www.wikidata.org/wiki/Q177378)
+
 ## What it weighs
 
 decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tofu").
@@ -60,6 +64,10 @@ Tofu, silky, prepacked (as-sold; same food).
 | Vitamin K1 | 5.48 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20906. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/tofu](https://www.britannica.com/topic/tofu)
 
 ## Recipes (6)
 

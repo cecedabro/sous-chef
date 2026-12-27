@@ -2,6 +2,10 @@
 
 *kwal*, fish. 
 
+## What it is
+
+Soft-bodied, aquatic invertebrates. [Wikipedia](https://en.wikipedia.org/wiki/Jellyfish) · [Nederlands](https://nl.wikipedia.org/wiki/Kwallen) · [Wikidata Q30178](https://www.wikidata.org/wiki/Q30178)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -14,6 +18,10 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
+
+## The same in other databases
+
+[Britannica animal/jellyfish](https://www.britannica.com/animal/jellyfish)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

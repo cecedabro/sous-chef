@@ -2,6 +2,10 @@
 
 *kalkoenpoot*, meat. Family: turkey leg → turkey.
 
+## What it is
+
+Leg of a turkey. [Wikidata Q67779578](https://www.wikidata.org/wiki/Q67779578)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -43,6 +47,10 @@ Turkey leg, without skin, raw (raw; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food V485100. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[FoodOn 00003327](http://purl.obolibrary.org/obo/FOODON_00003327)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

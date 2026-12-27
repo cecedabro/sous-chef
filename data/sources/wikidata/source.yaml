@@ -12,4 +12,4 @@ limits: >
 fetch:
   - {file: items.json, step: wikidata}
 files:
-  items.json: b04cdfde58e156e8efa63d664635773866ae8da70f34cdea1b54c10e4bb911c3
+  items.json: 3513fc1ceb2c10f20ee004ea9d0f74b6760d71b441aad5d039a4ffe3561a7b1f

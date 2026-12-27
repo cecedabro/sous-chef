@@ -2,6 +2,10 @@
 
 *koninginnengelei*, baking and sweet. 
 
+## What it is
+
+Secretion from the glands in the hypopharynx of nurse bees. [Wikipedia](https://en.wikipedia.org/wiki/Royal_jelly) · [Nederlands](https://nl.wikipedia.org/wiki/Koninginnengelei) · [Wikidata Q202501](https://www.wikidata.org/wiki/Q202501)
+
 ## Diet
 
 vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -26,6 +30,10 @@ Royal jelly (as-sold; same food).
 | Vitamin E | trace |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31108. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica science/royal-jelly](https://www.britannica.com/science/royal-jelly)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

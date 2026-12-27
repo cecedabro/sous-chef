@@ -2,6 +2,10 @@
 
 *koffielikeur*, drink and liquid. 
 
+## What it is
+
+[Wikidata Q11303423](https://www.wikidata.org/wiki/Q11303423)
+
 ## Diet
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

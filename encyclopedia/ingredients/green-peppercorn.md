@@ -2,6 +2,10 @@
 
 *groene peperkorrel*, spice. 
 
+## What it is
+
+Spice. [Wikidata Q103795986](https://www.wikidata.org/wiki/Q103795986)
+
 ## Goes with
 
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes

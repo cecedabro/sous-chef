@@ -2,6 +2,10 @@
 
 *maggi*, sauce and condiment. 
 
+## What it is
+
+Vegetable protein-based condiment sauce. [Wikidata Q20182063](https://www.wikidata.org/wiki/Q20182063)
+
 ## Safety
 
 - allergen: may contain celery

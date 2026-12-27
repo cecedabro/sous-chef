@@ -2,6 +2,10 @@
 
 *pompoenpuree*, vegetable. 
 
+## What it is
+
+Purée made from cooked pumpkins. [Wikidata Q125130558](https://www.wikidata.org/wiki/Q125130558)
+
 ## Goes with
 
 - **[baking soda](../ingredients/baking-soda.md)**: 6 of our 8 recipes with pumpkin puree have it, 24.3 times as often as by chance

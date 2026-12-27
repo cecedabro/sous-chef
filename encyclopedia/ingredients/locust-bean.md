@@ -2,6 +2,10 @@
 
 *locust bean*, plant protein and pulse. 
 
+## What it is
+
+Species of plant. Latin: *Ceratonia siliqua*. [Wikipedia](https://en.wikipedia.org/wiki/Carob) · [Nederlands](https://nl.wikipedia.org/wiki/Johannesbroodboom) · [Wikidata Q68763](https://www.wikidata.org/wiki/Q68763)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -26,6 +30,10 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Iru), CC BY
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
+
+## The same in other databases
+
+[Britannica plant/carob](https://www.britannica.com/plant/carob) · [GBIF 5356354](https://www.gbif.org/species/5356354) · [NCBI taxonomy 20340](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=20340) · [Plants For A Future Ceratonia siliqua](https://pfaf.org/user/Plant.aspx?LatinName=Ceratonia%20siliqua) · [World Flora Online wfo-0000165151](https://www.worldfloraonline.org/taxon/wfo-0000165151)
 
 ## Recipes (11)
 

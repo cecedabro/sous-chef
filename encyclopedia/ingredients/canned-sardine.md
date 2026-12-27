@@ -2,6 +2,10 @@
 
 *sardines in blik*, fish. Family: canned sardine → sardine → fish.
 
+## What it is
+
+[Wikipedia](https://en.wikipedia.org/wiki/Canned_sardines) · [Wikidata Q297296](https://www.wikidata.org/wiki/Q297296)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

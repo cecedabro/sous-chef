@@ -2,6 +2,10 @@
 
 *taroblad*, vegetable. 
 
+## What it is
+
+Leaf vegetable from Colocasia esculenta. [Wikidata Q134452907](https://www.wikidata.org/wiki/Q134452907)
+
 ## What it weighs
 
 decilitre: about 11.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Taro leaves, raw").

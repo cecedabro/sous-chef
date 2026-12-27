@@ -2,6 +2,10 @@
 
 *rozenblaadje*, herb. 
 
+## What it is
+
+Edible flower, drug. [Wikidata Q57655990](https://www.wikidata.org/wiki/Q57655990)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

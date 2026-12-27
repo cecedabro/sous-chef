@@ -130,6 +130,19 @@
 "latin": null,
 "nl": null
 },
+"Q103795986": {
+"also_en": [
+"green peppercorn"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "spice",
+"en": "green pepper",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q1038113": {
 "also_en": [
 "the lobster family",
@@ -151,6 +164,45 @@
 "latin": "Nephropidae",
 "nl": "zeekreeften"
 },
+"Q103813191": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "leafy vegetable from Brassica rapa subsp. rapa",
+"en": "turnip greens",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q104005460": {
+"also_en": [
+"fennel leaf",
+"Foeniculum vulgare leaf",
+"fennel fronds"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "green leaves of fennel, used as a herb",
+"en": "fennel leaves",
+"ids": {
+"P8061": "c_10789"
+},
+"latin": null,
+"nl": null
+},
+"Q10403757": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "food",
+"en": "smoked tofu",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q104054829": {
 "also_en": [],
 "also_nl": [],
@@ -161,6 +213,17 @@
 "ids": {},
 "latin": null,
 "nl": "fenegriekblad"
+},
+"Q104057159": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "seed from Perilla frutescens",
+"en": "perilla seed",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q104212": {
 "also_en": [
@@ -185,6 +248,30 @@
 },
 "latin": "Humulus lupulus",
 "nl": "hop"
+},
+"Q104223737": {
+"also_en": [
+"pig kidney"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "offal",
+"en": "pork kidney",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q104420412": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "cow bones, used in cooking",
+"en": "beef bones",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q1044246": {
 "also_en": [],
@@ -218,6 +305,43 @@
 "ids": {},
 "latin": null,
 "nl": "mirin"
+},
+"Q104664167": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "offal",
+"en": "chicken gizzard",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q104713781": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "offal",
+"en": "beef kidney",
+"ids": {
+"P6767": "02020912"
+},
+"latin": null,
+"nl": null
+},
+"Q104820889": {
+"also_en": [
+"Chinese water chestnut"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "corm of Eleocharis dulcis used as a vegetable",
+"en": "water chestnut",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q104858254": {
 "also_en": [
@@ -580,6 +704,19 @@
 "latin": null,
 "nl": "Chaat masala"
 },
+"Q106922495": {
+"also_en": [
+"powdered tomato"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "ground dried tomato",
+"en": "tomato powder",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q1069954": {
 "also_en": [],
 "also_nl": [],
@@ -645,6 +782,17 @@
 },
 "latin": null,
 "nl": "baba ganoush"
+},
+"Q107261755": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "bone of veal",
+"en": "veal bone",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q1072897": {
 "also_en": [],
@@ -821,6 +969,21 @@
 },
 "latin": null,
 "nl": "Daun salam"
+},
+"Q108167316": {
+"also_en": [
+"cashew milk"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "plant milk made from cashew nuts",
+"en": "cashew drink",
+"ids": {
+"P6767": "00003866"
+},
+"latin": null,
+"nl": null
 },
 "Q10856": {
 "also_en": [
@@ -1045,6 +1208,21 @@
 "latin": "Glycine max",
 "nl": "sojaboon"
 },
+"Q110184114": {
+"also_en": [
+"corn flour"
+],
+"also_nl": [
+"maïsbloem"
+],
+"article_en": "Maize flour",
+"article_nl": null,
+"description": "flour made from dried maize (corn)",
+"en": "maize flour",
+"ids": {},
+"latin": null,
+"nl": "maïsmeel"
+},
 "Q1105371": {
 "also_en": [],
 "also_nl": [],
@@ -1064,6 +1242,48 @@
 "description": "fluid of pickled vegetable",
 "en": "pickle juice",
 "ids": {},
+"latin": null,
+"nl": null
+},
+"Q110611223": {
+"also_en": [
+"goose eggs"
+],
+"also_nl": [],
+"article_en": "Goose egg",
+"article_nl": null,
+"description": "egg from geese",
+"en": "goose egg",
+"ids": {
+"P6767": "02020376"
+},
+"latin": null,
+"nl": null
+},
+"Q110611303": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "Cultivar of opium poppy with white seed",
+"en": "white poppy seed",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q110799086": {
+"also_en": [
+"ogbono seed",
+"ogbono nut"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "edible seed of Irvingia gabonensis",
+"en": "dika nut",
+"ids": {
+"P1417": "plant/dika-nut"
+},
 "latin": null,
 "nl": null
 },
@@ -1138,6 +1358,22 @@
 "latin": "Salvia officinalis",
 "nl": "Echte salie"
 },
+"Q11117594": {
+"also_en": [
+"coconut flakes",
+"dried coconut",
+"grated coconut",
+"desiccated coconut"
+],
+"also_nl": [],
+"article_en": "Grated coconut",
+"article_nl": null,
+"description": "food ingredient",
+"en": "grated coconut",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q1112606": {
 "also_en": [],
 "also_nl": [],
@@ -1148,6 +1384,26 @@
 "ids": {},
 "latin": null,
 "nl": "hazelnootolie (Corylus avellana)"
+},
+"Q1113398": {
+"also_en": [
+"kencur",
+"aromatic ginger",
+"sand ginger",
+"resurrection lily"
+],
+"also_nl": [],
+"article_en": "Kaempferia galanga",
+"article_nl": "Kentjoer",
+"description": "species of plant",
+"en": "Kaempferia galanga",
+"ids": {
+"P685": "97750",
+"P7715": "wfo-0000451725",
+"P846": "5301451"
+},
+"latin": "Kaempferia galanga",
+"nl": "Kentjoer"
 },
 "Q1114674": {
 "also_en": [
@@ -1201,6 +1457,26 @@
 },
 "latin": null,
 "nl": "eendenei"
+},
+"Q11190742": {
+"also_en": [
+"cassonade",
+"soft brown sugar",
+"brown caster sugar"
+],
+"also_nl": [
+"bruine suiker",
+"cassonade"
+],
+"article_en": "Brown sugar",
+"article_nl": "Basterdsuiker",
+"description": "sucrose sugar product with a distinctive brown color",
+"en": "brown sugar",
+"ids": {
+"P1417": "topic/brown-sugar"
+},
+"latin": null,
+"nl": "bruine basterdsuiker"
 },
 "Q1124327": {
 "also_en": [],
@@ -1292,6 +1568,17 @@
 "ids": {},
 "latin": null,
 "nl": null
+},
+"Q11303423": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": null,
+"en": "coffee liqueur",
+"ids": {},
+"latin": null,
+"nl": "koffielikeur"
 },
 "Q1130368": {
 "also_en": [
@@ -1522,6 +1809,19 @@
 "latin": null,
 "nl": "paneer"
 },
+"Q113996320": {
+"also_en": [
+"pea protein"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "dietary proteins from the seeds of Pisum Sativum",
+"en": "pea proteins",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q1140322": {
 "also_en": [],
 "also_nl": [
@@ -1711,6 +2011,24 @@
 "latin": null,
 "nl": "shichimi"
 },
+"Q115166341": {
+"also_en": [
+"beet syrup",
+"sugar-beet sirup",
+"sugary syrup",
+"sugarbeet syrup"
+],
+"also_nl": [
+"suikerbietenstroop"
+],
+"article_en": null,
+"article_nl": "Bietenstroop",
+"description": "sugar syrup",
+"en": "sugar beet syrup",
+"ids": {},
+"latin": null,
+"nl": "bietenstroop"
+},
 "Q115443": {
 "also_en": [
 "sticky rice",
@@ -1742,6 +2060,19 @@
 "ids": {},
 "latin": null,
 "nl": "creamer"
+},
+"Q115618436": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "type of sauce",
+"en": "pizza sauce",
+"ids": {
+"P6767": "03306786"
+},
+"latin": null,
+"nl": null
 },
 "Q11575": {
 "also_en": [
@@ -1895,6 +2226,17 @@
 "latin": null,
 "nl": "bolognesesaus"
 },
+"Q116506414": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": null,
+"en": "egg noodle",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q1165352": {
 "also_en": [],
 "also_nl": [
@@ -1999,6 +2341,32 @@
 },
 "latin": null,
 "nl": "wafel"
+},
+"Q117231920": {
+"also_en": [
+"hempseed"
+],
+"also_nl": [],
+"article_en": "Hemp seed",
+"article_nl": null,
+"description": "seed from the hemp plant",
+"en": "hemp seed",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q117234715": {
+"also_en": [
+"hamburger bun"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "usually round sweet loaf of bread mostly used for burgers",
+"en": "burger bun",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q11767451": {
 "also_en": [
@@ -2390,6 +2758,17 @@
 "latin": null,
 "nl": "schapenvlees"
 },
+"Q12360268": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "fruit",
+"en": "bergamot orange",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q1236127": {
 "also_en": [
 "Pimento"
@@ -2485,6 +2864,20 @@
 },
 "latin": "Corylus avellana",
 "nl": "hazelaar"
+},
+"Q125130558": {
+"also_en": [
+"pumpkin purée",
+"mashed pumpkin"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "purée made from cooked pumpkins",
+"en": "pumpkin puree",
+"ids": {},
+"latin": null,
+"nl": "pompoenpuree"
 },
 "Q1258910": {
 "also_en": [],
@@ -2636,6 +3029,27 @@
 "latin": "Tilia",
 "nl": "linde"
 },
+"Q127900": {
+"also_en": [
+"beta-D-Galp-(1->4)-beta-D-Glcp",
+"4-O-beta-D-galactopyranosyl-beta-D-glucopyranose",
+"Galbeta1-4Glcbeta",
+"Galb1-4Glcb",
+"lactose"
+],
+"also_nl": [
+"melksuiker"
+],
+"article_en": "Lactose",
+"article_nl": "Lactose",
+"description": "chemical compound",
+"en": "β-lactose",
+"ids": {
+"P1417": "science/lactose"
+},
+"latin": null,
+"nl": "lactose"
+},
 "Q12812990": {
 "also_en": [
 "Urfa pepper",
@@ -2714,6 +3128,22 @@
 "en": "hake",
 "ids": {},
 "latin": "Merluccius merluccius",
+"nl": null
+},
+"Q12901724": {
+"also_en": [
+"raclette cheese",
+"raclette"
+],
+"also_nl": [
+"Raclette"
+],
+"article_en": "Raclette du Valais",
+"article_nl": null,
+"description": "semi-hard cheese",
+"en": "Raclette du Valais",
+"ids": {},
+"latin": null,
 "nl": null
 },
 "Q129018": {
@@ -2999,6 +3429,17 @@
 },
 "latin": "Prunus cerasus",
 "nl": "Prunus cerasus"
+},
+"Q131572680": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": null,
+"en": "sushi vinegar",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q13158": {
 "also_en": [
@@ -3629,6 +4070,17 @@
 "latin": null,
 "nl": null
 },
+"Q134452907": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "leaf vegetable from Colocasia esculenta",
+"en": "taro leaf",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q1345772": {
 "also_en": [
 "yellow salsify",
@@ -3800,6 +4252,22 @@
 "latin": null,
 "nl": "lupine"
 },
+"Q13586627": {
+"also_en": [
+"Madame Jeanette"
+],
+"also_nl": [
+"Adjumapeper",
+"Madame Jeanette (peper)"
+],
+"article_en": "Madame Jeanette",
+"article_nl": "Madame Jeanette (peper)",
+"description": "chili pepper, originally from Suriname",
+"en": "Capsicum chinense ʽMadame Jeanette’",
+"ids": {},
+"latin": null,
+"nl": "Madame Jeanette"
+},
 "Q1361289": {
 "also_en": [],
 "also_nl": [],
@@ -3878,6 +4346,27 @@
 "ids": {},
 "latin": null,
 "nl": "rundernek"
+},
+"Q13684": {
+"also_en": [
+"sweet tooth",
+"Hydnum repandum",
+"hedgehog mushroom"
+],
+"also_nl": [
+"schapevoetje",
+"Hydnum repandum"
+],
+"article_en": "Hydnum repandum",
+"article_nl": "Gele stekelzwam",
+"description": "species of fungus",
+"en": "wood hedgehog",
+"ids": {
+"P685": "68759",
+"P846": "2554716"
+},
+"latin": "Hydnum repandum",
+"nl": "gele stekelzwam"
 },
 "Q1369048": {
 "also_en": [
@@ -4015,6 +4504,20 @@
 "latin": null,
 "nl": "Oreo"
 },
+"Q138705379": {
+"also_en": [
+"young coconut",
+"tender coconut"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "unripe fruit of the coconut palm primarily consumed for its water",
+"en": "green coconut",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q138811": {
 "also_en": [
 "liquorice",
@@ -4030,6 +4533,19 @@
 },
 "latin": null,
 "nl": "drop"
+},
+"Q138867136": {
+"also_en": [
+"white peaches"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "type of peach fruit",
+"en": "white peach",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q139031885": {
 "also_en": [],
@@ -4136,6 +4652,45 @@
 },
 "latin": null,
 "nl": "fines herbes"
+},
+"Q141281410": {
+"also_en": [
+"Caesar salad dressing"
+],
+"also_nl": [],
+"article_en": "Caesar dressing",
+"article_nl": null,
+"description": "type of dressing associated with Caesar salads",
+"en": "Caesar dressing",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q141483840": {
+"also_en": [
+"candy ginger",
+"crystallized ginger",
+"crystallised ginger"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "fresh ginger root sliced, boiled until tender, and cooked in a sugar syrup before being coated in coarse sugar",
+"en": "candied ginger",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q141610990": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "type of scape",
+"en": "garlic scape",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q14169150": {
 "also_en": [
@@ -4321,6 +4876,17 @@
 "ids": {},
 "latin": null,
 "nl": "Kataifi"
+},
+"Q1456688": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "processed mushrooms",
+"en": "mushroom powder",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q145930": {
 "also_en": [
@@ -4872,6 +5438,20 @@
 "latin": null,
 "nl": "Garri"
 },
+"Q1494260": {
+"also_en": [
+"sushi ginger",
+"pickled ginger"
+],
+"also_nl": [],
+"article_en": "Gari (ginger)",
+"article_nl": null,
+"description": "thinly sliced young ginger marinated in a solution of sugar and vinegar, usually served with sushi",
+"en": "gari",
+"ids": {},
+"latin": null,
+"nl": "Gari"
+},
 "Q1495652": {
 "also_en": [
 "Molli"
@@ -5332,6 +5912,17 @@
 "ids": {},
 "latin": null,
 "nl": "Espelettepeper"
+},
+"Q153976": {
+"also_en": [],
+"also_nl": [],
+"article_en": "Ham hock",
+"article_nl": null,
+"description": "joint on the hog's leg",
+"en": "ham hock",
+"ids": {},
+"latin": null,
+"nl": "eisbein"
 },
 "Q154013": {
 "also_en": [
@@ -7534,6 +8125,22 @@
 "latin": null,
 "nl": "pastis"
 },
+"Q169822": {
+"also_en": [
+"bee bread",
+"pollen ball"
+],
+"also_nl": [
+"ambrozijn"
+],
+"article_en": "Bee pollen",
+"article_nl": "Bijenbrood",
+"description": "fermented pollen",
+"en": "bee pollen",
+"ids": {},
+"latin": null,
+"nl": "bijenbrood"
+},
 "Q170037": {
 "also_en": [
 "balsamic"
@@ -7765,6 +8372,25 @@
 "latin": "Numididae",
 "nl": "parelhoenders"
 },
+"Q1721876": {
+"also_en": [
+"cocoa liquor",
+"cocoa paste",
+"cocoa mass"
+],
+"also_nl": [
+"cacao massa"
+],
+"article_en": "Chocolate liquor",
+"article_nl": "Cacaomassa",
+"description": "pure cocoa mass in liquid, semi-liquid, solid or semi-solid form",
+"en": "chocolate liquor",
+"ids": {
+"P1417": "topic/chocolate-liquor"
+},
+"latin": null,
+"nl": "cacaomassa"
+},
 "Q173265": {
 "also_en": [
 "crisp",
@@ -7860,6 +8486,21 @@
 "latin": null,
 "nl": "tortillachips"
 },
+"Q1758702": {
+"also_en": [],
+"also_nl": [],
+"article_en": "Stachys affinis",
+"article_nl": "Stachys affinis",
+"description": "species of plant",
+"en": "Stachys affinis",
+"ids": {
+"P685": "168825",
+"P7715": "wfo-0000313640",
+"P846": "2927259"
+},
+"latin": "Stachys affinis",
+"nl": "Stachys affinis"
+},
 "Q175933": {
 "also_en": [],
 "also_nl": [],
@@ -7938,6 +8579,17 @@
 },
 "latin": null,
 "nl": "tofoe"
+},
+"Q1774262": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "dried fruit",
+"en": "dried pear",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q1775431": {
 "also_en": [
@@ -8084,6 +8736,19 @@
 },
 "latin": null,
 "nl": "mineraalwater"
+},
+"Q1790817": {
+"also_en": [
+"pink Himalayan salt"
+],
+"also_nl": [],
+"article_en": "Himalayan salt",
+"article_nl": null,
+"description": "halite from Pakistan",
+"en": "Himalayan salt",
+"ids": {},
+"latin": null,
+"nl": "Himalayazout"
 },
 "Q179158": {
 "also_en": [],
@@ -8258,6 +8923,17 @@
 "latin": null,
 "nl": "eierdooier"
 },
+"Q18145983": {
+"also_en": [],
+"also_nl": [],
+"article_en": "Thai eggplant",
+"article_nl": null,
+"description": null,
+"en": "Thai eggplant",
+"ids": {},
+"latin": null,
+"nl": "Thai eggplant"
+},
 "Q181560": {
 "also_en": [
 "Chinese gooseberry",
@@ -8313,6 +8989,35 @@
 "latin": "Acipenseridae",
 "nl": "Steuren"
 },
+"Q182040": {
+"also_en": [
+"1-methyl N-L-α-aspartyl-L-phenylalanate",
+"Aspartylphenylalanine methyl ester",
+"(3S)-3-amino-3-{[(2S)-1-methoxy-1-oxo-3-phenylpropan-2-yl]carbamoyl}propanoic acid",
+"E 951",
+"1-methyl N-L-alpha-aspartyl-L-phenylalanate",
+"1-methyl N-L-alpha-aspartyl-L-phenylalanine",
+"3-amino-N-(alpha-carboxyphenethyl)succinamic acid N-methyl ester",
+"3-amino-N-(alpha-methoxycarbonylphenethyl) succinamic acid",
+"3-amino-N-(α-carboxyphenethyl)succinamic acid N-methyl ester",
+"3-amino-N-(α-methoxycarbonylphenethyl) succinamic acid",
+"L-aspartyl-L-phenylalanine methyl ester",
+"L-aspartyl-L-3-phenylalanine methyl ester",
+"methyl aspartylphenylalanate",
+"L-aspartyl-L-phenylalanyl methyl ester"
+],
+"also_nl": [],
+"article_en": "Aspartame",
+"article_nl": "Aspartaam",
+"description": "chemical compound",
+"en": "aspartame",
+"ids": {
+"P1417": "science/aspartame",
+"P628": "E951"
+},
+"latin": null,
+"nl": "aspartaam"
+},
 "Q1820454": {
 "also_en": [],
 "also_nl": [],
@@ -8343,6 +9048,17 @@
 },
 "latin": null,
 "nl": "Turks fruit"
+},
+"Q18235005": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "ingredient",
+"en": "wheat starch",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q18235491": {
 "also_en": [],
@@ -8471,6 +9187,17 @@
 },
 "latin": null,
 "nl": "halva"
+},
+"Q18384179": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": null,
+"en": "pork liver",
+"ids": {},
+"latin": null,
+"nl": "varkenslever"
 },
 "Q184442": {
 "also_en": [
@@ -9156,6 +9883,17 @@
 "latin": null,
 "nl": "Piment"
 },
+"Q1972540": {
+"also_en": [],
+"also_nl": [],
+"article_en": "Wensleydale cheese",
+"article_nl": "Yorkshire Wensleydale",
+"description": "English cheese",
+"en": "Wensleydale cheese",
+"ids": {},
+"latin": null,
+"nl": "Yorkshire Wensleydale"
+},
 "Q19740": {
 "also_en": [
 "porcino",
@@ -9475,6 +10213,17 @@
 "latin": null,
 "nl": "Amchoor"
 },
+"Q20182063": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "vegetable protein-based condiment sauce",
+"en": "Maggi seasoning",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q202406": {
 "also_en": [
 "mezgit",
@@ -9495,6 +10244,35 @@
 },
 "latin": "Melanogrammus aeglefinus",
 "nl": "schelvis"
+},
+"Q202501": {
+"also_en": [
+"mateří kašička"
+],
+"also_nl": [
+"koninginnenbrij",
+"koninginnenbrood"
+],
+"article_en": "Royal jelly",
+"article_nl": "Koninginnengelei",
+"description": "secretion from the glands in the hypopharynx of nurse bees",
+"en": "royal jelly",
+"ids": {
+"P1417": "science/royal-jelly"
+},
+"latin": null,
+"nl": "koninginnengelei"
+},
+"Q20411850": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "by-product of the carob fruit",
+"en": "carob molasses",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q204148": {
 "also_en": [
@@ -10059,6 +10837,20 @@
 "latin": null,
 "nl": "matse"
 },
+"Q21167341": {
+"also_en": [
+"Ginkgo biloba seed",
+"ginkgo seed"
+],
+"also_nl": [],
+"article_en": "Ginkgo nut",
+"article_nl": null,
+"description": "seed from the ginkgo tree",
+"en": "ginkgo nut",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q2120234": {
 "also_en": [
 "TVP",
@@ -10198,6 +10990,22 @@
 },
 "latin": null,
 "nl": "fazant"
+},
+"Q2141977": {
+"also_en": [
+"yuba",
+"bean curd skin",
+"bean curd sheet",
+"bean curd robes"
+],
+"also_nl": [],
+"article_en": "Tofu skin",
+"article_nl": null,
+"description": "Chinese and Japanese food product made from soybeans",
+"en": "tofu skin",
+"ids": {},
+"latin": null,
+"nl": "tofuvel"
 },
 "Q2142043": {
 "also_en": [],
@@ -10686,6 +11494,43 @@
 "latin": "Sambucus nigra",
 "nl": "gewone vlier"
 },
+"Q2270630": {
+"also_en": [],
+"also_nl": [],
+"article_en": "Gianduja (chocolate)",
+"article_nl": null,
+"description": "confection made of chocolate and hazelnut",
+"en": "Gianduja",
+"ids": {},
+"latin": null,
+"nl": "Gianduja"
+},
+"Q227690": {
+"also_en": [
+"champignon",
+"portobello mushroom",
+"portabella mushroom",
+"portobella mushroom",
+"cremini",
+"crimini",
+"cultivated mushroom",
+"button mushroom",
+"Mushroom, crimini"
+],
+"also_nl": [
+"champignon"
+],
+"article_en": "Agaricus bisporus",
+"article_nl": "Champignon",
+"description": "species of fungus",
+"en": "Agaricus bisporus",
+"ids": {
+"P685": "5341",
+"P846": "5243447"
+},
+"latin": "Agaricus bisporus",
+"nl": "Agaricus bisporus"
+},
 "Q227997": {
 "also_en": [
 "kalo",
@@ -10953,6 +11798,19 @@
 },
 "latin": "Luffa",
 "nl": "Luffa"
+},
+"Q2334489": {
+"also_en": [
+"marron glace"
+],
+"also_nl": [],
+"article_en": "Marron glacé",
+"article_nl": null,
+"description": "candied chestnut",
+"en": "marron glacé",
+"ids": {},
+"latin": null,
+"nl": "marron glacé"
 },
 "Q23374": {
 "also_en": [],
@@ -11362,6 +12220,19 @@
 },
 "latin": null,
 "nl": "hummus"
+},
+"Q24236084": {
+"also_en": [
+"ginger garlic paste"
+],
+"also_nl": [],
+"article_en": "Ginger garlic masala",
+"article_nl": null,
+"description": "crushed mixture of raw ginger and garlic cloves, used in curries",
+"en": "ginger garlic masala",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q2428509": {
 "also_en": [],
@@ -12164,6 +13035,17 @@
 "latin": "Syzygium aromaticum",
 "nl": "kruidnagelboom"
 },
+"Q2677318": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "fish-based food",
+"en": "Cod liver",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q26811": {
 "also_en": [
 "caraway plant",
@@ -12918,6 +13800,17 @@
 "latin": null,
 "nl": "wijn"
 },
+"Q2827931": {
+"also_en": [],
+"also_nl": [],
+"article_en": "Black garlic",
+"article_nl": "Zwarte knoflook",
+"description": "aged garlic",
+"en": "black garlic",
+"ids": {},
+"latin": null,
+"nl": "Zwarte knoflook"
+},
 "Q283": {
 "also_en": [
 "dihydrogen monoxide",
@@ -13102,6 +13995,33 @@
 "latin": null,
 "nl": "leverpastei"
 },
+"Q28806146": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "skin of a chicken",
+"en": "chicken skin",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q28936712": {
+"also_en": [
+"New Zealand spinach"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "species of plant",
+"en": "Tetragonia tetragonioides",
+"ids": {
+"P7715": "wfo-0000414976",
+"P846": "5384307"
+},
+"latin": "Tetragonia tetragonioides",
+"nl": "Tetragonia tetragonioides"
+},
 "Q2901605": {
 "also_en": [
 "bean curd cheese",
@@ -13252,6 +14172,21 @@
 "latin": "Capra aegagrus hircus",
 "nl": "geit"
 },
+"Q29437": {
+"also_en": [
+"frosting"
+],
+"also_nl": [
+"suikerglazuur"
+],
+"article_en": "Icing (food)",
+"article_nl": "Glazuur (gebak)",
+"description": "glaze used on cookies or cakes",
+"en": "icing",
+"ids": {},
+"latin": null,
+"nl": "glazuur"
+},
 "Q29476": {
 "also_en": [],
 "also_nl": [],
@@ -13284,6 +14219,17 @@
 "latin": null,
 "nl": "kaki"
 },
+"Q297296": {
+"also_en": [],
+"also_nl": [],
+"article_en": "Canned sardines",
+"article_nl": null,
+"description": null,
+"en": "canned sardine",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q2975815": {
 "also_en": [],
 "also_nl": [],
@@ -13291,6 +14237,17 @@
 "article_nl": null,
 "description": "type of squash",
 "en": "acorn squash",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q2982356": {
+"also_en": [],
+"also_nl": [],
+"article_en": "Colatura di alici",
+"article_nl": null,
+"description": "Italian fish sauce made from anchovies fermented in brine",
+"en": "Colatura di Alici",
 "ids": {},
 "latin": null,
 "nl": null
@@ -13363,6 +14320,25 @@
 "ids": {},
 "latin": null,
 "nl": null
+},
+"Q30178": {
+"also_en": [
+"🪼",
+"jellies",
+"sea jelly"
+],
+"also_nl": [
+"Medusozoa"
+],
+"article_en": "Jellyfish",
+"article_nl": "Kwallen",
+"description": "soft-bodied, aquatic invertebrates",
+"en": "jellyfish",
+"ids": {
+"P1417": "animal/jellyfish"
+},
+"latin": null,
+"nl": "kwallen"
 },
 "Q3032281": {
 "also_en": [],
@@ -13442,6 +14418,17 @@
 "ids": {},
 "latin": null,
 "nl": "speltmeel"
+},
+"Q3066928": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "ground chestnuts",
+"en": "chestnut flour",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q3066930": {
 "also_en": [],
@@ -13591,6 +14578,32 @@
 },
 "latin": null,
 "nl": "guava"
+},
+"Q318367": {
+"also_en": [
+"masticha",
+"mastiha",
+"Mastic gum",
+"Chios gum mastic",
+"Chios tears",
+"Gum mastic",
+"Mastich",
+"Mastiche",
+"Mastix",
+"mastic resin",
+"tears of Chios"
+],
+"also_nl": [],
+"article_en": "Mastic (plant resin)",
+"article_nl": "Mastiek (hars)",
+"description": "resin traditionally obtained from the mastic tree on the island of Chios",
+"en": "mastic",
+"ids": {
+"P1417": "topic/mastic",
+"P8061": "c_330929"
+},
+"latin": null,
+"nl": "mastiek"
 },
 "Q3190226": {
 "also_en": [],
@@ -13802,6 +14815,22 @@
 "latin": null,
 "nl": "aalbes"
 },
+"Q3242685": {
+"also_en": [
+"salted black beans",
+"tochi",
+"fermented black soybeans",
+"Chinese fermented black beans"
+],
+"also_nl": [],
+"article_en": "Douchi",
+"article_nl": null,
+"description": "fermented and salted black soybean",
+"en": "douchi",
+"ids": {},
+"latin": null,
+"nl": "Douchi"
+},
 "Q3246973": {
 "also_en": [
 "black eyed pea",
@@ -13965,6 +14994,19 @@
 "latin": "Sorghum bicolor",
 "nl": "Sorghum"
 },
+"Q3337673": {
+"also_en": [
+"apricot nectar"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "juice made of apricot",
+"en": "apricot juice",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q333877": {
 "also_en": [
 "Carya illinoensis",
@@ -14011,6 +15053,71 @@
 },
 "latin": null,
 "nl": "kokosnoot"
+},
+"Q33495": {
+"also_en": [
+"vanilla",
+"p-hydroxy-m-methoxybenzaldehyde",
+"p-vanillin",
+"4-hydroxy-m-anisaldehyde",
+"3-methoxy-4-hydroxybenzaldehyde",
+"Benzaldehyde, 4-hydroxy-3-methoxy-",
+"2-Methoxy-4-formylphenol",
+"m-Anisaldehyde, 4-hydroxy-",
+"Protocatechualdehyde 3-methyl ether",
+"Lioxin",
+"4-hydroxy-3-methoxy-benzaldehyde",
+"Vanillin (NF)",
+"Vanilline",
+"Vanillin (3-methoxy-4-hydroxy- benzaldehyde)",
+"Oleoresin vanilla",
+"4-Hydroxy-3-methoxybenzaldehyde (ACD/Name 4.0)",
+"Methyl-Protocatechualdehyde",
+"Methylprotcatechuic aldehyde",
+"4-Hydroxy-5-methoxybenzaldehyde",
+"Vanilin",
+"Vanillin sodium salt",
+"M-Methoxy-p-hydroxybenzaldehyde",
+"Zimco",
+"4-Hydroxy-3-methoxybenzaldehyde (vanillin)",
+"3-Methoxy-4-hydroxybenzaldehyde (vanillin)",
+"Oleo-Resins vanilla",
+"Oleo-Resins vanilla-bean",
+"Vanillin (natural)",
+"4-Hydroxy-3-methoxy-Benzaldehyde-5-chlorovanillin",
+"4-hydroxy 3-methoxybenzaldehyde",
+"trans-2-Ethoxy-5-(1-propenyl)phenol",
+"Vanilla oleoresin",
+"Vanillin [usan]",
+"Vanilla oleoresin (vanilla SPP)"
+],
+"also_nl": [
+"vanniline"
+],
+"article_en": "Vanillin",
+"article_nl": "Vanilline",
+"description": "chemical compound",
+"en": "vanillin",
+"ids": {
+"P1417": "science/vanillin"
+},
+"latin": null,
+"nl": "vanilline"
+},
+"Q335016": {
+"also_en": [
+"Tabasco"
+],
+"also_nl": [
+"Tabascosaus"
+],
+"article_en": "Tabasco sauce",
+"article_nl": "Tabasco (saus)",
+"description": "American hot sauce brand",
+"en": "Tabasco sauce",
+"ids": {},
+"latin": null,
+"nl": "Tabasco"
 },
 "Q3360560": {
 "also_en": [
@@ -15121,6 +16228,19 @@
 "latin": null,
 "nl": "agavesiroop"
 },
+"Q3935162": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": null,
+"en": "ricotta salata",
+"ids": {
+"P6767": "03542757"
+},
+"latin": null,
+"nl": null
+},
 "Q3942018": {
 "also_en": [
 "chantarelle"
@@ -15454,6 +16574,38 @@
 },
 "latin": "Salvelinus alpinus",
 "nl": "Trekzalm"
+},
+"Q421873": {
+"also_en": [
+"(2R,3S)-butane-1,2,3,4-tetrol",
+"mesoerythritol",
+"erythro-tetritol",
+"L-erythritol",
+"Tetrahydroxybutane",
+"C*Eridex",
+"L-(-)-Threitol",
+"Butanetetrol",
+"Lichen sugar",
+"Paycite",
+"L-Threitol",
+"Meso-Erythritol",
+"1,2,3,4-Butanetetrol",
+"i-Erythritol",
+"Meso-Eythritol",
+"Erythroglucin",
+"Antierythrite",
+"E968"
+],
+"also_nl": [],
+"article_en": "Erythritol",
+"article_nl": "Erythritol",
+"description": "chemical compound",
+"en": "erythritol",
+"ids": {
+"P628": "E968"
+},
+"latin": null,
+"nl": "erythritol"
 },
 "Q421991": {
 "also_en": [
@@ -16317,6 +17469,17 @@
 "latin": null,
 "nl": null
 },
+"Q47472113": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": null,
+"en": "hazelnut milk",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q47472133": {
 "also_en": [],
 "also_nl": [],
@@ -16390,6 +17553,19 @@
 },
 "latin": "Brassica oleracea var. italica",
 "nl": "broccoli"
+},
+"Q47793": {
+"also_en": [],
+"also_nl": [],
+"article_en": "Tilapia",
+"article_nl": "Tilapia (verzamelnaam)",
+"description": "common name for nearly a hundred species of cichlid fish from the tilapiine cichlid tribe",
+"en": "tilapia",
+"ids": {
+"P1417": "animal/tilapia"
+},
+"latin": null,
+"nl": "Tilapia"
 },
 "Q47859": {
 "also_en": [
@@ -16673,6 +17849,22 @@
 "latin": null,
 "nl": "Bénédictine"
 },
+"Q49951": {
+"also_en": [
+"thymus as food",
+"pancreas as food"
+],
+"also_nl": [],
+"article_en": "Sweetbread",
+"article_nl": "Kalfszwezerik",
+"description": "type of offal",
+"en": "sweetbread",
+"ids": {
+"P1417": "topic/sweetbread"
+},
+"latin": null,
+"nl": "kalfszwezerik"
+},
 "Q500": {
 "also_en": [
 "Citrus limon",
@@ -16819,6 +18011,21 @@
 "ids": {},
 "latin": null,
 "nl": "selderijzout"
+},
+"Q5070208": {
+"also_en": [
+"roo"
+],
+"also_nl": [
+"Canguro"
+],
+"article_en": "Kangaroo",
+"article_nl": "Kangeroe",
+"description": "common name for some marsupials indigenous to Australia in the family Macropodidae",
+"en": "kangaroo",
+"ids": {},
+"latin": null,
+"nl": "kangoeroes"
 },
 "Q507816": {
 "also_en": [
@@ -17232,6 +18439,25 @@
 "latin": null,
 "nl": "Kasseri"
 },
+"Q5339301": {
+"also_en": [
+"squash",
+"Squash"
+],
+"also_nl": [],
+"article_en": "Cucurbita",
+"article_nl": "Cucurbita",
+"description": "genus of plants",
+"en": "Cucurbita",
+"ids": {
+"P1417": "plant/Cucurbita",
+"P685": "3660",
+"P7715": "wfo-4000010008",
+"P846": "2874506"
+},
+"latin": "Cucurbita",
+"nl": "Cucurbita"
+},
 "Q534043": {
 "also_en": [
 "Fontina PDO"
@@ -17379,6 +18605,21 @@
 },
 "latin": null,
 "nl": "vissaus"
+},
+"Q546523": {
+"also_en": [
+"marrow"
+],
+"also_nl": [],
+"article_en": "Bone marrow",
+"article_nl": "Beenmerg",
+"description": "cells and soft materials in the hollow space of long bones",
+"en": "bone marrow",
+"ids": {
+"P1417": "science/bone-marrow"
+},
+"latin": null,
+"nl": "beenmerg"
 },
 "Q5477096": {
 "also_en": [
@@ -17537,6 +18778,20 @@
 "latin": "Capsicum annuum ‘Guajillo’",
 "nl": "Capsicum annuum ‘Guajillo’"
 },
+"Q56292893": {
+"also_en": [
+"brown shrimp flesh",
+"brown shrimp meat"
+],
+"also_nl": [],
+"article_en": "Brown shrimp as food",
+"article_nl": null,
+"description": "flesh from Crangon crangon",
+"en": "brown shrimp as food",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q5641788": {
 "also_en": [],
 "also_nl": [],
@@ -17585,6 +18840,24 @@
 "article_nl": null,
 "description": "preserved food",
 "en": "canned tuna",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q57271754": {
+"also_en": [
+"cassava starch",
+"cassava starch powder",
+"manioc starch",
+"manioc starch powder",
+"tapioca starch",
+"tapioca starch powder"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "ingredient",
+"en": "tapioca starch",
 "ids": {},
 "latin": null,
 "nl": null
@@ -17655,6 +18928,32 @@
 "latin": null,
 "nl": null
 },
+"Q57655562": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "liver of a duck",
+"en": "duck liver",
+"ids": {
+"P6767": "02020136"
+},
+"latin": null,
+"nl": "eendenlever"
+},
+"Q57655614": {
+"also_en": [
+"passionfruit juice"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "natural juice extracted from passion fruit pulp",
+"en": "passion fruit juice",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q57655865": {
 "also_en": [],
 "also_nl": [],
@@ -17662,6 +18961,59 @@
 "article_nl": null,
 "description": "spice made from ground mustard seeds",
 "en": "mustard powder",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q57655975": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "ingredient",
+"en": "rice starch",
+"ids": {
+"P1417": "science/rice-starch"
+},
+"latin": null,
+"nl": null
+},
+"Q57655990": {
+"also_en": [
+"rose flower",
+"Rosae flos"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "edible flower, drug",
+"en": "rose petals",
+"ids": {},
+"latin": null,
+"nl": "rozenblaadjes"
+},
+"Q57656115": {
+"also_en": [
+"soya bean flour"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "type of flour",
+"en": "soy flour",
+"ids": {
+"P1417": "topic/soy-flour"
+},
+"latin": null,
+"nl": null
+},
+"Q57660254": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "ingredient",
+"en": "coconut extract",
 "ids": {},
 "latin": null,
 "nl": null
@@ -18057,6 +19409,17 @@
 "latin": "Capsicum annuum ‘Serrano pepero ’",
 "nl": "Serranopeper"
 },
+"Q618238": {
+"also_en": [],
+"also_nl": [],
+"article_en": "Aperol",
+"article_nl": "Aperol",
+"description": "Italian bitter apéritif made of gentian, rhubarb, and cinchona",
+"en": "Aperol",
+"ids": {},
+"latin": null,
+"nl": "Aperol"
+},
 "Q618322": {
 "also_en": [
 "cider vinegar",
@@ -18357,6 +19720,21 @@
 "latin": "Dysphania ambrosioides",
 "nl": "Dysphania ambrosioides"
 },
+"Q64065384": {
+"also_en": [
+"calf's liver"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "liver of cattle calfs commonly eaten as food by humans",
+"en": "calf liver",
+"ids": {
+"P6767": "03311404"
+},
+"latin": null,
+"nl": null
+},
 "Q641656": {
 "also_en": [
 "paddy straw mushroom",
@@ -18505,6 +19883,19 @@
 "latin": null,
 "nl": "shortbread"
 },
+"Q6534405": {
+"also_en": [
+"matza meal"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "flour made of matzo",
+"en": "matzo meal",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q6540634": {
 "also_en": [
 "Lycopersicon lycopersicum var. cerasiforme",
@@ -18545,6 +19936,17 @@
 },
 "latin": "Lates niloticus",
 "nl": "Nijlbaars"
+},
+"Q65545224": {
+"also_en": [],
+"also_nl": [],
+"article_en": "Fig jam",
+"article_nl": null,
+"description": "jam made from figs",
+"en": "fig jam",
+"ids": {},
+"latin": null,
+"nl": "vijgenjam"
 },
 "Q657032": {
 "also_en": [
@@ -18636,6 +20038,19 @@
 "latin": null,
 "nl": null
 },
+"Q662125": {
+"also_en": [],
+"also_nl": [
+"Vacherin du Haut-Doubs"
+],
+"article_en": "Vacherin Mont d'Or",
+"article_nl": "Vacherin Mont d'Or",
+"description": "Soft cheese made in France and Switzerland",
+"en": "Vacherin Mont-d'Or",
+"ids": {},
+"latin": null,
+"nl": "Vacherin Mont d'Or"
+},
 "Q662490": {
 "also_en": [
 "lace fat",
@@ -18647,6 +20062,72 @@
 "article_nl": null,
 "description": "membrane around food animals' internal organs",
 "en": "caul fat",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q66436578": {
+"also_en": [
+"caperberry"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "fruit of Capparis spinosa",
+"en": "caper berry",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q67187245": {
+"also_en": [
+"boiled ham"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": null,
+"en": "cooked ham",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q67201117": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "Typical ingredient in Thai curry",
+"en": "yellow curry paste",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q67201118": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "Typical ingredient in Thai curry",
+"en": "red curry paste",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q67202802": {
+"also_en": [
+"kaffir lime leaves",
+"lime leaf",
+"lime leaves",
+"kaffir leaf",
+"kaffir leaves",
+"makrut lime leaf"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "leaves of the kaffir lime",
+"en": "kaffir lime leaf",
 "ids": {},
 "latin": null,
 "nl": null
@@ -18666,6 +20147,17 @@
 "latin": null,
 "nl": null
 },
+"Q67210826": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "part of chicken offal",
+"en": "chicken heart",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q67438406": {
 "also_en": [],
 "also_nl": [],
@@ -18673,6 +20165,17 @@
 "article_nl": null,
 "description": "rice used to prepare a risotto dish",
 "en": "risotto rice",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q67441433": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "the breast of a duck",
+"en": "duck breast",
 "ids": {},
 "latin": null,
 "nl": null
@@ -18795,6 +20298,19 @@
 "latin": null,
 "nl": "Pecorino"
 },
+"Q67779578": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "leg of a turkey",
+"en": "turkey leg",
+"ids": {
+"P6767": "00003327"
+},
+"latin": null,
+"nl": null
+},
 "Q67865843": {
 "also_en": [],
 "also_nl": [],
@@ -18805,6 +20321,41 @@
 "ids": {},
 "latin": null,
 "nl": "groene paprika"
+},
+"Q67881839": {
+"also_en": [
+"veal cutlet"
+],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "veal schnitzel",
+"en": "veal escalope",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q67891942": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "conserved peaches in a can",
+"en": "canned peaches",
+"ids": {},
+"latin": null,
+"nl": null
+},
+"Q67995267": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": null,
+"en": "leg of lamb",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q680135": {
 "also_en": [],
@@ -18874,6 +20425,28 @@
 "ids": {},
 "latin": null,
 "nl": "boterboon"
+},
+"Q68190380": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": "fish dish",
+"en": "smoked trout",
+"ids": {},
+"latin": null,
+"nl": "gerookte forel"
+},
+"Q68273992": {
+"also_en": [],
+"also_nl": [],
+"article_en": null,
+"article_nl": null,
+"description": null,
+"en": "smoked eel",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q68431797": {
 "also_en": [],
@@ -18989,6 +20562,19 @@
 },
 "latin": null,
 "nl": "grappa"
+},
+"Q695101": {
+"also_en": [
+"Bismarck herring"
+],
+"also_nl": [],
+"article_en": "Pickled herring",
+"article_nl": "Zure haring",
+"description": "traditional way of preserving herring",
+"en": "pickled herring",
+"ids": {},
+"latin": null,
+"nl": "zure haring"
 },
 "Q696105": {
 "also_en": [],
@@ -19192,6 +20778,17 @@
 "ids": {},
 "latin": null,
 "nl": "mihoen"
+},
+"Q7166384": {
+"also_en": [],
+"also_nl": [],
+"article_en": "Pepper jack cheese",
+"article_nl": null,
+"description": "type of cheese",
+"en": "pepper jack cheese",
+"ids": {},
+"latin": null,
+"nl": null
 },
 "Q7186137": {
 "also_en": [
@@ -19777,6 +21374,23 @@
 "latin": null,
 "nl": "bittertje"
 },
+"Q7533": {
+"also_en": [
+"courgette",
+"baby marrow",
+"Cucurbita pepo var. cylindrica"
+],
+"also_nl": [],
+"article_en": "Zucchini",
+"article_nl": "Courgette",
+"description": "edible summer squash, typically green in colour, vegetable",
+"en": "zucchini",
+"ids": {
+"P1417": "plant/zucchini"
+},
+"latin": "Cucurbita pepo var. cylindrica",
+"nl": "courgette"
+},
 "Q7535": {
 "also_en": [
 "Rheum rhabarbarum",
@@ -20118,6 +21732,21 @@
 },
 "latin": null,
 "nl": "Limburger"
+},
+"Q779839": {
+"also_en": [],
+"also_nl": [
+"Chartreuse (likeur)"
+],
+"article_en": "Chartreuse (liqueur)",
+"article_nl": "Chartreuse (likeur)",
+"description": "brand of liquor",
+"en": "Chartreuse",
+"ids": {
+"P1417": "topic/Chartreuse"
+},
+"latin": null,
+"nl": "Chartreuse"
 },
 "Q780": {
 "also_en": [
@@ -20900,6 +22529,17 @@
 "latin": null,
 "nl": "tzatziki"
 },
+"Q837194": {
+"also_en": [],
+"also_nl": [],
+"article_en": "Demerara (sugar)",
+"article_nl": null,
+"description": null,
+"en": "Demerara sugar",
+"ids": {},
+"latin": null,
+"nl": null
+},
 "Q837480": {
 "also_en": [
 "kholodets"
@@ -21456,6 +23096,32 @@
 "latin": "Citrus ×junos",
 "nl": "Yuzu"
 },
+"Q875262": {
+"also_en": [
+"satsuma",
+"satsuma orange",
+"cold-hardy mandarin",
+"tangerine",
+"naartjie",
+"unshū mikan",
+"Citrus × unshiu"
+],
+"also_nl": [
+"Citrus reticulata 'Satsuma'",
+"Mikan"
+],
+"article_en": "Citrus unshiu",
+"article_nl": "Satsuma (vrucht)",
+"description": "species of plant",
+"en": "Citrus unshiu",
+"ids": {
+"P685": "55188",
+"P7715": "wfo-0000608314",
+"P846": "3837471"
+},
+"latin": "Citrus unshiu",
+"nl": "Satsuma"
+},
 "Q876892": {
 "also_en": [
 "Cucurbita pepo var. clypeata"
@@ -21604,6 +23270,26 @@
 "ids": {},
 "latin": null,
 "nl": "Campari"
+},
+"Q899607": {
+"also_en": [
+"laver",
+"slake"
+],
+"also_nl": [
+"purperwier"
+],
+"article_en": "Porphyra umbilicalis",
+"article_nl": "Porphyra umbilicalis",
+"description": "coldwater seaweed",
+"en": "Porphyra umbilicalis",
+"ids": {
+"P1417": "science/laver",
+"P685": "2786",
+"P846": "5275705"
+},
+"latin": "Porphyra umbilicalis",
+"nl": "Porphyra umbilicalis"
 },
 "Q899882": {
 "also_en": [],
@@ -21886,6 +23572,22 @@
 "latin": null,
 "nl": "sojaolie"
 },
+"Q927860": {
+"also_en": [
+"ink",
+"squid ink"
+],
+"also_nl": [],
+"article_en": "Cephalopod ink",
+"article_nl": null,
+"description": "dark pigment release",
+"en": "cephalopod ink",
+"ids": {
+"P1417": "science/ink-cephalopod-secretion"
+},
+"latin": null,
+"nl": "inktvisinkt"
+},
 "Q927904": {
 "also_en": [
 "Russian fudge"
@@ -21933,6 +23635,24 @@
 },
 "latin": null,
 "nl": "olijfolie"
+},
+"Q93189": {
+"also_en": [
+"eggs",
+"egg",
+"Cooking (Eggs)"
+],
+"also_nl": [],
+"article_en": "Eggs as food",
+"article_nl": "Ei (voeding)",
+"description": "edible animal product",
+"en": "egg as food",
+"ids": {
+"P1417": "topic/egg-food",
+"P6767": "00001274"
+},
+"latin": null,
+"nl": "ei"
 },
 "Q932214": {
 "also_en": [

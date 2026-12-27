@@ -2,6 +2,10 @@
 
 *paddenstoelenpoeder*, spice. 
 
+## What it is
+
+Processed mushrooms. [Wikidata Q1456688](https://www.wikidata.org/wiki/Q1456688)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

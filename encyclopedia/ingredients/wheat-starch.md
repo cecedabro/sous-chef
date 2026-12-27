@@ -2,6 +2,10 @@
 
 *tarwezetmeel*, grain, pasta and bread. 
 
+## What it is
+
+Ingredient. [Wikidata Q18235005](https://www.wikidata.org/wiki/Q18235005)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

@@ -2,6 +2,10 @@
 
 *kokosvlokken*, fruit. 
 
+## What it is
+
+Food ingredient. [Wikipedia](https://en.wikipedia.org/wiki/Grated_coconut) · [Wikidata Q11117594](https://www.wikidata.org/wiki/Q11117594)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

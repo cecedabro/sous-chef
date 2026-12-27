@@ -2,6 +2,10 @@
 
 *kalfsbot*, meat. 
 
+## What it is
+
+Bone of veal. [Wikidata Q107261755](https://www.wikidata.org/wiki/Q107261755)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

@@ -2,6 +2,10 @@
 
 *gedroogde peer*, fruit. 
 
+## What it is
+
+Dried fruit. [Wikidata Q1774262](https://www.wikidata.org/wiki/Q1774262)
+
 ## Safety
 
 - allergen: may contain sulphite

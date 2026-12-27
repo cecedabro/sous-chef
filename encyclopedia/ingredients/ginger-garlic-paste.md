@@ -2,6 +2,10 @@
 
 *gember-knoflookpasta*, vegetable. 
 
+## What it is
+
+Crushed mixture of raw ginger and garlic cloves, used in curries. [Wikipedia](https://en.wikipedia.org/wiki/Ginger_garlic_masala) · [Wikidata Q24236084](https://www.wikidata.org/wiki/Q24236084)
+
 ## Goes with
 
 - **[cashew](../ingredients/cashew.md)**: 3 of our 14 recipes with ginger garlic paste have it, 37.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)

@@ -2,6 +2,10 @@
 
 *jonge kokosnoot*, fruit. 
 
+## What it is
+
+Unripe fruit of the coconut palm primarily consumed for its water. [Wikidata Q138705379](https://www.wikidata.org/wiki/Q138705379)
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.

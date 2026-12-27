@@ -2,6 +2,10 @@
 
 *ei*, dairy and egg. 
 
+## What it is
+
+Edible animal product. [Wikipedia](https://en.wikipedia.org/wiki/Eggs_as_food) · [Nederlands](https://nl.wikipedia.org/wiki/Ei_%28voeding%29) · [Wikidata Q93189](https://www.wikidata.org/wiki/Q93189)
+
 ## What it weighs
 
 decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Egg, raw"); piece: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Egg, raw"); piece small: about 38 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Egg, whole, raw, fresh").
@@ -89,6 +93,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - 1.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Egg, raw"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/egg-food](https://www.britannica.com/topic/egg-food) · [FoodOn 00001274](http://purl.obolibrary.org/obo/FOODON_00001274)
 
 ## Recipes (835)
 

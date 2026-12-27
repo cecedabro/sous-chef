@@ -2,6 +2,10 @@
 
 *cacaomassa*, baking and sweet. 
 
+## What it is
+
+Pure cocoa mass in liquid, semi-liquid, solid or semi-solid form. [Wikipedia](https://en.wikipedia.org/wiki/Chocolate_liquor) · [Nederlands](https://nl.wikipedia.org/wiki/Cacaomassa) · [Wikidata Q1721876](https://www.wikidata.org/wiki/Q1721876)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -57,6 +61,10 @@ Cocoa mass (as-sold; same food).
 | Vitamin K1 | 10 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food S790000. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/chocolate-liquor](https://www.britannica.com/topic/chocolate-liquor)
 
 ## Recipes (8)
 

@@ -2,6 +2,10 @@
 
 *vacherin*, dairy and egg. Family: vacherin → cheese.
 
+## What it is
+
+Soft cheese made in France and Switzerland. [Wikipedia](https://en.wikipedia.org/wiki/Vacherin_Mont_d'Or) · [Nederlands](https://nl.wikipedia.org/wiki/Vacherin_Mont_d'Or) · [Wikidata Q662125](https://www.wikidata.org/wiki/Q662125)
+
 ## What it weighs
 
 decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").

@@ -2,6 +2,10 @@
 
 *suikerbietenstroop*, baking and sweet. 
 
+## What it is
+
+Sugar syrup. [Nederlands](https://nl.wikipedia.org/wiki/Bietenstroop) · [Wikidata Q115166341](https://www.wikidata.org/wiki/Q115166341)
+
 ## Diet
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

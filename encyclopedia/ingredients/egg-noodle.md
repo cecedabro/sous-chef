@@ -2,6 +2,10 @@
 
 *eiermie*, grain, pasta and bread. 
 
+## What it is
+
+[Wikidata Q116506414](https://www.wikidata.org/wiki/Q116506414)
+
 ## What it weighs
 
 decilitre: about 16.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Noodles, egg, dry, enriched").

@@ -2,6 +2,10 @@
 
 *kangoeroe*, meat. 
 
+## What it is
+
+Common name for some marsupials indigenous to Australia in the family Macropodidae. [Wikipedia](https://en.wikipedia.org/wiki/Kangaroo) · [Nederlands](https://nl.wikipedia.org/wiki/Kangeroe) · [Wikidata Q5070208](https://www.wikidata.org/wiki/Q5070208)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

@@ -2,6 +2,10 @@
 
 *raapstelen*, vegetable. 
 
+## What it is
+
+Leafy vegetable from Brassica rapa subsp. rapa. [Wikidata Q103813191](https://www.wikidata.org/wiki/Q103813191)
+
 ## What it weighs
 
 decilitre chopped: about 23.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Turnip greens, raw").

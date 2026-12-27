@@ -2,6 +2,10 @@
 
 *bergamot*, fruit. 
 
+## What it is
+
+Fruit. [Wikidata Q12360268](https://www.wikidata.org/wiki/Q12360268)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

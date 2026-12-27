@@ -2,6 +2,10 @@
 
 *winterpompoen*, vegetable. 
 
+## What it is
+
+Genus of plants. Latin: *Cucurbita*. [Wikipedia](https://en.wikipedia.org/wiki/Cucurbita) · [Nederlands](https://nl.wikipedia.org/wiki/Cucurbita) · [Wikidata Q5339301](https://www.wikidata.org/wiki/Q5339301)
+
 ## Goes with
 
 - **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 7 recipes with squash have it, 75.7 times as often as by chance
@@ -51,6 +55,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Squash, all types, raw"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/Cucurbita](https://www.britannica.com/plant/Cucurbita) · [GBIF 2874506](https://www.gbif.org/species/2874506) · [NCBI taxonomy 3660](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3660) · [World Flora Online wfo-4000010008](https://www.worldfloraonline.org/taxon/wfo-4000010008)
 
 ## Recipes (7)
 

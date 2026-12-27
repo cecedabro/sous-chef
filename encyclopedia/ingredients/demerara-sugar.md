@@ -2,6 +2,10 @@
 
 *demerarasuiker*, baking and sweet. Family: demerara sugar → cane sugar.
 
+## What it is
+
+[Wikipedia](https://en.wikipedia.org/wiki/Demerara_%28sugar%29) · [Wikidata Q837194](https://www.wikidata.org/wiki/Q837194)
+
 ## What it weighs
 
 decilitre: about 93.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sugar, turbinado").

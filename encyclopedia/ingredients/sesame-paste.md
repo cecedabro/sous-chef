@@ -2,6 +2,10 @@
 
 *chinese sesampasta*, nut and seed. 
 
+## What it is
+
+Condiment made from toasted ground hulled sesame paste. [Wikipedia](https://en.wikipedia.org/wiki/Tahini) · [Nederlands](https://nl.wikipedia.org/wiki/Tahin) · [Wikidata Q383389](https://www.wikidata.org/wiki/Q383389)
+
 ## What it weighs
 
 tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sesame paste, tahini"); decilitre: about 108.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Seeds, sesame butter, paste").
@@ -51,6 +55,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - 2.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tahini (sesame paste)"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/tahini](https://www.britannica.com/topic/tahini)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,6 +2,10 @@
 
 *madame jeanette*, vegetable. Family: madame jeanette → chili pepper.
 
+## What it is
+
+Chili pepper, originally from Suriname. [Wikipedia](https://en.wikipedia.org/wiki/Madame_Jeanette) · [Nederlands](https://nl.wikipedia.org/wiki/Madame_Jeanette_%28peper%29) · [Wikidata Q13586627](https://www.wikidata.org/wiki/Q13586627)
+
 ## What it weighs
 
 decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").

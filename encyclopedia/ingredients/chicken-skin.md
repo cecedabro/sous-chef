@@ -2,6 +2,10 @@
 
 *kippenvel*, meat. 
 
+## What it is
+
+Skin of a chicken. [Wikidata Q28806146](https://www.wikidata.org/wiki/Q28806146)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

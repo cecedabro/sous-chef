@@ -2,6 +2,10 @@
 
 *bruine basterdsuiker*, baking and sweet. 
 
+## What it is
+
+Sucrose sugar product with a distinctive brown color. [Wikipedia](https://en.wikipedia.org/wiki/Brown_sugar) · [Nederlands](https://nl.wikipedia.org/wiki/Basterdsuiker) · [Wikidata Q11190742](https://www.wikidata.org/wiki/Q11190742)
+
 ## What it weighs
 
 tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, brown"); decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, brown"); decilitre unpacked: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sugars, brown"); decilitre packed: about 93 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sugars, brown").
@@ -92,6 +96,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sugar, brown"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/brown-sugar](https://www.britannica.com/topic/brown-sugar)
 
 ## Recipes (207)
 

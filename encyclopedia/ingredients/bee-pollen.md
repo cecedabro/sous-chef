@@ -2,6 +2,10 @@
 
 *stuifmeel*, baking and sweet. 
 
+## What it is
+
+Fermented pollen. [Wikipedia](https://en.wikipedia.org/wiki/Bee_pollen) · [Nederlands](https://nl.wikipedia.org/wiki/Bijenbrood) · [Wikidata Q169822](https://www.wikidata.org/wiki/Q169822)
+
 ## Nutrition per 100 g
 
 Pollen, fresh (raw; same food).

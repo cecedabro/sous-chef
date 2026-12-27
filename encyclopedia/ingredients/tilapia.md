@@ -2,6 +2,10 @@
 
 *tilapia*, fish. Family: tilapia → fish.
 
+## What it is
+
+Common name for nearly a hundred species of cichlid fish from the tilapiine cichlid tribe. [Wikipedia](https://en.wikipedia.org/wiki/Tilapia) · [Nederlands](https://nl.wikipedia.org/wiki/Tilapia_%28verzamelnaam%29) · [Wikidata Q47793](https://www.wikidata.org/wiki/Q47793)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -66,6 +70,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - 18.5 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Tilapia"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/tilapia](https://www.britannica.com/animal/tilapia)
 
 ## Recipes (5)
 

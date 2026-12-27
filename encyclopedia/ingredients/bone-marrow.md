@@ -2,6 +2,10 @@
 
 *beenmerg*, meat. 
 
+## What it is
+
+Cells and soft materials in the hollow space of long bones. [Wikipedia](https://en.wikipedia.org/wiki/Bone_marrow) · [Nederlands](https://nl.wikipedia.org/wiki/Beenmerg) · [Wikidata Q546523](https://www.wikidata.org/wiki/Q546523)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -33,6 +37,10 @@ Beef marrow, raw (raw; same food).
 | Vitamin K1 | 1 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food U205300. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica science/bone-marrow](https://www.britannica.com/science/bone-marrow)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

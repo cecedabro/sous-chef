@@ -2,6 +2,10 @@
 
 *hollandse garnaal*, fish. Family: brown shrimp → shrimp.
 
+## What it is
+
+Flesh from Crangon crangon. [Wikipedia](https://en.wikipedia.org/wiki/Brown_shrimp_as_food) · [Wikidata Q56292893](https://www.wikidata.org/wiki/Q56292893)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

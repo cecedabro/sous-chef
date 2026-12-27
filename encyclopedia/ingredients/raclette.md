@@ -2,6 +2,10 @@
 
 *raclettekaas*, dairy and egg. Family: raclette → cheese.
 
+## What it is
+
+Semi-hard cheese. [Wikipedia](https://en.wikipedia.org/wiki/Raclette_du_Valais) · [Wikidata Q12901724](https://www.wikidata.org/wiki/Q12901724)
+
 ## What it weighs
 
 slice: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, Raclette"); decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").

@@ -2,6 +2,10 @@
 
 *rijstzetmeel*, grain, pasta and bread. 
 
+## What it is
+
+Ingredient. [Wikidata Q57655975](https://www.wikidata.org/wiki/Q57655975)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -21,6 +25,10 @@ Rice starch (as-sold; same food).
 | Vitamin E | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 96781. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica science/rice-starch](https://www.britannica.com/science/rice-starch)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

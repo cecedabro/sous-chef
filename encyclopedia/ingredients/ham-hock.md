@@ -2,6 +2,10 @@
 
 *varkensschenkel*, meat. Family: ham hock → pork.
 
+## What it is
+
+Joint on the hog's leg. [Wikipedia](https://en.wikipedia.org/wiki/Ham_hock) · [Wikidata Q153976](https://www.wikidata.org/wiki/Q153976)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

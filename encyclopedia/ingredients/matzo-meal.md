@@ -2,6 +2,10 @@
 
 *matzemeel*, grain, pasta and bread. 
 
+## What it is
+
+Flour made of matzo. [Wikidata Q6534405](https://www.wikidata.org/wiki/Q6534405)
+
 ## Safety
 
 - allergen: contains gluten

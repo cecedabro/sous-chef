@@ -2,6 +2,10 @@
 
 *kalfsschnitzel*, meat. Family: veal escalope → veal.
 
+## What it is
+
+Veal schnitzel. [Wikidata Q67881839](https://www.wikidata.org/wiki/Q67881839)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

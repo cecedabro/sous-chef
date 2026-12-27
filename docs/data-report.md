@@ -9,17 +9,17 @@
 | ingredients | 1,732 |  |
 | with a nutrition profile of their own | 1,215 | 70% |
 | with a weight for a piece or a spoon | 533 | 31% |
-| with a number in Wikidata | 1,311 | 76% |
-| with numbers in other databases | 770 | 44% |
+| with a number in Wikidata | 1,436 | 83% |
+| with numbers in other databases | 810 | 47% |
 | with a page in the open cookbook | 366 | 21% |
 | with something that can replace it | 49 | 3% |
 | in the season calendar | 25 |  |
-| on the list of EFSA | 92 |  |
+| on the list of EFSA | 93 |  |
 | with a footprint | 540 | 31% |
 | with a measured taste | 134 | 8% |
 | with vegan or vegetarian known | 1,277 | 74% |
 | recipes | 4,269 |  |
-| claims with a source | 12,839 |  |
+| claims with a source | 13,026 |  |
 
 Of the 36,891 ingredient lines in the recipes we understand 87% with confidence.
 
@@ -70,7 +70,7 @@ Nothing.
 
 **No weight:** water (1089), tomato-paste (160), stock (137), beef (136), oregano (134), bacon (133), stock-cube (124), ground-beef (123), white-wine (91), mixed-meat (86), fish (74), mixed-herbs (65), shrimp (65), chocolate (63), mozzarella (63), pork (63), yeast (62), seasoned-salt (58), ham (57), mixed-vegetables (57), self-rising-flour (55), tomato-sauce (55), ice (53), chocolate-chips (52), allspice (51), dijon-mustard (51), smoked-paprika (49), mixed-nuts (46), hard-boiled-egg (45), barbecue-rub (43).
 
-**No wikidata number:** egg (856), brown-sugar (213), mixed-meat (86), dry-yeast (77), mixed-herbs (65), chile-flakes (62), red-chili-pepper (55), smoked-paprika (49), barbecue-rub (43), ground-crayfish (41), zucchini (37), desiccated-coconut (35), lamb (34), sweet-soy-sauce (31), hamburger-bun (23), tabasco (20), ginger-paste (18), mixed-minced-meat (17), bacon-fat (15), sliced-almond (15), corn-flour (14), ginger-garlic-paste (14), hot-dog (13), chipotle-powder (12), endive (12), locust-bean (12), squash (12), chipotle-in-adobo (11), kaffir-lime-leaf (11), stewing-beef (11).
+**No wikidata number:** mixed-meat (86), dry-yeast (77), mixed-herbs (65), chile-flakes (62), red-chili-pepper (55), smoked-paprika (49), barbecue-rub (43), ground-crayfish (41), lamb (34), sweet-soy-sauce (31), ginger-paste (18), mixed-minced-meat (17), bacon-fat (15), sliced-almond (15), hot-dog (13), chipotle-powder (12), endive (12), chipotle-in-adobo (11), stewing-beef (11), adobo-sauce (10), brown-bean (10), whipped-topping (10), yellow-bell-pepper (10), chana-dal (8), dried-red-chili (8), fresh-yeast (8), mixed-berries (8), sultana (8), apricot-jam (7), bourbon (7).
 
 ## Numbers to look at
 

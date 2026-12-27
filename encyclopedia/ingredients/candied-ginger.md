@@ -2,6 +2,10 @@
 
 *gekonfijte gember*, fruit. 
 
+## What it is
+
+Fresh ginger root sliced, boiled until tender, and cooked in a sugar syrup before being coated in coarse sugar. [Wikidata Q141483840](https://www.wikidata.org/wiki/Q141483840)
+
 ## Goes with
 
 - **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

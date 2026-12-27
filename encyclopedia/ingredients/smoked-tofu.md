@@ -2,6 +2,10 @@
 
 *gerookte tofoe*, plant protein and pulse. Family: smoked tofu → tofu.
 
+## What it is
+
+Food. [Wikidata Q10403757](https://www.wikidata.org/wiki/Q10403757)
+
 ## What it weighs
 
 decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tofu").

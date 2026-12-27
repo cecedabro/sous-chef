@@ -2,6 +2,10 @@
 
 *tabasco*, sauce and condiment. Family: tabasco → hot sauce.
 
+## What it is
+
+American hot sauce brand. [Wikipedia](https://en.wikipedia.org/wiki/Tabasco_sauce) · [Nederlands](https://nl.wikipedia.org/wiki/Tabasco_%28saus%29) · [Wikidata Q335016](https://www.wikidata.org/wiki/Q335016)
+
 ## What it weighs
 
 decilitre: about 95.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sauce, ready-to-serve, pepper, TABASCO").

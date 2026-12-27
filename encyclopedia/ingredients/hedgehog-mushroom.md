@@ -2,6 +2,10 @@
 
 *stekelzwam*, vegetable. Family: hedgehog mushroom → mushroom.
 
+## What it is
+
+Species of fungus. Latin: *Hydnum repandum*. [Wikipedia](https://en.wikipedia.org/wiki/Hydnum_repandum) · [Nederlands](https://nl.wikipedia.org/wiki/Gele_stekelzwam) · [Wikidata Q13684](https://www.wikidata.org/wiki/Q13684)
+
 ## What it weighs
 
 decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece large: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece medium: about 18 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); slice: about 6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece small: about 10 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw").
@@ -43,6 +47,10 @@ Mushroom, all types, raw (raw; borrowed from mushroom).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20010. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 2554716](https://www.gbif.org/species/2554716) · [NCBI taxonomy 68759](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=68759)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

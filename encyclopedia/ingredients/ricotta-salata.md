@@ -2,6 +2,10 @@
 
 *ricotta salata*, dairy and egg. Family: ricotta salata → cheese.
 
+## What it is
+
+[Wikidata Q3935162](https://www.wikidata.org/wiki/Q3935162)
+
 ## What it weighs
 
 decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
@@ -45,6 +49,10 @@ Cheese (average) (as-sold; borrowed from cheese).
 | Vitamin E | 0.55 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12999. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[FoodOn 03542757](http://purl.obolibrary.org/obo/FOODON_03542757)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

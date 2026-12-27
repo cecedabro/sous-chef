@@ -2,6 +2,10 @@
 
 *tapiocameel*, grain, pasta and bread. 
 
+## What it is
+
+Ingredient. [Wikidata Q57271754](https://www.wikidata.org/wiki/Q57271754)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

@@ -2,6 +2,10 @@
 
 *ingelegde gember*, vegetable. 
 
+## What it is
+
+Thinly sliced young ginger marinated in a solution of sugar and vinegar, usually served with sushi. [Wikipedia](https://en.wikipedia.org/wiki/Gari_%28ginger%29) · [Wikidata Q1494260](https://www.wikidata.org/wiki/Q1494260)
+
 ## Nutrition per 100 g
 
 Sushi ginger (Gari) canned (tinned; same food).

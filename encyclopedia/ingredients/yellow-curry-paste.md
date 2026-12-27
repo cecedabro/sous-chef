@@ -2,6 +2,10 @@
 
 *gele currypasta*, sauce and condiment. Family: yellow curry paste → curry paste.
 
+## What it is
+
+Typical ingredient in Thai curry. [Wikidata Q67201117](https://www.wikidata.org/wiki/Q67201117)
+
 ## What it weighs
 
 tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Curry paste"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Curry paste").

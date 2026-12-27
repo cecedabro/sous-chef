@@ -2,6 +2,10 @@
 
 *eendenborst*, meat. Family: duck breast → duck.
 
+## What it is
+
+The breast of a duck. [Wikidata Q67441433](https://www.wikidata.org/wiki/Q67441433)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

@@ -2,6 +2,10 @@
 
 *maïsmeel*, grain, pasta and bread. 
 
+## What it is
+
+Flour made from dried maize (corn). [Wikipedia](https://en.wikipedia.org/wiki/Maize_flour) · [Wikidata Q110184114](https://www.wikidata.org/wiki/Q110184114)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

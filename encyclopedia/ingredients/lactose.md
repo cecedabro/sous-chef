@@ -2,6 +2,10 @@
 
 *lactose*, baking and sweet. 
 
+## What it is
+
+Chemical compound. [Wikipedia](https://en.wikipedia.org/wiki/Lactose) · [Nederlands](https://nl.wikipedia.org/wiki/Lactose) · [Wikidata Q127900](https://www.wikidata.org/wiki/Q127900)
+
 ## Diet
 
 vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -37,6 +41,10 @@ Lactose (as-sold; same food).
 | Vitamin E | 0 mg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food S116000. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica science/lactose](https://www.britannica.com/science/lactose)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

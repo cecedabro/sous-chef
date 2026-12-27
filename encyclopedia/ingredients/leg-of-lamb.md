@@ -2,6 +2,10 @@
 
 *lamsbout*, meat. Family: leg of lamb → lamb.
 
+## What it is
+
+[Wikidata Q67995267](https://www.wikidata.org/wiki/Q67995267)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

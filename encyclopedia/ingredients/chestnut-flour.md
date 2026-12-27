@@ -2,6 +2,10 @@
 
 *kastanjemeel*, grain, pasta and bread. 
 
+## What it is
+
+Ground chestnuts. [Wikidata Q3066928](https://www.wikidata.org/wiki/Q3066928)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

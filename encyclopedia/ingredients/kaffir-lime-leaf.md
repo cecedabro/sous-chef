@@ -2,6 +2,10 @@
 
 *limoenblad*, fruit. 
 
+## What it is
+
+Leaves of the kaffir lime. [Wikidata Q67202802](https://www.wikidata.org/wiki/Q67202802)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

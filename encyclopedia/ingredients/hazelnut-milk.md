@@ -2,6 +2,10 @@
 
 *hazelnootmelk*, drink and liquid. 
 
+## What it is
+
+[Wikidata Q47472113](https://www.wikidata.org/wiki/Q47472113)
+
 ## Safety
 
 - allergen: contains nut

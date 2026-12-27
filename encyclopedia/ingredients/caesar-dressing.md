@@ -2,6 +2,10 @@
 
 *caesardressing*, sauce and condiment. Family: caesar dressing → salad dressing.
 
+## What it is
+
+Type of dressing associated with Caesar salads. [Wikipedia](https://en.wikipedia.org/wiki/Caesar_dressing) · [Wikidata Q141281410](https://www.wikidata.org/wiki/Q141281410)
+
 ## What it weighs
 
 tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Caesar dressing").

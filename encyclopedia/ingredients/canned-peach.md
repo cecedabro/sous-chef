@@ -2,6 +2,10 @@
 
 *perzik in blik*, fruit. 
 
+## What it is
+
+Conserved peaches in a can. [Wikidata Q67891942](https://www.wikidata.org/wiki/Q67891942)
+
 ## Nutrition per 100 g
 
 Peaches, canned, in syrup (tinned; same food).

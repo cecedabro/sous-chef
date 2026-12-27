@@ -2,6 +2,10 @@
 
 *waterkastanje*, vegetable. 
 
+## What it is
+
+Corm of Eleocharis dulcis used as a vegetable. [Wikidata Q104820889](https://www.wikidata.org/wiki/Q104820889)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

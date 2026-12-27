@@ -2,6 +2,10 @@
 
 *witte perzik*, fruit. Family: white peach → peach.
 
+## What it is
+
+Type of peach fruit. [Wikidata Q138867136](https://www.wikidata.org/wiki/Q138867136)
+
 ## What it weighs
 
 piece: about 150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Peach, raw").

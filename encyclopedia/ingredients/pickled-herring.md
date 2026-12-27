@@ -2,6 +2,10 @@
 
 *zure haring*, fish. Family: pickled herring → herring → fish.
 
+## What it is
+
+Traditional way of preserving herring. [Wikipedia](https://en.wikipedia.org/wiki/Pickled_herring) · [Nederlands](https://nl.wikipedia.org/wiki/Zure_haring) · [Wikidata Q695101](https://www.wikidata.org/wiki/Q695101)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

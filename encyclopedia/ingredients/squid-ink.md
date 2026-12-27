@@ -2,6 +2,10 @@
 
 *inktvisinkt*, fish. 
 
+## What it is
+
+Dark pigment release. [Wikipedia](https://en.wikipedia.org/wiki/Cephalopod_ink) · [Wikidata Q927860](https://www.wikidata.org/wiki/Q927860)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -18,6 +22,10 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
+
+## The same in other databases
+
+[Britannica science/ink-cephalopod-secretion](https://www.britannica.com/science/ink-cephalopod-secretion)
 
 ## Recipes (1)
 

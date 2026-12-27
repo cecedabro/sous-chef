@@ -2,6 +2,10 @@
 
 *wit maanzaad*, spice. Family: white poppy seed → poppy seed.
 
+## What it is
+
+Cultivar of opium poppy with white seed. [Wikidata Q110611303](https://www.wikidata.org/wiki/Q110611303)
+
 ## What it weighs
 
 teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Poppy seeds"); decilitre: about 56.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, poppy seed").

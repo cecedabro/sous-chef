@@ -2,6 +2,10 @@
 
 *hamburgerbroodje*, grain, pasta and bread. 
 
+## What it is
+
+Usually round sweet loaf of bread mostly used for burgers. [Wikidata Q117234715](https://www.wikidata.org/wiki/Q117234715)
+
 ## What it weighs
 
 piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Hamburger bun").

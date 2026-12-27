@@ -2,6 +2,10 @@
 
 *kabeljauwlever*, fish. 
 
+## What it is
+
+Fish-based food. [Wikidata Q2677318](https://www.wikidata.org/wiki/Q2677318)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

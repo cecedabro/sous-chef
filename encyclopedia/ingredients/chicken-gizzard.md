@@ -2,6 +2,10 @@
 
 *kippenmaag*, meat. 
 
+## What it is
+
+Offal. [Wikidata Q104664167](https://www.wikidata.org/wiki/Q104664167)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

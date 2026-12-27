@@ -2,6 +2,10 @@
 
 *glazuur*, baking and sweet. 
 
+## What it is
+
+Glaze used on cookies or cakes. [Wikipedia](https://en.wikipedia.org/wiki/Icing_%28food%29) · [Nederlands](https://nl.wikipedia.org/wiki/Glazuur_%28gebak%29) · [Wikidata Q29437](https://www.wikidata.org/wiki/Q29437)
+
 ## What it weighs
 
 tablespoon: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Frosting"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Frosting").

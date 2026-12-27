@@ -2,6 +2,10 @@
 
 *gianduja*, baking and sweet. Family: gianduja → chocolate.
 
+## What it is
+
+Confection made of chocolate and hazelnut. [Wikipedia](https://en.wikipedia.org/wiki/Gianduja_%28chocolate%29) · [Wikidata Q2270630](https://www.wikidata.org/wiki/Q2270630)
+
 ## Diet
 
 vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

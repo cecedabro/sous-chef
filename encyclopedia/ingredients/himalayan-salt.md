@@ -2,6 +2,10 @@
 
 *himalayazout*, spice. Family: himalayan salt → salt.
 
+## What it is
+
+Halite from Pakistan. [Wikipedia](https://en.wikipedia.org/wiki/Himalayan_salt) · [Wikidata Q1790817](https://www.wikidata.org/wiki/Q1790817)
+
 ## What it weighs
 
 decilitre: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Salt, sea"); teaspoon: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Salt, sea").

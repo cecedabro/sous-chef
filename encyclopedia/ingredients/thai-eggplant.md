@@ -2,6 +2,10 @@
 
 *thaise aubergine*, vegetable. Family: thai eggplant → eggplant.
 
+## What it is
+
+[Wikipedia](https://en.wikipedia.org/wiki/Thai_eggplant) · [Wikidata Q18145983](https://www.wikidata.org/wiki/Q18145983)
+
 ## What it weighs
 
 decilitre cubes: about 34.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Eggplant, raw").

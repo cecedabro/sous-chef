@@ -2,6 +2,10 @@
 
 *sushiazijn*, sauce and condiment. Family: sushi vinegar → rice vinegar → vinegar.
 
+## What it is
+
+[Wikidata Q131572680](https://www.wikidata.org/wiki/Q131572680)
+
 ## What it weighs
 
 teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %"); tablespoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %").

@@ -2,6 +2,10 @@
 
 *sojameel*, plant protein and pulse. 
 
+## What it is
+
+Type of flour. [Wikidata Q57656115](https://www.wikidata.org/wiki/Q57656115)
+
 ## What it weighs
 
 tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Soy flour"); decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Soy flour").
@@ -62,6 +66,10 @@ Soy flour (as-sold; same food).
 | Vitamin E | 4.3 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.087. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/soy-flour](https://www.britannica.com/topic/soy-flour)
 
 ## Recipes (1)
 

@@ -2,6 +2,10 @@
 
 *hennepzaad*, nut and seed. 
 
+## What it is
+
+Seed from the hemp plant. [Wikipedia](https://en.wikipedia.org/wiki/Hemp_seed) · [Wikidata Q117231920](https://www.wikidata.org/wiki/Q117231920)
+
 ## What it weighs
 
 decilitre: about 67.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Seeds, hemp seed, hulled").

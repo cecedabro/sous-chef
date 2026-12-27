@@ -2,6 +2,10 @@
 
 *gerookte paling*, fish. Family: smoked eel → smoked fish.
 
+## What it is
+
+[Wikidata Q68273992](https://www.wikidata.org/wiki/Q68273992)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

@@ -2,6 +2,10 @@
 
 *abrikozennectar*, drink and liquid. 
 
+## What it is
+
+Juice made of apricot. [Wikidata Q3337673](https://www.wikidata.org/wiki/Q3337673)
+
 ## Nutrition per 100 g
 
 Apricot nectar (as-sold; same food).

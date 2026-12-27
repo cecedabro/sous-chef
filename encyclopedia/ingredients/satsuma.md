@@ -2,6 +2,10 @@
 
 *satsuma*, fruit. Family: satsuma → mandarin.
 
+## What it is
+
+Species of plant. Latin: *Citrus unshiu*. [Wikipedia](https://en.wikipedia.org/wiki/Citrus_unshiu) · [Nederlands](https://nl.wikipedia.org/wiki/Satsuma_%28vrucht%29) · [Wikidata Q875262](https://www.wikidata.org/wiki/Q875262)
+
 ## Nutrition per 100 g
 
 Mandarin raw (raw; borrowed from mandarin).
@@ -35,6 +39,10 @@ Mandarin raw (raw; borrowed from mandarin).
 | Vitamin K1 | 0.1 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F606100. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 3837471](https://www.gbif.org/species/3837471) · [NCBI taxonomy 55188](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=55188) · [World Flora Online wfo-0000608314](https://www.worldfloraonline.org/taxon/wfo-0000608314)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

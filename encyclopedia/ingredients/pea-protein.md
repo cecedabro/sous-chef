@@ -2,6 +2,10 @@
 
 *erwteneiwit*, plant protein and pulse. 
 
+## What it is
+
+Dietary proteins from the seeds of Pisum Sativum. [Wikidata Q113996320](https://www.wikidata.org/wiki/Q113996320)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

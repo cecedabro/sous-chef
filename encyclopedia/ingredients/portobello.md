@@ -2,6 +2,10 @@
 
 *portobello*, vegetable. Family: portobello → mushroom.
 
+## What it is
+
+Species of fungus. Latin: *Agaricus bisporus*. [Wikipedia](https://en.wikipedia.org/wiki/Agaricus_bisporus) · [Nederlands](https://nl.wikipedia.org/wiki/Champignon) · [Wikidata Q227690](https://www.wikidata.org/wiki/Q227690)
+
 ## What it weighs
 
 decilitre diced: about 36.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, portabella, raw"); piece: about 84 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, portabella, raw"); decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece large: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece medium: about 18 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); slice: about 6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece small: about 10 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw").
@@ -52,6 +56,10 @@ Mushrooms, portabella, raw (raw; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169255. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 5243447](https://www.gbif.org/species/5243447) · [NCBI taxonomy 5341](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5341)
 
 ## Recipes (4)
 

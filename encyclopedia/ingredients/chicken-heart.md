@@ -2,6 +2,10 @@
 
 *kippenhart*, meat. 
 
+## What it is
+
+Part of chicken offal. [Wikidata Q67210826](https://www.wikidata.org/wiki/Q67210826)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

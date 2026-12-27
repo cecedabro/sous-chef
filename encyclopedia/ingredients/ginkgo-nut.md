@@ -2,6 +2,10 @@
 
 *ginkgonoot*, nut and seed. 
 
+## What it is
+
+Seed from the ginkgo tree. [Wikipedia](https://en.wikipedia.org/wiki/Ginkgo_nut) · [Wikidata Q21167341](https://www.wikidata.org/wiki/Q21167341)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

@@ -2,6 +2,10 @@
 
 *wensleydale*, dairy and egg. Family: wensleydale → cheese.
 
+## What it is
+
+English cheese. [Wikipedia](https://en.wikipedia.org/wiki/Wensleydale_cheese) · [Nederlands](https://nl.wikipedia.org/wiki/Yorkshire_Wensleydale) · [Wikidata Q1972540](https://www.wikidata.org/wiki/Q1972540)
+
 ## What it weighs
 
 decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").

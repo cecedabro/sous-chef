@@ -2,6 +2,10 @@
 
 *gele spliterwt*, plant protein and pulse. Family: yellow split pea → split pea.
 
+## What it is
+
+The dried and split seed of Pisum sativum. [Wikipedia](https://en.wikipedia.org/wiki/Split_pea) · [Wikidata Q2265406](https://www.wikidata.org/wiki/Q2265406)
+
 ## What it weighs
 
 decilitre: about 82.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peas, green, split, mature seeds, raw").

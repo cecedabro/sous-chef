@@ -2,6 +2,10 @@
 
 *tomatenpoeder*, spice. 
 
+## What it is
+
+Ground dried tomato. [Wikidata Q106922495](https://www.wikidata.org/wiki/Q106922495)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
