@@ -110,6 +110,10 @@ Collected 2026-12-25. The **Read** column says how far I got, because it matters
 | G6 | [Are recipes protected by copyright?](https://copyrightalliance.org/are-recipes-cookbooks-protected-by-copyright/) | Search | US view; Dutch and EU rules not checked |
 | G7 | `cecedabro/local-ai-agent`: `docs/CLEAR-SOURCE.md`, `docs/DECISIONS.md` | Full (partly) | Hardware limits, and a working "the app enforces it" design |
 
+## H. Weekly goals
+
+All sources, with the page of each number: [knowledge/weekly-goals.yaml](../knowledge/weekly-goals.yaml), read on 27 December 2026.
+
 Sources not cited in the reports (E3, E6, E9, E12, E13, E15, F12, F13, F14, G2, G4) were background reading.
 
 The texts in the catalogue have their own source list in [catalogue/README.md](../catalogue/README.md).
@@ -121,3 +125,4 @@ The texts in the catalogue have their own source list in [catalogue/README.md](.
 - An AI cooking test scored by professional chefs who cooked the food.
 - An official Dutch core temperature for chicken that I could open and read.
 - Anything measuring whether giving a model "chef thinking steps" makes food taste better.
+- An official Dutch or European number for protein when you train a lot. The Health Council says it may be higher, and leaves it open.
