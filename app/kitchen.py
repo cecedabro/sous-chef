@@ -69,6 +69,13 @@ class Kitchen:
         """ingredient -> Item, without what is gone"""
         q = 'SELECT ingredient, level, place, date, date_kind FROM event WHERE id IN (SELECT max(id) FROM event WHERE undone = 0 GROUP BY ingredient) ORDER BY id'
         return {r[0]: Item(*r) for r in self.db.execute(q) if r[1] != 'gone'}
+    def frozen_since(self):
+        """{ingredient: the day it went into the freezer}, for what is in there now. Taking a part out does not start again."""
+        since = {}
+        for i, level, place, at in self.db.execute('SELECT ingredient, level, place, at FROM event WHERE undone = 0 ORDER BY id'):
+            if level == 'gone' or place != 'freezer': since.pop(i, None)
+            else: since.setdefault(i, dt.date.fromisoformat(at[:10]))
+        return since
     def _batch(self): return max(self.db.execute('SELECT max((SELECT coalesce(max(batch), 0) FROM event), (SELECT coalesce(max(batch), 0) FROM meal))').fetchone()[0], self.get('leftovers_before', {}).get('batch', 0)) + 1
     def set_leftovers(self, some, batch=None):
         """The portions in the fridge. What was there before is kept, for undo."""

@@ -133,5 +133,20 @@ class Honest(unittest.TestCase):
                 self.assertIn(flat(x), body, r['file'])
 
 
+class Freezer(unittest.TestCase):
+    def test_what_is_in_there_for_months(self):
+        import datetime as dt
+        kitchen, _, web = app()
+        kitchen.put('salmon', place='freezer')
+        kitchen.put('pea', place='freezer')
+        self.assertNotIn('3 months', web.get('/').text)
+        kitchen.db.execute("UPDATE event SET at = '2020-01-01T10:00:00' WHERE ingredient = 'salmon'")
+        kitchen.put('salmon', 'low', 'freezer')                             # a part of it used: still the old one
+        self.assertEqual(kitchen.frozen_since()['salmon'], dt.date(2020, 1, 1))
+        self.assertIn('More than 3 months in the freezer', web.get('/').text)
+        kitchen.put('salmon', 'gone', 'freezer')
+        self.assertNotIn('salmon', kitchen.frozen_since())
+
+
 if __name__ == '__main__':
     unittest.main()

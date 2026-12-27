@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from 'parts.html' import pic, dish, three with context %}
+{% extends 'base.html' %}{% from 'parts.html' import pic, dish, out, three with context %}
 {% macro due(days) %}{{ 'date passed' if days < 0 else 'today' if days == 0 else 'tomorrow' if days == 1 else days ~ ' days' }}{% endmacro %}
 {% block main %}
 <h1>Your kitchen</h1>
@@ -24,6 +24,8 @@
 <h2>Use first</h2>
 <div class="strip">{% for days, i in first %}<a class="tile" href="/learn/ingredients/{{ i }}">{{ pic(i) }}<b>{{ names[i] }}</b><small class="{{ 'missing' if days <= 0 }}">{{ due(days) }}</small></a>{% endfor %}</div>
 {% endif %}
+
+{% if long_frozen %}<p class="card soft">More than 3 months in the freezer: {% for i in long_frozen %}<a href="/cook?q={{ names[i]|urlencode }}">{{ names[i] }}</a>{{ ', ' if not loop.last }}{% endfor %}. Still safe at -18 °C, but the taste goes. {{ out(frozen_source, 'Voedingscentrum') }}</p>{% endif %}
 
 {% if low %}
 <form class="row" method="post" action="/shopping"><input type="hidden" name="back" value="/"><span class="soft">Running low: {% for i in low %}{{ names[i] }}{{ ', ' if not loop.last }}<input type="hidden" name="ingredient" value="{{ i }}">{% endfor %}</span><button>Put on the shopping list</button></form>

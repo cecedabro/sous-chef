@@ -57,6 +57,7 @@ Collected 2026-12-25. The **Read** column says how far I got, because it matters
 | D8 | Minnesota Department of Health, [Proper cooking temperatures](https://www.health.state.mn.us/people/foodsafety/cook/cooktemp.html) | Full | Core temperatures, second source |
 | D9 | [Kansas State](https://www.k-state.edu/news/you-asked-it/articles/2017/10/cooking-dry-beans-safely.html) and [Illinois](https://extension.illinois.edu/blogs/live-well-eat-well/2024-02-29-kidney-beans-and-slow-cookers) universities on dried kidney beans | Full | Soaking and boiling, quoting the FDA |
 | D10 | All official Dutch and European safety sources: [safety/sources.yaml](../safety/sources.yaml) | Read on 26 December 2026, the parts we use | Everything in [safety/](../safety/README.md). D7, D8 and D9 are no longer used |
+| D11 | Voedingscentrum, [Factsheet Bewaren van voedsel, May 2016](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Professionals/Pers/Factsheets/Factsheet%20Bewaren%20van%20voedsel_Voedingscentrum_mei%202016.pdf) | Full | Freezer 3 months or longer at -18 °C, leftovers 2 days, ready-to-eat food 4 days after opening. It has no table with days for each food, so the app does not say how long fresh food keeps |
 
 ## E. AI and cooking
 

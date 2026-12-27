@@ -26,6 +26,8 @@ SHELVES = {
 }
 SHELF = {group: shelf for shelf, groups in SHELVES.items() for group in groups}
 START = ('salt', 'black-pepper', 'olive-oil', 'butter', 'egg', 'milk', 'onion', 'garlic', 'potato', 'rice', 'pasta', 'flour', 'sugar', 'cheese', 'bread', 'canned-tomato')
+FROZEN_DAYS = 92                                                           # Voedingscentrum: 3 months or longer at -18 °C, it depends on the food. After that the taste goes, not the safety
+FROZEN_SOURCE = 'https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Professionals/Pers/Factsheets/Factsheet%20Bewaren%20van%20voedsel_Voedingscentrum_mei%202016.pdf'
 LEFT_DAYS = 2                                                              # Voedingscentrum: eat leftovers within 2 days
 MOST = 60                                                                  # names in one go
 
@@ -132,7 +134,7 @@ def add(app, c):
         first = sorted((x.days(today), i) for i, x in stock.items() if x.days(today) is not None and x.days(today) <= 3 and not (x.date_kind == 'use_by' and x.days(today) < 0))
         passed = [i for i, x in stock.items() if x.date_kind == 'use_by' and x.days(today) is not None and x.days(today) < 0]
         listed = {x['ingredient'] for x in kitchen.shopping()}
-        return c.show(request, 'kitchen', mix=mix_of_today(), tonight=tonight, meant=meant, left=left_over(), cooked_today=any(m['day'] == today.isoformat() for m in kitchen.meals(1)), shelves=shelves(), stock=stock, nudge=nudge, first=first, passed=passed, start=START,
+        return c.show(request, 'kitchen', mix=mix_of_today(), long_frozen=[i for i, day in kitchen.frozen_since().items() if (today - day).days > FROZEN_DAYS], frozen_source=FROZEN_SOURCE, tonight=tonight, meant=meant, left=left_over(), cooked_today=any(m['day'] == today.isoformat() for m in kitchen.meals(1)), shelves=shelves(), stock=stock, nudge=nudge, first=first, passed=passed, start=START,
                       low=[i for i, x in stock.items() if x.level == 'low' and i not in listed])
 
     @app.post('/stock')
