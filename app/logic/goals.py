@@ -70,17 +70,64 @@ class Goal:
 
 def of_a_day(you=None):
     """{nutrient: Goal} for the vitamins and minerals of the filter. you: Kitchen.about(). What we do not know of you gives the highest amount, so that nobody gets too little."""
-    you, out = you or {}, {}
-    sexes, age = [you['sex']] if you.get('sex') else ['women', 'men'], you.get('age')
-    who = f'{you["sex"] if you.get("sex") else "the highest for women and men"}{f", {age} years" if age else ", all ages"}'
-    source = WEEKLY['sources']['efsa-drv']
+    out = {}
     for n in DISH['nutrients']:
-        rule = WEEKLY['nutrients'][n]
-        rows = [r for r in rule['efsa'] if age is None or r['from'] <= age <= (r.get('to') or 200)]
-        amount, why = max(r[s] for r in rows for s in sexes), who
-        if sexes == ['women'] and you.get('after_menopause') and 'after_menopause' in rule:
-            amount, why = rule['after_menopause'], f'{who}, after menopause'
-        out[n] = Goal(n.replace('-', ' ').capitalize(), amount, rule['unit'], DISH['notes'].get(n, ''), f'EFSA: {why}', source['url'])
+        amount, why = need(n, you or {})
+        out[n] = Goal(n.replace('-', ' ').capitalize(), amount, WEEKLY['nutrients'][n]['unit'], DISH['notes'].get(n, ''), why, WEEKLY['sources']['efsa-drv']['url'])
+    return out
+
+
+def need(nutrient, you):
+    """-> (the amount for one day, whose it is). Only for a nutrient that EFSA gives by sex and age."""
+    rule, sexes, age = WEEKLY['nutrients'][nutrient], [you['sex']] if you.get('sex') else ['women', 'men'], you.get('age')
+    who = f'EFSA: {you["sex"] if you.get("sex") else "the highest for women and men"}{f", {age} years" if age else ", all ages"}'
+    if sexes == ['women'] and you.get('after_menopause') and 'after_menopause' in rule:
+        return rule['after_menopause'], f'{who}, after menopause'
+    return max(r[s] for r in rule['efsa'] if age is None or r['from'] <= age <= (r.get('to') or 200) for s in sexes), who
+
+
+@dataclass(frozen=True)
+class Share:
+    """One bar: a nutrient of one serving next to a day and a week"""
+    id: str
+    name: str
+    amount: float
+    unit: str
+    day: float                                          # what you need in a day, or at most
+    percent_day: int
+    percent_week: int                                   # a week is seven days
+    limit: bool                                         # True: no more than this. False: more is good, until it is full
+    complete: bool
+    missing: tuple                                      # the foods without a number: then it is "at least"
+    first: bool                                         # show it at once; the others behind "more"
+    note: str
+    because: str
+    url: str
+
+
+def shares(counted, names, you=None):
+    """What one serving gives of a day and of a week. counted: k.recipe_servings[recipe]. names: k.nutrients. you: Kitchen.about(). -> [Share], none when the dish cannot be counted.
+
+    Energy, protein, fat and carbohydrate depend on your weight and how much you move. We do not know those, so there it is the EU food label: one number for all adults.
+    """
+    you, out, first = you or {}, [], [{'energy': 'energy-kcal'}.get(n, n) for n in WEEKLY['show_first']['nutrients']]
+    label = {n: (amount, n in INTAKE['limits'], 'the EU food label, one number for all adults', INTAKE['url'], '') for n, (amount, *_) in INTAKE['amounts'].items() if n in ('energy-kcal', 'protein', 'carbohydrate', 'fat', 'fat-saturated')}
+    yours = {}
+    for n, rule in WEEKLY['nutrients'].items():
+        if n not in label and rule['week'] in ('goal', 'limit') and n in counted.amounts:                     # not vitamin D: an empty bar would worry people for nothing
+            if isinstance(rule['efsa'], list):
+                amount, why = need(n, you)
+            elif 'amount' in rule['efsa']:
+                amount, why = rule['efsa']['amount'], 'EFSA'
+            else:
+                continue                                                                                      # it goes with your energy
+            yours[n] = (amount, rule['week'] == 'limit', why, WEEKLY['sources'][rule.get('source', 'efsa-drv')]['url'], '"Salt to taste" is not in it' if n == 'salt' else DISH['notes'].get(n, ''))
+    goals = {**label, **yours}
+    for n in sorted(goals, key=lambda n: (first.index(n) if n in first else len(first), list(goals).index(n))):
+        amount, missing = counted.amounts.get(n, (None, ()))
+        if amount is not None:
+            day, limit, why, url, note = goals[n]
+            out.append(Share(n, names[n][0], amount, names[n][2], day, percent(amount, day), percent(amount, 7 * day), limit, not missing, missing, n in first, note, why, url))
     return out
 
 

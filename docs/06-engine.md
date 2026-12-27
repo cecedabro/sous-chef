@@ -385,6 +385,12 @@ One model: a filter is a field in `Wish` and a method with `@filter` above it, t
 - **When a number is not complete:** the foods without a number are named, and the real amount is "at least" this. So 20 g of protein with the egg missing is a sure yes for "at least 20", and unknown for "at most 30".
 - **What it leaves out:** cooking. The amounts are of the food before it goes into the pan. Mussels are counted with their shells, because no source here gives their weight without.
 
+### For the recipe page
+
+- **Bars:** `goals.shares`, one serving next to a day and a week of seven days.
+- **Make it yourself:** `engine/homemade.py`. 163 ingredients have 261 recipes; about 1,780 recipes use one of those. 184 have the same name, 77 nearly. By name alone, so a few pairs that are something else are listed by hand in that file. There is no recipe for butter.
+- **Pans and trays that matter:** the words are in `engine/vessels.yaml`, read in the same way as the tools. 1,390 recipes name one.
+
 ### Map
 
 `engine/cuisines.py`, `world_map`. Countries and regions follow the [list of the United Nations](https://unstats.un.org/unsd/methodology/m49/overview/), in [cuisine-places.yaml](../knowledge/cuisine-places.yaml). 2,108 recipes name no cuisine and are not on it.

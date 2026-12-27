@@ -148,6 +148,12 @@ class Knowledge:
         for r, *rest in self.db.execute('SELECT recipe_id, tool, need, one_of, how, place, sentence FROM recipe_tool ORDER BY rowid'): out[r].append(Need(*rest))
         return {r: tuple(some) for r, some in out.items()}
     @cached_property
+    def recipe_vessels(self):
+        """recipe -> (Need, ...): the pans and trays that matter, names in tools.VESSELS. An empty one names none. Not in it: not known"""
+        out = {r: [] for r in self.recipe_work}
+        for r, vessel, need, one_of, place, sentence in self.db.execute('SELECT recipe_id, vessel, need, one_of, place, sentence FROM recipe_vessel ORDER BY rowid'): out[r].append(Need(vessel, need, one_of, 'named', place, sentence))
+        return {r: tuple(some) for r, some in out.items()}
+    @cached_property
     def recipe_servings(self):
         """recipe -> Counted: what is in one serving, or why we do not know"""
         numbers, read = collections.defaultdict(dict), {}                          # read: the same few lists stand there many times

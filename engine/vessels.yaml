@@ -1,0 +1,17 @@
+# The pans, trays and dishes that matter: a size or a kind that not every dish needs. Read by engine/tools.py, like knowledge/tools.yaml.
+# No plain pan, bowl, knife or board: a list with those on it for every dish says nothing.
+# DRAFT, made by the AI from the words in our own recipes. A word is a piece of a regular expression, lower case, and only counts as a whole word.
+vessels:
+  baking-tray:   {en: baking tray, nl: bakplaat, words: {en: ['(?:baking|cookie|biscuit)[- ](?:sheets?|trays?)', 'sheet[- ]pans?', 'baking[- ]sheet pans?'], nl: ['bakpla(?:at|ten)', 'bakblik']}}
+  baking-dish:   {en: oven dish, nl: ovenschaal, words: {en: ['(?:baking|gratin|casserole|lasagn[ae]|oven|oven[- ]?proof|oven[- ]?safe)[- ](?:dish(?:es)?|pans?|tins?)'], nl: ['ovenscha(?:al|len)', 'ovenvaste? (?:schaal|schotel|vorm)', 'braadschaal', 'lasagneschaal']}}
+  roasting-pan:  {en: roasting pan, nl: braadslee, words: {en: ['roasting[- ](?:pans?|tins?|trays?|dish(?:es)?|racks?)'], nl: ['braadslede', 'braadslee', 'braadsledes']}}
+  large-pot:     {en: large pot, nl: grote pan om in te koken, words: {en: ['(?:large|big|deep|heavy|huge|tall)(?:,? (?:heavy|deep|heavy[- ]bottomed|thick[- ]bottomed|non[- ]?stick|cooking|soup|stock|sauce))* ?pots?', '(?:large|big)(?:,? (?:heavy|deep|heavy[- ]bottomed|non[- ]?stick))* (?:saucepans?|sauce pans?|kettles?)', 'stock[- ]?pots?', 'soup pots?', '\d+[- ](?:quart|liter|litre|qt)\.? (?:pots?|saucepans?)'], nl: ['(?:grote|ruime|hoge|diepe) (?:\w+ )?(?:kook|soep)?pan', 'soeppan', 'kookpot']}}
+  large-pan:     {en: large frying pan, nl: grote koekenpan, words: {en: ['(?:large|big|deep|wide)(?:,? (?:heavy|deep|heavy[- ]bottomed|non[- ]?stick|cast[- ]iron|saut[eé]))* (?:frying[- ]?pans?|fry[- ]?pans?|skillets?|saut[eé][- ]pans?)', '(?:1[0-4])[- ]?(?:inch|in\.?) (?:\w+[- ]){0,2}(?:frying[- ]?pans?|skillets?)'], nl: ['(?:grote|ruime|hoge|diepe) (?:koeken|braad|bak|hapjes)pan', 'hapjespan']}}
+  nonstick-pan:  {en: pan that does not stick, nl: pan met antiaanbaklaag, words: {en: ['non[- ]?stick (?:\w+ )?(?:frying[- ]?pans?|fry[- ]?pans?|skillets?|pans?|saut[eé][- ]pans?)'], nl: ['anti-?aanbak\w*', 'pan met (?:een )?anti-?aanbak\w*']}}
+  cast-iron-pan: {en: cast iron pan, nl: gietijzeren koekenpan, words: {en: ['cast[- ]iron (?:frying[- ]?pans?|skillets?|pans?)'], nl: ['gietijzeren (?:koeken|braad|grill)pan']}}
+  oven-pan:      {en: pan that can go in the oven, nl: pan die in de oven mag, words: {en: ['(?:oven[- ]?(?:proof|safe)) (?:\w+ )?(?:frying[- ]?pans?|skillets?|saut[eé][- ]pans?|pots?)'], nl: ['ovenvaste (?:koeken|braad)?pan']}}
+  wire-rack:     {en: wire rack, nl: taartrooster, words: {en: ['(?:wire|cooling|cake)[- ](?:cooling )?racks?'], nl: ['taartrooster', 'afkoelrooster', 'koelrooster']}}
+# "A wok or a cast iron pan": then the special one is optional
+everyday: '(?:(?:frying |sauce ?|braad|koeken)?pans?|skillets?|pots?|woks?|griddles?|stainless steel|kettles?|bowls?|mou?lds?)'
+# These are something else, although a vessel is in their name
+not a vessel: {en: ['(?:baking|cookie)[- ]sheet (?:paper|liners?)', 'pot (?:roast|pie|stickers?|luck|barley)', 'flower ?pots?', 'instant[- ]pots?', 'crock[- ]?pots?'], nl: ['bakplaatfolie']}

@@ -48,6 +48,7 @@ def add_work(db, name, text, language):
     sentences = sum(len(tools.SENTENCE.split(s)) for s in steps)
     db.execute('INSERT INTO recipe_work VALUES (?,?,?,?)', (name, len(steps), sentences, max((t for s in steps for t in times(s)), default=None)))
     db.executemany('INSERT INTO recipe_tool VALUES (?,?,?,?,?,?,?)', [(name, n.tool, n.need, n.one_of, n.how, n.where, n.sentence) for n in tools.of_recipe(text, language)])
+    db.executemany('INSERT INTO recipe_vessel VALUES (?,?,?,?,?,?)', [(name, n.tool, n.need, n.one_of, n.where, n.sentence) for n in tools.vessels_of(text, language)])
 
 
 def add_recipes(db, alias, names, log):

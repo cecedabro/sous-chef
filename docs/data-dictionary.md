@@ -92,6 +92,12 @@ Which kitchen tools a recipe asks for, with the sentence that proves it. Found b
 
 3,676 rows. Columns: `recipe_id`, `tool`, `need`, `one_of`, `how`, `place`, `sentence`.
 
+## recipe_vessel
+
+The pans, trays and dishes of a size or kind that not every dish needs, see engine/vessels.yaml. No filter uses them.
+
+1,587 rows. Columns: `recipe_id`, `vessel`, `need`, `one_of`, `place`, `sentence`.
+
 ## recipe_serving
 
 What is in one serving, counted before cooking by engine/portion.py. One row for every recipe; `why` says why there are no numbers, NULL = there are.

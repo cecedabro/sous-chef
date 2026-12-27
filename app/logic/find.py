@@ -2,10 +2,12 @@
 import collections
 import re
 from dataclasses import dataclass
+from functools import cached_property
 
 from engine import dutch
 from engine.allergens import ANIMAL
 from engine.answer import NO, UNKNOWN, YES, Answer
+from engine.homemade import Homemade
 from engine.knowledge import DB
 from engine.matching import words
 from engine.portion import Line, weigh
@@ -126,6 +128,11 @@ class Finder:
         if i in line or any(i in k.family(y) for x in line for y in k.made_from.get(x, ())):
             return True
         return k.group[i] != 'dairy and egg' and there != 'sweet-potato' and bool(re.search(rf'\b{re.escape(k.names[i])}\b', k.names[there]))
+
+    @cached_property
+    def homemade(self):
+        """From an ingredient to the recipes for it: homemade.ways('pizza-dough', on=recipe)"""
+        return Homemade(self.k)
 
     def named(self, text):
         """The ingredients in a sentence, in Dutch or English: "ik wil mijn zalm opmaken" -> [salmon]"""
