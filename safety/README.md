@@ -57,6 +57,8 @@ Frozen first: 24 hours at -20 °C or 15 hours at -35 °C, in every part of the f
 - **potato**: Cut off green parts and sprouts generously, they have more solanine ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/aardappelen.aspx))
 - **cassava, cassava leaf**: Never raw. It has substances that turn into cyanide: peel it, soak it and cook it through. Cooking alone is not enough for every kind ([FSANZ (Australia and New Zealand)](https://www.foodstandards.gov.au/consumer/chemicals/cassava))
 - **bamboo shoot**: Fresh ones never raw. They have substances that turn into cyanide: cook them through. From a tin they are ready ([FSANZ (Australia and New Zealand)](https://www.foodstandards.gov.au/consumer/chemicals/cassava))
+- **flour**: Do not eat raw dough or batter. Flour can carry harmful E. coli; baking, boiling and frying kill it. This counts most for small children and people with low resistance ([BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/escherichia-coli-in-flour-and-dough-what-is-important-for-enjoyment-without-remorse/))
+- **cinnamon, cassia**: Cassia, the usual cheap kind, has coumarin. An adult of 60 kg reaches the daily limit with about 2 g of cassia a day, a child of 15 kg with 0.5 g. Do you use a lot, often? Take Ceylon cinnamon ([BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/faq-on-coumarin-in-cinnamon-and-other-foods/))
 
 A risk, but no official rule found yet: raw milk, sea urchin, sea cucumber, jellyfish, cod roe, hijiki, kombu, taro, taro leaf, rowan berry, sweet woodruff.
 
@@ -76,6 +78,7 @@ A risk, but no official rule found yet: raw milk, sea urchin, sea cucumber, jell
 - Do not pick beside roads and sprayed fields ([Staatsbosbeheer](https://www.staatsbosbeheer.nl/contact/toegangsregels/wildplukken))
 - **wild garlic** is mistaken for lily of the valley and autumn crocus, both poisonous and possibly fatal. Rubbed wild garlic smells of garlic. After the first leaf your hands smell too, so this is no proof ([NVIC](https://nvic.umcutrecht.nl/nl/nieuws/lekker-pesto-met-wildgeplukte-daslook-of-was-het-toch-iets-anders), [BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/poisonous-plants-how-to-protect-yourself-and-what-to-do-in-case-of-poisoning/))
 - **sorrel, sheep's sorrel** is mistaken for arum (lords-and-ladies), poisonous.  ([BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/poisonous-plants-how-to-protect-yourself-and-what-to-do-in-case-of-poisoning/))
+- **bilberry** is mistaken for deadly nightshade, very poisonous.  ([BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/poisonous-plants-how-to-protect-yourself-and-what-to-do-in-case-of-poisoning/))
 - **elderberry**: Never raw or unripe: that causes stomach pain and vomiting ([BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/poisonous-plants-how-to-protect-yourself-and-what-to-do-in-case-of-poisoning/))
 
 The app never suggests:
@@ -116,6 +119,8 @@ The 14 allergens of [EU law](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri
 | RIVM | [Baby eet honing, is er een risico op infantiel botulisme?](https://www.rivm.nl/baby-eet-honing-is-er-risico-op-infantiel-botulisme) | official advice | 2026-12-27 |
 | Voedingscentrum | [Aardappelen](https://www.voedingscentrum.nl/encyclopedie/aardappelen.aspx) | official advice | 2026-12-27 |
 | EFSA | [Apricot kernels pose risk of cyanide poisoning](https://www.efsa.europa.eu/en/press/news/160427) | official advice | 2026-12-27 |
+| BfR | [Escherichia coli in flour and dough (FAQ)](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/escherichia-coli-in-flour-and-dough-what-is-important-for-enjoyment-without-remorse/) | official advice | 2026-12-27 |
+| BfR | [Coumarin in cinnamon and other foods (FAQ)](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/faq-on-coumarin-in-cinnamon-and-other-foods/) | official advice | 2026-12-27 |
 | FSANZ (Australia and New Zealand) | [Cassava and bamboo shoots](https://www.foodstandards.gov.au/consumer/chemicals/cassava) | official advice | 2026-12-27 |
 
 ---

@@ -1,5 +1,6 @@
 # Safety rules. These win over every recipe, book and AI idea.
 # applies_to: [ingredients], a family (fish = everything that is a kind of fish) or group:<name> from the ingredient list.
+# `not_for`: a kind of the ingredient that the source itself calls safe here.
 # If more than one entry fits, the STRICTEST counts. Only an entry with `exception: true` may be milder, and only if the source itself says so.
 # Every rule names its official source, see sources.yaml. Changing a number? Read the source again and change its date.
 
@@ -43,12 +44,14 @@ vulnerable:                 # pregnant, young children, older people, people wit
   - {applies_to: [wine, white-wine, red-wine, sparkling-wine, port, sherry, marsala, vermouth, rice-wine, sake, mirin, beer, cider, brandy, cognac, rum, whisky, vodka, gin, tequila, coffee-liqueur, orange-liqueur, rose-wine, champagne, prosecco, cava, dessert-wine, madeira, vin-santo, shaoxing-wine, soju, shochu, mead, stout, lager, wheat-beer, perry, calvados, armagnac, kirsch, grappa, pisco, cachaca, bourbon, scotch, dark-rum, genever, aquavit, absinthe, pastis, ouzo, arak, raki, mezcal, amaretto, limoncello, creme-de-cassis, creme-de-menthe, cream-liqueur, maraschino-liqueur, advocaat, sambuca, campari, aperol, elderflower-liqueur, chartreuse, benedictine, peach-schnapps, coconut-rum, everclear], text: "Pregnant? No alcohol", never: true, sources: [vc-pregnant]}
   - {applies_to: [egg, quail-egg, duck-egg, goose-egg], avoid: runny or raw, sources: [vc-eggs]}
 
-warn:                       # shown to everybody, on the page of the ingredient and of every dish with it
+warn:                       # shown to everybody, on the page of the ingredient and of every dish with it. not_in_dishes: only on the page of the ingredient, or half of all dishes would carry it
   - {applies_to: [honey], text: "Not for children under 1 year: it can cause infant botulism", sources: [rivm-honey]}
   - {applies_to: [garlic-oil], text: "Do not keep home-made garlic oil: the bacterium of botulism can grow in it", sources: [rivm-honey]}
   - {applies_to: [potato], text: "Cut off green parts and sprouts generously, they have more solanine", sources: [vc-potato]}
   - {applies_to: [cassava, cassava-leaf], text: "Never raw. It has substances that turn into cyanide: peel it, soak it and cook it through. Cooking alone is not enough for every kind", sources: [fsanz-cassava]}
   - {applies_to: [bamboo-shoot], text: "Fresh ones never raw. They have substances that turn into cyanide: cook them through. From a tin they are ready", sources: [fsanz-cassava]}
+  - {applies_to: [flour], not_in_dishes: true, text: "Do not eat raw dough or batter. Flour can carry harmful E. coli; baking, boiling and frying kill it. This counts most for small children and people with low resistance", sources: [bfr-flour]}
+  - {applies_to: [cinnamon, cassia], not_for: [ceylon-cinnamon], not_in_dishes: true, text: "Cassia, the usual cheap kind, has coumarin. An adult of 60 kg reaches the daily limit with about 2 g of cassia a day, a child of 15 kg with 0.5 g. Do you use a lot, often? Take Ceylon cinnamon", sources: [bfr-cinnamon]}
 
 storage:                    # shown with every recipe
   - {text: "In the fridge within 2 hours, at 4 °C", sources: [vc-grains, efsa-handling]}
@@ -66,6 +69,7 @@ wild:                       # picked yourself
 look_alike:                 # confusing these has poisoned people, or the source warns that it can
   - {applies_to: [wild-garlic], danger: "lily of the valley and autumn crocus, both poisonous and possibly fatal", tell: "Rubbed wild garlic smells of garlic. After the first leaf your hands smell too, so this is no proof", sources: [nvic-wild-garlic, bfr-poisonous-plants]}
   - {applies_to: [sorrel, sheep-s-sorrel], danger: "arum (lords-and-ladies), poisonous", sources: [bfr-poisonous-plants]}
+  - {applies_to: [bilberry], danger: "deadly nightshade, very poisonous", sources: [bfr-poisonous-plants]}
 
 needs_heat:
   - {applies_to: [elderberry], text: "Never raw or unripe: that causes stomach pain and vomiting", sources: [bfr-poisonous-plants]}

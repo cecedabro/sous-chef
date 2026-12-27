@@ -191,5 +191,17 @@ class Links(unittest.TestCase):
                 self.assertFalse(r['food_code'].startswith(link.PREFIX[r['table']]), r)
 
 
+class LateSafety(unittest.TestCase):
+    """Bilberry, raw flour and cassia: on the page of the ingredient, and flour and cinnamon not in every dish."""
+    def test_rules(self):
+        said = lambda i, line='': ' '.join(t for t, _ in S.advice(i, line=line))
+        self.assertIn('nightshade', said('bilberry'))
+        self.assertIn('raw dough', said('bread-flour'))
+        self.assertIn('Ceylon', said('cassia'))
+        self.assertNotIn('raw dough', said('flour', '200 g flour'))
+        self.assertNotIn('coumarin', said('ceylon-cinnamon'))
+        self.assertIn('botulism', said('honey', '1 tbsp honey'))
+
+
 if __name__ == '__main__':
     unittest.main()

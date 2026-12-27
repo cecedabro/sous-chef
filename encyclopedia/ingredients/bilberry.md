@@ -14,6 +14,10 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Bilberry, picked yourself: it is mistaken for deadly nightshade, very poisonous. ([BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/poisonous-plants-how-to-protect-yourself-and-what-to-do-in-case-of-poisoning/))
+
 ## Choosing and keeping
 
 Like blueberries, bilberries should be stored in the fridge for the short-term (about one week) or frozen as soon as possible for long-term storage. If storing in the fridge, they should only be washed immediately prior to use in order to slow molding.

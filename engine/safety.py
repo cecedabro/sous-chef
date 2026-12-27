@@ -19,7 +19,7 @@ class Safety:
     def find(self, kind, ingredient):
         """All rules of this kind for the ingredient, its family and its group."""
         line = {*self.k.family(ingredient), 'group:' + self.k.group[ingredient]}
-        return [r for r in self.rules[kind] if line & set(r['applies_to'])]
+        return [r for r in self.rules[kind] if line & set(r['applies_to']) and ingredient not in r.get('not_for', ())]
     def why(self, ingredient, rule):
         hit = [f for f in self.k.family(ingredient) if f in rule['applies_to']]
         name = self.k.names[ingredient]
@@ -43,7 +43,7 @@ class Safety:
         if core: out.append((f'{name}: {core[0]} °C in the middle', self.cite(core[1])))
         for r in self.find('cook_through', ingredient): out.append((f"{name}: {r['sign']}", self.cite(r)))
         for r in self.find('needs_heat', ingredient): out.append((f"{name}: {r['text'][0].lower()}{r['text'][1:]}", self.cite(r)))
-        for r in self.find('warn', ingredient): out.append((f"{name}: {r['text'][0].lower()}{r['text'][1:]}", self.cite(r)))
+        for r in self.find('warn', ingredient) if not line else [r for r in self.find('warn', ingredient) if not r.get('not_in_dishes')]: out.append((f"{name}: {r['text'][0].lower()}{r['text'][1:]}", self.cite(r)))
         if not tinned:
             for r in self.find('raw_fish', ingredient) if raw else ():
                 if ingredient not in self.rules['follow_the_label']: out.append((f"{name}, if you eat it raw or half raw: freeze it first, {r['freeze']}", self.cite(r)))

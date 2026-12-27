@@ -14,6 +14,10 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Safety
+
+- Cassia: cassia, the usual cheap kind, has coumarin. An adult of 60 kg reaches the daily limit with about 2 g of cassia a day, a child of 15 kg with 0.5 g. Do you use a lot, often? Take Ceylon cinnamon ([BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/faq-on-coumarin-in-cinnamon-and-other-foods/))
+
 ## Goes with
 
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes

@@ -13,6 +13,7 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Safety
 
 - allergen: contains gluten
+- Bread flour: do not eat raw dough or batter. Flour can carry harmful E. coli; baking, boiling and frying kill it. This counts most for small children and people with low resistance ([BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/escherichia-coli-in-flour-and-dough-what-is-important-for-enjoyment-without-remorse/))
 
 ## Goes with
 

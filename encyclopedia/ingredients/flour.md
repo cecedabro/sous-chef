@@ -17,6 +17,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## Safety
 
 - allergen: contains gluten
+- Flour: do not eat raw dough or batter. Flour can carry harmful E. coli; baking, boiling and frying kill it. This counts most for small children and people with low resistance ([BfR](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/escherichia-coli-in-flour-and-dough-what-is-important-for-enjoyment-without-remorse/))
 
 ## Goes with
 
