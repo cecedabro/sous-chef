@@ -6,8 +6,9 @@ soup-bowl:      {for: "soup, porridge, noodles in broth", words: "One round eart
 small-bowl:     {for: "a dip, a sauce, a dressing, a spread, a chutney", words: "One small round blue and white Delft bowl"}
 large-bowl:     {for: "a salad, or a dish to share that is loose", words: "One large wide wooden bowl"}
 platter:        {for: "things to share: rolls, fritters, a roast, fried fish, stuffed vegetables", words: "One long oval pewter serving platter"}
-skillet:        {for: "what is cooked and served in the pan: eggs in sauce, a frittata, a hash", words: "One round black cast-iron skillet with one long handle that points to the right"}
-cooking-pot:    {for: "a stew or a braise that comes to the table in its pot", words: "One round black cast-iron pot with two small ear-shaped handles, without its lid"}
+skillet:        {for: "what is fried or baked in the pan and served in it: eggs in sauce, a frittata, a hash, a steak, cornbread", words: "One round black cast-iron skillet with one long cast-iron handle that points to the right"}
+copper-pan:     {for: "what is made in a pan with a sauce and served in it: a pan sauce, a risotto, glazed or creamy vegetables, a saute", words: "One round shallow polished copper pan, copper on the outside and silver-grey tin on the inside, with one long brass handle that points to the right"}
+cocotte:        {for: "a stew, a braise, a soup or beans that come to the table in the big pot", words: "One big round heavy enamelled cast-iron cocotte, a Dutch oven in deep dark green, with two small loop handles, one on each side, without its lid"}
 oven-dish:      {for: "a gratin, a casserole, lasagne, a crumble", words: "One rectangular glazed earthenware oven dish"}
 pie-dish:       {for: "a pie, a tart, a quiche", words: "One round shallow earthenware pie dish"}
 cake-stand:     {for: "a whole cake", words: "One low round pewter cake stand"}
