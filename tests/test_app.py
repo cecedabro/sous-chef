@@ -37,6 +37,17 @@ class Pages(unittest.TestCase):
         import re
         for u in ('/learn/ingredients/salmon', '/learn/cuisines/thai', '/learn/methods/fry', '/learn/ingredients/nettle'):
             for l in set(re.findall(r'href="(/[^"]+)"', C.get(u).text)): self.assertEqual(C.get(l).status_code, 200, f'{u}: {l}')
+    def test_other_names_only_when_told(self):
+        from unittest.mock import patch
+        import importlib, os; from app import web
+        try:
+            with patch.dict(os.environ, SOUS_CHEF_HOSTS='kitchen.example'): importlib.reload(web)
+            c = TestClient(web.create(Kitchen(':memory:')), base_url='https://kitchen.example')
+            self.assertEqual(c.get('/').status_code, 200); self.assertEqual(c.get('/', headers={'host': 'evil.example'}).status_code, 403)
+            self.assertEqual(c.post('/stock', data={'name': 'zalm'}).status_code, 403); self.assertEqual(c.post('/stock', data={'name': 'zalm'}, headers={'origin': 'https://evil.example'}).status_code, 403)
+            self.assertEqual(c.post('/stock', data={'name': 'zalm'}, headers={'origin': 'https://kitchen.example'}).status_code, 200); self.assertIn('salmon', c.app.state.kitchen.stock())
+        finally: importlib.reload(web)
+    def test_health_works_under_any_name(self): r = C.get('/healthz', headers={'host': '10.0.0.1:8017'}); self.assertEqual((r.status_code, r.text), (200, 'ok'))
     def test_only_this_computer(self):
         self.assertEqual(C.get('/', headers={'host': 'evil.example'}).status_code, 403)
         for o in ('http://evil.example', 'null', ''): self.assertEqual(C.post('/stock', data={'name': 'salmon'}, headers={'origin': o}).status_code, 403)

@@ -1,0 +1,16 @@
+# Only what the app needs. private/ must never get into an image.
+*
+!app
+!catalogue
+!data
+!docs
+!encyclopedia
+!engine
+!knowledge
+!safety
+!tools
+!requirements.txt
+!README.md
+data/knowledge.db
+**/__pycache__
+**/.DS_Store

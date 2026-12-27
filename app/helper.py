@@ -4,13 +4,13 @@ It can only look things up and propose, with the tools below. It cannot save, de
 What it proposes goes through the same checks as every recipe. Numbers for time and temperature must come from a tool; otherwise code takes them out.
 """
 import json, re
-from pathlib import Path
 import httpx, yaml
 
 from engine import cooking, ideas, questions, recipe as recipes
 from engine.matching import key
+from .kitchen import PRIVATE
 
-CONFIG = Path(__file__).resolve().parent.parent/'private/ai.yaml'       # url and key_file. Not in git
+CONFIG = PRIVATE/'ai.yaml'       # url and key_file. Not in git
 ROUNDS = 8
 SYSTEM = '''You are the sous-chef in a home cook's kitchen app. You help choose, change and invent dishes.
 - Look things up with the tools before you answer. Call my_kitchen first when the question is about what to cook.

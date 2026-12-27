@@ -1,5 +1,5 @@
-"""The pages. Runs on this computer only: .venv/bin/python -m app"""
-import asyncio, collections, re
+"""The pages. Start: .venv/bin/python -m app"""
+import asyncio, collections, os, re
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 
@@ -22,7 +22,7 @@ from .helper import Helper, Off, config
 from .kitchen import LEVELS, PLACES, Kitchen
 
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parent
-HOSTS = {'127.0.0.1', 'localhost'}
+HOSTS = {'127.0.0.1', 'localhost'} | set(os.environ.get('SOUS_CHEF_HOSTS', '').split())          # the names this app answers to
 PLACE = {'fridge': 'fridge', 'freezer': 'freezer'}          # where the ingredient list says it is kept; the rest goes in the cupboard
 KINDS = ('ingredients', 'mixes', 'cuisines', 'methods')
 
@@ -49,7 +49,8 @@ def create(kitchen=None, send=None):
     @app.middleware('http')
     async def only_here(request: Request, call_next):
         """No other website may read or change your kitchen through your browser."""
-        if urlsplit('//' + request.headers.get('host', '')).hostname not in HOSTS: return PlainTextResponse('Only on this computer.', 403)
+        if request.url.path == '/healthz': return PlainTextResponse('ok')          # for the server; says nothing about you
+        if urlsplit('//' + request.headers.get('host', '')).hostname not in HOSTS: return PlainTextResponse('Not under this name.', 403)
         origin = request.headers.get('origin')
         if request.method != 'GET' and (urlsplit(origin or '').netloc != request.headers['host']): return PlainTextResponse('This did not come from the app itself.', 403)
         r = await call_next(request)

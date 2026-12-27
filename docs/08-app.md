@@ -1,6 +1,6 @@
 # The app
 
-First version, 2026-12-26. It runs on one computer and only that computer can open it.
+First version, 2026-12-26. Started like this, only your own computer can open it. For a home server see [below](#on-a-home-server).
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
@@ -42,10 +42,23 @@ It has no tool that saves, deletes, goes on the internet or changes the kitchen.
 To connect it, make `private/ai.yaml` with `url: http://.../v1` (OpenAI style, with tools) and `key_file:` a file next to it.
 Without it, everything else works. **It was tested with a pretend AI only; no real model has answered yet.**
 
+## On a home server
+
+The `Dockerfile` makes an image with the knowledge inside and nothing personal. A tag `vX.Y.Z` on main lets GitHub test it and publish `ghcr.io/cecedabro/sous-chef:X.Y.Z`.
+`sh tools/smoke_image.sh <image>` starts an image with the same strict limits as a server and checks it.
+
+| Setting | What it does |
+|---|---|
+| `SOUS_CHEF_HOSTS` | The names it answers to, with spaces between them. Any other name is refused |
+| `SOUS_CHEF_PRIVATE` | The folder with your kitchen (`kitchen.db`, `ai.yaml`). `/data` in the image: keep it on a disk with a backup |
+| `SOUS_CHEF_BIND` | The address it listens on. `127.0.0.1` normally, `0.0.0.0` in the image |
+
+It needs no internet. `/healthz` answers `ok` and tells nothing else.
+
 ## Limits
 
 - 44% of the recognised recipe lines has a weight we can prove. The rest counts as unknown, never as zero, so nutrition is on the low side. The page shows how much was counted.
 - Most recipes do not say how many people they serve. You fill that in when you log it.
 - The time plan of a bread knows no time for steps where the recipe gives none, such as shaping. The page names them.
-- `private/` has no backup yet.
-- No phone access: that needs a separate decision.
+- No login. Everybody who can reach it can read and change it, so never put it on the internet like this.
+- `private/` on your own computer has no backup.

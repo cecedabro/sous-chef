@@ -1,12 +1,13 @@
-"""What is personal: stock, meals, ratings, allergies. Everything is in private/kitchen.db on this computer, never in git.
+"""What is personal: stock, meals, ratings, allergies. Everything is in private/kitchen.db, never in git. SOUS_CHEF_PRIVATE names another folder.
 
 Stock is a list of events. The newest one per ingredient says what you have, so everything can be undone.
 """
-import datetime as dt, json, sqlite3
+import datetime as dt, json, os, sqlite3
 from dataclasses import dataclass
 from pathlib import Path
 
-DB = Path(__file__).resolve().parent.parent/'private/kitchen.db'
+PRIVATE = Path(os.environ.get('SOUS_CHEF_PRIVATE') or Path(__file__).resolve().parent.parent/'private')
+DB = PRIVATE/'kitchen.db'
 LEVELS = ('have', 'low', 'gone')
 PLACES = ('fridge', 'cupboard', 'freezer')
 SCHEMA = '''
