@@ -31,7 +31,7 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 
 | # | What | State |
 |---|---|---|
-| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, first for the kitchen, later the same one on Cook | Busy: [mock-up round 8](../../mockup/journey/08-filter-from-the-top/index.html) made, waits for his yes |
+| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, first for the kitchen, later the same one on Cook | Busy: [mock-up round 9](../../mockup/journey/09-three-filters/index.html), three filters after [research](#what-the-research-says-about-filters). He chooses |
 | 2 | **A kitchen that feels real** (5, 7): fridge, freezer, pantry, spice rack with the food in them, your food first, ideas at the bottom | After 1. Mock-up first |
 | 3 | Timer that covers the Ingredients button (12), tables that break words on a phone (13) | Done, in the pull request of this chat |
 | 4 | Smooth (14): pages loaded ahead, soft changes | Nothing needed first |
@@ -46,6 +46,7 @@ Newest on top, short and close to his words. Feedback on a mock-up also gets one
 
 | Date | About | What he said |
 |---|---|---|
+| 2026-12-27 | Mock-up round 8 | Asked for real research, with sources and real filters, and three other options that still fit the app |
 | 2026-12-27 | Mock-up round 7, in general | "I don't really like it." Keep the smooth animations, "that's great". It is a big list of items and nothing more, "sad", but the kitchen comes later. The row of words for the places is fine for now |
 | 2026-12-27 | Round 7, the filter box | It comes from the top, not from below. Great looking, clear, in theme, "not random AI slop". Big sections, each its own box that opens; never all options at once. Different functions get different controls: a switch is a switch, a tick is a tick. The buttons are too big and too in your face |
 | 2026-12-27 | Round 7, the kitchen | "Under the name" becomes a list of boxes to tick: date added, amount, last used, days until spoiled. The order follows one of those. "By place" says nothing |
@@ -56,6 +57,25 @@ Newest on top, short and close to his words. Feedback on a mock-up also gets one
 | 2026-12-27 | Mock-up round 6 | "It didn't feel like a real kitchen, and the rounded crop with glow just doesn't fit the aesthetic" |
 | 2026-12-27 | What comes first | Most important is how we build in the filter: "good looking, functional, smooth" |
 | 2026-12-27 | How we work | Keep a list of what is left, start with the first item, and write feedback in one sensible place, not scattered over the repo |
+
+## What the research says about filters
+
+Read on 27 December 2026, for round 9. "Tested" means they watched people use it. Nobody tested a filter for one household, so this is about shops and government sites.
+
+| What they found | Source | What round 9 does with it |
+|---|---|---|
+| Keep results in sight while filtering, and the number of results always visible | [NN/g, 2015](https://www.nngroup.com/articles/mobile-faceted-search/), advice from their tests | A and B leave dishes in view; all three have "Show 12 dishes" |
+| Show the chosen filters above the list, each easy to remove. Otherwise people forget them and think there is nothing more | [Baymard, 2026](https://baymard.com/research-articles/how-to-design-applied-filters), tested | Labels with a cross in A and C. In B the sentence itself |
+| Put the most used filters in the open: saves a trip into the panel | [Baymard, 2023](https://baymard.com/research-articles/promoting-product-filters), tested | The row in A, the quick picks in C |
+| A slider is hard to put on an exact number, and a thumb hides what is below it | [NN/g, 2015](https://www.nngroup.com/articles/gui-slider-controls/), advice | The value and the marks are above the slider, and marks can be tapped |
+| Most sliders have an even scale while most things sit at one end. Always add a box to type in | [Baymard, 2015](https://baymard.com/research-articles/slider-interfaces), tested | Small steps up to 50 minutes, bigger ones after. The box stays |
+| Sections that fold open save room, but a long open one makes people lose their place | [NN/g, 2015](https://www.nngroup.com/articles/mobile-accordions/), observed | No long folding list any more: one section at a time, its name stays in view |
+| Do not hide choices behind menus; use round ticks instead of a drop-down | [DWP, British government](https://design-system.dwp.gov.uk/contribute/filters), their own research | Allergies are ticks now, no menu |
+| Wait for an "Apply" button, or change at once? They say wait on a phone, because pages load slowly | [NN/g, 2016](https://www.nngroup.com/articles/applying-filters/) and DWP | We change at once: the server is in the house. To check with the real 4,267 recipes |
+
+Real example: Allerhande (seen 27 December 2026, only the list of filters, then the site blocked the browser) starts with a mixed group of popular ones, such as easy, main course, vegetarian and quick, and has the number of recipes behind every choice.
+
+Not found: a test of filters written as a sentence (B), or of panels from the top against panels from below. Reaching the top of a phone with a thumb is harder, so closing is always possible lower on the screen.
 
 ## Plan for the filter, round 8
 

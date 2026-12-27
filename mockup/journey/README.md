@@ -54,13 +54,24 @@ One filter for the kitchen and for Cook, drawn in three ways to choose from: [cl
 
 ## 8. The filter from the top (27 December 2026)
 
-One panel that comes down, with sections that open one by one: [clickable](08-filter-from-the-top/index.html). Ticks for what to show with each item, a slider with a box for the duration, cuisines in layers with a map button, nutrition per serving, allergies and preferences from the profile. The dishes and the profile are examples; the numbers on the map are real. The map is only blocks for now. **Cédric:** not seen yet.
+One panel that comes down, with sections that open one by one: [clickable](08-filter-from-the-top/index.html). Ticks for what to show with each item, a slider with a box for the duration, cuisines in layers with a map button, nutrition per serving, allergies and preferences from the profile. The dishes and the profile are examples; the numbers on the map are real. The map is only blocks for now. **Cédric:** asked for research and three other options.
 
 ![Kitchen, the filter](08-filter-from-the-top/02-kitchen-filter.png)
 ![Cook, the filter closed](08-filter-from-the-top/04-cook-filter.png)
 ![Duration](08-filter-from-the-top/05-duration.png)
 ![Cuisine](08-filter-from-the-top/06-cuisine.png)
 ![Map](08-filter-from-the-top/07-map.png)
+
+## 9. Three filters (27 December 2026)
+
+Made after [research](../../docs/areas/ux.md#what-the-research-says-about-filters): [clickable](09-three-filters/index.html), switch between them on top. **A Labels:** a row of labels, one opens at a time, the dishes stay in view. **B Sentence:** the filter is a sentence, tap a word to change it. **C Cabinet:** names on the left, choices on the right, starting with quick picks as paintings. Same pretend dishes in all three. **Cédric:** not seen yet.
+
+![A, duration](09-three-filters/02-a-duration.png)
+![A, cuisine](09-three-filters/03-a-cuisine.png)
+![B, nutrition](09-three-filters/05-b-nutrition.png)
+![B, the kitchen](09-three-filters/06-b-kitchen.png)
+![C, quick picks](09-three-filters/07-c-cabinet.png)
+![C, cuisine](09-three-filters/08-c-cuisine.png)
 
 ## Adding a round
 
