@@ -17,7 +17,7 @@ SCHEMA = '''
 CREATE TABLE IF NOT EXISTS event (id INTEGER PRIMARY KEY, at TEXT NOT NULL, batch INTEGER NOT NULL, ingredient TEXT NOT NULL,
   level TEXT NOT NULL CHECK (level IN ('have','low','gone')), place TEXT NOT NULL CHECK (place IN ('fridge','cupboard','freezer')),
   date TEXT, date_kind TEXT CHECK (date_kind IN ('use_by','best_before')), undone INTEGER NOT NULL DEFAULT 0);
-CREATE TABLE IF NOT EXISTS meal (id INTEGER PRIMARY KEY, day TEXT NOT NULL, recipe TEXT NOT NULL, title TEXT NOT NULL, eaten REAL NOT NULL, servings REAL, rating INTEGER, note TEXT, batch INTEGER);
+CREATE TABLE IF NOT EXISTS meal (id INTEGER PRIMARY KEY, day TEXT NOT NULL, recipe TEXT NOT NULL, title TEXT NOT NULL, eaten REAL NOT NULL, servings REAL, rating INTEGER, note TEXT, batch INTEGER, leftovers INTEGER NOT NULL DEFAULT 0);
 CREATE TABLE IF NOT EXISTS meal_item (meal INTEGER NOT NULL REFERENCES meal(id) ON DELETE CASCADE, ingredient TEXT NOT NULL, grams REAL, state TEXT);
 CREATE TABLE IF NOT EXISTS learned (lesson TEXT PRIMARY KEY, day TEXT NOT NULL, recipe TEXT NOT NULL, title TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS idea (id INTEGER PRIMARY KEY, at TEXT NOT NULL, question TEXT NOT NULL, data TEXT NOT NULL);
@@ -33,6 +33,11 @@ class Item:
     date: str | None
     date_kind: str | None
     def days(self, today): return (dt.date.fromisoformat(self.date) - today).days if self.date and self.place != 'freezer' else None
+
+@dataclass(frozen=True)
+class Dates:
+    added: dt.date                                  # the day this came into the kitchen, or was bought again
+    used: dt.date | None                            # the last day you cooked with it since then. None = not yet
 
 class Rows(list):
     """What a question gave back, already read, so nobody else can disturb it"""
@@ -79,6 +84,19 @@ class Kitchen:
             if level == 'gone' or place != 'freezer': since.pop(i, None)
             else: since.setdefault(i, dt.date.fromisoformat(at[:10]))
         return since
+    def dates(self):
+        """{ingredient: Dates}, for what is in the kitchen now. Another amount, place or date is not "added"; buying it from the shopping list is, also when you still had some.
+        Used = a dish you logged that has it, or that you took it from. Eating leftovers is not using it."""
+        bought = set(self.db.execute('SELECT bought, ingredient FROM shopping WHERE bought > 0'))
+        cooked = {batch: dt.date.fromisoformat(day) for batch, day in self.db.execute('SELECT batch, day FROM meal WHERE batch IS NOT NULL AND leftovers = 0')}
+        added, used = {}, {}                                                      # ingredient -> (day, batch), and -> [days]
+        for i, level, at, batch in self.db.execute('SELECT ingredient, level, at, batch FROM event WHERE undone = 0 ORDER BY id'):
+            if level == 'gone': added.pop(i, None)
+            elif i not in added or (batch, i) in bought: added[i] = (dt.date.fromisoformat(at[:10]), batch); used[i] = []
+            elif batch in cooked: used[i].append(cooked[batch])                   # you said so yourself, so also when the dish was earlier
+        for i, day, batch in self.db.execute('SELECT DISTINCT ingredient, day, batch FROM meal_item JOIN meal ON meal.id = meal WHERE leftovers = 0'):
+            if i in added and (day := dt.date.fromisoformat(day)) >= added[i][0] and (batch or 0) > added[i][1]: used[i].append(day)
+        return {i: Dates(day, max(used[i], default=None)) for i, (day, _) in added.items()}
     def _batch(self): return max(self.db.execute('SELECT max((SELECT coalesce(max(batch), 0) FROM event), (SELECT coalesce(max(batch), 0) FROM meal))').fetchone()[0], self.get('leftovers_before', {}).get('batch', 0)) + 1
     def set_leftovers(self, some, batch=None):
         """The portions in the fridge. What was there before is kept, for undo."""
@@ -105,11 +123,11 @@ class Kitchen:
             self.set('cooked_before', {})
         with self.db: self.db.execute('UPDATE event SET undone = 1 WHERE batch = ?', (batch,)); self.db.execute('DELETE FROM meal WHERE batch = ?', (batch,)); self.db.execute('UPDATE shopping SET bought = NULL WHERE bought = ?', (batch,))
 
-    def cooked(self, recipe, title, items, used, eaten=1, servings=None, day=None):
-        """items: [(ingredient, grams or None, tinned, cooked, dried or None)] of the whole dish. used: the ingredients that go one level down in the kitchen."""
+    def cooked(self, recipe, title, items, used, eaten=1, servings=None, day=None, leftovers=False):
+        """items: [(ingredient, grams or None, tinned, cooked, dried or None)] of the whole dish. used: the ingredients that go one level down in the kitchen. leftovers: you ate what was left, nothing was cooked."""
         batch, stock = self._batch(), self.stock()
         with self.db:
-            meal = self.db.execute('INSERT INTO meal (day, recipe, title, eaten, servings, batch) VALUES (?,?,?,?,?,?)', (day or self.today().isoformat(), recipe, title, eaten, servings, batch)).lastrowid
+            meal = self.db.execute('INSERT INTO meal (day, recipe, title, eaten, servings, batch, leftovers) VALUES (?,?,?,?,?,?,?)', (day or self.today().isoformat(), recipe, title, eaten, servings, batch, int(leftovers))).lastrowid
             self.db.executemany('INSERT INTO meal_item (meal, ingredient, grams, state) VALUES (?,?,?,?)', [(meal, i, g, *(state or (None,))) for i, g, *state in items])
         for i in dict.fromkeys(used):
             x = stock.get(i)
