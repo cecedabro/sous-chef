@@ -37,6 +37,8 @@ Other steps, one at a time: `fetch`, `build`, `check`, `report`. The last one al
 
 **An ingredient without a number in Wikidata?** `python3 -m pipeline suggest [name]` prints what it could be. Add the right one to `links/wikidata.csv` as `ingredient,Q-number,hand`, then `fetch wikidata` and `report`.
 
+**Is a link right?** The AI chose about 2,400 of them. `python3 -m pipeline review 20` shows 20 at random with their numbers next to those of the other tables, and asks y or n. After `report` the app says "checked by a person" at those.
+
 **A wrong link?** Put it in one of the `never` files with a reason, or the right one in `links/<name>.csv`. Then `python3 -m pipeline report && python3 tools/build_encyclopedia.py`.
 
 ### The columns in a link file

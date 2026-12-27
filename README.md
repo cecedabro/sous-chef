@@ -31,19 +31,30 @@ library of checked rules, code that guards amounts and safety, and a person who 
 
 Now: [the app](docs/08-app.md). Next: connect a real model.
 
-Build and try it (everything it needs is in this repo, see [data/](data/README.md)):
+Build and try it. Everything it needs is in this repo, no internet and no AI:
 
 ```bash
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python3 -m pipeline build                              # build the database
-python3 -m pipeline update                             # get newer data and check it, without AI
+python3 -m pipeline build                              # build the database, about 15 seconds
 tools/test.sh                                          # test it
-python3 -m app                                        # the app, on http://127.0.0.1:8017
+python3 -m app                                         # the app, on http://127.0.0.1:8017
+```
+
+Keep the data fresh and right, also without AI ([how it works](data/README.md)):
+
+```bash
+python3 -m pipeline update                             # download newer data, check it, build, write the reports, run the tests
+python3 -m pipeline review 20                          # 20 links that the AI chose: are they right? Your answer is kept
+```
+
+Ask the engine something:
+
+```bash
 python3 -m engine analyse m/mesquite-bbq-salmon        # take a recipe apart
 python3 -m engine surprise salmon                      # an unusual idea
 python3 -m engine check crispy-salmon                  # is it safe, does it make sense
 python3 -m engine about "wild garlic"                  # what it is and what goes with it
-python3 tools/build_encyclopedia.py                    # write the encyclopedia again
 ```
 
 The allergens in the ingredient list are an unchecked draft. Do not rely on them.
