@@ -32,4 +32,9 @@ A picture that does not exist yet is no problem: the app shows its first letter.
 
 The drawings and old prints we made first are out of the app. They are still in git, up to version 0.5.0: `git show v0.5.0:app/static/art/flat/egg.webp`.
 
+## Still to make
+
+These have no good picture yet, the most used first. The ones that were wrong first need a better description in `what-to-draw.txt`:
+ground-crayfish, mace, scotch-bonnet, celeriac, raw-meat, fennel, pointed-cabbage, injera, shrimp-cracker, pearl-onion, provolone, tripe, baby-potato, dried-shiitake, iceberg-lettuce, monkfish, pork-trotter, roe-deer, tortellini, canned-tuna, dried-porcini, great-northern-bean, hare, hyssop, salmon-roe, alligator, barnacle, black-garlic, bottarga, boysenberry, breadfruit, cachaca, chestnut-puree, cloudberry, crosne, drumstick-pod, finger-lime, garlic-scape, gianduja, halloumi, hanger-steak, heart-of-palm, hedgehog-mushroom, huitlacoche, kangaroo, lemon-sole, long-pepper, longan, medlar, oaxaca-cheese, oca, pale-ale, saffron-milk-cap, sapodilla, smoked-cheese, soba, tatsoi, turkey-leg, vietnamese-coriander, wild-boar.
+
 The big originals (about 1.5 MB each) are not in git.
