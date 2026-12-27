@@ -31,7 +31,14 @@ class Filter(unittest.TestCase):
 
     @staticmethod
     def total(page):
-        return int(re.search(r'Show ([\d,]+) dish', page)[1].replace(',', ''))
+        """Every dish in sight: those that surely fit, and those we do not know"""
+        return sum(Filter.sure(page))
+
+    @staticmethod
+    def sure(page):
+        """The button: (surely fit, we do not know)"""
+        found = re.search(r'Show ([\d,]+) dish(?:es)?(?:<small>and ([\d,]+))?', page)
+        return tuple(int((x or '0').replace(',', '')) for x in found.groups())
 
     def test_the_address_holds_only_what_differs_from_me(self):
         self.assertEqual(self.here(self.get(f=1, allergy='peanut', without='olive', diet='', meal='dinner')), '/cook')
@@ -102,6 +109,36 @@ class Filter(unittest.TestCase):
         self.assertGreater(self.total(sure), 0)
         self.assertRegex(with_them, r'name="maybe" value="per_serving" checked')
         self.assertLess(self.total(self.get(iron='15')), self.total(self.get(iron='15', maybe='of_day')))
+
+    def test_what_surely_fits_comes_first(self):
+        only = self.get(protein='least-30', also='milk', sure='per_serving')
+        page = self.get(protein='least-30', also='milk')
+        sure, unknown = self.sure(page)
+        self.assertEqual((sure, 0), self.sure(only))
+        self.assertTrue(sure and unknown)
+        dishes = lambda p: re.findall(r'class="dish" data-key="([^"]+)"', p)
+        first, second = page.split(f'<h2>{unknown:,} more that we cannot count</h2>')
+        self.assertEqual(dishes(first), dishes(only)[:24])
+        self.assertTrue(dishes(second))
+        self.assertFalse(set(dishes(second)) & set(dishes(only)))
+        self.assertIn(f'<h2>{sure} dish', first)
+
+    def test_the_sure_ones_first_on_every_page_and_with_a_standard(self):
+        self.k.set_per_serving({'protein': (20, None)})
+        sure, unknown = self.sure(self.get())
+        self.assertTrue(sure > 24 and unknown)
+        self.assertNotIn('more that we cannot count</h2>', self.get())
+        self.assertIn(f'<h2>{unknown:,} more that we cannot count</h2>', self.get(page=2))
+
+    def test_no_dish_surely_fits(self):
+        page = self.get(protein='least-499')
+        self.assertEqual(self.sure(page)[0], 0)
+        self.assertIn('No dish that surely fits', page)
+
+    def test_a_quick_pick_names_the_sure_ones_first(self):
+        self.k.save_pick('Strong', {'per_serving': {'protein': [30, None]}, 'maybe': ['per_serving']}, 'rice')
+        sure, unknown = self.sure(self.get(protein='least-30'))
+        self.assertIn(f'<b>Strong</b><small>{sure} dishes, and {unknown:,} we cannot count</small>', self.get())
 
     def test_also_show_is_never_there_for_an_allergy(self):
         page = self.get(also='milk')

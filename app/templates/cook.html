@@ -16,12 +16,7 @@
 {{ three(tonight) }}
 {% endif %}
 
-{% if hits %}
-<h2>{{ 'Or one of ' if tonight }}{{ total }} dish{{ 'es' if total != 1 }}{% if want %} with {% for i in want %}{{ names[i] }}{{ (' or ' if either else ' and ') if not loop.last }}{% endfor %}{% endif %}</h2>
-{% if note %}<p>{{ note }}</p>{% endif %}
-{% if stock %}<p class="soft">What you need least extra for comes first.</p>{% endif %}
-<div class="dishes">
-{% for h in hits %}{% call dish(h.id, h.title) %}
+{% macro card(h) %}{% call dish(h.id, h.title) %}
 {% set e = effort_of(h.id) %}{% if cuisines_of[h.id] or times[h.id] or e %}<p class="soft">{{ [cuisines_of[h.id]|map('title')|join(', '), times[h.id]|round|int ~ ' min' if times[h.id] else '', efforts[e.level]|lower if e else '']|select|join(' · ') }}</p>{% endif %}
 {% set numbers, bars, notes = on_card(h) %}{% if numbers %}<p class="soft">{{ numbers|join(' · ') }}</p>{% endif %}
 {% if h.missing %}<p><b class="missing">Missing {{ h.missing|length }}:</b> <span class="soft">{{ h.missing[:4]|join(', ') }}{{ ' and more' if h.missing|length > 4 }}</span></p>{% elif h.almost %}<p class="have"><b>Nearly everything at home</b></p>{% elif not h.unsure %}<p class="have"><b>You have everything</b></p>{% endif %}
@@ -30,8 +25,17 @@
 {% if h.unsure %}<p class="low">Check yourself: {% for t in h.unsure[:2] %}{{ t|truncate(38) }}{{ '; ' if not loop.last }}{% endfor %}{{ ' and ' ~ (h.unsure|length - 2) ~ ' more' if h.unsure|length > 2 }}</p>{% endif %}
 {% for name, percent, sure, say in bars %}<div class="goal"><span>{{ name }}</span>{% if percent is not none %}{{ level(percent, of='of a day, ' ~ name) }}<b>{{ '' if sure else '≥ ' }}{{ percent }}%</b>{% if say %}<small>{{ say }}</small>{% endif %}{% else %}<small>not known</small>{% endif %}</div>{% endfor %}
 {% for t in notes %}<p class="soft first">{{ t|truncate(110) }}</p>{% endfor %}
-{% endcall %}{% endfor %}
+{% endcall %}{% endmacro %}
+{% if hits %}
+<h2>{% if sure %}{{ 'Or one of ' if tonight }}{{ '{:,}'.format(sure) }} dish{{ 'es' if sure != 1 }}{% else %}No dish that surely fits{% endif %}{% if want %} with {% for i in want %}{{ names[i] }}{{ (' or ' if either else ' and ') if not loop.last }}{% endfor %}{% endif %}</h2>
+{% if note %}<p>{{ note }}</p>{% endif %}
+{% if total > sure %}<p class="soft">And {{ '{:,}'.format(total - sure) }} {{ f.doubtful }}, {{ 'after these' if sure else 'below' }}.</p>{% endif %}
+{% if stock and sure %}<p class="soft">What you need least extra for comes first.</p>{% endif %}
+<div class="dishes">
+{% for h in hits[:sure] %}{{ card(h) }}{% endfor %}
 </div>
+{% if total > sure and hits|length > sure %}<h2>{{ '{:,}'.format(total - sure) }}{{ ' more' if sure }} that {{ f.doubtful }}</h2>
+<div class="dishes">{% for h in hits[sure:] %}{{ card(h) }}{% endfor %}</div>{% endif %}
 {% if more %}<p class="row center gap"><a class="btn" href="{{ more }}">Show more</a></p>{% endif %}
 {% elif asked or stock %}
 <section class="card"><p><b>No dish found.</b> {% if meant %}Did you mean <a href="/cook?q={{ meant|urlencode }}"><b>{{ meant }}</b></a>? {% endif %}Take something off, or <a href="{{ f.reset }}" data-soft>reset the filter</a>.</p></section>

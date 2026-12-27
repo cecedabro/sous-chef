@@ -53,7 +53,11 @@ def add(app, c):
 
         def search(text, meal, want=want, wish=wish):
             some = c.filters.find(stock, wish, want=want, text=' '.join(text), soon=c.soon(), either=either, meal=meal)
-            return dataclasses.replace(some, hits=tuple(h for h in some.hits if not finder.has_any(h.id, out))) if out else some
+            hits, sure = [h for h in some.hits if not (out and finder.has_any(h.id, out))], None
+            if some.unsure:                                                    # what surely fits comes first, what we do not know after it
+                sure = {h.id for h in c.filters.find(stock, dataclasses.replace(wish, maybe=()), want=want, text=' '.join(text), soon=c.soon(), either=either, meal=meal).hits}
+                hits.sort(key=lambda h: h.id not in sure)
+            return dataclasses.replace(some, hits=tuple(hits), unsure=sum(h.id not in sure for h in hits) if sure is not None else 0)
 
         note = ''
         leaves = ['meat' if i in ANY_MEAT else k.names[i] for i in out] + [a for a in no_allergens if a not in {k.names[i] for i in out}]
@@ -77,7 +81,7 @@ def add(app, c):
         look = lambda w: search(rest, choice.meal, wish=dataclasses.replace(w, **typed))
         tonight = c.tonight.picks(kitchen, c.mine, c.soon()) if len(stock) >= 5 and not asked else []
         meant = c.words.guess(q) if q and not some.hits else None
-        return c.show(request, 'cook', meant=meant, tonight=tonight, q=q, want=want, either=either, note=note, hits=some.hits[:shown] if asked or stock else (), total=len(some.hits), stock=stock, asked=asked,
+        return c.show(request, 'cook', meant=meant, tonight=tonight, q=q, want=want, either=either, note=note, hits=some.hits[:shown] if asked or stock else (), total=len(some.hits), sure=len(some.hits) - some.unsure, stock=stock, asked=asked,
                       more=chooser.url(choice, kitchen, page=page + 1) if len(some.hits) > shown else None, f=chooser.view(choice, kitchen, open, some, edit, strange, look, part), on_card=lambda h: chooser.on_card(h, wish),
                       exact=c.exact, cuisines_of=c.cuisines_of, times=finder.minutes, effort_of=c.filters.effort, efforts=EFFORT)
 

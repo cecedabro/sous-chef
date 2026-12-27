@@ -184,6 +184,10 @@ class Chooser:
     def leaves_out(self, wish):
         return self.first('No', [self.allergen(a)[0].lower() for a in wish.allergies] + [self.k.names[i] for i in wish.without])
 
+    def doubtful(self, wish):
+        """What the dishes are called that are only in sight because of "also show": 268 we cannot count"""
+        return 'we cannot count' if {n for n in wish.maybe if getattr(wish, n)} <= {'per_serving', 'of_day'} else 'we are not sure of'
+
     @staticmethod
     def step(steps, now):
         """Where the slider stands: 0 = any"""
@@ -222,7 +226,7 @@ class Chooser:
             picked = filters.pick(choices, kitchen, now=w)
             good = {x: v for x, v in choices.items() if x in {f.name for f in dataclasses.fields(Wish)}}
             on = picked.wish == w and len(picked.gone) < sum(len(v) if isinstance(v, (list, dict)) else 1 for n, v in good.items() if n != 'maybe')
-            picks.append(dict(name=name, picture=picture, own=own, on=on, gone=picked.gone, dishes=len(look(picked.wish).hits) if look else None, url=to(**{n: getattr(me, n) for n in good}) if on else to(maybe=picked.wish.maybe, **{n: getattr(picked.wish, n) for n in good if n != 'maybe'})))
+            picks.append(dict(name=name, picture=picture, own=own, on=on, gone=picked.gone, dishes=(len(there.hits) - there.unsure, there.unsure, self.doubtful(picked.wish)) if look and (there := look(picked.wish)) else None, url=to(**{n: getattr(me, n) for n in good}) if on else to(maybe=picked.wish.maybe, **{n: getattr(picked.wish, n) for n in good if n != 'maybe'})))
         old = kitchen.picks().get(edit)
         keep = old['choices'] if old else filters.choices(w, kitchen)
         ticked = set().union(*(cuisines.inside(self.k, x) for x in w.cuisine)) if w.cuisine else set()
@@ -243,7 +247,7 @@ class Chooser:
             x = lo if lo is not None else hi
             macros.append(dict(id=n, name=name, unit=unit, side=usual if x is None else 'least' if lo is not None else 'most', now=x, steps=steps, step=self.step(steps, x)))
         return dict(
-            choice=choice, wish=w, me=me, open=open if open in SECTIONS or open in ALSO else '', at=ALSO.get(open, open), sections=SECTIONS, says=says, labels=labels, total=len(found.hits) if found else 0,
+            choice=choice, wish=w, me=me, open=open if open in SECTIONS or open in ALSO else '', at=ALSO.get(open, open), sections=SECTIONS, says=says, labels=labels, sure=len(found.hits) - found.unsure if found else 0, unsure=found.unsure if found else 0, doubtful=self.doubtful(w),
             reset=self.url(Choice(filters.standard(kitchen, home=w.home), choice.q, 'dinner'), kitchen), here=self.url(choice, kitchen),
             homes=HOMES, kinds=KINDS, diets=DIETS, efforts=EFFORT, minutes=MINUTES, marks=MARKS, step=self.step(MINUTES, w.minutes), macros=macros, sides=SIDES, micros={n: (vitamin(n), g.note) for n, g in need.items()}, micro_steps=STEPS, part=part if part == 'micros' else '',
             about=', '.join(x for x in ({'women': 'for women', 'men': 'for men'}.get(w.you.get('sex')), f"{w.you['age']} years" if w.you.get('age') else '') if x),

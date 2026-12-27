@@ -18,7 +18,7 @@
 {% if said and f.open %}<p class="hint" role="status">{{ said }}</p>{% endif %}
 
 <section data-pane="quick"{{ ' hidden' if (f.open or 'quick') != 'quick' }}><h3>Quick picks</h3>
-<div class="picks">{% for p in f.picks %}<div class="pick" data-key="{{ p.name }}"><a href="{{ p.url }}" data-soft{% if p.on %} aria-current="true"{% endif %}>{{ pic(p.picture) }}<b>{{ p.name }}</b>{% if p.dishes is not none %}<small>{{ '{:,}'.format(p.dishes) }} dish{{ 'es' if p.dishes != 1 }}</small>{% endif %}{% if p.gone %}<small>partly gone</small>{% endif %}</a>{% if p.own %}<a class="edit" href="{{ f.here }}{{ '&' if '?' in f.here else '?' }}open=new&edit={{ p.name|urlencode }}" data-soft>Change</a>{% endif %}</div>{% endfor %}
+<div class="picks">{% for p in f.picks %}<div class="pick" data-key="{{ p.name }}"><a href="{{ p.url }}" data-soft{% if p.on %} aria-current="true"{% endif %}>{{ pic(p.picture) }}<b>{{ p.name }}</b>{% if p.dishes is not none %}{% set sure, unsure, doubtful = p.dishes %}<small>{{ '{:,}'.format(sure) }} dish{{ 'es' if sure != 1 }}{% if unsure %}, and {{ '{:,}'.format(unsure) }} {{ doubtful }}{% endif %}</small>{% endif %}{% if p.gone %}<small>partly gone</small>{% endif %}</a>{% if p.own %}<a class="edit" href="{{ f.here }}{{ '&' if '?' in f.here else '?' }}open=new&edit={{ p.name|urlencode }}" data-soft>Change</a>{% endif %}</div>{% endfor %}
 <div class="pick"><button type="button" class="plus" data-section="new"><i>+</i>Make your own</button></div></div></section>
 
 <section data-pane="new"{{ ' hidden' if f.open != 'new' }}><h3>{{ 'Change this quick pick' if f.edit else 'Your own quick pick' }}</h3>
@@ -72,5 +72,5 @@
 <div class="branch"><span class="hint">Special tools</span><button type="button" class="unfold" data-unfold="more-tools" aria-expanded="false" aria-label="More tools">{{ icon('more') }}</button></div><div class="fold" id="more-tools"><div class="kids">{% for t, name, on in f.tools[f.most_tools:] %}{{ tick('tool', t, name|capitalize, on) }}{% endfor %}</div></div>
 {{ standard('tools', f.changed.tools) }}{{ doubt('tools') }}</section>
 </div>
-<div class="foot"><a href="{{ f.reset }}" data-soft>Reset filter</a><button class="main" data-show-all>Show {{ '{:,}'.format(f.total) }} dish{{ 'es' if f.total != 1 }}</button></div>
+<div class="foot"><a href="{{ f.reset }}" data-soft>Reset filter</a><button class="main" data-show-all>Show {{ '{:,}'.format(f.sure) }} dish{{ 'es' if f.sure != 1 }}{% if f.unsure %}<small>and {{ '{:,}'.format(f.unsure) }} {{ f.doubtful }}</small>{% endif %}</button></div>
 </dialog>

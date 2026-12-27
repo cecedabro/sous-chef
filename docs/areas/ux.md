@@ -227,3 +227,4 @@ What it needs from the other chats: see [the list above](#what-version-1-of-the-
 | U17 | 2026-12-27 | "Sort by" in the kitchen sorts inside each place. Round 11 made one long list, but the places are what makes it a kitchen | Proposed |
 | U18 | 2026-12-27 | Every slider starts at the left with "any", also the time. Protein and fibre are "at least", the rest "at most"; a tap turns it around | Proposed |
 | U19 | 2026-12-27 | Calories and protein stand on every dish card that we can count. Bars only for the vitamins and minerals you asked for | Proposed |
+| U20 | 2026-12-27 | Dishes that surely fit always come first and give the number on the button. The ones we do not know come after them, under their own heading, for every filter with "Also show" and also for a standard from Me | Proposed |

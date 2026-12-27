@@ -957,7 +957,16 @@ html:has(.cabinet[open]) {
   color: var(--soft);
   font-size: var(--t-small);
 }
+.foot .main small {
+  display: block;
+  font-size: var(--t-tiny);
+  font-weight: 400;
+  line-height: 1.2;
+}
 .foot .main {
+  flex-direction: column;
+  gap: 0;
+  white-space: nowrap;
   background: var(--cream);
   border-color: var(--cream);
   color: var(--on-cream);
