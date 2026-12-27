@@ -13,6 +13,7 @@ You decide what is true, and you can prove it. Every fact in the app leads back 
 | Safety rules, and where they come from | `safety/rules.yaml`, `safety/sources.yaml` |
 | The ingredients, their other names and allergens | [ingredients.txt](../../data/ingredients.txt) |
 | Which food in a table is our ingredient | `data/links/*.csv`; what must never be linked: `never.csv`, `never-values.csv` |
+| Which other table fills an empty number | [fill.py](../../data/fill/fill.py) has the rules, `fill.csv` is what comes out |
 | A new dataset | [data/README.md](../../data/README.md). The original file is never edited |
 | Recipes and articles | `catalogue/`, made by scripts: fix the script (engine), not the text |
 
@@ -46,3 +47,4 @@ You decide what is true, and you can prove it. Every fact in the app leads back 
 | S7 | 2026-12-27 | "15% of goal" in the dish filter is one serving next to the EFSA amount for one day, by sex and age, not the food label. Vitamin D, E and selenium may be in it, each with a short note | Proposed. EFSA follows S1. A filter says what is in a dish, not that you lack something |
 | S8 | 2026-12-27 | Over 100% is called "more than a whole day", not better. Above the upper limit there is a calm warning, for seven nutrients; for vitamin A only retinol counts | Proposed. Words and the list: `dish_filter` in weekly-goals.yaml |
 | S9 | 2026-12-27 | An allergen stands on one of three lists: contains, check the label, or not on the EU list. An official source may add a warning; it never takes one of our own away | Proposed. A warning too many costs a look at the label, one too few can hurt someone |
+| S10 | 2026-12-27 | An empty place in a nutrition profile may be filled from another table: the same food, Europe first, never over a number that is there, and the page says which table. This changes 53 and 62 in decisions.md, "never mixed" | Proposed. Without it 219 of 694 dishes have all eleven nutrients of the filter, with it 609. Tables measure in slightly other ways, so a filled number is a bit less exact |

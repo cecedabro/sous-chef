@@ -9,6 +9,7 @@ Everything the app knows comes from here, and can be traced back to here. **You 
 | `links/auto/<name>.csv` | The same, found by comparing names | Only the script. Never edit |
 | `links/never.csv` | Links the script may not make, with the reason | By hand |
 | `links/never-values.csv` | One number in a table that cannot be right: bay leaf that is all sugar. Left out, so the app says "not known" | By hand |
+| `fill/fill.csv` | Which food in **another** table fills an empty place in a nutrition profile. The number itself is not in it: the build reads it in that table | `.venv/bin/python data/fill/fill.py`, where the rules are. Never edit |
 | `links/edible.csv` | Which British food tells how much is left after peeling or boning, where the food has no link of its own | By AI, not checked |
 | `links/checked.csv` | Which links a person looked at | By `python3 -m pipeline review`, never by the AI |
 | `links/never-weights.csv` | Weights in a table that belong to something else: a sugar cube is no "piece" of sugar | By hand |
@@ -143,7 +144,9 @@ sqlite3 data/knowledge.db "SELECT amount, unit, food, record, folder FROM number
 
 How many ingredients have what: [data report](../docs/data-report.md). The links by hand and by name are not checked by a person yet.
 
-One nutrition profile always comes from one table; we never mix tables. No clear match means "not known", never zero.
+One nutrition profile comes from one table. An **empty place** in it may be filled from another table (`fill/fill.csv`, S10 in [sources.md](../docs/areas/sources.md)): the French table has no folate for an onion, five others do.
+Only for the same food, never over a number that is there, never for energy, protein, fat and carbohydrate, and always with the name of that other table. No clear match means "not known", never zero.
+A zero is not believed when the other tables have a number: Norway says 0 potassium for cream, Sweden 100. After a new edition or a new link: build, run `data/fill/fill.py`, and look at `git diff`.
 
 ## How we use the numbers
 
