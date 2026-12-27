@@ -120,7 +120,7 @@ Nutrition per 100 g. A missing row means NOT KNOWN, never zero. "trace" and "bel
 
 ## nutrition_value
 
-1,125,008 rows. Columns: `code`, `nutrient`, `amount`, `note`.
+1,125,001 rows. Columns: `code`, `nutrient`, `amount`, `note`.
 
 ## nutrition_link
 
@@ -130,7 +130,7 @@ Nutrition per 100 g. A missing row means NOT KNOWN, never zero. "trace" and "bel
 
 One number of a table that stands alone against the other tables (pipeline/outliers.py). The app leaves it out: not known.
 
-1,054 rows. Columns: `ingredient_id`, `state`, `code`, `nutrient`, `amount`, `middle`, `others`.
+1,053 rows. Columns: `ingredient_id`, `state`, `code`, `nutrient`, `amount`, `middle`, `others`.
 
 ## portion
 
@@ -214,7 +214,7 @@ The same thing in other databases, by way of Wikidata: species, plant registers,
 
 LINEAGE. Every single thing we claim about an ingredient, with who says it and where to look it up. Where one number comes from: SELECT * FROM number_claim WHERE ingredient_id = 'leek' AND nutrient = 'vitamin-c'. In the file of the source, look for `record` without the letters in front.
 
-176,743 rows. Columns: `ingredient_id`, `state`, `nutrient`, `amount`, `unit`, `note`, `source_id`, `record`, `food`, `url`, `folder`, `match`, `how`.
+176,736 rows. Columns: `ingredient_id`, `state`, `nutrient`, `amount`, `unit`, `note`, `source_id`, `record`, `food`, `url`, `folder`, `match`, `how`.
 
 ## claim
 

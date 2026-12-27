@@ -751,6 +751,10 @@ lime-juice,raw,selenium,usda-sr-legacy,168156,same
 ling,cooked,vitamin-a,german-food-table,T202152,same
 ling,cooked,vitamin-e,german-food-table,T202152,same
 ling,raw,vitamin-a,norwegian-food-table,04.019,same
+long-grain-rice,cooked,selenium,cofid,11-862,same
+long-grain-rice,raw,iron,cofid,11-861,same
+long-grain-rice,raw,calcium,cofid,11-861,same
+long-grain-rice,raw,selenium,cofid,11-861,same
 long-grain-rice,raw,vitamin-c,cofid,11-861,same
 loquat,raw,fibre,usda-sr-legacy,169908,same
 loquat,raw,folate,usda-sr-legacy,169908,same
@@ -1338,6 +1342,7 @@ spelt-flour,as-sold,vitamin-a,norwegian-food-table,05.495,same
 spelt-flour,as-sold,vitamin-e,norwegian-food-table,05.495,same
 spelt-flour,as-sold,vitamin-b12,norwegian-food-table,05.495,same
 spelt-flour,as-sold,folate,norwegian-food-table,05.495,same
+spinach,as-sold,vitamin-c,ciqual,20059,same
 spinach,cooked,selenium,swiss-food-table,1025,same
 spinach,cooked,folate,german-food-table,G211162,same
 spinach,raw,folate,norwegian-food-table,06.064,same

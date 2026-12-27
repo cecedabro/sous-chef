@@ -53,13 +53,10 @@ Rice, white, long-grain, uncooked (raw; same food).
 | Sugars | 0.1 g |
 | Fibre | 1 g |
 | Salt | 0 g |
-| Calcium | 0 mg |
-| Iron | 0 mg |
 | Magnesium | 9 mg |
 | Potassium | 52 mg |
 | Zinc | 1.3 mg |
 | Iodine | 2 µg |
-| Selenium | 0 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.05 mg |
