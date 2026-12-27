@@ -42,37 +42,35 @@ Alcoholic beverage originating from Mexico. [Wikipedia](https://en.wikipedia.org
 
 ## Nutrition per 100 g
 
-Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof (as-sold; the closest food in the table).
+Agave spirit (Mezcal/Tequila) (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 231 kcal |
+| Energy | 234 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | 0 g (calculated) |
+| Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.0025 g (calculated) |
+| Salt | 0.002 g |
 | Calcium | 0 mg |
-| Iron | 0.04 mg |
+| Iron | 0.12 mg |
 | Magnesium | 0 mg |
 | Potassium | 2 mg |
-| Zinc | 0.04 mg |
-| Selenium | 0 µg |
-| Vitamin A | 0 µg (calculated) |
-| Vitamin B1 (thiamin) | 0.006 mg |
-| Vitamin B2 (riboflavin) | 0.004 mg |
-| Vitamin B3 (niacin) | 0.013 mg |
-| Vitamin B6 | 0.001 mg |
+| Zinc | 0.06 mg |
+| Iodine | 1 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.008 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
 | Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0 mg |
-| Vitamin K1 | 0 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174815. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food P7A4000. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

@@ -14,38 +14,37 @@
 
 ## Nutrition per 100 g
 
-Atlantic herring, raw (raw; borrowed from herring).
+Matjes herring mild salted (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 176 kcal |
-| Protein | 17.7 g |
-| Fat | 11.7 g |
-| Saturated fat | 2.82 g |
+| Energy | 272 kcal |
+| Protein | 16 g |
+| Fat | 22.6 g |
+| Saturated fat | 4.129 g |
 | Carbohydrate | 0 g |
-| Sugars | trace |
+| Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.22 g |
-| Calcium | 61.6 mg |
-| Iron | 1.21 mg |
-| Magnesium | 27 mg |
-| Potassium | 342 mg |
-| Zinc | 0.79 mg |
-| Iodine | 54.1 µg |
-| Selenium | 31.2 µg |
-| Vitamin A | 38.1 µg |
-| Vitamin B1 (thiamin) | 0.035 mg |
-| Vitamin B2 (riboflavin) | 0.24 mg |
-| Vitamin B3 (niacin) | 3.95 mg |
-| Vitamin B6 | 0.38 mg |
-| Folate (vitamin B11) | 9.4 µg |
-| Vitamin B12 | 11.5 µg |
-| Vitamin C | 0.75 mg |
-| Vitamin D | 10.7 µg |
-| Vitamin E | 1.21 mg |
-| Vitamin K1 | 0.45 µg |
+| Salt | 6.25 g |
+| Calcium | 43 mg |
+| Iron | 1.3 mg |
+| Magnesium | 35 mg |
+| Potassium | 319 mg |
+| Zinc | 0.46 mg |
+| Iodine | 40 µg |
+| Vitamin A | 16 µg |
+| Vitamin B1 (thiamin) | 0.1 mg |
+| Vitamin B2 (riboflavin) | 0.166 mg |
+| Vitamin B3 (niacin) | 0.842 mg |
+| Vitamin B6 | 0.133 mg |
+| Folate (vitamin B11) | 1.1 µg |
+| Vitamin B12 | 6.195 µg |
+| Vitamin C | 0.276 mg |
+| Vitamin D | 22.25 µg |
+| Vitamin E | 0.575 mg |
+| Vitamin K1 | 0.402 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26011. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food T103100. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

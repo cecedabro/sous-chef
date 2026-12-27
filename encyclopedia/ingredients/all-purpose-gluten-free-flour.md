@@ -22,7 +22,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Gluten-Free
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Flour, gluten-free, Finax (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 343 kcal |
+| Protein | 3.4 g |
+| Fat | 0.7 g |
+| Saturated fat | 0.2 g |
+| Carbohydrate | 79.7 g |
+| Sugars | 3.7 g |
+| Fibre | 2 g |
+| Salt | 0 g |
+| Calcium | 4 mg |
+| Iron | 5.1 mg |
+| Magnesium | 16 mg |
+| Potassium | 34 mg |
+| Zinc | 0.2 mg |
+| Iodine | 0 µg |
+| Selenium | 0 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.6 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 6.4 mg |
+| Vitamin B6 | 0.6 mg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.1 mg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.478. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

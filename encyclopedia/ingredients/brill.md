@@ -16,37 +16,33 @@
 
 ## Nutrition per 100 g
 
-Fish (average), raw (raw; borrowed from fish).
+Turbot, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 124 kcal |
-| Protein | 19.1 g |
-| Fat | 5.3 g |
-| Saturated fat | 0.8 g |
+| Energy | 85.5 kcal |
+| Protein | 17.9 g |
+| Fat | 1.55 g |
+| Saturated fat | 0.19 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.2 g |
-| Calcium | 17 mg |
-| Iron | 0.5 mg |
-| Magnesium | 25 mg |
-| Potassium | 410 mg |
-| Zinc | 0.4 mg |
-| Iodine | 65 µg |
-| Selenium | 33 µg |
-| Vitamin A | 7 µg |
-| Vitamin B1 (thiamin) | 0.12 mg |
-| Vitamin B2 (riboflavin) | 0.1 mg |
-| Vitamin B3 (niacin) | 4.92 mg |
-| Vitamin B6 | 0.36 mg |
-| Folate (vitamin B11) | 11.2 µg |
-| Vitamin B12 | 3.38 µg |
-| Vitamin C | 0.6 mg |
-| Vitamin D | 4.7 µg |
-| Vitamin E | 1.12 mg |
+| Salt | 0.23 g |
+| Calcium | 49 mg |
+| Iron | 0.25 mg |
+| Magnesium | 23 mg |
+| Potassium | 415 mg |
+| Iodine | 35 µg |
+| Vitamin B1 (thiamin) | 0.043 mg |
+| Vitamin B2 (riboflavin) | 0.085 mg |
+| Vitamin B3 (niacin) | 3.6 mg |
+| Vitamin B6 | 0.15 mg |
+| Folate (vitamin B11) | 16 µg |
+| Vitamin B12 | 1.05 µg |
+| Vitamin C | 1.7 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 1098. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26174. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -44,7 +44,32 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ground_Cray
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Shrimps, dried (dried; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 245 kcal |
+| Protein | 55.8 g |
+| Fat | 2.4 g |
+| Saturated fat | 0.4 g |
+| Carbohydrate | trace |
+| Sugars | trace |
+| Salt | 10.825 g (calculated) |
+| Calcium | 1200 mg |
+| Iron | 21.3 mg |
+| Magnesium | 290 mg |
+| Potassium | 500 mg |
+| Zinc | 3.7 mg |
+| Iodine | 400 µg |
+| Selenium | 170 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.07 mg |
+| Vitamin B3 (niacin) | 2.8 mg |
+| Folate (vitamin B11) | 70 µg |
+| Vitamin B12 | 5 µg |
+| Vitamin C | trace |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-249. A nutrient that is not listed is not known.
 
 ## Recipes (40)
 

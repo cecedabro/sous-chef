@@ -104,6 +104,12 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 88 | 2026-12-27 | Minced meat never gets the temperature of a pink steak, whatever it is minced from | Mincing brings the outside in. The exception of the Voedingscentrum is for one whole piece | Proposed |
 | 89 | 2026-12-27 | An update counts what our own reader gets out of a new file, not how many lines it has | A file with other column names looked fine and took away 237 confirmed allergens | Proposed |
 | 90 | 2026-12-27 | Every claim names its record, also when it comes from a parent: "mollusc > cockles" | Otherwise you cannot look it up | Proposed |
+| 91 | 2026-12-27 | "Goes with" is ordered by how strong the proof is (log-likelihood ratio, [Dunning 1993](https://aclanthology.org/J93-1003/)), not by how many times more than by chance | Three recipes by accident beat sixty that mean it: cinnamon went with everclear before cloves | Proposed |
+| 92 | 2026-12-27 | A number of people that we guessed never changes the amounts, and we do not guess for food with shell or bones | It made a recipe for 2 kg of mussels into 300 g, silently | Proposed |
+| 93 | 2026-12-27 | No total of nutrients when less than half of the lines has a weight, or when flour, sugar or butter with an amount is not in it; no salt when it is more than 10 g for one person | A wrong number is worse than no number | Proposed |
+| 94 | 2026-12-27 | Buy more of something you still have, and the date of the old pack stays until you say it is gone or give a new date | The old pack is the one that makes you ill | Proposed |
+| 95 | 2026-12-27 | We leave out the water of the Norwegian table, and what grows in the pan is worked out inside one table | It is exactly 100 minus the rest in 9 of 10 foods, also in salt: worked out, not measured. Mixing it with others gave lentils that grow too little | Proposed |
+| 96 | 2026-12-27 | "Without" in the search leaves out every recipe that names it anywhere, also as a choice, and says what it could not leave out | Somebody may search like that around an allergy | Proposed |
 
 ## Where we are
 

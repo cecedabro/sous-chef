@@ -8,7 +8,8 @@ kind: measured
 gives: Nutrition of 2,121 foods per 100 g, and what a piece, a clove, a slice or a spoon weighs
 limits: >
   Foods as sold in Norway. A missing amount means not known, never zero. A piece is a typical one; yours differs. We do not use its "portion",
-  because that is what one person eats and not the weight of a thing. The file is the original from the public API, only compressed with gzip.
+  because that is what one person eats and not the weight of a thing. The file is the original from the public API, only compressed with gzip. We leave out its water: in 9 of 10 foods that is exactly 100 minus the rest, so it is worked out and not measured
+  (knowledge/nutrients.yaml).
 version: "2026"
 fetch:
   - {file: foods.json.gz, url: "https://www.matvaretabellen.no/api/en/foods.json", gzip: true}

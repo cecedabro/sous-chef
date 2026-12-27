@@ -33,7 +33,7 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Nutrition per 100 g
 
-Sesame oil (as-sold; borrowed from sesame oil).
+Sesame oil (as-sold; same food).
 
 | What | Amount |
 |---|---|
@@ -62,6 +62,12 @@ Sesame oil (as-sold; borrowed from sesame oil).
 | Vitamin K1 | 13.6 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17400. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 3.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sesame oil"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (4)
 

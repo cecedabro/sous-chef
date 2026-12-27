@@ -6,6 +6,10 @@
 
 Seasoned clarified butter used in Ethiopian and Eritrean cuisine. [Wikipedia](https://en.wikipedia.org/wiki/Niter_kibbeh) · [Wikidata Q2697883](https://www.wikidata.org/wiki/Q2697883)
 
+## What it weighs
+
+tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ghee"); decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ghee").
+
 ## Diet
 
 - vegan: no (our own allergen list and food groups, not checked by a person)
@@ -20,7 +24,37 @@ Seasoned clarified butter used in Ethiopian and Eritrean cuisine. [Wikipedia](ht
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Ghee (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 897 kcal |
+| Protein | 0.3 g |
+| Fat | 99.5 g |
+| Saturated fat | 61.9 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0 g |
+| Calcium | 4 mg |
+| Iron | 0 mg |
+| Magnesium | 0 mg |
+| Potassium | 5 mg |
+| Zinc | 0 mg |
+| Iodine | 44 µg |
+| Selenium | 0 µg |
+| Vitamin A | 856 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 2.8 mg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 08.252. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

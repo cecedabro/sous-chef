@@ -13,37 +13,43 @@ Species of Phaeophyceae. Latin: *Himanthalia elongata*. [Wikipedia](https://en.w
 
 ## Nutrition per 100 g
 
-Seaweed, wakame, raw (raw; borrowed from seaweed).
+Sea thong (Himanthalia elongata), dried or dehydrated (dried; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 45 kcal |
-| Protein | 3.03 g |
-| Fat | 0.64 g |
-| Saturated fat | 0.13 g |
-| Carbohydrate | 8.64 g (calculated) |
-| Sugars | 0.65 g |
-| Fibre | 0.5 g |
-| Salt | 2.18 g (calculated) |
-| Calcium | 150 mg |
-| Iron | 2.18 mg |
-| Magnesium | 107 mg |
-| Potassium | 50 mg |
-| Zinc | 0.38 mg |
-| Selenium | 0.7 µg |
-| Vitamin A | 36 µg (calculated) |
-| Vitamin B1 (thiamin) | 0.06 mg |
-| Vitamin B2 (riboflavin) | 0.23 mg |
-| Vitamin B3 (niacin) | 1.6 mg |
-| Vitamin B6 | 0.002 mg |
-| Folate (vitamin B11) | 196 µg |
-| Vitamin B12 | 0 µg |
-| Vitamin C | 3 mg |
-| Vitamin D | 0 µg |
-| Vitamin E | 1 mg |
-| Vitamin K1 | 5.3 µg |
+| Energy | 227 kcal |
+| Protein | 9.9 g |
+| Fat | 2.28 g |
+| Saturated fat | 0.25 g |
+| Carbohydrate | 26.4 g |
+| Sugars | 0.03 g |
+| Fibre | 30.8 g |
+| Salt | 8.93 g |
+| Calcium | 803 mg |
+| Iron | 2.14 mg |
+| Magnesium | 1050 mg |
+| Potassium | 6770 mg |
+| Zinc | 4.2 mg |
+| Iodine | 8960 µg |
+| Selenium | 5.89 µg |
+| Vitamin A | 498 µg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.25 mg |
+| Vitamin B3 (niacin) | 1.91 mg |
+| Vitamin B6 | 0.098 mg |
+| Folate (vitamin B11) | 83.5 µg |
+| Vitamin C | 120 mg |
+| Vitamin D | 0.28 µg |
+| Vitamin E | 6.56 mg |
+| Vitamin K1 | 173 µg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170496. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20992. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 11.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sea thong (Himanthalia elongata), dried or dehydrated"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## The same in other databases
 

@@ -14,37 +14,38 @@ Traditional Tuscan dessert wine made from dried grapes and aged in small wooden 
 
 ## Nutrition per 100 g
 
-Wine (average) (as-sold; borrowed from wine).
+Wine, sweet (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 76.7 kcal |
-| Protein | 0.16 g |
-| Fat | below 0.3 g |
+| Energy | 148 kcal |
+| Protein | 0.2 g |
+| Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | 0.96 g |
-| Sugars | 0.83 g |
-| Fibre | below 0.61 g |
-| Salt | 0.0056 g (calculated) |
-| Calcium | 7.71 mg |
-| Iron | 0.47 mg |
-| Magnesium | 9.22 mg |
-| Potassium | 101 mg |
-| Zinc | 0.17 mg |
-| Iodine | 1.59 µg |
-| Selenium | 1.31 µg |
-| Vitamin A | 0.94 µg |
-| Vitamin B1 (thiamin) | 0.015 mg |
-| Vitamin B2 (riboflavin) | 0.016 mg |
-| Vitamin B3 (niacin) | 0.098 mg |
-| Vitamin B6 | 0.036 mg |
-| Vitamin B12 | trace |
-| Vitamin C | below 1.27 mg |
-| Vitamin D | below 0.061 µg |
-| Vitamin E | below 0.061 mg |
-| Vitamin K1 | below 0.14 µg |
+| Carbohydrate | 9.96 g |
+| Sugars | 7.78 g |
+| Fibre | 0 g |
+| Salt | 0.023 g |
+| Calcium | 8 mg |
+| Iron | 0.24 mg |
+| Magnesium | 9 mg |
+| Potassium | 92 mg |
+| Zinc | 0.07 mg |
+| Iodine | 1 µg |
+| Selenium | 0.035 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.018 mg |
+| Vitamin B2 (riboflavin) | 0.018 mg |
+| Vitamin B3 (niacin) | 0.21 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 5210. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1006. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

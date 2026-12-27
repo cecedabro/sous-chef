@@ -23,7 +23,37 @@ Italian sweet pepper. [Wikipedia](https://en.wikipedia.org/wiki/Friggitello) · 
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Fefferoni pickled canned (tinned; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 19 kcal |
+| Protein | 0.7 g |
+| Fat | 0.1 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 1.7 g |
+| Sugars | 0.6 g |
+| Fibre | 4.5 g |
+| Salt | 4.3 g |
+| Calcium | 32 mg |
+| Iron | 0.7 mg |
+| Magnesium | 13 mg |
+| Potassium | 86 mg |
+| Zinc | 0.2 mg |
+| Iodine | 49 µg |
+| Selenium | 0.7 µg |
+| Vitamin A | 8 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.46 mg |
+| Vitamin B6 | 0.12 mg |
+| Folate (vitamin B11) | 13.6 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.3 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.1 mg |
+
+Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 423. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

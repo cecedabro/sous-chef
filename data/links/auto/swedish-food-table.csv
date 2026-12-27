@@ -46,6 +46,7 @@ calf-liver,raw,1441,Veal liver raw
 canned-tuna,tinned,1278,Tuna in water canned drained
 cape-gooseberry,as-sold,567,Physalis
 carambola,as-sold,2570,Carambola (star fruit)
+caramel,as-sold,7254,Caramel
 carrot,as-sold,289,Carrot
 carrot-juice,as-sold,301,Carrot juice
 cauliflower,as-sold,322,Cauliflower
@@ -183,7 +184,6 @@ lychee,as-sold,2569,Lychee
 macadamia,as-sold,7024,Macadamia nuts
 mackerel,raw,1260,Mackerel raw
 mango,as-sold,574,Mango
-margarine,as-sold,7165,Liquid margarine 70% fat
 marmalade,as-sold,1793,Orange marmalade
 mayonnaise,as-sold,50,Mayonnaise 80% fat
 meringue,as-sold,1626,Meringue
@@ -250,7 +250,6 @@ pork-trotter,raw,973,Pork trotters raw
 potato,cooked,236,New potatoes unsalted boiled
 potato,raw,4512,New potatoes raw
 potato-chips,as-sold,1588,Potato crisps 25% fat
-potato-flour,as-sold,1946,Potato flour
 prickly-pear,as-sold,564,Prickly pear
 prune,dried,605,Prunes dried
 psyllium-husk,as-sold,6154,Psyllium husk
@@ -267,7 +266,6 @@ raspberry,as-sold,523,Raspberries
 raspberry-jam,as-sold,1804,Raspberry jam
 red-bell-pepper,as-sold,351,Bell pepper red
 red-cabbage,as-sold,355,Red cabbage
-red-cabbage,cooked,453,Red cabbage cooked
 red-cabbage,tinned,500,Red cabbage canned
 red-currant,as-sold,585,Red currant
 red-onion,as-sold,4947,Onion red
@@ -310,12 +308,10 @@ sunflower-seed,as-sold,1574,Sunflower seeds
 sushi-rice,cooked,6782,Sushi rice boiled
 sweet-and-sour-sauce,as-sold,1974,Sweet and sour sauce
 sweet-chili-sauce,as-sold,2007,Sweet chili sauce
-sweet-potato,cooked,3771,Sweet potato baked
 sweet-soy-sauce,as-sold,910,Soy sauce sweet
 sweetbread,raw,1439,Veal sweetbread raw
 teff-flour,as-sold,6869,Teff flour
 tempeh,as-sold,7027,Tempeh
-teriyaki-sauce,as-sold,2012,Teriyaki sauce
 tilapia,raw,2468,Tilapia raw
 tomato,as-sold,364,Tomato
 turbot,raw,1251,Turbot raw

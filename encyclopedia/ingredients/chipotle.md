@@ -8,7 +8,7 @@ Smoke-dried jalapeño. [Wikipedia](https://en.wikipedia.org/wiki/Chipotle) · [N
 
 ## What it weighs
 
-decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
+decilitre: about 15.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chile, sun-dried"); decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
 
 ## Diet
 
@@ -37,35 +37,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chipotle_Pe
 
 ## Nutrition per 100 g
 
-Chili pepper, raw (raw; borrowed from chili pepper).
+Peppers, hot chile, sun-dried (dried; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 37.4 kcal |
-| Protein | 1.87 g |
-| Fat | 0.44 g |
-| Saturated fat | 0.042 g |
-| Carbohydrate | 5.75 g |
-| Sugars | 4.01 g |
-| Fibre | 1.5 g |
-| Salt | 0.023 g |
-| Calcium | 14 mg |
-| Iron | 1.03 mg |
-| Magnesium | 23 mg |
-| Potassium | 322 mg |
-| Zinc | 0.26 mg |
-| Vitamin A | 44.5 µg |
-| Vitamin B1 (thiamin) | 0.072 mg |
-| Vitamin B2 (riboflavin) | 0.086 mg |
-| Vitamin B3 (niacin) | 1.24 mg |
-| Vitamin B6 | 0.51 mg |
+| Energy | 324 kcal |
+| Protein | 10.58 g |
+| Fat | 5.81 g |
+| Saturated fat | 0.813 g |
+| Carbohydrate | 41.16 g (calculated) |
+| Sugars | 41.06 g |
+| Fibre | 28.7 g |
+| Salt | 0.2275 g (calculated) |
+| Calcium | 45 mg |
+| Iron | 6.04 mg |
+| Magnesium | 88 mg |
+| Potassium | 1870 mg |
+| Zinc | 1.02 mg |
+| Selenium | 3.5 µg |
+| Vitamin A | 2648.8 µg (calculated) |
+| Vitamin B1 (thiamin) | 0.081 mg |
+| Vitamin B2 (riboflavin) | 1.205 mg |
+| Vitamin B3 (niacin) | 8.669 mg |
+| Vitamin B6 | 0.81 mg |
+| Folate (vitamin B11) | 51 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 144 mg |
+| Vitamin C | 31.4 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.69 mg |
-| Vitamin K1 | 14 µg |
+| Vitamin E | 3.14 mg |
+| Vitamin K1 | 108.2 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168570. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

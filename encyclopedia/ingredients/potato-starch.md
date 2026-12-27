@@ -17,7 +17,7 @@ decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 8 recipes with potato starch have it, 20.8 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 9 recipes with potato starch have it, 18.5 times as often as by chance
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.68); not in our own recipes
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); in 1 of our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes
@@ -72,7 +72,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (8)
+## Recipes (9)
 
 - [Daifuku (Sweet Filled Mochi)](../../catalogue/recipes/d/daifuku-sweet-filled-mochi.md)
 - [Rhubarb Fool](../../catalogue/recipes/r/rhubarb-fool.md)
@@ -81,7 +81,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Agedashi Tofu](../../catalogue/recipes/a/agedashi-tofu.md)
 - [Mango Atchar](../../catalogue/recipes/m/mango-atchar.md)
 - [Lemon Meringue Pie (Vegan)](../../catalogue/recipes/l/lemon-meringue-pie-vegan.md)
-- [Gboma Dessi and Akoume (Togolese Spinach Stew with Corn Swallow)](../../catalogue/recipes/g/gboma-dessi-and-akoume-togolese-spinach-stew-with-corn-swallow.md)
+- [Kip in de hoed (prei en rijst)](../../catalogue/recipes/nl/kip-in-de-hoed-prei-en-rijst.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

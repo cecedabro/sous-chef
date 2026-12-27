@@ -6,6 +6,10 @@
 
 Latin: *Cucurbita*. [Wikipedia](https://en.wikipedia.org/wiki/Cucurbita) · [Nederlands](https://nl.wikipedia.org/wiki/Cucurbita) · [Wikidata Q5339301](https://www.wikidata.org/wiki/Q5339301)
 
+## What it weighs
+
+decilitre cubes: about 49 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Squash, winter, all varieties, raw").
+
 ## Goes with
 
 - **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 7 recipes with squash have it, 79.0 times as often as by chance

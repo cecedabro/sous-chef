@@ -20,37 +20,34 @@ Species of fish. Latin: *Rutilus rutilus*. [Wikipedia](https://en.wikipedia.org/
 
 ## Nutrition per 100 g
 
-Fish (average), raw (raw; borrowed from fish).
+Freshwater bream, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 124 kcal |
-| Protein | 19.1 g |
-| Fat | 5.3 g |
-| Saturated fat | 0.8 g |
-| Carbohydrate | 0 g |
-| Sugars | 0 g |
+| Energy | 108 kcal |
+| Protein | 16.9 g |
+| Fat | 4 g |
+| Saturated fat | 0.78 g |
+| Carbohydrate | 1.03 g |
+| Sugars | trace |
 | Fibre | 0 g |
-| Salt | 0.2 g |
-| Calcium | 17 mg |
-| Iron | 0.5 mg |
-| Magnesium | 25 mg |
-| Potassium | 410 mg |
-| Zinc | 0.4 mg |
-| Iodine | 65 µg |
-| Selenium | 33 µg |
-| Vitamin A | 7 µg |
-| Vitamin B1 (thiamin) | 0.12 mg |
-| Vitamin B2 (riboflavin) | 0.1 mg |
-| Vitamin B3 (niacin) | 4.92 mg |
-| Vitamin B6 | 0.36 mg |
-| Folate (vitamin B11) | 11.2 µg |
-| Vitamin B12 | 3.38 µg |
-| Vitamin C | 0.6 mg |
-| Vitamin D | 4.7 µg |
-| Vitamin E | 1.12 mg |
+| Salt | 0.11 g |
+| Calcium | 63 mg |
+| Iron | 0.44 mg |
+| Magnesium | 26 mg |
+| Potassium | 350 mg |
+| Zinc | 0.42 mg |
+| Iodine | 7 µg |
+| Selenium | 24 µg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.07 mg |
+| Vitamin B3 (niacin) | 4 mg |
+| Vitamin C | 0 mg |
+| Vitamin D | 5.5 µg |
+| Vitamin E | 1.3 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 1098. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26170. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

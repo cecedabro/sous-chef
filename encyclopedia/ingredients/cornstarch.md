@@ -22,8 +22,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[spring onion](../ingredients/spring-onion.md)**: 12 of our 102 recipes with cornstarch have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 102 recipes with cornstarch have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[sesame oil](../ingredients/sesame-oil.md)**: 7 of our 102 recipes with cornstarch have it, 8.8 times as often as by chance
-- **[potato starch](../ingredients/potato-starch.md)**: 4 of our 102 recipes with cornstarch have it, 20.8 times as often as by chance
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 6 of our 102 recipes with cornstarch have it, 9.6 times as often as by chance
+- **[potato starch](../ingredients/potato-starch.md)**: 4 of our 102 recipes with cornstarch have it, 18.5 times as often as by chance
 - **[egg yolk](../ingredients/egg-yolk.md)**: 12 of our 102 recipes with cornstarch have it, 4.1 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 14 of our 102 recipes with cornstarch have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[kirsch](../ingredients/kirsch.md)**: 3 of our 102 recipes with cornstarch have it, 17.8 times as often as by chance

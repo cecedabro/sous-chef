@@ -12,37 +12,36 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Nutrition per 100 g
 
-Tea, black, infusion (as-sold; borrowed from tea).
+Black tea, brewed, no added sugars (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 0 kcal |
-| Protein | 0.1 g |
-| Fat | 0 g |
-| Saturated fat | 0 g |
-| Carbohydrate | 0 g |
+| Energy | 1.26 kcal |
+| Protein | 0 g |
+| Fat | 0.007 g |
+| Saturated fat | 0.002 g |
+| Carbohydrate | 0.3 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0 g |
+| Salt | 0.0075 g |
 | Calcium | 0 mg |
-| Iron | 0 mg |
-| Magnesium | 2 mg |
-| Potassium | 27 mg |
-| Zinc | 0 mg |
-| Iodine | 0.7 µg |
-| Selenium | 0 µg |
+| Iron | 0.02 mg |
+| Magnesium | 3 mg |
+| Potassium | 37 mg |
+| Zinc | 0.02 mg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0 mg |
-| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.014 mg |
 | Vitamin B3 (niacin) | 0 mg |
 | Vitamin B6 | 0 mg |
-| Folate (vitamin B11) | 3 µg |
+| Folate (vitamin B11) | 5 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 13.010. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18154. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

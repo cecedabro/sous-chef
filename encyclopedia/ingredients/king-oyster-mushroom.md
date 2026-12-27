@@ -16,37 +16,35 @@ decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Nutrition per 100 g
 
-Mushroom, all types, raw (raw; borrowed from mushroom).
+Oyster mushroom, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 24.3 kcal |
-| Protein | 2.42 g |
-| Fat | 0.34 g |
-| Saturated fat | 0.05 g |
-| Carbohydrate | 2.25 g |
-| Sugars | 1.74 g |
-| Fibre | 1.63 g |
-| Salt | 0.012 g |
-| Calcium | 7.78 mg |
-| Iron | 0.5 mg |
-| Magnesium | 10.9 mg |
-| Potassium | 318 mg |
-| Zinc | 0.65 mg |
-| Iodine | 1.88 µg |
-| Selenium | below 2.78 µg |
-| Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0.081 mg |
-| Vitamin B2 (riboflavin) | 0.4 mg |
-| Vitamin B3 (niacin) | 3.61 mg |
-| Vitamin B6 | 0.1 mg |
+| Energy | 26.8 kcal |
+| Protein | 3.31 g |
+| Fat | 0.41 g |
+| Saturated fat | 0.062 g |
+| Carbohydrate | 1.5 g |
+| Sugars | 1.07 g |
+| Fibre | 2.3 g |
+| Salt | 0.045 g |
+| Calcium | 3 mg |
+| Iron | 1.33 mg |
+| Magnesium | 18 mg |
+| Potassium | 420 mg |
+| Zinc | 0.77 mg |
+| Vitamin A | 2.42 µg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.35 mg |
+| Vitamin B3 (niacin) | 4.96 mg |
+| Vitamin B6 | 0.11 mg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 2.1 mg |
-| Vitamin D | 0.2 µg |
-| Vitamin E | 0.01 mg |
+| Vitamin C | 4 mg |
+| Vitamin D | 0.7 µg |
+| Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20010. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20114. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

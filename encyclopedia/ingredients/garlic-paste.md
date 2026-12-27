@@ -57,7 +57,37 @@ Ingredient. [Wikidata Q57328617](https://www.wikidata.org/wiki/Q57328617)
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Garlic, raw (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 109 kcal |
+| Protein | 5.31 g |
+| Fat | below 0.5 g |
+| Saturated fat | below 0.01 g |
+| Carbohydrate | 18.6 g |
+| Sugars | 1.2 g |
+| Fibre | 5.8 g |
+| Salt | 0.023 g |
+| Calcium | 11 mg |
+| Iron | 0.63 mg |
+| Magnesium | 20 mg |
+| Potassium | 530 mg |
+| Zinc | 0.75 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0.2 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 1.1 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | below 0.08 mg |
+| Vitamin K1 | below 0.8 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11000. A nutrient that is not listed is not known.
 
 ## Recipes (15)
 

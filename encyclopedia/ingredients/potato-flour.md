@@ -1,6 +1,6 @@
 # potato flour
 
-*aardappelmeel*, grain, pasta and bread. 
+*gemalen gedroogde aardappel*, grain, pasta and bread. 
 
 ## What it is
 
@@ -30,39 +30,39 @@ Potato flour (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 346 kcal |
-| Protein | 0 g |
-| Fat | 0.4 g |
-| Saturated fat | 0 g |
-| Carbohydrate | 84.3 g |
-| Sugars | 0 g |
-| Fibre | below 0 g |
-| Salt | 0 g |
-| Calcium | 11 mg |
-| Iron | 0.1 mg |
-| Magnesium | 3 mg |
-| Potassium | 68 mg |
-| Zinc | below 0 mg |
-| Iodine | 7.1 µg |
-| Selenium | below 0 µg |
-| Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0 mg |
-| Vitamin B2 (riboflavin) | 0 mg |
-| Vitamin B3 (niacin) | 0.15 mg |
-| Vitamin B6 | 0 mg |
-| Folate (vitamin B11) | 0 µg |
+| Energy | 357 kcal |
+| Protein | 6.9 g |
+| Fat | 0.34 g |
+| Saturated fat | 0.09 g |
+| Carbohydrate | 77.2 g (calculated) |
+| Sugars | 3.52 g |
+| Fibre | 5.9 g |
+| Salt | 0.1375 g (calculated) |
+| Calcium | 65 mg |
+| Iron | 1.38 mg |
+| Magnesium | 65 mg |
+| Potassium | 1001 mg |
+| Zinc | 0.54 mg |
+| Selenium | 1.1 µg |
+| Vitamin A | 0 µg (calculated) |
+| Vitamin B1 (thiamin) | 0.228 mg |
+| Vitamin B2 (riboflavin) | 0.051 mg |
+| Vitamin B3 (niacin) | 3.507 mg |
+| Vitamin B6 | 0.769 mg |
+| Folate (vitamin B11) | 25 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 0 mg |
+| Vitamin C | 3.8 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0 mg |
+| Vitamin E | 0.25 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 1946. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168446. A nutrient that is not listed is not known.
 
 ## The same in other databases
 
 [Britannica topic/potato-flour](https://www.britannica.com/topic/potato-flour)
 
-## Recipes (10)
+## Recipes (9)
 
 - [Poundo Potato](../../catalogue/recipes/p/poundo-potato.md)
 - [Rosehip Soup](../../catalogue/recipes/r/rosehip-soup.md)

@@ -23,37 +23,44 @@ Small cube of pork fat. [Wikipedia](https://en.wikipedia.org/wiki/Lardon) · [Wi
 
 ## Nutrition per 100 g
 
-Bacon, raw (raw; borrowed from bacon).
+Lardoons, smoked, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 400 kcal |
-| Protein | 22.1 g |
-| Fat | 34.3 g |
-| Saturated fat | 13.1 g |
-| Carbohydrate | 0.6 g |
-| Sugars | 0.6 g |
-| Fibre | 0 g |
-| Salt | 3.8 g |
-| Calcium | trace |
-| Iron | trace |
-| Magnesium | 22 mg |
-| Potassium | 400 mg |
-| Zinc | 2.3 mg |
-| Iodine | trace |
-| Selenium | 9.6 µg |
-| Vitamin A | 4 µg |
-| Vitamin B1 (thiamin) | 0.56 mg |
-| Vitamin B2 (riboflavin) | 0.14 mg |
-| Vitamin B3 (niacin) | 6.9 mg |
-| Vitamin B6 | 0.3 mg |
-| Folate (vitamin B11) | trace |
-| Vitamin B12 | 0.5 µg |
-| Vitamin C | 8.3 mg |
-| Vitamin D | 1.7 µg |
-| Vitamin E | trace |
+| Energy | 272 kcal |
+| Protein | 16.7 g |
+| Fat | 22.6 g |
+| Saturated fat | 8 g |
+| Carbohydrate | 0.35 g |
+| Sugars | 0.35 g |
+| Fibre | 0.34 g |
+| Salt | 2.63 g |
+| Calcium | 18.2 mg |
+| Iron | 0.6 mg |
+| Magnesium | 23.8 mg |
+| Potassium | 596 mg |
+| Zinc | 1.2 mg |
+| Iodine | 11.1 µg |
+| Selenium | below 5 µg |
+| Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | 0.38 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 4.9 mg |
+| Vitamin B6 | 0.25 mg |
+| Folate (vitamin B11) | 21.1 µg |
+| Vitamin B12 | 0.42 µg |
+| Vitamin C | 0.9 mg |
+| Vitamin D | 0.48 µg |
+| Vitamin E | 0.19 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 707. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28720. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 7.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Smoked lardoons, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (7)
 

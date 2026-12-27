@@ -21,35 +21,35 @@ decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Nutrition per 100 g
 
-Sweet pepper, green, yellow or red, raw (raw; borrowed from bell pepper).
+Sweet pepper, red, canned, drained (tinned; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 22.6 kcal |
-| Protein | 0.8 g |
-| Fat | 0.27 g |
-| Saturated fat | 0.071 g |
-| Carbohydrate | 3.5 g |
-| Sugars | 1.5 g |
-| Fibre | 1.5 g |
-| Salt | 0.021 g |
-| Calcium | 7.7 mg |
-| Iron | 0.4 mg |
-| Magnesium | 11.9 mg |
-| Potassium | 155 mg |
-| Zinc | 0.13 mg |
-| Iodine | below 5 µg |
-| Selenium | 0.1 µg |
-| Vitamin A | 70.5 µg |
-| Vitamin B1 (thiamin) | 0.041 mg |
-| Vitamin B2 (riboflavin) | 0.041 mg |
-| Vitamin B3 (niacin) | 0.74 mg |
-| Vitamin B6 | 0.38 mg |
-| Vitamin C | 121 mg |
-| Vitamin D | below 0.5 µg |
-| Vitamin E | 1.44 mg |
+| Energy | 26.3 kcal |
+| Protein | 0.96 g |
+| Fat | 0.2 g |
+| Saturated fat | 0.029 g |
+| Carbohydrate | 4.5 g |
+| Sugars | 3.2 g |
+| Fibre | 1.35 g |
+| Salt | 0.17 g |
+| Calcium | 9 mg |
+| Iron | 0.46 mg |
+| Magnesium | 10 mg |
+| Potassium | 166 mg |
+| Zinc | 0.12 mg |
+| Vitamin A | 127 µg |
+| Vitamin B1 (thiamin) | 0.059 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.48 mg |
+| Vitamin B6 | 0.23 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 171 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.65 mg |
+| Vitamin K1 | 5.1 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20041. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20275. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

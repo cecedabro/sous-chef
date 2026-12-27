@@ -28,7 +28,35 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Oregano, dried (dried; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 265 kcal |
+| Protein | 9 g |
+| Fat | 4.28 g |
+| Saturated fat | 1.55 g |
+| Carbohydrate | 26.4 g |
+| Sugars | 4.09 g |
+| Fibre | 42.5 g |
+| Salt | 0.063 g |
+| Calcium | 1600 mg |
+| Iron | 36.8 mg |
+| Magnesium | 270 mg |
+| Potassium | 1260 mg |
+| Zinc | 2.69 mg |
+| Vitamin A | 83.9 µg |
+| Vitamin B1 (thiamin) | 0.18 mg |
+| Vitamin B2 (riboflavin) | 0.53 mg |
+| Vitamin B3 (niacin) | 4.64 mg |
+| Vitamin B6 | 1.04 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2.3 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 18.3 mg |
+| Vitamin K1 | 622 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11035. A nutrient that is not listed is not known.
 
 ## Recipes (6)
 

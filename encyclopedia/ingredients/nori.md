@@ -6,10 +6,6 @@
 
 Edible seaweed species of the red algae genus Pyropia. [Wikipedia](https://en.wikipedia.org/wiki/Nori) · [Nederlands](https://nl.wikipedia.org/wiki/Nori_%28zeewier%29) · [Wikidata Q201565](https://www.wikidata.org/wiki/Q201565)
 
-## What it weighs
-
-piece: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Nori, seaweed, dried").
-
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -46,37 +42,33 @@ piece: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Nutrition per 100 g
 
-Nori, seaweed, dried (dried; same food).
+Seaweed, nori, dried, raw (dried; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 255 kcal |
-| Protein | 7.9 g |
-| Fat | 0.5 g |
-| Saturated fat | 0 g |
-| Carbohydrate | 54.8 g |
-| Sugars | 0 g |
-| Fibre | 0 g |
-| Salt | 7.8 g |
-| Calcium | 680 mg |
-| Iron | 3.3 mg |
-| Magnesium | 33 mg |
-| Potassium | 7500 mg |
-| Zinc | 0 mg |
-| Iodine | 6367 µg |
-| Selenium | 0 µg |
-| Vitamin A | 73 µg |
-| Vitamin B1 (thiamin) | 0.21 mg |
-| Vitamin B2 (riboflavin) | 0.32 mg |
-| Vitamin B3 (niacin) | 1.5 mg |
-| Vitamin B6 | 0.01 mg |
-| Folate (vitamin B11) | 0 µg |
-| Vitamin B12 | 0 µg |
-| Vitamin C | 0 mg |
+| Energy | 136 kcal |
+| Protein | 30.7 g |
+| Fat | 1.5 g |
+| Saturated fat | 0.4 g |
+| Carbohydrate | trace |
+| Sugars | trace |
+| Salt | 1.975 g (calculated) |
+| Calcium | 430 mg |
+| Iron | 19.6 mg |
+| Magnesium | 12 mg |
+| Potassium | 2840 mg |
+| Zinc | 6.4 mg |
+| Iodine | 1470 µg |
+| Vitamin A | 2480 µg |
+| Vitamin B1 (thiamin) | 0.24 mg |
+| Vitamin B2 (riboflavin) | 1.34 mg |
+| Vitamin B3 (niacin) | 5.5 mg |
+| Vitamin B6 | 0.07 mg |
+| Vitamin B12 | 27.5 µg |
+| Vitamin C | 14 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0 mg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.139. A nutrient that is not listed is not known.
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-340. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

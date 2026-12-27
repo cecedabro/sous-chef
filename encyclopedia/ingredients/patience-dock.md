@@ -14,7 +14,32 @@ Latin: *Rumex patientia*. [Wikipedia](https://en.wikipedia.org/wiki/Rumex_patien
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Dock, raw (raw; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 22 kcal |
+| Protein | 2 g |
+| Fat | 0.7 g |
+| Carbohydrate | 0.3 g (calculated) |
+| Fibre | 2.9 g |
+| Salt | 0.01 g (calculated) |
+| Calcium | 44 mg |
+| Iron | 2.4 mg |
+| Magnesium | 103 mg |
+| Potassium | 390 mg |
+| Zinc | 0.2 mg |
+| Selenium | 0.9 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
+| Vitamin B6 | 0.122 mg |
+| Folate (vitamin B11) | 13 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 48 mg |
+| Vitamin D | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170076. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

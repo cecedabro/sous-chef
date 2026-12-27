@@ -340,7 +340,6 @@ catfish,cooked,16-008,same
 tilapia,raw,16-154,same
 sea-bass,cooked,16-386,same
 sea-bass,raw,16-385,same
-shrimp,cooked,16-245,same
 shrimp,raw,16-248,same
 dried-shrimp,as-sold,16-249,same
 dried-shrimp,dried,16-482,same
@@ -428,7 +427,6 @@ paneer,as-sold,12-495,same
 mascarpone,as-sold,12-490,same
 ricotta,as-sold,12-176,same
 cottage-cheese,as-sold,12-539,same
-duck-egg,cooked,12-814,same
 duck-egg,raw,12-920,same
 salted-egg,cooked,12-814,same
 whole-milk,as-sold,12-320,same
@@ -529,15 +527,11 @@ walnut,as-sold,14-879,same
 hazelnut,as-sold,14-874,same
 pecan,as-sold,14-837,same
 cashew,as-sold,14-811,same
-cashew,cooked,14-812,same
-pistachio,cooked,14-840,same
-macadamia,as-sold,14-891,same
 brazil-nut,as-sold,14-871,same
 chestnut,dried,14-815,same
 chestnut,raw,14-813,same
 pine-nut,as-sold,14-839,same
 peanut,as-sold,14-877,same
-peanut,cooked,14-878,same
 mixed-nuts,as-sold,14-880,same
 peanut-butter,as-sold,14-892,same
 marzipan,as-sold,14-893,same
@@ -648,3 +642,5 @@ custard,as-sold,12-573,same
 ice,as-sold,17-377,same
 sparkling-water,as-sold,17-377,same
 water,as-sold,17-377,same
+ground-crayfish,dried,16-249,close
+mizuna,raw,13-298,close

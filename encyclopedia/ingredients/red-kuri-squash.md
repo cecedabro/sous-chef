@@ -6,6 +6,10 @@
 
 Type of winter squash. [Wikipedia](https://en.wikipedia.org/wiki/Red_kuri_squash) · [Wikidata Q645199](https://www.wikidata.org/wiki/Q645199)
 
+## What it weighs
+
+decilitre cubes: about 49 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Squash, winter, all varieties, raw").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

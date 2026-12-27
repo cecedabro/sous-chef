@@ -6,6 +6,10 @@
 
 Asian variety of winter squash of the species Cucurbita maxima. [Wikipedia](https://en.wikipedia.org/wiki/Kabocha) · [Wikidata Q3191670](https://www.wikidata.org/wiki/Q3191670)
 
+## What it weighs
+
+decilitre cubes: about 49 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Squash, winter, all varieties, raw").
+
 ## Goes with
 
 - **[adzuki bean](../ingredients/adzuki-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

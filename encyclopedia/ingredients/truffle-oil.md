@@ -16,7 +16,37 @@ Oil infused with 2,4-dithiapentane and other aromatic compounds occurring in the
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Olive oil, extra virgin (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 899 kcal |
+| Protein | 0.25 g |
+| Fat | 99.9 g |
+| Saturated fat | 15.2 g |
+| Carbohydrate | trace |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | below 0.013 g |
+| Calcium | below 0.2 mg |
+| Iron | below 0.05 mg |
+| Magnesium | below 0.05 mg |
+| Potassium | below 0.3 mg |
+| Zinc | below 0.05 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 17.5 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | 22.3 mg |
+| Vitamin K1 | 58.1 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17270. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

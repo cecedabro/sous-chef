@@ -6,6 +6,10 @@
 
 Latin: *Ipomoea aquatica*. [Wikipedia](https://en.wikipedia.org/wiki/Ipomoea_aquatica) · [Nederlands](https://nl.wikipedia.org/wiki/Waterspinazie) · [Wikidata Q272754](https://www.wikidata.org/wiki/Q272754)
 
+## What it weighs
+
+decilitre chopped: about 23.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Water convolvulus,raw").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -13,7 +17,32 @@ Latin: *Ipomoea aquatica*. [Wikipedia](https://en.wikipedia.org/wiki/Ipomoea_aqu
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Water convolvulus,raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 19 kcal |
+| Protein | 2.6 g |
+| Fat | 0.2 g |
+| Carbohydrate | 1.03 g (calculated) |
+| Fibre | 2.1 g |
+| Salt | 0.2825 g (calculated) |
+| Calcium | 77 mg |
+| Iron | 1.67 mg |
+| Magnesium | 71 mg |
+| Potassium | 312 mg |
+| Zinc | 0.18 mg |
+| Selenium | 0.9 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 0.9 mg |
+| Vitamin B6 | 0.096 mg |
+| Folate (vitamin B11) | 57 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 55 mg |
+| Vitamin D | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169301. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

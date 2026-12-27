@@ -54,7 +54,37 @@ Condiment. [Wikipedia](https://en.wikipedia.org/wiki/Sambal) · [Nederlands](htt
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Chilli sauce (Sambal Oelek) (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 55 kcal |
+| Protein | 1.45 g |
+| Fat | 0.4 g |
+| Saturated fat | 0.04 g |
+| Carbohydrate | 9.41 g |
+| Sugars | 8.98 g |
+| Fibre | 1.1 g |
+| Salt | 5.48 g |
+| Calcium | 16 mg |
+| Iron | 0.8 mg |
+| Magnesium | 18 mg |
+| Potassium | 281 mg |
+| Zinc | 0.21 mg |
+| Iodine | 1 µg |
+| Vitamin A | 72 µg |
+| Vitamin B1 (thiamin) | 0.057 mg |
+| Vitamin B2 (riboflavin) | 0.066 mg |
+| Vitamin B3 (niacin) | 0.94 mg |
+| Vitamin B6 | 0.383 mg |
+| Folate (vitamin B11) | 17 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 141 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 2.971 mg |
+| Vitamin K1 | 3.6 µg |
+
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food R146100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

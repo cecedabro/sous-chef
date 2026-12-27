@@ -18,7 +18,20 @@ Class of echinoderms. Latin: *Holothuroidea*. [Wikipedia](https://en.wikipedia.o
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Sea cucumber, yane (Alaska Native) (raw; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 56 kcal |
+| Protein | 13 g |
+| Fat | 0.4 g |
+| Calcium | 30 mg |
+| Iron | 0.6 mg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.94 mg |
+| Vitamin B3 (niacin) | 3.2 mg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 167618. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

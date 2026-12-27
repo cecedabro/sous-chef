@@ -14,38 +14,37 @@
 
 ## Nutrition per 100 g
 
-Beef, steak or beef steak, raw (raw; borrowed from beef steak).
+Beef, plate steak, boneless, inside skirt, separable lean and fat, trimmed to 0" fat, choice, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 229 kcal |
-| Protein | 18.7 g |
-| Fat | 17.2 g |
-| Saturated fat | 6.91 g |
-| Carbohydrate | 0.06 g |
+| Energy | 195 kcal |
+| Protein | 20.06 g |
+| Fat | 12.78 g |
+| Saturated fat | 5.034 g |
+| Carbohydrate | 0 g (calculated) |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.15 g |
-| Calcium | 7 mg |
-| Iron | 1.91 mg |
-| Magnesium | 19 mg |
-| Potassium | 306 mg |
-| Zinc | 3.75 mg |
-| Iodine | 4.95 µg |
-| Selenium | 5.62 µg |
-| Vitamin A | 17.5 µg |
-| Vitamin B1 (thiamin) | 0.1 mg |
-| Vitamin B2 (riboflavin) | 0.16 mg |
-| Vitamin B3 (niacin) | 3.23 mg |
-| Vitamin B6 | 0.39 mg |
-| Folate (vitamin B11) | 6 µg |
-| Vitamin B12 | 2.95 µg |
+| Salt | 0.1625 g (calculated) |
+| Calcium | 6 mg |
+| Iron | 1.7 mg |
+| Magnesium | 20 mg |
+| Potassium | 254 mg |
+| Zinc | 5.97 mg |
+| Selenium | 23.1 µg |
+| Vitamin A | 4 µg (calculated) |
+| Vitamin B1 (thiamin) | 0.053 mg |
+| Vitamin B2 (riboflavin) | 0.275 mg |
+| Vitamin B3 (niacin) | 5.076 mg |
+| Vitamin B6 | 0.422 mg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 2.46 µg |
 | Vitamin C | 0 mg |
-| Vitamin D | 0.6 µg |
-| Vitamin E | 0.48 mg |
-| Vitamin K1 | 0 µg |
+| Vitamin D | 0.1 µg |
+| Vitamin E | 0.17 mg |
+| Vitamin K1 | 1.5 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6201. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172159. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -20,37 +20,38 @@ Barramundi fish. Latin: *Lates calcarifer*. [Wikipedia](https://en.wikipedia.org
 
 ## Nutrition per 100 g
 
-Fish (average), raw (raw; borrowed from fish).
+European bass, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 124 kcal |
+| Energy | 86.1 kcal |
 | Protein | 19.1 g |
-| Fat | 5.3 g |
-| Saturated fat | 0.8 g |
-| Carbohydrate | 0 g |
-| Sugars | 0 g |
+| Fat | 0.7 g |
+| Saturated fat | 0.2 g |
+| Carbohydrate | 0.9 g |
+| Sugars | trace |
 | Fibre | 0 g |
-| Salt | 0.2 g |
-| Calcium | 17 mg |
-| Iron | 0.5 mg |
-| Magnesium | 25 mg |
-| Potassium | 410 mg |
-| Zinc | 0.4 mg |
-| Iodine | 65 µg |
-| Selenium | 33 µg |
-| Vitamin A | 7 µg |
-| Vitamin B1 (thiamin) | 0.12 mg |
-| Vitamin B2 (riboflavin) | 0.1 mg |
-| Vitamin B3 (niacin) | 4.92 mg |
-| Vitamin B6 | 0.36 mg |
-| Folate (vitamin B11) | 11.2 µg |
-| Vitamin B12 | 3.38 µg |
-| Vitamin C | 0.6 mg |
-| Vitamin D | 4.7 µg |
-| Vitamin E | 1.12 mg |
+| Salt | 0.23 g |
+| Calcium | 10 mg |
+| Iron | 0.26 mg |
+| Magnesium | 27 mg |
+| Potassium | 390 mg |
+| Zinc | 0.3 mg |
+| Iodine | 21.9 µg |
+| Selenium | 30 µg |
+| Vitamin A | 10.5 µg |
+| Vitamin B1 (thiamin) | 0.025 mg |
+| Vitamin B2 (riboflavin) | 0.058 mg |
+| Vitamin B3 (niacin) | 3.67 mg |
+| Vitamin B6 | 0.34 mg |
+| Folate (vitamin B11) | 22.2 µg |
+| Vitamin B12 | 3.12 µg |
+| Vitamin C | 0.66 mg |
+| Vitamin D | 5.59 µg |
+| Vitamin E | 0.79 mg |
+| Vitamin K1 | below 0.8 µg |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 1098. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26072. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

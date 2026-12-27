@@ -285,6 +285,17 @@ class Knowledge:
         """Allergens that a source says too, not only our draft."""
         return {a for i in self.family(ingredient) for a, in self.db.execute('SELECT allergen FROM allergen WHERE ingredient_id = ? AND source_id IS NOT NULL', (i,))}
 
+    def water(self, ingredient):
+        """{table: {state: grams of water in 100 g}} of every food that is this ingredient. Nothing of its own: that of its family."""
+        q = "SELECT source_id, state, avg(amount) FROM nutrition_link JOIN nutrition_food USING (code) JOIN nutrition_value USING (code) WHERE ingredient_id = ? AND nutrient = 'water' GROUP BY source_id, state"
+        for i in self.family(ingredient):
+            out = {}
+            for table, state, amount in self.db.execute(q, (i,)):
+                out.setdefault(table, {})[state] = amount
+            if out:
+                return out
+        return {}
+
     def nutrition(self, ingredient, state=None):
         """The profile in this state. Without a state: raw, else as it is sold; one with calories before one without. Nothing of its own: that of its family, and it says so. None = not known."""
         for i in self.family(ingredient):

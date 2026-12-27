@@ -14,7 +14,36 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Lemon peel (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 52 kcal |
+| Protein | 1.5 g |
+| Fat | 0.3 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 5.4 g |
+| Sugars | 5.4 g |
+| Fibre | 11 g |
+| Salt | 0 g |
+| Calcium | 134 mg |
+| Iron | 0.8 mg |
+| Magnesium | 15 mg |
+| Potassium | 160 mg |
+| Zinc | 0.3 mg |
+| Selenium | 1 µg |
+| Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | 0.06 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Vitamin B6 | 0.17 mg |
+| Folate (vitamin B11) | 13 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 129 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.3 mg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.626. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

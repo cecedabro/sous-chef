@@ -6,10 +6,6 @@
 
 Dried, pulverized fruit of one or more varieties of chili pepper. [Wikipedia](https://en.wikipedia.org/wiki/Chili_powder) · [Nederlands](https://nl.wikipedia.org/wiki/Chilipoeder) · [Wikidata Q1072946](https://www.wikidata.org/wiki/Q1072946)
 
-## What it weighs
-
-decilitre: about 54.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, chili powder").
-
 ## Goes with
 
 - **[turmeric](../ingredients/turmeric.md)**: 41 of our 82 recipes with chile powder have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
@@ -56,37 +52,7 @@ decilitre: about 54.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Nutrition per 100 g
 
-Spices, chili powder (dried; the closest food in the table).
-
-| What | Amount |
-|---|---|
-| Energy | 282 kcal |
-| Protein | 13.46 g |
-| Fat | 14.28 g |
-| Saturated fat | 2.462 g |
-| Carbohydrate | 14.9 g (calculated) |
-| Sugars | 7.19 g |
-| Fibre | 34.8 g |
-| Salt | 7.1675 g (calculated) |
-| Calcium | 330 mg |
-| Iron | 17.3 mg |
-| Magnesium | 149 mg |
-| Potassium | 1950 mg |
-| Zinc | 4.3 mg |
-| Selenium | 20.4 µg |
-| Vitamin A | 2965 µg (calculated) |
-| Vitamin B1 (thiamin) | 0.25 mg |
-| Vitamin B2 (riboflavin) | 0.94 mg |
-| Vitamin B3 (niacin) | 11.6 mg |
-| Vitamin B6 | 2.094 mg |
-| Folate (vitamin B11) | 28 µg |
-| Vitamin B12 | 0 µg |
-| Vitamin C | 0.7 mg |
-| Vitamin D | 0 µg |
-| Vitamin E | 38.14 mg |
-| Vitamin K1 | 105.7 µg |
-
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171319. A nutrient that is not listed is not known.
+Not known: no clear match in our nutrition tables.
 
 ## Recipes (82)
 

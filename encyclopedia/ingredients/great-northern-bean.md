@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-decilitre: about 77.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, great northern, mature seeds, raw (Includes foods for USDA's Food Distribution Program)").
+decilitre: about 77.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, great northern, mature seeds, raw (Includes foods for USDA's Food Distribution Program)"); tablespoon: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Beans, white, uncooked").
 
 ## Safety
 

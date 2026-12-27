@@ -21,18 +21,32 @@ Coarse smoked sausage. [Wikipedia](https://en.wikipedia.org/wiki/Kielbasa) · [W
 
 ## Nutrition per 100 g
 
-Smoked sausage, raw (raw; borrowed from smoked sausage).
+Polish sausage, pork (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 336 kcal |
-| Protein | 15.6 g |
-| Fat | 30.4 g |
-| Sugars | 0 g |
+| Energy | 326 kcal |
+| Protein | 14.1 g |
+| Fat | 28.72 g |
+| Saturated fat | 10.33 g |
+| Carbohydrate | 1.63 g (calculated) |
 | Fibre | 0 g |
-| Salt | 2.04 g |
+| Salt | 2.19 g (calculated) |
+| Calcium | 12 mg |
+| Iron | 1.44 mg |
+| Magnesium | 14 mg |
+| Potassium | 237 mg |
+| Zinc | 1.93 mg |
+| Selenium | 17.7 µg |
+| Vitamin B1 (thiamin) | 0.502 mg |
+| Vitamin B2 (riboflavin) | 0.148 mg |
+| Vitamin B3 (niacin) | 3.443 mg |
+| Vitamin B6 | 0.19 mg |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | 0.98 µg |
+| Vitamin C | 1 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30102. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174577. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

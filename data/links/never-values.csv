@@ -1,0 +1,8 @@
+# Numbers in a food table that cannot be right. Read by pipeline/tables.py, which leaves them out: then we say "not known". food_code empty = this number of every food in the table.
+# A line that takes nothing away stops the build, so an old line cannot stay behind.
+table,food_code,nutrient,why
+swiss-food-table,911,sugars,"cinnamon: the same as all its carbohydrate, the others say about 2 g"
+swiss-food-table,663,sugars,"paprika powder: nearly all its carbohydrate, the others say about 10 g"
+cofid,13-877,sugars,"nutmeg: ten times what the others say"
+ciqual,11053,sugars,"bay leaf: the same as all its carbohydrate, and the leaf is not sweet"
+norwegian-food-table,06.177,sugars,"bay leaf: the same as all its carbohydrate, and the leaf is not sweet"

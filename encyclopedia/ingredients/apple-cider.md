@@ -30,7 +30,38 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Apple_Cider
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Apple juice, pure juice (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 48.9 kcal |
+| Protein | 0.17 g |
+| Fat | 0.14 g |
+| Saturated fat | 0.046 g |
+| Carbohydrate | 11.4 g |
+| Sugars | 10.9 g |
+| Fibre | 0.23 g |
+| Salt | 0.022 g |
+| Calcium | 4.32 mg |
+| Iron | 0.3 mg |
+| Magnesium | 4.56 mg |
+| Potassium | 113 mg |
+| Zinc | below 0.1 mg |
+| Iodine | 1 µg |
+| Selenium | 0.1 µg |
+| Vitamin A | 0.58 µg |
+| Vitamin B1 (thiamin) | 0.013 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 0.043 mg |
+| Vitamin B6 | 0.042 mg |
+| Folate (vitamin B11) | 6.75 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 14.5 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.01 mg |
+| Vitamin K1 | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 2074. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

@@ -8,6 +8,7 @@ Everything the app knows comes from here, and can be traced back to here. **You 
 | `links/<name>.csv` | Which item in that dataset is which ingredient of ours | By hand. These always win |
 | `links/auto/<name>.csv` | The same, found by comparing names | Only the script. Never edit |
 | `links/never.csv` | Links the script may not make, with the reason | By hand |
+| `links/never-values.csv` | One number in a table that cannot be right: bay leaf that is all sugar. Left out, so the app says "not known" | By hand |
 | `links/never-weights.csv` | Weights in a table that belong to something else: a sugar cube is no "piece" of sugar | By hand |
 | `links/never-mixes.csv` | Words in an article about a spice mix that are not in the mix | By hand |
 | `links/cuisines.csv` | Dishes with the wrong cuisine in the cookbook | By hand |

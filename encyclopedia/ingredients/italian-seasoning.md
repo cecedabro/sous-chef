@@ -30,7 +30,34 @@ Type of seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Italian_seasoning) 
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Herbes de Provence, dried (dried; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 283 kcal |
+| Protein | 11.5 g |
+| Fat | 7.2 g |
+| Saturated fat | 1.88 g |
+| Carbohydrate | 23.1 g |
+| Fibre | 40.1 g |
+| Salt | 0.088 g |
+| Calcium | 1860 mg |
+| Iron | 69.8 mg |
+| Magnesium | 304 mg |
+| Potassium | 1970 mg |
+| Zinc | 5.47 mg |
+| Iodine | 15 µg |
+| Selenium | 4.4 µg |
+| Vitamin B1 (thiamin) | 0.33 mg |
+| Vitamin B2 (riboflavin) | 0.34 mg |
+| Vitamin B3 (niacin) | 6.03 mg |
+| Vitamin B6 | 1.58 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 54 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.69 mg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11060. A nutrient that is not listed is not known.
 
 ## Recipes (20)
 

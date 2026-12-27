@@ -17,7 +17,36 @@ Species of wheat. Latin: *Triticum monococcum*. [Wikipedia](https://en.wikipedia
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Einkorn wheat whole grain, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 337 kcal |
+| Protein | 13.93 g |
+| Fat | 2.86 g |
+| Saturated fat | 0.27 g |
+| Carbohydrate | 58.9 g |
+| Sugars | 1.17664 g |
+| Fibre | 10.07 g |
+| Salt | 0.0018 g |
+| Calcium | 41 mg |
+| Iron | 3.7668 mg |
+| Magnesium | 124.6 mg |
+| Potassium | 462 mg |
+| Zinc | 4.6041 mg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.406 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 5.35 mg |
+| Vitamin B6 | 0.46 mg |
+| Folate (vitamin B11) | 39.4 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.561 mg |
+| Vitamin K1 | 1.95 µg |
+
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food C241100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

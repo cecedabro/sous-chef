@@ -8,16 +8,16 @@ Latin: *Citrus unshiu*. [Wikipedia](https://en.wikipedia.org/wiki/Citrus_unshiu)
 
 ## Nutrition per 100 g
 
-Mandarin raw (raw; borrowed from mandarin).
+Satsuma mandarin raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 53 kcal |
-| Protein | 1 g |
+| Energy | 50 kcal |
+| Protein | 0.8 g |
 | Fat | 0.3 g |
-| Saturated fat | 0.042 g |
-| Carbohydrate | 10.1 g |
-| Sugars | 10.1 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 9.6 g |
+| Sugars | 9.6 g |
 | Fibre | 1.12 g |
 | Salt | 0.0072 g |
 | Calcium | 26 mg |
@@ -35,10 +35,10 @@ Mandarin raw (raw; borrowed from mandarin).
 | Vitamin B12 | 0 µg |
 | Vitamin C | 30 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.15 mg |
-| Vitamin K1 | 0.1 µg |
+| Vitamin E | 0.2 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F606100. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F608100. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

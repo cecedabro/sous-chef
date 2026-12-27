@@ -26,7 +26,7 @@ decilitre: about 85.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Nutrition per 100 g
 
-Sugar, white (as-sold; borrowed from sugar).
+Sugar, white (as-sold; same food).
 
 | What | Amount |
 |---|---|
@@ -57,6 +57,12 @@ Sugar, white (as-sold; borrowed from sugar).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31016. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sugar, white"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

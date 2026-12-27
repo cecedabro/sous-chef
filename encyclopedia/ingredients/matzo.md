@@ -16,7 +16,23 @@ Unleavened flatbread in Jewish cuisine; an element of the Passover festival. [Wi
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Bread, unleavened, prepacked (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 372 kcal |
+| Protein | 10.7 g |
+| Fat | 1.67 g |
+| Saturated fat | 0.32 g |
+| Carbohydrate | 74.9 g |
+| Sugars | 3.14 g |
+| Fibre | 5.41 g |
+| Salt | 0.076 g |
+| Iron | 3.3 mg |
+| Magnesium | 110 mg |
+| Potassium | 190 mg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7114. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

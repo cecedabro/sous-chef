@@ -50,7 +50,6 @@ beef-steak,cooked,Y135432,Beef steak grilled
 beef-stock,as-sold,Y183013,Beef stock
 beef-stock,tinned,U985200,Beef stock canned
 beef-tenderloin,raw,U211100,Beef fillet (tenderloin) raw
-beef-tongue,cooked,V591132,"Beef tongue, boiled"
 beef-tongue,raw,V591100,"Beef tongue, raw"
 beetroot,cooked,G613132,Beetroot boiled
 beetroot,raw,G613100,Beetroot raw
@@ -128,7 +127,6 @@ chayote,cooked,G583132,Chayote boiled
 chayote,raw,G583100,Chayote raw
 cherimoya,raw,F524100,Cherimoya raw
 cherry,cooked,F211152,Sweet cherry stewed
-cherry,dried,F211400,Sweet cherry dried
 cherry,raw,F211100,Sweet cherry raw
 chia-seed,as-sold,H480100,Chia seeds
 chicken,cooked,Y560312,Chicken grilled
@@ -297,7 +295,7 @@ kale,raw,G322100,Curly kale raw
 kale,tinned,G322902,"Curly kale canned, drained"
 ketchup,as-sold,R141100,Tomato ketchup
 kidney-bean,as-sold,H742100,Kidney bean mature
-kidney-bean,cooked,X5A8020,Kidney beans stewed
+kidney-bean,cooked,H742132,"Kidney bean mature, boiled"
 kidney-bean,tinned,H742902,"Kidney bean mature, canned, drained"
 kipper,smoked,T102600,Herring smoked
 kiwi,cooked,F514152,Kiwi stewed
@@ -451,7 +449,6 @@ plum,cooked,F220152,Plum stewed
 plum,raw,F220100,Plum raw
 pointed-cabbage,cooked,G344162,Pointed cabbage baked
 pointed-cabbage,raw,G344100,Pointed cabbage raw
-polenta,cooked,X986143,"Polenta (maize porridge prepared with water, rapeseed oil and salt) baked"
 pomegranate,raw,F506100,Pomegranate raw
 pomelo,raw,F605100,Pomelo raw
 poppy-seed,as-sold,H450100,Poppy seed
@@ -470,7 +467,7 @@ pork-liver,raw,V533100,"Pork liver, raw"
 pork-neck,cooked,U632172,"Pork neck, grilled"
 pork-neck,raw,U632100,"Pork neck, raw"
 pork-shoulder,raw,U665100,Pork shoulder (without fat and rind) raw
-pork-tenderloin,cooked,Y311522,Pork fillet stewed
+pork-tenderloin,cooked,U611172,"Pork tenderloin, grilled"
 pork-tenderloin,raw,U611100,"Pork tenderloin, raw"
 port,as-sold,P431000,Port wine
 potash,as-sold,R421300,"Potash (99 % potassium carbonate, E 501)"
@@ -478,7 +475,7 @@ potato-starch,as-sold,K230000,Potato starch (potato flour)
 prickly-pear,raw,F556100,Prickly pear raw
 prosciutto,as-sold,W441000,Parma ham
 prune,dried,F220400,Plum dried (prunes)
-pumpkin,cooked,X5A7010,Pumpkin baked
+pumpkin,cooked,G581162,Pumpkin (C. pepo) baked
 pumpkin,raw,G581100,Pumpkin (C. pepo) raw
 pumpkin-seed,as-sold,H310100,Pumpkin seed
 pumpkin-seed,cooked,H310600,Pumpkin seed roasted without fat
@@ -636,6 +633,7 @@ vegetable-stock,as-sold,X416243,Vegetable stock
 vermouth,as-sold,P341300,Vermouth dry
 vinegar,as-sold,R122000,Distilled vinegar
 vodka,as-sold,P712000,Vodka
+waffle,as-sold,D621000,Waffles (cake batter)
 walnut,as-sold,H120100,Walnut
 walnut,cooked,H120610,Walnut roasted without fat
 walnut-oil,as-sold,Q310000,Walnut oil

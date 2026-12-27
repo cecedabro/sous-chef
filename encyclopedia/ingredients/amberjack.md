@@ -6,6 +6,10 @@
 
 Saltwater fish. [Wikipedia](https://en.wikipedia.org/wiki/Amberjack) · [Wikidata Q4741350](https://www.wikidata.org/wiki/Q4741350)
 
+## What it weighs
+
+fillet: about 374 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Fish, yellowtail, mixed species, raw").
+
 ## Diet
 
 - vegan: no (our own allergen list and food groups, not checked by a person)
@@ -20,37 +24,33 @@ Saltwater fish. [Wikipedia](https://en.wikipedia.org/wiki/Amberjack) · [Wikidat
 
 ## Nutrition per 100 g
 
-Fish (average), raw (raw; borrowed from fish).
+Fish, yellowtail, mixed species, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 124 kcal |
-| Protein | 19.1 g |
-| Fat | 5.3 g |
-| Saturated fat | 0.8 g |
-| Carbohydrate | 0 g |
-| Sugars | 0 g |
+| Energy | 146 kcal |
+| Protein | 23.14 g |
+| Fat | 5.24 g |
+| Saturated fat | 1.28 g |
+| Carbohydrate | 0 g (calculated) |
 | Fibre | 0 g |
-| Salt | 0.2 g |
-| Calcium | 17 mg |
-| Iron | 0.5 mg |
-| Magnesium | 25 mg |
-| Potassium | 410 mg |
-| Zinc | 0.4 mg |
-| Iodine | 65 µg |
-| Selenium | 33 µg |
-| Vitamin A | 7 µg |
-| Vitamin B1 (thiamin) | 0.12 mg |
-| Vitamin B2 (riboflavin) | 0.1 mg |
-| Vitamin B3 (niacin) | 4.92 mg |
-| Vitamin B6 | 0.36 mg |
-| Folate (vitamin B11) | 11.2 µg |
-| Vitamin B12 | 3.38 µg |
-| Vitamin C | 0.6 mg |
-| Vitamin D | 4.7 µg |
-| Vitamin E | 1.12 mg |
+| Salt | 0.0975 g (calculated) |
+| Calcium | 23 mg |
+| Iron | 0.49 mg |
+| Magnesium | 30 mg |
+| Potassium | 420 mg |
+| Zinc | 0.52 mg |
+| Selenium | 36.5 µg |
+| Vitamin B1 (thiamin) | 0.144 mg |
+| Vitamin B2 (riboflavin) | 0.04 mg |
+| Vitamin B3 (niacin) | 6.8 mg |
+| Vitamin B6 | 0.16 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 1.3 µg |
+| Vitamin C | 2.8 mg |
+| Vitamin K1 | 0.1 µg |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 1098. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 175163. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

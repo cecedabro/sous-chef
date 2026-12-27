@@ -19,38 +19,36 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Nutrition per 100 g
 
-Vinegar (as-sold; borrowed from vinegar).
+Wine vinegar (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 22.5 kcal |
-| Protein | 0.04 g |
-| Fat | 0.1 g |
+| Energy | 25 kcal |
+| Protein | 0 g |
+| Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | 0.95 g |
-| Sugars | 0.04 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.013 g |
-| Calcium | 6 mg |
-| Iron | 0.24 mg |
-| Magnesium | 2.5 mg |
-| Potassium | 20.5 mg |
-| Zinc | 0.02 mg |
-| Iodine | below 5 µg |
-| Selenium | 0.1 µg |
-| Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0 mg |
-| Vitamin B2 (riboflavin) | 0 mg |
-| Vitamin B3 (niacin) | 0 mg |
-| Vitamin B6 | 0 mg |
+| Salt | 0.208 g |
+| Calcium | 9.9 mg |
+| Iron | 0.2 mg |
+| Magnesium | 6.3 mg |
+| Potassium | 161 mg |
+| Zinc | 0.13 mg |
+| Vitamin A | 1.49 µg |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | trace |
+| Vitamin B6 | 0.015 mg |
 | Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 0.5 mg |
+| Vitamin C | 0.2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin K1 | 0 µg |
+| Vitamin K1 | trace |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11018. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food R121000. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

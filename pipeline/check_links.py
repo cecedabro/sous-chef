@@ -16,6 +16,7 @@ FILES = {                                                      # file: {column: 
     'dutch-taste-database.csv': {'ingredient': 'ingredient', 'state': 'any', 'food_code': 'any'},
     'wikidata.csv': {'ingredient': 'ingredient', 'item': '?wikidata', 'how': 'any'},
     'never.csv': {'table': 'table', 'food_code': 'never code', 'ingredient': 'ingredient', 'why': 'any'},
+    'never-values.csv': {'table': 'table', 'food_code': '?never code', 'nutrient': 'any', 'why': 'any'},
     'never-weights.csv': {'ingredient': 'ingredient', 'unit': 'any', 'grams': '?number', 'why': 'any'},
     'never-swaps.csv': {'ingredient': 'ingredient', 'instead': 'ingredient', 'why': 'any'},
     'never-guides.csv': {'ingredient': 'ingredient', 'topic': '?', 'why': 'any'},

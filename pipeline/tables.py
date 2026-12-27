@@ -6,7 +6,7 @@ import csv, functools, gzip, io, json, re, warnings, zipfile
 from dataclasses import dataclass, field
 import yaml
 from engine.knowledge import TABLES
-from .cards import ROOT, SOURCES
+from .cards import LINKS, ROOT, SOURCES
 
 warnings.filterwarnings('ignore', module='openpyxl')         # it complains about the header of the original files
 
@@ -212,7 +212,23 @@ def usa():
         yield fill_in(f)
 
 
+def believable(table, read_foods):
+    """The same reader, without the numbers that data/links/never-values.csv calls wrong"""
+    def foods():
+        with (LINKS/'never-values.csv').open(encoding='utf-8') as f:
+            wrong = {(r['food_code'], r['nutrient']): False for r in csv.DictReader(l for l in f if not l.startswith('#')) if r['table'] == table}      # -> did it take something away?
+        for food in read_foods():
+            bare = food.code.removeprefix(PREFIX[table])
+            for (code, nutrient) in wrong:
+                if code in ('', bare) and food.values.pop(nutrient, None) is not None:
+                    wrong[code, nutrient] = True
+            yield food
+        if idle := [f'{code or "every food"}, {nutrient}' for (code, nutrient), done in wrong.items() if not done]:
+            raise SystemExit(f'data/links/never-values.csv, {table}: takes nothing away for {"; ".join(idle)}. Is the name right, or did the table repair it?')
+    return foods
+
+
 # The order is the order of preference: French first (most nutrients), the rest of Europe next, America last.
 _ALL = {'ciqual': ciqual, 'german-food-table': germany, 'norwegian-food-table': norway, 'cofid': britain, 'swiss-food-table': switzerland, 'swedish-food-table': sweden, 'usda-sr-legacy': usa}
-READERS = {t: _ALL[t] for t in TABLES if t in _ALL or exit(f'{t} is in TABLES (engine/knowledge.py) but has no reader in pipeline/tables.py')}                                  # the order is in engine/knowledge.py
+READERS = {t: believable(t, _ALL[t]) for t in TABLES if t in _ALL or exit(f'{t} is in TABLES (engine/knowledge.py) but has no reader in pipeline/tables.py')}                                  # the order is in engine/knowledge.py
 PREFIX = {'ciqual': '', 'german-food-table': 'de:', 'norwegian-food-table': 'no:', 'cofid': 'uk:', 'swiss-food-table': 'ch:', 'swedish-food-table': 'se:', 'usda-sr-legacy': 'us:'}

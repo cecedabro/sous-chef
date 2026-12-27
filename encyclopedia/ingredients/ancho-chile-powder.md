@@ -24,7 +24,33 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Peppers, ancho, dried (dried; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 281 kcal |
+| Protein | 11.86 g |
+| Fat | 8.2 g |
+| Saturated fat | 0.82 g |
+| Carbohydrate | 29.82 g (calculated) |
+| Fibre | 21.6 g |
+| Salt | 0.1075 g (calculated) |
+| Calcium | 61 mg |
+| Iron | 10.93 mg |
+| Magnesium | 113 mg |
+| Potassium | 2411 mg |
+| Zinc | 1.42 mg |
+| Selenium | 2.9 µg |
+| Vitamin B1 (thiamin) | 0.179 mg |
+| Vitamin B2 (riboflavin) | 2.255 mg |
+| Vitamin B3 (niacin) | 6.403 mg |
+| Vitamin B6 | 3.535 mg |
+| Folate (vitamin B11) | 69 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2 mg |
+| Vitamin D | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169396. A nutrient that is not listed is not known.
 
 ## Recipes (6)
 

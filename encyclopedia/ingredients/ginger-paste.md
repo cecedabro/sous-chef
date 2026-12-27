@@ -49,7 +49,37 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Ginger, raw (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 33.3 kcal |
+| Protein | 1.1 g |
+| Fat | 1.1 g |
+| Saturated fat | 0.09 g |
+| Carbohydrate | 3.4 g |
+| Sugars | 1 g |
+| Fibre | 2.7 g |
+| Salt | 0.016 g |
+| Calcium | 11 mg |
+| Iron | 0.4 mg |
+| Magnesium | 26 mg |
+| Potassium | 320 mg |
+| Zinc | 0.24 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 3.58 µg |
+| Vitamin B1 (thiamin) | 0.018 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.1 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin D | below 0.25 µg |
+| Vitamin E | 0.75 mg |
+| Vitamin K1 | below 0.8 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11074. A nutrient that is not listed is not known.
 
 ## Recipes (16)
 

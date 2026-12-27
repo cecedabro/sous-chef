@@ -17,7 +17,35 @@ Type of basil. Latin: *Ocimum tenuiflorum*. [Wikipedia](https://en.wikipedia.org
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Basil, fresh (raw; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 35.2 kcal |
+| Protein | 3.15 g |
+| Fat | 0.64 g |
+| Saturated fat | 0.041 g |
+| Carbohydrate | 3.4 g |
+| Sugars | 0.3 g |
+| Fibre | 1.6 g |
+| Salt | 0.01 g |
+| Calcium | 177 mg |
+| Iron | 3.17 mg |
+| Magnesium | 64 mg |
+| Potassium | 295 mg |
+| Zinc | 0.81 mg |
+| Vitamin A | 262 µg |
+| Vitamin B1 (thiamin) | 0.034 mg |
+| Vitamin B2 (riboflavin) | 0.076 mg |
+| Vitamin B3 (niacin) | 0.9 mg |
+| Vitamin B6 | 0.16 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 18 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.8 mg |
+| Vitamin K1 | 415 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11033. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

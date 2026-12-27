@@ -20,7 +20,7 @@ sqlite3 data/knowledge.db "SELECT what, says, source_id, url FROM claim WHERE in
 
 SAME THING, other name. One name, one language, one ingredient.
 
-5,816 rows. Columns: `name`, `lang`, `ingredient_id`.
+5,817 rows. Columns: `name`, `lang`, `ingredient_id`.
 
 ## relation
 
@@ -72,7 +72,7 @@ More than one row for a line means "or": butter OR margarine.
 
 What goes together, with the evidence kept apart per source.
 
-38,005 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`.
+38,004 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`.
 
 ## recipe_method
 
@@ -108,17 +108,17 @@ Nutrition per 100 g. A missing row means NOT KNOWN, never zero. "trace" and "bel
 
 ## nutrition_value
 
-1,127,139 rows. Columns: `code`, `nutrient`, `amount`, `note`.
+1,125,014 rows. Columns: `code`, `nutrient`, `amount`, `note`.
 
 ## nutrition_link
 
-4,089 rows. Columns: `ingredient_id`, `state`, `code`, `match`, `how`.
+4,253 rows. Columns: `ingredient_id`, `state`, `code`, `match`, `how`.
 
 ## portion
 
 What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 
-916 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
+950 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
 
 ## identity
 
@@ -150,7 +150,7 @@ What a kilo of it costs the planet. NOT for comparing one food with another: RIV
 
 ## footprint_link
 
-623 rows. Columns: `ingredient_id`, `code`, `how`.
+638 rows. Columns: `ingredient_id`, `code`, `how`.
 
 ## season
 
@@ -174,9 +174,9 @@ The same thing in other databases, by way of Wikidata: species, plant registers,
 
 LINEAGE. Every single thing we claim about an ingredient, with who says it and where to look it up. Where one number comes from: SELECT * FROM number_claim WHERE ingredient_id = 'leek' AND nutrient = 'vitamin-c'. In the file of the source, look for `record` without the letters in front.
 
-168,568 rows. Columns: `ingredient_id`, `state`, `nutrient`, `amount`, `unit`, `note`, `source_id`, `record`, `food`, `url`, `folder`, `match`, `how`.
+174,997 rows. Columns: `ingredient_id`, `state`, `nutrient`, `amount`, `unit`, `note`, `source_id`, `record`, `food`, `url`, `folder`, `match`, `how`.
 
 ## claim
 
-13,967 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+14,180 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
 

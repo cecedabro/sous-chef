@@ -29,7 +29,37 @@ Seasoned salt made of a mixture of dried, ground garlic and table salt. [Wikiped
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Seasoned salt/herb salt (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 37 kcal |
+| Protein | 3 g |
+| Fat | 0.5 g |
+| Saturated fat | 0.11 g |
+| Carbohydrate | 3.3 g |
+| Sugars | 3.3 g |
+| Fibre | 3.6 g |
+| Salt | 81.145 g |
+| Calcium | 156 mg |
+| Iron | 2 mg |
+| Magnesium | 68 mg |
+| Potassium | 444 mg |
+| Zinc | 0.7 mg |
+| Iodine | 37 µg |
+| Vitamin A | 349 µg |
+| Vitamin B1 (thiamin) | 0.1 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 0.8 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 25 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 31 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.7 mg |
+| Vitamin K1 | 156 µg |
+
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food R115000. A nutrient that is not listed is not known.
 
 ## Recipes (11)
 

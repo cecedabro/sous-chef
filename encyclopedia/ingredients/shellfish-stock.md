@@ -29,32 +29,34 @@
 
 ## Nutrition per 100 g
 
-Broth or stock, meat and vegetables, dehydrated and reconstituted (as-sold; borrowed from stock).
+Fish stock (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 5.76 kcal |
-| Protein | 0.53 g |
-| Fat | 0.3 g |
-| Saturated fat | 0.13 g |
-| Carbohydrate | 0.24 g |
+| Energy | 8 kcal |
+| Protein | 1 g |
+| Fat | 0.4 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.82 g |
-| Calcium | 1 mg |
-| Iron | 0.1 mg |
+| Salt | 0.738 g |
+| Calcium | 17 mg |
+| Iron | 0.2 mg |
 | Magnesium | 2 mg |
-| Potassium | 15 mg |
-| Selenium | 0 µg |
-| Vitamin B1 (thiamin) | 0.06 mg |
-| Vitamin B2 (riboflavin) | 0.01 mg |
-| Vitamin B3 (niacin) | 0 mg |
+| Potassium | 46 mg |
+| Zinc | 0 mg |
+| Iodine | 0.3 µg |
+| Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.8 mg |
 | Vitamin B6 | 0.01 mg |
-| Folate (vitamin B11) | 12 µg |
-| Vitamin B12 | 0.05 µg |
+| Vitamin B12 | 0.1 µg |
 | Vitamin C | 0 mg |
+| Vitamin E | 0 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25909. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food X4A1000. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

@@ -17,7 +17,7 @@ decilitre: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Nutrition per 100 g
 
-Salt, white (sea, igneous or rock), no fortification (as-sold; borrowed from salt).
+Salt, pure sea salt, no fortification (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
@@ -28,27 +28,12 @@ Salt, white (sea, igneous or rock), no fortification (as-sold; borrowed from sal
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 97.8 g |
-| Calcium | 13.3 mg |
-| Iron | 0.33 mg |
-| Magnesium | 3.15 mg |
-| Potassium | 16.9 mg |
-| Zinc | 0.1 mg |
-| Iodine | 1.8 µg |
-| Selenium | 1.1 µg |
-| Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0 mg |
-| Vitamin B2 (riboflavin) | 0 mg |
-| Vitamin B3 (niacin) | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (vitamin B11) | 0 µg |
-| Vitamin B12 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0 mg |
-| Vitamin K1 | 0 µg |
+| Salt | 94.3 g |
+| Calcium | 171 mg |
+| Magnesium | 424 mg |
+| Potassium | 103 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11017. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11082. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

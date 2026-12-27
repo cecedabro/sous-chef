@@ -17,35 +17,35 @@ decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Nutrition per 100 g
 
-Chili pepper, raw (raw; borrowed from chili pepper).
+Sweet pepper, red, canned, drained (tinned; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 37.4 kcal |
-| Protein | 1.87 g |
-| Fat | 0.44 g |
-| Saturated fat | 0.042 g |
-| Carbohydrate | 5.75 g |
-| Sugars | 4.01 g |
-| Fibre | 1.5 g |
-| Salt | 0.023 g |
-| Calcium | 14 mg |
-| Iron | 1.03 mg |
-| Magnesium | 23 mg |
-| Potassium | 322 mg |
-| Zinc | 0.26 mg |
-| Vitamin A | 44.5 µg |
-| Vitamin B1 (thiamin) | 0.072 mg |
-| Vitamin B2 (riboflavin) | 0.086 mg |
-| Vitamin B3 (niacin) | 1.24 mg |
-| Vitamin B6 | 0.51 mg |
+| Energy | 26.3 kcal |
+| Protein | 0.96 g |
+| Fat | 0.2 g |
+| Saturated fat | 0.029 g |
+| Carbohydrate | 4.5 g |
+| Sugars | 3.2 g |
+| Fibre | 1.35 g |
+| Salt | 0.17 g |
+| Calcium | 9 mg |
+| Iron | 0.46 mg |
+| Magnesium | 10 mg |
+| Potassium | 166 mg |
+| Zinc | 0.12 mg |
+| Vitamin A | 127 µg |
+| Vitamin B1 (thiamin) | 0.059 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.48 mg |
+| Vitamin B6 | 0.23 mg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 144 mg |
+| Vitamin C | 171 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.69 mg |
-| Vitamin K1 | 14 µg |
+| Vitamin E | 1.65 mg |
+| Vitamin K1 | 5.1 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20275. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

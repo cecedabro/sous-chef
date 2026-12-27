@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece large: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece medium: about 18 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); slice: about 6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece small: about 10 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw").
+decilitre whole: about 36.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, brown, italian, or crimini, raw"); decilitre sliced: about 30.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, brown, italian, or crimini, raw"); piece: about 20 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, brown, italian, or crimini, raw"); decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece large: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece medium: about 18 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); slice: about 6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece small: about 10 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw").
 
 ## Diet
 
@@ -32,37 +32,37 @@ decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Nutrition per 100 g
 
-Mushroom, all types, raw (raw; borrowed from mushroom).
+Mushrooms, brown, italian, or crimini, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 24.3 kcal |
-| Protein | 2.42 g |
-| Fat | 0.34 g |
-| Saturated fat | 0.05 g |
-| Carbohydrate | 2.25 g |
-| Sugars | 1.74 g |
-| Fibre | 1.63 g |
-| Salt | 0.012 g |
-| Calcium | 7.78 mg |
-| Iron | 0.5 mg |
-| Magnesium | 10.9 mg |
-| Potassium | 318 mg |
-| Zinc | 0.65 mg |
-| Iodine | 1.88 µg |
-| Selenium | below 2.78 µg |
-| Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0.081 mg |
-| Vitamin B2 (riboflavin) | 0.4 mg |
-| Vitamin B3 (niacin) | 3.61 mg |
-| Vitamin B6 | 0.1 mg |
-| Vitamin B12 | 0 µg |
-| Vitamin C | 2.1 mg |
-| Vitamin D | 0.2 µg |
+| Energy | 22 kcal |
+| Protein | 2.5 g |
+| Fat | 0.1 g |
+| Saturated fat | 0.014 g |
+| Carbohydrate | 3.7 g (calculated) |
+| Sugars | 1.72 g |
+| Fibre | 0.6 g |
+| Salt | 0.015 g (calculated) |
+| Calcium | 18 mg |
+| Iron | 0.4 mg |
+| Magnesium | 9 mg |
+| Potassium | 448 mg |
+| Zinc | 1.1 mg |
+| Selenium | 26 µg |
+| Vitamin A | 0 µg (calculated) |
+| Vitamin B1 (thiamin) | 0.095 mg |
+| Vitamin B2 (riboflavin) | 0.49 mg |
+| Vitamin B3 (niacin) | 3.8 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 25 µg |
+| Vitamin B12 | 0.1 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.1 µg |
 | Vitamin E | 0.01 mg |
 | Vitamin K1 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20010. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168434. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

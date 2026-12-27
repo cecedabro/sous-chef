@@ -4,6 +4,8 @@
 #   vitamin-a: retinol equivalents. The USDA uses another unit (RAE). We calculate it from retinol and the carotenes and mark it.
 #   salt: sodium x 2.5, the rule on EU food labels, where a table only gives sodium. Also marked "calculated".
 #   vitamin-e, sweden and usda: alpha-tocopherol. Folate is what the table measured in total.
+#   water, norway: left out. In 9 of 10 of its foods (1,878 of 2,120) water is exactly 100 minus the other parts, also in salt and baking soda
+#     ("100 g water"). So it is worked out and not measured. In the other tables that is 1 or 2 of 10.
 # After a change: python3 -m pipeline build
 
 energy-kj:
@@ -42,7 +44,6 @@ water:
   called:
     german-food-table: "WATER"
     ciqual: water
-    norwegian-food-table: Vann
     cofid: WATER
     swedish-food-table: WATER
     swiss-food-table: "Water (g)"

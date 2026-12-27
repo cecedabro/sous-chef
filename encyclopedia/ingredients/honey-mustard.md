@@ -12,34 +12,36 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Nutrition per 100 g
 
-Mustard (as-sold; borrowed from mustard).
+Mustard sweet (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 151 kcal |
-| Protein | 6.92 g |
-| Fat | 11.2 g |
-| Saturated fat | 1.1 g |
-| Carbohydrate | 4.33 g |
-| Sugars | 1.73 g |
-| Fibre | below 1 g |
-| Salt | 6.3 g |
-| Calcium | 207 mg |
-| Iron | 2.64 mg |
-| Magnesium | 98.8 mg |
-| Potassium | 205 mg |
-| Zinc | 1.12 mg |
-| Iodine | 10.7 µg |
-| Selenium | 21 µg |
-| Vitamin B1 (thiamin) | 0.076 mg |
-| Vitamin B2 (riboflavin) | 0.11 mg |
-| Vitamin B3 (niacin) | 0.8 mg |
-| Vitamin B6 | 0.071 mg |
-| Folate (vitamin B11) | 13 µg |
+| Energy | 177 kcal |
+| Protein | 4.25 g |
+| Fat | 5.37 g |
+| Saturated fat | 0.4 g |
+| Carbohydrate | 25.1 g |
+| Sugars | 25 g |
+| Fibre | 3.5 g |
+| Salt | 2.5245 g |
+| Calcium | 75.8 mg |
+| Iron | 1.26 mg |
+| Magnesium | 47.9 mg |
+| Potassium | 124.9 mg |
+| Zinc | 0.62 mg |
+| Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.237 mg |
+| Vitamin B3 (niacin) | 0.937 mg |
+| Vitamin B6 | 0.048 mg |
+| Folate (vitamin B11) | 9.02 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 0.543 mg |
+| Vitamin K1 | 2.671 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11013. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food R135000. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -17,7 +17,7 @@ Malt or grain whisky (or a blend of the two), made in Scotland in a manner speci
 
 ## Nutrition per 100 g
 
-Whisky (as-sold; borrowed from whisky).
+Whisky (as-sold; same food).
 
 | What | Amount |
 |---|---|
@@ -48,6 +48,12 @@ Whisky (as-sold; borrowed from whisky).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1005. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Whisky"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## The same in other databases
 

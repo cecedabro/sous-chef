@@ -19,38 +19,32 @@ Culinary term for molted crabs. [Wikipedia](https://en.wikipedia.org/wiki/Soft-s
 
 ## Nutrition per 100 g
 
-Crab, raw (raw; borrowed from crab).
+Crustaceans, crab, blue, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 104 kcal |
-| Protein | 19.5 g |
-| Fat | 2.86 g |
-| Saturated fat | 0.46 g |
-| Carbohydrate | 0.027 g |
-| Sugars | 0 g |
+| Energy | 87 kcal |
+| Protein | 18.06 g |
+| Fat | 1.08 g |
+| Saturated fat | 0.222 g |
+| Carbohydrate | 0.04 g (calculated) |
 | Fibre | 0 g |
-| Salt | 0.69 g |
-| Calcium | 84 mg |
-| Iron | 1.67 mg |
-| Magnesium | 42.5 mg |
-| Potassium | 268 mg |
-| Zinc | 7.7 mg |
-| Iodine | 60 µg |
-| Selenium | 82 µg |
-| Vitamin A | 2 µg |
-| Vitamin B1 (thiamin) | 0.097 mg |
-| Vitamin B2 (riboflavin) | 0.17 mg |
-| Vitamin B3 (niacin) | 2.4 mg |
-| Vitamin B6 | 0.21 mg |
-| Folate (vitamin B11) | 25.9 µg |
-| Vitamin B12 | 9.55 µg |
-| Vitamin C | 2.5 mg |
-| Vitamin D | 0 µg |
-| Vitamin E | 2.4 mg |
-| Vitamin K1 | 0 µg |
+| Salt | 0.7325 g (calculated) |
+| Calcium | 89 mg |
+| Iron | 0.74 mg |
+| Magnesium | 34 mg |
+| Potassium | 329 mg |
+| Zinc | 3.54 mg |
+| Selenium | 37.4 µg |
+| Vitamin B1 (thiamin) | 0.08 mg |
+| Vitamin B2 (riboflavin) | 0.04 mg |
+| Vitamin B3 (niacin) | 2.7 mg |
+| Vitamin B6 | 0.15 mg |
+| Folate (vitamin B11) | 44 µg |
+| Vitamin B12 | 9 µg |
+| Vitamin C | 3 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10039. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174204. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

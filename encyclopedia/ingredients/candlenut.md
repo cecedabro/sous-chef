@@ -44,7 +44,34 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Candlenut),
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Macadamia nut, no added salt (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 757 kcal |
+| Protein | 7.91 g |
+| Fat | 75.8 g |
+| Saturated fat | 12.1 g |
+| Carbohydrate | 5.22 g |
+| Sugars | 4.24 g |
+| Fibre | 8.6 g |
+| Salt | 0.013 g |
+| Calcium | 85 mg |
+| Iron | 3.69 mg |
+| Magnesium | 130 mg |
+| Potassium | 368 mg |
+| Zinc | 1.3 mg |
+| Iodine | 2 µg |
+| Vitamin B1 (thiamin) | 1.2 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 2.47 mg |
+| Vitamin B6 | 0.28 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1.2 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.54 mg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15027. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

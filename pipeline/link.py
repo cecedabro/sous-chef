@@ -7,7 +7,7 @@ Two kinds of links, in two places:
 
 A link by name is only used when its numbers agree with what we already have for that ingredient (see `odd`).
 """
-import collections, csv
+import collections, csv, re
 from . import names
 from .cards import LINKS
 from .tables import PREFIX
@@ -29,13 +29,13 @@ def by_hand(table):
 
 def profile(food):
     """The numbers that show whether two foods can be the same."""
-    return {n: food.values[n][0] for n in ('energy-kcal', 'water', 'protein', 'fat') if n in food.values}
+    return {n: food.values[n][0] for n in ('energy-kcal', 'water', 'protein', 'fat', 'salt') if n in food.values}
 
 
 def odd(food, others):
     """Why these numbers do not fit the other foods for this ingredient, or None. Wide limits: a carrot differs, but not three times."""
     mine = profile(food)
-    for n, least in (('energy-kcal', 60), ('water', 20), ('protein', 8), ('fat', 12)):
+    for n, least in (('energy-kcal', 60), ('water', 20), ('protein', 8), ('fat', 12), ('salt', 2)):
         theirs = sorted(o[n] for o in map(profile, others) if n in o)
         if n not in mine or not theirs:
             continue
@@ -45,6 +45,8 @@ def odd(food, others):
             return f'{n} is {mine[n]:g}, the others say about {middle:g}'
     return None
 
+
+ADDED = re.compile(r'(?i)\bsalted\b|\bwith (?:added )?(?:salt|fat|oil|butter|sugar)|\bsweetened\b|rapeseed oil')         # not "unsalted", not "without salt"
 
 # Which states may be compared with each other
 ALIKE = {'raw': 'fresh', 'as-sold': 'fresh', 'cooked': 'cooked', 'tinned': 'tinned', 'dried': 'dried', 'smoked': 'smoked'}
@@ -73,13 +75,15 @@ class ByName:
             return why
         if self.group[ingredient] == 'spice' and state == 'raw':
             return 'a raw spice is a fresh plant, not what is in the jar'
+        if ADDED.search(food.name) and (state == 'cooked' or self.group[ingredient] == 'nut and seed') and 'salt' not in ingredient:
+            return 'made with salt, fat or sugar that we would count twice'
         return None
 
     def candidates(self, table):
         """{(ingredient, state): the plainest food with that name}, for what has no link by hand"""
         done = {(i, state) for i, state, _, _ in self.hand[table]}
-        used = {code for _, _, code, _ in self.hand[table]}
-        plainest = lambda f: ('with salt' in f.name.lower(), len(f.name), f.code)       # without salt first; then the shortest name
+        used = {code for _, _, code, match in self.hand[table] if match == 'same'}     # "close" is a loan: ancho pepper for ancho powder. The food still has its own name
+        plainest = lambda f: (bool(ADDED.search(f.name)), len(f.name), f.code)          # without salt or fat first; then the shortest name
         best = {}
         for f in self.tables[table]:
             if f.code in used or not f.values or not (hit := names.find(f.name, self.known)):

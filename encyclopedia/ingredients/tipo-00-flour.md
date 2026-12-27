@@ -13,37 +13,36 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Nutrition per 100 g
 
-Wheat flour, type 55 (for bread) (as-sold; borrowed from flour).
+Wheat flour, type 45 (for pastry) (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 350 kcal |
-| Protein | 9.03 g |
-| Fat | 1 g |
-| Saturated fat | 0.19 g |
-| Carbohydrate | 73.7 g |
-| Sugars | 1.5 g |
-| Fibre | 3.2 g |
-| Salt | below 0.0125 g |
-| Calcium | 23 mg |
-| Iron | 1 mg |
-| Magnesium | 27 mg |
-| Potassium | 180 mg |
-| Zinc | 0.81 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
-| Vitamin A | 0.083 µg |
-| Vitamin B1 (thiamin) | 0.15 mg |
-| Vitamin B2 (riboflavin) | below 0.01 mg |
-| Vitamin B3 (niacin) | below 0.1 mg |
-| Vitamin B6 | 0.054 mg |
+| Energy | 355 kcal |
+| Protein | 8.44 g |
+| Fat | 0.82 g |
+| Saturated fat | 0.13 g |
+| Carbohydrate | 76.5 g |
+| Sugars | 0.44 g |
+| Fibre | 2.5 g |
+| Salt | 0.098 g |
+| Calcium | 21.2 mg |
+| Iron | 1.38 mg |
+| Magnesium | 22.5 mg |
+| Potassium | 144 mg |
+| Zinc | 0.75 mg |
+| Iodine | below 5 µg |
+| Selenium | 2.76 µg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.031 mg |
+| Vitamin B3 (niacin) | 0.89 mg |
+| Vitamin B6 | 0.06 mg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin D | below 0.25 µg |
-| Vitamin E | 0.4 mg |
-| Vitamin K1 | below 0.8 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.43 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9436. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9440. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

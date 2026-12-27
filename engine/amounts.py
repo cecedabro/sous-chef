@@ -120,10 +120,17 @@ def profile(k, ingredient, state=None):
 
 
 def when_cooked(k, ingredient, state=None):
-    """How many grams one gram of this becomes in the pan: dry lentils drink water. From the water in both profiles; the dry part stays the same."""
-    now, cooked = profile(k, ingredient, state), k.nutrition(ingredient, 'cooked')
-    if not now or not cooked or now.state in ('cooked', 'tinned') or 'water' not in now.values or 'water' not in cooked.values: return 1
-    return max(1, (100 - now.values['water'][1]) / (100 - cooked.values['water'][1]))
+    """How many grams one gram of this becomes in the pan: dry lentils drink water, and the dry part stays the same.
+
+    From the water before and after, both from the same food table. More tables: the middle one. No table has both: 1.
+    """
+    now = profile(k, ingredient, state)
+    if not now or now.state in ('cooked', 'tinned'): return 1
+    grows = []
+    for states in k.water(ingredient).values():
+        dry = next((states[s] for s in dict.fromkeys((now.state, 'dried', 'raw', 'as-sold')) if s in states), None)
+        if dry is not None and 'cooked' in states: grows.append((100 - dry) / (100 - states['cooked']))
+    return max(1, sorted(grows)[len(grows) // 2]) if grows else 1
 
 
 def nutrition(k, weighed):

@@ -7,20 +7,20 @@
 | What | How many | Of all |
 |---|---|---|
 | ingredients | 1,734 |  |
-| with a nutrition profile of their own | 1,217 | 70% |
-| with a weight for a piece or a spoon | 533 | 31% |
+| with a nutrition profile of their own | 1,394 | 80% |
+| with a weight for a piece or a spoon | 559 | 32% |
 | with a number in Wikidata | 1,436 | 83% |
 | with numbers in other databases | 810 | 47% |
 | with a page in the open cookbook | 366 | 21% |
 | with something that can replace it | 49 | 3% |
 | in the season calendar | 25 |  |
 | on the list of EFSA | 93 |  |
-| with a footprint | 540 | 31% |
+| with a footprint | 554 | 32% |
 | with a measured taste | 134 | 8% |
 | with vegan or vegetarian known | 1,278 | 74% |
 | with an allergen that a source confirms | 237 | 14% |
 | recipes | 4,267 |  |
-| claims with a source | 13,027 |  |
+| claims with a source | 13,240 |  |
 
 Of the 36,922 ingredient lines in the recipes we understand 87% with confidence.
 
@@ -30,13 +30,13 @@ A profile always comes from one table. The first table that has the food wins; w
 
 | Table | Foods | Links by hand | Links by name |
 |---|---|---|---|
-| Ciqual French food composition table 2025 | 3484 | 856 | 36 |
-| McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID) | 2887 | 647 | 36 |
-| Bundeslebensmittelschlüssel (BLS) 4.0 | 7140 | 1 | 664 |
-| Norwegian Food Composition Table (Matvaretabellen) 2026 | 2121 | 516 | 22 |
-| Swedish Food Composition Database (Livsmedelsdatabasen) | 2606 | 1 | 341 |
-| Swiss Food Composition Database 7.1 | 1215 | 4 | 342 |
-| USDA FoodData Central, SR Legacy 2018 | 7793 | 170 | 453 |
+| Ciqual French food composition table 2025 | 3484 | 934 | 37 |
+| McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID) | 2887 | 643 | 36 |
+| Bundeslebensmittelschlüssel (BLS) 4.0 | 7140 | 49 | 662 |
+| Norwegian Food Composition Table (Matvaretabellen) 2026 | 2121 | 530 | 22 |
+| Swedish Food Composition Database (Livsmedelsdatabasen) | 2606 | 4 | 337 |
+| Swiss Food Composition Database 7.1 | 1215 | 7 | 337 |
+| USDA FoodData Central, SR Legacy 2018 | 7793 | 201 | 454 |
 
 ## Sources
 
@@ -67,9 +67,9 @@ Nothing.
 
 ## Still missing, most used first
 
-**No nutrition:** dijon-mustard (51), sambal (44), barbecue-rub (43), ground-crayfish (41), food-coloring (29), rice-vinegar (28), plum-tomato (24), berbere (23), italian-seasoning (23), ginger-paste (18), lemon-pepper (18), shrimp-paste (18), palm-sugar (17), rosewater (16), garlic-paste (15), pandan-leaf (15), garlic-salt (14), ginger-garlic-paste (14), star-anise (14), mixed-spice (13), almond-extract (12), chipotle-powder (12), lardons (12), locust-bean (12), malt-vinegar (12), orange-blossom-water (12), banana-leaf (11), chipotle-in-adobo (11), galangal (11), kaffir-lime-leaf (11).
+**No nutrition:** chile-powder (90), dijon-mustard (51), barbecue-rub (43), food-coloring (29), rice-vinegar (28), plum-tomato (24), berbere (23), lemon-pepper (18), shrimp-paste (18), rosewater (16), pandan-leaf (15), ginger-garlic-paste (14), star-anise (14), almond-extract (12), locust-bean (12), malt-vinegar (12), orange-blossom-water (12), banana-leaf (11), chipotle-in-adobo (11), galangal (11), kaffir-lime-leaf (11), maggi-seasoning (11), mirin (11), adobo-sauce (10), beef-bone (10), bouquet-garni (10), liquid-smoke (9), annatto (8), red-curry-paste (8), gum-arabic (7).
 
-**No weight:** water (1088), tomato-paste (160), stock (137), beef (135), oregano (135), bacon (133), ground-beef (126), stock-cube (124), white-wine (91), mixed-meat (86), fish (75), shrimp (67), mixed-herbs (66), mozzarella (63), pork (63), chocolate (60), yeast (60), ice (58), seasoned-salt (58), ham (57), mixed-vegetables (57), self-rising-flour (57), tomato-sauce (55), chocolate-chips (53), allspice (51), dijon-mustard (51), smoked-paprika (49), mixed-nuts (46), hard-boiled-egg (45), green-bean (44).
+**No weight:** water (1088), tomato-paste (160), stock (137), beef (135), oregano (135), bacon (133), ground-beef (126), stock-cube (124), white-wine (91), chile-powder (90), mixed-meat (86), fish (75), shrimp (67), mixed-herbs (66), mozzarella (63), pork (63), chocolate (60), yeast (60), ice (58), seasoned-salt (58), ham (57), mixed-vegetables (57), self-rising-flour (57), tomato-sauce (55), chocolate-chips (53), allspice (51), dijon-mustard (51), smoked-paprika (49), mixed-nuts (46), hard-boiled-egg (45).
 
 **No wikidata number:** mixed-meat (86), dry-yeast (79), mixed-herbs (66), chile-flakes (62), red-chili-pepper (56), smoked-paprika (49), barbecue-rub (43), ground-crayfish (41), mixed-minced-meat (38), lamb (34), sweet-soy-sauce (31), ginger-paste (18), raw-meat (18), bacon-fat (15), sliced-almond (15), endive (13), hot-dog (13), stewing-beef (13), chipotle-powder (12), chipotle-in-adobo (11), yellow-bell-pepper (11), adobo-sauce (10), brown-bean (10), whipped-topping (10), chana-dal (8), dried-red-chili (8), fresh-yeast (8), mixed-berries (8), sultana (8), apricot-jam (7).
 
@@ -86,15 +86,22 @@ Foods whose own numbers do not add up. They come from the source like this; we d
 | chia-seed | Chia seeds | german-food-table | 107 g in 100 g |
 | citric-acid | Citric acid (E 330) | german-food-table | 300 kcal, but the parts make 0 |
 | cocoa-powder | Cocoa, dry powder, unsweetened | usda-sr-legacy | 228 kcal, but the parts make 359 |
+| elderflower-liqueur | Fruit aroma liqueur | german-food-table | 107 g in 100 g |
+| guar-gum | Gums, seed gums (includes locust bean, guar) | usda-sr-legacy | 332 kcal, but the parts make 178 |
 | lactic-acid | Lactic acid 80 % (E 270) | german-food-table | 240 kcal, but the parts make 0 |
+| limoncello | Fruit aroma liqueur | german-food-table | 107 g in 100 g |
+| locust-bean-gum | Gums, seed gums (includes locust bean, guar) | usda-sr-legacy | 332 kcal, but the parts make 178 |
+| maraschino-liqueur | Fruit aroma liqueur | german-food-table | 107 g in 100 g |
 | oat-bran | Oat bran, raw | usda-sr-legacy | 246 kcal, but the parts make 367 |
+| orange-liqueur | Fruit aroma liqueur | german-food-table | 107 g in 100 g |
 | pea | Pea green, raw | german-food-table | 106 g in 100 g |
 | pumpkin | Pumpkin (C. pepo) raw | german-food-table | 107 g in 100 g |
-| pumpkin | Pumpkin baked | german-food-table | 107 g in 100 g |
+| pumpkin | Pumpkin (C. pepo) baked | german-food-table | 107 g in 100 g |
 | rose-hip | Rose Hips, wild (Northern Plains Indians) | usda-sr-legacy | 162 kcal, but the parts make 114 |
 | rosemary | Rosemary, dried | norwegian-food-table | 110 g in 100 g |
 | rosemary | Rosemary, dried | cofid | 118 g in 100 g |
 | taco-seasoning | Seasoning mix, dry, taco, original | usda-sr-legacy | 322 kcal, but the parts make 223 |
+| xylitol | Xylitol powder (E 967) | german-food-table | 238 kcal, but the parts make 396 |
 
 ## Links that were thrown away
 
@@ -103,43 +110,58 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | Table | Food | Would be | Why not |
 |---|---|---|---|
 | ciqual | Mixed vegetables, frozen, raw | mixed-vegetables | fried, with fat and salt |
+| ciqual | Peanut, grilled, salted | peanut | salted |
+| ciqual | Peanut, dry-grilled, salted | peanut | made with salt, fat or sugar that we would count twice |
 | ciqual | Cider, dry | cider | dry cider is not dried |
 | ciqual | Liquid caramel | caramel | fat is 0, the others say about 22 |
 | norwegian-food-table | Beef, trimmed fat, raw | beef-tallow | raw fat, not melted |
 | norwegian-food-table | Catfish, fillet, simmered | catfish | this is wolffish |
 | norwegian-food-table | Catfish, raw | catfish | this is wolffish |
 | norwegian-food-table | Coriander, raw | coriander-seed | a raw spice is a fresh plant, not what is in the jar |
+| norwegian-food-table | Hot dog bun | bread-roll | a soft bun for hot dogs |
+| norwegian-food-table | Nori, seaweed, dried | nori | 37% water: not the dry sheets |
+| norwegian-food-table | Peanuts, roasted, salted | peanut | salted |
 | norwegian-food-table | Pepper sauce | hot-sauce | another sauce, with 15% fat |
+| norwegian-food-table | Pistachio nuts, roasted, with salt | pistachio | salted |
+| norwegian-food-table | Rice, cooked, with salt | rice | made with salt, fat or sugar that we would count twice |
 | norwegian-food-table | Shrimps, in brine, drained | shrimp | in brine |
+| norwegian-food-table | Spinach, steamed | spinach | steamed with fat: four times the energy of the others |
+| norwegian-food-table | Trout fillet, smoked | smoked-trout | 0.1 g of salt, so not what we buy as smoked trout |
 | norwegian-food-table | Chicken, thigh (leg without drumstick), with skin, raw | chicken-thigh | energy-kcal is 194, the others say about 116 |
 | norwegian-food-table | Coriander, dried | coriander-seed | protein is 21.9, the others say about 12.4 |
 | norwegian-food-table | Jam, without added sugar | jam | energy-kcal is 22, the others say about 235 |
 | norwegian-food-table | Salad dressing, no fat | salad-dressing | energy-kcal is 61, the others say about 303 |
-| norwegian-food-table | Bouillon powder | stock-cube | water is 70, the others say about 5.7 |
+| norwegian-food-table | Bouillon powder | stock-cube | fat is 4.5, the others say about 17.3 |
 | german-food-table | Chocolate ice cream | ice-cream | chocolate |
 | german-food-table | Liquorice | liquorice-root | sweets |
 | german-food-table | Wheat beer 0.0 % vol | wheat-beer | without alcohol |
 | german-food-table | Light beer | lager | light beer |
 | german-food-table | Sour cream 40 % fat | sour-cream | 40% fat |
 | german-food-table | Pralines | hazelnut-paste | pralines |
+| german-food-table | Peanut roasted, salted | peanut | made with salt, fat or sugar that we would count twice |
 | german-food-table | Onions fried | fried-onion | home fried, not the crispy ones |
 | german-food-table | Polenta (Maize semolina prepared with water, fat and salt) boiled | polenta | with fat and salt |
+| german-food-table | Polenta (maize porridge prepared with water, rapeseed oil and salt) boiled | polenta | made with salt, fat or sugar that we would count twice |
 | german-food-table | Sushi rice (ground recipe) | sushi-rice | already cooked and dressed |
 | german-food-table | Herb vinegar | vinegar | herb vinegar |
+| german-food-table | Pumpkin baked | pumpkin | cooked with fat |
 | german-food-table | Parma ham boiled | prosciutto | nobody boils it |
 | german-food-table | Fried onions | fried-onion | fried at home and not the crispy ones |
 | german-food-table | Potatoes boiled with salt | potato | with salt |
 | german-food-table | Tomato stewed | canned-tomato | fresh tomatoes, stewed |
 | german-food-table | Herb butter | butter | herb butter |
+| german-food-table | Pork fillet stewed | pork-tenderloin | a dish with fat and breadcrumbs |
 | german-food-table | Eggs boiled, salted | salted-egg | an ordinary egg with salt |
+| german-food-table | Polenta (maize porridge prepared with water, rapeseed oil and salt) baked | polenta | made with oil and salt |
 | german-food-table | Polenta (Maize semolina prepared with water, fat and salt) boiled, baked | polenta | made with fat and salt |
-| german-food-table | Chilli sauce (Sambal Oelek) | chili-sauce | sambal |
+| german-food-table | Kidney beans stewed | kidney-bean | a dish with fat and salt |
 | german-food-table | Anchovy raw | anchovy | energy-kcal is 204, the others say about 129 |
 | german-food-table | Avocado raw | avocado | energy-kcal is 132, the others say about 203 |
 | german-food-table | Baking powder | baking-powder | energy-kcal is 88, the others say about 163 |
 | german-food-table | Bearnaise sauce | bearnaise | energy-kcal is 212, the others say about 455 |
 | german-food-table | Beef round, boiled | beef-roast | energy-kcal is 187, the others say about 102 |
 | german-food-table | Beef steak (loin) raw | beef-steak | energy-kcal is 130, the others say about 229 |
+| german-food-table | Beef tongue, boiled | beef-tongue | salt is 0.145, the others say about 2.15 |
 | german-food-table | Fillet blood sausage | black-pudding | protein is 19.57, the others say about 9.1 |
 | german-food-table | Broad bean mature | broad-bean | energy-kcal is 349, the others say about 59 |
 | german-food-table | Cherry candied | candied-cherry | water is 50.6, the others say about 23.6 |
@@ -183,7 +205,6 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | german-food-table | Tomato sauce of canned tomatoes | tomato-sauce | energy-kcal is 108, the others say about 24 |
 | german-food-table | Tuna poached | tuna | protein is 21, the others say about 32.3 |
 | german-food-table | Veal shank, grilled | veal-shank | protein is 23.16, the others say about 37.4 |
-| german-food-table | Waffles (cake batter) | waffle | water is 15, the others say about 52 |
 | cofid | Apricots, dried, stewed without sugar | apricot | stewed |
 | cofid | Beef, fat, average, cooked | beef-tallow | raw fat, not melted |
 | cofid | Cabbage, green, boiled in unsalted water | white-cabbage | green cabbage |
@@ -192,19 +213,26 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | cofid | Endive, raw | endive | probably frisee, not witlof |
 | cofid | Figs, dried, stewed without sugar | fig | stewed |
 | cofid | Milk, 1% fat, pasteurised | milk | 1% fat |
+| cofid | Peanuts, dry roasted | peanut | salted |
+| cofid | Peanuts, roasted and salted | peanut | made with salt, fat or sugar that we would count twice |
 | cofid | Peppermints | peppermint | sweets not a herb |
+| cofid | Shrimps, boiled | shrimp | 9.6 g of salt in 100 g: from brine |
 | cofid | Sugar, icing | powdered-sugar | carbohydrate counted as single sugars |
 | cofid | Beef, fillet steak, raw, lean | beef-steak | energy-kcal is 140, the others say about 229 |
 | cofid | Beef, fat, average, raw | beef-tallow | energy-kcal is 558, the others say about 891 |
 | cofid | Pork, fat, average, raw | pork-back-fat | water is 33.6, the others say about 7.69 |
 | swiss-food-table | Chicken, breast, with skin, raw | chicken-breast | with skin |
 | swiss-food-table | Endive, raw | endive | probably frisee, not witlof |
+| swiss-food-table | Peanut, roasted, salted | peanut | salted |
+| swiss-food-table | Pearl barley, cooked in salted water (uniodised) | pearl-barley | made with salt, fat or sugar that we would count twice |
 | swiss-food-table | Puff pastry sticks | puff-pastry | baked sticks |
+| swiss-food-table | Rice parboiled, cooked in salted water (uniodised) | parboiled-rice | cooked in salted water |
 | swiss-food-table | Tofu, smoked (average), roasted (without addition of fat and salt) | tofu | smoked tofu |
 | swiss-food-table | Tomato, stewed (without addition of fat and salt) | canned-tomato | cooked fresh tomato |
 | swiss-food-table | Tuna in water, drained | tuna | tinned |
 | swiss-food-table | Black pudding | black-pudding | energy-kcal is 149, the others say about 277 |
-| swiss-food-table | Hard caramels | caramel | water is 4.1, the others say about 34 |
+| swiss-food-table | Butter, 40% fat | butter | energy-kcal is 391, the others say about 744 |
+| swiss-food-table | Hard caramels | caramel | fat is 0.3, the others say about 22 |
 | swiss-food-table | Chestnut, roasted | chestnut | water is 44.4, the others say about 68.2 |
 | swiss-food-table | Chocolate sauce | chocolate-syrup | energy-kcal is 122, the others say about 308 |
 | swiss-food-table | Veal, minced, raw | ground-veal | energy-kcal is 105, the others say about 189 |
@@ -215,23 +243,28 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | swiss-food-table | Liver sausage | liver-pate | fat is 19.1, the others say about 32.7 |
 | swiss-food-table | Margarine, 35 - 40 % fat | margarine | energy-kcal is 357, the others say about 898 |
 | swiss-food-table | Nut sticks | mixed-nuts | protein is 10.7, the others say about 23.8 |
-| swiss-food-table | Seaweed, Nori, dried | nori | water is 6.5, the others say about 37 |
+| swiss-food-table | Mustard | mustard | salt is 4.1, the others say about 6.3 |
+| swiss-food-table | Seaweed, Nori, dried | nori | energy-kcal is 255, the others say about 136 |
 | swiss-food-table | Popcorn | popcorn | fat is 4.2, the others say about 23.5 |
 | swiss-food-table | Pork, loin, raw | pork-loin | energy-kcal is 138, the others say about 238 |
 | swiss-food-table | Mashed potatoes, instant, prepared (with water and butter) | potato-flakes | energy-kcal is 80, the others say about 320 |
 | swiss-food-table | Lamb (sheep), racks, raw (Australia, New Zealand) | rack-of-lamb | energy-kcal is 156, the others say about 283 |
 | swiss-food-table | Raw sausages (average) | sausage | energy-kcal is 443, the others say about 288 |
 | swiss-food-table | Sour cream 15% fat | sour-cream | energy-kcal is 173, the others say about 335 |
+| swiss-food-table | Tomato, dried | tomato | salt is 5.3, the others say about 0.128 |
 | swiss-food-table | Tzatziki | tzatziki | energy-kcal is 138, the others say about 76 |
 | swiss-food-table | Wasabi Paste | wasabi | energy-kcal is 308, the others say about 103 |
 | swiss-food-table | Water ice | water | energy-kcal is 88, the others say about 0.024 |
 | swiss-food-table | Yeast, dried | yeast | energy-kcal is 354, the others say about 169 |
 | swedish-food-table | Veal tongue raw | beef-tongue | veal |
+| swedish-food-table | Peanuts roasted salted | peanut | made with salt, fat or sugar that we would count twice |
 | swedish-food-table | Stewed rhubarb | rhubarb | stewed with sugar |
 | swedish-food-table | Stewed blackcurrants | blackcurrant | stewed with sugar |
 | swedish-food-table | Stewed apples | apple | stewed with sugar |
 | swedish-food-table | Hot dog bun | bread-roll | hot dog bun |
 | swedish-food-table | Squash | squash | a summer squash |
+| swedish-food-table | Sweet potato baked | sweet-potato | cooked with fat and salt |
+| swedish-food-table | Red cabbage cooked | red-cabbage | a dish with fat, sugar and salt |
 | swedish-food-table | Blueberries dried | blueberry | Vaccinium myrtillus is the bilberry |
 | swedish-food-table | Yoghurt plain 10% fat | yogurt | 10% fat |
 | swedish-food-table | Grape leaves | grape-leaf | in brine: 7.1 g salt |
@@ -239,7 +272,6 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | swedish-food-table | Agar dried | agar | energy-kcal is 165, the others say about 16 |
 | swedish-food-table | Bearnaise sauce 8% fat | bearnaise | energy-kcal is 112, the others say about 455 |
 | swedish-food-table | Black pudding cooked | black-pudding | fat is 9.4, the others say about 21.5 |
-| swedish-food-table | Caramel | caramel | water is 8.6, the others say about 34 |
 | swedish-food-table | Butterscotch sauce | caramel-sauce | fat is 18.5, the others say about 0 |
 | swedish-food-table | Cheese hard 10% fat | cheese | energy-kcal is 226, the others say about 400 |
 | swedish-food-table | Chestnuts roasted | chestnut | water is 40.5, the others say about 68.2 |
@@ -249,12 +281,14 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | swedish-food-table | Pepper sauce | hot-sauce | protein is 12.9, the others say about 1.29 |
 | swedish-food-table | Instant coffee powder | instant-coffee | energy-kcal is 305, the others say about 150 |
 | swedish-food-table | Mango chutney | mango-chutney | energy-kcal is 110, the others say about 189 |
+| swedish-food-table | Liquid margarine 70% fat | margarine | water is 20.9, the others say about 0.17 |
 | swedish-food-table | Milk powder 1% fat | milk-powder | fat is 0.8, the others say about 26.2 |
 | swedish-food-table | Pigeon raw | pigeon | energy-kcal is 137, the others say about 213 |
 | swedish-food-table | Pork chop cooked | pork-chop | energy-kcal is 133, the others say about 223 |
 | swedish-food-table | Cheese processed 4% fat | processed-cheese | energy-kcal is 117, the others say about 297 |
 | swedish-food-table | Rice noodles boiled | rice-noodle | energy-kcal is 108, the others say about 180 |
 | swedish-food-table | Sour cream 12% fat | sour-cream | energy-kcal is 128, the others say about 335 |
+| swedish-food-table | Teriyaki sauce | teriyaki-sauce | salt is 6.2, the others say about 9.58 |
 | swedish-food-table | Wasabi paste | wasabi | energy-kcal is 280, the others say about 103 |
 | usda-sr-legacy | Smelt, dried (Alaska Native) | smelt | dried |
 | usda-sr-legacy | Pectin, liquid | pectin | liquid |
@@ -263,16 +297,107 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | usda-sr-legacy | Roselle, raw | hibiscus-flower | fresh, we mean dried |
 | usda-sr-legacy | Endive, raw | endive | frisee, not witlof |
 | usda-sr-legacy | Escarole, cooked, boiled, drained, no salt added | curly-endive | escarole |
+| usda-sr-legacy | Amaranth leaves, cooked, boiled, drained, with salt | amaranth-leaf | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Arrowhead, cooked, boiled, drained, with salt | arrowhead | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Bamboo shoots, cooked, boiled, drained, with salt | bamboo-shoot | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Beets, cooked, boiled. drained, with salt | beetroot | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Beet greens, cooked, boiled, drained, with salt | beet-greens | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Broccoli, cooked, boiled, drained, with salt | broccoli | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Brussels sprouts, cooked, boiled, drained, with salt | brussels-sprout | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Cabbage, red, cooked, boiled, drained, with salt | red-cabbage | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Cabbage, savoy, cooked, boiled, drained, with salt | savoy-cabbage | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Cabbage, chinese (pak-choi), cooked, boiled, drained, with salt | napa-cabbage | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Cauliflower, cooked, boiled, drained, with salt | cauliflower | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Collards, cooked, boiled, drained, with salt | collard-greens | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Drumstick pods, cooked, boiled, drained, with salt | drumstick-pod | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Leeks, (bulb and lower leaf-portion), cooked, boiled, drained, with salt | leek | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Lotus root, cooked, boiled, drained, with salt | lotus-root | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Mushrooms, white, cooked, boiled, drained, with salt | mushroom | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Peppers, sweet, red, canned, solids and liquids | red-bell-pepper | canned with 3.4 g of salt |
+| usda-sr-legacy | Nuts, macadamia nuts, dry roasted, with salt added | macadamia | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Ice creams, chocolate | ice-cream | chocolate |
+| usda-sr-legacy | Noodles, egg, cooked, enriched, with added salt | egg-noodle | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Rice, white, long-grain, regular, cooked, unenriched, with salt | long-grain-rice | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Salsify, (vegetable oyster), raw | salsify | vegetable oyster is the white salsify and ours is the black one |
+| usda-sr-legacy | Artichokes, (globe or french), cooked, boiled, drained, with salt | artichoke | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Asparagus, cooked, boiled, drained, with salt | asparagus | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Burdock root, cooked, boiled, drained, with salt | burdock | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Cabbage, chinese (pe-tsai), cooked, boiled, drained, with salt | napa-cabbage | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Cardoon, cooked, boiled, drained, with salt | cardoon | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Carrots, cooked, boiled, drained, with salt | carrot | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Celeriac, cooked, boiled, drained, with salt | celeriac | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Celery, cooked, boiled, drained, with salt | celery | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Chard, swiss, cooked, boiled, drained, with salt | chard | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Cress, garden, cooked, boiled, drained, with salt | garden-cress | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Dandelion greens, cooked, boiled, drained, with salt | dandelion | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Eggplant, cooked, boiled, drained, with salt | eggplant | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Kale, cooked, boiled, drained, with salt | kale | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Kohlrabi, cooked, boiled, drained, with salt | kohlrabi | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Yardlong bean, cooked, boiled, drained, with salt | yardlong-bean | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Epazote, raw | epazote | a raw spice is a fresh plant, not what is in the jar |
+| usda-sr-legacy | Nuts, cashew nuts, dry roasted, with salt added | cashew | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Nuts, pistachio nuts, dry roasted, with salt added | pistachio | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Jellies | jam | jelly |
+| usda-sr-legacy | Pasta, cooked, enriched, with added salt | pasta | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Rice, white, long-grain, regular, cooked, enriched, with salt | long-grain-rice | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Noodles, egg, cooked, unenriched, with added salt | egg-noodle | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Tomatoes, red, ripe, canned, stewed | tomato | stewed with other things |
+| usda-sr-legacy | Mushrooms, shiitake, cooked, with salt | shiitake | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Okra, cooked, boiled, drained, with salt | okra | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Onions, cooked, boiled, drained, with salt | onion | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Peas, green, cooked, boiled, drained, with salt | pea | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Potatoes, baked, flesh and skin, with salt | potato | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Potatoes, baked, flesh, with salt | potato | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Pumpkin, flowers, cooked, boiled, drained, with salt | zucchini-flower | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Purslane, cooked, boiled, drained, with salt | purslane | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Squash, summer, all varieties, cooked, boiled, drained, with salt | yellow-squash | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Squash, winter, all varieties, cooked, baked, with salt | squash | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Sweet potato leaves, cooked, steamed, with salt | sweet-potato-leaf | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Tomatoes, red, ripe, cooked, with salt | tomato | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Turnip greens, cooked, boiled, drained, with salt | turnip-greens | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Vegetables, mixed, frozen, cooked, boiled, drained, with salt | mixed-vegetables | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Carrot, dehydrated | carrot | dehydrated |
+| usda-sr-legacy | Mustard greens, cooked, boiled, drained, with salt | mustard-greens | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | New zealand spinach, cooked, boiled, drained, with salt | new-zealand-spinach | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Parsnips, cooked, boiled, drained, with salt | parsnip | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Peppers, sweet, red, cooked, boiled, drained, with salt | red-bell-pepper | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Potatoes, boiled, cooked without skin, flesh, with salt | potato | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Pumpkin, cooked, boiled, drained, with salt | pumpkin | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Rutabagas, cooked, boiled, drained, with salt | rutabaga | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Salsify, cooked, boiled, drained, with salt | salsify | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Spinach, cooked, boiled, drained, with salt | spinach | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Sweet potato, cooked, boiled, without skin, with salt | sweet-potato | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Taro, cooked, with salt | taro | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Taro, leaves, cooked, steamed, with salt | taro-leaf | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Turnips, cooked, boiled, drained, with salt | turnip | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Yam, cooked, boiled, drained, or baked, with salt | yam | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Buckwheat groats, roasted, dry | buckwheat | dry, not cooked |
+| usda-sr-legacy | Pasta, cooked, unenriched, with added salt | pasta | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Pigeon peas (red gram), mature seeds, cooked, boiled, with salt | toor-dal | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Winged beans, mature seeds, cooked, boiled, with salt | winged-bean | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Horseradish, prepared | horseradish | prepared with salt |
+| usda-sr-legacy | Beans, adzuki, mature seed, cooked, boiled, with salt | adzuki-bean | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Beans, great northern, mature seeds, cooked, boiled, with salt | great-northern-bean | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Beans, kidney, all types, mature seeds, cooked, boiled, with salt | kidney-bean | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Beans, navy, mature seeds, cooked, boiled, with salt | navy-bean | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Beans, pinto, mature seeds, cooked, boiled, with salt | pinto-bean | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, with salt | chickpea | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Lupins, mature seeds, cooked, boiled, with salt | lupin-bean | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Peanuts, all types, cooked, boiled, with salt | peanut | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Peanuts, all types, oil-roasted, with salt | peanut-oil | these are peanuts roasted in oil |
+| usda-sr-legacy | Peanuts, all types, dry-roasted, with salt | peanut | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Soybeans, mature seeds, cooked, boiled, with salt | soybean | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Yardlong beans, mature seeds, cooked, boiled, with salt | yardlong-bean | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Figs, dried, stewed | fig | stewed |
+| usda-sr-legacy | Beans, black, mature seeds, cooked, boiled, with salt | black-bean | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Beans, cranberry (roman), mature seeds, cooked, boiled, with salt | borlotti-bean | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Beans, french, mature seeds, cooked, boiled, with salt | green-bean | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Beans, kidney, red, mature seeds, cooked, boiled, with salt | kidney-bean | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Beans, yellow, mature seeds, cooked, boiled, with salt | wax-bean | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Beans, white, mature seeds, cooked, boiled, with salt | white-bean | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Lentils, mature seeds, cooked, boiled, with salt | lentil | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Mung beans, mature seeds, cooked, boiled, with salt | mung-bean | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Peas, split, mature seeds, cooked, boiled, with salt | split-pea | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Peanuts, all types, oil-roasted, without salt | peanut-oil | these are peanuts |
 | usda-sr-legacy | Arrowroot, raw | arrowroot | energy-kcal is 65, the others say about 355 |
 | usda-sr-legacy | Beef, retail cuts, separable fat, cooked | beef | energy-kcal is 680, the others say about 167 |
@@ -293,7 +418,7 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | usda-sr-legacy | Hearts of palm, raw | heart-of-palm | energy-kcal is 115, the others say about 32 |
 | usda-sr-legacy | Sauce, horseradish | horseradish-sauce | energy-kcal is 503, the others say about 153 |
 | usda-sr-legacy | Salad dressing, italian dressing, commercial, regular | italian-dressing | energy-kcal is 240, the others say about 547 |
-| usda-sr-legacy | Mustard, prepared, yellow | mustard | energy-kcal is 60, the others say about 151 |
+| usda-sr-legacy | Mustard, prepared, yellow | mustard | energy-kcal is 60, the others say about 158 |
 | usda-sr-legacy | Pork, fresh, separable fat, cooked | pork | energy-kcal is 626, the others say about 207 |
 | usda-sr-legacy | Pork, fresh, separable fat, raw | pork | energy-kcal is 632, the others say about 160 |
 | usda-sr-legacy | Pork, fresh, belly, raw | pork-belly | energy-kcal is 518, the others say about 324 |

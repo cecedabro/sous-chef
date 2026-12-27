@@ -23,7 +23,34 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Wonton pastry (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 281 kcal |
+| Protein | 9.8 g |
+| Fat | 1.5 g |
+| Saturated fat | 0.3 g |
+| Carbohydrate | 56.2 g |
+| Sugars | 0.7 g |
+| Fibre | 2 g |
+| Salt | 1.4 g |
+| Calcium | 47 mg |
+| Iron | 3.4 mg |
+| Magnesium | 20 mg |
+| Potassium | 82 mg |
+| Zinc | 0.7 mg |
+| Selenium | 28 µg |
+| Vitamin A | 4 µg |
+| Vitamin B1 (thiamin) | 0.52 mg |
+| Vitamin B2 (riboflavin) | 0.38 mg |
+| Vitamin B3 (niacin) | 5.4 mg |
+| Vitamin B6 | 0.03 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.139. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

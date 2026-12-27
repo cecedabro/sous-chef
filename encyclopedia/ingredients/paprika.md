@@ -65,7 +65,6 @@ Paprika (spice) (as-sold; same food).
 | Fat | 13 g |
 | Saturated fat | 2.1 g |
 | Carbohydrate | 34.9 g |
-| Sugars | 33.2 g |
 | Fibre | 20.9 g |
 | Salt | 0.1 g |
 | Calcium | 180 mg |

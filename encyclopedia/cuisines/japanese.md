@@ -15,7 +15,7 @@ Counted in our own 40 open recipes, so this shows what those cooks do, not a who
 - [sake](../ingredients/sake.md): in 5 recipes, 66 times as often as in all recipes
 - [miso](../ingredients/miso.md): in 4 recipes, 61 times as often as in all recipes
 - [mirin](../ingredients/mirin.md): in 6 recipes, 58 times as often as in all recipes
-- [potato starch](../ingredients/potato-starch.md): in 3 recipes, 40 times as often as in all recipes
+- [potato starch](../ingredients/potato-starch.md): in 3 recipes, 35 times as often as in all recipes
 - [light soy sauce](../ingredients/light-soy-sauce.md): in 3 recipes, 19 times as often as in all recipes
 - [sesame oil](../ingredients/sesame-oil.md): in 4 recipes, 13 times as often as in all recipes
 - [soy sauce](../ingredients/soy-sauce.md): in 11 recipes, 9 times as often as in all recipes

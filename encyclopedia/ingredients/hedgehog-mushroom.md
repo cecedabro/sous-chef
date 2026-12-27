@@ -16,37 +16,35 @@ decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Nutrition per 100 g
 
-Mushroom, all types, raw (raw; borrowed from mushroom).
+Chanterelle or girolle mushroom, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 24.3 kcal |
-| Protein | 2.42 g |
-| Fat | 0.34 g |
-| Saturated fat | 0.05 g |
-| Carbohydrate | 2.25 g |
-| Sugars | 1.74 g |
-| Fibre | 1.63 g |
-| Salt | 0.012 g |
-| Calcium | 7.78 mg |
-| Iron | 0.5 mg |
-| Magnesium | 10.9 mg |
-| Potassium | 318 mg |
-| Zinc | 0.65 mg |
-| Iodine | 1.88 µg |
-| Selenium | below 2.78 µg |
-| Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0.081 mg |
-| Vitamin B2 (riboflavin) | 0.4 mg |
-| Vitamin B3 (niacin) | 3.61 mg |
-| Vitamin B6 | 0.1 mg |
+| Energy | 24.7 kcal |
+| Protein | 1.49 g |
+| Fat | 0.53 g |
+| Saturated fat | 0.5 g |
+| Carbohydrate | 1.77 g |
+| Sugars | 1.16 g |
+| Fibre | 3.8 g |
+| Salt | 0.023 g |
+| Calcium | 15 mg |
+| Iron | 3.47 mg |
+| Magnesium | 13 mg |
+| Potassium | 506 mg |
+| Zinc | 0.71 mg |
+| Iodine | 2.15 µg |
+| Selenium | 0.65 µg |
+| Vitamin B1 (thiamin) | 0.015 mg |
+| Vitamin B2 (riboflavin) | 0.22 mg |
+| Vitamin B3 (niacin) | 4.09 mg |
+| Vitamin B6 | 0.044 mg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 2.1 mg |
-| Vitamin D | 0.2 µg |
-| Vitamin E | 0.01 mg |
-| Vitamin K1 | 0 µg |
+| Vitamin C | 5.67 mg |
+| Vitamin D | 5.3 µg |
+| Vitamin E | 0.06 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20010. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20103. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

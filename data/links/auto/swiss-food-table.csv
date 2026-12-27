@@ -45,7 +45,6 @@ brown-sugar,as-sold,471,"Sugar, brown"
 brussels-sprout,cooked,1021,"Brussel sprouts, steamed (without addition of salt)"
 brussels-sprout,raw,363,"Brussels sprouts, raw"
 buckwheat-flour,as-sold,420,Buckwheat flour
-butter,as-sold,14297,"Butter, salted"
 butterhead-lettuce,raw,448,"Butterhead lettuce, raw"
 buttermilk,as-sold,529,Buttermilk
 calf-liver,raw,10,"Veal, liver, raw"
@@ -197,7 +196,6 @@ mushroom,cooked,1037,"Mushroom, stewed (without addition of fat and salt)"
 mushroom,raw,375,"Mushroom, raw"
 mushroom,tinned,629,"Mushroom, canned"
 mussel,cooked,13977,"Mussel, cooked"
-mustard,as-sold,13464,Mustard
 napa-cabbage,cooked,1007,"Chinese cabbage, stewed (without addition of fat and salt)"
 napa-cabbage,raw,437,"Chinese cabbage, raw"
 nectarine,as-sold,404,"Nectarine, fresh"
@@ -210,7 +208,6 @@ orange,as-sold,405,"Orange, fresh"
 orange-juice,as-sold,576,Orange juice
 papaya,raw,13440,"Papaya, ripe, raw"
 paprika,as-sold,663,Paprika (spice)
-parboiled-rice,cooked,1065,"Rice parboiled, cooked in salted water (uniodised)"
 parboiled-rice,raw,419,"Rice parboiled, raw"
 parmesan,as-sold,482,Parmesan cheese
 parsley,as-sold,373,"Parsley, fresh"
@@ -221,14 +218,13 @@ pea,cooked,1010,"Green pea, steamed (without addition of salt)"
 pea,raw,369,"Green pea, raw"
 pea,tinned,630,"Green peas, canned"
 peanut,as-sold,282,Peanut
-peanut,cooked,14092,"Peanut, roasted, salted"
+peanut,cooked,14238,"Peanut,grilled, without salt"
 peanut-butter,as-sold,751,Peanut butter
 peanut-oil,as-sold,596,Peanut oil
 pear,cooked,1050,"Pear, stewed, drained (without addition of sugar)"
 pear,raw,382,"Pear, raw"
 pear-juice,as-sold,562,Pear juice
 pearl-barley,as-sold,429,Pearl barley
-pearl-barley,cooked,14200,"Pearl barley, cooked in salted water (uniodised)"
 peppermint,as-sold,463,"Peppermint, fresh"
 pickle,as-sold,491,"Cucumber, pickled"
 pickled-herring,as-sold,805,Rollmops (pickled herring)
@@ -314,7 +310,6 @@ tempeh,as-sold,14251,"Tempeh, plain"
 thyme,as-sold,460,"Thyme, fresh"
 tofu,as-sold,13437,"Tofu, firm, plain (average)"
 tofu,cooked,14167,"Tofu, firm, plain (average), roasted (without addition of fat and salt)"
-tomato,dried,13463,"Tomato, dried"
 tomato,raw,348,"Tomato, raw"
 tomato-juice,as-sold,564,Tomato juice
 tomato-paste,as-sold,636,Tomato paste

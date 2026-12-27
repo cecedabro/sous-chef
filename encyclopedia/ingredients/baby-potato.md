@@ -18,37 +18,33 @@ decilitre diced: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Nutrition per 100 g
 
-Potato, peeled, raw (raw; borrowed from potato).
+Potato, new, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 80 kcal |
-| Protein | 2.02 g |
-| Fat | 0.09 g |
-| Saturated fat | 0.026 g |
-| Carbohydrate | 16.2 g |
-| Sugars | 0.78 g |
-| Fibre | 2.2 g |
-| Salt | below 0.0011 g |
-| Calcium | 14.3 mg |
-| Iron | 0.78 mg |
-| Magnesium | 22 mg |
-| Potassium | 421 mg |
-| Zinc | 0.35 mg |
-| Iodine | 1.74 µg |
-| Selenium | 22.9 µg |
-| Vitamin A | 0.083 µg |
-| Vitamin B1 (thiamin) | 0.08 mg |
-| Vitamin B2 (riboflavin) | 0.032 mg |
-| Vitamin B3 (niacin) | 1.05 mg |
-| Vitamin B6 | 0.3 mg |
+| Energy | 76.4 kcal |
+| Protein | 1.94 g |
+| Fat | 0.3 g |
+| Saturated fat | 0.058 g |
+| Carbohydrate | 15.8 g |
+| Sugars | 0.2 g |
+| Fibre | 1.35 g |
+| Salt | 0.058 g |
+| Calcium | 10 mg |
+| Iron | 0.6 mg |
+| Potassium | 367 mg |
+| Zinc | 0.5 mg |
+| Iodine | 0.9 µg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 2.4 mg |
+| Vitamin B6 | 0.44 mg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 19.7 mg |
+| Vitamin C | 25 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.01 mg |
-| Vitamin K1 | 1.9 µg |
+| Vitamin E | 0.06 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 4008. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 4023. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

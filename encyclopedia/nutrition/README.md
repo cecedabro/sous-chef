@@ -8,11 +8,11 @@ The richest of our ingredients per 100 g, herbs, spices and baking goods left ou
 
 ## Fibre
 
-[psyllium husk](../ingredients/psyllium-husk.md) (78 g), [wheat bran](../ingredients/wheat-bran.md) (45.1 g), [chia seed](../ingredients/chia-seed.md) (40.23 g), [carob powder](../ingredients/carob-powder.md) (39.8 g), [dried shiitake](../ingredients/dried-shiitake.md) (38.09 g), [dried porcini](../ingredients/dried-porcini.md) (35.093 g), [sea lettuce](../ingredients/sea-lettuce.md) (33.5 g), [dulse](../ingredients/dulse.md) (29.2 g), [dried red chili](../ingredients/dried-red-chili.md) (28.7 g), [flax seed](../ingredients/flax-seed.md) (26.9 g), [pasilla chile](../ingredients/pasilla-chile.md) (26.8 g), [winged bean](../ingredients/winged-bean.md) (25.9 g)
+[psyllium husk](../ingredients/psyllium-husk.md) (78 g), [wheat bran](../ingredients/wheat-bran.md) (45.1 g), [chia seed](../ingredients/chia-seed.md) (40.23 g), [carob powder](../ingredients/carob-powder.md) (39.8 g), [dried shiitake](../ingredients/dried-shiitake.md) (38.09 g), [dried porcini](../ingredients/dried-porcini.md) (35.093 g), [white bean](../ingredients/white-bean.md) (34 g), [sea lettuce](../ingredients/sea-lettuce.md) (33.5 g), [sea spaghetti](../ingredients/sea-spaghetti.md) (30.8 g), [dulse](../ingredients/dulse.md) (29.2 g), [dried red chili](../ingredients/dried-red-chili.md) (28.7 g), [flaxseed meal](../ingredients/flaxseed-meal.md) (27 g)
 
 ## Iron
 
-[sea lettuce](../ingredients/sea-lettuce.md) (70.9 mg), [pig's blood](../ingredients/pig-s-blood.md) (41.5 mg), [duck liver](../ingredients/duck-liver.md) (30.5 mg), [dulse](../ingredients/dulse.md) (29.3 mg), [pork liver](../ingredients/pork-liver.md) (23.3 mg), [dried shrimp](../ingredients/dried-shrimp.md) (21.3 mg), [rice bran](../ingredients/rice-bran.md) (18.5 mg), [cockle](../ingredients/cockle.md) (16.2 mg), [wheat bran](../ingredients/wheat-bran.md) (16 mg), [soybean](../ingredients/soybean.md) (15.7 mg), [bran flakes](../ingredients/bran-flakes.md) (13.5 mg), [winged bean](../ingredients/winged-bean.md) (13.44 mg)
+[sea lettuce](../ingredients/sea-lettuce.md) (70.9 mg), [pig's blood](../ingredients/pig-s-blood.md) (41.5 mg), [duck liver](../ingredients/duck-liver.md) (30.5 mg), [dulse](../ingredients/dulse.md) (29.3 mg), [pork liver](../ingredients/pork-liver.md) (23.3 mg), [dried shrimp](../ingredients/dried-shrimp.md) (21.3 mg), [nori](../ingredients/nori.md) (19.6 mg), [rice bran](../ingredients/rice-bran.md) (18.5 mg), [cockle](../ingredients/cockle.md) (16.2 mg), [wheat bran](../ingredients/wheat-bran.md) (16 mg), [soybean](../ingredients/soybean.md) (15.7 mg), [bran flakes](../ingredients/bran-flakes.md) (13.5 mg)
 
 ## Calcium
 
@@ -20,19 +20,19 @@ The richest of our ingredients per 100 g, herbs, spices and baking goods left ou
 
 ## Magnesium
 
-[sea lettuce](../ingredients/sea-lettuce.md) (2660 mg), [rice bran](../ingredients/rice-bran.md) (781 mg), [hemp seed](../ingredients/hemp-seed.md) (700 mg), [melon seed](../ingredients/melon-seed.md) (510 mg), [wheat bran](../ingredients/wheat-bran.md) (480 mg), [wakame](../ingredients/wakame.md) (470 mg), [brazil nut](../ingredients/brazil-nut.md) (376 mg), [instant coffee](../ingredients/instant-coffee.md) (368 mg), [sunflower seed](../ingredients/sunflower-seed.md) (364 mg), [flax seed](../ingredients/flax-seed.md) (320 mg), [chia seed](../ingredients/chia-seed.md) (306.2 mg), [cashew](../ingredients/cashew.md) (292 mg)
+[sea lettuce](../ingredients/sea-lettuce.md) (2660 mg), [sea spaghetti](../ingredients/sea-spaghetti.md) (1050 mg), [rice bran](../ingredients/rice-bran.md) (781 mg), [hemp seed](../ingredients/hemp-seed.md) (700 mg), [melon seed](../ingredients/melon-seed.md) (510 mg), [wheat bran](../ingredients/wheat-bran.md) (480 mg), [wakame](../ingredients/wakame.md) (470 mg), [flaxseed meal](../ingredients/flaxseed-meal.md) (392 mg), [brazil nut](../ingredients/brazil-nut.md) (376 mg), [instant coffee](../ingredients/instant-coffee.md) (368 mg), [sunflower seed](../ingredients/sunflower-seed.md) (364 mg), [flax seed](../ingredients/flax-seed.md) (320 mg)
 
 ## Zinc
 
-[oyster](../ingredients/oyster.md) (22.5 mg), [wheat germ](../ingredients/wheat-germ.md) (14 mg), [hemp seed](../ingredients/hemp-seed.md) (9.9 mg), [wheat bran](../ingredients/wheat-bran.md) (9.2 mg), [crab](../ingredients/crab.md) (7.7 mg), [dried shiitake](../ingredients/dried-shiitake.md) (6.94 mg), [flank steak](../ingredients/flank-steak.md) (6.8 mg), [chicken heart](../ingredients/chicken-heart.md) (6.59 mg), [mixed meat](../ingredients/mixed-meat.md) (6.5 mg), [pumpkin seed](../ingredients/pumpkin-seed.md) (6.15039 mg), [rice bran](../ingredients/rice-bran.md) (6.04 mg), [elk](../ingredients/elk.md) (6 mg)
+[oyster](../ingredients/oyster.md) (22.5 mg), [wheat germ](../ingredients/wheat-germ.md) (14 mg), [hemp seed](../ingredients/hemp-seed.md) (9.9 mg), [wheat bran](../ingredients/wheat-bran.md) (9.2 mg), [beef jerky](../ingredients/beef-jerky.md) (8.11 mg), [crab](../ingredients/crab.md) (7.7 mg), [dried shiitake](../ingredients/dried-shiitake.md) (6.94 mg), [flank steak](../ingredients/flank-steak.md) (6.8 mg), [chicken heart](../ingredients/chicken-heart.md) (6.59 mg), [mixed meat](../ingredients/mixed-meat.md) (6.5 mg), [nori](../ingredients/nori.md) (6.4 mg), [pumpkin seed](../ingredients/pumpkin-seed.md) (6.15039 mg)
 
 ## Iodine
 
-[dulse](../ingredients/dulse.md) (22900 µg), [wakame](../ingredients/wakame.md) (16830 µg), [sea lettuce](../ingredients/sea-lettuce.md) (8450 µg), [nori](../ingredients/nori.md) (6367 µg), [cod liver](../ingredients/cod-liver.md) (500 µg), [dried shrimp](../ingredients/dried-shrimp.md) (400 µg), [salmon roe](../ingredients/salmon-roe.md) (330 µg), [fish ball](../ingredients/fish-ball.md) (267 µg), [brown shrimp](../ingredients/brown-shrimp.md) (260 µg), [lobster](../ingredients/lobster.md) (240 µg), [stockfish](../ingredients/stockfish.md) (230 µg), [brown cheese](../ingredients/brown-cheese.md) (202 µg)
+[dulse](../ingredients/dulse.md) (22900 µg), [wakame](../ingredients/wakame.md) (16830 µg), [sea spaghetti](../ingredients/sea-spaghetti.md) (8960 µg), [sea lettuce](../ingredients/sea-lettuce.md) (8450 µg), [nori](../ingredients/nori.md) (1470 µg), [cod liver](../ingredients/cod-liver.md) (500 µg), [dried shrimp](../ingredients/dried-shrimp.md) (400 µg), [salmon roe](../ingredients/salmon-roe.md) (330 µg), [fish ball](../ingredients/fish-ball.md) (267 µg), [brown shrimp](../ingredients/brown-shrimp.md) (260 µg), [lobster](../ingredients/lobster.md) (240 µg), [stockfish](../ingredients/stockfish.md) (230 µg)
 
 ## Vitamin C
 
-[rose hip](../ingredients/rose-hip.md) (601 mg), [guacamole](../ingredients/guacamole.md) (359 mg), [stinging nettle](../ingredients/stinging-nettle.md) (333 mg), [green chili pepper](../ingredients/green-chili-pepper.md) (243 mg), [guava](../ingredients/guava.md) (228 mg), [blackcurrant](../ingredients/blackcurrant.md) (181 mg), [drumstick pod](../ingredients/drumstick-pod.md) (160 mg), [wild garlic](../ingredients/wild-garlic.md) (150 mg), [chili pepper](../ingredients/chili-pepper.md) (144 mg), [red chili pepper](../ingredients/red-chili-pepper.md) (144 mg), [orange zest](../ingredients/orange-zest.md) (136 mg), [horseradish](../ingredients/horseradish.md) (134 mg)
+[rose hip](../ingredients/rose-hip.md) (601 mg), [guacamole](../ingredients/guacamole.md) (359 mg), [stinging nettle](../ingredients/stinging-nettle.md) (333 mg), [green chili pepper](../ingredients/green-chili-pepper.md) (243 mg), [guava](../ingredients/guava.md) (228 mg), [blackcurrant](../ingredients/blackcurrant.md) (181 mg), [drumstick pod](../ingredients/drumstick-pod.md) (160 mg), [wild garlic](../ingredients/wild-garlic.md) (150 mg), [chili pepper](../ingredients/chili-pepper.md) (144 mg), [red chili pepper](../ingredients/red-chili-pepper.md) (144 mg), [sambal](../ingredients/sambal.md) (141 mg), [orange zest](../ingredients/orange-zest.md) (136 mg)
 
 ## Folate (B9)
 
@@ -40,7 +40,7 @@ The richest of our ingredients per 100 g, herbs, spices and baking goods left ou
 
 ## Vitamin B12
 
-[beef liver](../ingredients/beef-liver.md) (200 µg), [lamb liver](../ingredients/lamb-liver.md) (95.8 µg), [liver](../ingredients/liver.md) (54.67 µg), [duck liver](../ingredients/duck-liver.md) (54 µg), [salmon roe](../ingredients/salmon-roe.md) (48.6 µg), [calf liver](../ingredients/calf-liver.md) (46.5 µg), [lamb kidney](../ingredients/lamb-kidney.md) (31.5 µg), [oyster](../ingredients/oyster.md) (28.6 µg), [pork liver](../ingredients/pork-liver.md) (26 µg), [beef kidney](../ingredients/beef-kidney.md) (21.1 µg), [cod roe](../ingredients/cod-roe.md) (19.5 µg), [mussel](../ingredients/mussel.md) (19 µg)
+[beef liver](../ingredients/beef-liver.md) (200 µg), [lamb liver](../ingredients/lamb-liver.md) (95.8 µg), [liver](../ingredients/liver.md) (54.67 µg), [duck liver](../ingredients/duck-liver.md) (54 µg), [salmon roe](../ingredients/salmon-roe.md) (48.6 µg), [calf liver](../ingredients/calf-liver.md) (46.5 µg), [lamb kidney](../ingredients/lamb-kidney.md) (31.5 µg), [oyster](../ingredients/oyster.md) (28.6 µg), [nori](../ingredients/nori.md) (27.5 µg), [pork liver](../ingredients/pork-liver.md) (26 µg), [beef kidney](../ingredients/beef-kidney.md) (21.1 µg), [cod roe](../ingredients/cod-roe.md) (19.5 µg)
 
 ## Vitamin D
 
