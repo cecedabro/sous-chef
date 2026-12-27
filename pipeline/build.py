@@ -6,7 +6,7 @@ import collections, csv, json, re, sqlite3
 import yaml
 from engine import mixes
 from engine.matching import Matcher, key, load_list
-from . import botanicals, cards, check_links, dutchcookbook, edible, footprint, guides, link, openfoodfacts, recipes, review, season, tables, world
+from . import botanicals, cards, check_links, dutchcookbook, edible, footprint, guides, link, openfoodfacts, outliers, recipes, review, season, tables, world
 from .cards import LINKS, ROOT, SOURCES
 
 SCHEMA, DB = ROOT/'data/schema.sql', ROOT/'data/knowledge.db'
@@ -44,6 +44,7 @@ def add_nutrition(db, foods, alias, group, log):
     link.write(auto)
     for links in auto.values():
         db.executemany("INSERT INTO nutrition_link VALUES (?,?,?,'same','name')", [(i, state, code) for i, state, code, _ in links])
+    db.executemany('INSERT OR IGNORE INTO outlier VALUES (?,?,?,?,?,?,?)', outliers.read(db))
     log['links by name'] = {t: len(x) for t, x in auto.items()}
     log['links thrown away'] = dropped
 

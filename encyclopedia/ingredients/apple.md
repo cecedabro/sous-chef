@@ -94,7 +94,6 @@ Apple, flesh and skin, raw (raw; same food).
 | Potassium | 119 mg |
 | Zinc | 0.031 mg |
 | Iodine | 0.37 µg |
-| Selenium | below 10 µg |
 | Vitamin A | 1.78 µg |
 | Vitamin B1 (thiamin) | 0.016 mg |
 | Vitamin B2 (riboflavin) | 0.026 mg |

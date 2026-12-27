@@ -75,8 +75,6 @@ Fennel, raw (raw; same food).
 | Magnesium | 11 mg |
 | Potassium | 320 mg |
 | Zinc | 0.19 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 0.67 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |

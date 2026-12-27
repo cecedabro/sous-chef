@@ -59,20 +59,16 @@ Rice flour (as-sold; same food).
 | Salt | below 0.0125 g |
 | Calcium | 9.5 mg |
 | Iron | 0.79 mg |
-| Magnesium | 110 mg |
 | Potassium | 270 mg |
 | Zinc | 1.4 mg |
-| Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0.33 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | below 0.1 mg |
 | Vitamin B6 | 0.13 mg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
-| Vitamin E | 0.66 mg |
 | Vitamin K1 | 1.78 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9520. A nutrient that is not listed is not known.

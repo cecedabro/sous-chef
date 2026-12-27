@@ -2,6 +2,10 @@
 
 *gekonfijte sinaasappelschil*, fruit. Family: candied orange peel → candied peel.
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
@@ -32,11 +36,9 @@ Candied orange peel (as-sold; same food).
 | Fibre | 1.1 g |
 | Salt | 0.1 g |
 | Calcium | 65 mg |
-| Iron | 1.5 mg |
 | Potassium | 24 mg |
 | Zinc | 0.1 mg |
 | Vitamin A | 10 µg |
-| Vitamin B1 (thiamin) | 0.07 mg |
 | Vitamin B2 (riboflavin) | 0.05 mg |
 | Vitamin B3 (niacin) | 0.2 mg |
 | Vitamin B6 | 0 mg |

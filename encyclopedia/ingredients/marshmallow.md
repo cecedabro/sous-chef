@@ -10,6 +10,14 @@ Sugar-based confection. [Wikipedia](https://en.wikipedia.org/wiki/Marshmallow) Â
 
 piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Marshmallows").
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
+## Safety
+
+- allergen: may contain egg
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |

@@ -16,6 +16,7 @@ piece small: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 
 ## Safety
 
+- allergen: may contain egg
 - allergen: contains gluten
 - allergen: contains milk
 
@@ -38,7 +39,6 @@ Croissant (average) (as-sold; same food).
 | Magnesium | 15.7 mg |
 | Potassium | 123 mg |
 | Zinc | 0.56 mg |
-| Iodine | below 19.1 µg |
 | Selenium | 9.7 µg |
 | Vitamin A | 149 µg |
 | Vitamin B1 (thiamin) | 0.073 mg |

@@ -13,6 +13,8 @@ Caramel confections. [Wikipedia](https://en.wikipedia.org/wiki/Toffee) · [Neder
 ## Safety
 
 - allergen: contains milk
+- allergen: may contain nut
+- allergen: may contain soy
 
 ## Nutrition per 100 g
 

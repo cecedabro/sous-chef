@@ -50,7 +50,6 @@ Purslane, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.04 mg |
 | Vitamin B3 (niacin) | 0.2 mg |
 | Vitamin B6 | 0.06 mg |
-| Folate (vitamin B11) | 131 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 20 mg |
 | Vitamin D | 0 µg |

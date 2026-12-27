@@ -36,14 +36,12 @@ Liver, calf, raw (raw; same food).
 | Magnesium | 18 mg |
 | Potassium | 320 mg |
 | Zinc | 5.3 mg |
-| Iodine | below 20 µg |
 | Selenium | 40 µg |
 | Vitamin A | 13800 µg |
 | Vitamin B1 (thiamin) | 0.14 mg |
 | Vitamin B2 (riboflavin) | 0.67 mg |
 | Vitamin B3 (niacin) | 17.1 mg |
 | Vitamin B6 | 0.5 mg |
-| Folate (vitamin B11) | 1180 µg |
 | Vitamin B12 | 46.5 µg |
 | Vitamin C | 9.75 mg |
 | Vitamin D | 0.62 µg |

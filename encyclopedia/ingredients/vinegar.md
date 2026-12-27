@@ -15,6 +15,10 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[mustard](../ingredients/mustard.md)**: 11 of our 104 recipes with vinegar have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)

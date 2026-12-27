@@ -23,6 +23,7 @@ piece: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 - allergen: may contain gluten
 - allergen: may contain milk
 - allergen: may contain mustard
+- allergen: may contain soy
 
 ## Goes with
 

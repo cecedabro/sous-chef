@@ -15,6 +15,10 @@ decilitre: about 142 g ([Swiss Food Composition Database 7.1](../../data/sources
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[brown sugar](../ingredients/brown-sugar.md)**: 14 of our 45 recipes with molasses have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)

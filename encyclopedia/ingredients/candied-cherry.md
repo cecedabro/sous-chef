@@ -6,6 +6,10 @@
 
 Candied cherries. [Wikipedia](https://en.wikipedia.org/wiki/Glace_cherries) · [Nederlands](https://nl.wikipedia.org/wiki/Bigarreau) · [Wikidata Q2121057](https://www.wikidata.org/wiki/Q2121057)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[baking powder](../ingredients/baking-powder.md)**: 3 of our 5 recipes with candied cherry have it, 11.2 times as often as by chance

@@ -13,33 +13,36 @@ Edible seaweed. [Wikipedia](https://en.wikipedia.org/wiki/Wakame) · [Nederlands
 
 ## Nutrition per 100 g
 
-Seaweed, wakame, dried, raw (dried; same food).
+Atlantic wakame (Alaria esculenta), dried or dehydrated (dried; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 71 kcal |
-| Protein | 12.4 g |
-| Fat | 2.4 g |
-| Saturated fat | 0.3 g |
-| Carbohydrate | trace |
-| Sugars | trace |
-| Salt | 8.05 g (calculated) |
-| Calcium | 660 mg |
-| Iron | 11.6 mg |
-| Magnesium | 470 mg |
-| Potassium | 220 mg |
-| Zinc | 1.7 mg |
-| Iodine | 16830 µg |
-| Selenium | 1 µg |
-| Vitamin A | 86 µg |
-| Vitamin B1 (thiamin) | 0.11 mg |
-| Vitamin B2 (riboflavin) | 0.14 mg |
-| Vitamin B6 | 0.01 mg |
-| Vitamin B12 | 2.5 µg |
-| Vitamin C | 15 mg |
-| Vitamin D | 0 µg |
+| Energy | 201 kcal |
+| Protein | 12.2 g |
+| Fat | 1.5 g |
+| Saturated fat | 0.31 g |
+| Carbohydrate | 13.3 g |
+| Sugars | 0.04 g |
+| Fibre | 42.9 g |
+| Salt | 9.13 g |
+| Calcium | 771 mg |
+| Iron | 44.6 mg |
+| Magnesium | 931 mg |
+| Potassium | 4310 mg |
+| Zinc | 2.4 mg |
+| Iodine | 36200 µg |
+| Selenium | 25.4 µg |
+| Vitamin A | 800 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 4 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 429 µg |
+| Vitamin C | 65 mg |
+| Vitamin E | 3.1 mg |
+| Vitamin K1 | 498 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-341. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20999. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

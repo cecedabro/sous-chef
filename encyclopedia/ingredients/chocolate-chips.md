@@ -14,6 +14,9 @@ Small chunk of chocolate. [Wikipedia](https://en.wikipedia.org/wiki/Chocolate_ch
 
 - allergen: may contain milk
 - allergen: may contain soy
+- allergen: may contain gluten
+- allergen: may contain nut
+- allergen: may contain peanut
 
 ## Goes with
 

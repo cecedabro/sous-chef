@@ -15,8 +15,11 @@ Pâté and meat spread popular in northern and eastern Europe. [Wikipedia](https
 
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 - Pregnant? Do not eat much of it: it is made of liver ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
+- allergen: may contain celery
+- allergen: may contain egg
 - allergen: may contain gluten
 - allergen: may contain milk
+- allergen: may contain mustard
 - allergen: may contain soy
 
 ## Nutrition per 100 g

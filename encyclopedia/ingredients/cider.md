@@ -53,7 +53,6 @@ Cider (average) (as-sold; same food).
 | Iodine | 3.47 µg |
 | Selenium | below 7.29 µg |
 | Vitamin A | 0.062 µg |
-| Vitamin C | 9.97 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 5003. A nutrient that is not listed is not known.
 

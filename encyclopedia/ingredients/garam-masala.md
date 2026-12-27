@@ -13,6 +13,7 @@ Indian blend of ground spices. [Wikipedia](https://en.wikipedia.org/wiki/Garam_m
 
 ## Safety
 
+- allergen: may contain celery
 - allergen: may contain mustard
 
 ## Goes with

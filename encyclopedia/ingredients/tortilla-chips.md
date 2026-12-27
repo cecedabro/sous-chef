@@ -10,6 +10,15 @@ Snack food made from fried or baked corn tortilla wedges. [Wikipedia](https://en
 
 piece: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tortilla chips").
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
+## Safety
+
+- allergen: may contain gluten
+- allergen: may contain milk
+
 ## Goes with
 
 - **[cheddar](../ingredients/cheddar.md)**: 3 of our 8 recipes with tortilla chips have it, 27.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)

@@ -64,7 +64,6 @@ Rice, white, long-grain, uncooked (raw; same food).
 | Vitamin B1 (thiamin) | 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.05 mg |
 | Vitamin B3 (niacin) | 0.5 mg |
-| Vitamin B6 | 0.56 mg |
 | Folate (vitamin B11) | 9 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin D | 0 µg |

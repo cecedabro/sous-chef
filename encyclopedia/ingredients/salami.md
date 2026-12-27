@@ -70,7 +70,6 @@ Salami (as-sold; same food).
 | Vitamin B12 | 1.58 µg |
 | Vitamin C | 3.61 mg |
 | Vitamin D | 0.68 µg |
-| Vitamin E | 1.26 mg |
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30350. A nutrient that is not listed is not known.

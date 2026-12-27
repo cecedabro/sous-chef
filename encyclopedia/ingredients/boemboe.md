@@ -14,6 +14,9 @@ Indonesian blend of spices or spicy paste. [Wikipedia](https://en.wikipedia.org/
 ## Safety
 
 - allergen: may contain crustacean
+- allergen: may contain fish
+- allergen: may contain gluten
+- allergen: may contain nut
 - allergen: may contain peanut
 - allergen: may contain soy
 

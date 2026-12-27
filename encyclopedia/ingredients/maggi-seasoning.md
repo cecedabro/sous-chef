@@ -10,6 +10,7 @@ Vegetable protein-based condiment sauce. [Wikidata Q20182063](https://www.wikida
 
 - allergen: may contain celery
 - allergen: may contain gluten
+- allergen: may contain soy
 
 ## Nutrition per 100 g
 

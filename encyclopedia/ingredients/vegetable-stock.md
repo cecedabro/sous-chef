@@ -18,6 +18,7 @@ decilitre: about 93.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Safety
 
 - allergen: may contain celery
+- allergen: may contain gluten
 
 ## Goes with
 

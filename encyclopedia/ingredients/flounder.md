@@ -46,7 +46,6 @@ Flounder raw (raw; same food).
 | Folate (vitamin B11) | 11 µg |
 | Vitamin B12 | 1 µg |
 | Vitamin C | 0 mg |
-| Vitamin D | 5 µg |
 | Vitamin E | 0.36 mg |
 | Vitamin K1 | 0.19 µg |
 

@@ -17,7 +17,23 @@ Structural heteropolysaccharide contained in the primary cell walls of terrestri
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Apple pectin dried (dried; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 186 kcal |
+| Protein | 1.5 g |
+| Fat | trace |
+| Carbohydrate | 32 g |
+| Sugars | 32 g |
+| Fibre | 24 g |
+| Salt | 0 g |
+| Vitamin A | 0 µg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin D | 0 µg |
+
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food R466000. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

@@ -39,7 +39,7 @@ decilitre: about 84.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Nutrition per 100 g
 
-Chickpeas (garbanzo beans, bengal gram), mature seeds, raw (raw; same food).
+Chickpeas (garbanzo beans, bengal gram), mature seeds, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|

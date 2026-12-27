@@ -15,6 +15,10 @@ piece: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[olive oil](../ingredients/olive-oil.md)**: 5 of our 5 recipes with sun dried tomato have it, 6.7 times as often as by chance

@@ -23,7 +23,37 @@ Latin: *Saccharomyces cerevisiae*. [Wikipedia](https://en.wikipedia.org/wiki/Sac
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Baker's yeast, dehydrated (dried; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 341 kcal |
+| Protein | 42.7 g |
+| Fat | 6.56 g |
+| Saturated fat | 1 g |
+| Carbohydrate | 14.3 g |
+| Sugars | 0 g |
+| Fibre | 26.9 g |
+| Salt | 0.13 g |
+| Calcium | 30 mg |
+| Iron | 2.17 mg |
+| Magnesium | 54 mg |
+| Potassium | 955 mg |
+| Zinc | 7.94 mg |
+| Iodine | 5 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 11 mg |
+| Vitamin B2 (riboflavin) | 4 mg |
+| Vitamin B3 (niacin) | 40.2 mg |
+| Vitamin B6 | 1.5 mg |
+| Folate (vitamin B11) | 2340 µg |
+| Vitamin B12 | 0.07 µg |
+| Vitamin C | 0.3 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0.4 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11045. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

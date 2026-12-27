@@ -18,6 +18,10 @@ piece: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 ## Safety
 
 - allergen: contains gluten
+- allergen: may contain egg
+- allergen: may contain milk
+- allergen: may contain sesame
+- allergen: may contain soy
 
 ## Taste
 

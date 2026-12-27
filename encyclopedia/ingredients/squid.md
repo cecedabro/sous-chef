@@ -61,8 +61,6 @@ Squid, raw (raw; same food).
 | Vitamin B6 | 0.096 mg |
 | Folate (vitamin B11) | 11 µg |
 | Vitamin B12 | 3.15 µg |
-| Vitamin C | 4.7 mg |
-| Vitamin D | 0.36 µg |
 | Vitamin E | 1.39 mg |
 | Vitamin K1 | 0 µg |
 

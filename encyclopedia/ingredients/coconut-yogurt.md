@@ -2,6 +2,16 @@
 
 *kokosyoghurt*, dairy and egg. 
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
+## Safety
+
+- allergen: may contain milk
+- allergen: may contain nut
+- allergen: may contain soy
+
 ## Nutrition per 100 g
 
 Yogurt substitute, based on coconut, plain (as-sold; same food).

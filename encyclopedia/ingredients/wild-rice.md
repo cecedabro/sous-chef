@@ -34,7 +34,6 @@ Rice, wild, raw (raw; same food).
 | Magnesium | 90.1 mg |
 | Potassium | 298 mg |
 | Zinc | 3.7 mg |
-| Iodine | below 10 µg |
 | Selenium | below 5 µg |
 | Vitamin A | 2.08 µg |
 | Vitamin B1 (thiamin) | 0.41 mg |

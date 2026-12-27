@@ -6,6 +6,11 @@
 
 Dish. [Wikipedia](https://en.wikipedia.org/wiki/Hash_browns) · [Nederlands](https://nl.wikipedia.org/wiki/Hash_browns) · [Wikidata Q1710389](https://www.wikidata.org/wiki/Q1710389)
 
+## Safety
+
+- allergen: may contain gluten
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[cornflakes](../ingredients/cornflakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes

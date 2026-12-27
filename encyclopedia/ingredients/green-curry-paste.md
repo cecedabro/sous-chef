@@ -15,6 +15,9 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 - allergen: may contain crustacean
 - allergen: may contain fish
+- allergen: may contain celery
+- allergen: may contain mustard
+- allergen: may contain soy
 
 ## Goes with
 
@@ -32,7 +35,7 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Nutrition per 100 g
 
-Curry paste (as-sold; borrowed from curry paste).
+Curry paste (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|

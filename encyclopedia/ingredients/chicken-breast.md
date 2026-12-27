@@ -79,7 +79,6 @@ Chicken, breast, without skin, raw (raw; same food).
 | Vitamin B6 | 0.41 mg |
 | Folate (vitamin B11) | 14.6 µg |
 | Vitamin B12 | 0.17 µg |
-| Vitamin C | 4.89 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.36 mg |
 | Vitamin K1 | 1.3 µg |

@@ -15,6 +15,8 @@ Veal schnitzel. [Wikidata Q67881839](https://www.wikidata.org/wiki/Q67881839)
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+- allergen: may contain egg
+- allergen: may contain gluten
 
 ## Goes with
 

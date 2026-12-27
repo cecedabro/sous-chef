@@ -30,8 +30,6 @@ Soy sauce, prepacked (as-sold; borrowed from soy sauce).
 | Magnesium | 60.9 mg |
 | Potassium | 375 mg |
 | Zinc | 0.78 mg |
-| Iodine | 13.2 µg |
-| Selenium | 3.2 µg |
 | Vitamin A | 1.25 µg |
 | Vitamin B1 (thiamin) | 0.03 mg |
 | Vitamin B2 (riboflavin) | 0.1 mg |

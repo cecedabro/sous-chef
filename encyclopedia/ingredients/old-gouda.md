@@ -16,38 +16,38 @@ slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Nutrition per 100 g
 
-Gouda cheese, from cow's milk (as-sold; borrowed from gouda).
+Mimolette cheese, old, from cow's milk (cured 12 months minimum) (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 369 kcal |
-| Protein | 24.7 g |
-| Fat | 30.2 g |
-| Saturated fat | 20.1 g |
+| Energy | 397 kcal |
+| Protein | 34 g |
+| Fat | 28.8 g |
+| Saturated fat | 19 g |
 | Carbohydrate | trace |
-| Sugars | 0 g |
+| Sugars | below 0.2 g |
 | Fibre | 0 g |
-| Salt | 1.95 g |
-| Calcium | 774 mg |
-| Iron | 0.24 mg |
-| Magnesium | 29 mg |
-| Potassium | 121 mg |
-| Zinc | 3.9 mg |
-| Iodine | 29.7 µg |
-| Selenium | 9.02 µg |
-| Vitamin A | 165 µg |
-| Vitamin B1 (thiamin) | 0.03 mg |
-| Vitamin B2 (riboflavin) | 0.33 mg |
-| Vitamin B3 (niacin) | 0.063 mg |
-| Vitamin B6 | 0.08 mg |
-| Folate (vitamin B11) | 21 µg |
-| Vitamin B12 | 1.54 µg |
-| Vitamin C | 0 mg |
-| Vitamin D | 0.5 µg |
-| Vitamin E | 0.24 mg |
-| Vitamin K1 | 2.3 µg |
+| Salt | 3.68 g |
+| Calcium | 910 mg |
+| Iron | 0.15 mg |
+| Magnesium | 36 mg |
+| Potassium | 88 mg |
+| Zinc | 4.5 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin A | 272 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | 0.3 mg |
+| Vitamin B3 (niacin) | 1.15 mg |
+| Vitamin B6 | 0.066 mg |
+| Folate (vitamin B11) | 33 µg |
+| Vitamin B12 | 2.06 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin D | 0.33 µg |
+| Vitamin E | 0.6 mg |
+| Vitamin K1 | 1.3 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12736. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12738. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

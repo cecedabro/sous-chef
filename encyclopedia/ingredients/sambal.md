@@ -14,6 +14,7 @@ Condiment. [Wikipedia](https://en.wikipedia.org/wiki/Sambal) · [Nederlands](htt
 ## Safety
 
 - allergen: may contain crustacean
+- allergen: may contain fish
 
 ## Goes with
 

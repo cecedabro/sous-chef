@@ -25,8 +25,6 @@ Tuna, canned in brine, drained (tinned; same food).
 |---|---|
 | Energy | 143 kcal |
 | Protein | 26.8 g |
-| Fat | 3.94 g |
-| Saturated fat | 1.01 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
@@ -37,13 +35,11 @@ Tuna, canned in brine, drained (tinned; same food).
 | Potassium | 207 mg |
 | Zinc | 0.45 mg |
 | Iodine | 16 µg |
-| Selenium | 305 µg |
 | Vitamin A | 6.5 µg |
 | Vitamin B1 (thiamin) | 0.03 mg |
 | Vitamin B2 (riboflavin) | 0.053 mg |
 | Vitamin B3 (niacin) | 13.6 mg |
 | Vitamin B6 | 0.44 mg |
-| Folate (vitamin B11) | 16.3 µg |
 | Vitamin B12 | 2.53 µg |
 | Vitamin C | trace |
 | Vitamin D | 5.08 µg |

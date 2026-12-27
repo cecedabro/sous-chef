@@ -32,7 +32,6 @@ Grenadier raw (raw; same food).
 | Iron | 0.7 mg |
 | Magnesium | 83 mg |
 | Potassium | 328 mg |
-| Zinc | 1.9 mg |
 | Iodine | 24 µg |
 | Vitamin A | 2 µg |
 | Vitamin B1 (thiamin) | 0.03 mg |

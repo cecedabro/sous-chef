@@ -14,6 +14,7 @@ Fermented condiment. [Wikipedia](https://en.wikipedia.org/wiki/Shrimp_paste) · 
 ## Safety
 
 - allergen: contains crustacean
+- allergen: may contain fish
 
 ## Goes with
 

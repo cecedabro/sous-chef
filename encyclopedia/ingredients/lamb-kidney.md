@@ -37,7 +37,6 @@ Kidney, lamb, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 2.24 mg |
 | Vitamin B3 (niacin) | 7.51 mg |
 | Vitamin B6 | 0.22 mg |
-| Folate (vitamin B11) | 28 µg |
 | Vitamin B12 | 31.5 µg |
 | Vitamin C | 11 mg |
 | Vitamin E | 0.43 mg |

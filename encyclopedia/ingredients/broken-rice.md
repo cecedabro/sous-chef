@@ -25,7 +25,6 @@ Rice, white, raw (raw; borrowed from rice).
 | Fibre | 1.53 g |
 | Salt | 0.0079 g |
 | Calcium | 13.3 mg |
-| Iron | 1.94 mg |
 | Magnesium | 27.7 mg |
 | Potassium | 92.3 mg |
 | Zinc | 1.12 mg |

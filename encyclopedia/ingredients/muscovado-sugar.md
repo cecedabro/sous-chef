@@ -32,7 +32,7 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Nutrition per 100 g
 
-Sugar, brown (as-sold; borrowed from brown sugar).
+Sugar, brown (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|

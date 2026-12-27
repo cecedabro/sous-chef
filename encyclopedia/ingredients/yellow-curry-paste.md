@@ -18,7 +18,10 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Safety
 
 - allergen: may contain crustacean
+- allergen: may contain celery
 - allergen: may contain fish
+- allergen: may contain mustard
+- allergen: may contain soy
 
 ## Nutrition per 100 g
 

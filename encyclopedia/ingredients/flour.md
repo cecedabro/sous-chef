@@ -78,8 +78,6 @@ Wheat flour, type 55 (for bread) (as-sold; same food).
 | Magnesium | 27 mg |
 | Potassium | 180 mg |
 | Zinc | 0.81 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 0.083 µg |
 | Vitamin B1 (thiamin) | 0.15 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |

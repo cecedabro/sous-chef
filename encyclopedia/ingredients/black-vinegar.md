@@ -13,6 +13,7 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Safety
 
 - allergen: may contain gluten
+- allergen: may contain sulphite
 
 ## Goes with
 
@@ -32,7 +33,7 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Nutrition per 100 g
 
-Vinegar (as-sold; borrowed from vinegar).
+Vinegar (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|

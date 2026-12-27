@@ -79,7 +79,6 @@ Wine, white, dry (as-sold; same food).
 | Potassium | 84.3 mg |
 | Zinc | below 0.05 mg |
 | Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | below 0.01 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |

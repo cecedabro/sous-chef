@@ -15,6 +15,11 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain peanut
+- allergen: may contain soy
+
 ## Goes with
 
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

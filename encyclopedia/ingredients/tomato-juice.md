@@ -59,8 +59,6 @@ Tomato juice (as-sold; same food).
 | Iodine | 1 µg |
 | Selenium | 1 µg |
 | Vitamin A | 32 µg |
-| Vitamin B1 (thiamin) | 0.1 mg |
-| Vitamin B2 (riboflavin) | 0.08 mg |
 | Vitamin B3 (niacin) | 0.6 mg |
 | Vitamin B6 | 0.07 mg |
 | Folate (vitamin B11) | 20 µg |

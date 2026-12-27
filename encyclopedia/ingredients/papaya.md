@@ -55,8 +55,6 @@ Papaya, flesh without skin, raw (raw; same food).
 | Magnesium | 18 mg |
 | Potassium | 200 mg |
 | Zinc | below 0.05 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 29.3 µg |
 | Vitamin B1 (thiamin) | 0.017 mg |
 | Vitamin B2 (riboflavin) | 0.017 mg |

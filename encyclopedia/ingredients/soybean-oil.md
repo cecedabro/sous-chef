@@ -18,6 +18,7 @@ decilitre: about 92 g ([Swiss Food Composition Database 7.1](../../data/sources/
 ## Safety
 
 - allergen: may contain soy
+- allergen: may contain peanut
 
 ## Goes with
 

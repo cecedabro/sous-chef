@@ -33,12 +33,10 @@ Saithe, raw (raw; same food).
 | Fibre | 0 g |
 | Salt | 0.2 g |
 | Calcium | 14.7 mg |
-| Iron | 1.3 mg |
 | Magnesium | 30.7 mg |
 | Potassium | 385 mg |
 | Zinc | 0.57 mg |
 | Iodine | 143 µg |
-| Selenium | 120 µg |
 | Vitamin B1 (thiamin) | 0.13 mg |
 | Vitamin B2 (riboflavin) | 0.15 mg |
 | Vitamin B3 (niacin) | 2.26 mg |
@@ -46,7 +44,6 @@ Saithe, raw (raw; same food).
 | Folate (vitamin B11) | 10 µg |
 | Vitamin B12 | 4.38 µg |
 | Vitamin C | 0 mg |
-| Vitamin D | 1.77 µg |
 | Vitamin E | 0.88 mg |
 | Vitamin K1 | 0 µg |
 

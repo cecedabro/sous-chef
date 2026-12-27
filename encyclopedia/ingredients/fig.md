@@ -56,7 +56,6 @@ Fig, raw (raw; same food).
 | Potassium | 230 mg |
 | Zinc | 0.16 mg |
 | Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 6.13 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |

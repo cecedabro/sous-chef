@@ -43,11 +43,9 @@ Alaska pollock, raw (raw; same food).
 | Vitamin B1 (thiamin) | 0.07 mg |
 | Vitamin B2 (riboflavin) | 0.07 mg |
 | Vitamin B3 (niacin) | 1.1 mg |
-| Vitamin B6 | 0.14 mg |
 | Folate (vitamin B11) | 3 µg |
 | Vitamin B12 | 2.3 µg |
 | Vitamin C | trace |
-| Vitamin D | 1.1 µg |
 | Vitamin E | 0.36 mg |
 | Vitamin K1 | 0.1 µg |
 

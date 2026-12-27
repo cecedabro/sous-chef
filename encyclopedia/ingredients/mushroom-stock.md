@@ -5,6 +5,7 @@
 ## Safety
 
 - allergen: may contain celery
+- allergen: may contain gluten
 
 ## Nutrition per 100 g
 

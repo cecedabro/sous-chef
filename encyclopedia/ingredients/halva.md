@@ -8,6 +8,7 @@ Confections often made from nut butters or flours. [Wikipedia](https://en.wikipe
 
 ## Safety
 
+- allergen: may contain nut
 - allergen: contains sesame
 
 ## Nutrition per 100 g

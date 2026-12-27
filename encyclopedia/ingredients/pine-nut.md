@@ -62,8 +62,6 @@ Pine nut (as-sold; same food).
 | Magnesium | 227 mg |
 | Potassium | 662 mg |
 | Zinc | 5.6 mg |
-| Iodine | 11.2 µg |
-| Selenium | below 5 µg |
 | Vitamin A | 1.42 µg |
 | Vitamin B1 (thiamin) | 0.57 mg |
 | Vitamin B2 (riboflavin) | 0.11 mg |

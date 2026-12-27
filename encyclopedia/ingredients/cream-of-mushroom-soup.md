@@ -12,8 +12,10 @@ Type of soup. [Wikipedia](https://en.wikipedia.org/wiki/Cream_of_mushroom_soup) 
 
 ## Safety
 
+- allergen: may contain celery
 - allergen: contains gluten
 - allergen: contains milk
+- allergen: may contain soy
 
 ## Goes with
 
@@ -37,36 +39,37 @@ Type of soup. [Wikipedia](https://en.wikipedia.org/wiki/Cream_of_mushroom_soup) 
 
 ## Nutrition per 100 g
 
-Soup, mushroom, cream of, canned (tinned; same food).
+Soup, cream of mushroom, canned, condensed (tinned; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 46 kcal |
-| Protein | 1.1 g |
-| Fat | 3 g |
-| Saturated fat | 0.5 g |
-| Carbohydrate | 3.9 g |
-| Sugars | 0.8 g |
-| Salt | 0.575 g (calculated) |
-| Calcium | 30 mg |
-| Iron | 0.3 mg |
-| Magnesium | 4 mg |
-| Potassium | 55 mg |
-| Zinc | 0.3 mg |
-| Iodine | 3 µg |
-| Selenium | 1 µg |
-| Vitamin A | 43 µg |
-| Vitamin B1 (thiamin) | trace |
-| Vitamin B2 (riboflavin) | 0.05 mg |
-| Vitamin B3 (niacin) | 0.3 mg |
-| Vitamin B6 | 0.01 mg |
+| Energy | 79 kcal |
+| Protein | 1.35 g |
+| Fat | 5.3 g |
+| Saturated fat | 0.964 g |
+| Carbohydrate | 6.1 g (calculated) |
+| Sugars | 0.4 g |
+| Fibre | 0.7 g |
+| Salt | 1.7275 g (calculated) |
+| Calcium | 12 mg |
+| Iron | 0.18 mg |
+| Magnesium | 3 mg |
+| Potassium | 64 mg |
+| Zinc | 0.11 mg |
+| Selenium | 2.9 µg |
+| Vitamin A | 2 µg (calculated) |
+| Vitamin B1 (thiamin) | 0.012 mg |
+| Vitamin B2 (riboflavin) | 0.016 mg |
+| Vitamin B3 (niacin) | 0.345 mg |
+| Vitamin B6 | 0.015 mg |
 | Folate (vitamin B11) | 2 µg |
-| Vitamin B12 | trace |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.54 mg |
+| Vitamin D | 0.2 µg |
+| Vitamin E | 0.5 mg |
+| Vitamin K1 | 19.6 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-713. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171155. A nutrient that is not listed is not known.
 
 ## Recipes (10)
 

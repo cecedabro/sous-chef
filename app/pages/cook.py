@@ -192,7 +192,7 @@ def add(app, c):
         except ValueError:
             raise HTTPException(400, 'That number or date cannot be right')
         page = finder.page(r)
-        items = [(l.options[0], w.grams * x if w else None, state_of(l.text)) for l, w in page['lines'] if l.sure and l.options]
+        items = [(l.options[0], goals.on_the_plate(k, l, w) * x if w else None, state_of(l.text)) for l, w in page['lines'] if l.sure and l.options]
         used = [i for i in form.getlist('used') if i in k.names]
         batch, meal = kitchen.cooked(r, page['title'], items, used, eaten, serves or None, day)
         kitchen.remember(batch, r, form.get('lesson'))

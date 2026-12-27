@@ -17,6 +17,7 @@ tablespoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Safety
 
+- allergen: may contain egg
 - allergen: contains milk
 
 ## Nutrition per 100 g

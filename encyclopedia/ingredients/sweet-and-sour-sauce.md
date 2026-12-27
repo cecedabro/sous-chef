@@ -11,6 +11,11 @@ Type of sauce. [Wikidata Q2550606](https://www.wikidata.org/wiki/Q2550606)
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain gluten
+- allergen: may contain soy
+
 ## Goes with
 
 - **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes

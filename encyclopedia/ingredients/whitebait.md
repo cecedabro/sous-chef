@@ -20,23 +20,37 @@ Immature fry of fish. [Wikipedia](https://en.wikipedia.org/wiki/Whitebait) · [W
 
 ## Nutrition per 100 g
 
-Whitebait, in flour, fried (cooked; same food).
+Fish (average), raw (raw; borrowed from fish).
 
 | What | Amount |
 |---|---|
-| Energy | 525 kcal |
-| Protein | 19.5 g |
-| Fat | 47.5 g |
-| Carbohydrate | 5.3 g |
-| Sugars | 0.1 g |
-| Salt | 0.575 g (calculated) |
-| Calcium | 860 mg |
-| Iron | 5.1 mg |
-| Magnesium | 50 mg |
-| Potassium | 110 mg |
-| Vitamin C | trace |
+| Energy | 124 kcal |
+| Protein | 19.1 g |
+| Fat | 5.3 g |
+| Saturated fat | 0.8 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.2 g |
+| Calcium | 17 mg |
+| Iron | 0.5 mg |
+| Magnesium | 25 mg |
+| Potassium | 410 mg |
+| Zinc | 0.4 mg |
+| Iodine | 65 µg |
+| Selenium | 33 µg |
+| Vitamin A | 7 µg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 4.92 mg |
+| Vitamin B6 | 0.36 mg |
+| Folate (vitamin B11) | 11.2 µg |
+| Vitamin B12 | 3.38 µg |
+| Vitamin C | 0.6 mg |
+| Vitamin D | 4.7 µg |
+| Vitamin E | 1.12 mg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-231. A nutrient that is not listed is not known.
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 1098. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

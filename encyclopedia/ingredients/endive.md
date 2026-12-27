@@ -68,7 +68,6 @@ Chicory, raw (raw; same food).
 | Magnesium | 8.3 mg |
 | Potassium | 150 mg |
 | Zinc | 0.13 mg |
-| Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.067 mg |

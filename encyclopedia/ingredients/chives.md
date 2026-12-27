@@ -69,7 +69,6 @@ Chives, raw (raw; same food).
 | Vitamin B12 | 0 µg |
 | Vitamin C | 23 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 3.7 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.034. A nutrient that is not listed is not known.
 

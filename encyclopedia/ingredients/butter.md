@@ -84,7 +84,6 @@ Butter, 80% fat minimum, unsalted (as-sold; same food).
 | Iron | below 0.5 mg |
 | Magnesium | 2.63 mg |
 | Potassium | 36.1 mg |
-| Zinc | below 1 mg |
 | Iodine | below 13 µg |
 | Selenium | below 2 µg |
 | Vitamin A | 927 µg |
@@ -94,7 +93,6 @@ Butter, 80% fat minimum, unsalted (as-sold; same food).
 | Vitamin B6 | below 0.04 mg |
 | Vitamin B12 | 0.1 µg |
 | Vitamin C | 0 mg |
-| Vitamin D | below 1 µg |
 | Vitamin E | 2.04 mg |
 | Vitamin K1 | 5.7 µg |
 

@@ -55,7 +55,6 @@ Tuna, raw (raw; same food).
 |---|---|
 | Energy | 155 kcal |
 | Protein | 24 g |
-| Fat | 5.38 g |
 | Saturated fat | 1 g |
 | Carbohydrate | 2.72 g |
 | Sugars | trace |
@@ -68,7 +67,6 @@ Tuna, raw (raw; same food).
 | Zinc | 0.55 mg |
 | Iodine | 26.9 µg |
 | Selenium | 97.1 µg |
-| Vitamin A | 265 µg |
 | Vitamin B1 (thiamin) | 0.13 mg |
 | Vitamin B2 (riboflavin) | 0.12 mg |
 | Vitamin B3 (niacin) | 11 mg |

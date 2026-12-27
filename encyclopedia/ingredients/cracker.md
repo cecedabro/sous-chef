@@ -6,9 +6,15 @@
 
 [Wikipedia](https://en.wikipedia.org/wiki/Cracker_%28food%29) · [Nederlands](https://nl.wikipedia.org/wiki/Cracker_%28voedsel%29) · [Wikidata Q856330](https://www.wikidata.org/wiki/Q856330)
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
 ## Safety
 
 - allergen: contains gluten
+- allergen: may contain milk
+- allergen: may contain sesame
 
 ## Goes with
 

@@ -8,7 +8,7 @@ Latin: *Eutrema japonicum*. [Wikipedia](https://en.wikipedia.org/wiki/Wasabi) ·
 
 ## What it weighs
 
-piece: about 170 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wasabi, root, raw").
+piece: about 170 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wasabi, root, raw"); decilitre: about 135.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Wasabi").
 
 ## Diet
 
@@ -18,6 +18,7 @@ piece: about 170 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 ## Safety
 
 - allergen: may contain mustard
+- allergen: may contain soy
 
 ## Goes with
 

@@ -15,6 +15,10 @@ decilitre: about 102.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[simple syrup](../ingredients/simple-syrup.md)**: 5 of our 76 recipes with lime juice have it, 55.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)

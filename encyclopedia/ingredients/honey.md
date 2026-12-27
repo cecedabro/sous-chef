@@ -90,7 +90,6 @@ Honey (as-sold; same food).
 | Potassium | 70.3 mg |
 | Zinc | 0.098 mg |
 | Iodine | 0.67 µg |
-| Selenium | below 10 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0.038 mg |

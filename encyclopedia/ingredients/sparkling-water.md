@@ -57,7 +57,6 @@ Mineral sparkling water, bottled (average) (as-sold; same food).
 | Potassium | 1.25 mg |
 | Zinc | 0.0039 mg |
 | Iodine | below 0 µg |
-| Selenium | below 3.72 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |

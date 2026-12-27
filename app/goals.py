@@ -19,11 +19,14 @@ EFSA = load('reference-intakes.yaml')                   # EFSA: men and women ap
 GUIDELINES = load('guidelines.yaml')                    # Health Council of the Netherlands: food groups
 REFERENCES = {'label': 'the EU food label (one number for all adults)', 'men': 'EFSA, men', 'women': 'EFSA, women'}
 NOT_AS_SUCH = {'spice', 'herb', 'baking and sweet', 'drink and liquid', 'oil and fat', 'stock and soup', 'sauce and condiment'}       # nobody eats 100 g of these
-BY_THE_SPOON = {'lemongrass', 'sun-dried-tomato', 'garlic', 'horseradish', 'capers', 'tamarind', 'maraschino-cherry', 'candied-cherry', 'chili-pepper', 'green-chili-pepper', 'red-chili-pepper', 'jalapeno', 'ghee', 'suet'}      # nor of these
+BY_THE_SPOON = {'lemongrass', 'sun-dried-tomato', 'garlic', 'horseradish', 'capers', 'tamarind', 'maraschino-cherry', 'candied-cherry', 'chili-pepper', 'green-chili-pepper', 'red-chili-pepper', 'jalapeno', 'ghee', 'suet', 'ginger', 'wheat-germ', 'tahini', 'serrano-chili', 'wasabi',
+                'desiccated-coconut', 'marzipan', 'salt-pork', 'lardons', 'croutons', 'condensed-milk', 'evaporated-milk', 'lemon', 'parmesan', 'pecorino', 'processed-cheese', 'egg-yolk', 'butter', 'creme-fraiche', 'heavy-cream',
+                'mascarpone', 'sultana', 'currant', 'sliced-almond', 'stockfish'}      # nor of these
 EATEN_COOKED = {'plant protein and pulse', 'grain, pasta and bread'}
 HEAVY = {'meat', 'fish', 'plant protein and pulse', 'grain, pasta and bread', 'potato', 'sweet-potato', 'coconut-milk', 'cream', 'cheese'}      # without these a total says nothing
 RICH = {'flour', 'sugar', 'butter'}                     # the same, when the recipe names an amount that we cannot weigh
 NAMES = {'epa-and-dha': 'Omega 3 from fish (EPA and DHA)', 'vitamin-b5': 'Vitamin B5'}
+BONELESS = re.compile(r'(?i)boneless|filet|fillet|ontbeend|zonder (?:been|bot)|meat|vlees|cooked|gekookt|peeled|gepeld|shelled|minced|gehakt|breast|borst')
 NO_GOAL = {'energy-kcal', 'energy-kj', 'energy', 'carbohydrate', 'fat', 'water'}      # a range or a means, not something to get more of
 SALT = {'iodine'}                                       # comes mostly from salt, and "salt to taste" has no amount: we would always say too little
 WHOLE_DAY = 60                                          # percent of a day's energy. With less, breakfast and lunch are not logged
@@ -52,9 +55,15 @@ def advice(kitchen):
     return out
 
 
+def on_the_plate(k, line, weight):
+    """The grams without bones, by the British table, when the line does not say that they are out already"""
+    share = k.edible(line.options[0])
+    return weight.grams * share[1] if share and 'bone' in share[0] and not BONELESS.search(line.text) else weight.grams
+
+
 def of_recipe(k, lines):
     """lines: [(Line, Weight or None)] -> (nutrients of the whole dish, how many lines counted, how many lines, names of the heavy things that are not in it)"""
-    known = [(l.options[0], w.grams, amounts.state_of(l.text)) for l, w in lines if l.sure and w and k.nutrition(l.options[0])]
+    known = [(l.options[0], on_the_plate(k, l, w), amounts.state_of(l.text)) for l, w in lines if l.sure and w and k.nutrition(l.options[0])]
     heavy = [k.names[l.options[0]] for l, w in lines if l.options and not (l.sure and w and k.nutrition(l.options[0])) and (k.group[l.options[0]] in HEAVY or set(k.family(l.options[0])) & HEAVY or set(k.family(l.options[0])) & RICH and re.search(r'\d', l.text))]
     heavy += [re.sub(r'^[\d\W]+|\(.*', '', l.text)[:40].strip() for l, w in lines if not l.options and (said := amounts.said_weight(l.text)) and (said is amounts.UNSURE or said.grams >= 100)]
     return amounts.nutrition(k, known), len(known), len(lines), list(dict.fromkeys(heavy))

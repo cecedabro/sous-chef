@@ -8,14 +8,15 @@ Spicy seafood sauce from Hong Kong. [Wikipedia](https://en.wikipedia.org/wiki/XO
 
 ## Diet
 
-- vegan: maybe (our own allergen list and food groups, not checked by a person)
-- vegetarian: maybe (our own allergen list and food groups, not checked by a person)
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
-- allergen: may contain crustacean
+- allergen: contains crustacean
 - allergen: may contain fish
-- allergen: may contain mollusc
+- allergen: may contain gluten
+- allergen: contains mollusc
 - allergen: may contain soy
 
 ## Nutrition per 100 g

@@ -8,7 +8,7 @@ decilitre: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](
 
 ## Nutrition per 100 g
 
-Basil, fresh (raw; borrowed from basil).
+Basil, fresh (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|

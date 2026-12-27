@@ -40,7 +40,6 @@ Sprat, raw (raw; same food).
 | Iodine | 6 µg |
 | Selenium | 10 µg |
 | Vitamin A | 150 µg |
-| Vitamin B1 (thiamin) | 0.08 mg |
 | Vitamin B2 (riboflavin) | 0.15 mg |
 | Vitamin B3 (niacin) | 4.7 mg |
 | Vitamin B6 | 0.2 mg |

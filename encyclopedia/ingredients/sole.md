@@ -37,7 +37,6 @@ Common sole, raw (raw; same food).
 | Magnesium | 26.9 mg |
 | Potassium | 349 mg |
 | Zinc | 0.42 mg |
-| Iodine | 88.2 µg |
 | Selenium | 23 µg |
 | Vitamin A | 5 µg |
 | Vitamin B1 (thiamin) | 0.046 mg |

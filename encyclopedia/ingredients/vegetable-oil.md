@@ -15,6 +15,11 @@ decilitre: about 92 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain peanut
+- allergen: may contain soy
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -79,8 +84,6 @@ Vegetable oil (average) (as-sold; same food).
 | Magnesium | 0.056 mg |
 | Potassium | 0.18 mg |
 | Zinc | 0.026 mg |
-| Iodine | 8.84 µg |
-| Selenium | below 18.8 µg |
 | Vitamin A | 8.54 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |

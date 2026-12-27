@@ -6,6 +6,16 @@
 
 Tiny multi-colored candy topping. [Wikipedia](https://en.wikipedia.org/wiki/Sprinkles) · [Wikidata Q97371416](https://www.wikidata.org/wiki/Q97371416)
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
+## Safety
+
+- allergen: may contain gluten
+- allergen: may contain milk
+- allergen: may contain soy
+
 ## Goes with
 
 - **[egg white powder](../ingredients/egg-white-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes

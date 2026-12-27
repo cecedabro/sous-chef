@@ -19,6 +19,7 @@ Type of sausage. [Wikipedia](https://en.wikipedia.org/wiki/Bratwurst) · [Nederl
 - allergen: may contain gluten
 - allergen: may contain milk
 - allergen: may contain mustard
+- allergen: may contain soy
 
 ## Goes with
 

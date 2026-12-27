@@ -68,7 +68,6 @@ Parsnip, raw (raw; same food).
 | Vitamin C | 17 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.49 mg |
-| Vitamin K1 | 22.5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20181. A nutrient that is not listed is not known.
 

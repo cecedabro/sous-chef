@@ -44,7 +44,6 @@ Tahini (sesame paste) (as-sold; same food).
 | Vitamin B3 (niacin) | 5.55 mg |
 | Vitamin B6 | 0.15 mg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 4.2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.25 mg |
 | Vitamin K1 | 0 µg |

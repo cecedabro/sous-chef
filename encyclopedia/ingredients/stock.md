@@ -9,6 +9,7 @@ Flavored liquid that can be served as a drink or used in cooking. [Wikipedia](ht
 ## Safety
 
 - allergen: may contain celery
+- allergen: may contain gluten
 
 ## Taste
 

@@ -56,8 +56,6 @@ Tofu, plain, prepacked (as-sold; same food).
 | Magnesium | 100 mg |
 | Potassium | 140 mg |
 | Zinc | 1.3 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.024 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |

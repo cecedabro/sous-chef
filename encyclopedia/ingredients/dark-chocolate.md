@@ -15,6 +15,9 @@ Chocolate with high cocoa percentages. [Wikipedia](https://en.wikipedia.org/wiki
 
 - allergen: may contain milk
 - allergen: may contain soy
+- allergen: may contain gluten
+- allergen: may contain nut
+- allergen: may contain peanut
 
 ## Taste
 
@@ -66,14 +69,11 @@ Dark chocolate, 70% cocoa, bar (as-sold; same food).
 | Magnesium | 200 mg |
 | Potassium | 750 mg |
 | Zinc | 3 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 10.7 µg |
 | Vitamin B1 (thiamin) | 0.13 mg |
 | Vitamin B2 (riboflavin) | 0.11 mg |
 | Vitamin B3 (niacin) | 0.49 mg |
 | Vitamin B6 | below 0.01 mg |
-| Folate (vitamin B11) | 52 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | 2.16 µg |

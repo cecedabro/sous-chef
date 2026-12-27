@@ -14,6 +14,9 @@ Confection made of chocolate and hazelnut. [Wikipedia](https://en.wikipedia.org/
 
 - allergen: may contain milk
 - allergen: contains nut
+- allergen: may contain gluten
+- allergen: may contain nut
+- allergen: may contain peanut
 - allergen: may contain soy
 
 ## Nutrition per 100 g

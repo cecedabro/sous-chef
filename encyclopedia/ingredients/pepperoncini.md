@@ -6,6 +6,10 @@
 
 Italian sweet pepper. [Wikipedia](https://en.wikipedia.org/wiki/Friggitello) · [Wikidata Q16861000](https://www.wikidata.org/wiki/Q16861000)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes

@@ -6,6 +6,10 @@
 
 Latin: *Dysphania ambrosioides*. [Wikipedia](https://en.wikipedia.org/wiki/Dysphania_ambrosioides) · [Nederlands](https://nl.wikipedia.org/wiki/Welriekende_ganzenvoet) · [Wikidata Q640032](https://www.wikidata.org/wiki/Q640032)
 
+## What it weighs
+
+decilitre: about 5.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Epazote, raw"); sprig: about 2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Epazote, raw").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -27,7 +31,33 @@ Latin: *Dysphania ambrosioides*. [Wikipedia](https://en.wikipedia.org/wiki/Dysph
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Epazote, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 32 kcal |
+| Protein | 0.33 g |
+| Fat | 0.52 g |
+| Carbohydrate | 3.64 g (calculated) |
+| Fibre | 3.8 g |
+| Salt | 0.1075 g (calculated) |
+| Calcium | 275 mg |
+| Iron | 1.88 mg |
+| Magnesium | 121 mg |
+| Potassium | 633 mg |
+| Zinc | 1.1 mg |
+| Selenium | 0.9 µg |
+| Vitamin A | 6.3 µg (calculated) |
+| Vitamin B1 (thiamin) | 0.028 mg |
+| Vitamin B2 (riboflavin) | 0.348 mg |
+| Vitamin B3 (niacin) | 0.639 mg |
+| Vitamin B6 | 0.152 mg |
+| Folate (vitamin B11) | 215 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 3.6 mg |
+| Vitamin D | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169398. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

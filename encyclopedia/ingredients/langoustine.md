@@ -15,6 +15,7 @@ Species of crustacean. Latin: *Nephrops norvegicus*. [Wikipedia](https://en.wiki
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains crustacean
+- allergen: may contain sulphite
 - Langoustine: cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 
 ## Nutrition per 100 g

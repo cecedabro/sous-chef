@@ -45,7 +45,6 @@ Quark, plain, 2-3% fat (as-sold; same food).
 | Energy | 75.7 kcal |
 | Protein | 7.28 g |
 | Fat | 3.23 g |
-| Saturated fat | 2.07 g |
 | Carbohydrate | 3.86 g |
 | Sugars | 3.86 g |
 | Fibre | 0.019 g |

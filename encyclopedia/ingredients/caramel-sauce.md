@@ -14,6 +14,8 @@ decilitre: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Safety
 
 - allergen: contains milk
+- allergen: may contain nut
+- allergen: may contain soy
 
 ## Goes with
 

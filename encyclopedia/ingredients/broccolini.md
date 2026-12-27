@@ -18,7 +18,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Broccolini)
 
 ## Nutrition per 100 g
 
-Broccoli, raw (raw; borrowed from broccoli).
+Broccoli, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|

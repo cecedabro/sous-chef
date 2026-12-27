@@ -6,6 +6,11 @@
 
 Condiments associated with South Asian cuisine. [Wikipedia](https://en.wikipedia.org/wiki/Chutney) · [Nederlands](https://nl.wikipedia.org/wiki/Chutney_%28smaakmaker%29) · [Wikidata Q275650](https://www.wikidata.org/wiki/Q275650)
 
+## Safety
+
+- allergen: may contain mustard
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[curry powder](../ingredients/curry-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

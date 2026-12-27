@@ -51,10 +51,7 @@ Goose, meat, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.38 mg |
 | Vitamin B3 (niacin) | 4.28 mg |
 | Vitamin B6 | 0.64 mg |
-| Folate (vitamin B11) | 31 µg |
 | Vitamin B12 | 0.49 µg |
-| Vitamin C | 7.2 mg |
-| Vitamin D | 1 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 4.1 µg |
 

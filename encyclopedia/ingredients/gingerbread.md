@@ -6,9 +6,15 @@
 
 Category of baked goods typically made with ginger, other spices, and honey or molasses. [Wikipedia](https://en.wikipedia.org/wiki/Gingerbread) · [Wikidata Q178600](https://www.wikidata.org/wiki/Q178600)
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
 ## Safety
 
+- allergen: may contain egg
 - allergen: contains gluten
+- allergen: may contain milk
 
 ## Nutrition per 100 g
 

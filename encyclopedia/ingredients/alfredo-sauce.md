@@ -8,6 +8,7 @@
 
 ## Safety
 
+- allergen: may contain gluten
 - allergen: contains milk
 
 ## Goes with

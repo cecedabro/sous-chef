@@ -15,6 +15,11 @@ decilitre: about 92 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain peanut
+- allergen: may contain soy
+
 ## Nutrition per 100 g
 
 Rice bran oil (as-sold; same food).

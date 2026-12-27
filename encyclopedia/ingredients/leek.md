@@ -86,8 +86,6 @@ Leek, raw (raw; same food).
 | Fibre | 1.8 g |
 | Salt | 0.05 g |
 | Calcium | 59 mg |
-| Iron | 2.1 mg |
-| Magnesium | 28 mg |
 | Potassium | 180 mg |
 | Zinc | 0.12 mg |
 | Iodine | 0.74 µg |

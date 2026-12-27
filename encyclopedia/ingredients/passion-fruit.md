@@ -42,7 +42,6 @@ Passion fruit, flesh without skin, with seeds, raw (raw; same food).
 | Saturated fat | 0.54 g |
 | Carbohydrate | 10.9 g |
 | Sugars | 8.5 g |
-| Fibre | 6.8 g |
 | Salt | below 0.013 g |
 | Calcium | 8.1 mg |
 | Iron | 0.56 mg |

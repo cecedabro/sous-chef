@@ -8,6 +8,7 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Safety
 
+- allergen: may contain soy
 - allergen: may contain milk
 
 ## Goes with
@@ -21,7 +22,7 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Nutrition per 100 g
 
-Margarine, hard (as-sold; borrowed from margarine).
+Margarine, hard (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|

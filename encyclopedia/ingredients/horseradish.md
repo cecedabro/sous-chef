@@ -14,6 +14,7 @@ Latin: *Armoracia rusticana*. [Wikipedia](https://en.wikipedia.org/wiki/Horserad
 ## Safety
 
 - allergen: may contain mustard
+- allergen: may contain sulphite
 
 ## Goes with
 

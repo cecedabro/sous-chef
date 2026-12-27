@@ -45,11 +45,13 @@ beef-heart,cooked,V511142,"Beef heart, braised without fat"
 beef-heart,raw,V511100,"Beef heart, raw"
 beef-kidney,raw,V571100,"Beef kidney, raw"
 beef-liver,raw,V531100,"Beef liver, raw"
+beef-roast,cooked,U281132,"Beef round, boiled"
 beef-roast,raw,U281100,"Beef round, raw"
 beef-steak,cooked,Y135432,Beef steak grilled
 beef-stock,as-sold,Y183013,Beef stock
 beef-stock,tinned,U985200,Beef stock canned
 beef-tenderloin,raw,U211100,Beef fillet (tenderloin) raw
+beef-tongue,cooked,V591132,"Beef tongue, boiled"
 beef-tongue,raw,V591100,"Beef tongue, raw"
 beetroot,cooked,G613132,Beetroot boiled
 beetroot,raw,G613100,Beetroot raw

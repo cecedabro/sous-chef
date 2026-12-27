@@ -66,7 +66,6 @@ Mascarpone cheese, from cow's milk (as-sold; same food).
 | Potassium | 120 mg |
 | Zinc | 0.53 mg |
 | Iodine | 21 µg |
-| Selenium | below 50 µg |
 | Vitamin A | 367 µg |
 | Vitamin B1 (thiamin) | 0.028 mg |
 | Vitamin B2 (riboflavin) | 0.15 mg |

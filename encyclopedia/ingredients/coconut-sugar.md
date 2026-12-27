@@ -13,7 +13,7 @@ Palm sugar produced from the sap of the flower bud stem of the coconut palm. [Wi
 
 ## Nutrition per 100 g
 
-Sugar, brown (as-sold; borrowed from palm sugar).
+Sugar, brown (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|

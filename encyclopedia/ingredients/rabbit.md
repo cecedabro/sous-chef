@@ -50,7 +50,6 @@ Rabbit, meat, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.18 mg |
 | Vitamin B3 (niacin) | 10.4 mg |
 | Vitamin B6 | 0.18 mg |
-| Folate (vitamin B11) | below 20 µg |
 | Vitamin B12 | 2.9 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |

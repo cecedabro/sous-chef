@@ -29,38 +29,37 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Nutrition per 100 g
 
-Cocoa powder, no added sugars, powder, instant (as-sold; borrowed from cocoa powder).
+Cocoa powder (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 387 kcal |
-| Protein | 22.4 g |
-| Fat | 20.6 g |
-| Saturated fat | 12.4 g |
-| Carbohydrate | 11.6 g |
-| Sugars | 0.9 g |
-| Fibre | 29.5 g |
-| Salt | 0.11 g |
-| Calcium | 140 mg |
-| Iron | 48.5 mg |
-| Magnesium | 500 mg |
-| Potassium | 3900 mg |
-| Zinc | 6.4 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
-| Vitamin A | 0.21 µg |
-| Vitamin B1 (thiamin) | 0.076 mg |
-| Vitamin B2 (riboflavin) | 0.12 mg |
-| Vitamin B3 (niacin) | 1.15 mg |
-| Vitamin B6 | below 0.01 mg |
-| Folate (vitamin B11) | 107 µg |
+| Energy | 379 kcal |
+| Protein | 22.5 g |
+| Fat | 21.9 g |
+| Saturated fat | 12.8 g |
+| Carbohydrate | 11 g |
+| Sugars | 0 g |
+| Fibre | 24 g |
+| Salt | 0.1 g |
+| Calcium | 105 mg |
+| Iron | 11 mg |
+| Magnesium | 523 mg |
+| Potassium | 3490 mg |
+| Zinc | 10.1 mg |
+| Iodine | 3 µg |
+| Selenium | 1 µg |
+| Vitamin A | 6 µg |
+| Vitamin B1 (thiamin) | 0.1 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 2 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 38 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin D | 2.73 µg |
-| Vitamin E | 0.61 mg |
-| Vitamin K1 | 3.9 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.2 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18100. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 09.011. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

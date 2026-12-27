@@ -8,6 +8,7 @@ decilitre: about 70.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Safety
 
+- allergen: may contain gluten
 - allergen: contains soy
 
 ## Goes with
@@ -36,8 +37,6 @@ Tempeh (as-sold; same food).
 | Magnesium | 60 mg |
 | Potassium | 310 mg |
 | Zinc | 1.3 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.03 mg |
 | Vitamin B2 (riboflavin) | 0.18 mg |

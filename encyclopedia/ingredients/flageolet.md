@@ -21,24 +21,37 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Nutrition per 100 g
 
-flageolet bean, fresh, frozen, raw (raw; same food).
+Flageolet bean, green, dried (dried; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 153 kcal |
-| Protein | 9.32 g |
-| Fat | 0.52 g |
-| Saturated fat | 0.1 g |
-| Carbohydrate | 25.6 g |
-| Sugars | 0.4 g |
-| Fibre | 4.4 g |
-| Salt | 0.78 g |
+| Energy | 315 kcal |
+| Protein | 19.1 g |
+| Fat | 2.6 g |
+| Saturated fat | 0.35 g |
+| Carbohydrate | 42.1 g |
+| Fibre | 23.4 g |
+| Salt | 0.02 g |
+| Iron | 7.3 mg |
+| Magnesium | 160 mg |
+| Zinc | 2.3 mg |
+| Iodine | below 20 µg |
+| Selenium | below 50 µg |
+| Vitamin A | 2.25 µg |
+| Vitamin B1 (thiamin) | 0.31 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 1.93 mg |
+| Vitamin B6 | 0.41 mg |
+| Vitamin C | below 0.5 mg |
+| Vitamin D | below 0.5 µg |
+| Vitamin E | 0.08 mg |
+| Vitamin K1 | 13.7 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20537. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20539. A nutrient that is not listed is not known.
 
 ## Footprint
 
-- 0.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "flageolet bean, frozen"
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Flageolet bean, cooked"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 

@@ -6,6 +6,11 @@
 
 Deep-fried potatoes. [Wikipedia](https://en.wikipedia.org/wiki/French_fries) · [Nederlands](https://nl.wikipedia.org/wiki/Friet) · [Wikidata Q152088](https://www.wikidata.org/wiki/Q152088)
 
+## Safety
+
+- allergen: may contain gluten
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes

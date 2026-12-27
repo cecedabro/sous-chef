@@ -6,8 +6,13 @@
 
 Confection consisting primarily of sugar or honey and almond meal (ground almonds). [Wikipedia](https://en.wikipedia.org/wiki/Marzipan) · [Nederlands](https://nl.wikipedia.org/wiki/Marsepein) · [Wikidata Q106252](https://www.wikidata.org/wiki/Q106252)
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
 ## Safety
 
+- allergen: may contain egg
 - allergen: contains nut
 
 ## Goes with

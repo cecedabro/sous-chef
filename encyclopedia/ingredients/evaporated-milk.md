@@ -43,7 +43,6 @@ Condensed milk, no added sugars, whole (as-sold; same food).
 | Saturated fat | 3.96 g |
 | Carbohydrate | 9.91 g |
 | Sugars | 9.47 g |
-| Fibre | below 3 g |
 | Salt | 0.24 g |
 | Calcium | 292 mg |
 | Iron | 0.019 mg |
@@ -55,7 +54,6 @@ Condensed milk, no added sugars, whole (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.32 mg |
 | Vitamin B3 (niacin) | 0.19 mg |
 | Vitamin B6 | 0.05 mg |
-| Folate (vitamin B11) | 30.7 µg |
 | Vitamin B12 | 0.16 µg |
 | Vitamin C | 1.9 mg |
 

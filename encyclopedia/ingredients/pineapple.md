@@ -72,8 +72,6 @@ Pineapple, flesh without skin, raw (raw; same food).
 | Magnesium | 15 mg |
 | Potassium | 140 mg |
 | Zinc | 0.08 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 5.58 µg |
 | Vitamin B1 (thiamin) | 0.056 mg |
 | Vitamin B2 (riboflavin) | 0.033 mg |

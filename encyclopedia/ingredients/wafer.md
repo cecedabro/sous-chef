@@ -6,9 +6,17 @@
 
 Thin, crispy type of biscuit. [Wikipedia](https://en.wikipedia.org/wiki/Wafer) · [Wikidata Q117072235](https://www.wikidata.org/wiki/Q117072235)
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
 ## Safety
 
+- allergen: may contain egg
 - allergen: contains gluten
+- allergen: may contain milk
+- allergen: may contain nut
+- allergen: may contain soy
 
 ## Goes with
 

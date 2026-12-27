@@ -15,6 +15,10 @@ piece: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[heavy cream](../ingredients/heavy-cream.md)**: 8 of our 18 recipes with gelatin have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
@@ -63,10 +67,8 @@ Gelatin (as-sold; same food).
 | Selenium | 1 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.03 mg |
-| Vitamin B2 (riboflavin) | 0.23 mg |
 | Vitamin B3 (niacin) | 0.09 mg |
 | Vitamin B6 | 0.01 mg |
-| Folate (vitamin B11) | 30 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |

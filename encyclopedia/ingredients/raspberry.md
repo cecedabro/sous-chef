@@ -63,8 +63,6 @@ Raspberry, raw (raw; same food).
 | Magnesium | 20 mg |
 | Potassium | 170 mg |
 | Zinc | 0.24 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 8.33 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | 0.02 mg |

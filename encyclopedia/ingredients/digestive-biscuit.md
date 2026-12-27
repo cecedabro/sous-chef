@@ -6,9 +6,15 @@
 
 Scottish semi-sweet biscuit. [Wikipedia](https://en.wikipedia.org/wiki/Digestive_biscuit) · [Wikidata Q1247120](https://www.wikidata.org/wiki/Q1247120)
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
 ## Safety
 
 - allergen: contains gluten
+- allergen: may contain milk
+- allergen: may contain soy
 
 ## Goes with
 

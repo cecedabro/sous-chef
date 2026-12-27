@@ -33,7 +33,6 @@ Prickly pear, flesh and skin, with seeds, raw (raw; same food).
 | Sugars | 1.02 g |
 | Fibre | 5.3 g |
 | Salt | 0.01 g |
-| Calcium | 180 mg |
 | Iron | 0.2 mg |
 | Magnesium | 69 mg |
 | Potassium | 130 mg |

@@ -91,7 +91,6 @@ Mayonnaise (70% fat min.), prepacked (as-sold; same food).
 | Potassium | 28.1 mg |
 | Zinc | 0.13 mg |
 | Iodine | 30 µg |
-| Selenium | below 10 µg |
 | Vitamin A | 11.8 µg |
 | Vitamin B1 (thiamin) | below 0.04 mg |
 | Vitamin B2 (riboflavin) | below 0.04 mg |
@@ -101,7 +100,6 @@ Mayonnaise (70% fat min.), prepacked (as-sold; same food).
 | Vitamin B12 | 0.39 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.5 µg |
-| Vitamin E | 47.9 mg |
 | Vitamin K1 | 75 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11054. A nutrient that is not listed is not known.

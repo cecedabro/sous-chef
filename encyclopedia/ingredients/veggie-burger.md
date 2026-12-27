@@ -12,8 +12,13 @@ Hamburger-like sandwich made from vegetables. [Wikipedia](https://en.wikipedia.o
 
 ## Safety
 
+- allergen: may contain celery
 - allergen: may contain egg
 - allergen: may contain gluten
+- allergen: may contain milk
+- allergen: may contain mustard
+- allergen: may contain nut
+- allergen: may contain sesame
 - allergen: may contain soy
 
 ## Nutrition per 100 g

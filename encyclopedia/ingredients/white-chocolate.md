@@ -15,7 +15,10 @@ Confection based on cocoa butter extracted from cacao. [Wikipedia](https://en.wi
 
 - allergen: contains milk
 - allergen: may contain soy
+- allergen: may contain gluten
 - allergen: may contain milk
+- allergen: may contain nut
+- allergen: may contain peanut
 
 ## Taste
 
@@ -61,7 +64,6 @@ White chocolate, bar (as-sold; same food).
 | Potassium | 350 mg |
 | Zinc | 0.9 mg |
 | Iodine | 0.8 µg |
-| Selenium | 3 µg |
 | Vitamin A | 12.8 µg |
 | Vitamin B1 (thiamin) | 0.08 mg |
 | Vitamin B2 (riboflavin) | 0.49 mg |

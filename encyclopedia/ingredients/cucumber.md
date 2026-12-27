@@ -99,7 +99,6 @@ Cucumber, flesh and skin, raw (raw; same food).
 | Potassium | 157 mg |
 | Zinc | 0.095 mg |
 | Iodine | 1.18 µg |
-| Selenium | below 10 µg |
 | Vitamin A | 3.75 µg |
 | Vitamin B1 (thiamin) | 0.027 mg |
 | Vitamin B2 (riboflavin) | 0.033 mg |

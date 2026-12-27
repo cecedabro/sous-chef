@@ -40,15 +40,12 @@ Espresso coffee non instant coffee, no added sugars, ready-to-drink (as-sold; sa
 | Calcium | 3.5 mg |
 | Iron | below 0.05 mg |
 | Magnesium | 7.9 mg |
-| Potassium | 150 mg |
 | Zinc | below 0.05 mg |
-| Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 1.73 mg |
-| Vitamin B6 | 0.74 mg |
 | Folate (vitamin B11) | below 5 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |

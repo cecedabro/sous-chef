@@ -11,6 +11,10 @@
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[pumpkin seed](../ingredients/pumpkin-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes

@@ -6,8 +6,13 @@
 
 Unleavened flatbread in Jewish cuisine; an element of the Passover festival. [Wikipedia](https://en.wikipedia.org/wiki/Matzah) · [Nederlands](https://nl.wikipedia.org/wiki/Matse) · [Wikidata Q211361](https://www.wikidata.org/wiki/Q211361)
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
 ## Safety
 
+- allergen: may contain egg
 - allergen: contains gluten
 
 ## Goes with

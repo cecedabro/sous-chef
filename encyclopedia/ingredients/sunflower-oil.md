@@ -15,6 +15,11 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain peanut
+- allergen: may contain soy
+
 ## Taste
 
 | How | sweet | sour | bitter | umami | salt | fat |
@@ -52,8 +57,6 @@ Sunflower oil (as-sold; same food).
 | Magnesium | below 0.05 mg |
 | Potassium | below 0.3 mg |
 | Zinc | below 0.05 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |

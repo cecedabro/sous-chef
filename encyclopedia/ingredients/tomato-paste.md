@@ -6,6 +6,10 @@
 
 Paste made from tomatoes. [Wikipedia](https://en.wikipedia.org/wiki/Tomato_paste) · [Nederlands](https://nl.wikipedia.org/wiki/Tomatenpuree) · [Wikidata Q1499073](https://www.wikidata.org/wiki/Q1499073)
 
+## What it weighs
+
+tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato purée"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato purée").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -48,37 +52,37 @@ Paste made from tomatoes. [Wikipedia](https://en.wikipedia.org/wiki/Tomato_paste
 
 ## Nutrition per 100 g
 
-Tomato paste (as-sold; same food).
+Tomato purée (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 81 kcal |
-| Protein | 3.4 g |
+| Energy | 84 kcal |
+| Protein | 4.8 g |
 | Fat | 0.2 g |
-| Saturated fat | 0.04 g |
-| Carbohydrate | 13.2 g |
-| Sugars | 12.9 g |
-| Fibre | 4.7 g |
-| Salt | 0.8 g |
-| Calcium | 52 mg |
-| Iron | 3.146 mg |
-| Magnesium | 44 mg |
-| Potassium | 1114 mg |
-| Zinc | 0.46 mg |
-| Iodine | 1.1 µg |
-| Vitamin A | 141 µg |
-| Vitamin B1 (thiamin) | 0.54 mg |
-| Vitamin B2 (riboflavin) | 0.09 mg |
-| Vitamin B3 (niacin) | 2.5 mg |
-| Vitamin B6 | 0.23 mg |
+| Saturated fat | 0 g |
+| Carbohydrate | 14.5 g |
+| Sugars | 14.5 g |
+| Fibre | 2 g |
+| Salt | 1 g |
+| Calcium | 45 mg |
+| Iron | 4.5 mg |
+| Magnesium | 57 mg |
+| Potassium | 1257 mg |
+| Zinc | 0.6 mg |
+| Iodine | 2 µg |
+| Selenium | 1 µg |
+| Vitamin A | 291 µg |
+| Vitamin B1 (thiamin) | 0.98 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 3.6 mg |
+| Vitamin B6 | 0.28 mg |
 | Folate (vitamin B11) | 39 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 67.54 mg |
+| Vitamin C | 45 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 10.8663 mg |
-| Vitamin K1 | 3.4 µg |
+| Vitamin E | 5.2 mg |
 
-Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food R160000. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.080. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

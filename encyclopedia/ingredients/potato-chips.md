@@ -10,6 +10,15 @@ Deep-fried or baked thin slice of potato. [Wikipedia](https://en.wikipedia.org/w
 
 decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Potato crisps").
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
+## Safety
+
+- allergen: may contain gluten
+- allergen: may contain milk
+
 ## Goes with
 
 - **[tuna](../ingredients/tuna.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

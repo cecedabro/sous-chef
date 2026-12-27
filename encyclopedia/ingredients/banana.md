@@ -85,8 +85,6 @@ Banana, flesh without skin, raw (raw; same food).
 | Magnesium | 28 mg |
 | Potassium | 320 mg |
 | Zinc | 0.14 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 2.38 µg |
 | Vitamin B1 (thiamin) | 0.054 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |

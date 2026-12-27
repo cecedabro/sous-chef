@@ -101,7 +101,6 @@ Lettuce, raw (raw; same food).
 | Vitamin B1 (thiamin) | 0.064 mg |
 | Vitamin B2 (riboflavin) | 0.073 mg |
 | Vitamin B3 (niacin) | 0.35 mg |
-| Vitamin B6 | 0.091 mg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 5.53 mg |
 | Vitamin D | 0 µg |

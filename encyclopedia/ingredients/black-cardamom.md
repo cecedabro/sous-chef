@@ -55,7 +55,30 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Black_Carda
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Cardamom, powder (dried; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 321 kcal |
+| Protein | 10.8 g |
+| Fat | 6.7 g |
+| Carbohydrate | 40.5 g |
+| Fibre | 28 g |
+| Salt | 0.045 g |
+| Calcium | 383 mg |
+| Iron | 14 mg |
+| Magnesium | 229 mg |
+| Potassium | 1120 mg |
+| Zinc | 7.47 mg |
+| Vitamin B1 (thiamin) | 0.2 mg |
+| Vitamin B2 (riboflavin) | 0.18 mg |
+| Vitamin B3 (niacin) | 1.1 mg |
+| Vitamin B6 | 0.23 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 21 mg |
+| Vitamin D | 0 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11075. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

@@ -6,13 +6,17 @@
 
 teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %"); tablespoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %").
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
-Vinegar (as-sold; borrowed from vinegar).
+Vinegar (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|

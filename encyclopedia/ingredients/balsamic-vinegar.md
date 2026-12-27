@@ -62,7 +62,6 @@ Vinegar, balsamic (as-sold; same food).
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | below 0.1 mg |
-| Vitamin B6 | 1.71 mg |
 | Folate (vitamin B11) | 5.5 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |

@@ -51,7 +51,6 @@ Poppy seeds (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.1 mg |
 | Vitamin B3 (niacin) | 0.9 mg |
 | Vitamin B6 | 0.25 mg |
-| Folate (vitamin B11) | 82 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 1 mg |
 | Vitamin D | 0 µg |

@@ -18,6 +18,7 @@ NOISE = set(MEALS['words that say nothing'])
 HOT_OIL = re.compile(r'(?i)\bheat (?:the |some )?(?:\w+ )?oil\b|\boil .{0,30}(?:skillet|frying pan|deep)')
 WITHOUT = re.compile(r'(?i)\b(?:zonder|without|geen|no)\s+(.+?)(?=\s+(?:met|with|maar|but)\s|$)|\b(\S+)(?:vrije?|[- ]free)\b')          # "kip zonder ui", "glutenvrij"
 ANY_MEAT = {'raw-meat', 'mixed-meat'}                    # what "vlees" and "meat" are in our list
+PORK = re.compile(r'(?i)(?<!turkey )(?<!beef )(?<!chicken )(?<!lamb )\b(?:pork|varkens?\w*|sausages?|\w*worst(?:jes)?|bacon|lard|ham|hamblokjes|spek\w*|chorizo|pancetta|prosciutto|guanciale|salami|pepperoni|bratwurst|hot ?dogs?|gehakt)\b')      # a sausage that does not say which meat may be pork
 EITHER = re.compile(r'\b(?:or|of)\b', re.I)             # "kip of zalm"
 
 
@@ -92,11 +93,10 @@ class Finder:
         """'ui kip' -> ('ui', 'kip'): without the onion, with the chicken. 'ui en kip' and 'noten pinda' stay whole: of allergies we rather leave out too much."""
         *before, last = re.split(r'(,|\b(?:en|of|and|or)\b)', text)
         said = last.split()
-        if any(w.lower() in dutch.WORDS['leave out'] for w in said) or len(self.read(last)[0]) < 2:
-            return text, ''
         for size in range(len(said) - 1, 0, -1):
             found, rest, _ = self.read(' '.join(said[:size]))
-            if len(found) == 1 and not rest and self.read(' '.join(said[size:]))[0]:
+            allergen = size == 1 and said[0].lower() in dutch.WORDS['leave out']
+            if (allergen or len(found) == 1 and not rest) and not any(w.lower() in dutch.WORDS['leave out'] for w in said[size:]):
                 return ''.join(before) + ' ' + ' '.join(said[:size]), ' '.join(said[size:])
         return text, ''
 
@@ -110,7 +110,17 @@ class Finder:
         """Is one of these, or a kind of it, in the recipe, or named in it? Strict: one choice of two counts."""
         if ANY_MEAT & set(ingredients) and ('meat' in self.k.recipe_words.get(recipe, ()) or any(map(self.is_meat, self.all_named(recipe)))):
             return True
-        return any(i in self.k.family(there) for there in self.all_named(recipe) for i in ingredients)
+        if 'pork' in ingredients and PORK.search(' '.join([self.info[recipe]['title'], *(l.text for l in self.lines[recipe])])):
+            return True
+        return any(self.comes_from(there, i) for there in self.all_named(recipe) for i in ingredients)
+
+    def comes_from(self, there, i):
+        """Is it a kind of i, made from i, or named after it? Garlic powder has garlic, and chicken stock has chicken. Coconut milk has no milk."""
+        k = self.k
+        line = k.family(there)
+        if i in line or any(i in k.family(y) for x in line for y in k.made_from.get(x, ())):
+            return True
+        return k.group[i] != 'dairy and egg' and there != 'sweet-potato' and bool(re.search(rf'\b{re.escape(k.names[i])}\b', k.names[there]))
 
     def named(self, text):
         """The ingredients in a sentence, in Dutch or English: "ik wil mijn zalm opmaken" -> [salmon]"""

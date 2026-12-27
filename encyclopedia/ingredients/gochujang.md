@@ -9,6 +9,7 @@ Korean red chilli paste. [Wikipedia](https://en.wikipedia.org/wiki/Gochujang) ·
 ## Safety
 
 - allergen: may contain gluten
+- allergen: may contain sesame
 - allergen: contains soy
 
 ## Goes with

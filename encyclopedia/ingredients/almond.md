@@ -90,8 +90,6 @@ Almond, with peel, no added salt (as-sold; same food).
 | Magnesium | 270 mg |
 | Potassium | 800 mg |
 | Zinc | 3.5 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 0.61 µg |
 | Vitamin B1 (thiamin) | 0.15 mg |
 | Vitamin B2 (riboflavin) | 0.29 mg |

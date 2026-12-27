@@ -15,6 +15,11 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain peanut
+- allergen: may contain soy
+
 ## Goes with
 
 - **[chicken breast](../ingredients/chicken-breast.md)**: 6 of our 47 recipes with rapeseed oil have it, 5.8 times as often as by chance
@@ -48,7 +53,6 @@ Rapeseed oil (as-sold; same food).
 | Potassium | below 0.81 mg |
 | Zinc | 0.026 mg |
 | Iodine | 0.8 µg |
-| Selenium | below 10 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |

@@ -73,8 +73,6 @@ Olive oil, extra virgin (as-sold; same food).
 | Magnesium | below 0.05 mg |
 | Potassium | below 0.3 mg |
 | Zinc | below 0.05 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 17.5 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |

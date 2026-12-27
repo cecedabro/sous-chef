@@ -219,7 +219,7 @@ chicken-drumstick,raw,03.331,same
 chicken-liver,raw,03.259,same
 turkey,cooked,03.005,same
 turkey,raw,03.239,same
-duck,cooked,03.233,same
+duck,cooked,03.233,close
 duck,raw,03.231,same
 rabbit,raw,03.044,same
 lamb-chop,cooked,03.267,same
@@ -241,7 +241,7 @@ ground-chicken,raw,03.366,same
 turkey-breast,cooked,03.241,same
 turkey-breast,raw,03.204,same
 smoked-turkey,as-sold,03.323,same
-goose,cooked,03.234,same
+goose,cooked,03.234,close
 goose,raw,03.305,same
 hare,raw,03.113,same
 roe-deer,raw,03.362,same
@@ -406,7 +406,7 @@ cornflakes,as-sold,05.033,same
 puffed-rice,as-sold,05.039,same
 barley-flour,as-sold,05.002,same
 amaranth,raw,05.388,same
-coconut-flour,as-sold,05.445,same
+coconut-flour,as-sold,05.445,close
 quinoa-flour,as-sold,05.527,same
 long-grain-rice,cooked,05.289,same
 long-grain-rice,raw,05.212,same
@@ -461,7 +461,6 @@ sweet-chili-sauce,as-sold,10.177,same
 curry-paste,as-sold,10.131,same
 ketchup,as-sold,06.079,same
 mustard,as-sold,12.008,same
-tomato-puree,as-sold,06.080,same
 salsa,as-sold,06.202,same
 vinegar,as-sold,12.027,same
 red-wine-vinegar,as-sold,12.119,same
@@ -496,7 +495,7 @@ apricot-jam,as-sold,06.792,same
 raspberry-jam,as-sold,06.801,same
 fig-jam,as-sold,06.854,same
 caramel-sauce,as-sold,12.010,same
-frosting,as-sold,09.004,same
+frosting,as-sold,09.004,close
 fresh-yeast,raw,12.007,same
 coconut-milk,tinned,06.701,same
 apple-juice,as-sold,06.571,same
@@ -531,3 +530,9 @@ flaxseed-meal,as-sold,05.012,same
 garlic-chives,raw,06.034,close
 oat-cream,as-sold,01.294,same
 padron-pepper,raw,06.146,close
+tomato-paste,as-sold,06.080,same
+red-curry-paste,as-sold,10.131,close
+green-curry-paste,as-sold,10.131,close
+cacao-powder,as-sold,09.011,close
+plant-butter,as-sold,08.238,close
+poblano,raw,06.146,close

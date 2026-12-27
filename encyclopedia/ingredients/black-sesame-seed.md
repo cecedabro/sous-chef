@@ -28,7 +28,7 @@
 
 ## Nutrition per 100 g
 
-Sesame seed (as-sold; borrowed from sesame seed).
+Sesame seed (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|

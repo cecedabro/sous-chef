@@ -26,7 +26,7 @@ class Nutrition(unittest.TestCase):
     def test_trace_and_below_are_kept(self):
         v = K.nutrition('salmon').values
         self.assertEqual((v['sugars'][3], v['fibre'][3]), ('trace', 'below'))
-    def test_borrowed_says_so(self): self.assertIn('borrowed from', K.nutrition('plum-tomato').note)
+    def test_borrowed_says_so(self): self.assertIn('borrowed from', K.nutrition('purple-carrot').note)
     def test_a_state_that_we_do_not_have_is_unknown(self): self.assertIsNone(K.nutrition('salmon', 'dried'))
 
     def test_one_table_per_profile(self):

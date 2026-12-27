@@ -79,7 +79,6 @@ Maize/corn starch (as-sold; same food).
 | Potassium | 3 mg |
 | Zinc | 0.06 mg |
 | Iodine | 0.6 µg |
-| Selenium | 2.8 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |

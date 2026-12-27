@@ -13,6 +13,7 @@ Soup with tomato pulp as a main ingredient. [Wikipedia](https://en.wikipedia.org
 ## Safety
 
 - allergen: may contain celery
+- allergen: may contain gluten
 - allergen: may contain milk
 
 ## Goes with

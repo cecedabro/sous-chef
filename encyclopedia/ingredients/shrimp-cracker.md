@@ -14,6 +14,8 @@ Prawn-flavored cracker. [Wikipedia](https://en.wikipedia.org/wiki/Prawn_cracker)
 ## Safety
 
 - allergen: contains crustacean
+- allergen: may contain fish
+- allergen: may contain gluten
 
 ## Taste
 

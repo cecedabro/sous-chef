@@ -6,6 +6,10 @@
 
 Dehydrated fruit. [Wikipedia](https://en.wikipedia.org/wiki/Dried_cranberry) · [Wikidata Q5307390](https://www.wikidata.org/wiki/Q5307390)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[cornbread](../ingredients/cornbread.md)**: 3 of our 6 recipes with dried cranberry have it, 212.0 times as often as by chance
@@ -38,12 +42,10 @@ Cranberry, dried, with sugar(s) (dried; same food).
 | Magnesium | 3.9 mg |
 | Potassium | 58 mg |
 | Zinc | below 0.05 mg |
-| Selenium | below 20 µg |
 | Vitamin A | 1.29 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | below 0.1 mg |
-| Vitamin B6 | 0.43 mg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |

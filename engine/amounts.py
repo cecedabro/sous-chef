@@ -39,22 +39,27 @@ OWN_SIZE = {'pearl-onion', 'baby-potato'}                                    # w
 CUT = r'chopped|sliced|diced|grated|shredded|crumbled|mashed|ground|cubes|halves|packed'
 PART = r'\b(cloves?|slices?|stalks?|fillets?|lea(?:f|ves)|wedges?|florets?|ribs?|halves|half|pieces?|segments?|strips?|cubes?|juiced|juice|zest|peel|rind)\b'
 NOT_ONE = re.compile(r'(?:can|tin|pack|package|packet|bag|box|jar|bottle|bunch|handful|head|stick|pinch|dash|sprig|piece|inch|cm|strip|cube|part|drop|glass|bowl|scoop|block|sheet|bulb|knob|spoon|ladle|envelope|container|carton|cup)')
+BIRDS = {'chicken', 'turkey', 'duck', 'goose'}
+PARTS = r'(?i)\b(?:breasts?|thighs?|legs?|wings?|drumsticks?|borst\w*|dij\w*|poten|bouten|vleugels?)\b'
+DUTCH_CAN = re.compile(r'(?i)\bblik')
+IN_WATER = {'corn', 'pea', 'mushroom', 'cherry', 'olive', 'black-olive', 'green-olive', 'pineapple', 'canned-pineapple'}
 ONE_CAN = re.compile(r'(?i)^\W*(?:1|one|een)?\s*(?:can|tin|blik|blikje)\b')
 UNSURE = object()                                              # "2 cans (400 g)": each, or together?
 
 
 def grams(k, ingredient, line):
     """-> Weight, or None when we do not know. Of "2-3 onions" it takes the 2. A weight in the recipe always wins."""
-    line = dutch.amount(tidy(line))
+    written, line = line, dutch.amount(tidy(line))
     said = said_weight(line)
     if said: return None if said is UNSURE else said
+    if ingredient in BIRDS and re.search(PARTS, line): return None               # a chicken breast does not weigh a chicken
     first = re.match(r'\s*' + NUMBER + RANGE + r'\s*([a-zA-Z]+)?', line)
     if not first: return None
     n, word = number(first), first[9] or ''
     known = {u: (g, f'"{food}", {k.sources[source][0]}') for u, g, food, source in k.portions(ingredient)}
     unit = word.lower() if word.lower() in VOLUME else word.lower().rstrip('s')
     if unit in VOLUME: return by_volume(ingredient, n, word, unit, known, line)
-    if unit in ('can', 'tin'): return times(n, word, known.get('can drained') or known.get('can') or can_size(k, ingredient))
+    if unit in ('can', 'tin'): return times(n, word, known.get('can drained') or known.get('can') or can_size(k, ingredient, written))
     part = re.search(PART, re.split(r'[,(]', line)[0].lower())
     if part: return by_part(n, part[1], known)
     return None if NOT_ONE.match(unit) or n >= MOST or ingredient in OWN_SIZE else by_piece(n, unit, known)
@@ -63,17 +68,22 @@ def grams(k, ingredient, line):
 
 @functools.lru_cache(maxsize=1)
 def can_sizes(k):
-    """{ingredient: [grams]}: how big a can is, in the recipes that say it, such as "1 can (14 oz) black beans" """
+    """{(language, ingredient): [grams]}: how big a can is, in the recipes that say it, such as "1 can (14 oz) black beans" """
     out = collections.defaultdict(list)
     for text, i in k.plain_lines():
         if ONE_CAN.match(text) and (said := said_weight(dutch.amount(tidy(text)))) and said is not UNSURE:
-            out[i].append(said.grams)
+            out['nl' if DUTCH_CAN.search(text) else 'en', i].append(said.grams)
     return out
 
 
-def can_size(k, ingredient):
-    """-> (grams, why) or None. The middle one of at least three, or two that say about the same."""
-    some = sorted(can_sizes(k).get(ingredient, ()))
+def can_size(k, ingredient, line=''):
+    """-> (grams, why) or None. The middle one of at least three, or two that say about the same. Dutch cans apart: ours of tomato paste is 70 g, theirs 170 g.
+
+    Not for beans, fish and other things in water: the can weighs more than what you eat.
+    """
+    if k.group[ingredient] in ('plant protein and pulse', 'fish') or ingredient in IN_WATER or re.search(r'(?i)\bdrained|uitgelekt', line):
+        return None
+    some = sorted(can_sizes(k).get(('nl' if DUTCH_CAN.search(line) else 'en', ingredient), ()))
     if len(some) < 2 or len(some) == 2 and some[1] > some[0] * 1.15:
         return None
     return some[(len(some) - 1) // 2], f'the usual can of {k.names[ingredient]} in {len(some)} of our recipes'

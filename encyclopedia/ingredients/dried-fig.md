@@ -6,6 +6,10 @@
 
 decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Figs, dried"); piece: about 20 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Figs, dried").
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 3 recipes with dried fig have it, 12.3 times as often as by chance

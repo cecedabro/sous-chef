@@ -55,12 +55,9 @@ Cocoa powder, no added sugars, powder, instant (as-sold; same food).
 | Fibre | 29.5 g |
 | Salt | 0.11 g |
 | Calcium | 140 mg |
-| Iron | 48.5 mg |
 | Magnesium | 500 mg |
 | Potassium | 3900 mg |
 | Zinc | 6.4 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.076 mg |
 | Vitamin B2 (riboflavin) | 0.12 mg |
@@ -69,7 +66,6 @@ Cocoa powder, no added sugars, powder, instant (as-sold; same food).
 | Folate (vitamin B11) | 107 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
-| Vitamin D | 2.73 µg |
 | Vitamin E | 0.61 mg |
 | Vitamin K1 | 3.9 µg |
 

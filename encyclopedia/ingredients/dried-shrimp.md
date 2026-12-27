@@ -15,6 +15,7 @@ Dried shrimp used as seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Dried_
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains crustacean
+- allergen: may contain sulphite
 
 ## Goes with
 

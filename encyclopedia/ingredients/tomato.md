@@ -82,8 +82,6 @@ Tomato, raw (average) (raw; same food).
 | Magnesium | 7.49 mg |
 | Potassium | 225 mg |
 | Zinc | 0.092 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 72.9 µg |
 | Vitamin B2 (riboflavin) | 0.0065 mg |
 | Vitamin B3 (niacin) | 0.51 mg |

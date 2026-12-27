@@ -10,9 +10,14 @@ Piece of sautéed or rebaked bread, often cubed and seasoned, added to salads, s
 
 decilitre: about 12.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Croutons, plain").
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
 ## Safety
 
 - allergen: contains gluten
+- allergen: may contain milk
 
 ## Goes with
 

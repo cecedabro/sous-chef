@@ -6,6 +6,10 @@
 
 Type of food. [Wikipedia](https://en.wikipedia.org/wiki/Dried_cherry) · [Wikidata Q955945](https://www.wikidata.org/wiki/Q955945)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

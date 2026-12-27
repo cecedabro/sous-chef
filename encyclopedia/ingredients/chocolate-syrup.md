@@ -18,6 +18,8 @@ tablespoon: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Safety
 
 - allergen: may contain milk
+- allergen: may contain nut
+- allergen: may contain soy
 
 ## Goes with
 

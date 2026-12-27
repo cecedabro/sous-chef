@@ -11,8 +11,15 @@ from engine.matching import key, words
 from .cards import ROOT
 
 FOLDER = ROOT/'catalogue/cuisines'
-NOT_FOOD_HERE = {'date', 'savory', 'water', 'ice', 'spirit', 'mace', 'season', 'sprinkles', 'date-syrup', 'pale-ale'}      # in an article these are mostly another word: "to date", "savory dishes"
-NOT_HERE = {('thai', 'yam')}                               # a yam is a salad in Thailand
+NOT_FOOD_HERE = {'date', 'savory', 'water', 'ice', 'spirit', 'mace', 'season', 'sprinkles', 'date-syrup', 'pale-ale', 'steak-sauce', 'shortening', 'mixed-salad-greens', 'mixed-vegetables',
+                 'mixed-meat', 'mixed-fruit', 'sourdough-starter', 'vanilla-extract', 'sweetener'}      # in an article these are mostly another word: "to date", "savory dishes"
+# (cuisine, ingredient): read in the article, and there it is something else. A yam is a salad in Thailand, and a Spanish tortilla an omelette
+NOT_HERE = {(c, i) for i, some in {
+    'yam': 'thai', 'flour-tortilla': 'spanish mexican guatemalan costa-rican chilean', 'port': 'malagasy', 'pangasius': 'polish', 'vacherin': 'french', 'truffle': 'brazilian', 'masa-harina': 'nigerian',
+    'bison': 'nepalese', 'garlic-mustard': 'senegalese', 'goose': 'new-zealand', 'sorrel': 'jamaican', 'taro-leaf': 'jamaican', 'molasses': 'sri-lankan', 'peppermint': 'south-african', 'arrowroot': 'kenyan',
+    'pork': 'saudi-arabian', 'wild-boar': 'irish mongolian', 'colatura': 'moroccan jewish', 'ouzo': 'iraqi', 'injera': 'somali', 'sambal': 'thai', 'beef-tallow': 'icelandic', 'lactic-acid': 'icelandic',
+    'nougat': 'austrian', 'stout': 'croatian', 'whisky': 'sudanese', 'wine': 'sudanese', 'shark': 'chinese', 'cacao-powder': 'mexican', 'caramel': 'scottish', 'canned-pineapple': 'australian'}.items() for c in some.split()}
+NOT_EATEN = re.compile(r'(?i)forbid|forbad|prohibit|\bban(?:s|ned)?\b|haram|taboo|not (?:eaten|consum\w+|eat|allowed)|do not eat|abstain|illegal|\bRomans?\b')      # named because it is not eaten, or not here
 LONGEST = 4                                                 # words in one name
 
 
@@ -20,6 +27,8 @@ def food_words(text):
     """The text without the header, the titles, the source lines, and names of people and places: Turkey is a country here"""
     text = re.sub(r'(?s)^---.*?\n---', '', text)
     text = re.sub(r'(?m)^(?:#|Source:).*$', ' ', text)
+    text = re.sub(r'(?m)^.*\]\([^)]*recipes/[^)]*\.md\).*$', ' ', text.replace('ł', 'l'))      # a list of our own recipes says nothing
+    text = ' '.join(s for s in re.split(r'(?<=[.!?])\s+|\n', text) if not NOT_EATEN.search(s))
     return words(re.sub(r"(?<=[a-z,;:)'’] )[A-Z][\w-]+", ' ', text))
 
 

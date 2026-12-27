@@ -14,6 +14,7 @@ Type of cake. [Wikipedia](https://en.wikipedia.org/wiki/Sponge_cake) · [Nederla
 
 - allergen: contains egg
 - allergen: contains gluten
+- allergen: may contain milk
 
 ## Goes with
 

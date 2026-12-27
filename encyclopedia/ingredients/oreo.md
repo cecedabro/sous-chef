@@ -14,6 +14,7 @@ Sandwich cookie made by Mondelez. [Wikipedia](https://en.wikipedia.org/wiki/Oreo
 
 - allergen: contains gluten
 - allergen: may contain milk
+- allergen: may contain soy
 
 ## Nutrition per 100 g
 

@@ -63,8 +63,6 @@ Apricot, pitted, raw (raw; same food).
 | Magnesium | 8.4 mg |
 | Potassium | 260 mg |
 | Zinc | 0.09 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 196 µg |
 | Vitamin B1 (thiamin) | 0.03 mg |
 | Vitamin B2 (riboflavin) | 0.013 mg |

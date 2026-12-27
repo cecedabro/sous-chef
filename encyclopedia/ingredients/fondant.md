@@ -6,6 +6,14 @@
 
 Mixture of sugar and water used as a confection, filling, or icing. [Wikipedia](https://en.wikipedia.org/wiki/Fondant) · [Wikidata Q4230499](https://www.wikidata.org/wiki/Q4230499)
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
+## Safety
+
+- allergen: may contain egg
+
 ## Nutrition per 100 g
 
 Icing, fondant, homemade (as-sold; same food).

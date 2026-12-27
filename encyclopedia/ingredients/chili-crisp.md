@@ -8,7 +8,9 @@ Spicy condiment based on chili peppers and garlic. [Wikipedia](https://en.wikipe
 
 ## Safety
 
+- allergen: may contain gluten
 - allergen: may contain peanut
+- allergen: may contain sesame
 - allergen: may contain soy
 
 ## Nutrition per 100 g

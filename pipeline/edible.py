@@ -10,6 +10,8 @@ import statistics
 
 from .cards import LINKS
 
+NOT_AS_WE_BUY_IT = {'duck', 'sea-bass', 'pork-belly'}       # duck without its skin and fat, a sea bass that is cleaned already, belly that is sold without bones here
+
 AGREE = .1                                                  # the nutrients may differ this much, else the two foods are not the same
 COUNT = ('water', 'protein', 'potassium', 'carbohydrate', 'energy-kcal')
 LEAST = {'water': 10, 'protein': 1, 'potassium': 50, 'carbohydrate': 2, 'energy-kcal': 20}           # below this, rounding decides the answer
@@ -52,5 +54,6 @@ def read(foods, links):
         raise SystemExit(f'data/links/edible.csv: {", ".join(sorted(lost))} gives no share. Does the British table have the same food with its peel or bone?')
     for away, part, whole, bare in found:
         for i in {*links.get(bare.code, ()), *by_hand.get(bare.code, ())}:
-            out[i].append((away, part, whole.code, bare.code))
+            if i not in NOT_AS_WE_BUY_IT:
+                out[i].append((away, part, whole.code, bare.code))
     return [(i, *sorted(some, key=lambda x: (len(x[0]), x[2]))[0]) for i, some in sorted(out.items())]

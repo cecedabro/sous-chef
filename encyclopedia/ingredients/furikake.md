@@ -14,6 +14,7 @@ Japanese seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Furikake) · [Wiki
 ## Safety
 
 - allergen: may contain fish
+- allergen: may contain gluten
 - allergen: may contain sesame
 - allergen: may contain soy
 

@@ -8,6 +8,7 @@ Mexican sauces containing a fruit, chili pepper, nuts, and such spices as black 
 
 ## Safety
 
+- allergen: may contain gluten
 - allergen: may contain nut
 - allergen: may contain peanut
 - allergen: may contain sesame

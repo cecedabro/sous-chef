@@ -37,7 +37,6 @@ Lemon sole, raw (raw; same food).
 | Magnesium | 17 mg |
 | Potassium | 230 mg |
 | Zinc | 0.45 mg |
-| Iodine | 94 µg |
 | Selenium | 75.3 µg |
 | Vitamin B1 (thiamin) | 0.09 mg |
 | Vitamin B2 (riboflavin) | 0.08 mg |

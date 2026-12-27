@@ -14,6 +14,9 @@ High-quality chocolate that contains a higher percentage of cocoa butter than ba
 
 - allergen: may contain milk
 - allergen: may contain soy
+- allergen: may contain gluten
+- allergen: may contain nut
+- allergen: may contain peanut
 
 ## Nutrition per 100 g
 

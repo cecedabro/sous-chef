@@ -6,6 +6,12 @@
 
 Spice mixture in Ethiopia and Eritrea. [Wikipedia](https://en.wikipedia.org/wiki/Berbere) · [Nederlands](https://nl.wikipedia.org/wiki/Berbere) · [Wikidata Q818763](https://www.wikidata.org/wiki/Q818763)
 
+## Safety
+
+- allergen: may contain celery
+- allergen: may contain gluten
+- allergen: may contain mustard
+
 ## Goes with
 
 - **[cilantro](../ingredients/cilantro.md)**: 19 of our 22 recipes with berbere have it, 15.3 times as often as by chance

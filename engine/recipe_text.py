@@ -60,7 +60,7 @@ def read_warnings(text):
 
 def servings(text):
     """'6–8' -> 6. None when the recipe does not say how many people it is for."""
-    m = re.match(r'(?i)\s*(?:±|ongeveer|circa|ca\.?|minimaal|voor|about)?\s*(\d+)(?:\s*(?:[–-]|à|á|a|tot|of)\s*\d+)?\s*(?:servings?|persons?|people|portions?|personen|persoon|pers\.?|porties?)?\s*$', text or '')
+    m = re.match(r'(?i)\s*(?:±|ongeveer|circa|ca\.?|minimaal|voor|about|serves)?\s*(\d+)(?:\s*(?:[–-]|à|á|a|tot|of)\s*\d+)?\s*(?:servings?|persons?|people|portions?|personen|persoon|pers\.?|porties?)?\s*$', text or '')
     return int(m[1]) or None if m else None
 
 

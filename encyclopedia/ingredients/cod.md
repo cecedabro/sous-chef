@@ -59,7 +59,6 @@ Cod, raw (raw; same food).
 | Potassium | 357 mg |
 | Zinc | 0.39 mg |
 | Iodine | 101 µg |
-| Selenium | 136 µg |
 | Vitamin A | 1 µg |
 | Vitamin B1 (thiamin) | below 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.049 mg |

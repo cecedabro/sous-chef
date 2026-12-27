@@ -32,8 +32,6 @@ Herring, pickled, drained (as-sold; same food).
 | Salt | 3 g |
 | Calcium | 27 mg |
 | Iron | 0.7 mg |
-| Magnesium | 25 mg |
-| Potassium | 327 mg |
 | Zinc | 0.4 mg |
 | Iodine | 10 µg |
 | Selenium | 30 µg |
@@ -41,7 +39,6 @@ Herring, pickled, drained (as-sold; same food).
 | Vitamin B1 (thiamin) | 0.03 mg |
 | Vitamin B2 (riboflavin) | 0.18 mg |
 | Vitamin B3 (niacin) | 2.4 mg |
-| Vitamin B6 | 0.31 mg |
 | Folate (vitamin B11) | 7 µg |
 | Vitamin B12 | 5.3 µg |
 | Vitamin C | 1 mg |

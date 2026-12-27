@@ -54,7 +54,6 @@ White cabbage, raw (raw; same food).
 | Magnesium | 11 mg |
 | Potassium | 240 mg |
 | Zinc | 0.16 mg |
-| Iodine | below 20 µg |
 | Selenium | 20 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.04 mg |

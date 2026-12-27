@@ -10,6 +10,18 @@ Confection made with sugar. [Wikipedia](https://en.wikipedia.org/wiki/Candy) · 
 
 piece: about 6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Candies, hard"); piece small: about 3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Candies, hard").
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
+## Safety
+
+- allergen: may contain egg
+- allergen: may contain gluten
+- allergen: may contain milk
+- allergen: may contain nut
+- allergen: may contain soy
+
 ## Nutrition per 100 g
 
 Hard candy (as-sold; same food).

@@ -15,6 +15,10 @@ decilitre: about 37.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Nutrition per 100 g
 
 Goji berry, dried (as-sold; same food).

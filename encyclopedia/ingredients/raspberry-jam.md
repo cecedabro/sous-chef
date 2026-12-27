@@ -40,8 +40,6 @@ Jam, raspberry (as-sold; same food).
 | Magnesium | 9.5 mg |
 | Potassium | 100 mg |
 | Zinc | 0.12 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.019 mg |
 | Vitamin B2 (riboflavin) | 0.012 mg |

@@ -14,6 +14,7 @@ Type of Italian pasta. [Wikipedia](https://en.wikipedia.org/wiki/Gnocchi) · [Ne
 
 - allergen: may contain egg
 - allergen: contains gluten
+- allergen: may contain milk
 
 ## Goes with
 

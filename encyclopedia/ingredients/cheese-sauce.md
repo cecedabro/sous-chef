@@ -13,6 +13,7 @@ Type of sauce. [Wikipedia](https://en.wikipedia.org/wiki/Cheese_sauce) · [Neder
 
 ## Safety
 
+- allergen: may contain gluten
 - allergen: contains milk
 
 ## Nutrition per 100 g

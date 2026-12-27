@@ -6,6 +6,10 @@
 
 Mexican avocado-based dip, spread, or salad. [Wikipedia](https://en.wikipedia.org/wiki/Guacamole) · [Nederlands](https://nl.wikipedia.org/wiki/Guacamole) · [Wikidata Q207968](https://www.wikidata.org/wiki/Q207968)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[sour cream](../ingredients/sour-cream.md)**: 4 of our 6 recipes with guacamole have it, 33.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
@@ -50,16 +54,12 @@ Guacamole, prepacked (as-sold; same food).
 | Magnesium | 26.7 mg |
 | Potassium | 440 mg |
 | Zinc | 0.4 mg |
-| Iodine | 20 µg |
-| Selenium | below 5 µg |
 | Vitamin A | 9.33 µg |
 | Vitamin B1 (thiamin) | 0.094 mg |
 | Vitamin B2 (riboflavin) | 0.089 mg |
 | Vitamin B3 (niacin) | 1.45 mg |
 | Vitamin B6 | 0.36 mg |
 | Folate (vitamin B11) | 60.3 µg |
-| Vitamin C | 359 mg |
-| Vitamin D | below 0.5 µg |
 | Vitamin E | 2.4 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25620. A nutrient that is not listed is not known.

@@ -10,6 +10,11 @@ Chinese condiment. [Wikipedia](https://en.wikipedia.org/wiki/Plum_sauce) · [Wik
 
 decilitre: about 128.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sauce, plum, ready-to-serve").
 
+## Safety
+
+- allergen: may contain gluten
+- allergen: may contain soy
+
 ## Goes with
 
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes

@@ -6,6 +6,10 @@
 
 Candied citrus peel. [Wikipedia](https://en.wikipedia.org/wiki/Succade) · [Nederlands](https://nl.wikipedia.org/wiki/Sukade) · [Wikidata Q2297811](https://www.wikidata.org/wiki/Q2297811)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Nutrition per 100 g
 
 Candied fruit (as-sold; the closest food in the table).

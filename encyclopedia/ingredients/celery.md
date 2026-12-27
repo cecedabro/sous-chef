@@ -87,8 +87,6 @@ Celery stalk, raw (raw; same food).
 | Magnesium | 11 mg |
 | Potassium | 390 mg |
 | Zinc | 0.09 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 6.22 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |

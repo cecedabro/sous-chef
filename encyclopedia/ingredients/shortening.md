@@ -15,6 +15,10 @@ decilitre: about 86.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain soy
+
 ## Goes with
 
 - **[flour](../ingredients/flour.md)**: 51 of our 61 recipes with shortening have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)

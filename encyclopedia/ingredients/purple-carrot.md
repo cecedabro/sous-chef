@@ -34,7 +34,6 @@ Carrot, raw (raw; borrowed from carrot).
 | Magnesium | 13.6 mg |
 | Potassium | 274 mg |
 | Zinc | below 0.5 mg |
-| Iodine | below 20 µg |
 | Selenium | below 0.83 µg |
 | Vitamin A | 1100 µg |
 | Vitamin B1 (thiamin) | 0.05 mg |

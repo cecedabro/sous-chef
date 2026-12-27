@@ -17,7 +17,11 @@ decilitre: about 114.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Safety
 
+- allergen: may contain celery
 - allergen: may contain fish
+- allergen: may contain gluten
+- allergen: may contain mustard
+- allergen: may contain soy
 
 ## Goes with
 

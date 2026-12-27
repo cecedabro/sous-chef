@@ -13,7 +13,7 @@ baking-soda,as-sold,175040,same
 balsamic-vinegar,as-sold,172241,same
 barley-malt,as-sold,169740,close
 beef-stock,as-sold,172883,same
-bell-pepper,raw,170108,same
+bell-pepper,raw,170108,close
 bison,raw,173851,same
 bitter-melon,raw,168393,same
 bourbon,as-sold,174819,same
@@ -24,7 +24,7 @@ buttermilk,as-sold,170874,close
 cashew-butter,as-sold,170163,same
 caviar,as-sold,174188,same
 cayenne-pepper,dried,170932,same
-chana-dal,raw,173756,same
+chana-dal,raw,173756,close
 cheddar,as-sold,170899,same
 chicken-breast,raw,171077,same
 chicken-stock,as-sold,172884,same
@@ -34,7 +34,6 @@ chili-powder,dried,171319,same
 chocolate-milk,as-sold,170879,same
 chorizo,as-sold,173859,same
 coconut-cream,as-sold,170580,same
-coconut-cream,tinned,170171,same
 coconut-milk,tinned,170173,same
 coconut-water,as-sold,170174,same
 coffee-liqueur,as-sold,175097,same
@@ -96,7 +95,6 @@ meatball,as-sold,171638,close
 milkfish,raw,173675,same
 mint,raw,173475,same
 monterey-jack,as-sold,170844,same
-moong-dal,raw,174256,same
 moringa-leaf,raw,168416,same
 oat-flour,as-sold,169741,same
 onion,raw,170000,same
@@ -104,14 +102,14 @@ oolong-tea,as-sold,174120,same
 orange-juice,as-sold,169098,same
 orange-zest,raw,169103,same
 orzo,dried,168927,same
-parmesan,as-sold,171247,same
+parmesan,as-sold,171247,close
 plum-sauce,as-sold,172879,same
 powdered-sugar,as-sold,169656,same
 queso-fresco,as-sold,172223,same
 ranch-dressing,as-sold,173592,same
 red-bell-pepper,raw,170108,same
 red-chili-pepper,raw,170106,same
-red-onion,raw,170000,same
+red-onion,raw,170000,close
 red-wine,as-sold,173190,same
 red-wine-vinegar,as-sold,172240,same
 refried-beans,tinned,172438,same
@@ -202,3 +200,9 @@ soba,dried,168906,same
 soft-shell-crab,raw,174204,close
 wild-chicory,raw,169992,close
 jalapeno,tinned,170080,same
+suet,raw,170193,same
+pepper-jack,as-sold,170844,close
+aji-amarillo,raw,170106,close
+madame-jeanette,raw,170106,close
+clam-juice,as-sold,171977,same
+epazote,raw,169398,same

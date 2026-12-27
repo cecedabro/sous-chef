@@ -6,9 +6,14 @@
 
 Crunchy preparation of rolled oats, sweetened and roasted. [Wikipedia](https://en.wikipedia.org/wiki/Granola) · [Nederlands](https://nl.wikipedia.org/wiki/Granola) · [Wikidata Q119203](https://www.wikidata.org/wiki/Q119203)
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
 ## Safety
 
 - allergen: may contain gluten
+- allergen: may contain milk
 - allergen: may contain nut
 
 ## Nutrition per 100 g

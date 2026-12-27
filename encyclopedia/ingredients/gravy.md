@@ -15,6 +15,7 @@ Food sauce often made from the juices of meats. [Wikipedia](https://en.wikipedia
 - allergen: may contain celery
 - allergen: may contain gluten
 - allergen: may contain milk
+- allergen: may contain soy
 
 ## Goes with
 

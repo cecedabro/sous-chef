@@ -83,7 +83,6 @@ Onion, raw (raw; same food).
 | Magnesium | 9 mg |
 | Potassium | 190 mg |
 | Zinc | 0.23 mg |
-| Iodine | below 10 µg |
 | Selenium | 2.3 µg |
 | Vitamin A | 2.08 µg |
 | Vitamin B1 (thiamin) | below 0.05 mg |

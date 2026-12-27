@@ -26,7 +26,7 @@ piece: about 195 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Nutrition per 100 g
 
-Orange, flesh without skin, without seeds, raw (raw; borrowed from orange).
+Orange, flesh without skin, without seeds, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|

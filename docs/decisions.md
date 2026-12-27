@@ -116,6 +116,9 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 100 | 2026-12-27 | A link that the AI made is called "chosen by AI, not checked by a person". `python3 -m pipeline review` asks a person, and only that changes the label | "By hand" sounded as if somebody had looked | Proposed |
 | 101 | 2026-12-27 | Dinners alone get no judgement about fruit, whole grain and nuts | Those are eaten at breakfast and lunch, and we would nag every week | Proposed |
 | 102 | 2026-12-27 | "Zonder vlees" leaves out all meat and what is made from it, also when a word in the steps names it. Fish stays | That is what people mean. Vegetarian is a stricter filter | Proposed |
+| 103 | 2026-12-27 | A number in one food table that is more than 3 times the middle of two or more others is left out, and the rest of that profile stays | One profile comes from one table and is never mixed. Not known is better than potato as a source of selenium | Proposed |
+| 104 | 2026-12-27 | Rather an allergen too many: a product that often has it gets "may contain", also when some brands do not | Strictest rule wins. It costs a few dishes in the search | Proposed |
+| 105 | 2026-12-27 | Meat with bone counts without the bone, by the British table, unless the line says boneless | Whole chicken gave half as much protein again | Proposed |
 
 ## Where we are
 

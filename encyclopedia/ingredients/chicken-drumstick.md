@@ -41,7 +41,6 @@ Chicken, drumstick, raw (raw; same food).
 | Vitamin B3 (niacin) | 4.84 mg |
 | Vitamin B6 | 0.35 mg |
 | Folate (vitamin B11) | 3 µg |
-| Vitamin B12 | 0.53 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0.1 µg |
 | Vitamin E | 0.19 mg |

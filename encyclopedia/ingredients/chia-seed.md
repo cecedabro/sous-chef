@@ -60,7 +60,6 @@ Chia seeds (as-sold; same food).
 | Vitamin B1 (thiamin) | 0.97198 mg |
 | Vitamin B2 (riboflavin) | 0.150339 mg |
 | Vitamin B3 (niacin) | 6.37 mg |
-| Vitamin B6 | 0.43 mg |
 | Folate (vitamin B11) | 69.3 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | trace |

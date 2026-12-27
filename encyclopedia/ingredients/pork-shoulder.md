@@ -67,7 +67,6 @@ Pork, shoulder, raw (raw; same food).
 | Folate (vitamin B11) | 5 µg |
 | Vitamin B12 | 0.49 µg |
 | Vitamin C | 0.7 mg |
-| Vitamin D | 1.25 µg |
 | Vitamin E | 0.2 mg |
 | Vitamin K1 | 0 µg |
 

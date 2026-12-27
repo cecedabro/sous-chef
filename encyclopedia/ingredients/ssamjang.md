@@ -9,6 +9,7 @@ Spicy Korean paste. [Wikipedia](https://en.wikipedia.org/wiki/Ssamjang) · [Nede
 ## Safety
 
 - allergen: may contain gluten
+- allergen: may contain sesame
 - allergen: contains soy
 
 ## Nutrition per 100 g

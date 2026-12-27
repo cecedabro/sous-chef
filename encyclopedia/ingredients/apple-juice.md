@@ -50,7 +50,6 @@ Apple juice (as-sold; same food).
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.02 mg |
-| Vitamin B2 (riboflavin) | 0.2 mg |
 | Vitamin B3 (niacin) | 0.1 mg |
 | Vitamin B6 | 0.03 mg |
 | Folate (vitamin B11) | 1 µg |

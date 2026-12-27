@@ -6,6 +6,12 @@
 
 Spice mixture used in Indian cuisine. [Wikipedia](https://en.wikipedia.org/wiki/Tandoori_masala) · [Nederlands](https://nl.wikipedia.org/wiki/Tandoori_masala) · [Wikidata Q1517449](https://www.wikidata.org/wiki/Q1517449)
 
+## Safety
+
+- allergen: may contain celery
+- allergen: may contain gluten
+- allergen: may contain mustard
+
 ## Goes with
 
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes

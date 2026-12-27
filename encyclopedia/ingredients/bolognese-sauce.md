@@ -14,6 +14,8 @@ Sauce. [Wikipedia](https://en.wikipedia.org/wiki/Bolognese_sauce) · [Nederlands
 ## Safety
 
 - allergen: may contain celery
+- allergen: may contain gluten
+- allergen: may contain milk
 
 ## Nutrition per 100 g
 

@@ -45,36 +45,36 @@ Raw, hard fat of cows or sheep, found around the loins and kidneys. [Wikipedia](
 
 ## Nutrition per 100 g
 
-Suet, shredded (as-sold; same food).
+Beef, variety meats and by-products, suet, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 826 kcal |
-| Protein | trace |
-| Fat | 86.7 g |
-| Saturated fat | 49.9 g |
-| Carbohydrate | 12.1 g |
-| Sugars | 0.2 g |
-| Salt | 0 g (calculated) |
-| Calcium | trace |
-| Iron | trace |
-| Magnesium | trace |
-| Potassium | trace |
-| Zinc | trace |
-| Iodine | 5 µg |
-| Selenium | trace |
-| Vitamin A | 64 µg |
-| Vitamin B1 (thiamin) | trace |
-| Vitamin B2 (riboflavin) | trace |
-| Vitamin B3 (niacin) | trace |
-| Vitamin B6 | trace |
-| Folate (vitamin B11) | trace |
-| Vitamin B12 | trace |
+| Energy | 854 kcal |
+| Protein | 1.5 g |
+| Fat | 94 g |
+| Saturated fat | 52.3 g |
+| Carbohydrate | 0 g (calculated) |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.0175 g (calculated) |
+| Calcium | 2 mg |
+| Iron | 0.17 mg |
+| Magnesium | 1 mg |
+| Potassium | 16 mg |
+| Zinc | 0.22 mg |
+| Selenium | 0.2 µg |
+| Vitamin A | 0 µg (calculated) |
+| Vitamin B1 (thiamin) | 0.007 mg |
+| Vitamin B2 (riboflavin) | 0.013 mg |
+| Vitamin B3 (niacin) | 0.259 mg |
+| Vitamin B6 | 0.03 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0.27 µg |
 | Vitamin C | 0 mg |
-| Vitamin D | trace |
 | Vitamin E | 1.5 mg |
+| Vitamin K1 | 3.6 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-011. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170193. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

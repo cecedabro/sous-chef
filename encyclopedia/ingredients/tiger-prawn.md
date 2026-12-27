@@ -19,6 +19,7 @@ piece: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains crustacean
+- allergen: may contain sulphite
 - Tiger prawn: cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 
 ## Goes with

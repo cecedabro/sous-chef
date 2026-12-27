@@ -11,6 +11,7 @@
 
 - allergen: contains crustacean
 - allergen: may contain celery
+- allergen: may contain gluten
 
 ## Goes with
 

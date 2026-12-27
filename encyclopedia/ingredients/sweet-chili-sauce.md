@@ -10,6 +10,18 @@ Thai condiment made with chilies, rice wine vinegar and some sweetening ingredie
 
 tablespoon: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chili sauce, sweet").
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+- vegetarian: maybe (our own allergen list and food groups, not checked by a person)
+
+## Safety
+
+- allergen: may contain fish
+- allergen: may contain gluten
+- allergen: may contain soy
+- allergen: may contain sulphite
+
 ## Nutrition per 100 g
 
 Chili sauce, sweet (as-sold; same food).

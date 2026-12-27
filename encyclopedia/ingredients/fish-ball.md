@@ -18,9 +18,11 @@ piece: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
+- allergen: may contain crustacean
 - allergen: may contain egg
 - allergen: contains fish
 - allergen: may contain gluten
+- allergen: may contain soy
 
 ## Nutrition per 100 g
 

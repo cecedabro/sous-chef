@@ -48,9 +48,7 @@ Gorgonzola cheese, from cow's milk (as-sold; same food).
 | Iodine | 70 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 300 µg |
-| Vitamin B1 (thiamin) | 0.07 mg |
 | Vitamin B2 (riboflavin) | 0.32 mg |
-| Vitamin B3 (niacin) | 2.93 mg |
 | Vitamin B6 | 0.13 mg |
 | Folate (vitamin B11) | 41.2 µg |
 | Vitamin B12 | 0.73 µg |

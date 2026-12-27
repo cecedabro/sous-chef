@@ -18,6 +18,7 @@ Dish made from ground meat rolled into a small ball-like form. [Wikipedia](https
 - allergen: may contain egg
 - allergen: may contain gluten
 - allergen: may contain milk
+- allergen: may contain soy
 
 ## Goes with
 

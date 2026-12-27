@@ -46,7 +46,6 @@ Liver, pork, raw (raw; same food).
 | Folate (vitamin B11) | 212 µg |
 | Vitamin B12 | 26 µg |
 | Vitamin C | 25.3 mg |
-| Vitamin D | 1.05 µg |
 | Vitamin E | 0.4 mg |
 | Vitamin K1 | 10.5 µg |
 

@@ -6,6 +6,12 @@
 
 Canadian food. [Wikipedia](https://en.wikipedia.org/wiki/Montreal_steak_seasoning) · [Wikidata Q6906380](https://www.wikidata.org/wiki/Q6906380)
 
+## Safety
+
+- allergen: may contain celery
+- allergen: may contain gluten
+- allergen: may contain mustard
+
 ## Goes with
 
 - **[olive oil](../ingredients/olive-oil.md)**: 4 of our 4 recipes with montreal steak seasoning have it, 6.7 times as often as by chance

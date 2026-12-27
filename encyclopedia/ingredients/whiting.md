@@ -47,7 +47,6 @@ Whiting, raw (raw; same food).
 | Folate (vitamin B11) | 13 µg |
 | Vitamin B12 | 1.33 µg |
 | Vitamin C | 0 mg |
-| Vitamin D | 4.11 µg |
 | Vitamin E | 0.46 mg |
 | Vitamin K1 | 0.1 µg |
 

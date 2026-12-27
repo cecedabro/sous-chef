@@ -78,7 +78,6 @@ Sugar, white (as-sold; same food).
 | Potassium | 13.5 mg |
 | Zinc | 0.02 mg |
 | Iodine | 0.3 µg |
-| Selenium | below 10 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0.019 mg |

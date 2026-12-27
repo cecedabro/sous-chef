@@ -31,7 +31,7 @@ tablespoon: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Nutrition per 100 g
 
-Frosting (as-sold; same food).
+Frosting (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|

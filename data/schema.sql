@@ -117,6 +117,11 @@ CREATE TABLE nutrition_link (
   match TEXT NOT NULL CHECK (match IN ('same','close')),
   how TEXT NOT NULL CHECK (how IN ('hand','checked','name')),         -- hand: data/links/<table>.csv, chosen by the AI. checked: the same, and a person called it right (pipeline/review.py). name: found by pipeline/link.py
   PRIMARY KEY (ingredient_id, state, code));
+-- One number of a table that stands alone against the other tables (pipeline/outliers.py). The app leaves it out: not known.
+CREATE TABLE outlier (
+  ingredient_id TEXT NOT NULL REFERENCES ingredient(id), state TEXT NOT NULL, code TEXT NOT NULL REFERENCES nutrition_food(code), nutrient TEXT NOT NULL REFERENCES nutrient(id),
+  amount REAL NOT NULL, middle REAL NOT NULL, others INTEGER NOT NULL,       -- what this table says, the middle of the others, and how many others
+  PRIMARY KEY (ingredient_id, code, nutrient));
 -- What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 CREATE TABLE portion (
   ingredient_id TEXT NOT NULL REFERENCES ingredient(id), unit TEXT NOT NULL, grams REAL NOT NULL CHECK (grams > 0), code TEXT NOT NULL REFERENCES nutrition_food(code),

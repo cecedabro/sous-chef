@@ -46,7 +46,6 @@ Chicken, skin, raw (raw; same food).
 | Vitamin B12 | 0.4 µg |
 | Vitamin C | 2 mg |
 | Vitamin D | 1.7 µg |
-| Vitamin E | 2.1 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.390. A nutrient that is not listed is not known.
 

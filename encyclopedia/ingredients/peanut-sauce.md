@@ -6,9 +6,17 @@
 
 Family of Indonesian seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Peanut_sauce) · [Nederlands](https://nl.wikipedia.org/wiki/Pindasaus) · [Wikidata Q2480049](https://www.wikidata.org/wiki/Q2480049)
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+- vegetarian: maybe (our own allergen list and food groups, not checked by a person)
+
 ## Safety
 
+- allergen: may contain crustacean
+- allergen: may contain gluten
 - allergen: contains peanut
+- allergen: may contain sesame
 - allergen: may contain soy
 
 ## Goes with

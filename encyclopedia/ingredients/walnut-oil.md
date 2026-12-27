@@ -51,7 +51,6 @@ Walnut oil (as-sold; same food).
 | Potassium | 0 mg |
 | Zinc | 0 mg |
 | Iodine | 0.8 µg |
-| Selenium | below 5 µg |
 | Vitamin A | 0.00033 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |

@@ -56,7 +56,6 @@ Pear, flesh and skin, raw (raw; same food).
 | Potassium | 132 mg |
 | Zinc | 0.097 mg |
 | Iodine | 0.88 µg |
-| Selenium | below 10 µg |
 | Vitamin A | 1.17 µg |
 | Vitamin B1 (thiamin) | 0.012 mg |
 | Vitamin B2 (riboflavin) | 0.026 mg |

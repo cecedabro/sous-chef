@@ -35,7 +35,6 @@ Jerusalem artichoke, raw (raw; same food).
 | Fibre | 1.6 g |
 | Salt | 0.01 g |
 | Calcium | 14 mg |
-| Iron | 3.4 mg |
 | Magnesium | 17 mg |
 | Potassium | 429 mg |
 | Zinc | 0.12 mg |

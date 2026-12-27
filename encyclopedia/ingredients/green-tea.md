@@ -36,8 +36,6 @@ Green tea, brewed, no added sugars (as-sold; same food).
 | Magnesium | 3.49 mg |
 | Potassium | 53.8 mg |
 | Zinc | below 0.05 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |

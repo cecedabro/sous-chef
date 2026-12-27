@@ -9,6 +9,7 @@ Alcoholic beverage made from honey. [Wikipedia](https://en.wikipedia.org/wiki/Me
 ## Safety
 
 - Pregnant? No alcohol ([Voedingscentrum](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf))
+- allergen: may contain sulphite
 
 ## Nutrition per 100 g
 

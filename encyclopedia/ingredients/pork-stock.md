@@ -10,6 +10,7 @@
 ## Safety
 
 - allergen: may contain celery
+- allergen: may contain gluten
 
 ## Goes with
 
@@ -17,7 +18,7 @@
 
 ## Nutrition per 100 g
 
-Broth or stock, meat and vegetables, dehydrated and reconstituted (as-sold; borrowed from stock).
+Broth or stock, meat and vegetables, dehydrated and reconstituted (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|

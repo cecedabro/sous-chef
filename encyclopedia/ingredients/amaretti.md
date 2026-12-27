@@ -9,6 +9,7 @@
 ## Safety
 
 - allergen: contains egg
+- allergen: may contain gluten
 - allergen: contains nut
 
 ## Nutrition per 100 g

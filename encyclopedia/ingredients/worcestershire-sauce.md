@@ -19,6 +19,7 @@ decilitre: about 122 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 - allergen: contains fish
 - allergen: may contain gluten
+- allergen: may contain soy
 
 ## Goes with
 

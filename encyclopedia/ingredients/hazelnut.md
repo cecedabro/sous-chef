@@ -65,8 +65,6 @@ Hazelnut, no added salt (as-sold; same food).
 | Magnesium | 160 mg |
 | Potassium | 860 mg |
 | Zinc | 2.3 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 1.33 µg |
 | Vitamin B1 (thiamin) | 0.35 mg |
 | Vitamin B2 (riboflavin) | 0.088 mg |

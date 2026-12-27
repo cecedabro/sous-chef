@@ -2,6 +2,14 @@
 
 *boteraroma*, baking and sweet. 
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
+## Safety
+
+- allergen: may contain milk
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.

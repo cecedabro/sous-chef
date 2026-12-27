@@ -10,6 +10,18 @@ Hot sauce. [Wikipedia](https://en.wikipedia.org/wiki/Sriracha) · [Nederlands](h
 
 decilitre: about 131.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sauce, hot chile, sriracha").
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+- vegetarian: maybe (our own allergen list and food groups, not checked by a person)
+
+## Safety
+
+- allergen: may contain fish
+- allergen: may contain gluten
+- allergen: may contain soy
+- allergen: may contain sulphite
+
 ## Nutrition per 100 g
 
 Sauce, hot chile, sriracha (as-sold; same food).

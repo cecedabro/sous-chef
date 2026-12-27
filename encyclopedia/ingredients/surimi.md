@@ -17,6 +17,9 @@ Meat paste, usually made from fish. [Wikipedia](https://en.wikipedia.org/wiki/Su
 - allergen: may contain crustacean
 - allergen: may contain egg
 - allergen: contains fish
+- allergen: may contain gluten
+- allergen: may contain mollusc
+- allergen: may contain soy
 
 ## Goes with
 
@@ -60,7 +63,6 @@ Surimi (as-sold; same food).
 | Calcium | 8 mg |
 | Iron | 0.1 mg |
 | Magnesium | 21 mg |
-| Potassium | 290 mg |
 | Zinc | 0.3 mg |
 | Iodine | 0 µg |
 | Selenium | 0 µg |
@@ -72,7 +74,6 @@ Surimi (as-sold; same food).
 | Folate (vitamin B11) | 4 µg |
 | Vitamin B12 | 0.1 µg |
 | Vitamin C | 0 mg |
-| Vitamin D | 2 µg |
 | Vitamin E | 0.4 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.366. A nutrient that is not listed is not known.

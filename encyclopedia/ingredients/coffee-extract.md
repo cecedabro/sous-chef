@@ -14,7 +14,38 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Coffee, powder, instant (dried; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 291 kcal |
+| Protein | 18.5 g |
+| Fat | 1.1 g |
+| Saturated fat | 0.2 g |
+| Carbohydrate | 41.9 g |
+| Sugars | 0 g |
+| Fibre | 20 g |
+| Salt | 0.2 g |
+| Calcium | 148 mg |
+| Iron | 4.75 mg |
+| Magnesium | 391 mg |
+| Potassium | 3710 mg |
+| Zinc | 0.67 mg |
+| Iodine | 0.5 µg |
+| Selenium | 10.7 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.024 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 26.4 mg |
+| Vitamin B6 | 0.026 mg |
+| Folate (vitamin B11) | 12 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 1.9 µg |
+
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18005. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

@@ -11,6 +11,12 @@ Seasoning made from granulated lemon zest and cracked black peppercorns. [Wikipe
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain celery
+- allergen: may contain gluten
+- allergen: may contain mustard
+
 ## Goes with
 
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 12 of our 17 recipes with lemon pepper have it, 13.1 times as often as by chance

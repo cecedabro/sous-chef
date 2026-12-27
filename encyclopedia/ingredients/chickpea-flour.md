@@ -55,7 +55,6 @@ Chick pea flour (as-sold; same food).
 | Fat | 6.69 g |
 | Saturated fat | 0.69 g |
 | Carbohydrate | 47 g |
-| Sugars | 10.9 g |
 | Fibre | 10.8 g |
 | Salt | 0.16 g |
 | Calcium | 45 mg |

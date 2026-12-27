@@ -59,7 +59,6 @@ Pumpkin, raw (raw; same food).
 | Fibre | 0.5 g |
 | Salt | 0.0025 g |
 | Calcium | 20.5 mg |
-| Iron | 0.85 mg |
 | Magnesium | 12 mg |
 | Potassium | 271 mg |
 | Zinc | 0.24 mg |

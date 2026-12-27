@@ -17,6 +17,7 @@ decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Safety
 
+- allergen: may contain egg
 - allergen: contains milk
 
 ## Goes with

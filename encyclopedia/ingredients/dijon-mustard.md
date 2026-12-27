@@ -45,7 +45,7 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Nutrition per 100 g
 
-Mustard (as-sold; borrowed from mustard).
+Mustard (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|

@@ -6,6 +6,18 @@
 
 Condiment prepared with chili peppers. [Wikipedia](https://en.wikipedia.org/wiki/Chili_sauce_and_paste) · [Nederlands](https://nl.wikipedia.org/wiki/Chilisaus) · [Wikidata Q5098942](https://www.wikidata.org/wiki/Q5098942)
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+- vegetarian: maybe (our own allergen list and food groups, not checked by a person)
+
+## Safety
+
+- allergen: may contain fish
+- allergen: may contain gluten
+- allergen: may contain soy
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 13 recipes with chili sauce have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)

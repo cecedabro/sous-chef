@@ -74,7 +74,6 @@ Emmental cheese, from cow's milk (as-sold; same food).
 | Folate (vitamin B11) | 20 µg |
 | Vitamin B12 | 1.84 µg |
 | Vitamin C | trace |
-| Vitamin D | 0.78 µg |
 | Vitamin E | 0.74 mg |
 | Vitamin K1 | 6.59 µg |
 

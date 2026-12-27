@@ -4,11 +4,12 @@
 
 ## Diet
 
-- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
+- allergen: may contain egg
 - allergen: contains nut
 
 ## Nutrition per 100 g

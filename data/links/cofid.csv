@@ -96,8 +96,8 @@ shiitake,dried,13-294,same
 oyster-mushroom,raw,13-293,same
 water-chestnut,raw,13-394,same
 nori,dried,13-340,same
-kombu,dried,13-339,same
-wakame,dried,13-341,same
+kombu,dried,13-339,close
+wakame,dried,13-341,close
 mixed-vegetables,cooked,13-543,same
 green-olive,tinned,14-340,same
 fried-onion,cooked,13-501,close
@@ -255,7 +255,6 @@ curry-powder,as-sold,13-876,same
 garam-masala,as-sold,13-829,same
 sesame-seed,as-sold,14-844,same
 poppy-seed,as-sold,13-849,same
-ground-beef,cooked,19-607,same
 ground-beef,raw,18-469,same
 beef-brisket,cooked,18-014,same
 beef-brisket,raw,18-012,same
@@ -281,7 +280,7 @@ rabbit,cooked,18-388,same
 rabbit,raw,18-387,same
 venison,cooked,18-491,same
 venison,raw,18-390,same
-suet,as-sold,17-011,same
+suet,as-sold,17-011,close
 lamb-chop,cooked,18-145,same
 lamb-chop,raw,18-476,same
 lamb-shoulder,cooked,18-179,same
@@ -290,7 +289,6 @@ rack-of-lamb,cooked,18-168,same
 rack-of-lamb,raw,18-166,same
 rump-steak,cooked,18-474,same
 rump-steak,raw,18-043,same
-beef-tongue,cooked,18-426,same
 beef-heart,cooked,18-399,same
 beef-heart,raw,18-398,same
 beef-liver,cooked,18-416,same
@@ -391,9 +389,7 @@ john-dory,raw,16-080,same
 redfish,raw,16-131,same
 pangasius,cooked,16-433,same
 pangasius,raw,16-382,same
-sprat,cooked,16-219,same
 sprat,raw,16-218,same
-whitebait,cooked,16-231,same
 canned-tuna,tinned,16-416,same
 canned-sardine,tinned,16-424,same
 smoked-mackerel,as-sold,16-414,same
@@ -512,7 +508,6 @@ bagel,as-sold,11-970,same
 naan,as-sold,11-973,same
 croissant,as-sold,11-988,same
 crispbread,as-sold,11-822,same
-rusk,as-sold,11-940,same
 bread-roll,as-sold,11-1006,close
 stuffing-mix,dried,17-371,same
 pizza-base,raw,11-1016,same
@@ -569,7 +564,6 @@ whole-grain-mustard,as-sold,17-365,same
 mayonnaise,as-sold,17-809,same
 barbecue-sauce,as-sold,17-705,same
 tomato-sauce,as-sold,50-1173,same
-tomato-puree,as-sold,13-531,same
 pesto,as-sold,15-838,same
 vinegar,as-sold,17-339,same
 chutney,as-sold,17-343,close
@@ -589,8 +583,6 @@ piccalilli,as-sold,17-702,same
 relish,as-sold,17-708,same
 chicken-stock,as-sold,17-681,same
 stock-cube,as-sold,17-727,close
-cream-of-mushroom-soup,tinned,17-713,same
-cream-of-chicken-soup,tinned,17-695,same
 tomato-soup,as-sold,17-636,same
 sugar,as-sold,17-063,same
 brown-sugar,as-sold,17-060,same
@@ -638,9 +630,16 @@ blackcurrant-syrup,as-sold,17-737,same
 herbal-tea,as-sold,17-172,same
 lager,as-sold,17-749,same
 cream-liqueur,as-sold,17-768,same
-custard,as-sold,12-573,same
+custard,as-sold,12-573,close
 ice,as-sold,17-377,same
 sparkling-water,as-sold,17-377,same
 water,as-sold,17-377,same
 ground-crayfish,dried,16-249,close
 mizuna,raw,13-298,close
+tomato-paste,as-sold,13-531,same
+moong-dal,dried,13-098,same
+moong-dal,cooked,13-099,same
+malt-vinegar,as-sold,17-339,close
+purple-potato,raw,13-489,close
+tikka-masala-paste,as-sold,17-720,close
+galangal,raw,13-890,close

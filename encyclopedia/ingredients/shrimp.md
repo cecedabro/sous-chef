@@ -15,6 +15,7 @@ Decapod crustaceans. [Wikipedia](https://en.wikipedia.org/wiki/Shrimp) · [Wikid
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains crustacean
+- allergen: may contain sulphite
 - Shrimp: cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 
 ## Taste
@@ -73,15 +74,12 @@ Shrimp or prawn, raw (raw; same food).
 | Fibre | 0 g |
 | Salt | 0.45 g |
 | Calcium | 84.8 mg |
-| Iron | 3.21 mg |
 | Magnesium | 49.8 mg |
 | Potassium | 278 mg |
 | Zinc | 2.81 mg |
-| Iodine | 120 µg |
 | Selenium | 34 µg |
 | Vitamin B1 (thiamin) | 0.035 mg |
 | Vitamin B2 (riboflavin) | 0.03 mg |
-| Vitamin B3 (niacin) | 3.2 mg |
 | Vitamin B6 | 0.15 mg |
 | Folate (vitamin B11) | 19 µg |
 | Vitamin B12 | 1 µg |

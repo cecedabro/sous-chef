@@ -17,7 +17,10 @@ piece: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Safety
 
+- allergen: may contain egg
 - allergen: contains gluten
+- allergen: may contain milk
+- allergen: may contain soy
 
 ## Nutrition per 100 g
 
@@ -38,8 +41,6 @@ Rusk (as-sold; same food).
 | Magnesium | 24 mg |
 | Potassium | 160 mg |
 | Zinc | 0.79 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin B1 (thiamin) | 0.12 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.7 mg |

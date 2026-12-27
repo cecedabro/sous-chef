@@ -8,12 +8,12 @@ Confection. [Wikipedia](https://en.wikipedia.org/wiki/Nougat) · [Nederlands](ht
 
 ## Diet
 
-- vegan: maybe (our own allergen list and food groups, not checked by a person)
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
-- allergen: may contain egg
-- allergen: may contain nut
+- allergen: contains egg
+- allergen: contains nut
 
 ## Nutrition per 100 g
 

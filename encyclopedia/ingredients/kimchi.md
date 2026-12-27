@@ -19,6 +19,8 @@ decilitre: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 - allergen: may contain crustacean
 - allergen: may contain fish
+- allergen: may contain sesame
+- allergen: may contain soy
 
 ## Choosing and keeping
 

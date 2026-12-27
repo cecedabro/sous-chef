@@ -87,8 +87,6 @@ Sweet pepper, red, raw (raw; same food).
 | Magnesium | 8.2 mg |
 | Potassium | 180 mg |
 | Zinc | 0.14 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 46.2 µg |
 | Vitamin B1 (thiamin) | 0.036 mg |
 | Vitamin B2 (riboflavin) | 0.11 mg |

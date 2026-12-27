@@ -69,8 +69,6 @@ Kiwi fruit, flesh without skin, with seeds, raw (raw; same food).
 | Magnesium | 12 mg |
 | Potassium | 290 mg |
 | Zinc | 0.12 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 3.17 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | 0.021 mg |

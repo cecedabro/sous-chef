@@ -15,6 +15,11 @@ decilitre: about 92 g ([Swiss Food Composition Database 7.1](../../data/sources/
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain peanut
+- allergen: may contain soy
+
 ## Goes with
 
 - **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -42,8 +47,6 @@ Grapeseed oil (as-sold; same food).
 | Magnesium | below 0.05 mg |
 | Potassium | 1.1 mg |
 | Zinc | below 0.05 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |

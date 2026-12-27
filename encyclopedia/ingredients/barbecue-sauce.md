@@ -18,7 +18,10 @@ decilitre: about 113 g ([Swiss Food Composition Database 7.1](../../data/sources
 ## Safety
 
 - allergen: may contain celery
+- allergen: may contain fish
+- allergen: may contain gluten
 - allergen: may contain mustard
+- allergen: may contain soy
 
 ## Goes with
 
@@ -60,8 +63,6 @@ Barbecue sauce, prepacked (as-sold; same food).
 | Magnesium | 12 mg |
 | Potassium | 220 mg |
 | Zinc | 0.1 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 7.26 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |

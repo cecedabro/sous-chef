@@ -10,6 +10,7 @@
 
 - allergen: contains egg
 - allergen: contains gluten
+- allergen: may contain milk
 
 ## Goes with
 

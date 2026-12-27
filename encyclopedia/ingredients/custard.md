@@ -27,38 +27,36 @@ Variety of culinary preparations based on a cooked mixture of milk or cream and 
 
 ## Nutrition per 100 g
 
-Custard, egg (as-sold; same food).
+Custard dessert, vanilla, refrigerated (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 95 kcal |
-| Protein | 5.9 g |
-| Fat | 3.4 g |
-| Saturated fat | 1.57 g |
-| Carbohydrate | 10.9 g |
-| Sugars | 10.9 g |
-| Fibre | 0 g |
-| Salt | 0.1825 g (calculated) |
-| Calcium | 130 mg |
-| Iron | 0.37 mg |
-| Magnesium | 13 mg |
-| Potassium | 186 mg |
-| Zinc | 0.7 mg |
-| Iodine | 40 µg |
-| Selenium | 5 µg |
-| Vitamin A | 45 µg |
-| Vitamin B1 (thiamin) | 0.04 mg |
-| Vitamin B2 (riboflavin) | 0.3 mg |
-| Vitamin B3 (niacin) | 0.1 mg |
-| Vitamin B6 | 0.07 mg |
-| Folate (vitamin B11) | 12 µg |
-| Vitamin B12 | 1.3 µg |
-| Vitamin C | 1 mg |
-| Vitamin D | 0.6 µg |
-| Vitamin E | 0.28 mg |
-| Vitamin K1 | trace |
+| Energy | 103 kcal |
+| Protein | 2.98 g |
+| Fat | 2.88 g |
+| Saturated fat | 1.88 g |
+| Carbohydrate | 16.2 g |
+| Sugars | 13.8 g |
+| Fibre | 0.11 g |
+| Salt | 0.12 g |
+| Calcium | 107 mg |
+| Iron | below 0.25 mg |
+| Magnesium | 10.2 mg |
+| Potassium | 165 mg |
+| Zinc | below 0.5 mg |
+| Iodine | 25.7 µg |
+| Selenium | below 2 µg |
+| Vitamin A | 62.1 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.22 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.03 mg |
+| Vitamin B12 | 0.16 µg |
+| Vitamin C | below 2 mg |
+| Vitamin D | trace |
+| Vitamin E | below 0.1 mg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-573. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 39229. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

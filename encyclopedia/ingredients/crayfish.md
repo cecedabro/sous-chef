@@ -15,6 +15,7 @@ Common name for freshwater crustaceans members of the superfamilies Astacoidea a
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 - allergen: contains crustacean
+- allergen: may contain sulphite
 - Crayfish: cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 
 ## Goes with
@@ -69,7 +70,6 @@ Crayfish, raw (raw; same food).
 | Vitamin B1 (thiamin) | 0.056 mg |
 | Vitamin B2 (riboflavin) | 0.056 mg |
 | Vitamin B3 (niacin) | 2.1 mg |
-| Vitamin B6 | 0.48 mg |
 | Folate (vitamin B11) | 26 µg |
 | Vitamin B12 | 2.2 µg |
 | Vitamin C | 1.7 mg |

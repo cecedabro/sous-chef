@@ -40,7 +40,6 @@ Blue cheese, from cow's milk (as-sold; same food).
 | Fibre | 0.063 g |
 | Salt | 1.87 g |
 | Calcium | 391 mg |
-| Iron | below 1 mg |
 | Magnesium | 17 mg |
 | Potassium | 129 mg |
 | Zinc | 2.5 mg |

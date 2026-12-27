@@ -89,7 +89,6 @@ Potato, peeled, raw (raw; same food).
 | Potassium | 421 mg |
 | Zinc | 0.35 mg |
 | Iodine | 1.74 µg |
-| Selenium | 22.9 µg |
 | Vitamin A | 0.083 µg |
 | Vitamin B1 (thiamin) | 0.08 mg |
 | Vitamin B2 (riboflavin) | 0.032 mg |

@@ -112,9 +112,9 @@ def add(app, c):
 
     def mix_of_today():
         """A spice mix with amounts, of which you miss one thing at most -> (mix, its id, what you miss) or None. Another one every day."""
-        home, some = c.finder.home(kitchen.stock()), []
+        home, avoid, some = c.finder.home(kitchen.stock()), c.finder.avoid(kitchen), []
         for x, m in c.mixes.items():
-            if len(m.items) >= 3 and all(m.items.values()) and not any(a in c.mine for i in m.items for a, _ in k.allergens(i)):
+            if len(m.items) >= 3 and all(m.items.values()) and c.for_a_jar(m) and not any(map(avoid, m.items)):
                 miss = [i for i in m.items if i not in FREE and not c.finder.at_home([i], home)]
                 if len(miss) <= 1:
                     some.append((m, x, miss))

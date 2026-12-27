@@ -32,34 +32,19 @@ piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Nutrition per 100 g
 
-Tomato, raw (average) (raw; borrowed from tomato).
+Tomato, long, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 19.2 kcal |
-| Protein | 0.6 g |
-| Fat | below 0.5 g |
-| Saturated fat | below 0.01 g |
-| Carbohydrate | 3.69 g |
-| Sugars | 3.22 g |
-| Fibre | 1.02 g |
-| Salt | below 0.013 g |
-| Calcium | 6.78 mg |
-| Iron | 0.19 mg |
-| Magnesium | 7.49 mg |
-| Potassium | 225 mg |
-| Zinc | 0.092 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
-| Vitamin A | 72.9 µg |
-| Vitamin B2 (riboflavin) | 0.0065 mg |
-| Vitamin B3 (niacin) | 0.51 mg |
-| Vitamin B6 | 0.073 mg |
-| Vitamin C | 20.1 mg |
-| Vitamin E | 0.52 mg |
-| Vitamin K1 | 1.34 µg |
+| Energy | 18.8 kcal |
+| Fat | trace |
+| Carbohydrate | 3.29 g |
+| Sugars | 3.29 g |
+| Fibre | 2.1 g |
+| Vitamin C | 16.8 mg |
+| Vitamin E | 0.54 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20385. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20345. A nutrient that is not listed is not known.
 
 ## Recipes (21)
 

@@ -24,8 +24,6 @@ Wild boar, raw (raw; same food).
 |---|---|
 | Energy | 150 kcal |
 | Protein | 21.5 g |
-| Fat | 7.14 g |
-| Saturated fat | 2.62 g |
 | Carbohydrate | 0 g |
 | Sugars | trace |
 | Fibre | 0 g |
@@ -44,7 +42,6 @@ Wild boar, raw (raw; same food).
 | Folate (vitamin B11) | 2 µg |
 | Vitamin B12 | 0.85 µg |
 | Vitamin C | 0 mg |
-| Vitamin D | 0.36 µg |
 | Vitamin E | 0.1 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 14002. A nutrient that is not listed is not known.

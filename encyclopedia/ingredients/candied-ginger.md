@@ -6,6 +6,10 @@
 
 Fresh ginger root sliced, boiled until tender, and cooked in a sugar syrup before being coated in coarse sugar. [Wikidata Q141483840](https://www.wikidata.org/wiki/Q141483840)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

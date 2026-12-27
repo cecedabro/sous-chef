@@ -53,13 +53,10 @@ Apricot, pitted, dried (dried; same food).
 | Magnesium | 41 mg |
 | Potassium | 1400 mg |
 | Zinc | 0.35 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 3.89 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 1.12 mg |
-| Vitamin B6 | 0.48 mg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |

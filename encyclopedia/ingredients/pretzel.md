@@ -6,9 +6,15 @@
 
 German baked pastry shaped into a knot. [Wikipedia](https://en.wikipedia.org/wiki/Pretzel) · [Nederlands](https://nl.wikipedia.org/wiki/Pretzel) · [Wikidata Q160525](https://www.wikidata.org/wiki/Q160525)
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
 ## Safety
 
 - allergen: contains gluten
+- allergen: may contain milk
+- allergen: may contain sesame
 
 ## Goes with
 

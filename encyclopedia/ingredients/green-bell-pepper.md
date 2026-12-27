@@ -84,7 +84,6 @@ Sweet pepper, green, raw (raw; same food).
 | Potassium | 160 mg |
 | Zinc | 0.11 mg |
 | Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 12.8 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |

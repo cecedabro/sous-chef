@@ -11,6 +11,10 @@ Sweetener produced by enzymatic modification of brown rice. [Wikipedia](https://
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain gluten
+
 ## Goes with
 
 - **[hemp seed](../ingredients/hemp-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

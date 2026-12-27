@@ -67,8 +67,6 @@ Garlic, raw (raw; same food).
 | Magnesium | 20 mg |
 | Potassium | 530 mg |
 | Zinc | 0.75 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.2 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |

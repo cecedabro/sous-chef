@@ -6,6 +6,10 @@
 
 Latin: *Berberis*. [Wikipedia](https://en.wikipedia.org/wiki/Berberis) · [Nederlands](https://nl.wikipedia.org/wiki/Berberis) · [Wikidata Q158503](https://www.wikidata.org/wiki/Q158503)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[basmati rice](../ingredients/basmati-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes

@@ -56,7 +56,6 @@ Eel, raw (raw; same food).
 | Selenium | 28.7 µg |
 | Vitamin A | 1280 µg |
 | Vitamin B1 (thiamin) | 0.17 mg |
-| Vitamin B2 (riboflavin) | 0.24 mg |
 | Vitamin B3 (niacin) | 3.16 mg |
 | Vitamin B6 | 0.21 mg |
 | Folate (vitamin B11) | 13.8 µg |

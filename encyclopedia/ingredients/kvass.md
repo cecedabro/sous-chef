@@ -8,7 +8,7 @@ Fermented cereal-based non-alcoholic or low alcoholic beverage. [Wikipedia](http
 
 ## Safety
 
-- allergen: may contain gluten
+- allergen: contains gluten
 
 ## Nutrition per 100 g
 

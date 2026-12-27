@@ -8,7 +8,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Safety
 
-- allergen: may contain gluten
+- allergen: contains gluten
 
 ## Nutrition per 100 g
 

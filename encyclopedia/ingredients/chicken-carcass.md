@@ -32,7 +32,6 @@ Chicken, meat and skin, raw (raw; borrowed from chicken).
 | Fibre | 0 g |
 | Salt | 0.15 g |
 | Calcium | 7.5 mg |
-| Iron | 3.41 mg |
 | Magnesium | 24.5 mg |
 | Potassium | 263 mg |
 | Zinc | 1.5 mg |
@@ -40,11 +39,9 @@ Chicken, meat and skin, raw (raw; borrowed from chicken).
 | Selenium | 10 µg |
 | Vitamin A | 26 µg |
 | Vitamin B1 (thiamin) | 0.17 mg |
-| Vitamin B2 (riboflavin) | 0.82 mg |
 | Vitamin B3 (niacin) | 6.68 mg |
 | Vitamin B6 | 0.71 mg |
 | Folate (vitamin B11) | 6 µg |
-| Vitamin B12 | 2.21 µg |
 | Vitamin C | 1.6 mg |
 | Vitamin D | 0.2 µg |
 | Vitamin E | 0.44 mg |

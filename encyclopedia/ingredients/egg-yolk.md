@@ -57,8 +57,6 @@ Egg yolk, raw (raw; same food).
 | Sugars | 0.56 g |
 | Fibre | 0 g |
 | Salt | 0.048 g |
-| Calcium | 50.2 mg |
-| Iron | 0.7 mg |
 | Magnesium | 1.5 mg |
 | Potassium | 43 mg |
 | Zinc | 1.1 mg |

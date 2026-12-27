@@ -15,6 +15,10 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[soy sauce](../ingredients/soy-sauce.md)**: 17 of our 26 recipes with rice vinegar have it, 21.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
@@ -58,7 +62,7 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Nutrition per 100 g
 
-Vinegar (as-sold; borrowed from vinegar).
+Vinegar (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|

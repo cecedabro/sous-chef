@@ -6,10 +6,6 @@
 
 Tomato based food. [Wikipedia](https://en.wikipedia.org/wiki/Tomato_purée) · [Nederlands](https://nl.wikipedia.org/wiki/Passata) · [Wikidata Q1114674](https://www.wikidata.org/wiki/Q1114674)
 
-## What it weighs
-
-tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato purée"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato purée").
-
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -56,37 +52,37 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Nutrition per 100 g
 
-Tomato purée (as-sold; same food).
+Tomato puree (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 84 kcal |
-| Protein | 4.8 g |
-| Fat | 0.2 g |
-| Saturated fat | 0 g |
-| Carbohydrate | 14.5 g |
-| Sugars | 14.5 g |
-| Fibre | 2 g |
-| Salt | 1 g |
-| Calcium | 45 mg |
-| Iron | 4.5 mg |
-| Magnesium | 57 mg |
-| Potassium | 1257 mg |
-| Zinc | 0.6 mg |
-| Iodine | 2 µg |
-| Selenium | 1 µg |
-| Vitamin A | 291 µg |
-| Vitamin B1 (thiamin) | 0.98 mg |
-| Vitamin B2 (riboflavin) | 0.12 mg |
-| Vitamin B3 (niacin) | 3.6 mg |
-| Vitamin B6 | 0.28 mg |
-| Folate (vitamin B11) | 39 µg |
+| Energy | 29 kcal |
+| Protein | 1.18 g |
+| Fat | 0.1 g |
+| Saturated fat | 0.02 g |
+| Carbohydrate | 3.94 g |
+| Sugars | 3.6 g |
+| Fibre | 1.81 g |
+| Salt | 0.31072 g |
+| Calcium | 17.83 mg |
+| Iron | 0.60046 mg |
+| Magnesium | 17.18 mg |
+| Potassium | 229.01 mg |
+| Zinc | 0.16578 mg |
+| Iodine | 0.54 µg |
+| Vitamin A | 87 µg |
+| Vitamin B1 (thiamin) | 0.069 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 1.38 mg |
+| Vitamin B6 | 0.153 mg |
+| Folate (vitamin B11) | 33 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 45 mg |
+| Vitamin C | 9 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 5.2 mg |
+| Vitamin E | 2.3 mg |
+| Vitamin K1 | 3.4 µg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.080. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food R161200. A nutrient that is not listed is not known.
 
 ## Recipes (26)
 

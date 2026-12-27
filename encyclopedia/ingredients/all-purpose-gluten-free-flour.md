@@ -2,6 +2,11 @@
 
 *glutenvrij meel*, grain, pasta and bread. 
 
+## Safety
+
+- allergen: may contain lupin
+- allergen: may contain soy
+
 ## Goes with
 
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes

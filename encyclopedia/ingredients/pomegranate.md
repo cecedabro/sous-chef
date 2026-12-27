@@ -50,8 +50,6 @@ Pomegranate, flesh without skin, with seeds, raw (raw; same food).
 | Magnesium | 12 mg |
 | Potassium | 230 mg |
 | Zinc | 0.22 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 1.01 µg |
 | Vitamin B1 (thiamin) | 0.054 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |

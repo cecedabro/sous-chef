@@ -13,8 +13,10 @@ Dehydrated broth or stock formed into a small cube. [Wikipedia](https://en.wikip
 ## Safety
 
 - allergen: may contain celery
+- allergen: may contain egg
 - allergen: may contain gluten
 - allergen: may contain milk
+- allergen: may contain soy
 
 ## Goes with
 

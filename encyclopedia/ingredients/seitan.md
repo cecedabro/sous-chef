@@ -48,12 +48,10 @@ Seitan, prepacked (as-sold; same food).
 | Vitamin A | 2.05 µg |
 | Vitamin B1 (thiamin) | 0.036 mg |
 | Vitamin B2 (riboflavin) | 0.03 mg |
-| Vitamin B3 (niacin) | 6.92 mg |
 | Vitamin B6 | 0.022 mg |
 | Folate (vitamin B11) | 14.7 µg |
 | Vitamin B12 | 0.038 µg |
 | Vitamin C | below 0.5 mg |
-| Vitamin D | below 0.5 µg |
 | Vitamin E | 0.51 mg |
 | Vitamin K1 | below 0.8 µg |
 

@@ -17,7 +17,11 @@ slice: about 29 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Safety
 
+- allergen: may contain egg
 - allergen: contains gluten
+- allergen: may contain milk
+- allergen: may contain sesame
+- allergen: may contain soy
 
 ## Goes with
 

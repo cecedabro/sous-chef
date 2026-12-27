@@ -53,7 +53,6 @@ Spelt flour (as-sold; same food).
 | Magnesium | 92 mg |
 | Potassium | 360 mg |
 | Zinc | 2.8 mg |
-| Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin B1 (thiamin) | 0.29 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |

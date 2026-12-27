@@ -24,7 +24,7 @@
 
 ## Nutrition per 100 g
 
-Coconut flour (as-sold; same food).
+Coconut flour (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|

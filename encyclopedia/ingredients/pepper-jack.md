@@ -30,7 +30,7 @@ decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Nutrition per 100 g
 
-Cheese, monterey (as-sold; borrowed from monterey jack).
+Cheese, monterey (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|

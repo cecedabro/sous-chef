@@ -18,6 +18,10 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 - allergen: contains milk
 - allergen: may contain egg
+- allergen: may contain gluten
+- allergen: may contain nut
+- allergen: may contain peanut
+- allergen: may contain soy
 
 ## Goes with
 

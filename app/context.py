@@ -17,7 +17,7 @@ from engine.methods import Methods
 from engine.safety import Safety
 from engine.scale import nice
 from engine.units import metric
-from .find import Finder
+from .find import FREE, Finder
 from .helper import config
 from .kitchen import Kitchen
 from .links import links
@@ -84,8 +84,17 @@ class Context:
         self._pages = Jinja2Templates(HERE/'templates')
         self._pages.env.trim_blocks = self._pages.env.lstrip_blocks = True
         self._pages.env.filters.update(cite=cite, plain=plain, number=number, metric=metric, markdown=self.markdown, spoons=spoons, name_of=lambda i: self.k.names[i])
-        self._pages.env.tests['in_kitchen'] = lambda i, home: i in self.k.basics or bool(self.finder.at_home((i,), home))
+        self._pages.env.tests['in_kitchen'] = lambda i, home: i in FREE or bool(self.finder.at_home((i,), home))
         self._faces = {}
+
+    def for_a_jar(self, mix):
+        """Only dry things? Fresh garlic, oil and sauces do not keep, and garlic in oil can be dangerous (safety/rules.yaml)"""
+        return all(self.k.group[i] in ('spice', 'herb', 'baking and sweet', 'nut and seed') and i != 'honey' and 'syrup' not in i for i in mix.items)
+
+    def may_show(self, recipe):
+        """Nothing in it that you must not have"""
+        avoid = self.finder.avoid(self.kitchen)
+        return not self.finder.allergens(recipe, self.mine) and not any(avoid(o) for l in self.finder.lines[recipe] for o in l.options)
 
     @property
     def mine(self):

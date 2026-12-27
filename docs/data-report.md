@@ -7,20 +7,20 @@
 | What | How many | Of all |
 |---|---|---|
 | ingredients | 1,734 |  |
-| with a nutrition profile of their own | 1,394 | 80% |
-| with a weight for a piece or a spoon | 559 | 32% |
+| with a nutrition profile of their own | 1,433 | 83% |
+| with a weight for a piece or a spoon | 563 | 32% |
 | with a number in Wikidata | 1,436 | 83% |
 | with numbers in other databases | 810 | 47% |
 | with a page in the open cookbook | 366 | 21% |
 | with something that can replace it | 49 | 3% |
 | in the season calendar | 25 |  |
 | on the list of EFSA | 93 |  |
-| with a footprint | 554 | 32% |
+| with a footprint | 553 | 32% |
 | with a measured taste | 134 | 8% |
-| with vegan or vegetarian known | 1,278 | 74% |
+| with vegan or vegetarian known | 1,304 | 75% |
 | with an allergen that a source confirms | 237 | 14% |
 | recipes | 4,267 |  |
-| claims with a source | 13,284 |  |
+| claims with a source | 13,319 |  |
 
 Of the 36,922 ingredient lines in the recipes we understand 87% with confidence.
 
@@ -30,13 +30,13 @@ A profile always comes from one table. The first table that has the food wins; w
 
 | Table | Foods | Links by hand | Links by name |
 |---|---|---|---|
-| Ciqual French food composition table 2025 | 3484 | 934 | 37 |
-| McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID) | 2887 | 643 | 36 |
-| Bundeslebensmittelschlüssel (BLS) 4.0 | 7140 | 49 | 662 |
-| Norwegian Food Composition Table (Matvaretabellen) 2026 | 2121 | 530 | 22 |
-| Swedish Food Composition Database (Livsmedelsdatabasen) | 2606 | 4 | 337 |
-| Swiss Food Composition Database 7.1 | 1215 | 7 | 337 |
-| USDA FoodData Central, SR Legacy 2018 | 7793 | 201 | 454 |
+| Ciqual French food composition table 2025 | 3484 | 956 | 37 |
+| McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID) | 2887 | 642 | 38 |
+| Bundeslebensmittelschlüssel (BLS) 4.0 | 7140 | 51 | 664 |
+| Norwegian Food Composition Table (Matvaretabellen) 2026 | 2121 | 535 | 22 |
+| Swedish Food Composition Database (Livsmedelsdatabasen) | 2606 | 5 | 337 |
+| Swiss Food Composition Database 7.1 | 1215 | 7 | 338 |
+| USDA FoodData Central, SR Legacy 2018 | 7793 | 205 | 457 |
 
 ## Sources
 
@@ -67,9 +67,9 @@ Nothing.
 
 ## Still missing, most used first
 
-**No nutrition:** chile-powder (90), dijon-mustard (51), barbecue-rub (43), food-coloring (29), rice-vinegar (28), plum-tomato (24), berbere (23), lemon-pepper (18), shrimp-paste (18), rosewater (16), pandan-leaf (15), ginger-garlic-paste (14), star-anise (14), almond-extract (12), locust-bean (12), malt-vinegar (12), orange-blossom-water (12), banana-leaf (11), chipotle-in-adobo (11), galangal (11), kaffir-lime-leaf (11), maggi-seasoning (11), mirin (11), adobo-sauce (10), beef-bone (10), bouquet-garni (10), liquid-smoke (9), annatto (8), red-curry-paste (8), gum-arabic (7).
+**No nutrition:** barbecue-rub (43), food-coloring (29), berbere (23), lemon-pepper (18), shrimp-paste (18), rosewater (16), pandan-leaf (15), ginger-garlic-paste (14), star-anise (14), almond-extract (12), locust-bean (12), orange-blossom-water (12), banana-leaf (11), chipotle-in-adobo (11), kaffir-lime-leaf (11), maggi-seasoning (11), mirin (11), adobo-sauce (10), beef-bone (10), bouquet-garni (10), liquid-smoke (9), annatto (8), gum-arabic (7), juniper-berry (7), cajun-seasoning (6), five-spice-powder (6), hickory-smoke-powder (6), injera (6), bitterleaf (5), bonito-flakes (5).
 
-**No weight:** water (1088), tomato-paste (160), stock (137), beef (135), oregano (135), bacon (133), ground-beef (126), stock-cube (124), white-wine (91), chile-powder (90), mixed-meat (86), fish (75), shrimp (67), mixed-herbs (66), mozzarella (63), pork (63), chocolate (60), yeast (60), ice (58), seasoned-salt (58), ham (57), mixed-vegetables (57), self-rising-flour (57), tomato-sauce (55), chocolate-chips (53), allspice (51), dijon-mustard (51), smoked-paprika (49), mixed-nuts (46), hard-boiled-egg (45).
+**No weight:** water (1088), stock (137), beef (135), oregano (135), bacon (133), ground-beef (126), stock-cube (124), white-wine (91), chile-powder (90), mixed-meat (86), fish (75), red-onion (67), shrimp (67), mixed-herbs (66), mozzarella (63), pork (63), chocolate (60), yeast (60), ice (58), seasoned-salt (58), ham (57), mixed-vegetables (57), self-rising-flour (57), tomato-sauce (55), chocolate-chips (53), allspice (51), dijon-mustard (51), smoked-paprika (49), mixed-nuts (46), hard-boiled-egg (45).
 
 **No wikidata number:** mixed-meat (86), dry-yeast (79), mixed-herbs (66), chile-flakes (62), red-chili-pepper (56), smoked-paprika (49), barbecue-rub (43), ground-crayfish (41), mixed-minced-meat (38), lamb (34), sweet-soy-sauce (31), ginger-paste (18), raw-meat (18), bacon-fat (15), sliced-almond (15), endive (13), hot-dog (13), stewing-beef (13), chipotle-powder (12), chipotle-in-adobo (11), yellow-bell-pepper (11), adobo-sauce (10), brown-bean (10), whipped-topping (10), chana-dal (8), dried-red-chili (8), fresh-yeast (8), mixed-berries (8), sultana (8), apricot-jam (7).
 
@@ -110,8 +110,10 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | Table | Food | Would be | Why not |
 |---|---|---|---|
 | ciqual | Mixed vegetables, frozen, raw | mixed-vegetables | fried, with fat and salt |
+| ciqual | Squash, all types, raw | squash | all kinds together; ours is winter squash |
 | ciqual | Peanut, grilled, salted | peanut | salted |
 | ciqual | Peanut, dry-grilled, salted | peanut | made with salt, fat or sugar that we would count twice |
+| ciqual | Beef, round, cooked | beef-roast | fewer calories than raw |
 | ciqual | Cider, dry | cider | dry cider is not dried |
 | ciqual | Liquid caramel | caramel | fat is 0, the others say about 22 |
 | norwegian-food-table | Beef, trimmed fat, raw | beef-tallow | raw fat, not melted |
@@ -159,9 +161,7 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | german-food-table | Avocado raw | avocado | energy-kcal is 132, the others say about 203 |
 | german-food-table | Baking powder | baking-powder | energy-kcal is 88, the others say about 163 |
 | german-food-table | Bearnaise sauce | bearnaise | energy-kcal is 212, the others say about 455 |
-| german-food-table | Beef round, boiled | beef-roast | energy-kcal is 187, the others say about 102 |
 | german-food-table | Beef steak (loin) raw | beef-steak | energy-kcal is 130, the others say about 229 |
-| german-food-table | Beef tongue, boiled | beef-tongue | salt is 0.145, the others say about 2.15 |
 | german-food-table | Fillet blood sausage | black-pudding | protein is 19.57, the others say about 9.1 |
 | german-food-table | Broad bean mature | broad-bean | energy-kcal is 349, the others say about 59 |
 | german-food-table | Cherry candied | candied-cherry | water is 50.6, the others say about 23.6 |
@@ -200,13 +200,13 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | german-food-table | Rice noodles boiled | rice-noodle | energy-kcal is 91, the others say about 180 |
 | german-food-table | Rum 80 % vol | rum | energy-kcal is 455, the others say about 234 |
 | german-food-table | Salmon roe raw | salmon-roe | energy-kcal is 113, the others say about 240 |
-| german-food-table | Sprat stewed | sprat | energy-kcal is 174, the others say about 415 |
 | german-food-table | Swordfish stewed | swordfish | energy-kcal is 96, the others say about 266 |
 | german-food-table | Tomato sauce of canned tomatoes | tomato-sauce | energy-kcal is 108, the others say about 24 |
 | german-food-table | Tuna poached | tuna | protein is 21, the others say about 32.3 |
 | german-food-table | Veal shank, grilled | veal-shank | protein is 23.16, the others say about 37.4 |
 | cofid | Apricots, dried, stewed without sugar | apricot | stewed |
 | cofid | Beef, fat, average, cooked | beef-tallow | raw fat, not melted |
+| cofid | Beef, mince, stewed | ground-beef | stewed with gravy |
 | cofid | Cabbage, green, boiled in unsalted water | white-cabbage | green cabbage |
 | cofid | Cabbage, green, raw | white-cabbage | green cabbage |
 | cofid | Catfish, raw | catfish | in Britain this is wolffish |
@@ -216,7 +216,10 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | cofid | Peanuts, dry roasted | peanut | salted |
 | cofid | Peanuts, roasted and salted | peanut | made with salt, fat or sugar that we would count twice |
 | cofid | Peppermints | peppermint | sweets not a herb |
+| cofid | Rusks | rusk | rusks for babies, 23 g sugar |
 | cofid | Shrimps, boiled | shrimp | 9.6 g of salt in 100 g: from brine |
+| cofid | Soup, chicken, cream of, canned | cream-of-chicken-soup | ready to eat, ours is condensed |
+| cofid | Soup, mushroom, cream of, canned | cream-of-mushroom-soup | ready to eat, ours is condensed |
 | cofid | Sugar, icing | powdered-sugar | carbohydrate counted as single sugars |
 | cofid | Beef, fillet steak, raw, lean | beef-steak | energy-kcal is 140, the others say about 229 |
 | cofid | Beef, fat, average, raw | beef-tallow | energy-kcal is 558, the others say about 891 |
@@ -253,7 +256,6 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | swiss-food-table | Sour cream 15% fat | sour-cream | energy-kcal is 173, the others say about 335 |
 | swiss-food-table | Tomato, dried | tomato | salt is 5.3, the others say about 0.128 |
 | swiss-food-table | Tzatziki | tzatziki | energy-kcal is 138, the others say about 76 |
-| swiss-food-table | Wasabi Paste | wasabi | energy-kcal is 308, the others say about 103 |
 | swiss-food-table | Water ice | water | energy-kcal is 88, the others say about 0.024 |
 | swiss-food-table | Yeast, dried | yeast | energy-kcal is 354, the others say about 169 |
 | swedish-food-table | Veal tongue raw | beef-tongue | veal |
@@ -289,7 +291,6 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | swedish-food-table | Rice noodles boiled | rice-noodle | energy-kcal is 108, the others say about 180 |
 | swedish-food-table | Sour cream 12% fat | sour-cream | energy-kcal is 128, the others say about 335 |
 | swedish-food-table | Teriyaki sauce | teriyaki-sauce | salt is 6.2, the others say about 9.58 |
-| swedish-food-table | Wasabi paste | wasabi | energy-kcal is 280, the others say about 103 |
 | usda-sr-legacy | Smelt, dried (Alaska Native) | smelt | dried |
 | usda-sr-legacy | Pectin, liquid | pectin | liquid |
 | usda-sr-legacy | Plums, dried (prunes), stewed, without added sugar | plum | stewed prunes |
@@ -334,7 +335,6 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | usda-sr-legacy | Kale, cooked, boiled, drained, with salt | kale | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Kohlrabi, cooked, boiled, drained, with salt | kohlrabi | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Yardlong bean, cooked, boiled, drained, with salt | yardlong-bean | made with salt, fat or sugar that we would count twice |
-| usda-sr-legacy | Epazote, raw | epazote | a raw spice is a fresh plant, not what is in the jar |
 | usda-sr-legacy | Nuts, cashew nuts, dry roasted, with salt added | cashew | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Nuts, pistachio nuts, dry roasted, with salt added | pistachio | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Jellies | jam | jelly |
@@ -426,6 +426,5 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | usda-sr-legacy | Rice noodles, cooked | rice-noodle | energy-kcal is 108, the others say about 180 |
 | usda-sr-legacy | Soybeans, mature seeds, dry roasted | soybean | energy-kcal is 449, the others say about 157 |
 | usda-sr-legacy | Cake, sponge, commercially prepared | sponge-cake | energy-kcal is 290, the others say about 463 |
-| usda-sr-legacy | Wasabi | wasabi | energy-kcal is 292, the others say about 103 |
 | usda-sr-legacy | Beans, yellow, mature seeds, cooked, boiled, without salt | wax-bean | energy-kcal is 144, the others say about 35 |
 | usda-sr-legacy | Beans, yellow, mature seeds, raw | wax-bean | energy-kcal is 345, the others say about 32 |

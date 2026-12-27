@@ -37,7 +37,6 @@ Northern pike, raw (raw; same food).
 | Fibre | 0 g |
 | Salt | 0.13 g |
 | Calcium | 33 mg |
-| Iron | 0.9 mg |
 | Magnesium | 21 mg |
 | Potassium | 228 mg |
 | Zinc | 0.97 mg |

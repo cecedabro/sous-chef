@@ -14,6 +14,8 @@ Meat product. [Wikipedia](https://en.wikipedia.org/wiki/Pastrami) · [Nederlands
 ## Safety
 
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+- allergen: may contain celery
+- allergen: may contain mustard
 
 ## Nutrition per 100 g
 

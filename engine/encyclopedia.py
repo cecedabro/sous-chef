@@ -115,7 +115,7 @@ class Encyclopedia:
         known = [i for i, _, _ in self.known_for(c, 12)]
         own = {i for i, _, articles in self.known_for(c, 12) if articles < len(self.k.world) / 4}      # cheese and wine are from everywhere
         got = {r: [i for i in known if any(i in self.k.family(x) for x in items)] for r, items in self.k.recipes.items()}
-        return sorted(((r, some) for r, some in got.items() if len(some) >= 3 and len(own & set(some)) >= 2), key=lambda x: (-len(x[1]), len(self.k.recipes[x[0]]), x[0]))[:n]
+        return sorted(((r, some) for r, some in got.items() if len(some) >= 3 and len(own & set(some)) >= 2 and set(known[:4]) & set(some)), key=lambda x: (-len(x[1]), len(self.k.recipes[x[0]]), x[0]))[:n]
 
     def cuisine_page(self, c):
         """What we counted in the recipes of one cuisine"""

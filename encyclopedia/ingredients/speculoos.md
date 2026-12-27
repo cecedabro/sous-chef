@@ -6,9 +6,16 @@
 
 Belgian caramel biscuit, with a different recipe than traditional speculaas. [Wikipedia](https://en.wikipedia.org/wiki/Speculoos) · [Nederlands](https://nl.wikipedia.org/wiki/Speculoos) · [Wikidata Q107064986](https://www.wikidata.org/wiki/Q107064986)
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
 ## Safety
 
 - allergen: contains gluten
+- allergen: may contain milk
+- allergen: may contain nut
+- allergen: may contain soy
 
 ## Nutrition per 100 g
 

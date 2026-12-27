@@ -38,37 +38,36 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Nutrition per 100 g
 
-Cinnamon, ground (as-sold; borrowed from cinnamon).
+Cinnamon, powder (dried; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 246 kcal |
-| Protein | 4 g |
-| Fat | 1.2 g |
-| Saturated fat | 0.3 g |
-| Carbohydrate | 28.1 g |
-| Sugars | 2.2 g |
-| Fibre | 53 g |
-| Salt | 0 g |
-| Calcium | 1002 mg |
-| Iron | 8.3 mg |
+| Energy | 243 kcal |
+| Protein | 3.99 g |
+| Fat | 1.24 g |
+| Saturated fat | 0.35 g |
+| Carbohydrate | 27.5 g |
+| Sugars | 2.17 g |
+| Fibre | 53.1 g |
+| Salt | 0.025 g |
+| Calcium | 1000 mg |
+| Iron | 8.32 mg |
 | Magnesium | 60 mg |
 | Potassium | 431 mg |
-| Zinc | 1.8 mg |
-| Iodine | 0.5 µg |
-| Selenium | 3 µg |
-| Vitamin A | 18 µg |
-| Vitamin B1 (thiamin) | 0.02 mg |
-| Vitamin B2 (riboflavin) | 0.04 mg |
-| Vitamin B3 (niacin) | 1.3 mg |
+| Zinc | 1.83 mg |
+| Selenium | 3.1 µg |
+| Vitamin A | 9.33 µg |
+| Vitamin B1 (thiamin) | 0.022 mg |
+| Vitamin B2 (riboflavin) | 0.041 mg |
+| Vitamin B3 (niacin) | 1.33 mg |
 | Vitamin B6 | 0.16 mg |
-| Folate (vitamin B11) | 6 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 4 mg |
+| Vitamin C | 3.8 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 2.3 mg |
+| Vitamin E | 2.32 mg |
+| Vitamin K1 | 31.2 µg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.156. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11025. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

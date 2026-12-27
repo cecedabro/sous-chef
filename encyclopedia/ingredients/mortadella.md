@@ -14,6 +14,7 @@ Large Italian sausage. [Wikipedia](https://en.wikipedia.org/wiki/Mortadella) · 
 ## Safety
 
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
+- allergen: may contain milk
 - allergen: may contain nut
 
 ## Goes with

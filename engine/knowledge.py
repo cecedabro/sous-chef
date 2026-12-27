@@ -235,7 +235,7 @@ class Knowledge:
         return dict(out)
 
     def edible(self, ingredient):
-        """(what goes away, share that is left, food with it, food without it), or None. A kind of apple peels like an apple."""
+        """(what goes away, share that is left, food with it, food without it), or None"""
         q = 'SELECT away, share, a.name_en, b.name_en FROM edible JOIN nutrition_food a ON a.code = code_with JOIN nutrition_food b ON b.code = code_without WHERE ingredient_id = ?'
         return self.db.execute(q, (ingredient,)).fetchone()
 
@@ -334,6 +334,13 @@ class Knowledge:
                 return out
         return {}
 
+    @cached_property
+    def _outliers(self):
+        """(ingredient, code) -> the nutrients where this table stands alone, see pipeline/outliers.py"""
+        out = collections.defaultdict(list)
+        for i, code, n in self.db.execute('SELECT ingredient_id, code, nutrient FROM outlier'): out[i, code].append(n)
+        return dict(out)
+
     def nutrition(self, ingredient, state=None):
         """The profile in this state. Without a state: raw, else as it is sold; one with calories before one without. Nothing of its own: that of its family, and it says so. None = not known."""
         for i in self.family(ingredient):
@@ -342,4 +349,5 @@ class Knowledge:
             s, code, match, source, food, _ = min(got, key=lambda r: (r[0] not in ('raw', 'as-sold'), not r[5], r[2] == 'close', STATES.index(r[0]), TABLES.index(r[3]), r[1]))
             note = f'borrowed from {self.names[i]}' if i != ingredient else 'the closest food in the table' if match == 'close' else 'same food'
             values = {n: (name, a, unit, q) for n, name, a, unit, q in self.db.execute('SELECT id, name, amount, unit, note FROM nutrition_value JOIN nutrient ON nutrient = id WHERE code = ? ORDER BY pos', (code,))}
+            for n in self._outliers.get((i, code), ()): values.pop(n, None)               # not to be believed, so not known
             return Nutrition(food, code, s, note, values, source)

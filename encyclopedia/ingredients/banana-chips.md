@@ -6,6 +6,10 @@
 
 Dried, crispy slice of banana. [Wikipedia](https://en.wikipedia.org/wiki/Banana_chips) · [Nederlands](https://nl.wikipedia.org/wiki/Bananenchips) · [Wikidata Q806099](https://www.wikidata.org/wiki/Q806099)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Nutrition per 100 g
 
 Banana, dried, banana chips (as-sold; same food).

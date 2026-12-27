@@ -59,7 +59,36 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Galangal), 
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Ginger, fresh (raw; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 44 kcal |
+| Protein | 1.8 g |
+| Fat | 0.8 g |
+| Saturated fat | 0.2 g |
+| Carbohydrate | 8.1 g |
+| Sugars | 1.7 g |
+| Fibre | 2 g |
+| Salt | 0.0325 g (calculated) |
+| Calcium | 16 mg |
+| Iron | 0.6 mg |
+| Magnesium | 43 mg |
+| Potassium | 415 mg |
+| Zinc | 0.3 mg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.8 mg |
+| Vitamin B6 | 0.16 mg |
+| Folate (vitamin B11) | 11 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 5 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.26 mg |
+| Vitamin K1 | 0.1 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-890. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

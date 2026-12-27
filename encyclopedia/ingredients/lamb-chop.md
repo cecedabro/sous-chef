@@ -37,7 +37,6 @@ Lamb, cutlet, raw (raw; same food).
 | Zinc | 2.53 mg |
 | Iodine | 2.97 µg |
 | Selenium | 2.7 µg |
-| Vitamin A | 45 µg |
 | Vitamin B1 (thiamin) | 0.15 mg |
 | Vitamin B2 (riboflavin) | 0.21 mg |
 | Vitamin B3 (niacin) | 4.3 mg |
@@ -45,7 +44,6 @@ Lamb, cutlet, raw (raw; same food).
 | Folate (vitamin B11) | 6.8 µg |
 | Vitamin B12 | 1.2 µg |
 | Vitamin C | 1 mg |
-| Vitamin D | 0.43 µg |
 | Vitamin E | 0.7 mg |
 | Vitamin K1 | 0 µg |
 

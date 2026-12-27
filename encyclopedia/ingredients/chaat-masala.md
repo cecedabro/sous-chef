@@ -6,6 +6,12 @@
 
 Spice mix, used in Pakistani and Indian Cuisine. [Wikipedia](https://en.wikipedia.org/wiki/Chaat_masala) · [Wikidata Q1068141](https://www.wikidata.org/wiki/Q1068141)
 
+## Safety
+
+- allergen: may contain celery
+- allergen: may contain gluten
+- allergen: may contain mustard
+
 ## Goes with
 
 - **[potato](../ingredients/potato.md)**: 3 of our 4 recipes with chaat masala have it, 11.1 times as often as by chance

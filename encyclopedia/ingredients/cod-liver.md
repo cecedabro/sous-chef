@@ -29,7 +29,6 @@ Cod liver, raw (raw; same food).
 | Carbohydrate | 1 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 1.47 g |
 | Calcium | 10 mg |
 | Iron | 4 mg |
 | Magnesium | 8 mg |

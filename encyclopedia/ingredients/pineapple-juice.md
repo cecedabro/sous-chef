@@ -56,7 +56,6 @@ Pineapple juice (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.02 mg |
 | Vitamin B3 (niacin) | 0.2 mg |
 | Vitamin B6 | 0.1 mg |
-| Folate (vitamin B11) | 18 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 29 mg |
 | Vitamin D | 0 µg |

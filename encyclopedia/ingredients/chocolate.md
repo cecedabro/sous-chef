@@ -13,7 +13,10 @@ Nutritionally dense or sweet food product from the seed of Theobroma cacao - coc
 
 ## Safety
 
+- allergen: may contain gluten
 - allergen: may contain milk
+- allergen: may contain nut
+- allergen: may contain peanut
 - allergen: may contain soy
 
 ## Goes with

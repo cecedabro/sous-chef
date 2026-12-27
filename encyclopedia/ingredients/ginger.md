@@ -88,8 +88,6 @@ Ginger, raw (raw; same food).
 | Magnesium | 26 mg |
 | Potassium | 320 mg |
 | Zinc | 0.24 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 3.58 µg |
 | Vitamin B1 (thiamin) | 0.018 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |

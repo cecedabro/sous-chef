@@ -15,6 +15,10 @@ decilitre: about 102 g ([Swiss Food Composition Database 7.1](../../data/sources
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[pandan leaf](../ingredients/pandan-leaf.md)**: 7 of our 59 recipes with coconut milk have it, 50.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)

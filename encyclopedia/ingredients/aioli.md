@@ -18,6 +18,7 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Safety
 
 - allergen: contains egg
+- allergen: may contain mustard
 
 ## Nutrition per 100 g
 

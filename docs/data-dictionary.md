@@ -44,7 +44,7 @@ What the open cookbook says about choosing, keeping, season and use. Their words
 
 No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "no row" mean "no".
 
-792 rows. Columns: `ingredient_id`, `allergen`, `level`, `source_id`, `record`.
+1,058 rows. Columns: `ingredient_id`, `allergen`, `level`, `source_id`, `record`.
 
 ## recipe
 
@@ -56,7 +56,7 @@ No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "n
 
 ## recipe_cuisine
 
-2,277 rows. Columns: `recipe_id`, `cuisine`.
+2,284 rows. Columns: `recipe_id`, `cuisine`.
 
 ## recipe_line
 
@@ -108,23 +108,29 @@ Nutrition per 100 g. A missing row means NOT KNOWN, never zero. "trace" and "bel
 
 ## nutrition_value
 
-1,125,014 rows. Columns: `code`, `nutrient`, `amount`, `note`.
+1,125,008 rows. Columns: `code`, `nutrient`, `amount`, `note`.
 
 ## nutrition_link
 
-4,253 rows. Columns: `ingredient_id`, `state`, `code`, `match`, `how`.
+4,294 rows. Columns: `ingredient_id`, `state`, `code`, `match`, `how`.
+
+## outlier
+
+One number of a table that stands alone against the other tables (pipeline/outliers.py). The app leaves it out: not known.
+
+1,054 rows. Columns: `ingredient_id`, `state`, `code`, `nutrient`, `amount`, `middle`, `others`.
 
 ## portion
 
 What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 
-950 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
+949 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
 
 ## edible
 
 How much is left after peeling, boning or shelling. Worked out by us from one table that has the food with and without (pipeline/edible.py).
 
-44 rows. Columns: `ingredient_id`, `away`, `share`, `code_with`, `code_without`.
+41 rows. Columns: `ingredient_id`, `away`, `share`, `code_with`, `code_without`.
 
 ## cuisine
 
@@ -134,7 +140,7 @@ The cuisines of the world that have an article, and which ingredients that artic
 
 ## cuisine_word
 
-16,333 rows. Columns: `cuisine_id`, `ingredient_id`, `times`, `articles`.
+15,287 rows. Columns: `cuisine_id`, `ingredient_id`, `times`, `articles`.
 
 ## identity
 
@@ -146,7 +152,7 @@ What it is, outside our own list. The number links to Wikidata, which links to e
 
 Vegan or vegetarian, by the source. No row = unknown.
 
-2,469 rows. Columns: `ingredient_id`, `diet`, `answer`, `source_id`, `record`.
+2,499 rows. Columns: `ingredient_id`, `diet`, `answer`, `source_id`, `record`.
 
 ## mix
 
@@ -166,7 +172,7 @@ What a kilo of it costs the planet. NOT for comparing one food with another: RIV
 
 ## footprint_link
 
-638 rows. Columns: `ingredient_id`, `code`, `how`.
+637 rows. Columns: `ingredient_id`, `code`, `how`.
 
 ## season
 
@@ -190,9 +196,9 @@ The same thing in other databases, by way of Wikidata: species, plant registers,
 
 LINEAGE. Every single thing we claim about an ingredient, with who says it and where to look it up. Where one number comes from: SELECT * FROM number_claim WHERE ingredient_id = 'leek' AND nutrient = 'vitamin-c'. In the file of the source, look for `record` without the letters in front.
 
-174,997 rows. Columns: `ingredient_id`, `state`, `nutrient`, `amount`, `unit`, `note`, `source_id`, `record`, `food`, `url`, `folder`, `match`, `how`.
+176,743 rows. Columns: `ingredient_id`, `state`, `nutrient`, `amount`, `unit`, `note`, `source_id`, `record`, `food`, `url`, `folder`, `match`, `how`.
 
 ## claim
 
-14,224 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+14,556 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
 

@@ -44,7 +44,6 @@ Savoy cabbage raw (raw; same food).
 | Vitamin B12 | 0 µg |
 | Vitamin C | 50.735 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 2.5 mg |
 | Vitamin K1 | 68.8 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G343100. A nutrient that is not listed is not known.

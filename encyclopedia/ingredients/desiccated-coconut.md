@@ -11,6 +11,10 @@
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Safety
+
+- allergen: may contain sulphite
+
 ## Goes with
 
 - **[mustard seed](../ingredients/mustard-seed.md)**: 5 of our 33 recipes with desiccated coconut have it, 14.3 times as often as by chance

@@ -37,7 +37,7 @@ Type of sausage. [Wikipedia](https://en.wikipedia.org/wiki/Andouille) · [Nederl
 
 ## Nutrition per 100 g
 
-Smoked sausage, raw (raw; borrowed from smoked sausage).
+Smoked sausage, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|

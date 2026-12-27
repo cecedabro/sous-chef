@@ -58,7 +58,6 @@ Scallop, without coral, raw (raw; same food).
 | Magnesium | 44 mg |
 | Potassium | 392 mg |
 | Zinc | 1.56 mg |
-| Iodine | 28 µg |
 | Selenium | 7.7 µg |
 | Vitamin B1 (thiamin) | below 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.046 mg |

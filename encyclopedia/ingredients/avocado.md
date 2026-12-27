@@ -78,7 +78,6 @@ Avocado, flesh without skin, pitted, raw (raw; same food).
 | Potassium | 430 mg |
 | Zinc | 0.43 mg |
 | Iodine | below 20 µg |
-| Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.052 mg |
 | Vitamin B2 (riboflavin) | 0.037 mg |

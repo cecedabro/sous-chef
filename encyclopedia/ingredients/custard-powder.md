@@ -6,6 +6,15 @@
 
 Food powder. [Wikipedia](https://en.wikipedia.org/wiki/Custard_powder) · [Wikidata Q137803968](https://www.wikidata.org/wiki/Q137803968)
 
+## Diet
+
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+
+## Safety
+
+- allergen: may contain gluten
+- allergen: may contain milk
+
 ## Goes with
 
 - **[milk](../ingredients/milk.md)**: 3 of our 4 recipes with custard powder have it, 6.7 times as often as by chance

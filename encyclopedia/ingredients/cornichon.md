@@ -8,6 +8,7 @@ slice: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Safety
 
+- allergen: may contain sulphite
 - allergen: may contain mustard
 
 ## Nutrition per 100 g
