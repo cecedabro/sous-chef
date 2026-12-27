@@ -88,6 +88,8 @@ def add_world(db, alias):
     cuisines, named = world.read(alias)
     db.executemany('INSERT INTO cuisine VALUES (?,?,?,?)', cuisines)
     db.executemany('INSERT INTO cuisine_word VALUES (?,?,?,?)', named)
+    used = {c for c, in db.execute('SELECT cuisine FROM recipe_cuisine UNION SELECT id FROM cuisine')}
+    db.executemany('INSERT INTO cuisine_place VALUES (?,?,?,?,?,?)', world.places(used))
 
 
 def add_footprints(db, alias):

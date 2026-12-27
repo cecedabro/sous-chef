@@ -5,6 +5,7 @@ from dataclasses import dataclass
 
 from engine import amounts, dutch
 from engine.allergens import ANIMAL
+from engine.answer import NO, UNKNOWN, YES, Answer
 from engine.knowledge import DB
 from engine.matching import words
 from engine.recipe_text import MEALS, meal_of, read_recipe, read_warnings, total_minutes
@@ -53,6 +54,7 @@ class Finder:
         self.meal = {i: meal_of(x['category'], x['title']) for i, x in self.info.items()}
         self.minutes = {i: total_minutes(x['time']) for i, x in self.info.items()}
         self.words = Words(k)
+        self._diets = {}                                # (recipe, diet) -> Answer
         self._named = {}                                # recipe -> every ingredient that its words name
 
     # ---- reading what somebody types
@@ -183,6 +185,26 @@ class Finder:
         if self.k.recipe_words.get(recipe, set()) & ({'meat', 'fish', 'crustacean', 'mollusc'} if diet == 'vegetarian' else ANIMAL):      # "serve with sausage" in the steps
             return False
         return all(l.sure and l.options and all(self.k.diet(o).get(diet) == 'yes' for o in l.options) for l in self.lines[recipe] if not FREE & set(l.options))
+
+    def suits(self, recipe, diet):
+        """-> Answer. diet: 'no meat' (fish is fine), 'vegetarian', 'vegan', or 'meat' for a dish that has it. Stricter than a label: one line we do not understand is unknown."""
+        if (recipe, diet) not in self._diets:
+            self._diets[recipe, diet] = self._suits(recipe, diet)
+        return self._diets[recipe, diet]
+
+    def _suits(self, recipe, diet):
+        lines = [l for l in self.lines[recipe] if not FREE & set(l.options)]
+        unclear = tuple(f'we do not understand "{l.text}"' for l in lines if not (l.sure and l.options))
+        if diet in ('no meat', 'meat'):
+            if self.has_any(recipe, ANY_MEAT):
+                return Answer(YES if diet == 'meat' else NO, ('it has meat, or its words name meat',))
+            return Answer(UNKNOWN, unclear) if unclear else Answer(NO if diet == 'meat' else YES, ('no line and no word names meat',))
+        if self.fits(recipe, diet):
+            return Answer(YES, (f'every line is known to be {diet}',))
+        if spoken := self.k.recipe_words.get(recipe, set()) & ({'meat', 'fish', 'crustacean', 'mollusc'} if diet == 'vegetarian' else ANIMAL):
+            return Answer(NO, (f'its words name {", ".join(sorted(spoken))}',))
+        never = tuple(f'"{l.text}" is not {diet}' for l in lines if l.sure and l.options and all(self.k.diet(o).get(diet) == 'no' for o in l.options))
+        return Answer(NO, never) if never else Answer(UNKNOWN, unclear or (f'we do not know of every ingredient if it is {diet}',))
 
     # ---- the search itself
     def compare(self, recipe, home, stock, soon=()):

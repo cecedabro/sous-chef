@@ -91,6 +91,22 @@ CREATE TABLE pairing (
 CREATE TABLE recipe_method (
   recipe_id TEXT NOT NULL REFERENCES recipe(id), method TEXT NOT NULL, PRIMARY KEY (recipe_id, method));
 
+-- How much work the text of a recipe is, for engine/effort.py. No row = no steps that we can read: work and tools are UNKNOWN.
+CREATE TABLE recipe_work (
+  recipe_id TEXT PRIMARY KEY REFERENCES recipe(id), steps INTEGER NOT NULL CHECK (steps > 0), sentences INTEGER NOT NULL,
+  longest REAL);                            -- minutes: the longest single time in a step. NULL: no step names a time
+
+-- Which kitchen tools a recipe asks for, with the sentence that proves it. Found by word, see knowledge/tools.yaml and engine/tools.py.
+-- No row for a recipe that is in recipe_work: it names no special tool.
+CREATE TABLE recipe_tool (
+  recipe_id TEXT NOT NULL REFERENCES recipe(id), tool TEXT NOT NULL,
+  need TEXT NOT NULL CHECK (need IN ('needed','one of','optional')),
+  one_of INTEGER,                           -- tools of one recipe with the same number: one of them is enough
+  how TEXT NOT NULL CHECK (how IN ('named','action')),       -- action: "bake" asks for an oven, without the word oven
+  place TEXT NOT NULL CHECK (place IN ('equipment','step','title')),
+  sentence TEXT NOT NULL,                   -- the words of the recipe
+  PRIMARY KEY (recipe_id, tool), CHECK ((need = 'one of') = (one_of IS NOT NULL)));
+
 -- Taste, measured by a panel: 0 to 100. A missing row means NOT MEASURED, never zero.
 CREATE TABLE taste_food (
   code TEXT PRIMARY KEY, name_en TEXT NOT NULL, name_nl TEXT NOT NULL, product TEXT, grp TEXT, preparation TEXT,
@@ -137,6 +153,12 @@ CREATE TABLE cuisine (id TEXT PRIMARY KEY, title TEXT NOT NULL, file TEXT NOT NU
 CREATE TABLE cuisine_word (
   cuisine_id TEXT NOT NULL REFERENCES cuisine(id), ingredient_id TEXT NOT NULL REFERENCES ingredient(id), times INTEGER NOT NULL, articles INTEGER NOT NULL,
   PRIMARY KEY (cuisine_id, ingredient_id));
+
+-- The country of a cuisine, for a map (knowledge/cuisine-places.yaml, by the list of the United Nations). Two rows: the word covers two countries. No row: no single country.
+CREATE TABLE cuisine_place (
+  cuisine TEXT NOT NULL, country TEXT NOT NULL CHECK (length(country) = 2),       -- ISO 3166: NL
+  country_name TEXT NOT NULL, place TEXT NOT NULL,                                 -- place: what to call it, Scotland in the country United Kingdom
+  region TEXT NOT NULL, continent TEXT NOT NULL, PRIMARY KEY (cuisine, country));
 
 -- What it is, outside our own list. The number links to Wikidata, which links to everything else.
 CREATE TABLE identity (

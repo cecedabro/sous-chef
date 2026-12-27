@@ -7,6 +7,8 @@ import collections
 import json
 import re
 
+import yaml
+
 from engine.matching import key, words
 from .cards import ROOT
 
@@ -20,6 +22,7 @@ NOT_HERE = {(c, i) for i, some in {
     'pork': 'saudi-arabian', 'wild-boar': 'irish mongolian', 'colatura': 'moroccan jewish', 'ouzo': 'iraqi', 'injera': 'somali', 'sambal': 'thai', 'beef-tallow': 'icelandic', 'lactic-acid': 'icelandic',
     'nougat': 'austrian', 'stout': 'croatian', 'whisky': 'sudanese', 'wine': 'sudanese', 'shark': 'chinese', 'cacao-powder': 'mexican', 'caramel': 'scottish', 'canned-pineapple': 'australian'}.items() for c in some.split()}
 NOT_EATEN = re.compile(r'(?i)forbid|forbad|prohibit|\bban(?:s|ned)?\b|haram|taboo|not (?:eaten|consum\w+|eat|allowed)|do not eat|abstain|illegal|\bRomans?\b')      # named because it is not eaten, or not here
+PLACES = ROOT/'knowledge/cuisine-places.yaml'
 LONGEST = 4                                                 # words in one name
 
 
@@ -45,6 +48,16 @@ def named(text, alias):
         else:
             at += 1
     return collections.Counter({i: n for i, n in out.items() if i not in NOT_FOOD_HERE})
+
+
+def places(cuisines):
+    """-> [(cuisine, country code, country, place, region, continent)]. Every cuisine we use must be in the file, also the ones without a country"""
+    said = yaml.safe_load(PLACES.read_text(encoding='utf-8'))
+    if forgotten := sorted(set(cuisines) - set(said['places']) - set(said['no place'])):
+        raise SystemExit(f'No place for the cuisine {", ".join(forgotten)}. Add it to {PLACES.relative_to(ROOT)}')
+    if unknown := sorted((set(said['places']) | set(said['no place'])) - set(cuisines)):
+        raise SystemExit(f'We have no cuisine called {", ".join(unknown)}. Repair it in {PLACES.relative_to(ROOT)}')
+    return [(c, code, name, x['place'], x['region'], x['continent']) for c, x in said['places'].items() for code, name in x['countries'].items()]
 
 
 def read(alias):

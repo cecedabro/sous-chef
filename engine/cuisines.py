@@ -4,10 +4,47 @@ Method: naive Bayes. For every cuisine: how normal is each ingredient there, com
 Every cuisine starts equal, so a big collection does not win by its size. How good it is: tools/measure_cuisines.py.
 """
 import math
+from dataclasses import dataclass
 
 NO_FINGERPRINT = {'american'}      # a mix of everything: only 3% of these recipes were recognised
 SMOOTH = 0.5            # so an ingredient that was never seen in a cuisine does not rule it out
 SOFTEN = 0.4           # the raw method is far too sure of itself; tools/measure_cuisines.py finds this value
+
+
+@dataclass(frozen=True)
+class Place:
+    """One cuisine on the map"""
+    cuisine: str
+    place: str                      # Scotland
+    countries: tuple                # (('GB', 'United Kingdom'),): the two letters are what a map file uses
+    region: str                     # Northern Europe
+    continent: str
+    dishes: int                     # recipes of ours that name this cuisine. 0: we only have an article
+
+
+@dataclass(frozen=True)
+class WorldMap:
+    places: tuple                   # most dishes first
+    countries: dict                 # code -> dishes, each dish once: Scottish and British are both GB
+    no_place: dict                  # cuisine -> dishes, for a cuisine without one country
+    unknown: int                    # recipes that name no cuisine: they are not on the map
+    total: int
+    because: tuple
+
+
+def world_map(k):
+    """Dishes per cuisine with its country and region, for a map. A dish of two cuisines counts in both, so do not add the places up."""
+    some = {c: k.dishes_of.get(c, set()) for c in {*k.dishes_of, *k.world}}
+    places = [Place(c, rows[0][2], tuple((code, country) for code, country, *_ in rows), rows[0][3], rows[0][4], len(some[c])) for c, rows in k.places.items()]
+    by_country = {}
+    for p in places:
+        for code, _ in p.countries:
+            by_country.setdefault(code, set()).update(some[p.cuisine])
+    named, total = len(set().union(*some.values())), len(k.titles)
+    return WorldMap(tuple(sorted(places, key=lambda p: (-p.dishes, p.cuisine))), {c: len(r) for c, r in sorted(by_country.items()) if r},
+                    {c: len(r) for c, r in sorted(some.items()) if c not in k.places}, total - named, total,
+                    (f'{named:,} of our {total:,} recipes name a cuisine, the other {total - named:,} do not', 'countries and regions: United Nations, standard M49'))
+
 
 def look_alike(k, items, without=None, soften=SOFTEN):
     """-> [(cuisine, share from 0 to 1, [ingredients that point to it most])], highest first"""
