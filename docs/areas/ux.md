@@ -31,7 +31,7 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 
 | # | What | State |
 |---|---|---|
-| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, first for the kitchen, later the same one on Cook | Busy: round 7 seen, [plan for round 8](#plan-for-the-filter-round-8) waits for his yes |
+| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, first for the kitchen, later the same one on Cook | Busy: [mock-up round 8](../../mockup/journey/08-filter-from-the-top/index.html) made, waits for his yes |
 | 2 | **A kitchen that feels real** (5, 7): fridge, freezer, pantry, spice rack with the food in them, your food first, ideas at the bottom | After 1. Mock-up first |
 | 3 | Timer that covers the Ingredients button (12), tables that break words on a phone (13) | Done, in the pull request of this chat |
 | 4 | Smooth (14): pages loaded ahead, soft changes | Nothing needed first |
@@ -59,7 +59,7 @@ Newest on top, short and close to his words. Feedback on a mock-up also gets one
 
 ## Plan for the filter, round 8
 
-**Proposed, waits for his yes.** One panel that comes down from the top, the same on Kitchen and Cook, with other sections in it. Closed, each section is one line with its choice behind it, so the closed panel is also the summary. One section open at a time. Results change at once, with the animation of round 7.
+**He said yes to a mock-up of this plan.** That there is too little data for some filters comes later; he takes that up with the engine chat himself. One panel that comes down from the top, the same on Kitchen and Cook, with other sections in it. Closed, each section is one line with its choice behind it, so the closed panel is also the summary. One section open at a time. Results change at once, with the animation of round 7.
 
 | Section | Control | What the data can do today (counted on 4,267 recipes) |
 |---|---|---|
@@ -74,7 +74,7 @@ Newest on top, short and close to his words. Feedback on a mock-up also gets one
 
 Two rules for all sections: what comes from the profile says so, and a change here is only for now, unless you press "make this my standard". Every section can say how many dishes it hides because we do not know.
 
-Needs, to ask after his yes. **Engine:** more cuisines at once, groups and layers of cuisines, a nutrition filter, dislikes, date added and last used. **Sources:** the list of regional kitchens and groups over borders, with a source, and which recipes belong to them. **Main:** nothing yet.
+Needs, for Cédric to take to the other chats. **Engine:** more cuisines at once, groups and layers of cuisines, a nutrition filter, dislikes, date added and last used. **Sources:** the list of regional kitchens and groups over borders, with a source, and which recipes belong to them. **Main:** nothing yet.
 
 ## Decisions
 

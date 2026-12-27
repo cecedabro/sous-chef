@@ -52,6 +52,16 @@ One filter for the kitchen and for Cook, drawn in three ways to choose from: [cl
 ![A sentence](07-the-filter/04-sentence.png)
 ![A row that opens](07-the-filter/05-row.png)
 
+## 8. The filter from the top (27 December 2026)
+
+One panel that comes down, with sections that open one by one: [clickable](08-filter-from-the-top/index.html). Ticks for what to show with each item, a slider with a box for the duration, cuisines in layers with a map button, nutrition per serving, allergies and preferences from the profile. The dishes and the profile are examples; the numbers on the map are real. The map is only blocks for now. **Cédric:** not seen yet.
+
+![Kitchen, the filter](08-filter-from-the-top/02-kitchen-filter.png)
+![Cook, the filter closed](08-filter-from-the-top/04-cook-filter.png)
+![Duration](08-filter-from-the-top/05-duration.png)
+![Cuisine](08-filter-from-the-top/06-cuisine.png)
+![Map](08-filter-from-the-top/07-map.png)
+
 ## Adding a round
 
 1. Copy `mockup/index.html` to `mockup/journey/NN-name/index.html` and write a `shots.json` next to it (see an older round).
