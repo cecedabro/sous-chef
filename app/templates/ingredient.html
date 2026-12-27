@@ -21,13 +21,17 @@
 {% if d.guides %}<a href="#guide">Choose and use</a>{% endif %}{% if d.goes_with or d.mixes %}<a href="#pairs">Goes with</a>{% endif %}{% if d.swaps or d.instead %}<a href="#swaps">Instead of it</a>{% endif %}{% if d.nutrition %}<a href="#food">Nutrition</a>{% endif %}{% if d.tastes %}<a href="#taste">Taste</a>{% endif %}{% if d.weights %}<a href="#weight">Weights</a>{% endif %}{% if d.recipes %}<a href="#dishes">Dishes</a>{% endif %}<a href="#proof">Sources</a>
 </nav>
 
+{% for x in lessons %}<aside class="lesson"><b>{{ x.title }}</b><br>{{ x.do }} <span class="soft">{{ x.why }} <a href="/read/{{ x.source }}">Where we read this</a></span></aside>{% endfor %}
+{% for m in own_mixes %}<p class="card"><b>Make it yourself:</b> <a href="/learn/mixes/{{ m.id|replace('/', '-') }}">{{ m.title }}</a>, {{ m.items|length }} things in it.</p>{% endfor %}
 {% if d.guides %}
 <section id="guide">{% for title, (text, url) in d.guides.items() %}<h2>{{ title }}</h2><div class="text">{{ text|metric|markdown }}</div><p class="proof">{{ out(url, 'Wikibooks Cookbook') }}, CC BY-SA 4.0</p>{% endfor %}</section>
 {% endif %}
 
 {% if d.goes_with or d.mixes %}
 <section id="pairs"><h2>Goes with</h2>
-<ul class="lines pairs">{% for i, n, why in d.goes_with[:12] %}<li>{{ pic(i) }}<span><a href="/learn/ingredients/{{ i }}"><b>{{ n }}</b></a><small>{{ why[0]|plain }}</small></span></li>{% endfor %}</ul>
+<p class="soft">Tap a name to see the dishes with both.</p>
+{% for title, some in pairs.items() %}<h3>{{ title }}</h3><ul class="lines pairs">{% for i, n, why in some %}<li>{{ pic(i) }}<span><a href="/cook?meal=&q={{ (d.name ~ ', ' ~ n)|urlencode }}"><b>{{ n }}</b></a><small>{{ why[0]|plain }}</small></span></li>{% endfor %}</ul>{% endfor %}
+{% if d.threes %}<h3>In threes</h3><div class="chips">{% for three, n in d.threes %}<a class="chip" href="/cook?meal=&q={{ three|map('name_of')|join(', ')|urlencode }}">{{ three|map('name_of')|join(' + ') }} <small>{{ n }} recipes</small></a>{% endfor %}</div>{% endif %}
 {% if d.mixes %}<h3>In these mixes</h3><div class="chips">{% for m in d.mixes[:16] %}<a class="chip" href="/learn/mixes/{{ m.id|replace('/', '-') }}">{{ m.title }}</a>{% endfor %}</div>{% endif %}
 {% if d.cuisines %}<h3>Used more than elsewhere in</h3><div class="chips">{% for c, n, all in d.cuisines %}<a class="chip" href="/learn/cuisines/{{ c }}">{{ c|title }} <small>{{ n }} of {{ all }} recipes</small></a>{% endfor %}</div>{% endif %}
 </section>
@@ -42,17 +46,17 @@
 {% if d.nutrition %}
 <section id="food"><h2>Nutrition per 100 g</h2>
 <p class="soft">{{ d.nutrition.food }}, {{ d.nutrition.state|replace('-', ' ') }}{{ '. ' ~ d.nutrition.note|capitalize if d.nutrition.note != 'same food' }}. From {{ source(d.nutrition.source) }}.</p>
-{% if rich %}<div class="chips">{% for r in rich if r.percent >= 15 %}<span class="chip"><b>{{ r.name }}</b> {{ r.percent|round|int }}% of a day</span>{% endfor %}</div>{% endif %}
-<div class="nutri">{% for title, rows in d.nutrients.items() %}
+{% if rich and not nobody_eats_100g %}<div class="chips">{% for r in rich if r.percent >= 15 %}<span class="chip"><b>{{ r.name }}</b> {{ r.percent|round|int }}% of a day</span>{% endfor %}</div>{% endif %}
+<details><summary>All nutrients{{ ', per 100 g. A dish has a few grams of it' if nobody_eats_100g }}</summary><div class="nutri">{% for title, rows in d.nutrients.items() %}
 <div><h3>{{ title }}</h3><table class="facts">{% for r in rows %}<tr><td style="width:44%">{{ r.name }}</td><td class="n">{{ {'trace': 'a trace', 'below': 'less than ' ~ r.amount|number ~ ' ' ~ r.unit}.get(r.note) or r.amount|number ~ ' ' ~ r.unit }}</td><td style="width:30%">{% if r.percent is not none %}<div class="level{{ ' limit' if r.id in label.limits }}" role="img" aria-label="{{ r.percent|round|int }}% of a day"><i style="width:{{ [r.percent, 100]|min }}%"></i></div>{% endif %}</td></tr>{% endfor %}</table></div>{% endfor %}</div>
-<p class="soft">The bar is the share of a day: {{ out(label.url, 'EU food label amounts') }}, one number for all adults. What is not in the list is not known, not zero.</p>
+<p class="soft">The bar is the share of a day: {{ out(label.url, 'EU food label amounts') }}, one number for all adults. What is not in the list is not known, not zero.</p></details>
 {% if d.tables|length > 1 %}<details><summary>What the other tables say ({{ d.tables|length }})</summary><div class="scroll"><table class="facts"><tr><th>Food</th><th>Table</th><th class="n">kcal</th><th class="n">protein</th><th class="n">fat</th><th class="n">carbs</th><th class="n">fibre</th></tr>
 {% for state, food, src, url, how, v in d.tables %}<tr><td>{{ food }}</td><td>{{ source(src) }}</td>{% for n in ('energy-kcal', 'protein', 'fat', 'carbohydrate', 'fibre') %}<td class="n">{{ v[n]|number if v.get(n) is not none else '?' }}</td>{% endfor %}</tr>{% endfor %}</table></div><p class="soft">Countries measure other samples in other ways, so the numbers differ. We show one table and never mix them.</p></details>{% endif %}
 </section>
 {% endif %}
 
 <div class="even">
-{% if d.tastes %}<section id="taste"><h2>Taste</h2><table class="facts">{% set seen = namespace(s=[]) %}{% for t in d.tastes if t.sense not in seen.s %}{% set seen.s = seen.s + [t.sense] %}<tr><td style="width:24%" class="first">{{ t.sense }}</td><td><div class="level" role="img" aria-label="{{ t.score|round|int }} of 100"><i style="width:{{ t.score }}%"></i></div></td><td class="n">{{ t.score|round|int }}</td><td class="soft">{{ t.state }}</td></tr>{% endfor %}</table><p class="soft">0 to 100, by a trained tasting panel: {{ source('dutch-taste-database') }}.</p></section>{% endif %}
+{% if d.tastes %}<section id="taste"><h2>Taste</h2>{% set states = d.tastes|map(attribute='state')|unique|list %}{% for state in states[:2] %}{% if states|length > 1 %}<h3 class="first">{{ state|replace('-', ' ') }}</h3>{% endif %}<table class="facts">{% set seen = namespace(s=[]) %}{% for t in d.tastes if t.state == state and t.sense not in seen.s %}{% set seen.s = seen.s + [t.sense] %}<tr><td style="width:28%" class="first">{{ t.sense }}</td><td><div class="level" role="img" aria-label="{{ t.score|round|int }} of 100"><i style="width:{{ t.score }}%"></i></div></td><td class="n">{{ t.score|round|int }}</td></tr>{% endfor %}</table>{% endfor %}<p class="soft">0 to 100, by a trained tasting panel: {{ source('dutch-taste-database') }}. <a href="/learn/taste">The strongest of each taste</a></p></section>{% endif %}
 {% if d.weights %}<section id="weight"><h2>What it weighs</h2><table class="facts">{% for unit, grams, food, src in d.weights %}<tr><td>1 {{ unit }}</td><td class="n">{{ grams|number }} g</td><td class="proof">{{ source(src) }}</td></tr>{% endfor %}</table></section>{% endif %}
 </div>
 

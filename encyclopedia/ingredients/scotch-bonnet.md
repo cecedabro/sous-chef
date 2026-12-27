@@ -17,18 +17,18 @@ decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Goes with
 
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 10 of our 24 recipes with scotch bonnet have it, 44.2 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 15 of our 24 recipes with scotch bonnet have it, 36.8 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 10 of our 24 recipes with scotch bonnet have it, 44.2 times as often as by chance
 - **[okra](../ingredients/okra.md)**: 4 of our 24 recipes with scotch bonnet have it, 26.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 24 recipes with scotch bonnet have it, 22.6 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 9 of our 24 recipes with scotch bonnet have it, 15.7 times as often as by chance
-- **[fish](../ingredients/fish.md)**: 3 of our 24 recipes with scotch bonnet have it, 12.3 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 24 recipes with scotch bonnet have it, 22.6 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 11 of our 24 recipes with scotch bonnet have it, 5.3 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 6 of our 24 recipes with scotch bonnet have it, 6.1 times as often as by chance
 - **[spinach](../ingredients/spinach.md)**: 4 of our 24 recipes with scotch bonnet have it, 11.4 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 6 of our 24 recipes with scotch bonnet have it, 5.7 times as often as by chance
 - **[curry powder](../ingredients/curry-powder.md)**: 4 of our 24 recipes with scotch bonnet have it, 8.8 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 24 recipes with scotch bonnet have it, 7.8 times as often as by chance
-- **[ground ginger](../ingredients/ground-ginger.md)**: 3 of our 24 recipes with scotch bonnet have it, 7.5 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 4 of our 24 recipes with scotch bonnet have it, 6.3 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 5 of our 24 recipes with scotch bonnet have it, 6.2 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 24 recipes with scotch bonnet have it, 7.8 times as often as by chance
 - **[goat](../ingredients/goat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

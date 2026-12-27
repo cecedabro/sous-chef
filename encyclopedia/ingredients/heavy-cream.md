@@ -21,18 +21,18 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[mixed berries](../ingredients/mixed-berries.md)**: 3 of our 145 recipes with heavy cream have it, 17.5 times as often as by chance
-- **[gelatin](../ingredients/gelatin.md)**: 8 of our 145 recipes with heavy cream have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[kirsch](../ingredients/kirsch.md)**: 3 of our 145 recipes with heavy cream have it, 12.5 times as often as by chance
-- **[coffee liqueur](../ingredients/coffee-liqueur.md)**: 3 of our 145 recipes with heavy cream have it, 12.5 times as often as by chance
-- **[vanilla bean](../ingredients/vanilla-bean.md)**: 7 of our 145 recipes with heavy cream have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[mascarpone](../ingredients/mascarpone.md)**: 9 of our 145 recipes with heavy cream have it, 12.0 times as often as by chance
-- **[cognac](../ingredients/cognac.md)**: 4 of our 145 recipes with heavy cream have it, 11.7 times as often as by chance
-- **[chocolate syrup](../ingredients/chocolate-syrup.md)**: 3 of our 145 recipes with heavy cream have it, 11.0 times as often as by chance
-- **[dark rum](../ingredients/dark-rum.md)**: 5 of our 145 recipes with heavy cream have it, 9.1 times as often as by chance
-- **[gruyère](../ingredients/gruyere.md)**: 3 of our 145 recipes with heavy cream have it, 8.0 times as often as by chance
-- **[raspberry](../ingredients/raspberry.md)**: 3 of our 145 recipes with heavy cream have it, 6.7 times as often as by chance
 - **[egg yolk](../ingredients/egg-yolk.md)**: 27 of our 145 recipes with heavy cream have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[gelatin](../ingredients/gelatin.md)**: 8 of our 145 recipes with heavy cream have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 18 of our 145 recipes with heavy cream have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[vanilla bean](../ingredients/vanilla-bean.md)**: 7 of our 145 recipes with heavy cream have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 12 of our 145 recipes with heavy cream have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[mascarpone](../ingredients/mascarpone.md)**: 9 of our 145 recipes with heavy cream have it, 12.0 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 27 of our 145 recipes with heavy cream have it, 2.9 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 10 of our 145 recipes with heavy cream have it, 4.7 times as often as by chance
+- **[dark rum](../ingredients/dark-rum.md)**: 5 of our 145 recipes with heavy cream have it, 9.1 times as often as by chance
+- **[cognac](../ingredients/cognac.md)**: 4 of our 145 recipes with heavy cream have it, 11.7 times as often as by chance
+- **[mixed berries](../ingredients/mixed-berries.md)**: 3 of our 145 recipes with heavy cream have it, 17.5 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 145 recipes with heavy cream have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[smoked haddock](../ingredients/smoked-haddock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[cider](../ingredients/cider.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

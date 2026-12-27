@@ -23,8 +23,6 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 - **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 10 recipes with cassava have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 10 recipes with cassava have it, 4.9 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 10 recipes with cassava have it, 4.7 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 3 of our 10 recipes with cassava have it, 1.5 times as often as by chance
 
 ## In threes
 

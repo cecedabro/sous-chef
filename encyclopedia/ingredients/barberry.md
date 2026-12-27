@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of plants. Latin: *Berberis*. [Wikipedia](https://en.wikipedia.org/wiki/Berberis) · [Nederlands](https://nl.wikipedia.org/wiki/Berberis) · [Wikidata Q158503](https://www.wikidata.org/wiki/Q158503)
+Latin: *Berberis*. [Wikipedia](https://en.wikipedia.org/wiki/Berberis) · [Nederlands](https://nl.wikipedia.org/wiki/Berberis) · [Wikidata Q158503](https://www.wikidata.org/wiki/Q158503)
 
 ## Goes with
 

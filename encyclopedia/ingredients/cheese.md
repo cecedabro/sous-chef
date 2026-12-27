@@ -21,19 +21,18 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[guacamole](../ingredients/guacamole.md)**: 3 of our 95 recipes with cheese have it, 22.3 times as often as by chance
-- **[endive](../ingredients/endive.md)**: 4 of our 95 recipes with cheese have it, 17.8 times as often as by chance
-- **[macaroni](../ingredients/macaroni.md)**: 5 of our 95 recipes with cheese have it, 17.2 times as often as by chance
-- **[brown bean](../ingredients/brown-bean.md)**: 3 of our 95 recipes with cheese have it, 13.4 times as often as by chance
-- **[caraway](../ingredients/caraway.md)**: 5 of our 95 recipes with cheese have it, 9.7 times as often as by chance
 - **[ham](../ingredients/ham.md)**: 9 of our 95 recipes with cheese have it, 9.6 times as often as by chance
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 95 recipes with cheese have it, 7.0 times as often as by chance
-- **[mixed herbs](../ingredients/mixed-herbs.md)**: 5 of our 95 recipes with cheese have it, 6.8 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 5 of our 95 recipes with cheese have it, 5.9 times as often as by chance
-- **[puff pastry](../ingredients/puff-pastry.md)**: 3 of our 95 recipes with cheese have it, 5.1 times as often as by chance
-- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 3 of our 95 recipes with cheese have it, 5.1 times as often as by chance
+- **[macaroni](../ingredients/macaroni.md)**: 5 of our 95 recipes with cheese have it, 17.2 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 11 of our 95 recipes with cheese have it, 5.1 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 3 of our own recipes
+- **[endive](../ingredients/endive.md)**: 4 of our 95 recipes with cheese have it, 17.8 times as often as by chance
+- **[caraway](../ingredients/caraway.md)**: 5 of our 95 recipes with cheese have it, 9.7 times as often as by chance
+- **[guacamole](../ingredients/guacamole.md)**: 3 of our 95 recipes with cheese have it, 22.3 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 9 of our 95 recipes with cheese have it, 4.6 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 19 of our 95 recipes with cheese have it, 2.3 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 5 of our 95 recipes with cheese have it, 6.8 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 9 of our 95 recipes with cheese have it, 3.6 times as often as by chance
+- **[brown bean](../ingredients/brown-bean.md)**: 3 of our 95 recipes with cheese have it, 13.4 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 5 of our 95 recipes with cheese have it, 5.9 times as often as by chance
 
 ## Choosing and keeping
 

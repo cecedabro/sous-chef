@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of plants. Latin: *Scorzonera*. [Wikipedia](https://en.wikipedia.org/wiki/Scorzonera) · [Nederlands](https://nl.wikipedia.org/wiki/Schorseneer) · [Wikidata Q1140322](https://www.wikidata.org/wiki/Q1140322)
+Latin: *Scorzonera*. [Wikipedia](https://en.wikipedia.org/wiki/Scorzonera) · [Nederlands](https://nl.wikipedia.org/wiki/Schorseneer) · [Wikidata Q1140322](https://www.wikidata.org/wiki/Q1140322)
 
 ## Diet
 

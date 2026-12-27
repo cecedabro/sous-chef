@@ -4,13 +4,5 @@ Without amounts we can compare: [tequila](../ingredients/tequila.md), [lime juic
 
 Source: [Mexican Tequila Marinade](../../catalogue/recipes/m/mexican-tequila-marinade.md).
 
-## Looks like
-
-- [Lunumiris](../mixes/w-lunumiris.md): shares lime juice, salt, black pepper
-- [Pork Marinade](../mixes/p-pork-marinade.md): shares lime juice, salt, black pepper
-- [Merkén](../mixes/w-merken.md): shares salt, black pepper
-- [Firecracker Marinade](../mixes/f-firecracker-marinade.md): shares habanero, salt, black pepper
-- [Balsamic Marinade](../mixes/b-balsamic-marinade.md): shares salt, black pepper
-
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

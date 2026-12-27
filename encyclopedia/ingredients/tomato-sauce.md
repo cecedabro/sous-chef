@@ -18,17 +18,17 @@ Sauce made primarily from tomatoes. [Wikipedia](https://en.wikipedia.org/wiki/To
 ## Goes with
 
 - **[mozzarella](../ingredients/mozzarella.md)**: 7 of our 43 recipes with tomato sauce have it, 12.1 times as often as by chance
-- **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 3 of our 43 recipes with tomato sauce have it, 9.0 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 4 of our 43 recipes with tomato sauce have it, 8.6 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 9 of our 43 recipes with tomato sauce have it, 7.9 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 8 of our 43 recipes with tomato sauce have it, 7.0 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 43 recipes with tomato sauce have it, 5.5 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 18 of our 43 recipes with tomato sauce have it, 2.8 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 5 of our 43 recipes with tomato sauce have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[oregano](../ingredients/oregano.md)**: 5 of our 43 recipes with tomato sauce have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[cabbage](../ingredients/cabbage.md)**: 4 of our 43 recipes with tomato sauce have it, 8.6 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 43 recipes with tomato sauce have it, 5.5 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 6 of our 43 recipes with tomato sauce have it, 4.0 times as often as by chance
-- **[dry yeast](../ingredients/dry-yeast.md)**: 3 of our 43 recipes with tomato sauce have it, 3.9 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 4 of our 43 recipes with tomato sauce have it, 3.5 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 43 recipes with tomato sauce have it, 3.4 times as often as by chance
+- **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 3 of our 43 recipes with tomato sauce have it, 9.0 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 9 of our 43 recipes with tomato sauce have it, 2.5 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 6 of our 43 recipes with tomato sauce have it, 3.3 times as often as by chance
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[ground turkey](../ingredients/ground-turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes

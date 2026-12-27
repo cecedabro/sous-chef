@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of edible plant. Latin: *Eutrema japonicum*. [Wikipedia](https://en.wikipedia.org/wiki/Wasabi) · [Nederlands](https://nl.wikipedia.org/wiki/Eutrema_japonicum) · [Wikidata Q49855](https://www.wikidata.org/wiki/Q49855)
+Latin: *Eutrema japonicum*. [Wikipedia](https://en.wikipedia.org/wiki/Wasabi) · [Nederlands](https://nl.wikipedia.org/wiki/Eutrema_japonicum) · [Wikidata Q49855](https://www.wikidata.org/wiki/Q49855)
 
 ## What it weighs
 

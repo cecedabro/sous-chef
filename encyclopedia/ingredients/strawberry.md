@@ -25,18 +25,18 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: 3 of our 33 recipes with strawberry have it, 32.1 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 6 of our 33 recipes with strawberry have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[whipped cream](../ingredients/whipped-cream.md)**: 5 of our 33 recipes with strawberry have it, 29.2 times as often as by chance
 - **[peach](../ingredients/peach.md)**: 3 of our 33 recipes with strawberry have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: 3 of our 33 recipes with strawberry have it, 32.1 times as often as by chance
 - **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 4 of our 33 recipes with strawberry have it, 13.9 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 6 of our 33 recipes with strawberry have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[ice](../ingredients/ice.md)**: 4 of our 33 recipes with strawberry have it, 9.7 times as often as by chance
-- **[orange](../ingredients/orange.md)**: 3 of our 33 recipes with strawberry have it, 9.0 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 5 of our 33 recipes with strawberry have it, 6.8 times as often as by chance
-- **[cream](../ingredients/cream.md)**: 4 of our 33 recipes with strawberry have it, 6.0 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 33 recipes with strawberry have it, 5.9 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 4 of our 33 recipes with strawberry have it, 9.7 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 5 of our 33 recipes with strawberry have it, 6.8 times as often as by chance
+- **[orange](../ingredients/orange.md)**: 3 of our 33 recipes with strawberry have it, 9.0 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 4 of our 33 recipes with strawberry have it, 6.0 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 33 recipes with strawberry have it, 4.4 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 7 of our 33 recipes with strawberry have it, 2.8 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 6 of our 33 recipes with strawberry have it, 1.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

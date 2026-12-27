@@ -18,17 +18,13 @@ Fortified wine made from white grapes. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Goes with
 
-- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 20 recipes with sherry have it, 19.3 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 3 of our 20 recipes with sherry have it, 10.6 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 20 recipes with sherry have it, 8.3 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 5 of our 20 recipes with sherry have it, 8.2 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 20 recipes with sherry have it, 7.1 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 20 recipes with sherry have it, 19.3 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 20 recipes with sherry have it, 8.3 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 3 of our 20 recipes with sherry have it, 10.6 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 20 recipes with sherry have it, 5.8 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 20 recipes with sherry have it, 4.4 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 20 recipes with sherry have it, 7.1 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 3 of our 20 recipes with sherry have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[parsley](../ingredients/parsley.md)**: 4 of our 20 recipes with sherry have it, 2.4 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 20 recipes with sherry have it, 2.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 20 recipes with sherry have it, 2.0 times as often as by chance
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes

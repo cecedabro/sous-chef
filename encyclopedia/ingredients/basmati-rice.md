@@ -18,17 +18,17 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[cashew](../ingredients/cashew.md)**: 4 of our 19 recipes with basmati rice have it, 37.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[saffron](../ingredients/saffron.md)**: 3 of our 19 recipes with basmati rice have it, 23.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[chickpea](../ingredients/chickpea.md)**: 3 of our 19 recipes with basmati rice have it, 19.7 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: 5 of our 19 recipes with basmati rice have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[saffron](../ingredients/saffron.md)**: 3 of our 19 recipes with basmati rice have it, 23.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[cumin](../ingredients/cumin.md)**: 6 of our 19 recipes with basmati rice have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[ghee](../ingredients/ghee.md)**: 3 of our 19 recipes with basmati rice have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 19 recipes with basmati rice have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 19 recipes with basmati rice have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[chickpea](../ingredients/chickpea.md)**: 3 of our 19 recipes with basmati rice have it, 19.7 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 19 recipes with basmati rice have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 19 recipes with basmati rice have it, 6.0 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 4 of our 19 recipes with basmati rice have it, 6.6 times as often as by chance
 - **[curry powder](../ingredients/curry-powder.md)**: 3 of our 19 recipes with basmati rice have it, 8.4 times as often as by chance
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 19 recipes with basmati rice have it, 8.2 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 4 of our 19 recipes with basmati rice have it, 6.6 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 3 of our 19 recipes with basmati rice have it, 6.3 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 19 recipes with basmati rice have it, 6.0 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 19 recipes with basmati rice have it, 5.1 times as often as by chance
 - **[barberry](../ingredients/barberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[dried lime](../ingredients/dried-lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

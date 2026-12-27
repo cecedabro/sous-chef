@@ -17,18 +17,18 @@ teaspoon: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[anise](../ingredients/anise.md)**: 4 of our 71 recipes with ground ginger have it, 18.4 times as often as by chance
-- **[golden syrup](../ingredients/golden-syrup.md)**: 3 of our 71 recipes with ground ginger have it, 16.3 times as often as by chance
-- **[pumpkin](../ingredients/pumpkin.md)**: 5 of our 71 recipes with ground ginger have it, 13.0 times as often as by chance
-- **[sambal](../ingredients/sambal.md)**: 6 of our 71 recipes with ground ginger have it, 11.6 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 7 of our 71 recipes with ground ginger have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[okra](../ingredients/okra.md)**: 4 of our 71 recipes with ground ginger have it, 8.8 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 71 recipes with ground ginger have it, 8.5 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 3 of our 71 recipes with ground ginger have it, 7.5 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 26 of our 71 recipes with ground ginger have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[cloves](../ingredients/cloves.md)**: 15 of our 71 recipes with ground ginger have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[cardamom](../ingredients/cardamom.md)**: 8 of our 71 recipes with ground ginger have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 71 recipes with ground ginger have it, 6.1 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 14 of our 71 recipes with ground ginger have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cardamom](../ingredients/cardamom.md)**: 9 of our 71 recipes with ground ginger have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[molasses](../ingredients/molasses.md)**: 7 of our 71 recipes with ground ginger have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[nutmeg](../ingredients/nutmeg.md)**: 10 of our 71 recipes with ground ginger have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[allspice](../ingredients/allspice.md)**: 5 of our 71 recipes with ground ginger have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[sambal](../ingredients/sambal.md)**: 6 of our 71 recipes with ground ginger have it, 11.6 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 12 of our 71 recipes with ground ginger have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[pumpkin](../ingredients/pumpkin.md)**: 5 of our 71 recipes with ground ginger have it, 13.0 times as often as by chance
+- **[anise](../ingredients/anise.md)**: 4 of our 71 recipes with ground ginger have it, 18.4 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 10 of our 71 recipes with ground ginger have it, 3.8 times as often as by chance
 - **[pumpkin puree](../ingredients/pumpkin-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[dill seed](../ingredients/dill-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -40,10 +40,10 @@ teaspoon: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [ground ginger](../ingredients/ground-ginger.md): 12 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [ground ginger](../ingredients/ground-ginger.md): 9 recipes
-- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [ground ginger](../ingredients/ground-ginger.md): 7 recipes
+- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [ground ginger](../ingredients/ground-ginger.md): 8 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [ground ginger](../ingredients/ground-ginger.md) + [nutmeg](../ingredients/nutmeg.md): 7 recipes
 - [ground ginger](../ingredients/ground-ginger.md) + [paprika](../ingredients/paprika.md) + [tomato](../ingredients/tomato.md): 7 recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [ground ginger](../ingredients/ground-ginger.md) + [paprika](../ingredients/paprika.md): 6 recipes
+- [cardamom](../ingredients/cardamom.md) + [cloves](../ingredients/cloves.md) + [ground ginger](../ingredients/ground-ginger.md): 6 recipes
 
 ## In spice mixes and flavour bases
 

@@ -18,18 +18,18 @@ Dehydrated broth or stock formed into a small cube. [Wikipedia](https://en.wikip
 
 ## Goes with
 
-- **[stockfish](../ingredients/stockfish.md)**: 5 of our 101 recipes with stock cube have it, 35.0 times as often as by chance
-- **[dried fish](../ingredients/dried-fish.md)**: 7 of our 101 recipes with stock cube have it, 32.6 times as often as by chance
-- **[periwinkle](../ingredients/periwinkle.md)**: 3 of our 101 recipes with stock cube have it, 31.5 times as often as by chance
-- **[potash](../ingredients/potash.md)**: 6 of our 101 recipes with stock cube have it, 28.0 times as often as by chance
-- **[locust bean](../ingredients/locust-bean.md)**: 7 of our 101 recipes with stock cube have it, 26.7 times as often as by chance
-- **[scent leaf](../ingredients/scent-leaf.md)**: 3 of our 101 recipes with stock cube have it, 25.2 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 23 of our 101 recipes with stock cube have it, 24.1 times as often as by chance
-- **[goat](../ingredients/goat.md)**: 4 of our 101 recipes with stock cube have it, 24.0 times as often as by chance
-- **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 101 recipes with stock cube have it, 23.3 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 38 of our 101 recipes with stock cube have it, 22.2 times as often as by chance
-- **[crayfish](../ingredients/crayfish.md)**: 4 of our 101 recipes with stock cube have it, 21.0 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 23 of our 101 recipes with stock cube have it, 24.1 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 14 of our 101 recipes with stock cube have it, 15.1 times as often as by chance
 - **[habanero](../ingredients/habanero.md)**: 12 of our 101 recipes with stock cube have it, 16.2 times as often as by chance
+- **[dried fish](../ingredients/dried-fish.md)**: 7 of our 101 recipes with stock cube have it, 32.6 times as often as by chance
+- **[locust bean](../ingredients/locust-bean.md)**: 7 of our 101 recipes with stock cube have it, 26.7 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 9 of our 101 recipes with stock cube have it, 15.7 times as often as by chance
+- **[potash](../ingredients/potash.md)**: 6 of our 101 recipes with stock cube have it, 28.0 times as often as by chance
+- **[stockfish](../ingredients/stockfish.md)**: 5 of our 101 recipes with stock cube have it, 35.0 times as often as by chance
+- **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 101 recipes with stock cube have it, 23.3 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 25 of our 101 recipes with stock cube have it, 2.8 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 12 of our 101 recipes with stock cube have it, 5.1 times as often as by chance
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[beef bone](../ingredients/beef-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes

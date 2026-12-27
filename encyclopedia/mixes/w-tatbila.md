@@ -7,10 +7,10 @@ Source: [Tatbila](../../catalogue/mixes/tatbila.md). A script picked the names f
 ## Looks like
 
 - [Tandoori Masala](../mixes/t-tandoori-masala.md): shares lemon juice, garlic, cilantro, cumin, paprika
-- [Chimichurri](../mixes/w-chimichurri.md): shares lemon juice, garlic, parsley
-- [Gremolata](../mixes/w-gremolata.md): shares garlic, parsley
 - [Chermoula](../mixes/w-chermoula.md): shares lemon juice, garlic, parsley, cumin, paprika
-- [Persillade](../mixes/w-persillade.md): shares garlic, parsley
+- [Chimichurri](../mixes/w-chimichurri.md): shares lemon juice, garlic, parsley
+- [Dry Rub](../mixes/d-dry-rub.md): shares cumin, paprika
+- [Seafood Marinade](../mixes/s-seafood-marinade.md): shares lemon juice, parsley
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

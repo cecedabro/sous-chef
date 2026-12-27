@@ -29,6 +29,7 @@ class Dossier:
     weights: list                         # [(unit, grams, food, source)]
     tastes: list                          # Taste
     goes_with: list                       # [(id, name, because)]
+    threes: list                          # [((a, b, c), in how many recipes)]
     mixes: list
     cuisines: list                        # [(cuisine, in how many recipes, of how many)]
     guides: dict                          # title -> (text, url)
@@ -76,7 +77,8 @@ def dossier(book, i, daily):
         diet=k.diet(i),
         weights=k.portions(i),
         tastes=k.tastes(i),
-        goes_with=[(book.by_name(f.text), f.text, f.because) for f in questions.goes_with(k, i, 12)] if i in k.used_in else [],
+        goes_with=[(book.by_name(f.text), f.text, f.because) for f in questions.goes_with(k, i, 40)] if i in k.used_in else [],
+        threes=[(three, n) for three, n in book.groups_of_three(k.used_in.get(i, ()), n=40) if i in three][:6],
         mixes=sorted(book.in_mix.get(i, ()), key=lambda m: m.title),
         cuisines=[(c, n, total) for _, c, n, total in book.cuisines_of(i)],
         guides={title: (first_part(guides[t][0], 900), guides[t][1]) for t, title in TOPICS.items() if t in guides},

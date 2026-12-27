@@ -8,8 +8,8 @@ Source: [Italian seasoning](../../catalogue/mixes/italian-seasoning.md). A scrip
 
 - [Italian Seasoning](../mixes/i-italian-seasoning.md): shares basil, oregano, rosemary, thyme, marjoram, sage, savory, chile flakes, garlic powder
 - [Herbes de Provence](../mixes/w-herbes-de-provence.md): shares basil, oregano, rosemary, thyme, marjoram, savory, black pepper
-- [Bouquet garni](../mixes/w-bouquet-garni.md): shares basil, rosemary, thyme, parsley, savory, black pepper
 - [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md): shares basil, oregano, rosemary, parsley, black pepper
+- [Bouquet garni](../mixes/w-bouquet-garni.md): shares basil, rosemary, thyme, parsley, savory, black pepper
 - [Cajunkruiden](../mixes/nl-cajunkruiden.md): shares oregano, thyme, garlic powder, black pepper
 
 ---

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Vegetable. Latin: *Cucurbita pepo var. clypeata*. [Wikipedia](https://en.wikipedia.org/wiki/Pattypan_squash) · [Nederlands](https://nl.wikipedia.org/wiki/Patisson) · [Wikidata Q876892](https://www.wikidata.org/wiki/Q876892)
+Latin: *Cucurbita pepo var. clypeata*. [Wikipedia](https://en.wikipedia.org/wiki/Pattypan_squash) · [Nederlands](https://nl.wikipedia.org/wiki/Patisson) · [Wikidata Q876892](https://www.wikidata.org/wiki/Q876892)
 
 ## What it weighs
 

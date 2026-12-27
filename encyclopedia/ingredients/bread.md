@@ -21,17 +21,9 @@ slice: about 29 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Goes with
 
-- **[lettuce](../ingredients/lettuce.md)**: 4 of our 47 recipes with bread have it, 9.3 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: 5 of our 47 recipes with bread have it, 8.2 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 4 of our 47 recipes with bread have it, 9.3 times as often as by chance
 - **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 47 recipes with bread have it, 7.2 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 47 recipes with bread have it, 6.1 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 4 of our 47 recipes with bread have it, 3.8 times as often as by chance
-- **[vinegar](../ingredients/vinegar.md)**: 3 of our 47 recipes with bread have it, 2.6 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 3 of our 47 recipes with bread have it, 2.6 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 4 of our 47 recipes with bread have it, 2.1 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 11 of our 47 recipes with bread have it, 2.1 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 3 of our 47 recipes with bread have it, 1.9 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 7 of our 47 recipes with bread have it, 1.7 times as often as by chance
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 
 ## Choosing and keeping

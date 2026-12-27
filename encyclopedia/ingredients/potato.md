@@ -29,18 +29,18 @@ decilitre diced: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[beef tallow](../ingredients/beef-tallow.md)**: 3 of our 287 recipes with potato have it, 14.8 times as often as by chance
-- **[chaat masala](../ingredients/chaat-masala.md)**: 3 of our 287 recipes with potato have it, 11.1 times as often as by chance
-- **[clam](../ingredients/clam.md)**: 5 of our 287 recipes with potato have it, 10.6 times as often as by chance
-- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 287 recipes with potato have it, 8.9 times as often as by chance
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 287 recipes with potato have it, 7.4 times as often as by chance
-- **[beetroot](../ingredients/beetroot.md)**: 7 of our 287 recipes with potato have it, 6.9 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 73 of our 287 recipes with potato have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[cabbage](../ingredients/cabbage.md)**: 16 of our 287 recipes with potato have it, 5.1 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 18 of our 287 recipes with potato have it, 4.6 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 15 of our 287 recipes with potato have it, 5.0 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 85 of our 287 recipes with potato have it, 1.6 times as often as by chance
 - **[caraway](../ingredients/caraway.md)**: 10 of our 287 recipes with potato have it, 6.4 times as often as by chance
-- **[brown bean](../ingredients/brown-bean.md)**: 4 of our 287 recipes with potato have it, 5.9 times as often as by chance
-- **[turnip](../ingredients/turnip.md)**: 6 of our 287 recipes with potato have it, 5.9 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 19 of our 287 recipes with potato have it, 3.4 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 21 of our 287 recipes with potato have it, 3.1 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 30 of our 287 recipes with potato have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[chile powder](../ingredients/chile-powder.md)**: 18 of our 287 recipes with potato have it, 3.2 times as often as by chance
 - **[cauliflower](../ingredients/cauliflower.md)**: 9 of our 287 recipes with potato have it, 5.8 times as often as by chance
-- **[corned beef](../ingredients/corned-beef.md)**: 3 of our 287 recipes with potato have it, 5.5 times as often as by chance
-- **[chana dal](../ingredients/chana-dal.md)**: 3 of our 287 recipes with potato have it, 5.5 times as often as by chance
+- **[clam](../ingredients/clam.md)**: 5 of our 287 recipes with potato have it, 10.6 times as often as by chance
 - **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 3 of our own recipes
 - **[sorrel](../ingredients/sorrel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes

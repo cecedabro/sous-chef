@@ -9,8 +9,8 @@ Source: [Grill Seasoning](../../catalogue/recipes/g/grill-seasoning.md).
 - [Firecracker Rub](../mixes/f-firecracker-rub.md): shares brown sugar, salt, black pepper, cayenne pepper, rosemary, garlic powder, smoked paprika
 - [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md): shares salt, chile flakes, cayenne pepper, garlic powder, smoked paprika, lemon pepper
 - [Rib Rub](../mixes/r-rib-rub.md): shares brown sugar, salt, cayenne pepper, rosemary, garlic powder, smoked paprika
-- [Salmon Seasoning](../mixes/s-salmon-seasoning.md): shares salt, black pepper, chile flakes, paprika, cayenne pepper, garlic powder
-- [Spice Rub](../mixes/s-spice-rub.md): shares brown sugar, salt, black pepper, paprika, cayenne pepper, rosemary
+- [Poultry Shake](../mixes/p-poultry-shake.md): shares salt, paprika, cayenne pepper, garlic powder, lemon pepper
+- [Barbecue Rub](../mixes/b-barbecue-rub.md): shares brown sugar, salt, paprika, cayenne pepper, rosemary, garlic powder
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

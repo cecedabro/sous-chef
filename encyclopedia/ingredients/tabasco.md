@@ -14,12 +14,8 @@ decilitre: about 95.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 - **[gochujang](../ingredients/gochujang.md)**: 3 of our 17 recipes with tabasco have it, 149.6 times as often as by chance
 - **[cabbage](../ingredients/cabbage.md)**: 3 of our 17 recipes with tabasco have it, 16.3 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 3 of our 17 recipes with tabasco have it, 12.5 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 4 of our 17 recipes with tabasco have it, 8.2 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 17 recipes with tabasco have it, 4.2 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 3 of our 17 recipes with tabasco have it, 3.3 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 17 recipes with tabasco have it, 2.4 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 5 of our 17 recipes with tabasco have it, 1.5 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 3 of our 17 recipes with tabasco have it, 12.5 times as often as by chance
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[tomato juice](../ingredients/tomato-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[horseradish](../ingredients/horseradish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes

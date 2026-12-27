@@ -4,7 +4,7 @@
 
 ## What it is
 
-Food. [Wikipedia](https://en.wikipedia.org/wiki/Bottarga) · [Nederlands](https://nl.wikipedia.org/wiki/Bottarga) · [Wikidata Q894875](https://www.wikidata.org/wiki/Q894875)
+[Wikipedia](https://en.wikipedia.org/wiki/Bottarga) · [Nederlands](https://nl.wikipedia.org/wiki/Bottarga) · [Wikidata Q894875](https://www.wikidata.org/wiki/Q894875)
 
 ## Diet
 

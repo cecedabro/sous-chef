@@ -27,9 +27,6 @@ Alcoholic beverage obtained by fermenting starchy materials and not distilled. [
 ## Goes with
 
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 18 recipes with beer have it, 6.9 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 18 recipes with beer have it, 3.8 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 6 of our 18 recipes with beer have it, 1.7 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 18 recipes with beer have it, 1.5 times as often as by chance
 - **[bratwurst](../ingredients/bratwurst.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[beef brisket](../ingredients/beef-brisket.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 

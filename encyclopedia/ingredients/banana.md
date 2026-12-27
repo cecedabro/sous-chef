@@ -25,18 +25,18 @@ piece: about 120 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[ice cream](../ingredients/ice-cream.md)**: 4 of our 65 recipes with banana have it, 17.4 times as often as by chance
-- **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: 3 of our 65 recipes with banana have it, 16.3 times as often as by chance
-- **[whipped cream](../ingredients/whipped-cream.md)**: 4 of our 65 recipes with banana have it, 11.9 times as often as by chance
 - **[strawberry](../ingredients/strawberry.md)**: 6 of our 65 recipes with banana have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[pineapple](../ingredients/pineapple.md)**: 4 of our 65 recipes with banana have it, 11.3 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 16 of our 65 recipes with banana have it, 4.6 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 17 of our 65 recipes with banana have it, 4.1 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 21 of our 65 recipes with banana have it, 2.9 times as often as by chance
+- **[ice cream](../ingredients/ice-cream.md)**: 4 of our 65 recipes with banana have it, 17.4 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 7 of our 65 recipes with banana have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[whipped cream](../ingredients/whipped-cream.md)**: 4 of our 65 recipes with banana have it, 11.9 times as often as by chance
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 65 recipes with banana have it, 8.2 times as often as by chance
-- **[maple syrup](../ingredients/maple-syrup.md)**: 3 of our 65 recipes with banana have it, 7.0 times as often as by chance
+- **[pineapple](../ingredients/pineapple.md)**: 4 of our 65 recipes with banana have it, 11.3 times as often as by chance
+- **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: 3 of our 65 recipes with banana have it, 16.3 times as often as by chance
 - **[ice](../ingredients/ice.md)**: 5 of our 65 recipes with banana have it, 6.2 times as often as by chance
 - **[orange](../ingredients/orange.md)**: 4 of our 65 recipes with banana have it, 6.1 times as often as by chance
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 65 recipes with banana have it, 5.9 times as often as by chance
-- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 65 recipes with banana have it, 5.2 times as often as by chance
-- **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 65 recipes with banana have it, 5.0 times as often as by chance
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[almond milk](../ingredients/almond-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes

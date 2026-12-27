@@ -17,17 +17,17 @@ slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 53 recipes with lime have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cilantro](../ingredients/cilantro.md)**: 20 of our 53 recipes with lime have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[lemon](../ingredients/lemon.md)**: 10 of our 53 recipes with lime have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[avocado](../ingredients/avocado.md)**: 4 of our 53 recipes with lime have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 53 recipes with lime have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[fish sauce](../ingredients/fish-sauce.md)**: 4 of our 53 recipes with lime have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[sparkling water](../ingredients/sparkling-water.md)**: 3 of our 53 recipes with lime have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 53 recipes with lime have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[jalapeño](../ingredients/jalapeno.md)**: 4 of our 53 recipes with lime have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[orange](../ingredients/orange.md)**: 4 of our 53 recipes with lime have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[cilantro](../ingredients/cilantro.md)**: 20 of our 53 recipes with lime have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 3 of our 53 recipes with lime have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[mint](../ingredients/mint.md)**: 6 of our 53 recipes with lime have it, 6.6 times as often as by chance
-- **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 53 recipes with lime have it, 5.4 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 10 of our 53 recipes with lime have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[ginger](../ingredients/ginger.md)**: 9 of our 53 recipes with lime have it, 3.9 times as often as by chance
 - **[ice](../ingredients/ice.md)**: 3 of our 53 recipes with lime have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[tequila](../ingredients/tequila.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[tonic water](../ingredients/tonic-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes

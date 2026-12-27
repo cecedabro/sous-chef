@@ -17,18 +17,18 @@ teaspoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[cake flour](../ingredients/cake-flour.md)**: 7 of our 227 recipes with baking powder have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[soy milk](../ingredients/soy-milk.md)**: 8 of our 227 recipes with baking powder have it, 11.5 times as often as by chance
-- **[candied cherry](../ingredients/candied-cherry.md)**: 3 of our 227 recipes with baking powder have it, 11.2 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 26 of our 227 recipes with baking powder have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 3 of our 227 recipes with baking powder have it, 7.0 times as often as by chance
-- **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 227 recipes with baking powder have it, 7.0 times as often as by chance
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 12 of our 227 recipes with baking powder have it, 6.8 times as often as by chance
-- **[buttermilk](../ingredients/buttermilk.md)**: 16 of our 227 recipes with baking powder have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 9 of our 227 recipes with baking powder have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[flour](../ingredients/flour.md)**: 180 of our 227 recipes with baking powder have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[egg](../ingredients/egg.md)**: 148 of our 227 recipes with baking powder have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 75 of our 227 recipes with baking powder have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[baking soda](../ingredients/baking-soda.md)**: 45 of our 227 recipes with baking powder have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[applesauce](../ingredients/applesauce.md)**: 3 of our 227 recipes with baking powder have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[mixed spice](../ingredients/mixed-spice.md)**: 4 of our 227 recipes with baking powder have it, 5.7 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 26 of our 227 recipes with baking powder have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[milk](../ingredients/milk.md)**: 92 of our 227 recipes with baking powder have it, 3.6 times as often as by chance
+- **[buttermilk](../ingredients/buttermilk.md)**: 16 of our 227 recipes with baking powder have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[cake flour](../ingredients/cake-flour.md)**: 7 of our 227 recipes with baking powder have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 9 of our 227 recipes with baking powder have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cornmeal](../ingredients/cornmeal.md)**: 12 of our 227 recipes with baking powder have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 78 of our 227 recipes with baking powder have it, 1.9 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 35 of our 227 recipes with baking powder have it, 3.0 times as often as by chance
 
 ## Choosing and keeping
 

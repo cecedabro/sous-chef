@@ -17,18 +17,12 @@ Distilled alcoholic beverage made from sugarcane. [Wikipedia](https://en.wikiped
 
 ## Goes with
 
-- **[brandy](../ingredients/brandy.md)**: 4 of our 22 recipes with rum have it, 33.5 times as often as by chance
 - **[ice](../ingredients/ice.md)**: 4 of our 22 recipes with rum have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 22 recipes with rum have it, 7.6 times as often as by chance
+- **[brandy](../ingredients/brandy.md)**: 4 of our 22 recipes with rum have it, 33.5 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 5 of our 22 recipes with rum have it, 7.4 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 10 of our 22 recipes with rum have it, 2.3 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 22 recipes with rum have it, 7.6 times as often as by chance
 - **[apple](../ingredients/apple.md)**: 3 of our 22 recipes with rum have it, 7.3 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 22 recipes with rum have it, 6.5 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 3 of our 22 recipes with rum have it, 5.5 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 3 of our 22 recipes with rum have it, 4.7 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 22 recipes with rum have it, 4.4 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 3 of our 22 recipes with rum have it, 3.5 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 22 recipes with rum have it, 2.8 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 22 recipes with rum have it, 2.7 times as often as by chance
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[sparkling water](../ingredients/sparkling-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes

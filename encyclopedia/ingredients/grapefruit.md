@@ -4,7 +4,7 @@
 
 ## What it is
 
-Nothospecies of plant. Latin: *Citrus paradisi*. [Wikipedia](https://en.wikipedia.org/wiki/Grapefruit) · [Nederlands](https://nl.wikipedia.org/wiki/Grapefruit) · [Wikidata Q41350](https://www.wikidata.org/wiki/Q41350)
+Latin: *Citrus paradisi*. [Wikipedia](https://en.wikipedia.org/wiki/Grapefruit) · [Nederlands](https://nl.wikipedia.org/wiki/Grapefruit) · [Wikidata Q41350](https://www.wikidata.org/wiki/Q41350)
 
 ## What it weighs
 

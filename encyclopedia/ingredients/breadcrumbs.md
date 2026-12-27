@@ -21,18 +21,18 @@ decilitre: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[mashed potato](../ingredients/mashed-potato.md)**: 3 of our 88 recipes with breadcrumbs have it, 24.1 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 3 of our 88 recipes with breadcrumbs have it, 18.1 times as often as by chance
-- **[gravy](../ingredients/gravy.md)**: 3 of our 88 recipes with breadcrumbs have it, 16.1 times as often as by chance
-- **[ground pork](../ingredients/ground-pork.md)**: 4 of our 88 recipes with breadcrumbs have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[marinara sauce](../ingredients/marinara-sauce.md)**: 3 of our 88 recipes with breadcrumbs have it, 11.1 times as often as by chance
-- **[crab](../ingredients/crab.md)**: 3 of our 88 recipes with breadcrumbs have it, 11.1 times as often as by chance
-- **[ricotta](../ingredients/ricotta.md)**: 6 of our 88 recipes with breadcrumbs have it, 10.0 times as often as by chance
-- **[currant](../ingredients/currant.md)**: 4 of our 88 recipes with breadcrumbs have it, 8.4 times as often as by chance
-- **[puff pastry](../ingredients/puff-pastry.md)**: 4 of our 88 recipes with breadcrumbs have it, 7.4 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 52 of our 88 recipes with breadcrumbs have it, 3.0 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 16 of our 88 recipes with breadcrumbs have it, 6.9 times as often as by chance
-- **[mixed herbs](../ingredients/mixed-herbs.md)**: 4 of our 88 recipes with breadcrumbs have it, 5.8 times as often as by chance
-- **[crème fraîche](../ingredients/creme-fraiche.md)**: 3 of our 88 recipes with breadcrumbs have it, 5.4 times as often as by chance
+- **[ground pork](../ingredients/ground-pork.md)**: 4 of our 88 recipes with breadcrumbs have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[parsley](../ingredients/parsley.md)**: 23 of our 88 recipes with breadcrumbs have it, 3.2 times as often as by chance
+- **[ricotta](../ingredients/ricotta.md)**: 6 of our 88 recipes with breadcrumbs have it, 10.0 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 10 of our 88 recipes with breadcrumbs have it, 4.3 times as often as by chance
+- **[mashed potato](../ingredients/mashed-potato.md)**: 3 of our 88 recipes with breadcrumbs have it, 24.1 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 9 of our 88 recipes with breadcrumbs have it, 4.6 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 3 of our 88 recipes with breadcrumbs have it, 18.1 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 4 of our 88 recipes with breadcrumbs have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[gravy](../ingredients/gravy.md)**: 3 of our 88 recipes with breadcrumbs have it, 16.1 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 7 of our 88 recipes with breadcrumbs have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes

@@ -26,30 +26,30 @@ slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[plum tomato](../ingredients/plum-tomato.md)**: 5 of our 90 recipes with red bell pepper have it, 11.2 times as often as by chance
-- **[long grain rice](../ingredients/long-grain-rice.md)**: 4 of our 90 recipes with red bell pepper have it, 9.0 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 90 recipes with red bell pepper have it, 7.8 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 5 of our 90 recipes with red bell pepper have it, 7.1 times as often as by chance
-- **[chickpea](../ingredients/chickpea.md)**: 5 of our 90 recipes with red bell pepper have it, 6.9 times as often as by chance
-- **[zucchini](../ingredients/zucchini.md)**: 4 of our 90 recipes with red bell pepper have it, 5.9 times as often as by chance
-- **[plantain](../ingredients/plantain.md)**: 3 of our 90 recipes with red bell pepper have it, 5.9 times as often as by chance
-- **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 90 recipes with red bell pepper have it, 5.9 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 30 of our 90 recipes with red bell pepper have it, 3.8 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 17 of our 90 recipes with red bell pepper have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[paprika](../ingredients/paprika.md)**: 20 of our 90 recipes with red bell pepper have it, 4.1 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 34 of our 90 recipes with red bell pepper have it, 2.5 times as often as by chance
 - **[curry powder](../ingredients/curry-powder.md)**: 10 of our 90 recipes with red bell pepper have it, 5.9 times as often as by chance
-- **[black bean](../ingredients/black-bean.md)**: 3 of our 90 recipes with red bell pepper have it, 5.9 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 34 of our 90 recipes with red bell pepper have it, 2.1 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 18 of our 90 recipes with red bell pepper have it, 3.1 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 16 of our 90 recipes with red bell pepper have it, 3.3 times as often as by chance
+- **[plum tomato](../ingredients/plum-tomato.md)**: 5 of our 90 recipes with red bell pepper have it, 11.2 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 12 of our 90 recipes with red bell pepper have it, 3.4 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 7 of our 90 recipes with red bell pepper have it, 5.5 times as often as by chance
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: 5 of our 90 recipes with red bell pepper have it, 5.5 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 8 of our 90 recipes with red bell pepper have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[choy sum](../ingredients/choy-sum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[lamb](../ingredients/lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
-- **[cheese](../ingredients/cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 3 of our own recipes
 - **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[broccolini](../ingredients/broccolini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[rump steak](../ingredients/rump-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## In threes
 

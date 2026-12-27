@@ -19,7 +19,6 @@ Distilled alcoholic beverage. [Wikipedia](https://en.wikipedia.org/wiki/Vodka) Â
 
 - **[ice](../ingredients/ice.md)**: 5 of our 15 recipes with vodka have it, 26.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[lime juice](../ingredients/lime-juice.md)**: 4 of our 15 recipes with vodka have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[lemon](../ingredients/lemon.md)**: 3 of our 15 recipes with vodka have it, 5.1 times as often as by chance
 - **[crÃ¨me de menthe](../ingredients/creme-de-menthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[cranberry juice](../ingredients/cranberry-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[peach schnapps](../ingredients/peach-schnapps.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

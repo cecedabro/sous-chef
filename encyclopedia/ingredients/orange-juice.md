@@ -26,13 +26,6 @@ decilitre: about 104 g ([Swiss Food Composition Database 7.1](../../data/sources
 ## Goes with
 
 - **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 29 recipes with orange juice have it, 12.9 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 29 recipes with orange juice have it, 5.6 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 3 of our 29 recipes with orange juice have it, 3.6 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 29 recipes with orange juice have it, 3.4 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 29 recipes with orange juice have it, 3.3 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 5 of our 29 recipes with orange juice have it, 2.8 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 29 recipes with orange juice have it, 2.7 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 29 recipes with orange juice have it, 2.5 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 29 recipes with orange juice have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.80); not in our own recipes
 - **[ginger ale](../ingredients/ginger-ale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes

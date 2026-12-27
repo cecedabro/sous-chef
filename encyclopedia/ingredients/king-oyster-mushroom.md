@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of fungus. Latin: *Pleurotus eryngii*. [Wikipedia](https://en.wikipedia.org/wiki/Pleurotus_eryngii) · [Nederlands](https://nl.wikipedia.org/wiki/Kruisdisteloesterzwam) · [Wikidata Q901105](https://www.wikidata.org/wiki/Q901105)
+Latin: *Pleurotus eryngii*. [Wikipedia](https://en.wikipedia.org/wiki/Pleurotus_eryngii) · [Nederlands](https://nl.wikipedia.org/wiki/Kruisdisteloesterzwam) · [Wikidata Q901105](https://www.wikidata.org/wiki/Q901105)
 
 ## What it weighs
 

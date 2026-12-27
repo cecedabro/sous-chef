@@ -16,11 +16,11 @@ Source: [Spice Rub for Chicken](../../catalogue/recipes/s/spice-rub-for-chicken.
 
 ## Looks like
 
-- [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md): shares black pepper, cayenne pepper, garlic powder, paprika, salt, thyme
 - [Cajunkruiden](../mixes/nl-cajunkruiden.md): shares black pepper, cayenne pepper, garlic powder, paprika, thyme
+- [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md): shares black pepper, cayenne pepper, garlic powder, paprika, salt, thyme
 - [Poultry Shake](../mixes/p-poultry-shake.md): shares cayenne pepper, garlic powder, paprika, salt
 - [Salmon Seasoning](../mixes/s-salmon-seasoning.md): shares black pepper, cayenne pepper, garlic powder, paprika, salt
-- [Dry Rub](../mixes/d-dry-rub.md): shares black pepper, cayenne pepper, paprika, salt
+- [Seasoned Salt I](../mixes/s-seasoned-salt-i.md): shares celery seed, garlic powder, paprika, salt
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

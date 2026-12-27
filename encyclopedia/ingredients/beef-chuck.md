@@ -20,7 +20,6 @@ Cut of beef and is part of the sub primal cut known as the chuck. [Wikipedia](ht
 
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 8 recipes with beef chuck have it, 83.7 times as often as by chance
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 8 recipes with beef chuck have it, 23.8 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 8 recipes with beef chuck have it, 3.3 times as often as by chance
 - **[stout](../ingredients/stout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

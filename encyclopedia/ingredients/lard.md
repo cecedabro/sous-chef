@@ -17,14 +17,9 @@ decilitre: about 86.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 21 recipes with lard have it, 5.9 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 4 of our 21 recipes with lard have it, 5.3 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 4 of our 21 recipes with lard have it, 3.6 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 14 of our 21 recipes with lard have it, 3.4 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 4 of our 21 recipes with lard have it, 5.3 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 7 of our 21 recipes with lard have it, 3.0 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 21 recipes with lard have it, 2.3 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 3 of our 21 recipes with lard have it, 2.1 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 21 recipes with lard have it, 1.9 times as often as by chance
 - **[masa harina](../ingredients/masa-harina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[pasilla chile](../ingredients/pasilla-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

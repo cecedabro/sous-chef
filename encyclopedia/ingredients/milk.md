@@ -29,18 +29,18 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[rye flour](../ingredients/rye-flour.md)**: 3 of our 476 recipes with milk have it, 6.7 times as often as by chance
-- **[custard powder](../ingredients/custard-powder.md)**: 3 of our 476 recipes with milk have it, 6.7 times as often as by chance
-- **[whipped topping](../ingredients/whipped-topping.md)**: 4 of our 476 recipes with milk have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[quick oats](../ingredients/quick-oats.md)**: 3 of our 476 recipes with milk have it, 5.3 times as often as by chance
-- **[instant coffee](../ingredients/instant-coffee.md)**: 6 of our 476 recipes with milk have it, 4.9 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 4 of our 476 recipes with milk have it, 4.5 times as often as by chance
-- **[almond extract](../ingredients/almond-extract.md)**: 6 of our 476 recipes with milk have it, 4.5 times as often as by chance
-- **[pistachio](../ingredients/pistachio.md)**: 9 of our 476 recipes with milk have it, 4.2 times as often as by chance
-- **[macaroni](../ingredients/macaroni.md)**: 6 of our 476 recipes with milk have it, 4.1 times as often as by chance
-- **[yeast](../ingredients/yeast.md)**: 22 of our 476 recipes with milk have it, 3.8 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 229 of our 476 recipes with milk have it, 2.5 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 218 of our 476 recipes with milk have it, 2.4 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 92 of our 476 recipes with milk have it, 3.6 times as often as by chance
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 10 of our 476 recipes with milk have it, 3.4 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 82 of our 476 recipes with milk have it, 2.7 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 34 of our 476 recipes with milk have it, 2.9 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 22 of our 476 recipes with milk have it, 3.8 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 33 of our 476 recipes with milk have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[shortening](../ingredients/shortening.md)**: 22 of our 476 recipes with milk have it, 3.2 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 69 of our 476 recipes with milk have it, 1.8 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 21 of our 476 recipes with milk have it, 2.9 times as often as by chance
+- **[whipped topping](../ingredients/whipped-topping.md)**: 4 of our 476 recipes with milk have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[baking soda](../ingredients/baking-soda.md)**: 33 of our 476 recipes with milk have it, 2.2 times as often as by chance
 - **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[wafer](../ingredients/wafer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[shortbread](../ingredients/shortbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

@@ -15,6 +15,7 @@ from engine.encyclopedia import Encyclopedia
 from engine.knowledge import Knowledge
 from engine.methods import Methods
 from engine.safety import Safety
+from engine.scale import nice
 from engine.units import metric
 from .find import Finder
 from .helper import config
@@ -55,6 +56,11 @@ def number(x):
     return f'{x:,.0f}' if abs(x) >= 10 else f'{x:.1f}'.removesuffix('.0') if abs(x) >= 1 else f'{x:.2g}'
 
 
+def spoons(x):
+    """4.1 -> 4, 0.6 -> ½, 0.05 -> a pinch"""
+    return 'a pinch' if x < .125 else nice(round(x * 4) / 4 or .125) if x < 3 else f'{x:.0f}'
+
+
 class Context:
     def __init__(self, kitchen=None, send=None):
         self.k = Knowledge()
@@ -77,7 +83,8 @@ class Context:
         self._markdown = MarkdownIt('commonmark', {'html': False}).enable('table')
         self._pages = Jinja2Templates(HERE/'templates')
         self._pages.env.trim_blocks = self._pages.env.lstrip_blocks = True
-        self._pages.env.filters.update(cite=cite, plain=plain, number=number, metric=metric, markdown=self.markdown)
+        self._pages.env.filters.update(cite=cite, plain=plain, number=number, metric=metric, markdown=self.markdown, spoons=spoons, name_of=lambda i: self.k.names[i])
+        self._pages.env.tests['in_kitchen'] = lambda i, home: i in self.k.basics or bool(self.finder.at_home((i,), home))
         self._faces = {}
 
     @property

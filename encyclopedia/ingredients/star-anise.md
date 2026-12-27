@@ -15,17 +15,16 @@ Latin: *Illicium verum*. [Wikipedia](https://en.wikipedia.org/wiki/Illicium_veru
 
 - **[fennel seed](../ingredients/fennel-seed.md)**: 4 of our 12 recipes with star anise have it, 128.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[cloves](../ingredients/cloves.md)**: 7 of our 12 recipes with star anise have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 12 recipes with star anise have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[cinnamon](../ingredients/cinnamon.md)**: 9 of our 12 recipes with star anise have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 12 recipes with star anise have it, 13.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[ginger](../ingredients/ginger.md)**: 4 of our 12 recipes with star anise have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 12 recipes with star anise have it, 7.3 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 3 of our 12 recipes with star anise have it, 6.3 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 12 recipes with star anise have it, 4.4 times as often as by chance
 - **[fennel](../ingredients/fennel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[rock sugar](../ingredients/rock-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[oxtail](../ingredients/oxtail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
+- **[oxtail](../ingredients/oxtail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[rice](../ingredients/rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

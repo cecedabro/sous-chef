@@ -71,8 +71,22 @@ class Encyclopedia:
 
     def like(self, m, n=5):
         """The mixes that share most ingredients: shared / all."""
-        a = set(m.items); got = [(len(a & set(o.items)) / len(a | set(o.items)), o.title, o) for o in self.k.mixes.values() if o.id != m.id and len(a & set(o.items)) >= 2]
+        plain = {i for i in self.k.names if i in self.k.basics or self.k.group[i] == 'oil and fat'}       # salt and oil are in everything
+        inside = lambda x: set(x.items) - plain
+        a, got = inside(m), []
+        for o in self.k.mixes.values():
+            if o.id != m.id and len(both := a & inside(o)) >= 2:
+                got.append((len(both) / len(a | inside(o)), o.title, o))
         return [(s, o) for s, _, o in sorted(got, key=lambda x: (-x[0], x[1]))[:n]]
+
+    def as_ingredient(self, m):
+        """Garam masala is a mix, and also something you buy: the ingredient with this name, or None"""
+        name = key(re.sub(r'(?i)^homemade |\s*\(.*|\s+I+$', '', m.title))
+        return self.k.aliases.get((name, 'en')) or self.k.aliases.get((name, 'nl'))
+
+    def mixes_named(self, i):
+        return [m for m in self.k.mixes.values() if self.as_ingredient(m) == i]
+
     def mix_page(self, m):
         out = [f'# {m.title}', '']
         if any(m.items.values()): out += [table(('Ingredient', 'Share'), [(self.ing(i), '?' if s is None else f'{s:.0%}') for i, s in sorted(m.items.items(), key=lambda x: -(x[1] or 0))]), '', 'Share of the spoons or grams in the recipe, not of the flavour.']
@@ -111,7 +125,7 @@ class Encyclopedia:
         out = [f'# {x}', '', HEAT[method['heat']], '', f"Words we look for: {', '.join(method['words'])}. Named in {len(rs)} of {len(k.recipes)} recipes."]
         if rs:
             overall = len(rs) / len(k.recipes)
-            often = sorted(((len(mine & rs) / len(mine) / overall, i) for i, mine in k.used_in.items() if len(mine) >= 15), reverse=True)[:15]
+            often = sorted(((len(mine & rs) / len(mine) / overall, i) for i, mine in k.used_in.items() if len(mine) >= 15 and len(mine & rs) >= 5), reverse=True)[:15]
             out += ['', '## Ingredients that get this most', '', ', '.join(f'{self.ing(i)} ({len(k.used_in[i] & rs)} of {len(k.used_in[i])})' for times, i in often if times > 1.1)]
             where = sorted(((len(rs & r) / len(r), n) for n, r in k.cuisines.items()), reverse=True)[:5]
             out += ['', '## Cuisines that do it most', '', ', '.join(f'[{n}](../cuisines/{n}.md) ({share:.0%})' for share, n in where)]
@@ -120,6 +134,12 @@ class Encyclopedia:
         if articles:
             out += ['', '## Read more', '', *(f'- [{f.stem.replace("-", " ")}](../../catalogue/techniques/{f.name})' for f in articles)]
         return '\n'.join(out)
+
+    def mix_pairs(self, n):
+        """[((a, b), in how many mixes)]: spices and herbs that sit together most"""
+        aroma = lambda m: sorted(i for i in m.items if self.k.group[i] in AROMA and i not in self.k.basics)
+        pairs = collections.Counter(p for m in self.k.mixes.values() for p in itertools.combinations(aroma(m), 2) if not self.k.related(*p))
+        return sorted(pairs.items(), key=lambda x: (-x[1], x[0]))[:n]
 
     def mixes_index(self):
         """The list of all mixes, with the spices and the pairs that return most"""

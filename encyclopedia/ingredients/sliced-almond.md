@@ -17,12 +17,10 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 15 recipes with sliced almond have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[currant](../ingredients/currant.md)**: 3 of our 15 recipes with sliced almond have it, 36.9 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 15 recipes with sliced almond have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[raisin](../ingredients/raisin.md)**: 3 of our 15 recipes with sliced almond have it, 8.0 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 3 of our 15 recipes with sliced almond have it, 7.6 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 15 recipes with sliced almond have it, 4.5 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 15 recipes with sliced almond have it, 2.5 times as often as by chance
 - **[amaretto](../ingredients/amaretto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[ramen noodle](../ingredients/ramen-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes

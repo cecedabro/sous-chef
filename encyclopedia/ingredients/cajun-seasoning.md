@@ -9,7 +9,6 @@
 
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 6 recipes with cajun seasoning have it, 2.8 times as often as by chance
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[crayfish](../ingredients/crayfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes

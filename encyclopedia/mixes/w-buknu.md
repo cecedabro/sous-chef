@@ -7,10 +7,10 @@ Source: [Buknu](../../catalogue/mixes/buknu.md). A script picked the names from 
 ## Looks like
 
 - [Chaat masala](../mixes/w-chaat-masala.md): shares amchoor, salt, cumin, asafoetida
-- [Niter kibbeh](../mixes/w-niter-kibbeh.md): shares turmeric, cumin, vegetable oil
-- [Tandoori Masala](../mixes/t-tandoori-masala.md): shares salt, cumin, vegetable oil
-- [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md): shares salt, turmeric
-- [Tamil Spice Mix (Milagai Podi)](../mixes/t-tamil-spice-mix-milagai-podi.md): shares salt, turmeric
+- [Chana masala](../mixes/w-chana-masala.md): shares amchoor, turmeric, cumin
+- [Xawaash](../mixes/w-xawaash.md): shares turmeric, cumin
+- [Bafat](../mixes/w-bafat.md): shares turmeric, cumin
+- [Meat Masala](../mixes/m-meat-masala.md): shares turmeric, cumin
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

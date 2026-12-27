@@ -14,11 +14,11 @@ Source: [Poultry Shake](../../catalogue/recipes/p/poultry-shake.md).
 
 ## Looks like
 
-- [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md): shares salt, garlic powder, cayenne pepper, lemon pepper
+- [Salmon Seasoning](../mixes/s-salmon-seasoning.md): shares paprika, salt, garlic powder, cayenne pepper
 - [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md): shares paprika, salt, garlic powder, cayenne pepper
 - [Grill Seasoning](../mixes/g-grill-seasoning.md): shares paprika, salt, garlic powder, cayenne pepper, lemon pepper
-- [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md): shares paprika, salt, garlic powder, cayenne pepper
-- [Salmon Seasoning](../mixes/s-salmon-seasoning.md): shares paprika, salt, garlic powder, cayenne pepper
+- [Cajunkruiden](../mixes/nl-cajunkruiden.md): shares paprika, garlic powder, cayenne pepper
+- [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md): shares salt, garlic powder, cayenne pepper, lemon pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -13,8 +13,8 @@ decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[wasabi](../ingredients/wasabi.md)**: 3 of our 5 recipes with sushi rice have it, 508.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
 - **[nori](../ingredients/nori.md)**: 4 of our 5 recipes with sushi rice have it, 484.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
+- **[wasabi](../ingredients/wasabi.md)**: 3 of our 5 recipes with sushi rice have it, 508.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
 - **[pickled ginger](../ingredients/pickled-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[tobiko](../ingredients/tobiko.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes

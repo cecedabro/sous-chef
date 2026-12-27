@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of plants. Latin: *Mentha*. [Wikipedia](https://en.wikipedia.org/wiki/Mentha) · [Nederlands](https://nl.wikipedia.org/wiki/Munt_%28geslacht%29) · [Wikidata Q47859](https://www.wikidata.org/wiki/Q47859)
+Latin: *Mentha*. [Wikipedia](https://en.wikipedia.org/wiki/Mentha) · [Nederlands](https://nl.wikipedia.org/wiki/Munt_%28geslacht%29) · [Wikidata Q47859](https://www.wikidata.org/wiki/Q47859)
 
 ## What it weighs
 
@@ -17,18 +17,18 @@ decilitre: about 38.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[simple syrup](../ingredients/simple-syrup.md)**: 3 of our 73 recipes with mint have it, 34.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[bulgur](../ingredients/bulgur.md)**: 3 of our 73 recipes with mint have it, 21.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 73 recipes with mint have it, 16.6 times as often as by chance
-- **[mango](../ingredients/mango.md)**: 3 of our 73 recipes with mint have it, 10.2 times as often as by chance
-- **[pine nut](../ingredients/pine-nut.md)**: 3 of our 73 recipes with mint have it, 9.7 times as often as by chance
-- **[sparkling water](../ingredients/sparkling-water.md)**: 4 of our 73 recipes with mint have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[cucumber](../ingredients/cucumber.md)**: 10 of our 73 recipes with mint have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[yogurt](../ingredients/yogurt.md)**: 13 of our 73 recipes with mint have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cucumber](../ingredients/cucumber.md)**: 10 of our 73 recipes with mint have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[simple syrup](../ingredients/simple-syrup.md)**: 3 of our 73 recipes with mint have it, 34.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cumin](../ingredients/cumin.md)**: 21 of our 73 recipes with mint have it, 4.4 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 23 of our 73 recipes with mint have it, 3.8 times as often as by chance
+- **[bulgur](../ingredients/bulgur.md)**: 3 of our 73 recipes with mint have it, 21.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cilantro](../ingredients/cilantro.md)**: 12 of our 73 recipes with mint have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 4 of our 73 recipes with mint have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[dill](../ingredients/dill.md)**: 7 of our 73 recipes with mint have it, 7.7 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 4 of our 73 recipes with mint have it, 6.8 times as often as by chance
-- **[lime](../ingredients/lime.md)**: 6 of our 73 recipes with mint have it, 6.6 times as often as by chance
-- **[red onion](../ingredients/red-onion.md)**: 6 of our 73 recipes with mint have it, 5.5 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 73 recipes with mint have it, 16.6 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 16 of our 73 recipes with mint have it, 2.9 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 11 of our 73 recipes with mint have it, 3.8 times as often as by chance
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

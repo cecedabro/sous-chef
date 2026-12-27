@@ -17,18 +17,18 @@ piece large: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 
 ## Goes with
 
-- **[candlenut](../ingredients/candlenut.md)**: 4 of our 81 recipes with shallot have it, 52.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[galangal](../ingredients/galangal.md)**: 6 of our 81 recipes with shallot have it, 44.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[bouquet garni](../ingredients/bouquet-garni.md)**: 3 of our 81 recipes with shallot have it, 22.4 times as often as by chance
-- **[lemongrass](../ingredients/lemongrass.md)**: 7 of our 81 recipes with shallot have it, 21.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[tarragon](../ingredients/tarragon.md)**: 6 of our 81 recipes with shallot have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 81 recipes with shallot have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[shrimp paste](../ingredients/shrimp-paste.md)**: 4 of our 81 recipes with shallot have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[palm sugar](../ingredients/palm-sugar.md)**: 3 of our 81 recipes with shallot have it, 11.2 times as often as by chance
 - **[white wine](../ingredients/white-wine.md)**: 14 of our 81 recipes with shallot have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 81 recipes with shallot have it, 7.5 times as often as by chance
+- **[lemongrass](../ingredients/lemongrass.md)**: 7 of our 81 recipes with shallot have it, 21.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[candlenut](../ingredients/candlenut.md)**: 4 of our 81 recipes with shallot have it, 52.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[tarragon](../ingredients/tarragon.md)**: 6 of our 81 recipes with shallot have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[shrimp paste](../ingredients/shrimp-paste.md)**: 4 of our 81 recipes with shallot have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 81 recipes with shallot have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[mushroom](../ingredients/mushroom.md)**: 7 of our 81 recipes with shallot have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 7 of our 81 recipes with shallot have it, 7.2 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 81 recipes with shallot have it, 7.1 times as often as by chance
+- **[bouquet garni](../ingredients/bouquet-garni.md)**: 3 of our 81 recipes with shallot have it, 22.4 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 10 of our 81 recipes with shallot have it, 3.6 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 16 of our 81 recipes with shallot have it, 2.4 times as often as by chance
 - **[champagne vinegar](../ingredients/champagne-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[demi-glace](../ingredients/demi-glace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

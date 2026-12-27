@@ -6,11 +6,11 @@ Source: [Old Bay Seasoning](../../catalogue/mixes/old-bay-seasoning.md). A scrip
 
 ## Looks like
 
-- [Mitmita](../mixes/w-mitmita.md): shares salt, black pepper, cardamom, cloves, ginger
-- [Berbere](../mixes/nl-berbere.md): shares salt, black pepper, cardamom, ginger
 - [Garam masala](../mixes/w-garam-masala.md): shares black pepper, bay leaf, cardamom, cloves
-- [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md): shares salt, celery seed, black pepper, paprika
-- [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md): shares salt, black pepper, cloves, ginger
+- [Niter kibbeh](../mixes/nl-niter-kibbeh.md): shares cardamom, cloves, ginger
+- [Mitmita](../mixes/w-mitmita.md): shares salt, black pepper, cardamom, cloves, ginger
+- [Mixed spice](../mixes/w-mixed-spice.md): shares cardamom, cloves, ginger
+- [Seafood Seasoning](../mixes/s-seafood-seasoning.md): shares celery seed, paprika, bay leaf
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

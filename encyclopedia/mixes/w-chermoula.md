@@ -6,11 +6,11 @@ Source: [Chermoula](../../catalogue/mixes/chermoula.md). A script picked the nam
 
 ## Looks like
 
-- [Tandoori Masala](../mixes/t-tandoori-masala.md): shares garlic, cumin, coriander seed, vegetable oil, lemon juice, salt, paprika, jalapeño
-- [Ras el hanout](../mixes/w-ras-el-hanout.md): shares garlic, cumin, coriander seed, salt, chili pepper, black pepper, saffron, cloves, cinnamon, paprika
-- [Mexican Seasoning](../mixes/m-mexican-seasoning.md): shares garlic, cumin, coriander seed, salt, onion, black pepper, cinnamon
-- [Zhug](../mixes/w-zhug.md): shares coriander seed, lemon juice, chili pepper, black pepper, olive oil, parsley, jalapeño
 - [Bafat](../mixes/w-bafat.md): shares cumin, coriander seed, chili pepper, black pepper, cloves, cinnamon
+- [Kala masala](../mixes/w-kala-masala.md): shares cumin, coriander seed, chili pepper, cloves, cinnamon
+- [Meat Masala](../mixes/m-meat-masala.md): shares cumin, coriander seed, chili pepper, black pepper, cloves, cinnamon
+- [Tandoori Masala](../mixes/t-tandoori-masala.md): shares garlic, cumin, coriander seed, vegetable oil, lemon juice, salt, paprika, jalapeño
+- [Chili Powder II](../mixes/c-chili-powder-ii.md): shares cumin, coriander seed, chili pepper, cloves, paprika
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

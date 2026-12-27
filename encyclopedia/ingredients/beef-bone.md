@@ -18,12 +18,10 @@ Cow bones, used in cooking. [Wikidata Q104420412](https://www.wikidata.org/wiki/
 
 ## Goes with
 
+- **[carrot](../ingredients/carrot.md)**: 4 of our 8 recipes with beef bone have it, 8.2 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 3 of our 8 recipes with beef bone have it, 12.2 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 3 of our 8 recipes with beef bone have it, 10.7 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 8 recipes with beef bone have it, 9.2 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 8 recipes with beef bone have it, 8.2 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 8 recipes with beef bone have it, 2.1 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 3 of our 8 recipes with beef bone have it, 1.9 times as often as by chance
 - **[barley](../ingredients/barley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[stock cube](../ingredients/stock-cube.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes

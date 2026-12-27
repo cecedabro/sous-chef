@@ -4,7 +4,7 @@
 
 ## What it is
 
-Food ingredient. [Wikipedia](https://en.wikipedia.org/wiki/Grated_coconut) · [Wikidata Q11117594](https://www.wikidata.org/wiki/Q11117594)
+[Wikipedia](https://en.wikipedia.org/wiki/Grated_coconut) · [Wikidata Q11117594](https://www.wikidata.org/wiki/Q11117594)
 
 ## Diet
 

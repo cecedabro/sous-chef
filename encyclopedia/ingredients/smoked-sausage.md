@@ -31,8 +31,6 @@ Dutch kind of sausage. [Wikipedia](https://en.wikipedia.org/wiki/Rookworst) · [
 
 - **[bacon](../ingredients/bacon.md)**: 3 of our 9 recipes with smoked sausage have it, 14.1 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 3 of our 9 recipes with smoked sausage have it, 9.5 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 3 of our 9 recipes with smoked sausage have it, 4.9 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 3 of our 9 recipes with smoked sausage have it, 4.1 times as often as by chance
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[cajun seasoning](../ingredients/cajun-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[okra](../ingredients/okra.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes

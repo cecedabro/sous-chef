@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of fungus. Latin: *Hydnum repandum*. [Wikipedia](https://en.wikipedia.org/wiki/Hydnum_repandum) · [Nederlands](https://nl.wikipedia.org/wiki/Gele_stekelzwam) · [Wikidata Q13684](https://www.wikidata.org/wiki/Q13684)
+Latin: *Hydnum repandum*. [Wikipedia](https://en.wikipedia.org/wiki/Hydnum_repandum) · [Nederlands](https://nl.wikipedia.org/wiki/Gele_stekelzwam) · [Wikidata Q13684](https://www.wikidata.org/wiki/Q13684)
 
 ## What it weighs
 

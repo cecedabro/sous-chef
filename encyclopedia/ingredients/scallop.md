@@ -24,10 +24,8 @@ piece: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 ## Goes with
 
 - **[white wine](../ingredients/white-wine.md)**: 3 of our 9 recipes with scallop have it, 17.9 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 9 recipes with scallop have it, 7.6 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 4 of our 9 recipes with scallop have it, 5.4 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 9 recipes with scallop have it, 3.8 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 9 recipes with scallop have it, 1.9 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 9 recipes with scallop have it, 7.6 times as often as by chance
 - **[shrimp](../ingredients/shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

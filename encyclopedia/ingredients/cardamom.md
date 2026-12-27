@@ -17,43 +17,43 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[jaggery](../ingredients/jaggery.md)**: 6 of our 75 recipes with cardamom have it, 33.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[cashew](../ingredients/cashew.md)**: 11 of our 75 recipes with cardamom have it, 25.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[tea](../ingredients/tea.md)**: 3 of our 75 recipes with cardamom have it, 24.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 5 of our 75 recipes with cardamom have it, 20.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[ghee](../ingredients/ghee.md)**: 22 of our 75 recipes with cardamom have it, 19.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[rosewater](../ingredients/rosewater.md)**: 4 of our 75 recipes with cardamom have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 75 recipes with cardamom have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[star anise](../ingredients/star-anise.md)**: 3 of our 75 recipes with cardamom have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[saffron](../ingredients/saffron.md)**: 7 of our 75 recipes with cardamom have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[garam masala](../ingredients/garam-masala.md)**: 8 of our 75 recipes with cardamom have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[anise](../ingredients/anise.md)**: 3 of our 75 recipes with cardamom have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cloves](../ingredients/cloves.md)**: 28 of our 75 recipes with cardamom have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[cinnamon](../ingredients/cinnamon.md)**: 41 of our 77 recipes with cardamom have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[cloves](../ingredients/cloves.md)**: 29 of our 77 recipes with cardamom have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[ghee](../ingredients/ghee.md)**: 22 of our 77 recipes with cardamom have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[cashew](../ingredients/cashew.md)**: 11 of our 77 recipes with cardamom have it, 25.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[cumin](../ingredients/cumin.md)**: 23 of our 77 recipes with cardamom have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 18 of our 77 recipes with cardamom have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[turmeric](../ingredients/turmeric.md)**: 17 of our 77 recipes with cardamom have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[jaggery](../ingredients/jaggery.md)**: 6 of our 77 recipes with cardamom have it, 33.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[garam masala](../ingredients/garam-masala.md)**: 8 of our 77 recipes with cardamom have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[saffron](../ingredients/saffron.md)**: 7 of our 77 recipes with cardamom have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 5 of our 77 recipes with cardamom have it, 19.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[ground ginger](../ingredients/ground-ginger.md)**: 9 of our 77 recipes with cardamom have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[khoya](../ingredients/khoya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.66); in 1 of our own recipes
-- **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 2 of our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 2 of our own recipes
 - **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
-- **[pistachio](../ingredients/pistachio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[semolina](../ingredients/semolina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[cream](../ingredients/cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[single cream](../ingredients/single-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 
 ## In threes
 
-- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 26 recipes
-- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [cumin](../ingredients/cumin.md): 15 recipes
+- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 27 recipes
+- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [cumin](../ingredients/cumin.md): 16 recipes
+- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [coriander seed](../ingredients/coriander-seed.md): 14 recipes
 - [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [turmeric](../ingredients/turmeric.md): 14 recipes
-- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [coriander seed](../ingredients/coriander-seed.md): 13 recipes
-- [cardamom](../ingredients/cardamom.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 13 recipes
-- [cardamom](../ingredients/cardamom.md) + [cloves](../ingredients/cloves.md) + [cumin](../ingredients/cumin.md): 12 recipes
+- [cardamom](../ingredients/cardamom.md) + [cloves](../ingredients/cloves.md) + [cumin](../ingredients/cumin.md): 13 recipes
+- [cardamom](../ingredients/cardamom.md) + [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md): 13 recipes
 
 ## In spice mixes and flavour bases
 
-[Advieh](../mixes/w-advieh.md), [Awaze](../mixes/w-awaze.md), [Baharat](../mixes/w-baharat.md), [Berbere](../mixes/nl-berbere.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Garam masala](../mixes/w-garam-masala.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Meat Masala](../mixes/m-meat-masala.md), [Mitmita](../mixes/w-mitmita.md), [Mixed spice](../mixes/w-mixed-spice.md), [Mulling spices](../mixes/w-mulling-spices.md), [Niter kibbeh](../mixes/nl-niter-kibbeh.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Speculaaskruiden](../mixes/nl-speculaaskruiden.md), [Thuna paha](../mixes/w-thuna-paha.md), [Xawaash](../mixes/w-xawaash.md), [Zhug](../mixes/w-zhug.md)
+[Advieh](../mixes/w-advieh.md), [Awaze](../mixes/w-awaze.md), [Baharat](../mixes/w-baharat.md), [Berbere](../mixes/nl-berbere.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Garam masala](../mixes/w-garam-masala.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Meat Masala](../mixes/m-meat-masala.md), [Mitmita](../mixes/w-mitmita.md), [Mixed spice](../mixes/w-mixed-spice.md), [Mulling spices](../mixes/w-mulling-spices.md), [Niter kibbeh](../mixes/nl-niter-kibbeh.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Speculaaskruiden](../mixes/nl-speculaaskruiden.md), [Thuna paha](../mixes/w-thuna-paha.md), [Xawaash](../mixes/w-xawaash.md), [Zhug](../mixes/w-zhug.md)
 
 ## Choosing and keeping
 
@@ -63,7 +63,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cardamom), 
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 33 of 186 recipes
+- [indian](../cuisines/indian.md): in 34 of 186 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 6 of 39 recipes
 
 ## Nutrition per 100 g
@@ -107,7 +107,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/cardamom](https://www.britannica.com/topic/cardamom)
 
-## Recipes (75)
+## Recipes (77)
 
 - [Pakistani Chai](../../catalogue/recipes/p/pakistani-chai.md)
 - [Ashoka Halwa (Mung Bean Pudding)](../../catalogue/recipes/a/ashoka-halwa-mung-bean-pudding.md)
@@ -115,8 +115,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Coconut Barfi](../../catalogue/recipes/c/coconut-barfi.md)
 - [Dharwad Pedha (Sweetened Paneer Cheese)](../../catalogue/recipes/d/dharwad-pedha-sweetened-paneer-cheese.md)
 - [Gulab Jamun (Fried Milk Balls in Syrup)](../../catalogue/recipes/g/gulab-jamun-fried-milk-balls-in-syrup.md)
+- [Kulfi (South Asian Frozen Custard)](../../catalogue/recipes/k/kulfi-south-asian-frozen-custard.md)
 - [Rasmalai (Indian Cheese and Milk Dessert)](../../catalogue/recipes/r/rasmalai-indian-cheese-and-milk-dessert.md)
-- [Basic Chai](../../catalogue/recipes/b/basic-chai.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -1,0 +1,8 @@
+{% extends 'base.html' %}{% from 'parts.html' import tile with context %}{% block title %}Taste{% endblock %}
+{% block main %}
+<p class="soft"><a href="/learn">Learn</a></p><h1>Taste</h1>
+<p>Is something missing? Look what it needs, and see what brings it.</p>
+{% for sense, some in rows.items() %}<h2 class="first">{{ sense }}</h2><p class="soft">{{ tastes[sense] }}. The number is how strong, 0 to 100.</p>
+<div class="strip">{% for i, score in some %}{{ tile(i, score|round|int) }}{% endfor %}</div>{% endfor %}
+<p class="soft">Measured by a trained Dutch tasting panel: <a href="/sources#dutch-taste-database">Dutch taste database</a>. Only {{ tasted }} of our ingredients were tasted. How to use a taste: <a href="/read/docs/01-what-makes-a-great-cook.md">what makes a great cook</a>.</p>
+{% endblock %}

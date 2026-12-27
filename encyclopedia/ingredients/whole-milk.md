@@ -21,15 +21,10 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 36 recipes with whole milk have it, 4.1 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 36 recipes with whole milk have it, 3.9 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 36 recipes with whole milk have it, 3.5 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 36 recipes with whole milk have it, 3.4 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 36 recipes with whole milk have it, 3.3 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 15 of our 36 recipes with whole milk have it, 2.1 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 15 of our 36 recipes with whole milk have it, 2.1 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 36 recipes with whole milk have it, 1.9 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 36 recipes with whole milk have it, 1.5 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 36 recipes with whole milk have it, 4.1 times as often as by chance
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[egg yolk](../ingredients/egg-yolk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[challah](../ingredients/challah.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes

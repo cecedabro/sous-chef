@@ -29,8 +29,6 @@ piece: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 8 recipes with pita bread have it, 5.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 8 recipes with pita bread have it, 2.5 times as often as by chance
 - **[tzatziki](../ingredients/tzatziki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[hummus](../ingredients/hummus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[sumac](../ingredients/sumac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

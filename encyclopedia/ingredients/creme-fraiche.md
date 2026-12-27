@@ -31,16 +31,8 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 - **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 27 recipes with crème fraîche have it, 14.3 times as often as by chance
 - **[white wine](../ingredients/white-wine.md)**: 4 of our 27 recipes with crème fraîche have it, 7.9 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 3 of our 27 recipes with crème fraîche have it, 7.0 times as often as by chance
 - **[chicken breast](../ingredients/chicken-breast.md)**: 4 of our 27 recipes with crème fraîche have it, 6.8 times as often as by chance
-- **[cream](../ingredients/cream.md)**: 3 of our 27 recipes with crème fraîche have it, 5.5 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 27 recipes with crème fraîche have it, 5.4 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 27 recipes with crème fraîche have it, 4.7 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 3 of our 27 recipes with crème fraîche have it, 4.2 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 27 recipes with crème fraîche have it, 3.5 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 27 recipes with crème fraîche have it, 2.7 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 3 of our 27 recipes with crème fraîche have it, 2.7 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 27 recipes with crème fraîche have it, 2.5 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 3 of our 27 recipes with crème fraîche have it, 7.0 times as often as by chance
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[smoked salmon](../ingredients/smoked-salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

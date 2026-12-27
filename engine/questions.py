@@ -1,6 +1,11 @@
 """The questions of the salmon evening (docs/06-engine.md, section 7). Every answer has its reasons."""
+import math
+
 from .knowledge import STRONG_LINK
 from .recipe import Finding
+
+SURE = 6.6                              # evidence() above this is chance in fewer than 1 of 100 cases
+
 
 def what_is(k, safety, ingredient):
     """1. Is salmon a fish, and what follows from that?"""
@@ -30,22 +35,41 @@ def main_ingredient(k, recipe):
     heavy = sorted(((u.grams, i) for i in recipe.ingredients for _, u in recipe.uses_of(i) if u.grams), reverse=True)
     return (animal or [i for _, i in heavy] or recipe.ingredients)[0]
 
+def evidence(p, uses_a, uses_b, recipes):
+    """How sure are we that two things are together more often than by chance? The log-likelihood ratio (Dunning, 1993).
+
+    "Four times as often as by chance" says little when it is 3 recipes, and a lot when it is 60. This number knows the difference.
+    """
+    both, only_a, only_b = p.recipes, uses_a - p.recipes, uses_b - p.recipes
+    seen = (both, only_a, only_b, recipes - uses_a - only_b)
+    chance = (uses_a * uses_b, uses_a * (recipes - uses_b), (recipes - uses_a) * uses_b, (recipes - uses_a) * (recipes - uses_b))
+    return 2 * sum(n * math.log(n * recipes / c) for n, c in zip(seen, chance) if n and c)
+
+
 def goes_with(k, ingredient, n=10):
-    """8. What goes with salmon, and what is the proof? First what our own recipes show, then what only FlavorGraph shows."""
+    """8. What goes with salmon, and what is the proof? The best proof first: our own recipes, FlavorGraph, or both. Then what only FlavorGraph shows."""
     ours, theirs = [], []
     for b in k.names.keys() - k.basics - {ingredient}:
         p = k.pair(ingredient, b)
-        if k.related(ingredient, b): continue
-        if p.recipes >= 3 and p.recipes > 1.5 * p.expected: ours.append((p.recipes / p.expected, b, p))
-        elif (p.flavorgraph or 0) >= STRONG_LINK: theirs.append((p.flavorgraph, b, p))
+        if k.related(ingredient, b):
+            continue
+        strong = (p.flavorgraph or 0) >= STRONG_LINK
+        if p.recipes >= 3 and p.recipes > 1.2 * p.expected:
+            proof = evidence(p, len(k.used_in[ingredient]), len(k.used_in[b]), len(k.recipes))
+            if proof >= SURE or strong:
+                ours.append((proof * (2 if strong else 1), b, p))
+        elif strong:
+            theirs.append((p.flavorgraph, b, p))
     out = []
-    for ratio, b, p in sorted(ours, reverse=True)[:n]:
-        because = [f'{p.recipes} of our {len(k.used_in[ingredient])} recipes with {k.names[ingredient]} have it, {ratio:.1f} times as often as by chance']
-        if (p.flavorgraph or 0) >= STRONG_LINK: because.append(f'also a strong pair in FlavorGraph, from about a million recipes ({p.flavorgraph:.2f})')
+    for _, b, p in sorted(ours, key=lambda x: (-x[0], x[1]))[:n]:
+        because = [f'{p.recipes} of our {len(k.used_in[ingredient])} recipes with {k.names[ingredient]} have it, {p.recipes / p.expected:.1f} times as often as by chance']
+        if (p.flavorgraph or 0) >= STRONG_LINK:
+            because.append(f'also a strong pair in FlavorGraph, from about a million recipes ({p.flavorgraph:.2f})')
         out.append(Finding('ok', k.names[b], tuple(because)))
-    for score, b, p in sorted(theirs, reverse=True)[:n]:
+    for score, b, p in sorted(theirs, key=lambda x: (-x[0], x[1]))[:n]:
         out.append(Finding('ok', k.names[b], (f'a strong pair in FlavorGraph, from about a million recipes ({score:.2f}); ' + (f'in {p.recipes} of our own recipes' if p.recipes else 'not in our own recipes'),)))
     return out
+
 
 def at_the_same_time(recipe):
     """9. What can I do while something else is on the heat?"""

@@ -29,18 +29,18 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[pizza sauce](../ingredients/pizza-sauce.md)**: 4 of our 57 recipes with mozzarella have it, 59.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[pizza dough](../ingredients/pizza-dough.md)**: 3 of our 57 recipes with mozzarella have it, 55.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[pepperoni](../ingredients/pepperoni.md)**: 4 of our 57 recipes with mozzarella have it, 42.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[marinara sauce](../ingredients/marinara-sauce.md)**: 5 of our 57 recipes with mozzarella have it, 28.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[ricotta](../ingredients/ricotta.md)**: 11 of our 57 recipes with mozzarella have it, 28.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.62)
-- **[cottage cheese](../ingredients/cottage-cheese.md)**: 4 of our 57 recipes with mozzarella have it, 19.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[cooking spray](../ingredients/cooking-spray.md)**: 3 of our 57 recipes with mozzarella have it, 13.9 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 20 of our 57 recipes with mozzarella have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[ricotta](../ingredients/ricotta.md)**: 11 of our 57 recipes with mozzarella have it, 28.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.62)
+- **[pizza sauce](../ingredients/pizza-sauce.md)**: 4 of our 57 recipes with mozzarella have it, 59.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[marinara sauce](../ingredients/marinara-sauce.md)**: 5 of our 57 recipes with mozzarella have it, 28.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[pepperoni](../ingredients/pepperoni.md)**: 4 of our 57 recipes with mozzarella have it, 42.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[pizza dough](../ingredients/pizza-dough.md)**: 3 of our 57 recipes with mozzarella have it, 55.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[cottage cheese](../ingredients/cottage-cheese.md)**: 4 of our 57 recipes with mozzarella have it, 19.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[ground beef](../ingredients/ground-beef.md)**: 8 of our 57 recipes with mozzarella have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[oregano](../ingredients/oregano.md)**: 12 of our 57 recipes with mozzarella have it, 7.3 times as often as by chance
 - **[tomato sauce](../ingredients/tomato-sauce.md)**: 7 of our 57 recipes with mozzarella have it, 12.1 times as often as by chance
 - **[italian seasoning](../ingredients/italian-seasoning.md)**: 3 of our 57 recipes with mozzarella have it, 11.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[plum tomato](../ingredients/plum-tomato.md)**: 3 of our 57 recipes with mozzarella have it, 10.6 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 12 of our 57 recipes with mozzarella have it, 7.3 times as often as by chance
+- **[cream cheese](../ingredients/cream-cheese.md)**: 4 of our 57 recipes with mozzarella have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[cannelloni](../ingredients/cannelloni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[pizza base](../ingredients/pizza-base.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

@@ -26,14 +26,10 @@ Type of soft, thin flatbread made from finely ground wheat flour. [Wikipedia](ht
 ## Goes with
 
 - **[salsa](../ingredients/salsa.md)**: 3 of our 14 recipes with flour tortilla have it, 75.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[cilantro](../ingredients/cilantro.md)**: 6 of our 14 recipes with flour tortilla have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 14 recipes with flour tortilla have it, 15.4 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 3 of our 14 recipes with flour tortilla have it, 10.8 times as often as by chance
 - **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 14 recipes with flour tortilla have it, 9.3 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 6 of our 14 recipes with flour tortilla have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 14 recipes with flour tortilla have it, 6.2 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 14 recipes with flour tortilla have it, 2.5 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 14 recipes with flour tortilla have it, 1.9 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 14 recipes with flour tortilla have it, 1.6 times as often as by chance
 - **[guacamole](../ingredients/guacamole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[enchilada sauce](../ingredients/enchilada-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

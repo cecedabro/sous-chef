@@ -17,20 +17,19 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[star anise](../ingredients/star-anise.md)**: 7 of our 130 recipes with cloves have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[juniper berry](../ingredients/juniper-berry.md)**: 4 of our 130 recipes with cloves have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 130 recipes with cloves have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[mace](../ingredients/mace.md)**: 12 of our 130 recipes with cloves have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[cinnamon](../ingredients/cinnamon.md)**: 76 of our 130 recipes with cloves have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.66)
+- **[cardamom](../ingredients/cardamom.md)**: 29 of our 130 recipes with cloves have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[allspice](../ingredients/allspice.md)**: 23 of our 130 recipes with cloves have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[fennel seed](../ingredients/fennel-seed.md)**: 5 of our 130 recipes with cloves have it, 14.8 times as often as by chance
-- **[tea](../ingredients/tea.md)**: 3 of our 130 recipes with cloves have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 3 of our 130 recipes with cloves have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[beef bone](../ingredients/beef-bone.md)**: 3 of our 130 recipes with cloves have it, 12.2 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 28 of our 130 recipes with cloves have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[veal](../ingredients/veal.md)**: 3 of our 130 recipes with cloves have it, 10.9 times as often as by chance
-- **[red cabbage](../ingredients/red-cabbage.md)**: 3 of our 130 recipes with cloves have it, 9.8 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 31 of our 130 recipes with cloves have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 29 of our 130 recipes with cloves have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[mace](../ingredients/mace.md)**: 12 of our 130 recipes with cloves have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 130 recipes with cloves have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ground ginger](../ingredients/ground-ginger.md)**: 15 of our 130 recipes with cloves have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[star anise](../ingredients/star-anise.md)**: 7 of our 130 recipes with cloves have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 18 of our 130 recipes with cloves have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[juniper berry](../ingredients/juniper-berry.md)**: 4 of our 130 recipes with cloves have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[cumin](../ingredients/cumin.md)**: 21 of our 130 recipes with cloves have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
-- **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[apple cider](../ingredients/apple-cider.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
@@ -41,15 +40,16 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[white poppy seed](../ingredients/white-poppy-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[everclear](../ingredients/everclear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
-- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 26 recipes
+- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 27 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [nutmeg](../ingredients/nutmeg.md): 21 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [cumin](../ingredients/cumin.md): 15 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 13 recipes
+- [cardamom](../ingredients/cardamom.md) + [cloves](../ingredients/cloves.md) + [cumin](../ingredients/cumin.md): 13 recipes
 - [allspice](../ingredients/allspice.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 12 recipes
-- [cardamom](../ingredients/cardamom.md) + [cloves](../ingredients/cloves.md) + [cumin](../ingredients/cumin.md): 12 recipes
 
 ## In spice mixes and flavour bases
 

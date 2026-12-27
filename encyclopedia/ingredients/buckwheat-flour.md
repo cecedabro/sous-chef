@@ -17,7 +17,6 @@ decilitre: about 65 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 3 of our 6 recipes with buckwheat flour have it, 2.6 times as often as by chance
 - **[glutinous rice flour](../ingredients/glutinous-rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes

@@ -6,11 +6,11 @@ Source: [Berbere](../../catalogue/mixes/berbere.md). A script picked the names f
 
 ## Looks like
 
-- [Awaze](../mixes/w-awaze.md): shares coriander seed, garlic, ginger, fenugreek
-- [Chana masala](../mixes/w-chana-masala.md): shares chili pepper, coriander seed, garlic, ginger
 - [Curry powder](../mixes/w-curry-powder.md): shares chili pepper, coriander seed, ginger, fenugreek
 - [Merkén](../mixes/w-merken.md): shares chili pepper, coriander seed
-- [Pilpelchuma](../mixes/w-pilpelchuma.md): shares chili pepper, garlic
+- [Awaze](../mixes/w-awaze.md): shares coriander seed, garlic, ginger, fenugreek
+- [Chana masala](../mixes/w-chana-masala.md): shares chili pepper, coriander seed, garlic, ginger
+- [Berbere](../mixes/nl-berbere.md): shares ginger, fenugreek
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

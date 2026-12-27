@@ -17,18 +17,18 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 72 recipes with palm oil have it, 58.9 times as often as by chance
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 72 recipes with palm oil have it, 58.9 times as often as by chance
-- **[catfish](../ingredients/catfish.md)**: 3 of our 72 recipes with palm oil have it, 58.9 times as often as by chance
-- **[dried fish](../ingredients/dried-fish.md)**: 8 of our 72 recipes with palm oil have it, 52.3 times as often as by chance
-- **[locust bean](../ingredients/locust-bean.md)**: 9 of our 72 recipes with palm oil have it, 48.2 times as often as by chance
-- **[scent leaf](../ingredients/scent-leaf.md)**: 4 of our 72 recipes with palm oil have it, 47.1 times as often as by chance
-- **[bitterleaf](../ingredients/bitterleaf.md)**: 4 of our 72 recipes with palm oil have it, 47.1 times as often as by chance
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 30 of our 72 recipes with palm oil have it, 44.2 times as often as by chance
-- **[stockfish](../ingredients/stockfish.md)**: 4 of our 72 recipes with palm oil have it, 39.2 times as often as by chance
-- **[smoked fish](../ingredients/smoked-fish.md)**: 6 of our 72 recipes with palm oil have it, 39.2 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 38 of our 72 recipes with palm oil have it, 22.2 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 15 of our 72 recipes with palm oil have it, 36.8 times as often as by chance
-- **[goat](../ingredients/goat.md)**: 4 of our 72 recipes with palm oil have it, 33.6 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 15 of our 72 recipes with palm oil have it, 22.6 times as often as by chance
+- **[locust bean](../ingredients/locust-bean.md)**: 9 of our 72 recipes with palm oil have it, 48.2 times as often as by chance
+- **[dried fish](../ingredients/dried-fish.md)**: 8 of our 72 recipes with palm oil have it, 52.3 times as often as by chance
+- **[smoked fish](../ingredients/smoked-fish.md)**: 6 of our 72 recipes with palm oil have it, 39.2 times as often as by chance
+- **[habanero](../ingredients/habanero.md)**: 9 of our 72 recipes with palm oil have it, 17.1 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 24 of our 72 recipes with palm oil have it, 3.8 times as often as by chance
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 72 recipes with palm oil have it, 58.9 times as often as by chance
+- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 72 recipes with palm oil have it, 58.9 times as often as by chance
+- **[bitterleaf](../ingredients/bitterleaf.md)**: 4 of our 72 recipes with palm oil have it, 47.1 times as often as by chance
 
 ## Cuisines that use it most
 

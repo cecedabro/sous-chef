@@ -7,10 +7,6 @@ Source: [Pork Marinade](../../catalogue/recipes/p/pork-marinade.md).
 ## Looks like
 
 - [Chile Lime Marinade](../mixes/c-chile-lime-marinade.md): shares chicken stock, lime juice, salt
-- [Lunumiris](../mixes/w-lunumiris.md): shares lime juice, salt, black pepper
-- [Mexican Tequila Marinade](../mixes/m-mexican-tequila-marinade.md): shares lime juice, salt, black pepper
-- [Garlic salt](../mixes/w-garlic-salt.md): shares salt, garlic powder
-- [Seasoned Pepper](../mixes/s-seasoned-pepper.md): shares salt, garlic powder, black pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -26,22 +26,20 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 1053 recipes with onion have it, 4.0 times as often as by chance
-- **[tzatziki](../ingredients/tzatziki.md)**: 3 of our 1053 recipes with onion have it, 4.0 times as often as by chance
-- **[scent leaf](../ingredients/scent-leaf.md)**: 5 of our 1053 recipes with onion have it, 4.0 times as often as by chance
-- **[salt pork](../ingredients/salt-pork.md)**: 5 of our 1053 recipes with onion have it, 4.0 times as often as by chance
-- **[parboiled rice](../ingredients/parboiled-rice.md)**: 3 of our 1053 recipes with onion have it, 4.0 times as often as by chance
-- **[lima bean](../ingredients/lima-bean.md)**: 5 of our 1053 recipes with onion have it, 4.0 times as often as by chance
-- **[goat](../ingredients/goat.md)**: 7 of our 1053 recipes with onion have it, 4.0 times as often as by chance
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 1053 recipes with onion have it, 4.0 times as often as by chance
-- **[culantro](../ingredients/culantro.md)**: 4 of our 1053 recipes with onion have it, 4.0 times as often as by chance
-- **[chicken carcass](../ingredients/chicken-carcass.md)**: 3 of our 1053 recipes with onion have it, 4.0 times as often as by chance
-- **[catfish](../ingredients/catfish.md)**: 3 of our 1053 recipes with onion have it, 4.0 times as often as by chance
-- **[buckwheat](../ingredients/buckwheat.md)**: 3 of our 1053 recipes with onion have it, 4.0 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 249 of our 1053 recipes with onion have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 142 of our 1053 recipes with onion have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[celery](../ingredients/celery.md)**: 110 of our 1053 recipes with onion have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[parsley](../ingredients/parsley.md)**: 193 of our 1053 recipes with onion have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 85 of our 1053 recipes with onion have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[carrot](../ingredients/carrot.md)**: 178 of our 1053 recipes with onion have it, 2.8 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 63 of our 1053 recipes with onion have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[stock cube](../ingredients/stock-cube.md)**: 72 of our 1053 recipes with onion have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 113 of our 1053 recipes with onion have it, 2.9 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 97 of our 1053 recipes with onion have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cumin](../ingredients/cumin.md)**: 163 of our 1053 recipes with onion have it, 2.4 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 62 of our 1053 recipes with onion have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[speck](../ingredients/speck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 19 of our own recipes
-- **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 20 of our own recipes
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[dill seed](../ingredients/dill-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes

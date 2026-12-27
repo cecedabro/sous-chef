@@ -20,18 +20,18 @@ Flavored liquid that can be served as a drink or used in cooking. [Wikipedia](ht
 
 ## Goes with
 
-- **[squash](../ingredients/squash.md)**: 4 of our 112 recipes with stock have it, 21.6 times as often as by chance
-- **[juniper berry](../ingredients/juniper-berry.md)**: 4 of our 112 recipes with stock have it, 21.6 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 13 of our 112 recipes with stock have it, 6.2 times as often as by chance
 - **[risotto rice](../ingredients/risotto-rice.md)**: 3 of our 112 recipes with stock have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[endive](../ingredients/endive.md)**: 3 of our 112 recipes with stock have it, 11.4 times as often as by chance
-- **[caraway](../ingredients/caraway.md)**: 6 of our 112 recipes with stock have it, 9.9 times as often as by chance
-- **[stewing beef](../ingredients/stewing-beef.md)**: 3 of our 112 recipes with stock have it, 8.7 times as often as by chance
-- **[baguette](../ingredients/baguette.md)**: 4 of our 112 recipes with stock have it, 8.4 times as often as by chance
-- **[pumpkin](../ingredients/pumpkin.md)**: 5 of our 112 recipes with stock have it, 8.2 times as often as by chance
-- **[sliced almond](../ingredients/sliced-almond.md)**: 3 of our 112 recipes with stock have it, 7.6 times as often as by chance
+- **[juniper berry](../ingredients/juniper-berry.md)**: 4 of our 112 recipes with stock have it, 21.6 times as often as by chance
+- **[squash](../ingredients/squash.md)**: 4 of our 112 recipes with stock have it, 21.6 times as often as by chance
 - **[ham](../ingredients/ham.md)**: 8 of our 112 recipes with stock have it, 7.2 times as often as by chance
-- **[savory](../ingredients/savory.md)**: 3 of our 112 recipes with stock have it, 6.7 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 112 recipes with stock have it, 6.3 times as often as by chance
+- **[caraway](../ingredients/caraway.md)**: 6 of our 112 recipes with stock have it, 9.9 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 14 of our 112 recipes with stock have it, 3.4 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 23 of our 112 recipes with stock have it, 2.4 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 15 of our 112 recipes with stock have it, 3.0 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 5 of our 112 recipes with stock have it, 8.2 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 36 of our 112 recipes with stock have it, 1.8 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 17 of our 112 recipes with stock have it, 2.5 times as often as by chance
 
 ## Cuisines that use it most
 

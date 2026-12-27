@@ -30,18 +30,15 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 38 recipes with pasta have it, 15.2 times as often as by chance
-- **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 3 of our 38 recipes with pasta have it, 10.1 times as often as by chance
-- **[pea](../ingredients/pea.md)**: 4 of our 38 recipes with pasta have it, 8.0 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 7 of our 38 recipes with pasta have it, 7.0 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 6 of our 38 recipes with pasta have it, 6.8 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 15 of our 38 recipes with pasta have it, 2.6 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 6 of our 38 recipes with pasta have it, 6.0 times as often as by chance
-- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 38 recipes with pasta have it, 5.9 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 38 recipes with pasta have it, 15.2 times as often as by chance
+- **[pea](../ingredients/pea.md)**: 4 of our 38 recipes with pasta have it, 8.0 times as often as by chance
 - **[cheese](../ingredients/cheese.md)**: 5 of our 38 recipes with pasta have it, 5.9 times as often as by chance
+- **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 3 of our 38 recipes with pasta have it, 10.1 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 5 of our 38 recipes with pasta have it, 5.0 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 3 of our 38 recipes with pasta have it, 4.2 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 38 recipes with pasta have it, 3.8 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 38 recipes with pasta have it, 3.7 times as often as by chance
 
 ## Cuisines that use it most
 

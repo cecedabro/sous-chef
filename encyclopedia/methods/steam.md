@@ -6,7 +6,7 @@ Words we look for: steam. Named in 159 of 4239 recipes.
 
 ## Ingredients that get this most
 
-[currant](../ingredients/currant.md) (6 of 23), [lemongrass](../ingredients/lemongrass.md) (4 of 17), [rice flour](../ingredients/rice-flour.md) (4 of 23), [scotch bonnet](../ingredients/scotch-bonnet.md) (4 of 24), [mixed meat](../ingredients/mixed-meat.md) (6 of 39), [green bean](../ingredients/green-bean.md) (5 of 33), [fish sauce](../ingredients/fish-sauce.md) (5 of 33), [asafoetida](../ingredients/asafoetida.md) (4 of 27), [chickpea](../ingredients/chickpea.md) (5 of 34), [long grain rice](../ingredients/long-grain-rice.md) (3 of 21), [coconut milk](../ingredients/coconut-milk.md) (8 of 59), [sliced almond](../ingredients/sliced-almond.md) (2 of 15), [garlic paste](../ingredients/garlic-paste.md) (2 of 15), [fenugreek](../ingredients/fenugreek.md) (2 of 15), [shrimp paste](../ingredients/shrimp-paste.md) (2 of 16)
+[currant](../ingredients/currant.md) (6 of 23), [mixed meat](../ingredients/mixed-meat.md) (6 of 39), [green bean](../ingredients/green-bean.md) (5 of 33), [fish sauce](../ingredients/fish-sauce.md) (5 of 33), [chickpea](../ingredients/chickpea.md) (5 of 34), [coconut milk](../ingredients/coconut-milk.md) (8 of 59), [ground crayfish](../ingredients/ground-crayfish.md) (5 of 40), [ghee](../ingredients/ghee.md) (8 of 65), [pork](../ingredients/pork.md) (5 of 42), [green chili pepper](../ingredients/green-chili-pepper.md) (9 of 82), [vegetable stock](../ingredients/vegetable-stock.md) (6 of 60), [palm oil](../ingredients/palm-oil.md) (7 of 72), [chicken](../ingredients/chicken.md) (13 of 136), [rice](../ingredients/rice.md) (16 of 177), [spring onion](../ingredients/spring-onion.md) (13 of 146)
 
 ## Cuisines that do it most
 

@@ -1,54 +1,55 @@
 # One small lesson for the cook, at the step where it matters. Read by app/tonight.py.
 # step: words in the step that make this lesson fit. needs: the dish must have one of these ingredients or groups (left out = any dish).
+# methods: on the page of which methods it stands (knowledge/methods.yaml).
 # do: what you do now. why: the reason. source: where we read it; how sure it is stands there too.
 # Our own words. Adding one? Only something that a source in this repo says.
 # The first one that fits and that you do not know yet is shown, so the special ones stand first.
 lessons:
   pasta-water:
-    {title: "Pasta does not need a huge pot", step: '\b(pasta|spaghetti|macaroni|penne|noodles?)\b', needs: [pasta],
+    {title: "Pasta does not need a huge pot", methods: [boil], step: '\b(pasta|spaghetti|macaroni|penne|noodles?)\b', needs: [pasta],
      do: "Half of the usual water is enough when you stir a few times.", why: "Less water boils sooner, and the starch in it helps the sauce to stick.", source: docs/01-what-makes-a-great-cook.md, rule: Myths}
   bitter:
-    {title: "Salt takes away bitterness", step: '.', needs: [endive, kale, brussels-sprout, radicchio, eggplant, arugula, curly-endive, collard-greens],
+    {title: "Salt takes away bitterness", methods: [], step: '.', needs: [endive, kale, brussels-sprout, radicchio, eggplant, arugula, curly-endive, collard-greens],
      do: "Too bitter? Try a pinch of salt before you reach for sugar.", why: "Salt makes us taste less of the bitter. This was measured.", source: docs/01-what-makes-a-great-cook.md, rule: R11}
   marinade:
-    {title: "A marinade stays on the outside", step: '\bmarinat', needs: [],
+    {title: "A marinade stays on the outside", methods: [marinate], step: '\bmarinat', needs: [],
      do: "Do not count on it to reach the middle. Salt does go deeper, if you give it hours.", why: "Cooking writers agree on this; we found no study.", source: docs/01-what-makes-a-great-cook.md, rule: Myths}
   roux:
-    {title: "The darker the roux, the thinner the sauce", step: '\b(roux|stir in the flour|add the flour|add flour)', needs: [flour],
+    {title: "The darker the roux, the thinner the sauce", methods: [], step: '\b(roux|stir in the flour|add the flour|add flour)', needs: [flour],
      do: "Light for a thick sauce, dark for more taste. Going dark? Use more of it.", why: "Flour loses its power to thicken when it browns.", source: catalogue/techniques/roux-wikipedia.md}
   alcohol:
-    {title: "Alcohol does not all cook away", step: '\b(wine|beer|brandy|rum|sherry|marsala)\b', needs: [wine, beer, brandy, rum, sherry, marsala],
+    {title: "Alcohol does not all cook away", methods: [], step: '\b(wine|beer|brandy|rum|sherry|marsala)\b', needs: [wine, beer, brandy, rum, sherry, marsala],
      do: "Children or somebody who does not drink at the table? Use stock with a little vinegar.", why: "After 20 minutes up to half can still be there.", source: docs/01-what-makes-a-great-cook.md, rule: Myths}
   slow-and-wet:
-    {title: "Tough meat needs time", step: '\b(simmer|stew|braise)', needs: [beef, pork, lamb, goat, venison, oxtail, veal],
+    {title: "Tough meat needs time", methods: [simmer], step: '\b(simmer|stew|braise)', needs: [beef, pork, lamb, goat, venison, oxtail, veal],
      do: "Keep it low and wait until a fork goes in easily.", why: "What makes the meat tough starts to melt around 70 °C, and that takes hours.", source: docs/01-what-makes-a-great-cook.md, rule: "R23, R24"}
   steam:
-    {title: "Steam keeps more in the vegetables", step: '\b(steamer|steam (?:the|them|it|for|until|over)|steamed until|steaming (?:the|rack|basket))', needs: [group:vegetable, group:fish],
+    {title: "Steam keeps more in the vegetables", methods: [steam], step: '\b(steamer|steam (?:the|them|it|for|until|over)|steamed until|steaming (?:the|rack|basket))', needs: [group:vegetable, group:fish],
      do: "Keep the food above the water, not in it.", why: "Less goes into the water, and fish does not break up.", source: catalogue/techniques/steaming.md}
   thermometer:
-    {title: "A thermometer knows more than the clock", step: '\b(roast|bake|grill|oven)', needs: [group:meat],
+    {title: "A thermometer knows more than the clock", methods: [bake, grill], step: '\b(roast|bake|grill|oven)', needs: [group:meat],
      do: "Measure in the middle of the thickest part.", why: "Every piece has another shape and every oven is different.", source: docs/01-what-makes-a-great-cook.md, rule: R25}
   brown-bits:
-    {title: "The brown bits in the pan are sauce", step: '\b(brown|sear|sauté|saute)', needs: [group:meat],
+    {title: "The brown bits in the pan are sauce", methods: [fry], step: '\b(brown|sear|sauté|saute)', needs: [group:meat],
      do: "Take the meat out, add a splash of stock, wine or water and scrape the bottom loose.", why: "What sticks to the pan is full of taste. The French call it fond.", source: catalogue/techniques/sauteing.md}
   herbs-last:
-    {title: "Fresh herbs go in last", step: '\b(parsley|cilantro|coriander leaves|basil|dill|chives|mint|tarragon)', not: 'dried|blend|marinat', needs: [group:herb],
+    {title: "Fresh herbs go in last", methods: [], step: '\b(parsley|cilantro|coriander leaves|basil|dill|chives|mint|tarragon)', not: 'dried|blend|marinat', needs: [group:herb],
      do: "Keep a part apart and add it when the heat is off.", why: "Their smell is fragile and disappears in the heat.", source: docs/01-what-makes-a-great-cook.md, rule: R16}
   searing:
-    {title: "Searing gives taste, it does not lock in juice", step: '\b(sear|brown)', needs: [group:meat],
+    {title: "Searing gives taste, it does not lock in juice", methods: [fry], step: '\b(sear|brown)', needs: [group:meat],
      do: "Look for a deep brown colour, not for a sealed outside.", why: "The brown crust is flavour. The juices do not stay in better because of it.", source: docs/01-what-makes-a-great-cook.md, rule: Myths}
   crunch:
-    {title: "Something crisp next to something soft", step: '\b(garnish|top (?:it |them )?with|sprinkle .* (?:nuts|seeds|crumbs|croutons|onions))', not: 'salt|bake|oven|grill', needs: [group:meat, group:fish, group:vegetable, chickpea, lentil, bean, rice, pasta],
+    {title: "Something crisp next to something soft", methods: [], step: '\b(garnish|top (?:it |them )?with|sprinkle .* (?:nuts|seeds|crumbs|croutons|onions))', not: 'salt|bake|oven|grill', needs: [group:meat, group:fish, group:vegetable, chickpea, lentil, bean, rice, pasta],
      do: "Add nuts, seeds, toasted crumbs or raw vegetables on the plate, not in the pan.", why: "A crisp part was one of the things that successful dishes of Dutch chefs had in common. It goes soft when it waits.", source: docs/01-what-makes-a-great-cook.md, rule: "R19, R20"}
   dry-and-hot:
-    {title: "Dry food browns better", step: '\b(brown|sear|fry|sauté|saute)', needs: [group:meat, group:fish, tofu, mushroom],
+    {title: "Dry food browns better", methods: [fry, dry], step: '\b(brown|sear|fry|sauté|saute)', needs: [group:meat, group:fish, tofu, mushroom],
      do: "Pat it dry first, let the pan get hot, and leave room between the pieces.", why: "Browning needs a hot, dry surface. Wet or crowded food steams instead.", source: docs/01-what-makes-a-great-cook.md, rule: "R21, R22"}
   small-bubbles:
-    {title: "Simmer: small bubbles, not big ones", step: '\bsimmer', needs: [],
+    {title: "Simmer: small bubbles, not big ones", methods: [simmer], step: '\bsimmer', needs: [],
      do: "Turn it down until only a few small bubbles come up.", why: "Hard boiling makes food tough and lets it fall apart.", source: catalogue/techniques/simmering-wikipedia.md}
   too-rich:
-    {title: "Too heavy? Add something fresh", step: '\b(cream|cheese|butter|coconut milk)', needs: [cream, coconut-milk, cheese, butter, bacon],
+    {title: "Too heavy? Add something fresh", methods: [], step: '\b(cream|cheese|butter|coconut milk)', needs: [cream, coconut-milk, cheese, butter, bacon],
      do: "Taste at the end, and put something sour, bitter or crisp beside it.", why: "It makes a rich dish lighter without taking anything out.", source: docs/01-what-makes-a-great-cook.md, rule: R15}
   flat:
-    {title: "Tastes flat? Salt first, then sour", step: '\b(season (?:it |them )?(?:to|with)|taste (?:and|for)|to taste)', not: 'marinat|raw', needs: [],
+    {title: "Tastes flat? Salt first, then sour", methods: [], step: '\b(season (?:it |them )?(?:to|with)|taste (?:and|for)|to taste)', not: 'marinat|raw', needs: [],
      do: "Taste. Add a little salt and taste again. Still flat? A few drops of lemon or vinegar.", why: "Small steps can still be changed, and sour does something that more salt cannot.", source: docs/01-what-makes-a-great-cook.md, rule: "R9, R10"}

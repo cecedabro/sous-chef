@@ -8,8 +8,8 @@ Source: [Thuna paha](../../catalogue/mixes/thuna-paha.md). A script picked the n
 
 - [Xawaash](../mixes/w-xawaash.md): shares cumin, coriander seed, cinnamon, black pepper, cloves, cardamom
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cumin, coriander seed, cinnamon, black pepper, cloves, cardamom
+- [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md): shares cumin, fennel seed, coriander seed, cinnamon, black pepper, cloves, cardamom
 - [Meat Masala](../mixes/m-meat-masala.md): shares cumin, coriander seed, cinnamon, black pepper, cloves, cardamom
-- [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md): shares cumin, fennel seed, coriander seed, cinnamon, black pepper, cloves
 - [Garam masala](../mixes/w-garam-masala.md): shares cumin, cinnamon, black pepper, cloves, cardamom
 
 ---

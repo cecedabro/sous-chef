@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of flowering plant. Latin: *Ananas comosus*. [Wikipedia](https://en.wikipedia.org/wiki/Pineapple) · [Nederlands](https://nl.wikipedia.org/wiki/Ananas) · [Wikidata Q1493](https://www.wikidata.org/wiki/Q1493)
+Latin: *Ananas comosus*. [Wikipedia](https://en.wikipedia.org/wiki/Pineapple) · [Nederlands](https://nl.wikipedia.org/wiki/Ananas) · [Wikidata Q1493](https://www.wikidata.org/wiki/Q1493)
 
 ## What it weighs
 
@@ -27,13 +27,9 @@ piece: about 665 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 ## Goes with
 
 - **[orange](../ingredients/orange.md)**: 4 of our 23 recipes with pineapple have it, 17.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 23 recipes with pineapple have it, 16.8 times as often as by chance
 - **[banana](../ingredients/banana.md)**: 4 of our 23 recipes with pineapple have it, 11.3 times as often as by chance
+- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 23 recipes with pineapple have it, 16.8 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 3 of our 23 recipes with pineapple have it, 7.3 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 23 recipes with pineapple have it, 5.4 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 4 of our 23 recipes with pineapple have it, 4.2 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 23 recipes with pineapple have it, 2.5 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 23 recipes with pineapple have it, 2.3 times as often as by chance
 - **[dried mango](../ingredients/dried-mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes
 - **[banana chips](../ingredients/banana-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes

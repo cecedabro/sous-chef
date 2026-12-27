@@ -12,18 +12,18 @@ decilitre: about 54.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 4 of our 82 recipes with chile powder have it, 34.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[turmeric](../ingredients/turmeric.md)**: 41 of our 82 recipes with chile powder have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
+- **[cumin](../ingredients/cumin.md)**: 34 of our 82 recipes with chile powder have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 21 of our 82 recipes with chile powder have it, 13.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[garam masala](../ingredients/garam-masala.md)**: 15 of our 82 recipes with chile powder have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 26 of our 82 recipes with chile powder have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
+- **[cilantro](../ingredients/cilantro.md)**: 29 of our 82 recipes with chile powder have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 47 of our 82 recipes with chile powder have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 13 of our 82 recipes with chile powder have it, 21.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 9 of our 82 recipes with chile powder have it, 33.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
 - **[garlic paste](../ingredients/garlic-paste.md)**: 8 of our 82 recipes with chile powder have it, 27.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[fenugreek](../ingredients/fenugreek.md)**: 7 of our 82 recipes with chile powder have it, 24.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[garam masala](../ingredients/garam-masala.md)**: 15 of our 82 recipes with chile powder have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 7 of our 82 recipes with chile powder have it, 22.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 13 of our 82 recipes with chile powder have it, 21.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[toor dal](../ingredients/toor-dal.md)**: 3 of our 82 recipes with chile powder have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 11 of our 82 recipes with chile powder have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[asafoetida](../ingredients/asafoetida.md)**: 9 of our 82 recipes with chile powder have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[turmeric](../ingredients/turmeric.md)**: 41 of our 82 recipes with chile powder have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
-- **[tamarind](../ingredients/tamarind.md)**: 3 of our 82 recipes with chile powder have it, 14.1 times as often as by chance
-- **[basmati rice](../ingredients/basmati-rice.md)**: 5 of our 82 recipes with chile powder have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
 - **[ajwain](../ingredients/ajwain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes

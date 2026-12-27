@@ -17,18 +17,16 @@ decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Goes with
 
-- **[scent leaf](../ingredients/scent-leaf.md)**: 3 of our 31 recipes with habanero have it, 82.0 times as often as by chance
-- **[tequila](../ingredients/tequila.md)**: 4 of our 31 recipes with habanero have it, 49.7 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 9 of our 31 recipes with habanero have it, 17.1 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 5 of our 31 recipes with habanero have it, 17.1 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 12 of our 31 recipes with habanero have it, 16.2 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 9 of our 31 recipes with habanero have it, 17.1 times as often as by chance
+- **[tequila](../ingredients/tequila.md)**: 4 of our 31 recipes with habanero have it, 49.7 times as often as by chance
+- **[scent leaf](../ingredients/scent-leaf.md)**: 3 of our 31 recipes with habanero have it, 82.0 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 5 of our 31 recipes with habanero have it, 17.1 times as often as by chance
 - **[shrimp](../ingredients/shrimp.md)**: 4 of our 31 recipes with habanero have it, 10.5 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 8 of our 31 recipes with habanero have it, 3.0 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 31 recipes with habanero have it, 6.8 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 31 recipes with habanero have it, 4.7 times as often as by chance
 - **[rice](../ingredients/rice.md)**: 5 of our 31 recipes with habanero have it, 3.9 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 31 recipes with habanero have it, 3.7 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 31 recipes with habanero have it, 3.6 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 4 of our 31 recipes with habanero have it, 3.2 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 3 of our 31 recipes with habanero have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[pectin](../ingredients/pectin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 

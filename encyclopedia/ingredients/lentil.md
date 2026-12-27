@@ -17,9 +17,6 @@ decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 3 of our 9 recipes with lentil have it, 5.1 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 9 recipes with lentil have it, 3.8 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 9 recipes with lentil have it, 2.2 times as often as by chance
 - **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[black eyed pea](../ingredients/black-eyed-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

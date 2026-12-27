@@ -4,7 +4,7 @@
 
 ## What it is
 
-Variety of plants. Latin: *Perilla frutescens var. crispa*. [Wikipedia](https://en.wikipedia.org/wiki/Shiso) · [Nederlands](https://nl.wikipedia.org/wiki/Shiso_%28plant%29) · [Wikidata Q15750255](https://www.wikidata.org/wiki/Q15750255)
+Latin: *Perilla frutescens var. crispa*. [Wikipedia](https://en.wikipedia.org/wiki/Shiso) · [Nederlands](https://nl.wikipedia.org/wiki/Shiso_%28plant%29) · [Wikidata Q15750255](https://www.wikidata.org/wiki/Q15750255)
 
 ## Diet
 

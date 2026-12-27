@@ -27,7 +27,6 @@ Type of chocolate. [Wikipedia](https://en.wikipedia.org/wiki/Milk_chocolate) · 
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 3 of our 6 recipes with milk chocolate have it, 2.6 times as often as by chance
 - **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[cocoa butter](../ingredients/cocoa-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[cream cheese](../ingredients/cream-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

@@ -22,18 +22,16 @@
 
 ## Goes with
 
-- **[brown bean](../ingredients/brown-bean.md)**: 3 of our 33 recipes with mixed minced meat have it, 38.5 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 20 of our 33 recipes with mixed minced meat have it, 23.1 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 3 of our 33 recipes with mixed minced meat have it, 10.1 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 18 of our 33 recipes with mixed minced meat have it, 3.0 times as often as by chance
 - **[curry powder](../ingredients/curry-powder.md)**: 6 of our 33 recipes with mixed minced meat have it, 9.6 times as often as by chance
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: 3 of our 33 recipes with mixed minced meat have it, 9.0 times as often as by chance
+- **[brown bean](../ingredients/brown-bean.md)**: 3 of our 33 recipes with mixed minced meat have it, 38.5 times as often as by chance
 - **[leek](../ingredients/leek.md)**: 4 of our 33 recipes with mixed minced meat have it, 7.7 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 4 of our 33 recipes with mixed minced meat have it, 4.6 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 33 recipes with mixed minced meat have it, 4.4 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 9 of our 33 recipes with mixed minced meat have it, 3.1 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 3 of our 33 recipes with mixed minced meat have it, 10.1 times as often as by chance
+- **[tomato sauce](../ingredients/tomato-sauce.md)**: 3 of our 33 recipes with mixed minced meat have it, 9.0 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 5 of our 33 recipes with mixed minced meat have it, 4.1 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 3 of our 33 recipes with mixed minced meat have it, 4.1 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 33 recipes with mixed minced meat have it, 3.8 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 5 of our 33 recipes with mixed minced meat have it, 3.6 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 13 of our 33 recipes with mixed minced meat have it, 2.0 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

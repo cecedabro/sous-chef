@@ -23,9 +23,6 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 - **[strawberry](../ingredients/strawberry.md)**: 3 of our 12 recipes with vanilla ice cream have it, 32.1 times as often as by chance
 - **[banana](../ingredients/banana.md)**: 3 of our 12 recipes with vanilla ice cream have it, 16.3 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 12 recipes with vanilla ice cream have it, 3.9 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 12 recipes with vanilla ice cream have it, 3.1 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 4 of our 12 recipes with vanilla ice cream have it, 3.0 times as often as by chance
 - **[chocolate syrup](../ingredients/chocolate-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[caramel sauce](../ingredients/caramel-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[whipped cream](../ingredients/whipped-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes

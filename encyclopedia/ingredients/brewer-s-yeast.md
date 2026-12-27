@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of fungus. Latin: *Saccharomyces cerevisiae*. [Wikipedia](https://en.wikipedia.org/wiki/Saccharomyces_cerevisiae) · [Nederlands](https://nl.wikipedia.org/wiki/Biergist) · [Wikidata Q719725](https://www.wikidata.org/wiki/Q719725)
+Latin: *Saccharomyces cerevisiae*. [Wikipedia](https://en.wikipedia.org/wiki/Saccharomyces_cerevisiae) · [Nederlands](https://nl.wikipedia.org/wiki/Biergist) · [Wikidata Q719725](https://www.wikidata.org/wiki/Q719725)
 
 ## Diet
 

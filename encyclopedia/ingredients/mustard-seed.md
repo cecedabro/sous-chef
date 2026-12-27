@@ -22,17 +22,17 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Goes with
 
 - **[curry leaf](../ingredients/curry-leaf.md)**: 23 of our 45 recipes with mustard seed have it, 67.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[mung bean](../ingredients/mung-bean.md)**: 3 of our 45 recipes with mustard seed have it, 56.5 times as often as by chance
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 45 recipes with mustard seed have it, 53.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[turmeric](../ingredients/turmeric.md)**: 25 of our 45 recipes with mustard seed have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[asafoetida](../ingredients/asafoetida.md)**: 15 of our 45 recipes with mustard seed have it, 52.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[toor dal](../ingredients/toor-dal.md)**: 4 of our 45 recipes with mustard seed have it, 47.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 45 recipes with mustard seed have it, 47.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cumin](../ingredients/cumin.md)**: 18 of our 45 recipes with mustard seed have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[chile powder](../ingredients/chile-powder.md)**: 11 of our 45 recipes with mustard seed have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 11 of our 45 recipes with mustard seed have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 13 of our 45 recipes with mustard seed have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 8 of our 45 recipes with mustard seed have it, 14.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 45 recipes with mustard seed have it, 53.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[chana dal](../ingredients/chana-dal.md)**: 4 of our 45 recipes with mustard seed have it, 47.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 45 recipes with mustard seed have it, 25.1 times as often as by chance
-- **[fenugreek](../ingredients/fenugreek.md)**: 4 of our 45 recipes with mustard seed have it, 25.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 45 recipes with mustard seed have it, 23.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[mango](../ingredients/mango.md)**: 3 of our 45 recipes with mustard seed have it, 16.6 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 6 of our 45 recipes with mustard seed have it, 16.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[toor dal](../ingredients/toor-dal.md)**: 4 of our 45 recipes with mustard seed have it, 47.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[cilantro](../ingredients/cilantro.md)**: 13 of our 45 recipes with mustard seed have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[urad dal](../ingredients/urad-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes

@@ -20,8 +20,8 @@ piece: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 - **[pear](../ingredients/pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[plum](../ingredients/plum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[nectarine](../ingredients/nectarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[plum](../ingredients/plum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 

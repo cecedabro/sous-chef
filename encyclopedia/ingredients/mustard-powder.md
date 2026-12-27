@@ -19,16 +19,16 @@ Spice made from ground mustard seeds. [Wikipedia](https://en.wikipedia.org/wiki/
 
 - **[celery seed](../ingredients/celery-seed.md)**: 3 of our 31 recipes with mustard powder have it, 37.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 31 recipes with mustard powder have it, 34.2 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 31 recipes with mustard powder have it, 9.2 times as often as by chance
-- **[red onion](../ingredients/red-onion.md)**: 4 of our 31 recipes with mustard powder have it, 8.7 times as often as by chance
-- **[cheddar](../ingredients/cheddar.md)**: 3 of our 31 recipes with mustard powder have it, 7.1 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 5 of our 31 recipes with mustard powder have it, 5.6 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 3 of our 31 recipes with mustard powder have it, 5.1 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 31 recipes with mustard powder have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[celery](../ingredients/celery.md)**: 5 of our 31 recipes with mustard powder have it, 4.6 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 31 recipes with mustard powder have it, 4.4 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 7 of our 31 recipes with mustard powder have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[thyme](../ingredients/thyme.md)**: 5 of our 31 recipes with mustard powder have it, 4.0 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 31 recipes with mustard powder have it, 9.2 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 31 recipes with mustard powder have it, 4.4 times as often as by chance
+- **[red onion](../ingredients/red-onion.md)**: 4 of our 31 recipes with mustard powder have it, 8.7 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 31 recipes with mustard powder have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[oregano](../ingredients/oregano.md)**: 5 of our 31 recipes with mustard powder have it, 5.6 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 7 of our 31 recipes with mustard powder have it, 3.5 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 5 of our 31 recipes with mustard powder have it, 4.6 times as often as by chance
+- **[vinegar](../ingredients/vinegar.md)**: 3 of our 31 recipes with mustard powder have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[cheddar](../ingredients/cheddar.md)**: 3 of our 31 recipes with mustard powder have it, 7.1 times as often as by chance
 - **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

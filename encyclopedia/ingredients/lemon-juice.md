@@ -25,18 +25,18 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
+- **[parsley](../ingredients/parsley.md)**: 62 of our 316 recipes with lemon juice have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[olive oil](../ingredients/olive-oil.md)**: 88 of our 316 recipes with lemon juice have it, 1.9 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 44 of our 316 recipes with lemon juice have it, 2.1 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 38 of our 316 recipes with lemon juice have it, 2.2 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 29 of our 316 recipes with lemon juice have it, 2.3 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 19 of our 316 recipes with lemon juice have it, 2.9 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 19 of our 316 recipes with lemon juice have it, 2.7 times as often as by chance
+- **[vinegar](../ingredients/vinegar.md)**: 20 of our 316 recipes with lemon juice have it, 2.6 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 16 of our 316 recipes with lemon juice have it, 2.9 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 15 of our 316 recipes with lemon juice have it, 3.0 times as often as by chance
 - **[arugula](../ingredients/arugula.md)**: 4 of our 316 recipes with lemon juice have it, 8.9 times as often as by chance
-- **[tapioca starch](../ingredients/tapioca-starch.md)**: 3 of our 316 recipes with lemon juice have it, 6.7 times as often as by chance
-- **[bulgur](../ingredients/bulgur.md)**: 4 of our 316 recipes with lemon juice have it, 6.7 times as often as by chance
-- **[tahini](../ingredients/tahini.md)**: 5 of our 316 recipes with lemon juice have it, 5.2 times as often as by chance
-- **[pita bread](../ingredients/pita-bread.md)**: 3 of our 316 recipes with lemon juice have it, 5.0 times as often as by chance
-- **[phyllo dough](../ingredients/phyllo-dough.md)**: 3 of our 316 recipes with lemon juice have it, 5.0 times as often as by chance
-- **[raspberry](../ingredients/raspberry.md)**: 4 of our 316 recipes with lemon juice have it, 4.1 times as often as by chance
-- **[horseradish](../ingredients/horseradish.md)**: 3 of our 316 recipes with lemon juice have it, 4.0 times as often as by chance
-- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 316 recipes with lemon juice have it, 4.0 times as often as by chance
-- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 316 recipes with lemon juice have it, 3.7 times as often as by chance
-- **[fennel](../ingredients/fennel.md)**: 3 of our 316 recipes with lemon juice have it, 3.7 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 9 of our 316 recipes with lemon juice have it, 3.6 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 33 of our 316 recipes with lemon juice have it, 1.9 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 5 of our own recipes
 
 ## In threes

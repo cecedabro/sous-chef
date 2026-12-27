@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of plants. Latin: *Nigella*. [Wikipedia](https://en.wikipedia.org/wiki/Nigella) · [Nederlands](https://nl.wikipedia.org/wiki/Nigelle) · [Wikidata Q161065](https://www.wikidata.org/wiki/Q161065)
+Latin: *Nigella*. [Wikipedia](https://en.wikipedia.org/wiki/Nigella) · [Nederlands](https://nl.wikipedia.org/wiki/Nigelle) · [Wikidata Q161065](https://www.wikidata.org/wiki/Q161065)
 
 ## Goes with
 

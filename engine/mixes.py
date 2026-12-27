@@ -1,11 +1,13 @@
 """Spice mixtures, marinades and flavour bases: what is in them, and in what proportion when the source gives amounts."""
 import re
+from . import dutch
 from .matching import key, words
 
 SPOONS = {'tsp': 1, 'teaspoon': 1, 'tbsp': 3, 'tablespoon': 3, 'cup': 48, 'pinch': 1/16, 'dash': 1/8, 'spoon': 3}       # in teaspoons
 GRAMS = {'g': 1, 'gram': 1, 'gm': 1, 'kg': 1000, 'ounce': 28.35, 'oz': 28.35, 'lb': 453.6, 'pound': 453.6}
 FRACTIONS = {'½': .5, '¼': .25, '¾': .75, '⅓': 1/3, '⅔': 2/3, '⅛': .125}
 FLAVOUR = ('spice', 'herb', 'nut and seed', 'vegetable', 'fruit', 'sauce and condiment', 'oil and fat', 'wild plant')
+ALSO = {'bonito-flakes', 'dried-shrimp', 'anchovy', 'shrimp-paste'}                       # fish that is there for its taste
 # Too general to say what is in it ("seasoning", "herbs", "fat"), or itself a mixture, which an article mostly names to compare with.
 NOT_A_PART = {'date', 'mixed-salad-greens', 'seasoned-salt', 'mixed-herbs', 'shortening', 'mixed-vegetables', 'mixed-fruit', 'mixed-nuts', 'curry-powder', 'garam-masala', 'chaat-masala', 'berbere', 'ras-el-hanout', 'za-atar', 'panch-phoron', 'five-spice-powder', 'mixed-spice',
               'pumpkin-pie-spice', 'old-bay-seasoning', 'cajun-seasoning', 'taco-seasoning', 'poultry-seasoning', 'barbecue-rub', 'italian-seasoning', 'bouquet-garni', 'pesto', 'gochujang', 'salsa', 'hot-sauce', 'chili-sauce', 'barbecue-sauce', 'ketchup', 'curry-paste', 'sambal'}
@@ -13,6 +15,7 @@ ENDS = r'(?m)^#+ (?:history|etymology|see also|name|names|origin|uses?|usage|com
 
 def amount(line):
     """'1½ tbsp cumin' -> ('spoons', 4.5). Grams between brackets count too. None = no amount we can compare."""
+    line = re.sub(r'(\d)\s*(?:-|–|to)\s*\d+(?:[.,]\d+)?(?=\s*[a-zA-Z])', r'\1', dutch.amount(line))      # "1-2 theelepels": the 1
     number = r'(\d+(?:[.,]\d+)?)?\s*(\d/\d|[½¼¾⅓⅔⅛])?\s*'
     for table, kind in ((SPOONS, 'spoons'), (GRAMS, 'grams')):
         for m in re.finditer(number + r'([a-zA-Z]+)\b', line):
@@ -47,7 +50,7 @@ def _names(text, names, group, title):
         for size in range(min(longest, len(w) - at), 0, -1):
             i = names.get(' '.join(w[at:at + size]))
             if i:
-                if group[i] in FLAVOUR and i not in NOT_A_PART and key(i.replace('-', ' ')) != title: out.append(i)
+                if (group[i] in FLAVOUR or i in ALSO) and i not in NOT_A_PART and key(i.replace('-', ' ')) != title: out.append(i)
                 at += size; break
         else: at += 1
     if not re.search(r'(?i)savou?ry\s*(?:,|\band\b|\)|\.)|summer savou?ry', text): out = [i for i in out if i != 'savory']       # "a savory dish"

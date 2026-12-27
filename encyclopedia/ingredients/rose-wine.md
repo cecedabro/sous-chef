@@ -17,10 +17,6 @@
 
 - **[rosewater](../ingredients/rosewater.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 
-## In spice mixes and flavour bases
-
-[Homemade Garam Masala](../mixes/h-homemade-garam-masala.md)
-
 ## Nutrition per 100 g
 
 Wine, rose (as-sold; same food).
@@ -62,10 +58,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (2)
+## Recipes (1)
 
 - [Persian Apple Dessert](../../catalogue/recipes/p/persian-apple-dessert.md)
-- [Homemade Garam Masala](../../catalogue/recipes/h/homemade-garam-masala.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

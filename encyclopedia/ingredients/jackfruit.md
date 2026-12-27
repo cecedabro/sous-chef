@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of flowering plant. Latin: *Artocarpus heterophyllus*. [Wikipedia](https://en.wikipedia.org/wiki/Jackfruit) · [Nederlands](https://nl.wikipedia.org/wiki/Nangka) · [Wikidata Q45757](https://www.wikidata.org/wiki/Q45757)
+Latin: *Artocarpus heterophyllus*. [Wikipedia](https://en.wikipedia.org/wiki/Jackfruit) · [Nederlands](https://nl.wikipedia.org/wiki/Nangka) · [Wikidata Q45757](https://www.wikidata.org/wiki/Q45757)
 
 ## What it weighs
 

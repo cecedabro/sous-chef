@@ -4,7 +4,7 @@
 
 ## What it is
 
-Nothospecies of plant. Latin: *Rubus ×loganobaccus*. [Wikipedia](https://en.wikipedia.org/wiki/Loganberry) · [Nederlands](https://nl.wikipedia.org/wiki/Loganbes) · [Wikidata Q1505704](https://www.wikidata.org/wiki/Q1505704)
+Latin: *Rubus ×loganobaccus*. [Wikipedia](https://en.wikipedia.org/wiki/Loganberry) · [Nederlands](https://nl.wikipedia.org/wiki/Loganbes) · [Wikidata Q1505704](https://www.wikidata.org/wiki/Q1505704)
 
 ## Diet
 

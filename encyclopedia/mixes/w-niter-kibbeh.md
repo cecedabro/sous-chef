@@ -7,8 +7,8 @@ Source: [Niter kibbeh](../../catalogue/mixes/niter-kibbeh.md). A script picked t
 ## Looks like
 
 - [Xawaash](../mixes/w-xawaash.md): shares cumin, coriander seed, turmeric, cardamom, cinnamon
-- [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cumin, coriander seed, cardamom, cinnamon, nutmeg
 - [Hawaij](../mixes/w-hawaij.md): shares fenugreek, cumin, coriander seed, turmeric, cardamom, cinnamon, nutmeg
+- [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cumin, coriander seed, cardamom, cinnamon, nutmeg
 - [Advieh](../mixes/w-advieh.md): shares cumin, coriander seed, turmeric, cardamom, cinnamon, nutmeg
 - [Curry powder](../mixes/w-curry-powder.md): shares fenugreek, cumin, coriander seed, turmeric, cardamom, cinnamon
 

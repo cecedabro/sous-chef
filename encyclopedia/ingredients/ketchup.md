@@ -29,18 +29,18 @@ decilitre: about 110 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[whisky](../ingredients/whisky.md)**: 3 of our 60 recipes with ketchup have it, 23.6 times as often as by chance
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 20 of our 60 recipes with ketchup have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[pickle](../ingredients/pickle.md)**: 6 of our 60 recipes with ketchup have it, 17.0 times as often as by chance
-- **[tabasco](../ingredients/tabasco.md)**: 3 of our 60 recipes with ketchup have it, 12.5 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: 9 of our 60 recipes with ketchup have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[sherry](../ingredients/sherry.md)**: 3 of our 60 recipes with ketchup have it, 10.6 times as often as by chance
-- **[white vinegar](../ingredients/white-vinegar.md)**: 4 of our 60 recipes with ketchup have it, 8.6 times as often as by chance
-- **[hot sauce](../ingredients/hot-sauce.md)**: 4 of our 60 recipes with ketchup have it, 8.3 times as often as by chance
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 60 recipes with ketchup have it, 8.2 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 13 of our 60 recipes with ketchup have it, 7.1 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 60 recipes with ketchup have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 10 of our 60 recipes with ketchup have it, 7.9 times as often as by chance
 - **[molasses](../ingredients/molasses.md)**: 5 of our 60 recipes with ketchup have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 60 recipes with ketchup have it, 7.6 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 6 of our 60 recipes with ketchup have it, 17.0 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 7 of our 60 recipes with ketchup have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[whisky](../ingredients/whisky.md)**: 3 of our 60 recipes with ketchup have it, 23.6 times as often as by chance
+- **[white vinegar](../ingredients/white-vinegar.md)**: 4 of our 60 recipes with ketchup have it, 8.6 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 4 of our 60 recipes with ketchup have it, 8.3 times as often as by chance
+- **[tabasco](../ingredients/tabasco.md)**: 3 of our 60 recipes with ketchup have it, 12.5 times as often as by chance
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes

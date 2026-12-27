@@ -18,13 +18,12 @@ Beef steak cut from the loin. [Wikipedia](https://en.wikipedia.org/wiki/Sirloin_
 
 ## Goes with
 
+- **[olive oil](../ingredients/olive-oil.md)**: 14 of our 17 recipes with sirloin have it, 5.5 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 7 of our 17 recipes with sirloin have it, 16.0 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 5 of our 17 recipes with sirloin have it, 7.2 times as often as by chance
 - **[red wine](../ingredients/red-wine.md)**: 3 of our 17 recipes with sirloin have it, 12.9 times as often as by chance
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 17 recipes with sirloin have it, 9.0 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 5 of our 17 recipes with sirloin have it, 7.2 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 3 of our 17 recipes with sirloin have it, 6.7 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 14 of our 17 recipes with sirloin have it, 5.5 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 17 recipes with sirloin have it, 5.2 times as often as by chance
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes

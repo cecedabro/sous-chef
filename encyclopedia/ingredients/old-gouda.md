@@ -14,11 +14,6 @@ slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 - allergen: contains milk
 
-## Goes with
-
-- **[egg](../ingredients/egg.md)**: 3 of our 4 recipes with old gouda have it, 3.9 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 3 of our 4 recipes with old gouda have it, 3.8 times as often as by chance
-
 ## Nutrition per 100 g
 
 Gouda cheese, from cow's milk (as-sold; borrowed from gouda).

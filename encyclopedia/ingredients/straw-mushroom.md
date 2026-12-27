@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of fungus. Latin: *Volvariella volvacea*. [Wikipedia](https://en.wikipedia.org/wiki/Volvariella_volvacea) · [Nederlands](https://nl.wikipedia.org/wiki/Tropische_beurszwam) · [Wikidata Q641656](https://www.wikidata.org/wiki/Q641656)
+Latin: *Volvariella volvacea*. [Wikipedia](https://en.wikipedia.org/wiki/Volvariella_volvacea) · [Nederlands](https://nl.wikipedia.org/wiki/Tropische_beurszwam) · [Wikidata Q641656](https://www.wikidata.org/wiki/Q641656)
 
 ## What it weighs
 

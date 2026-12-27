@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of plants. Latin: *Pyrus*. [Wikipedia](https://en.wikipedia.org/wiki/Pear) · [Nederlands](https://nl.wikipedia.org/wiki/Peer_%28geslacht%29) · [Wikidata Q434](https://www.wikidata.org/wiki/Q434)
+Latin: *Pyrus*. [Wikipedia](https://en.wikipedia.org/wiki/Pear) · [Nederlands](https://nl.wikipedia.org/wiki/Peer_%28geslacht%29) · [Wikidata Q434](https://www.wikidata.org/wiki/Q434)
 
 ## What it weighs
 
@@ -27,8 +27,6 @@ piece large: about 205 g ([Norwegian Food Composition Table (Matvaretabellen) 20
 
 - **[apple](../ingredients/apple.md)**: 3 of our 10 recipes with pear have it, 16.1 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 3 of our 10 recipes with pear have it, 8.4 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 10 recipes with pear have it, 5.9 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 10 recipes with pear have it, 3.7 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 6 of our 10 recipes with pear have it, 3.1 times as often as by chance
 - **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes

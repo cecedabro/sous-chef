@@ -29,7 +29,6 @@ Confection based on cocoa butter extracted from cacao. [Wikipedia](https://en.wi
 
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 8 recipes with white chocolate have it, 9.8 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 5 of our 8 recipes with white chocolate have it, 3.2 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 3 of our 8 recipes with white chocolate have it, 1.9 times as often as by chance
 - **[cocoa butter](../ingredients/cocoa-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[macadamia](../ingredients/macadamia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[candy](../ingredients/candy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

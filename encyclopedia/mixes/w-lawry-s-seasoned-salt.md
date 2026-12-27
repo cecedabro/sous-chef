@@ -6,11 +6,9 @@ Source: [Lawry's Seasoned Salt](../../catalogue/mixes/lawry-s-seasoned-salt.md).
 
 ## Looks like
 
-- [Adobo](../mixes/w-adobo.md): shares salt, paprika, garlic
-- [Tamil Spice Mix (Milagai Podi)](../mixes/t-tamil-spice-mix-milagai-podi.md): shares salt, turmeric, garlic
-- [Tandoori masala](../mixes/w-tandoori-masala.md): shares onion, garlic
-- [Poultry Shake](../mixes/p-poultry-shake.md): shares salt, paprika
-- [Sharena sol](../mixes/w-sharena-sol.md): shares salt, paprika
+- [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md): shares salt, paprika, turmeric
+- [Baharat](../mixes/w-baharat.md): shares paprika, turmeric
+- [Ras el hanout](../mixes/w-ras-el-hanout.md): shares salt, paprika, turmeric, garlic
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

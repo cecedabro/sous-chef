@@ -6,11 +6,9 @@ Source: [Duqqa](../../catalogue/mixes/duqqa.md). A script picked the names from 
 
 ## Looks like
 
-- [Chili Mix](../mixes/c-chili-mix.md): shares salt, black pepper, cumin
-- [Dry Rub](../mixes/d-dry-rub.md): shares salt, black pepper, cumin
-- [Chaat masala](../mixes/w-chaat-masala.md): shares salt, black pepper, cumin
 - [Harissa](../mixes/w-harissa.md): shares black pepper, cumin, caraway
-- [Merkén](../mixes/w-merken.md): shares salt, black pepper
+- [Hawaij](../mixes/w-hawaij.md): shares black pepper, cumin, caraway
+- [Baharat](../mixes/w-baharat.md): shares mint, black pepper, cumin
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

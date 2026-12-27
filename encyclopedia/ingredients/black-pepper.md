@@ -17,30 +17,30 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[tiger prawn](../ingredients/tiger-prawn.md)**: 3 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
-- **[shellfish stock](../ingredients/shellfish-stock.md)**: 3 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
-- **[salt pork](../ingredients/salt-pork.md)**: 5 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
-- **[safflower oil](../ingredients/safflower-oil.md)**: 3 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
-- **[pearl onion](../ingredients/pearl-onion.md)**: 4 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
-- **[panko](../ingredients/panko.md)**: 6 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
-- **[old gouda](../ingredients/old-gouda.md)**: 4 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
-- **[noodle](../ingredients/noodle.md)**: 3 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
-- **[marsala](../ingredients/marsala.md)**: 3 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
-- **[halibut](../ingredients/halibut.md)**: 3 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
-- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
-- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 77 of our own recipes
-- **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 22 of our own recipes
-- **[cloves](../ingredients/cloves.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 60 of our own recipes
-- **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 21 of our own recipes
+- **[parsley](../ingredients/parsley.md)**: 224 of our 1326 recipes with black pepper have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[thyme](../ingredients/thyme.md)**: 126 of our 1326 recipes with black pepper have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[olive oil](../ingredients/olive-oil.md)**: 378 of our 1326 recipes with black pepper have it, 1.9 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 120 of our 1326 recipes with black pepper have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[paprika](../ingredients/paprika.md)**: 147 of our 1326 recipes with black pepper have it, 2.1 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 142 of our 1326 recipes with black pepper have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[rosemary](../ingredients/rosemary.md)**: 77 of our 1326 recipes with black pepper have it, 2.3 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 93 of our 1326 recipes with black pepper have it, 2.1 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 83 of our 1326 recipes with black pepper have it, 2.2 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 131 of our 1326 recipes with black pepper have it, 1.8 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 143 of our 1326 recipes with black pepper have it, 1.8 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 95 of our 1326 recipes with black pepper have it, 1.9 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 22 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 10 of our own recipes
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 9 of our own recipes
-- **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[green peppercorn](../ingredients/green-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[beef tongue](../ingredients/beef-tongue.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 3 of our own recipes
 - **[pink peppercorn](../ingredients/pink-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[cinnamon](../ingredients/cinnamon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 68 of our own recipes
+- **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[pork trotter](../ingredients/pork-trotter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[tripe](../ingredients/tripe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 
 ## In spice mixes and flavour bases
 

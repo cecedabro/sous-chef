@@ -17,18 +17,18 @@ decilitre: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](
 
 ## Goes with
 
-- **[bocconcini](../ingredients/bocconcini.md)**: 3 of our 112 recipes with basil have it, 37.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[goat cheese](../ingredients/goat-cheese.md)**: 3 of our 112 recipes with basil have it, 28.4 times as often as by chance
-- **[italian sausage](../ingredients/italian-sausage.md)**: 3 of our 112 recipes with basil have it, 14.2 times as often as by chance
-- **[mozzarella](../ingredients/mozzarella.md)**: 20 of our 112 recipes with basil have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[ricotta](../ingredients/ricotta.md)**: 10 of our 112 recipes with basil have it, 13.1 times as often as by chance
-- **[plum tomato](../ingredients/plum-tomato.md)**: 7 of our 112 recipes with basil have it, 12.6 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 32 of our 112 recipes with basil have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[capers](../ingredients/capers.md)**: 7 of our 112 recipes with basil have it, 9.8 times as often as by chance
-- **[olive](../ingredients/olive.md)**: 3 of our 112 recipes with basil have it, 8.7 times as often as by chance
-- **[pine nut](../ingredients/pine-nut.md)**: 4 of our 112 recipes with basil have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[spaghetti](../ingredients/spaghetti.md)**: 6 of our 112 recipes with basil have it, 8.1 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 20 of our 112 recipes with basil have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[olive oil](../ingredients/olive-oil.md)**: 68 of our 112 recipes with basil have it, 4.1 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 24 of our 112 recipes with basil have it, 8.1 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 13 of our 112 recipes with basil have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[bocconcini](../ingredients/bocconcini.md)**: 3 of our 112 recipes with basil have it, 37.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[ricotta](../ingredients/ricotta.md)**: 10 of our 112 recipes with basil have it, 13.1 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 14 of our 112 recipes with basil have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[parsley](../ingredients/parsley.md)**: 21 of our 112 recipes with basil have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[plum tomato](../ingredients/plum-tomato.md)**: 7 of our 112 recipes with basil have it, 12.6 times as often as by chance
+- **[chile flakes](../ingredients/chile-flakes.md)**: 10 of our 112 recipes with basil have it, 6.4 times as often as by chance
+- **[pine nut](../ingredients/pine-nut.md)**: 4 of our 112 recipes with basil have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[green curry paste](../ingredients/green-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes

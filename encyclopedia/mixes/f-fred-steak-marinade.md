@@ -4,13 +4,5 @@ Without amounts we can compare: [coffee](../ingredients/coffee.md), [red wine](.
 
 Source: [Fred Steak Marinade](../../catalogue/recipes/f/fred-steak-marinade.md).
 
-## Looks like
-
-- [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md): shares red wine, olive oil, garlic
-- [Pesto](../mixes/w-pesto.md): shares olive oil, garlic
-- [Pistou](../mixes/w-pistou.md): shares olive oil, garlic
-- [Balsamic Marinade](../mixes/b-balsamic-marinade.md): shares olive oil, balsamic vinegar
-- [Chicken Marinade](../mixes/c-chicken-marinade.md): shares olive oil, worcestershire sauce, garlic
-
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

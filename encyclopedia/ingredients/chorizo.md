@@ -22,9 +22,8 @@ slice: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[rice](../ingredients/rice.md)**: 4 of our 9 recipes with chorizo have it, 10.6 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 6 of our 9 recipes with chorizo have it, 7.6 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 9 recipes with chorizo have it, 3.0 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 4 of our 9 recipes with chorizo have it, 10.6 times as often as by chance
 - **[manchego](../ingredients/manchego.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[oaxaca cheese](../ingredients/oaxaca-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

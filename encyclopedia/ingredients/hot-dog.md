@@ -25,8 +25,6 @@
 
 ## Goes with
 
-- **[milk](../ingredients/milk.md)**: 3 of our 10 recipes with hot dog have it, 2.7 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 3 of our 10 recipes with hot dog have it, 1.5 times as often as by chance
 - **[bread roll](../ingredients/bread-roll.md)**: a strong pair in FlavorGraph, from about a million recipes (0.68); in 2 of our own recipes
 - **[mustard](../ingredients/mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

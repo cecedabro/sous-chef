@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of fungus. Latin: *Auricularia auricula-judae*. [Wikipedia](https://en.wikipedia.org/wiki/Auricularia_auricula-judae) · [Nederlands](https://nl.wikipedia.org/wiki/Echt_judasoor) · [Wikidata Q321342](https://www.wikidata.org/wiki/Q321342)
+Latin: *Auricularia auricula-judae*. [Wikipedia](https://en.wikipedia.org/wiki/Auricularia_auricula-judae) · [Nederlands](https://nl.wikipedia.org/wiki/Echt_judasoor) · [Wikidata Q321342](https://www.wikidata.org/wiki/Q321342)
 
 ## What it weighs
 

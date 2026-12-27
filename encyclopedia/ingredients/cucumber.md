@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant in the Cucurbitaceae family. Latin: *Cucumis sativus*. [Wikipedia](https://en.wikipedia.org/wiki/Cucumber) · [Nederlands](https://nl.wikipedia.org/wiki/Cucumis_sativus) · [Wikidata Q23425](https://www.wikidata.org/wiki/Q23425)
+Latin: *Cucumis sativus*. [Wikipedia](https://en.wikipedia.org/wiki/Cucumber) · [Nederlands](https://nl.wikipedia.org/wiki/Cucumis_sativus) · [Wikidata Q23425](https://www.wikidata.org/wiki/Q23425)
 
 ## What it weighs
 
@@ -25,18 +25,18 @@ piece: about 325 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: 3 of our 67 recipes with cucumber have it, 31.6 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 67 recipes with cucumber have it, 19.0 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 33 of our 67 recipes with cucumber have it, 5.6 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 10 of our 67 recipes with cucumber have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[pickle](../ingredients/pickle.md)**: 7 of our 67 recipes with cucumber have it, 17.7 times as often as by chance
 - **[lettuce](../ingredients/lettuce.md)**: 8 of our 67 recipes with cucumber have it, 13.0 times as often as by chance
-- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 67 recipes with cucumber have it, 11.9 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 67 recipes with cucumber have it, 10.9 times as often as by chance
-- **[white vinegar](../ingredients/white-vinegar.md)**: 5 of our 67 recipes with cucumber have it, 9.6 times as often as by chance
-- **[feta](../ingredients/feta.md)**: 3 of our 67 recipes with cucumber have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[mint](../ingredients/mint.md)**: 10 of our 67 recipes with cucumber have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[white onion](../ingredients/white-onion.md)**: 3 of our 67 recipes with cucumber have it, 7.6 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 6 of our 67 recipes with cucumber have it, 7.4 times as often as by chance
 - **[dill](../ingredients/dill.md)**: 6 of our 67 recipes with cucumber have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[spring onion](../ingredients/spring-onion.md)**: 13 of our 67 recipes with cucumber have it, 5.6 times as often as by chance
+- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: 3 of our 67 recipes with cucumber have it, 31.6 times as often as by chance
+- **[feta](../ingredients/feta.md)**: 3 of our 67 recipes with cucumber have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 67 recipes with cucumber have it, 10.9 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 8 of our 67 recipes with cucumber have it, 5.4 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 15 of our 67 recipes with cucumber have it, 3.0 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 6 of our 67 recipes with cucumber have it, 7.4 times as often as by chance
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[whole wheat bread](../ingredients/whole-wheat-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[radish](../ingredients/radish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

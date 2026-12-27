@@ -19,8 +19,8 @@ Source: [Rib Rub](../../catalogue/recipes/r/rib-rub.md).
 
 - [Firecracker Rub](../mixes/f-firecracker-rub.md): shares smoked paprika, salt, brown sugar, cayenne pepper, garlic powder, rosemary
 - [Grill Seasoning](../mixes/g-grill-seasoning.md): shares smoked paprika, salt, brown sugar, cayenne pepper, garlic powder, rosemary
-- [Barbecue Rub](../mixes/b-barbecue-rub.md): shares salt, brown sugar, cayenne pepper, garlic powder, rosemary
 - [Chop Rub](../mixes/c-chop-rub.md): shares smoked paprika, salt, brown sugar, garlic powder, rosemary
+- [Barbecue Rub](../mixes/b-barbecue-rub.md): shares salt, brown sugar, cayenne pepper, garlic powder, rosemary
 - [Barbecue Chicken Rub](../mixes/b-barbecue-chicken-rub.md): shares salt, cayenne pepper, mustard powder, rosemary
 
 ---

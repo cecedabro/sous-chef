@@ -17,8 +17,8 @@ Edible shoots of many bamboo species. [Wikipedia](https://en.wikipedia.org/wiki/
 
 ## Goes with
 
-- **[pork](../ingredients/pork.md)**: 3 of our 6 recipes with bamboo shoot have it, 50.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 6 recipes with bamboo shoot have it, 21.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[pork](../ingredients/pork.md)**: 3 of our 6 recipes with bamboo shoot have it, 50.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 6 recipes with bamboo shoot have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 6 recipes with bamboo shoot have it, 19.9 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 6 recipes with bamboo shoot have it, 14.5 times as often as by chance
@@ -31,8 +31,8 @@ Edible shoots of many bamboo species. [Wikipedia](https://en.wikipedia.org/wiki/
 - **[dried shiitake](../ingredients/dried-shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[wheat starch](../ingredients/wheat-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[black vinegar](../ingredients/black-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[egg noodle](../ingredients/egg-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
+- **[egg noodle](../ingredients/egg-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[green curry paste](../ingredients/green-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 
 ## Choosing and keeping

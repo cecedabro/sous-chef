@@ -13,13 +13,11 @@ Thick amber-colored form of inverted sugar syrup. [Wikipedia](https://en.wikiped
 
 ## Goes with
 
-- **[rolled oats](../ingredients/rolled-oats.md)**: 3 of our 11 recipes with golden syrup have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 11 recipes with golden syrup have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[rolled oats](../ingredients/rolled-oats.md)**: 3 of our 11 recipes with golden syrup have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[ground ginger](../ingredients/ground-ginger.md)**: 3 of our 11 recipes with golden syrup have it, 16.3 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 11 recipes with golden syrup have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[flour](../ingredients/flour.md)**: 5 of our 11 recipes with golden syrup have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[egg](../ingredients/egg.md)**: 4 of our 11 recipes with golden syrup have it, 1.9 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 11 recipes with golden syrup have it, 1.5 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 2 of our own recipes
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes

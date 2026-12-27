@@ -24,8 +24,6 @@ Alcoholic drink typically made from grapes through the fermentation process. [Wi
 - **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 9 recipes with wine have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 9 recipes with wine have it, 9.7 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 9 recipes with wine have it, 8.2 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 9 recipes with wine have it, 1.9 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 3 of our 9 recipes with wine have it, 1.7 times as often as by chance
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes

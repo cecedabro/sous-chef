@@ -19,11 +19,10 @@ Common name for a group of crustaceans. [Wikipedia](https://en.wikipedia.org/wik
 
 ## Goes with
 
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 13 recipes with crab have it, 11.1 times as often as by chance
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 13 recipes with crab have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 13 recipes with crab have it, 7.0 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 13 recipes with crab have it, 11.1 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with crab have it, 3.1 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 13 recipes with crab have it, 2.6 times as often as by chance
 - **[old bay seasoning](../ingredients/old-bay-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[cocktail sauce](../ingredients/cocktail-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[remoulade](../ingredients/remoulade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

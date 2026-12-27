@@ -25,18 +25,18 @@ decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 115 recipes with green bell pepper have it, 9.2 times as often as by chance
-- **[long grain rice](../ingredients/long-grain-rice.md)**: 5 of our 115 recipes with green bell pepper have it, 8.8 times as often as by chance
-- **[black olive](../ingredients/black-olive.md)**: 6 of our 115 recipes with green bell pepper have it, 7.9 times as often as by chance
-- **[black bean](../ingredients/black-bean.md)**: 5 of our 115 recipes with green bell pepper have it, 7.7 times as often as by chance
-- **[bean](../ingredients/bean.md)**: 6 of our 115 recipes with green bell pepper have it, 7.6 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 5 of our 115 recipes with green bell pepper have it, 6.8 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 8 of our 115 recipes with green bell pepper have it, 6.1 times as often as by chance
-- **[brown rice](../ingredients/brown-rice.md)**: 3 of our 115 recipes with green bell pepper have it, 6.1 times as often as by chance
-- **[zucchini](../ingredients/zucchini.md)**: 5 of our 115 recipes with green bell pepper have it, 5.8 times as often as by chance
-- **[chickpea](../ingredients/chickpea.md)**: 5 of our 115 recipes with green bell pepper have it, 5.4 times as often as by chance
-- **[fish](../ingredients/fish.md)**: 6 of our 115 recipes with green bell pepper have it, 5.1 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 45 of our 115 recipes with green bell pepper have it, 4.5 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 23 of our 115 recipes with green bell pepper have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[paprika](../ingredients/paprika.md)**: 29 of our 115 recipes with green bell pepper have it, 4.7 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 25 of our 115 recipes with green bell pepper have it, 3.6 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 37 of our 115 recipes with green bell pepper have it, 2.2 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 22 of our 115 recipes with green bell pepper have it, 2.9 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 14 of our 115 recipes with green bell pepper have it, 4.2 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 24 of our 115 recipes with green bell pepper have it, 2.5 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 15 of our 115 recipes with green bell pepper have it, 3.5 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 8 of our 115 recipes with green bell pepper have it, 6.1 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 15 of our 115 recipes with green bell pepper have it, 3.3 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 14 of our 115 recipes with green bell pepper have it, 3.5 times as often as by chance
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

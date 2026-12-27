@@ -21,18 +21,18 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 4 of our 142 recipes with chicken stock have it, 19.9 times as often as by chance
-- **[risotto rice](../ingredients/risotto-rice.md)**: 5 of our 142 recipes with chicken stock have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[bacon fat](../ingredients/bacon-fat.md)**: 5 of our 142 recipes with chicken stock have it, 11.5 times as often as by chance
-- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 142 recipes with chicken stock have it, 9.0 times as often as by chance
-- **[long grain rice](../ingredients/long-grain-rice.md)**: 6 of our 142 recipes with chicken stock have it, 8.5 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 4 of our 142 recipes with chicken stock have it, 7.0 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 142 recipes with chicken stock have it, 6.2 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 28 of our 142 recipes with chicken stock have it, 6.1 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 5 of our 142 recipes with chicken stock have it, 5.5 times as often as by chance
-- **[chicken breast](../ingredients/chicken-breast.md)**: 15 of our 142 recipes with chicken stock have it, 4.8 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 5 of our 142 recipes with chicken stock have it, 4.5 times as often as by chance
+- **[risotto rice](../ingredients/risotto-rice.md)**: 5 of our 142 recipes with chicken stock have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[celery](../ingredients/celery.md)**: 22 of our 142 recipes with chicken stock have it, 4.4 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 21 of our 142 recipes with chicken stock have it, 3.6 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 15 of our 142 recipes with chicken stock have it, 4.8 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 21 of our 142 recipes with chicken stock have it, 3.4 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 17 of our 142 recipes with chicken stock have it, 3.5 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 23 of our 142 recipes with chicken stock have it, 2.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 4 of our 142 recipes with chicken stock have it, 19.9 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 17 of our 142 recipes with chicken stock have it, 3.2 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 13 of our 142 recipes with chicken stock have it, 3.9 times as often as by chance
+- **[bacon fat](../ingredients/bacon-fat.md)**: 5 of our 142 recipes with chicken stock have it, 11.5 times as often as by chance
 - **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 3 of our own recipes
 - **[parboiled rice](../ingredients/parboiled-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[half and half](../ingredients/half-and-half.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

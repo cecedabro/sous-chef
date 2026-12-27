@@ -8,7 +8,6 @@ decilitre shredded: about 23.2 g ([USDA FoodData Central, SR Legacy 2018](../../
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 3 of our 5 recipes with butterhead lettuce have it, 3.1 times as often as by chance
 - **[rice vermicelli](../ingredients/rice-vermicelli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[heart of palm](../ingredients/heart-of-palm.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

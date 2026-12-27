@@ -31,15 +31,9 @@ piece: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 ## Goes with
 
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 26 recipes with puff pastry have it, 7.4 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 26 recipes with puff pastry have it, 6.2 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 26 recipes with puff pastry have it, 5.3 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 3 of our 26 recipes with puff pastry have it, 5.1 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 5 of our 26 recipes with puff pastry have it, 4.7 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 26 recipes with puff pastry have it, 3.4 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 26 recipes with puff pastry have it, 2.8 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 12 of our 26 recipes with puff pastry have it, 2.4 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 5 of our 26 recipes with puff pastry have it, 2.3 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 6 of our 26 recipes with puff pastry have it, 2.1 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 5 of our 26 recipes with puff pastry have it, 4.7 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 26 recipes with puff pastry have it, 5.3 times as often as by chance
 - **[liver pâté](../ingredients/liver-pate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[beef tallow](../ingredients/beef-tallow.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

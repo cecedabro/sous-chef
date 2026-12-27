@@ -4,7 +4,7 @@
 
 ## What it is
 
-Food. [Wikipedia](https://en.wikipedia.org/wiki/Yeast_extract) · [Nederlands](https://nl.wikipedia.org/wiki/Gistextract) · [Wikidata Q1593672](https://www.wikidata.org/wiki/Q1593672)
+[Wikipedia](https://en.wikipedia.org/wiki/Yeast_extract) · [Nederlands](https://nl.wikipedia.org/wiki/Gistextract) · [Wikidata Q1593672](https://www.wikidata.org/wiki/Q1593672)
 
 ## Diet
 
@@ -18,7 +18,6 @@ Food. [Wikipedia](https://en.wikipedia.org/wiki/Yeast_extract) · [Nederlands](h
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 3 of our 6 recipes with yeast extract have it, 2.6 times as often as by chance
 - **[rump steak](../ingredients/rump-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[ground beef](../ingredients/ground-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[plum sauce](../ingredients/plum-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

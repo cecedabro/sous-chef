@@ -25,18 +25,18 @@ decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 4 of our 177 recipes with rice have it, 23.9 times as often as by chance
-- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 177 recipes with rice have it, 23.9 times as often as by chance
-- **[bok choy](../ingredients/bok-choy.md)**: 3 of our 177 recipes with rice have it, 12.0 times as often as by chance
-- **[urad dal](../ingredients/urad-dal.md)**: 4 of our 177 recipes with rice have it, 10.6 times as often as by chance
-- **[chorizo](../ingredients/chorizo.md)**: 4 of our 177 recipes with rice have it, 10.6 times as often as by chance
-- **[brown bean](../ingredients/brown-bean.md)**: 4 of our 177 recipes with rice have it, 9.6 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 8 of our 177 recipes with rice have it, 7.7 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 177 recipes with rice have it, 7.2 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 8 of our 177 recipes with rice have it, 6.8 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 14 of our 177 recipes with rice have it, 6.6 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 24 of our 177 recipes with rice have it, 4.2 times as often as by chance
 - **[peanut](../ingredients/peanut.md)**: 8 of our 177 recipes with rice have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 14 of our 177 recipes with rice have it, 6.6 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 7 of our 177 recipes with rice have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[saffron](../ingredients/saffron.md)**: 7 of our 177 recipes with rice have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 177 recipes with rice have it, 23.9 times as often as by chance
+- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 4 of our 177 recipes with rice have it, 23.9 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 15 of our 177 recipes with rice have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cabbage](../ingredients/cabbage.md)**: 8 of our 177 recipes with rice have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[ground beef](../ingredients/ground-beef.md)**: 17 of our 177 recipes with rice have it, 3.7 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 8 of our 177 recipes with rice have it, 7.7 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 8 of our 177 recipes with rice have it, 6.8 times as often as by chance
 - **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes

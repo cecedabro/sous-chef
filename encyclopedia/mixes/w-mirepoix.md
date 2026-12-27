@@ -8,8 +8,7 @@ Source: [Mirepoix](../../catalogue/mixes/mirepoix.md). A script picked the names
 
 - [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md): shares onion, carrot, celery, garlic, tomato, shallot
 - [Sofrito](../mixes/w-sofrito.md): shares onion, carrot, celery, garlic, tomato, leek, shallot, spring onion
-- [Mrs. Dash](../mixes/w-mrs-dash.md): shares onion, garlic, tomato
-- [Vadouvan](../mixes/w-vadouvan.md): shares onion, garlic, shallot
+- [Bouquet garni](../mixes/w-bouquet-garni.md): shares carrot, celery, leek
 - [Vegeta (condiment)](../mixes/w-vegeta-condiment.md): shares onion, carrot, celery
 
 ---

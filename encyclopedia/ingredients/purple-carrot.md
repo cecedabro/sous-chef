@@ -4,7 +4,7 @@
 
 ## What it is
 
-Variety of plant. Latin: *Daucus carota var. atrorubens*. [Wikidata Q11767451](https://www.wikidata.org/wiki/Q11767451)
+Latin: *Daucus carota var. atrorubens*. [Wikidata Q11767451](https://www.wikidata.org/wiki/Q11767451)
 
 ## What it weighs
 

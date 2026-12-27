@@ -4,7 +4,7 @@
 
 ## What it is
 
-Vegetable. [Wikipedia](https://en.wikipedia.org/wiki/Beefsteak_tomato) · [Wikidata Q1144139](https://www.wikidata.org/wiki/Q1144139)
+[Wikipedia](https://en.wikipedia.org/wiki/Beefsteak_tomato) · [Wikidata Q1144139](https://www.wikidata.org/wiki/Q1144139)
 
 ## What it weighs
 

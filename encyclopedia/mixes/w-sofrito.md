@@ -9,8 +9,8 @@ Source: [Sofrito](../../catalogue/mixes/sofrito.md). A script picked the names f
 - [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md): shares onion, garlic, tomato, carrot, celery, shallot, bell pepper, parsley
 - [Chana masala](../mixes/w-chana-masala.md): shares onion, garlic, tomato, chili pepper, coriander seed, tomato sauce, cumin, cilantro
 - [Mirepoix](../mixes/w-mirepoix.md): shares onion, garlic, tomato, carrot, celery, shallot, leek, spring onion
-- [Chermoula](../mixes/w-chermoula.md): shares vegetable oil, onion, garlic, black pepper, olive oil, chili pepper, parsley, coriander seed, cumin
-- [Harissa](../mixes/w-harissa.md): shares vegetable oil, black pepper, olive oil, chili pepper, coriander seed, cumin
+- [Bouquet garni](../mixes/w-bouquet-garni.md): shares black pepper, carrot, bay leaf, celery, leek, parsley
+- [Chili Powder II](../mixes/c-chili-powder-ii.md): shares chili pepper, coriander seed, cumin, oregano
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

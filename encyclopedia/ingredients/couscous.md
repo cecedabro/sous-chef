@@ -22,7 +22,6 @@ decilitre: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[tomato](../ingredients/tomato.md)**: 3 of our 6 recipes with couscous have it, 5.7 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 6 recipes with couscous have it, 2.8 times as often as by chance
 - **[harissa](../ingredients/harissa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[preserved lemon](../ingredients/preserved-lemon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes

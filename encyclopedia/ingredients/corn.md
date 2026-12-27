@@ -20,15 +20,9 @@ decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 53 recipes with corn have it, 20.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[pea](../ingredients/pea.md)**: 9 of our 53 recipes with corn have it, 12.9 times as often as by chance
 - **[black bean](../ingredients/black-bean.md)**: 3 of our 53 recipes with corn have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 53 recipes with corn have it, 6.5 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 53 recipes with corn have it, 5.5 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 4 of our 53 recipes with corn have it, 5.3 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 53 recipes with corn have it, 4.6 times as often as by chance
-- **[cornmeal](../ingredients/cornmeal.md)**: 3 of our 53 recipes with corn have it, 4.6 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 3 of our 53 recipes with corn have it, 3.9 times as often as by chance
-- **[red onion](../ingredients/red-onion.md)**: 3 of our 53 recipes with corn have it, 3.8 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 5 of our 53 recipes with corn have it, 3.3 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 53 recipes with corn have it, 3.3 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 53 recipes with corn have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 53 recipes with corn have it, 1.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[plantain](../ingredients/plantain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes

@@ -17,18 +17,18 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[kirsch](../ingredients/kirsch.md)**: 3 of our 62 recipes with cocoa powder have it, 29.3 times as often as by chance
-- **[mascarpone](../ingredients/mascarpone.md)**: 7 of our 62 recipes with cocoa powder have it, 21.8 times as often as by chance
-- **[dark chocolate](../ingredients/dark-chocolate.md)**: 5 of our 62 recipes with cocoa powder have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[soy milk](../ingredients/soy-milk.md)**: 3 of our 62 recipes with cocoa powder have it, 15.8 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 62 recipes with cocoa powder have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 15 of our 62 recipes with cocoa powder have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 22 of our 62 recipes with cocoa powder have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 15 of our 62 recipes with cocoa powder have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[dark chocolate](../ingredients/dark-chocolate.md)**: 5 of our 62 recipes with cocoa powder have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[mascarpone](../ingredients/mascarpone.md)**: 7 of our 62 recipes with cocoa powder have it, 21.8 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 62 recipes with cocoa powder have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[margarine](../ingredients/margarine.md)**: 11 of our 62 recipes with cocoa powder have it, 5.0 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 4 of our 62 recipes with cocoa powder have it, 4.8 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 10 of our 62 recipes with cocoa powder have it, 4.7 times as often as by chance
-- **[cream cheese](../ingredients/cream-cheese.md)**: 4 of our 62 recipes with cocoa powder have it, 4.2 times as often as by chance
-- **[cream](../ingredients/cream.md)**: 5 of our 62 recipes with cocoa powder have it, 4.0 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 26 of our 62 recipes with cocoa powder have it, 2.2 times as often as by chance
+- **[kirsch](../ingredients/kirsch.md)**: 3 of our 62 recipes with cocoa powder have it, 29.3 times as often as by chance
+- **[soy milk](../ingredients/soy-milk.md)**: 3 of our 62 recipes with cocoa powder have it, 15.8 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 23 of our 62 recipes with cocoa powder have it, 1.9 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 15 of our 62 recipes with cocoa powder have it, 2.2 times as often as by chance
 - **[crème de menthe](../ingredients/creme-de-menthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[cream liqueur](../ingredients/cream-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

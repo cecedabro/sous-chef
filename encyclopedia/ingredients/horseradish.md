@@ -17,9 +17,6 @@ Latin: *Armoracia rusticana*. [Wikipedia](https://en.wikipedia.org/wiki/Horserad
 
 ## Goes with
 
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 10 recipes with horseradish have it, 5.6 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 10 recipes with horseradish have it, 4.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 10 recipes with horseradish have it, 2.0 times as often as by chance
 - **[remoulade](../ingredients/remoulade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[corn syrup](../ingredients/corn-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Food. [Wikipedia](https://en.wikipedia.org/wiki/Rice_bran) · [Wikidata Q34041491](https://www.wikidata.org/wiki/Q34041491)
+[Wikipedia](https://en.wikipedia.org/wiki/Rice_bran) · [Wikidata Q34041491](https://www.wikidata.org/wiki/Q34041491)
 
 ## Diet
 

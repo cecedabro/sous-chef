@@ -4,7 +4,7 @@
 
 ## What it is
 
-Food ingredient. [Wikidata Q5454675](https://www.wikidata.org/wiki/Q5454675)
+[Wikidata Q5454675](https://www.wikidata.org/wiki/Q5454675)
 
 ## What it weighs
 
@@ -23,9 +23,6 @@ decilitre: about 98.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[lemon](../ingredients/lemon.md)**: 3 of our 11 recipes with fish stock have it, 6.9 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 11 recipes with fish stock have it, 4.5 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 3 of our 11 recipes with fish stock have it, 3.3 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 11 recipes with fish stock have it, 1.8 times as often as by chance
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[monkfish](../ingredients/monkfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes

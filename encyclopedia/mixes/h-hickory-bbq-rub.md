@@ -21,8 +21,8 @@ Source: [Hickory BBQ Rub](../../catalogue/recipes/h/hickory-bbq-rub.md).
 - [Salmon Seasoning](../mixes/s-salmon-seasoning.md): shares paprika, salt, garlic powder, cayenne pepper, chile flakes, lemon zest
 - [Barbecue Rub](../mixes/b-barbecue-rub.md): shares paprika, salt, garlic powder, cayenne pepper, lemon zest, brown sugar
 - [Grill Seasoning](../mixes/g-grill-seasoning.md): shares paprika, salt, garlic powder, cayenne pepper, chile flakes, brown sugar
-- [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md): shares paprika, salt, cayenne pepper, lemon zest, brown sugar
 - [Spice Rub](../mixes/s-spice-rub.md): shares paprika, salt, cayenne pepper, lemon zest, brown sugar
+- [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md): shares paprika, salt, cayenne pepper, lemon zest, brown sugar
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

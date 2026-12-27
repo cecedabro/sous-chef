@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of fungi. Latin: *Morchella*. [Wikipedia](https://en.wikipedia.org/wiki/Morchella) · [Nederlands](https://nl.wikipedia.org/wiki/Morielje) · [Wikidata Q371101](https://www.wikidata.org/wiki/Q371101)
+Latin: *Morchella*. [Wikipedia](https://en.wikipedia.org/wiki/Morchella) · [Nederlands](https://nl.wikipedia.org/wiki/Morielje) · [Wikidata Q371101](https://www.wikidata.org/wiki/Q371101)
 
 ## What it weighs
 

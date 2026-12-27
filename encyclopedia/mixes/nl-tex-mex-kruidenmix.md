@@ -10,7 +10,7 @@ Source: [Tex Mex kruidenmix](../../catalogue/recipes/nl/tex-mex-kruidenmix.md).
 - [Xawaash](../mixes/w-xawaash.md): shares coriander seed, cinnamon, turmeric
 - [Advieh](../mixes/w-advieh.md): shares coriander seed, cinnamon, mace, turmeric
 - [Bafat](../mixes/w-bafat.md): shares coriander seed, cinnamon, turmeric
-- [Meat Masala](../mixes/m-meat-masala.md): shares coriander seed, cinnamon, turmeric
+- [Mexican Seasoning](../mixes/m-mexican-seasoning.md): shares coriander seed, cinnamon, chile flakes
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -21,8 +21,6 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[parsley](../ingredients/parsley.md)**: 4 of our 12 recipes with single cream have it, 4.1 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 3 of our 12 recipes with single cream have it, 2.2 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

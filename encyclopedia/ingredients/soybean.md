@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant in the Fabaceae family. Latin: *Glycine max*. [Wikipedia](https://en.wikipedia.org/wiki/Soybean) · [Nederlands](https://nl.wikipedia.org/wiki/Sojaboon) · [Wikidata Q11006](https://www.wikidata.org/wiki/Q11006)
+Latin: *Glycine max*. [Wikipedia](https://en.wikipedia.org/wiki/Soybean) · [Nederlands](https://nl.wikipedia.org/wiki/Sojaboon) · [Wikidata Q11006](https://www.wikidata.org/wiki/Q11006)
 
 ## What it weighs
 

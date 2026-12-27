@@ -17,18 +17,18 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[radish](../ingredients/radish.md)**: 3 of our 146 recipes with spring onion have it, 29.0 times as often as by chance
-- **[rice wine](../ingredients/rice-wine.md)**: 3 of our 146 recipes with spring onion have it, 21.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[fried egg](../ingredients/fried-egg.md)**: 3 of our 146 recipes with spring onion have it, 21.8 times as often as by chance
-- **[five spice powder](../ingredients/five-spice-powder.md)**: 4 of our 146 recipes with spring onion have it, 19.4 times as often as by chance
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 11 of our 146 recipes with spring onion have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[bonito flakes](../ingredients/bonito-flakes.md)**: 3 of our 146 recipes with spring onion have it, 17.4 times as often as by chance
 - **[bean sprout](../ingredients/bean-sprout.md)**: 15 of our 146 recipes with spring onion have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[sake](../ingredients/sake.md)**: 4 of our 146 recipes with spring onion have it, 14.5 times as often as by chance
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 11 of our 146 recipes with spring onion have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 14 of our 146 recipes with spring onion have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 24 of our 146 recipes with spring onion have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 11 of our 146 recipes with spring onion have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 13 of our 146 recipes with spring onion have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[ginger](../ingredients/ginger.md)**: 23 of our 146 recipes with spring onion have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[shrimp](../ingredients/shrimp.md)**: 11 of our 146 recipes with spring onion have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: 5 of our 146 recipes with spring onion have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[chicken](../ingredients/chicken.md)**: 16 of our 146 recipes with spring onion have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: 4 of our 146 recipes with spring onion have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[bulgur](../ingredients/bulgur.md)**: 4 of our 146 recipes with spring onion have it, 14.5 times as often as by chance
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 3 of our 146 recipes with spring onion have it, 14.5 times as often as by chance
+- **[rice wine](../ingredients/rice-wine.md)**: 3 of our 146 recipes with spring onion have it, 21.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[doubanjiang](../ingredients/doubanjiang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
@@ -40,7 +40,7 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
-- **[bell pepper](../ingredients/bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 4 of our own recipes
+- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 5 of our own recipes
 
 ## In threes
 

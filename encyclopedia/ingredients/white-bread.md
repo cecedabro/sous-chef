@@ -29,10 +29,6 @@ slice: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[margarine](../ingredients/margarine.md)**: 3 of our 21 recipes with white bread have it, 4.0 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 3 of our 21 recipes with white bread have it, 2.1 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 21 recipes with white bread have it, 1.9 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 4 of our 21 recipes with white bread have it, 1.7 times as often as by chance
 - **[cod roe](../ingredients/cod-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[cornbread](../ingredients/cornbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 

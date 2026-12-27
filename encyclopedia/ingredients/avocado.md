@@ -17,15 +17,11 @@ piece large: about 220 g ([Norwegian Food Composition Table (Matvaretabellen) 20
 
 ## Goes with
 
-- **[salsa](../ingredients/salsa.md)**: 3 of our 23 recipes with avocado have it, 46.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[lime juice](../ingredients/lime-juice.md)**: 7 of our 23 recipes with avocado have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[salsa](../ingredients/salsa.md)**: 3 of our 23 recipes with avocado have it, 46.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[lime](../ingredients/lime.md)**: 4 of our 23 recipes with avocado have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[red onion](../ingredients/red-onion.md)**: 4 of our 23 recipes with avocado have it, 11.7 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 23 recipes with avocado have it, 6.6 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 23 recipes with avocado have it, 5.6 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 7 of our 23 recipes with avocado have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[tomato](../ingredients/tomato.md)**: 6 of our 23 recipes with avocado have it, 3.0 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 23 recipes with avocado have it, 1.7 times as often as by chance
+- **[red onion](../ingredients/red-onion.md)**: 4 of our 23 recipes with avocado have it, 11.7 times as often as by chance
 - **[alfalfa](../ingredients/alfalfa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes

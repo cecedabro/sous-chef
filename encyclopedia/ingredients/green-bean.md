@@ -4,7 +4,7 @@
 
 ## What it is
 
-Vegetable. [Wikipedia](https://en.wikipedia.org/wiki/Green_bean) · [Nederlands](https://nl.wikipedia.org/wiki/Sperzieboon) · [Wikidata Q2987371](https://www.wikidata.org/wiki/Q2987371)
+[Wikipedia](https://en.wikipedia.org/wiki/Green_bean) · [Nederlands](https://nl.wikipedia.org/wiki/Sperzieboon) · [Wikidata Q2987371](https://www.wikidata.org/wiki/Q2987371)
 
 ## Diet
 
@@ -26,18 +26,18 @@ Vegetable. [Wikipedia](https://en.wikipedia.org/wiki/Green_bean) · [Nederlands]
 
 ## Goes with
 
-- **[broccoli](../ingredients/broccoli.md)**: 4 of our 33 recipes with green bean have it, 22.3 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 12 of our 33 recipes with green bean have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 33 recipes with green bean have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[turmeric](../ingredients/turmeric.md)**: 6 of our 33 recipes with green bean have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[chickpea](../ingredients/chickpea.md)**: 3 of our 33 recipes with green bean have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[broccoli](../ingredients/broccoli.md)**: 4 of our 33 recipes with green bean have it, 22.3 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 6 of our 33 recipes with green bean have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 33 recipes with green bean have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[white onion](../ingredients/white-onion.md)**: 3 of our 33 recipes with green bean have it, 15.4 times as often as by chance
 - **[capers](../ingredients/capers.md)**: 3 of our 33 recipes with green bean have it, 14.3 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 8 of our 33 recipes with green bean have it, 3.6 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 7 of our 33 recipes with green bean have it, 3.9 times as often as by chance
 - **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 33 recipes with green bean have it, 11.7 times as often as by chance
-- **[chickpea](../ingredients/chickpea.md)**: 3 of our 33 recipes with green bean have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[eggplant](../ingredients/eggplant.md)**: 3 of our 33 recipes with green bean have it, 9.2 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 33 recipes with green bean have it, 8.4 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 33 recipes with green bean have it, 6.4 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 12 of our 33 recipes with green bean have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[turmeric](../ingredients/turmeric.md)**: 6 of our 33 recipes with green bean have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 33 recipes with green bean have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes

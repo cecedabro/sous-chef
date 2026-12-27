@@ -15,10 +15,8 @@ Source: [Chile Lime Marinade](../../catalogue/recipes/c/chile-lime-marinade.md).
 ## Looks like
 
 - [Pork Marinade](../mixes/p-pork-marinade.md): shares lime juice, chicken stock, salt
-- [Lunumiris](../mixes/w-lunumiris.md): shares lime juice, salt
-- [Mexican Tequila Marinade](../mixes/m-mexican-tequila-marinade.md): shares lime juice, salt
-- [Honey Apple Marinade](../mixes/h-honey-apple-marinade.md): shares honey, salt
-- [Honey Bourbon Marinade](../mixes/h-honey-bourbon-marinade.md): shares honey, salt
+- [Smoky Chipotle Marinade](../mixes/s-smoky-chipotle-marinade.md): shares honey, chicken stock
+- [Chicken Marinade](../mixes/c-chicken-marinade.md): shares honey, chicken stock, salt
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

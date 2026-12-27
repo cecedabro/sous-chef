@@ -27,18 +27,18 @@ Salt cured pork belly, back, or side, sometimes smoked. [Wikipedia](https://en.w
 
 ## Goes with
 
-- **[pearl onion](../ingredients/pearl-onion.md)**: 3 of our 100 recipes with bacon have it, 31.8 times as often as by chance
-- **[smoked sausage](../ingredients/smoked-sausage.md)**: 3 of our 100 recipes with bacon have it, 14.1 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 21 of our 100 recipes with bacon have it, 3.1 times as often as by chance
 - **[sausage](../ingredients/sausage.md)**: 3 of our 100 recipes with bacon have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[white cabbage](../ingredients/white-cabbage.md)**: 3 of our 100 recipes with bacon have it, 7.9 times as often as by chance
-- **[jalapeño](../ingredients/jalapeno.md)**: 5 of our 100 recipes with bacon have it, 5.7 times as often as by chance
-- **[mixed herbs](../ingredients/mixed-herbs.md)**: 4 of our 100 recipes with bacon have it, 5.1 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 5 of our 100 recipes with bacon have it, 4.7 times as often as by chance
+- **[pearl onion](../ingredients/pearl-onion.md)**: 3 of our 100 recipes with bacon have it, 31.8 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 9 of our 100 recipes with bacon have it, 4.0 times as often as by chance
+- **[smoked sausage](../ingredients/smoked-sausage.md)**: 3 of our 100 recipes with bacon have it, 14.1 times as often as by chance
 - **[leek](../ingredients/leek.md)**: 7 of our 100 recipes with bacon have it, 4.4 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 6 of our 100 recipes with bacon have it, 4.4 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 18 of our 100 recipes with bacon have it, 2.2 times as often as by chance
+- **[jalapeño](../ingredients/jalapeno.md)**: 5 of our 100 recipes with bacon have it, 5.7 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 8 of our 100 recipes with bacon have it, 3.6 times as often as by chance
 - **[cheddar](../ingredients/cheddar.md)**: 6 of our 100 recipes with bacon have it, 4.4 times as often as by chance
-- **[bean](../ingredients/bean.md)**: 3 of our 100 recipes with bacon have it, 4.4 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 4 of our 100 recipes with bacon have it, 4.3 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 6 of our 100 recipes with bacon have it, 4.4 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 10 of our 100 recipes with bacon have it, 2.9 times as often as by chance
 - **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[chicken stock](../ingredients/chicken-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 3 of our own recipes
 - **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes

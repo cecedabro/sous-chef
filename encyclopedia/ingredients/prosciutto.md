@@ -26,8 +26,8 @@ Italian dry-cured ham. [Wikipedia](https://en.wikipedia.org/wiki/Prosciutto) · 
 - **[mozzarella](../ingredients/mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[fontina](../ingredients/fontina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[veal escalope](../ingredients/veal-escalope.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[bocconcini](../ingredients/bocconcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[provolone](../ingredients/provolone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Nutrition per 100 g

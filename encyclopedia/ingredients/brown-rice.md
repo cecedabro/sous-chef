@@ -26,11 +26,6 @@ decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 18 recipes with brown rice have it, 33.6 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 18 recipes with brown rice have it, 6.1 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 18 recipes with brown rice have it, 3.7 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 3 of our 18 recipes with brown rice have it, 2.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 18 recipes with brown rice have it, 1.9 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 18 recipes with brown rice have it, 1.5 times as often as by chance
 - **[wild rice](../ingredients/wild-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[lentil](../ingredients/lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

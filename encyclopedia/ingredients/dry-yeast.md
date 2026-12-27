@@ -8,18 +8,11 @@ decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[bread flour](../ingredients/bread-flour.md)**: 8 of our 75 recipes with dry yeast have it, 30.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[sesame seed](../ingredients/sesame-seed.md)**: 4 of our 75 recipes with dry yeast have it, 5.5 times as often as by chance
-- **[cornmeal](../ingredients/cornmeal.md)**: 4 of our 75 recipes with dry yeast have it, 4.3 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 60 of our 75 recipes with dry yeast have it, 4.1 times as often as by chance
-- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 75 recipes with dry yeast have it, 4.0 times as often as by chance
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: 3 of our 75 recipes with dry yeast have it, 3.9 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 4 of our 75 recipes with dry yeast have it, 3.7 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 3 of our 75 recipes with dry yeast have it, 2.9 times as often as by chance
+- **[bread flour](../ingredients/bread-flour.md)**: 8 of our 75 recipes with dry yeast have it, 30.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
 - **[milk](../ingredients/milk.md)**: 20 of our 75 recipes with dry yeast have it, 2.4 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 6 of our 75 recipes with dry yeast have it, 2.4 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 6 of our 75 recipes with dry yeast have it, 2.2 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 8 of our 75 recipes with dry yeast have it, 2.0 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 24 of our 75 recipes with dry yeast have it, 1.8 times as often as by chance
+- **[sesame seed](../ingredients/sesame-seed.md)**: 4 of our 75 recipes with dry yeast have it, 5.5 times as often as by chance
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[whey powder](../ingredients/whey-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

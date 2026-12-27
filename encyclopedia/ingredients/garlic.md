@@ -17,19 +17,18 @@ clove: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[tzatziki](../ingredients/tzatziki.md)**: 3 of our 851 recipes with garlic have it, 5.0 times as often as by chance
-- **[tomatillo](../ingredients/tomatillo.md)**: 3 of our 851 recipes with garlic have it, 5.0 times as often as by chance
-- **[tiger prawn](../ingredients/tiger-prawn.md)**: 3 of our 851 recipes with garlic have it, 5.0 times as often as by chance
-- **[sun dried tomato](../ingredients/sun-dried-tomato.md)**: 5 of our 851 recipes with garlic have it, 5.0 times as often as by chance
-- **[squash](../ingredients/squash.md)**: 7 of our 851 recipes with garlic have it, 5.0 times as often as by chance
-- **[shellfish stock](../ingredients/shellfish-stock.md)**: 3 of our 851 recipes with garlic have it, 5.0 times as often as by chance
-- **[navy bean](../ingredients/navy-bean.md)**: 3 of our 851 recipes with garlic have it, 5.0 times as often as by chance
-- **[leg of lamb](../ingredients/leg-of-lamb.md)**: 4 of our 851 recipes with garlic have it, 5.0 times as often as by chance
-- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 851 recipes with garlic have it, 5.0 times as often as by chance
-- **[culantro](../ingredients/culantro.md)**: 4 of our 851 recipes with garlic have it, 5.0 times as often as by chance
-- **[candlenut](../ingredients/candlenut.md)**: 4 of our 851 recipes with garlic have it, 5.0 times as often as by chance
-- **[bitter melon](../ingredients/bitter-melon.md)**: 3 of our 851 recipes with garlic have it, 5.0 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 14 of our own recipes
+- **[olive oil](../ingredients/olive-oil.md)**: 310 of our 851 recipes with garlic have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[tomato](../ingredients/tomato.md)**: 191 of our 851 recipes with garlic have it, 2.6 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 143 of our 851 recipes with garlic have it, 3.0 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 156 of our 851 recipes with garlic have it, 2.8 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 86 of our 851 recipes with garlic have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[parsley](../ingredients/parsley.md)**: 173 of our 851 recipes with garlic have it, 2.5 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 103 of our 851 recipes with garlic have it, 3.3 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 129 of our 851 recipes with garlic have it, 2.8 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 110 of our 851 recipes with garlic have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[thyme](../ingredients/thyme.md)**: 81 of our 851 recipes with garlic have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 73 of our 851 recipes with garlic have it, 3.2 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 57 of our 851 recipes with garlic have it, 3.2 times as often as by chance
 
 ## In spice mixes and flavour bases
 

@@ -30,18 +30,18 @@ slice: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 3 of our 25 recipes with pickle have it, 127.2 times as often as by chance
-- **[fried egg](../ingredients/fried-egg.md)**: 3 of our 25 recipes with pickle have it, 127.2 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 25 recipes with pickle have it, 50.9 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 7 of our 25 recipes with pickle have it, 17.7 times as often as by chance
+- **[fried egg](../ingredients/fried-egg.md)**: 3 of our 25 recipes with pickle have it, 127.2 times as often as by chance
+- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 3 of our 25 recipes with pickle have it, 127.2 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 6 of our 25 recipes with pickle have it, 17.0 times as often as by chance
-- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 25 recipes with pickle have it, 13.7 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 8 of our 25 recipes with pickle have it, 7.7 times as often as by chance
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 25 recipes with pickle have it, 50.9 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 6 of our 25 recipes with pickle have it, 7.5 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 25 recipes with pickle have it, 13.3 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 3 of our 25 recipes with pickle have it, 13.0 times as often as by chance
 - **[dill](../ingredients/dill.md)**: 4 of our 25 recipes with pickle have it, 12.8 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 25 recipes with pickle have it, 9.8 times as often as by chance
-- **[pea](../ingredients/pea.md)**: 3 of our 25 recipes with pickle have it, 9.1 times as often as by chance
 - **[vinegar](../ingredients/vinegar.md)**: 5 of our 25 recipes with pickle have it, 8.2 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 25 recipes with pickle have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[tomato](../ingredients/tomato.md)**: 8 of our 25 recipes with pickle have it, 3.7 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[bread roll](../ingredients/bread-roll.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

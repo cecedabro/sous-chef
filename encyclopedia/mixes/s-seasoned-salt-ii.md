@@ -6,11 +6,11 @@ Source: [Seasoned Salt II](../../catalogue/recipes/s/seasoned-salt-ii.md).
 
 ## Looks like
 
-- [Chili Mix](../mixes/c-chili-mix.md): shares salt, black pepper, oregano, cumin, chili powder
-- [Dry Rub](../mixes/d-dry-rub.md): shares salt, black pepper, paprika, mustard powder, cumin
-- [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md): shares salt, black pepper, paprika, coriander seed, dill
-- [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md): shares salt, black pepper, paprika, celery seed, thyme
-- [Chaat masala](../mixes/w-chaat-masala.md): shares salt, black pepper, cumin, chili powder, coriander seed
+- [Tandoori Masala](../mixes/t-tandoori-masala.md): shares salt, paprika, cumin, curry powder, coriander seed
+- [Chili Powder II](../mixes/c-chili-powder-ii.md): shares paprika, oregano, cumin, coriander seed
+- [Seafood Seasoning](../mixes/s-seafood-seasoning.md): shares paprika, oregano, celery seed, thyme
+- [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md): shares salt, cumin, white pepper, curry powder, coriander seed
+- [Italian seasoning](../mixes/w-italian-seasoning.md): shares black pepper, oregano, parsley, thyme, marjoram
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

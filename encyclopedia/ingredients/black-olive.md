@@ -4,7 +4,7 @@
 
 ## What it is
 
-Food. [Wikidata Q56475549](https://www.wikidata.org/wiki/Q56475549)
+[Wikidata Q56475549](https://www.wikidata.org/wiki/Q56475549)
 
 ## Diet
 
@@ -13,18 +13,14 @@ Food. [Wikidata Q56475549](https://www.wikidata.org/wiki/Q56475549)
 
 ## Goes with
 
-- **[salsa](../ingredients/salsa.md)**: 3 of our 28 recipes with black olive have it, 37.8 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 8 of our 28 recipes with black olive have it, 27.5 times as often as by chance
 - **[lettuce](../ingredients/lettuce.md)**: 6 of our 28 recipes with black olive have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 8 of our 28 recipes with black olive have it, 27.5 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 16 of our 28 recipes with black olive have it, 3.8 times as often as by chance
 - **[capers](../ingredients/capers.md)**: 3 of our 28 recipes with black olive have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 28 recipes with black olive have it, 7.9 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 28 recipes with black olive have it, 5.4 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 28 recipes with black olive have it, 5.1 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 3 of our 28 recipes with black olive have it, 4.8 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 28 recipes with black olive have it, 4.6 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 11 of our 28 recipes with black olive have it, 4.5 times as often as by chance
+- **[salsa](../ingredients/salsa.md)**: 3 of our 28 recipes with black olive have it, 37.8 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 28 recipes with black olive have it, 7.9 times as often as by chance
 - **[rice](../ingredients/rice.md)**: 5 of our 28 recipes with black olive have it, 4.3 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 28 recipes with black olive have it, 4.1 times as often as by chance
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[tortilla chips](../ingredients/tortilla-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

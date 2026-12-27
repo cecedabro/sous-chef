@@ -19,16 +19,13 @@ Spirit produced by distilling wine. [Wikipedia](https://en.wikipedia.org/wiki/Br
 
 - **[currant](../ingredients/currant.md)**: 5 of our 23 recipes with brandy have it, 40.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[rum](../ingredients/rum.md)**: 4 of our 23 recipes with brandy have it, 33.5 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 6 of our 23 recipes with brandy have it, 12.4 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 3 of our 23 recipes with brandy have it, 9.7 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 23 recipes with brandy have it, 7.0 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 4 of our 23 recipes with brandy have it, 7.0 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 23 recipes with brandy have it, 5.4 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 23 recipes with brandy have it, 5.3 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 23 recipes with brandy have it, 4.3 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 23 recipes with brandy have it, 3.8 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 23 recipes with brandy have it, 3.4 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 6 of our 23 recipes with brandy have it, 12.4 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 23 recipes with brandy have it, 5.4 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 4 of our 23 recipes with brandy have it, 7.0 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 3 of our 23 recipes with brandy have it, 9.7 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 10 of our 23 recipes with brandy have it, 2.2 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 23 recipes with brandy have it, 7.0 times as often as by chance
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

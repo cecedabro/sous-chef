@@ -27,8 +27,8 @@ piece large: about 5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sourc
 - **[white miso](../ingredients/white-miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[daikon](../ingredients/daikon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[pickled ginger](../ingredients/pickled-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
 ## Nutrition per 100 g
 

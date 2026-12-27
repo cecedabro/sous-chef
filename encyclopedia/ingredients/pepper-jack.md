@@ -23,7 +23,6 @@ decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: 4 of our 7 recipes with pepper jack have it, 127.5 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 3 of our 7 recipes with pepper jack have it, 16.4 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 7 recipes with pepper jack have it, 2.9 times as often as by chance
 
 ## Cuisines that use it most
 

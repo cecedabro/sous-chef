@@ -13,12 +13,9 @@ decilitre: about 87.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 13 recipes with bacon fat have it, 20.0 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 5 of our 13 recipes with bacon fat have it, 11.5 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 13 recipes with bacon fat have it, 20.0 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 3 of our 13 recipes with bacon fat have it, 9.0 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 3 of our 13 recipes with bacon fat have it, 3.4 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 6 of our 13 recipes with bacon fat have it, 2.4 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 5 of our 13 recipes with bacon fat have it, 2.0 times as often as by chance
 - **[onion powder](../ingredients/onion-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Cuisines that use it most

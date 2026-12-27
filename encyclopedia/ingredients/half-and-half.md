@@ -21,7 +21,6 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 3 of our 9 recipes with half and half have it, 1.7 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[chicken stock](../ingredients/chicken-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[cheddar](../ingredients/cheddar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

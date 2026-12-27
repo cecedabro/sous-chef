@@ -13,11 +13,11 @@ Rhizome of several plants from the ginger family (Zingiberaceae). [Wikipedia](ht
 
 ## Goes with
 
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 7 recipes with galangal have it, 181.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[lemongrass](../ingredients/lemongrass.md)**: 4 of our 7 recipes with galangal have it, 142.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
 - **[shallot](../ingredients/shallot.md)**: 6 of our 7 recipes with galangal have it, 44.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 7 recipes with galangal have it, 35.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[lemongrass](../ingredients/lemongrass.md)**: 4 of our 7 recipes with galangal have it, 142.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 7 recipes with galangal have it, 181.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
 - **[turmeric](../ingredients/turmeric.md)**: 5 of our 7 recipes with galangal have it, 20.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 7 recipes with galangal have it, 35.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[ginger](../ingredients/ginger.md)**: 5 of our 7 recipes with galangal have it, 16.3 times as often as by chance
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.72); in 2 of our own recipes
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.67); in 2 of our own recipes

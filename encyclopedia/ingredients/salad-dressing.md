@@ -26,8 +26,8 @@ Sauce (or dressing) used for salads. [Wikipedia](https://en.wikipedia.org/wiki/S
 - **[beetroot](../ingredients/beetroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[champagne vinegar](../ingredients/champagne-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[endive](../ingredients/endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[heart of palm](../ingredients/heart-of-palm.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[butterhead lettuce](../ingredients/butterhead-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[heart of palm](../ingredients/heart-of-palm.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[radicchio](../ingredients/radicchio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 

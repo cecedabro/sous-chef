@@ -22,7 +22,6 @@ decilitre: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[olive oil](../ingredients/olive-oil.md)**: 4 of our 6 recipes with panko have it, 4.5 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 3 of our 6 recipes with panko have it, 2.6 times as often as by chance
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g

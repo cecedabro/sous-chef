@@ -23,10 +23,7 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[cheese](../ingredients/cheese.md)**: 5 of our 13 recipes with macaroni have it, 17.2 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 13 recipes with macaroni have it, 6.2 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 6 of our 13 recipes with macaroni have it, 4.1 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 13 recipes with macaroni have it, 2.6 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 4 of our 13 recipes with macaroni have it, 1.6 times as often as by chance
 - **[cheddar](../ingredients/cheddar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[colby](../ingredients/colby.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

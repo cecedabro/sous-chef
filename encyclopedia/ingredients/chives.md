@@ -4,7 +4,7 @@
 
 ## What it is
 
-Edible species of plant. Latin: *Allium schoenoprasum*. [Wikipedia](https://en.wikipedia.org/wiki/Chives) · [Nederlands](https://nl.wikipedia.org/wiki/Bieslook) · [Wikidata Q51148](https://www.wikidata.org/wiki/Q51148)
+Latin: *Allium schoenoprasum*. [Wikipedia](https://en.wikipedia.org/wiki/Chives) · [Nederlands](https://nl.wikipedia.org/wiki/Bieslook) · [Wikidata Q51148](https://www.wikidata.org/wiki/Q51148)
 
 ## What it weighs
 
@@ -17,17 +17,8 @@ tablespoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[leek](../ingredients/leek.md)**: 3 of our 30 recipes with chives have it, 6.3 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 3 of our 30 recipes with chives have it, 5.1 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 30 recipes with chives have it, 5.0 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 12 of our 30 recipes with chives have it, 4.9 times as often as by chance
-- **[bacon](../ingredients/bacon.md)**: 3 of our 30 recipes with chives have it, 4.2 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 5 of our 30 recipes with chives have it, 4.1 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 3 of our 30 recipes with chives have it, 2.9 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 30 recipes with chives have it, 2.5 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 5 of our 30 recipes with chives have it, 2.5 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 30 recipes with chives have it, 2.2 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 30 recipes with chives have it, 1.6 times as often as by chance
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes

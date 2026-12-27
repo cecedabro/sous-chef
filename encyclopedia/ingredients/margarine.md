@@ -28,18 +28,18 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cocoa mass](../ingredients/cocoa-mass.md)**: 4 of our 151 recipes with margarine have it, 14.0 times as often as by chance
-- **[cane sugar](../ingredients/cane-sugar.md)**: 3 of our 151 recipes with margarine have it, 12.0 times as often as by chance
-- **[mixed spice](../ingredients/mixed-spice.md)**: 4 of our 151 recipes with margarine have it, 8.6 times as often as by chance
-- **[pear](../ingredients/pear.md)**: 3 of our 151 recipes with margarine have it, 8.4 times as often as by chance
-- **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 151 recipes with margarine have it, 7.0 times as often as by chance
-- **[soy milk](../ingredients/soy-milk.md)**: 3 of our 151 recipes with margarine have it, 6.5 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 8 of our 151 recipes with margarine have it, 5.6 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 81 of our 151 recipes with margarine have it, 2.8 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 30 of our 151 recipes with margarine have it, 3.9 times as often as by chance
 - **[rolled oats](../ingredients/rolled-oats.md)**: 10 of our 151 recipes with margarine have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[lard](../ingredients/lard.md)**: 4 of our 151 recipes with margarine have it, 5.3 times as often as by chance
-- **[pecan](../ingredients/pecan.md)**: 5 of our 151 recipes with margarine have it, 5.2 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 10 of our 151 recipes with margarine have it, 5.0 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 59 of our 151 recipes with margarine have it, 2.0 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 33 of our 151 recipes with margarine have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[baking powder](../ingredients/baking-powder.md)**: 25 of our 151 recipes with margarine have it, 3.1 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 27 of our 151 recipes with margarine have it, 2.8 times as often as by chance
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: 11 of our 151 recipes with margarine have it, 5.0 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 10 of our 151 recipes with margarine have it, 5.0 times as often as by chance
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: 4 of our 151 recipes with margarine have it, 14.0 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 8 of our 151 recipes with margarine have it, 5.6 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 27 of our 151 recipes with margarine have it, 2.2 times as often as by chance
 - **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

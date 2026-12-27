@@ -9,7 +9,7 @@ from dataclasses import dataclass
 from .knowledge import STRONG_LINK
 from .methods import Methods
 
-NOT_A_STAR = {'baking and sweet', 'stock and soup', 'oil and fat', 'spice', 'drink and liquid'}   # fine as a bridge, dull as the surprise
+STAR = {'herb', 'fruit', 'vegetable', 'nut and seed', 'dairy and egg', 'sauce and condiment', 'fish'}      # what may be the surprise. Flour or stock with leek surprises nobody
 MEAT_FISH = {'meat', 'fish'}
 CARRIES_FLAVOUR = {'herb', 'spice', 'fruit', 'vegetable', 'sauce and condiment', 'nut and seed'}         # milk or flour joins everything, so it explains nothing
 MIN_USE = 8             # an ingredient in fewer recipes gives no solid proof
@@ -37,6 +37,10 @@ def _friends(k, a):
         if p.status == 'common' and _strength(p) >= 0.4: out[b] = p
     return out
 
+def _any_kind(k, a):
+    """The recipes with this or with a kind of it: a hard-boiled egg is an egg too"""
+    return {r for i, rs in k.used_in.items() if a in k.family(i) for r in rs}
+
 def _where(k, a, b):
     """The cuisine that uses this pair most, counted per recipe of that cuisine."""
     both = k.used_in[a] & k.used_in[b]
@@ -54,8 +58,8 @@ def surprise(k, start, seed=None):
     rnd = random.Random(seed); near = _friends(k, start); chains = []
     for bridge in sorted(b for b in near if k.group[b] in CARRIES_FLAVOUR):
         for c in sorted(_friends(k, bridge)):
-            if c in near or k.group[c] in NOT_A_STAR or any(k.related(x, c) for x in k.basics | {start}) or k.group[c] == k.group[start] or MEAT_FISH >= {k.group[c], k.group[start]}: continue
-            if k.pair(start, c).status == 'new': chains.append((bridge, c))
+            if c in near or k.group[c] not in STAR or any(k.related(x, c) for x in k.basics | {start}) or k.group[c] == k.group[start] or MEAT_FISH >= {k.group[c], k.group[start]}: continue
+            if k.pair(start, c).status == 'new' and not _any_kind(k, start) & _any_kind(k, c): chains.append((bridge, c))
     methods = _methods(k, start)
     if not chains: return None
     weight = [(_strength(k.pair(start, b)) * _strength(k.pair(b, c))) ** 2 for b, c in chains]
@@ -67,7 +71,7 @@ def surprise(k, start, seed=None):
         if where: proof.append(f'most at home in {where} cooking')
         if p.flavorgraph: proof.append(f'FlavorGraph link {p.flavorgraph:.2f}, strong from {STRONG_LINK}')
         because.append(f'{n[a]} + {n[b]}: ' + '; '.join(proof))
-    because.append(f'{n[start]} + {n[c]}: never together in our {len(k.recipes)} recipes, and no link in FlavorGraph. New for our data; someone may well have made it')
+    because.append(f'{n[start]} + {n[c]}: never together in our {len(k.recipes)} recipes, nor any kind of them, and no link in FlavorGraph. New for our data; someone may well have made it')
     if methods: because.append(f'{method}: named in {methods[method][0]} of the {methods[method][1]} recipes with {n[start]}, more than usual')
     raw = any(k.group[i] in MEAT_FISH for i in (start, bridge, c))
     return Idea(start, bridge, c, method, because, 'Has meat or fish: use the core temperatures in safety/README.md.' if raw else 'Not checked for allergies or food safety.')

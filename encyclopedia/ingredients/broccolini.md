@@ -4,7 +4,7 @@
 
 ## What it is
 
-Vegetable. [Wikipedia](https://en.wikipedia.org/wiki/Broccolini) · [Nederlands](https://nl.wikipedia.org/wiki/Broccolini) · [Wikidata Q2229726](https://www.wikidata.org/wiki/Q2229726)
+[Wikipedia](https://en.wikipedia.org/wiki/Broccolini) · [Nederlands](https://nl.wikipedia.org/wiki/Broccolini) · [Wikidata Q2229726](https://www.wikidata.org/wiki/Q2229726)
 
 ## What it weighs
 

@@ -17,18 +17,11 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[plantain](../ingredients/plantain.md)**: 3 of our 47 recipes with rapeseed oil have it, 11.3 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 47 recipes with rapeseed oil have it, 6.4 times as often as by chance
 - **[chicken breast](../ingredients/chicken-breast.md)**: 6 of our 47 recipes with rapeseed oil have it, 5.8 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 47 recipes with rapeseed oil have it, 5.5 times as often as by chance
+- **[plantain](../ingredients/plantain.md)**: 3 of our 47 recipes with rapeseed oil have it, 11.3 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 47 recipes with rapeseed oil have it, 4.2 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 17 of our 47 recipes with rapeseed oil have it, 1.9 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 47 recipes with rapeseed oil have it, 3.9 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 47 recipes with rapeseed oil have it, 3.4 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 3 of our 47 recipes with rapeseed oil have it, 3.3 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 47 recipes with rapeseed oil have it, 3.1 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 3 of our 47 recipes with rapeseed oil have it, 2.9 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 47 recipes with rapeseed oil have it, 2.7 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 5 of our 47 recipes with rapeseed oil have it, 2.5 times as often as by chance
 
 ## Cuisines that use it most
 

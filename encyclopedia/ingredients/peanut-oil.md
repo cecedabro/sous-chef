@@ -21,18 +21,14 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
+- **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 36 recipes with peanut oil have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ginger](../ingredients/ginger.md)**: 8 of our 36 recipes with peanut oil have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cornmeal](../ingredients/cornmeal.md)**: 4 of our 36 recipes with peanut oil have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 36 recipes with peanut oil have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 36 recipes with peanut oil have it, 11.8 times as often as by chance
-- **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 36 recipes with peanut oil have it, 10.4 times as often as by chance
-- **[cornmeal](../ingredients/cornmeal.md)**: 4 of our 36 recipes with peanut oil have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[palm oil](../ingredients/palm-oil.md)**: 5 of our 36 recipes with peanut oil have it, 8.2 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 36 recipes with peanut oil have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 36 recipes with peanut oil have it, 10.4 times as often as by chance
 - **[beef](../ingredients/beef.md)**: 4 of our 36 recipes with peanut oil have it, 5.7 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 8 of our 36 recipes with peanut oil have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[stock cube](../ingredients/stock-cube.md)**: 4 of our 36 recipes with peanut oil have it, 4.7 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 36 recipes with peanut oil have it, 4.0 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 36 recipes with peanut oil have it, 3.2 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 36 recipes with peanut oil have it, 2.5 times as often as by chance
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[doubanjiang](../ingredients/doubanjiang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

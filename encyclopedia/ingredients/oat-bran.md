@@ -31,8 +31,8 @@ decilitre: about 39.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[silken tofu](../ingredients/silken-tofu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[rice syrup](../ingredients/rice-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[hemp seed](../ingredients/hemp-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[hemp seed](../ingredients/hemp-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
 ## Nutrition per 100 g
 

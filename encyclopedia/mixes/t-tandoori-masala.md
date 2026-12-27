@@ -9,8 +9,8 @@ Source: [Tandoori Masala](../../catalogue/recipes/t/tandoori-masala.md).
 - [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md): shares salt, curry powder, coriander seed, cumin, cilantro, yogurt
 - [Tatbila](../mixes/w-tatbila.md): shares cumin, paprika, garlic, cilantro, lemon juice
 - [Chermoula](../mixes/w-chermoula.md): shares salt, coriander seed, cumin, paprika, garlic, vegetable oil, jalapeño, lemon juice
-- [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md): shares salt, garlic, vegetable oil, lemon juice
-- [Svan salt](../mixes/w-svan-salt.md): shares salt, coriander seed, cumin, garlic
+- [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md): shares salt, curry powder, coriander seed, cumin, paprika
+- [Chili Powder II](../mixes/c-chili-powder-ii.md): shares coriander seed, cumin, paprika
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

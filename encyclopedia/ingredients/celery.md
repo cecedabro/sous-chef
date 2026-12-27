@@ -21,18 +21,18 @@ decilitre chopped: about 42.7 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Goes with
 
-- **[lima bean](../ingredients/lima-bean.md)**: 3 of our 148 recipes with celery have it, 17.2 times as often as by chance
-- **[split pea](../ingredients/split-pea.md)**: 3 of our 148 recipes with celery have it, 12.3 times as often as by chance
-- **[clam](../ingredients/clam.md)**: 3 of our 148 recipes with celery have it, 12.3 times as often as by chance
-- **[tomato juice](../ingredients/tomato-juice.md)**: 3 of our 148 recipes with celery have it, 10.7 times as often as by chance
-- **[beef bone](../ingredients/beef-bone.md)**: 3 of our 148 recipes with celery have it, 10.7 times as often as by chance
-- **[fennel](../ingredients/fennel.md)**: 4 of our 148 recipes with celery have it, 10.4 times as often as by chance
-- **[smoked sausage](../ingredients/smoked-sausage.md)**: 3 of our 148 recipes with celery have it, 9.5 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 78 of our 148 recipes with celery have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[turkey](../ingredients/turkey.md)**: 3 of our 148 recipes with celery have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[garlic salt](../ingredients/garlic-salt.md)**: 3 of our 148 recipes with celery have it, 7.8 times as often as by chance
-- **[celeriac](../ingredients/celeriac.md)**: 3 of our 148 recipes with celery have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 40 of our 148 recipes with celery have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[thyme](../ingredients/thyme.md)**: 28 of our 148 recipes with celery have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[parsley](../ingredients/parsley.md)**: 35 of our 148 recipes with celery have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[leek](../ingredients/leek.md)**: 18 of our 148 recipes with celery have it, 7.7 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 22 of our 148 recipes with celery have it, 4.4 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 17 of our 148 recipes with celery have it, 4.9 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 13 of our 148 recipes with celery have it, 6.4 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 19 of our 148 recipes with celery have it, 4.0 times as often as by chance
+- **[pea](../ingredients/pea.md)**: 11 of our 148 recipes with celery have it, 5.6 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 13 of our 148 recipes with celery have it, 4.2 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 25 of our 148 recipes with celery have it, 2.5 times as often as by chance
 - **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes

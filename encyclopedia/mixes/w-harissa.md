@@ -6,10 +6,10 @@ Source: [Harissa](../../catalogue/mixes/harissa.md). A script picked the names f
 
 ## Looks like
 
-- [Zhug](../mixes/w-zhug.md): shares chili pepper, black pepper, caraway, coriander seed, olive oil
-- [Bafat](../mixes/w-bafat.md): shares chili pepper, black pepper, coriander seed, cumin
 - [Merkén](../mixes/w-merken.md): shares chili pepper, black pepper, coriander seed
 - [Pilpelchuma](../mixes/w-pilpelchuma.md): shares chili pepper, black pepper, garlic paste
+- [Bafat](../mixes/w-bafat.md): shares chili pepper, black pepper, coriander seed, cumin
+- [Kala masala](../mixes/w-kala-masala.md): shares chili pepper, coriander seed, cumin
 - [Meat Masala](../mixes/m-meat-masala.md): shares chili pepper, black pepper, coriander seed, cumin
 
 ---

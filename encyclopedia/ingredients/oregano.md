@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of flowering plant. Latin: *Origanum vulgare*. [Wikipedia](https://en.wikipedia.org/wiki/Oregano) · [Nederlands](https://nl.wikipedia.org/wiki/Wilde_marjolein) · [Wikidata Q134283](https://www.wikidata.org/wiki/Q134283)
+Latin: *Origanum vulgare*. [Wikipedia](https://en.wikipedia.org/wiki/Oregano) · [Nederlands](https://nl.wikipedia.org/wiki/Wilde_marjolein) · [Wikidata Q134283](https://www.wikidata.org/wiki/Q134283)
 
 ## Diet
 
@@ -13,18 +13,18 @@ Species of flowering plant. Latin: *Origanum vulgare*. [Wikipedia](https://en.wi
 
 ## Goes with
 
-- **[ancho chile](../ingredients/ancho-chile.md)**: 3 of our 122 recipes with oregano have it, 26.1 times as often as by chance
-- **[tomato juice](../ingredients/tomato-juice.md)**: 3 of our 122 recipes with oregano have it, 13.0 times as often as by chance
-- **[marjoram](../ingredients/marjoram.md)**: 9 of our 122 recipes with oregano have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[feta](../ingredients/feta.md)**: 7 of our 122 recipes with oregano have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[olive](../ingredients/olive.md)**: 4 of our 122 recipes with oregano have it, 10.7 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 32 of our 122 recipes with oregano have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: 5 of our 122 recipes with oregano have it, 9.7 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 27 of our 122 recipes with oregano have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
+- **[cumin](../ingredients/cumin.md)**: 28 of our 122 recipes with oregano have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[marjoram](../ingredients/marjoram.md)**: 9 of our 122 recipes with oregano have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[olive oil](../ingredients/olive-oil.md)**: 54 of our 122 recipes with oregano have it, 3.0 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 30 of our 122 recipes with oregano have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[rosemary](../ingredients/rosemary.md)**: 16 of our 122 recipes with oregano have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 15 of our 122 recipes with oregano have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[feta](../ingredients/feta.md)**: 7 of our 122 recipes with oregano have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 17 of our 122 recipes with oregano have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[tomato purée](../ingredients/tomato-puree.md)**: 7 of our 122 recipes with oregano have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 122 recipes with oregano have it, 8.7 times as often as by chance
-- **[tabasco](../ingredients/tabasco.md)**: 4 of our 122 recipes with oregano have it, 8.2 times as often as by chance
-- **[savory](../ingredients/savory.md)**: 4 of our 122 recipes with oregano have it, 8.2 times as often as by chance
-- **[mozzarella](../ingredients/mozzarella.md)**: 12 of our 122 recipes with oregano have it, 7.3 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 12 of our 122 recipes with oregano have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[onion powder](../ingredients/onion-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes

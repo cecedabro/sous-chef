@@ -7,10 +7,10 @@ Source: [Hawaij](../../catalogue/mixes/hawaij.md). A script picked the names fro
 ## Looks like
 
 - [Advieh](../mixes/w-advieh.md): shares cumin, black pepper, turmeric, cardamom, cloves, nutmeg, saffron, coriander seed, ginger, cinnamon
-- [Curry powder](../mixes/w-curry-powder.md): shares cumin, black pepper, turmeric, cardamom, saffron, coriander seed, fenugreek, ginger, cinnamon
 - [Ras el hanout](../mixes/w-ras-el-hanout.md): shares cumin, black pepper, turmeric, cardamom, cloves, nutmeg, saffron, coriander seed, fenugreek, anise, fennel seed, ginger, cinnamon
-- [Xawaash](../mixes/w-xawaash.md): shares cumin, black pepper, turmeric, cardamom, cloves, coriander seed, cinnamon
-- [Baharat](../mixes/w-baharat.md): shares cumin, black pepper, turmeric, cardamom, cloves, nutmeg, saffron, coriander seed, anise, ginger, cinnamon
+- [Curry powder](../mixes/w-curry-powder.md): shares cumin, black pepper, turmeric, cardamom, saffron, coriander seed, fenugreek, ginger, cinnamon
+- [Niter kibbeh](../mixes/w-niter-kibbeh.md): shares cumin, turmeric, cardamom, nutmeg, coriander seed, fenugreek, cinnamon
+- [Niter kibbeh](../mixes/nl-niter-kibbeh.md): shares turmeric, cardamom, cloves, nutmeg, ginger, cinnamon
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

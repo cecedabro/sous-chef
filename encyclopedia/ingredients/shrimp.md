@@ -27,18 +27,18 @@ Decapod crustaceans. [Wikipedia](https://en.wikipedia.org/wiki/Shrimp) · [Wikid
 
 ## Goes with
 
+- **[spring onion](../ingredients/spring-onion.md)**: 11 of our 52 recipes with shrimp have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 52 recipes with shrimp have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[rice](../ingredients/rice.md)**: 10 of our 52 recipes with shrimp have it, 4.6 times as often as by chance
+- **[pork](../ingredients/pork.md)**: 5 of our 52 recipes with shrimp have it, 9.7 times as often as by chance
+- **[habanero](../ingredients/habanero.md)**: 4 of our 52 recipes with shrimp have it, 10.5 times as often as by chance
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 52 recipes with shrimp have it, 16.3 times as often as by chance
 - **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 52 recipes with shrimp have it, 14.4 times as often as by chance
-- **[habanero](../ingredients/habanero.md)**: 4 of our 52 recipes with shrimp have it, 10.5 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 19 of our 52 recipes with shrimp have it, 2.0 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 6 of our 52 recipes with shrimp have it, 4.8 times as often as by chance
 - **[pickle](../ingredients/pickle.md)**: 3 of our 52 recipes with shrimp have it, 9.8 times as often as by chance
-- **[pork](../ingredients/pork.md)**: 5 of our 52 recipes with shrimp have it, 9.7 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 11 of our 52 recipes with shrimp have it, 2.6 times as often as by chance
 - **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 52 recipes with shrimp have it, 8.7 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 52 recipes with shrimp have it, 7.4 times as often as by chance
-- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 52 recipes with shrimp have it, 6.6 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 52 recipes with shrimp have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[spring onion](../ingredients/spring-onion.md)**: 11 of our 52 recipes with shrimp have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[pea](../ingredients/pea.md)**: 4 of our 52 recipes with shrimp have it, 5.8 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 4 of our 52 recipes with shrimp have it, 4.9 times as often as by chance
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[cocktail sauce](../ingredients/cocktail-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

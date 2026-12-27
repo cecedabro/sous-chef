@@ -18,8 +18,6 @@ piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 ## Goes with
 
 - **[zucchini](../ingredients/zucchini.md)**: 3 of our 10 recipes with cherry tomato have it, 39.7 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 10 recipes with cherry tomato have it, 2.0 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 10 recipes with cherry tomato have it, 1.7 times as often as by chance
 - **[bocconcini](../ingredients/bocconcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

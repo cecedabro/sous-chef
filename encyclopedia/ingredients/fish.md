@@ -20,18 +20,18 @@ Vertebrate animal that lives in water and (typically) has gills. Latin: *Pisces*
 
 ## Goes with
 
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 3 of our 43 recipes with fish have it, 12.3 times as often as by chance
-- **[plantain](../ingredients/plantain.md)**: 3 of our 43 recipes with fish have it, 12.3 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 8 of our 43 recipes with fish have it, 11.0 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 10 of our 43 recipes with fish have it, 4.3 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 10 of our 43 recipes with fish have it, 4.1 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 43 recipes with fish have it, 10.1 times as often as by chance
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 43 recipes with fish have it, 9.9 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 43 recipes with fish have it, 5.1 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 5 of our 43 recipes with fish have it, 4.9 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 43 recipes with fish have it, 4.4 times as often as by chance
+- **[plantain](../ingredients/plantain.md)**: 3 of our 43 recipes with fish have it, 12.3 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 3 of our 43 recipes with fish have it, 12.3 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 6 of our 43 recipes with fish have it, 4.3 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 10 of our 43 recipes with fish have it, 4.3 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 10 of our 43 recipes with fish have it, 4.1 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 43 recipes with fish have it, 4.0 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 5 of our 43 recipes with fish have it, 4.9 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 8 of our 43 recipes with fish have it, 2.9 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 43 recipes with fish have it, 3.6 times as often as by chance
 - **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[matzo meal](../ingredients/matzo-meal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes

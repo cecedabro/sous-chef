@@ -17,18 +17,18 @@ decilitre chopped: about 67.6 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Goes with
 
+- **[olive oil](../ingredients/olive-oil.md)**: 26 of our 63 recipes with red onion have it, 2.8 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 17 of our 63 recipes with red onion have it, 3.1 times as often as by chance
 - **[mango](../ingredients/mango.md)**: 4 of our 63 recipes with red onion have it, 15.8 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 12 of our 63 recipes with red onion have it, 3.4 times as often as by chance
 - **[avocado](../ingredients/avocado.md)**: 4 of our 63 recipes with red onion have it, 11.7 times as often as by chance
-- **[broccoli](../ingredients/broccoli.md)**: 3 of our 63 recipes with red onion have it, 8.8 times as often as by chance
-- **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 63 recipes with red onion have it, 8.7 times as often as by chance
-- **[capers](../ingredients/capers.md)**: 3 of our 63 recipes with red onion have it, 7.5 times as often as by chance
-- **[mint](../ingredients/mint.md)**: 6 of our 63 recipes with red onion have it, 5.5 times as often as by chance
-- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 63 recipes with red onion have it, 5.5 times as often as by chance
-- **[lime juice](../ingredients/lime-juice.md)**: 6 of our 63 recipes with red onion have it, 5.3 times as often as by chance
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: 7 of our 63 recipes with red onion have it, 5.2 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 6 of our 63 recipes with red onion have it, 5.5 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 6 of our 63 recipes with red onion have it, 5.3 times as often as by chance
+- **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 63 recipes with red onion have it, 8.7 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 7 of our 63 recipes with red onion have it, 4.2 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 5 of our 63 recipes with red onion have it, 5.0 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 63 recipes with red onion have it, 4.6 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 63 recipes with red onion have it, 4.5 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 8 of our 63 recipes with red onion have it, 3.2 times as often as by chance
 - **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 
 ## In threes

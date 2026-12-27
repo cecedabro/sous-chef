@@ -17,17 +17,14 @@ piece: about 270 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 3 of our 35 recipes with coconut have it, 51.9 times as often as by chance
 - **[jaggery](../ingredients/jaggery.md)**: 3 of our 35 recipes with coconut have it, 36.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[rice flour](../ingredients/rice-flour.md)**: 5 of our 35 recipes with coconut have it, 26.3 times as often as by chance
-- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 35 recipes with coconut have it, 22.7 times as often as by chance
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 3 of our 35 recipes with coconut have it, 51.9 times as often as by chance
 - **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 35 recipes with coconut have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 35 recipes with coconut have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 35 recipes with coconut have it, 22.7 times as often as by chance
 - **[ghee](../ingredients/ghee.md)**: 3 of our 35 recipes with coconut have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 35 recipes with coconut have it, 4.8 times as often as by chance
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 35 recipes with coconut have it, 4.4 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 4 of our 35 recipes with coconut have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 35 recipes with coconut have it, 2.8 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 5 of our 35 recipes with coconut have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
 - **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

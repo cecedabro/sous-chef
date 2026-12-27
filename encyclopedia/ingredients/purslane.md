@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of flowering plant. Latin: *Portulaca oleracea*. [Wikipedia](https://en.wikipedia.org/wiki/Portulaca_oleracea) · [Nederlands](https://nl.wikipedia.org/wiki/Postelein) · [Wikidata Q158015](https://www.wikidata.org/wiki/Q158015)
+Latin: *Portulaca oleracea*. [Wikipedia](https://en.wikipedia.org/wiki/Portulaca_oleracea) · [Nederlands](https://nl.wikipedia.org/wiki/Postelein) · [Wikidata Q158015](https://www.wikidata.org/wiki/Q158015)
 
 ## What it weighs
 

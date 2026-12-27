@@ -34,13 +34,7 @@ fillet: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Goes with
 
 - **[lemon](../ingredients/lemon.md)**: 5 of our 29 recipes with salmon have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[thyme](../ingredients/thyme.md)**: 4 of our 29 recipes with salmon have it, 3.4 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 3 of our 29 recipes with salmon have it, 3.1 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 6 of our 29 recipes with salmon have it, 2.8 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 12 of our 29 recipes with salmon have it, 2.8 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 3 of our 29 recipes with salmon have it, 2.4 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 29 recipes with salmon have it, 2.0 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 29 recipes with salmon have it, 1.9 times as often as by chance
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

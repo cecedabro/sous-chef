@@ -8,8 +8,8 @@ Latin: *Ocimum gratissimum*. [Wikipedia](https://en.wikipedia.org/wiki/Ocimum_gr
 
 ## Goes with
 
-- **[habanero](../ingredients/habanero.md)**: 3 of our 5 recipes with scent leaf have it, 82.0 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 4 of our 5 recipes with scent leaf have it, 47.1 times as often as by chance
+- **[habanero](../ingredients/habanero.md)**: 3 of our 5 recipes with scent leaf have it, 82.0 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 3 of our 5 recipes with scent leaf have it, 25.2 times as often as by chance
 
 ## Cuisines that use it most

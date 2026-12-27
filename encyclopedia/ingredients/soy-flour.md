@@ -26,8 +26,8 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[millet flour](../ingredients/millet-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[guar gum](../ingredients/guar-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[wheat bran](../ingredients/wheat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[oat flour](../ingredients/oat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[oat flour](../ingredients/oat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[rice flour](../ingredients/rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[buckwheat flour](../ingredients/buckwheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

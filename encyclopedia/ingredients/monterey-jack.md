@@ -21,15 +21,12 @@ decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[cornbread](../ingredients/cornbread.md)**: 4 of our 24 recipes with monterey jack have it, 70.7 times as often as by chance
 - **[salsa](../ingredients/salsa.md)**: 3 of our 24 recipes with monterey jack have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cornbread](../ingredients/cornbread.md)**: 4 of our 24 recipes with monterey jack have it, 70.7 times as often as by chance
 - **[chicken breast](../ingredients/chicken-breast.md)**: 4 of our 24 recipes with monterey jack have it, 7.6 times as often as by chance
-- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 24 recipes with monterey jack have it, 7.0 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 24 recipes with monterey jack have it, 5.9 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 6 of our 24 recipes with monterey jack have it, 3.9 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 24 recipes with monterey jack have it, 3.1 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 4 of our 24 recipes with monterey jack have it, 3.0 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 9 of our 24 recipes with monterey jack have it, 2.5 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 24 recipes with monterey jack have it, 7.0 times as often as by chance
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[flour tortilla](../ingredients/flour-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes

@@ -25,18 +25,18 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[sun dried tomato](../ingredients/sun-dried-tomato.md)**: 5 of our 633 recipes with olive oil have it, 6.7 times as often as by chance
-- **[kalamata olive](../ingredients/kalamata-olive.md)**: 5 of our 633 recipes with olive oil have it, 6.7 times as often as by chance
-- **[navy bean](../ingredients/navy-bean.md)**: 3 of our 633 recipes with olive oil have it, 6.7 times as often as by chance
-- **[montreal steak seasoning](../ingredients/montreal-steak-seasoning.md)**: 4 of our 633 recipes with olive oil have it, 6.7 times as often as by chance
-- **[halibut](../ingredients/halibut.md)**: 3 of our 633 recipes with olive oil have it, 6.7 times as often as by chance
-- **[goat cheese](../ingredients/goat-cheese.md)**: 4 of our 633 recipes with olive oil have it, 6.7 times as often as by chance
-- **[bocconcini](../ingredients/bocconcini.md)**: 3 of our 633 recipes with olive oil have it, 6.7 times as often as by chance
-- **[linguine](../ingredients/linguine.md)**: 7 of our 633 recipes with olive oil have it, 5.9 times as often as by chance
-- **[broad bean](../ingredients/broad-bean.md)**: 6 of our 633 recipes with olive oil have it, 5.7 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 122 of our 633 recipes with olive oil have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[basil](../ingredients/basil.md)**: 68 of our 633 recipes with olive oil have it, 4.1 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 51 of our 633 recipes with olive oil have it, 3.1 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 54 of our 633 recipes with olive oil have it, 3.0 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 33 of our 633 recipes with olive oil have it, 3.8 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 47 of our 633 recipes with olive oil have it, 2.8 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 61 of our 633 recipes with olive oil have it, 2.4 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 103 of our 633 recipes with olive oil have it, 1.9 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 19 of our 633 recipes with olive oil have it, 4.7 times as often as by chance
+- **[chile flakes](../ingredients/chile-flakes.md)**: 23 of our 633 recipes with olive oil have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[cumin](../ingredients/cumin.md)**: 80 of our 633 recipes with olive oil have it, 1.9 times as often as by chance
 - **[sirloin](../ingredients/sirloin.md)**: 14 of our 633 recipes with olive oil have it, 5.5 times as often as by chance
-- **[red lentil](../ingredients/red-lentil.md)**: 7 of our 633 recipes with olive oil have it, 5.2 times as often as by chance
-- **[squid](../ingredients/squid.md)**: 3 of our 633 recipes with olive oil have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ancho chile](../ingredients/ancho-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes

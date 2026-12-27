@@ -17,19 +17,18 @@ decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[old bay seasoning](../ingredients/old-bay-seasoning.md)**: 3 of our 228 recipes with cayenne pepper have it, 13.9 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 12 of our 228 recipes with cayenne pepper have it, 13.1 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 33 of our 228 recipes with cayenne pepper have it, 12.5 times as often as by chance
-- **[madeira](../ingredients/madeira.md)**: 3 of our 228 recipes with cayenne pepper have it, 11.2 times as often as by chance
-- **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: 3 of our 228 recipes with cayenne pepper have it, 9.3 times as often as by chance
-- **[pork chop](../ingredients/pork-chop.md)**: 4 of our 228 recipes with cayenne pepper have it, 9.3 times as often as by chance
-- **[berbere](../ingredients/berbere.md)**: 11 of our 228 recipes with cayenne pepper have it, 9.3 times as often as by chance
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 5 of our 228 recipes with cayenne pepper have it, 7.7 times as often as by chance
-- **[oyster](../ingredients/oyster.md)**: 4 of our 228 recipes with cayenne pepper have it, 7.4 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 8 of our 228 recipes with cayenne pepper have it, 7.4 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 80 of our 228 recipes with cayenne pepper have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[garlic powder](../ingredients/garlic-powder.md)**: 38 of our 228 recipes with cayenne pepper have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 7 of our own recipes
+- **[cumin](../ingredients/cumin.md)**: 54 of our 228 recipes with cayenne pepper have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 33 of our 228 recipes with cayenne pepper have it, 12.5 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 40 of our 228 recipes with cayenne pepper have it, 4.5 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 44 of our 228 recipes with cayenne pepper have it, 3.4 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 53 of our 228 recipes with cayenne pepper have it, 2.8 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 12 of our 228 recipes with cayenne pepper have it, 13.1 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 26 of our 228 recipes with cayenne pepper have it, 4.4 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 22 of our 228 recipes with cayenne pepper have it, 5.0 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 11 of our 228 recipes with cayenne pepper have it, 9.3 times as often as by chance
+- **[onion powder](../ingredients/onion-powder.md)**: 8 of our 228 recipes with cayenne pepper have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[crayfish](../ingredients/crayfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes

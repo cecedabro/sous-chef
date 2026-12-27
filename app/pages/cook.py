@@ -72,8 +72,9 @@ def add(app, c):
         return c.show(request, 'idea', d=d, title={s['id']: s['id'].replace('-', ' ') for s in d['steps']})
 
     @app.get('/surprise/{i}')
-    def surprise(request: Request, i: str, n: int = 1):
+    def surprise(request: Request, i: str, n: int = 0):
         c.known(i)
+        n = n or kitchen.today().toordinal()                                  # another first idea every day
         return c.show(request, 'surprise', i=i, n=n, x=ideas.surprise(k, i, n) if i in k.used_in else None)
 
     # ---- one recipe

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of edible fungus. Latin: *Ustilago maydis*. [Wikipedia](https://en.wikipedia.org/wiki/Corn_smut) · [Nederlands](https://nl.wikipedia.org/wiki/Builenbrand) · [Wikidata Q1430040](https://www.wikidata.org/wiki/Q1430040)
+Latin: *Ustilago maydis*. [Wikipedia](https://en.wikipedia.org/wiki/Corn_smut) · [Nederlands](https://nl.wikipedia.org/wiki/Builenbrand) · [Wikidata Q1430040](https://www.wikidata.org/wiki/Q1430040)
 
 ## Nutrition per 100 g
 

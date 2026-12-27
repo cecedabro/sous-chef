@@ -26,7 +26,6 @@ decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[walnut](../ingredients/walnut.md)**: 4 of our 10 recipes with dried apple have it, 29.2 times as often as by chance
 - **[egg yolk](../ingredients/egg-yolk.md)**: 3 of our 10 recipes with dried apple have it, 10.3 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with dried apple have it, 8.9 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 10 recipes with dried apple have it, 5.9 times as often as by chance
 - **[dried pear](../ingredients/dried-pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

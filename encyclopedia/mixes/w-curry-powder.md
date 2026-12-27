@@ -8,9 +8,9 @@ Source: [Curry powder](../../catalogue/mixes/curry-powder.md). A script picked t
 
 - [Meat Masala](../mixes/m-meat-masala.md): shares coriander seed, chili pepper, mustard seed, black pepper, cumin, turmeric, cinnamon, cardamom
 - [Bafat](../mixes/w-bafat.md): shares coriander seed, chili pepper, mustard seed, black pepper, cumin, turmeric, cinnamon
-- [Advieh](../mixes/w-advieh.md): shares coriander seed, saffron, black pepper, cumin, turmeric, ginger, cinnamon, cardamom
 - [Hawaij](../mixes/w-hawaij.md): shares coriander seed, saffron, black pepper, cumin, turmeric, fenugreek, ginger, cinnamon, cardamom
-- [Xawaash](../mixes/w-xawaash.md): shares coriander seed, black pepper, cumin, turmeric, cinnamon, cardamom
+- [Advieh](../mixes/w-advieh.md): shares coriander seed, saffron, black pepper, cumin, turmeric, ginger, cinnamon, cardamom
+- [Awaze](../mixes/w-awaze.md): shares coriander seed, cumin, fenugreek, ginger, cinnamon, cardamom
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

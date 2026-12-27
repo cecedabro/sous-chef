@@ -9,7 +9,6 @@ Substance that imparts color when it is added to food or drink. [Wikipedia](http
 ## Goes with
 
 - **[lime juice](../ingredients/lime-juice.md)**: 3 of our 17 recipes with food coloring have it, 9.8 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 17 recipes with food coloring have it, 5.7 times as often as by chance
 - **[peppermint extract](../ingredients/peppermint-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
 - **[cocoa butter](../ingredients/cocoa-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[egg white powder](../ingredients/egg-white-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes

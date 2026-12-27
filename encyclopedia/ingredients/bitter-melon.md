@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant in the family Cucurbitaceae. Latin: *Momordica charantia*. [Wikipedia](https://en.wikipedia.org/wiki/Momordica_charantia) · [Nederlands](https://nl.wikipedia.org/wiki/Sopropo) · [Wikidata Q428750](https://www.wikidata.org/wiki/Q428750)
+Latin: *Momordica charantia*. [Wikipedia](https://en.wikipedia.org/wiki/Momordica_charantia) · [Nederlands](https://nl.wikipedia.org/wiki/Sopropo) · [Wikidata Q428750](https://www.wikidata.org/wiki/Q428750)
 
 ## Diet
 

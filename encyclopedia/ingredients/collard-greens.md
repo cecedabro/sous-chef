@@ -4,7 +4,7 @@
 
 ## What it is
 
-Variety of plant. Latin: *Brassica oleracea var. viridis*. [Wikipedia](https://en.wikipedia.org/wiki/Collard_%28plant%29) · [Nederlands](https://nl.wikipedia.org/wiki/Galicische_kool) · [Wikidata Q14879985](https://www.wikidata.org/wiki/Q14879985)
+Latin: *Brassica oleracea var. viridis*. [Wikipedia](https://en.wikipedia.org/wiki/Collard_%28plant%29) · [Nederlands](https://nl.wikipedia.org/wiki/Galicische_kool) · [Wikidata Q14879985](https://www.wikidata.org/wiki/Q14879985)
 
 ## What it weighs
 
@@ -20,7 +20,6 @@ decilitre chopped: about 15.2 g ([USDA FoodData Central, SR Legacy 2018](../../d
 - **[kale](../ingredients/kale.md)**: 3 of our 13 recipes with collard greens have it, 81.5 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 13 recipes with collard greens have it, 5.7 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with collard greens have it, 3.1 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 13 recipes with collard greens have it, 2.6 times as often as by chance
 - **[turnip greens](../ingredients/turnip-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[mustard greens](../ingredients/mustard-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

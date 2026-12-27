@@ -10,7 +10,7 @@ Source: [Kala masala](../../catalogue/mixes/kala-masala.md). A script picked the
 - [Meat Masala](../mixes/m-meat-masala.md): shares cumin, coriander seed, cloves, cinnamon, chili pepper
 - [Xawaash](../mixes/w-xawaash.md): shares cumin, coriander seed, cloves, cinnamon
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cumin, coriander seed, cloves, cinnamon
-- [Chili Powder II](../mixes/c-chili-powder-ii.md): shares cumin, coriander seed, cloves, chili pepper
+- [Mitmita](../mixes/w-mitmita.md): shares cumin, cloves, cinnamon, chili pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

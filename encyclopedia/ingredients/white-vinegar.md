@@ -19,16 +19,6 @@ decilitre: about 100.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 - **[cucumber](../ingredients/cucumber.md)**: 5 of our 33 recipes with white vinegar have it, 9.6 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 4 of our 33 recipes with white vinegar have it, 8.6 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 33 recipes with white vinegar have it, 4.5 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 33 recipes with white vinegar have it, 4.3 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 33 recipes with white vinegar have it, 3.3 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 4 of our 33 recipes with white vinegar have it, 3.0 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 6 of our 33 recipes with white vinegar have it, 2.8 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 33 recipes with white vinegar have it, 2.6 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 33 recipes with white vinegar have it, 2.6 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 4 of our 33 recipes with white vinegar have it, 2.2 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 4 of our 33 recipes with white vinegar have it, 2.1 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 33 recipes with white vinegar have it, 2.1 times as often as by chance
 - **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

@@ -18,18 +18,18 @@ Meat from cattle. [Wikipedia](https://en.wikipedia.org/wiki/Beef) · [Nederlands
 
 ## Goes with
 
-- **[mutton](../ingredients/mutton.md)**: 4 of our 83 recipes with beef have it, 40.9 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 7 of our 83 recipes with beef have it, 17.9 times as often as by chance
 - **[beef stock](../ingredients/beef-stock.md)**: 14 of our 83 recipes with beef have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[berbere](../ingredients/berbere.md)**: 5 of our 83 recipes with beef have it, 11.6 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 5 of our 83 recipes with beef have it, 9.5 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 10 of our 83 recipes with beef have it, 7.1 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 16 of our 83 recipes with beef have it, 5.2 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 7 of our 83 recipes with beef have it, 17.9 times as often as by chance
 - **[bell pepper](../ingredients/bell-pepper.md)**: 12 of our 83 recipes with beef have it, 7.0 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 5 of our 83 recipes with beef have it, 6.4 times as often as by chance
+- **[mutton](../ingredients/mutton.md)**: 4 of our 83 recipes with beef have it, 40.9 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 18 of our 83 recipes with beef have it, 4.0 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 23 of our 83 recipes with beef have it, 3.2 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 10 of our 83 recipes with beef have it, 7.1 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 19 of our 83 recipes with beef have it, 3.4 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 11 of our 83 recipes with beef have it, 5.6 times as often as by chance
 - **[pork](../ingredients/pork.md)**: 5 of our 83 recipes with beef have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[tomato purée](../ingredients/tomato-puree.md)**: 3 of our 83 recipes with beef have it, 5.9 times as often as by chance
-- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 3 of our 83 recipes with beef have it, 5.9 times as often as by chance
-- **[marjoram](../ingredients/marjoram.md)**: 3 of our 83 recipes with beef have it, 5.9 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 20 of our 83 recipes with beef have it, 2.9 times as often as by chance
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[madeira](../ingredients/madeira.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[gravy](../ingredients/gravy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes

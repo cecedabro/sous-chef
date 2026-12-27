@@ -1,11 +1,11 @@
 """The encyclopedia: ingredients, mixes, cuisines, methods, wild plants and the articles."""
 import collections
-import datetime as dt
 import random
 import re
 
 from fastapi import HTTPException, Request
 
+from engine import dutch
 from engine.dossier import dossier
 from engine.ingredient_page import first_part
 from engine.matching import key
@@ -13,10 +13,14 @@ from .. import goals
 from ..context import ROOT
 from ..tonight import LESSONS
 
-KINDS = {'ingredients': 'Ingredients', 'mixes': 'Spice mixes', 'cuisines': 'Cuisines', 'methods': 'Methods', 'wild': 'Wild plants', 'articles': 'Articles'}
+KINDS = {'ingredients': 'Ingredients', 'mixes': 'Spice mixes', 'cuisines': 'Cuisines', 'lessons': 'Lessons', 'methods': 'Methods', 'wild': 'Wild plants', 'articles': 'Articles'}
 HEAT = {'dry': 'dry heat', 'wet': 'wet heat', 'none': 'no heat'}
 FOLDERS = {'techniques': 'Techniques', 'guides': 'Guides', 'equipment': 'Tools', 'cuisines': 'Cuisines', 'dishes': 'Dishes'}
 SHOWN = 96
+# What goes with it, in the order of the page
+PAIRS = {'Herbs and spices': ('herb', 'spice', 'wild plant'), 'Vegetables and fruit': ('vegetable', 'fruit', 'nut and seed'), 'Meat, fish and cheese': ('meat', 'fish', 'dairy and egg', 'plant protein and pulse')}
+# Why you would reach for a taste. From docs/01-what-makes-a-great-cook.md, the part about tasting
+TASTES = {'umami': 'Deeper, more savoury', 'sour': 'Fresher, when it is heavy or flat', 'salt': 'Everything clearer, and less bitter', 'sweet': 'Rounder, when it is too sour or sharp', 'bitter': 'An edge, when it is too sweet or rich', 'fat': 'Softer and fuller'}
 MAY_READ = ('catalogue', 'docs', 'data/sources', 'encyclopedia', 'knowledge', 'safety')
 FACE = {'vegetable': 'tomato', 'fruit': 'lemon', 'herb': 'basil', 'spice': 'star-anise', 'meat': 'beef-steak', 'fish': 'salmon', 'dairy and egg': 'cheese', 'grain, pasta and bread': 'bread',
         'plant protein and pulse': 'chickpea', 'nut and seed': 'walnut', 'oil and fat': 'olive-oil', 'sauce and condiment': 'soy-sauce', 'stock and soup': 'chicken-stock', 'baking and sweet': 'honey',
@@ -29,7 +33,19 @@ METHOD_ARTICLE = {x: f'catalogue/techniques/{f}.md' for x, f in {'bake': 'baking
 
 def body_of(text):
     """An article without the lines about its source and its own title"""
+    text = re.sub(r'(?m)^Source: .+$', '', text)
     return re.sub(r'(?m)^# .+$', '', re.sub(r'^---\n.*?\n---\n', '', text, flags=re.S), count=1)
+
+
+def article_of(kind, name):
+    """The article in the open cookbook about a cuisine or a method, or None"""
+    file = f'catalogue/cuisines/{name}.md' if kind == 'cuisines' else METHOD_ARTICLE.get(name, f'catalogue/techniques/{name}ing.md')
+    return file if (ROOT/file).is_file() else None
+
+
+def dutch_cuisine(words):
+    """'italiaans' -> {'italian'}"""
+    return {ours for theirs, ours in dutch.WORDS['cuisines'].items() if words and theirs.startswith(words)}
 
 
 def season_of(day):
@@ -53,39 +69,78 @@ def add(app, c):
     names_of = collections.defaultdict(list)                               # ingredient -> all its names
     for (name, _), i in k.aliases.items():
         names_of[i].append(name)
-    famous = [i for i in k.names if len(k.used_in.get(i, ())) >= 15 and k.identity(i) and k.guides(i)]
+    famous = [i for i in k.names if i not in k.basics and len(k.used_in.get(i, ())) >= 15 and k.identity(i) and k.guides(i)]
 
     def find(kind, words, group):
         """-> [(id, title, line below, ingredient for the picture or None)]"""
         fits = lambda *texts: not words or any(words in key(t) for t in texts)
         if kind in ('ingredients', 'wild'):
             some = [i for i in k.names if (not group or k.group[i] == group) and (kind != 'wild' or i in book.wild) and (not words or any(words in n for n in names_of[i]))]
-            exact = lambda i: words and words not in (key(k.names[i]), key(k.dutch[i]))
+            exact = lambda i: words and (words not in (key(k.names[i]), key(k.dutch[i])), not any(re.search(rf'\b{re.escape(words)}\b', n) for n in names_of[i]))
             some.sort(key=lambda i: (exact(i), -len(k.used_in.get(i, ())), k.names[i]))
             return [(i, k.names[i], k.dutch[i], i) for i in some]
         if kind == 'mixes':
-            some = [(i, m) for i, m in c.mixes.items() if fits(m.title, *(k.names[x] for x in m.items))]
-            return [(i, m.title, ', '.join(k.names[x] for x in list(m.items)[:5]), next(iter(m.items), None)) for i, m in sorted(some, key=lambda x: x[1].title.lower())]
+            some = [(i, m) for i, m in c.mixes.items() if fits(m.title, *(n for x in m.items for n in names_of[x]))]
+            return [(i, m.title, ', '.join(k.names[x] for x in list(m.items)[:5]), next(iter(m.items), None)) for i, m in sorted(some, key=lambda x: (not fits(x[1].title), x[1].title.lower()))]
         if kind == 'cuisines':
-            return [(x, x.title(), f'{len(rs)} recipes', next((i for _, i, _ in book.signature(x)[:1]), None)) for x, rs in sorted(k.cuisines.items()) if fits(x)]
+            return [(x, x.title(), f'{len(rs)} recipes', next((i for _, i, _ in book.signature(x)[:1]), None)) for x, rs in sorted(k.cuisines.items()) if fits(x) or x in dutch_cuisine(words)]
         if kind == 'methods':
-            return [(m, m, HEAT[x['heat']], None) for m, x in sorted(c.methods.all.items()) if fits(m, *x['words'])]
+            return [(m, m, HEAT[x['heat']], None) for m, x in sorted(c.methods.all.items()) if m in told_methods and fits(m, *x['words']) or words and m in dutch.methods(words)]
+        if kind == 'lessons':
+            return [(i, x['title'], x['why'], None) for i, x in LESSONS.items() if fits(x['title'], x['do'], x['why'])]
         return [(path, title, folder, None) for path, title, folder in articles if fits(title)]
+
+    told_methods = {m for m in c.methods.all if article_of('methods', m) or any(m in x['methods'] for x in LESSONS.values())}
+
+    def with_mix(m):
+        """The dishes with this mix: those with the ingredient of that name, else those with its name in the title"""
+        i = book.as_ingredient(m)
+        return k.used_in.get(i) or [r for r in k.recipes if m.title.lower() in k.titles[r].lower()]
+
+    def of_today(day):
+        """Another ingredient every day, one that is in season when we know it. -> (ingredient, a sentence about it, three that go together)"""
+        now = season_of(day)
+        good = [i for i in famous if about(i) and (i not in k.seasons or now in k.seasons[i])]
+        if not good:
+            return None, '', None
+        random.Random(1).shuffle(good)                                     # always the same order, so nothing comes back before the rest had its turn
+        i = good[day.toordinal() % len(good)]
+        threes = [three for three, _ in book.groups_of_three(k.used_in[i], n=40) if i in three]
+        return i, about(i), threes[0] if threes else None
+
+    def about(i):
+        """One sentence that says something: from the cookbook, else from Wikidata"""
+        guide = next((text for topic, (text, _) in k.guides(i).items() if topic == 'what-it-is'), '')
+        first = re.match(r'(.{30,190}?[.!])(?=\s|$)', re.sub(r'\[([^\]]*)\]\([^)]*\)|[*_]', lambda m: m[1] or '', guide).strip().replace('\n', ' '))
+        return first[1] if first else (k.identity(i).description or '').capitalize()
+
+    @app.get('/learn/taste')
+    def taste(request: Request):
+        rows = {}
+        for sense in TASTES:
+            best = {}
+            for i in k.names:
+                for t in k.tastes(i):
+                    if t.sense == sense and t.score > best.get(i, 0):
+                        best[i] = t.score
+            rows[sense] = sorted(best.items(), key=lambda x: -x[1])[:12]
+        return c.show(request, 'taste', rows=rows, tastes=TASTES, tasted=sum(bool(k.tastes(i)) for i in k.names))
 
     @app.get('/learn')
     def learn(request: Request, q: str = '', kind: str = '', group: str = '', page: int = 1):
-        words, group = key(q[:80]), group if group in FACE else ''
+        words, group = key(re.sub(r'(?i)^\s*(?:what|wat) (?:goes|gaat|past) (?:with|goed bij|bij|met)\s+', '', q[:80]).strip(' ?')), group if group in FACE else ''
         if not (words or kind or group):
-            today = random.Random(dt.date.today().toordinal())
-            told = [i for i in famous if (x := k.identity(i)) and x.description]                # the card needs something to say
-            return c.show(request, 'learn', q='', groups=FACE, group_size=collections.Counter(k.group.values()), kinds=KINDS, today=today.choice(told) if told else None,
-                          sizes={'ingredients': len(k.names), 'mixes': len(c.mixes), 'cuisines': len(k.cuisines), 'methods': len(c.methods.all), 'wild': len(book.wild), 'articles': len(articles)})
+            i, text, three = of_today(c.kitchen.today())
+            return c.show(request, 'learn', q='', groups=FACE, group_size=collections.Counter(k.group.values()), kinds=KINDS, today=i, text=text, three=three,
+                          sizes={'lessons': len(LESSONS), 'ingredients': len(k.names), 'mixes': len(c.mixes), 'cuisines': len(k.cuisines), 'methods': len(told_methods), 'wild': len(book.wild), 'articles': len(articles)})
         found = {x: find(x, words, group if x == 'ingredients' else '') for x in KINDS} if words else {}
         if kind not in KINDS:
             kind = next((x for x in KINDS if found.get(x)), 'ingredients')
         rows = found[kind] if words else find(kind, words, group)
+        meant = c.words.guess(q[:80]) if words and not any(found.values()) else None
+        pairs = book.mix_pairs(8) if kind == 'mixes' and not words else []
         shown = SHOWN * max(1, min(page, 30))
-        return c.show(request, 'list', q=q[:80], kind=kind, kinds=KINDS, group=group, groups=FACE, rows=rows[:shown], total=len(rows), hits={x: len(v) for x, v in found.items()}, more=page + 1 if len(rows) > shown else None)
+        return c.show(request, 'list', q=q[:80], kind=kind, kinds=KINDS, group=group, groups=FACE, rows=rows[:shown], meant=meant, pairs=pairs, lessons=LESSONS, learned=c.kitchen.learned(), total=len(rows), hits={x: len(v) for x, v in found.items()}, more=page + 1 if len(rows) > shown else None)
 
     @app.get('/learn/ingredients/{i}')
     def ingredient(request: Request, i: str):
@@ -93,7 +148,11 @@ def add(app, c):
         d = dossier(book, i, goals.INTAKE['amounts'])
         rows = [r for some in d.nutrients.values() for r in some if r['percent'] and r['id'] not in goals.INTAKE['limits'] and not r['id'].startswith(('energy', 'carbohydrate'))]
         wild = book.wild.get(i)
-        return c.show(request, 'ingredient', d=d, season=season_of(c.kitchen.today()), stock=c.kitchen.stock(), rich=sorted(rows, key=lambda r: -r['percent'])[:5], cards=k.cards, titles=k.titles,
+        pairs = collections.defaultdict(list)
+        for x, n, why in d.goes_with:
+            pairs[next((title for title, groups in PAIRS.items() if k.group[x] in groups), 'Also')].append((x, n, why))
+        lessons = [x for x in LESSONS.values() if i in x['needs']]
+        return c.show(request, 'ingredient', d=d, pairs={title: pairs[title][:6] for title in [*PAIRS, 'Also'] if pairs[title]}, lessons=lessons, own_mixes=book.mixes_named(i), nobody_eats_100g=d.group in ('herb', 'spice'), season=season_of(c.kitchen.today()), stock=c.kitchen.stock(), rich=sorted(rows, key=lambda r: -r['percent'])[:5], cards=k.cards, titles=k.titles,
                       wild=wild, wild_page=f"catalogue/wild/{book.articles[wild['article']]}" if wild and wild['article'] in book.articles else None, mine=c.mine, label=goals.INTAKE)
 
     @app.get('/learn/{kind}/{name}')
@@ -102,14 +161,17 @@ def add(app, c):
         if kind not in make or name not in make[kind][0]:
             raise HTTPException(404)
         title, _, body = make[kind][1]().partition('\n')
-        article = {'mixes': c.mixes[name].file if kind == 'mixes' else '', 'cuisines': f'catalogue/cuisines/{name}.md', 'methods': METHOD_ARTICLE.get(name, f'catalogue/techniques/{name}ing.md')}[kind]
-        lead = first_part(body_of((ROOT/article).read_text(encoding='utf-8')), 500) if (ROOT/article).is_file() else ''
-        lessons = [x for x in LESSONS.values() if kind == 'methods' and any(re.search(x['step'], w) for w in c.methods.all[name]['words']) and x['step'] != '.']
+        article = c.mixes[name].file if kind == 'mixes' else article_of(kind, name) or ''
+        lead = first_part(body_of((ROOT/article).read_text(encoding='utf-8')), 500) if article and c.mixes.get(name, None) is None or article.startswith('catalogue/mixes') else ''
+        lessons = [x for x in LESSONS.values() if kind == 'methods' and name in x['methods']]
         odd = lambda r: sum(len(k.used_in[i]) < 40 for i in k.recipes[r]) // 2 + len(re.findall('(?i)condiment|sauce|snout|paste', k.titles[r]))      # things you do not find in every shop
-        some = {'cuisines': lambda: k.cuisines[name], 'methods': lambda: [r for r in k.recipes if name in k.recipe_methods.get(r, ())], 'mixes': lambda: [r for r in k.recipes if c.mixes[name].title.lower() in k.titles[r].lower()]}[kind]()
-        dishes = [r for r in sorted(some, key=lambda r: (c.finder.info[r]['quality'], odd(r), len(k.recipes[r]), r)) if kind == 'mixes' or (c.finder.meal[r] == 'dinner' and 5 <= len(k.recipes[r]) <= 12)][:6]
+        some = {'cuisines': lambda: k.cuisines[name], 'methods': lambda: [r for r in k.recipes if name in k.recipe_methods.get(r, ())], 'mixes': lambda: with_mix(c.mixes[name])}[kind]()
+        dishes = [r for r in sorted(some, key=lambda r: (c.finder.info[r]['quality'], odd(r), len(k.recipes[r]), r)) if c.finder.meal[r] == 'dinner' and 5 <= len(k.recipes[r]) <= 12][:6]
         faces = list(c.mixes[name].items)[:8] if kind == 'mixes' else [i for _, i, _ in book.signature(name, n=8)] if kind == 'cuisines' else []
-        return c.show(request, 'page', title=title[2:], body=c.markdown(body), kind=kind, lead=lead, article=article, lessons=lessons, dishes=dishes, faces_of=faces, cook=f'/cook?cuisine={name}' if kind == 'cuisines' else None)
+        mix = c.mixes[name] if kind == 'mixes' else None
+        return c.show(request, 'page', title=title[2:], body=c.markdown(body), kind=kind, mix=mix, home=c.finder.home(c.kitchen.stock()) if mix else (),
+                      parts=sorted(mix.items.items(), key=lambda x: -(x[1] or 0)) if mix and any(mix.items.values()) else [], bought=book.as_ingredient(mix) if mix else None,
+                      lead=lead, article=article, lessons=lessons, dishes=dishes, faces_of=faces, cook=f'/cook?cuisine={name}' if kind == 'cuisines' else None)
 
     @app.get('/read/{f:path}')
     def read(request: Request, f: str):

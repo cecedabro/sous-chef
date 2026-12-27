@@ -26,18 +26,18 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[tuna](../ingredients/tuna.md)**: 3 of our 56 recipes with pea have it, 22.7 times as often as by chance
-- **[corn](../ingredients/corn.md)**: 9 of our 56 recipes with pea have it, 12.9 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 3 of our 56 recipes with pea have it, 9.1 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 4 of our 56 recipes with pea have it, 8.0 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 26 of our 56 recipes with pea have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[chickpea](../ingredients/chickpea.md)**: 3 of our 56 recipes with pea have it, 6.7 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 4 of our 56 recipes with pea have it, 5.8 times as often as by chance
+- **[corn](../ingredients/corn.md)**: 9 of our 56 recipes with pea have it, 12.9 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 11 of our 56 recipes with pea have it, 5.6 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 56 recipes with pea have it, 5.2 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 4 of our 56 recipes with pea have it, 5.0 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 14 of our 56 recipes with pea have it, 3.7 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 9 of our 56 recipes with pea have it, 5.0 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: 5 of our 56 recipes with pea have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[tuna](../ingredients/tuna.md)**: 3 of our 56 recipes with pea have it, 22.7 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 8 of our 56 recipes with pea have it, 4.3 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 4 of our 56 recipes with pea have it, 8.0 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 56 recipes with pea have it, 9.1 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 4 of our 56 recipes with pea have it, 5.8 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 6 of our 56 recipes with pea have it, 3.7 times as often as by chance
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes

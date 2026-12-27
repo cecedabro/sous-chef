@@ -14,17 +14,17 @@
 
 ## Goes with
 
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: 3 of our 39 recipes with mixed meat have it, 81.5 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 13 of our 39 recipes with mixed meat have it, 35.3 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 15 of our 39 recipes with mixed meat have it, 22.6 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 14 of our 39 recipes with mixed meat have it, 15.1 times as often as by chance
 - **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 39 recipes with mixed meat have it, 60.4 times as often as by chance
 - **[dried fish](../ingredients/dried-fish.md)**: 4 of our 39 recipes with mixed meat have it, 48.3 times as often as by chance
-- **[potash](../ingredients/potash.md)**: 3 of our 39 recipes with mixed meat have it, 36.2 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 13 of our 39 recipes with mixed meat have it, 35.3 times as often as by chance
-- **[locust bean](../ingredients/locust-bean.md)**: 3 of our 39 recipes with mixed meat have it, 29.6 times as often as by chance
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: 3 of our 39 recipes with mixed meat have it, 81.5 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 39 recipes with mixed meat have it, 22.6 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 15 of our 39 recipes with mixed meat have it, 22.6 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 7 of our 39 recipes with mixed meat have it, 7.8 times as often as by chance
+- **[potash](../ingredients/potash.md)**: 3 of our 39 recipes with mixed meat have it, 36.2 times as often as by chance
 - **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 4 of our 39 recipes with mixed meat have it, 16.7 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 14 of our 39 recipes with mixed meat have it, 15.1 times as often as by chance
-- **[fish](../ingredients/fish.md)**: 4 of our 39 recipes with mixed meat have it, 10.1 times as often as by chance
+- **[locust bean](../ingredients/locust-bean.md)**: 3 of our 39 recipes with mixed meat have it, 29.6 times as often as by chance
 - **[spinach](../ingredients/spinach.md)**: 5 of our 39 recipes with mixed meat have it, 8.8 times as often as by chance
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 

@@ -13,7 +13,6 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 4 of our 6 recipes with apricot jam have it, 3.4 times as often as by chance
 - **[marzipan](../ingredients/marzipan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[almond paste](../ingredients/almond-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

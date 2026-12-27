@@ -14,7 +14,6 @@ Corm of Eleocharis dulcis used as a vegetable. [Wikidata Q104820889](https://www
 ## Goes with
 
 - **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 8 recipes with water chestnut have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 8 recipes with water chestnut have it, 2.1 times as often as by chance
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

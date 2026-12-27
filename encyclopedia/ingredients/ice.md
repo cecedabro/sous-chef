@@ -14,17 +14,17 @@ Water frozen into the solid state. [Wikipedia](https://en.wikipedia.org/wiki/Ice
 ## Goes with
 
 - **[vodka](../ingredients/vodka.md)**: 5 of our 53 recipes with ice have it, 26.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[pork loin](../ingredients/pork-loin.md)**: 6 of our 53 recipes with ice have it, 26.7 times as often as by chance
-- **[instant coffee](../ingredients/instant-coffee.md)**: 3 of our 53 recipes with ice have it, 21.8 times as often as by chance
-- **[rum](../ingredients/rum.md)**: 4 of our 53 recipes with ice have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 10 of our 53 recipes with ice have it, 9.9 times as often as by chance
-- **[strawberry](../ingredients/strawberry.md)**: 4 of our 53 recipes with ice have it, 9.7 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 16 of our 53 recipes with ice have it, 8.9 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 7 of our 53 recipes with ice have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[pork loin](../ingredients/pork-loin.md)**: 6 of our 53 recipes with ice have it, 26.7 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 10 of our 53 recipes with ice have it, 9.9 times as often as by chance
+- **[rum](../ingredients/rum.md)**: 4 of our 53 recipes with ice have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[instant coffee](../ingredients/instant-coffee.md)**: 3 of our 53 recipes with ice have it, 21.8 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 4 of our 53 recipes with ice have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[strawberry](../ingredients/strawberry.md)**: 4 of our 53 recipes with ice have it, 9.7 times as often as by chance
 - **[banana](../ingredients/banana.md)**: 5 of our 53 recipes with ice have it, 6.2 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 53 recipes with ice have it, 4.9 times as often as by chance
-- **[dijon mustard](../ingredients/dijon-mustard.md)**: 3 of our 53 recipes with ice have it, 4.9 times as often as by chance
 - **[lime](../ingredients/lime.md)**: 3 of our 53 recipes with ice have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[yogurt](../ingredients/yogurt.md)**: 5 of our 53 recipes with ice have it, 4.3 times as often as by chance
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[sparkling water](../ingredients/sparkling-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes

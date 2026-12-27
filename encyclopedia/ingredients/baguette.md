@@ -30,9 +30,8 @@ slice: about 29 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 ## Goes with
 
 - **[gruyère](../ingredients/gruyere.md)**: 3 of our 18 recipes with baguette have it, 64.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 18 recipes with baguette have it, 8.8 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 4 of our 18 recipes with baguette have it, 8.4 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 18 recipes with baguette have it, 4.1 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 18 recipes with baguette have it, 8.8 times as often as by chance
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[fig jam](../ingredients/fig-jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[brie](../ingredients/brie.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

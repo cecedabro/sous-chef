@@ -17,18 +17,18 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[garlic paste](../ingredients/garlic-paste.md)**: 11 of our 146 recipes with turmeric have it, 21.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 10 of our 146 recipes with turmeric have it, 20.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[galangal](../ingredients/galangal.md)**: 5 of our 146 recipes with turmeric have it, 20.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 4 of our 146 recipes with turmeric have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[berbere](../ingredients/berbere.md)**: 13 of our 146 recipes with turmeric have it, 17.2 times as often as by chance
-- **[split pea](../ingredients/split-pea.md)**: 4 of our 146 recipes with turmeric have it, 16.6 times as often as by chance
-- **[ginger paste](../ingredients/ginger-paste.md)**: 9 of our 146 recipes with turmeric have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 18 of our 146 recipes with turmeric have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[garam masala](../ingredients/garam-masala.md)**: 19 of our 146 recipes with turmeric have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 25 of our 146 recipes with turmeric have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[asafoetida](../ingredients/asafoetida.md)**: 14 of our 146 recipes with turmeric have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[cumin](../ingredients/cumin.md)**: 76 of our 146 recipes with turmeric have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 55 of our 146 recipes with turmeric have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
 - **[chile powder](../ingredients/chile-powder.md)**: 41 of our 146 recipes with turmeric have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
+- **[cilantro](../ingredients/cilantro.md)**: 57 of our 146 recipes with turmeric have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 25 of our 146 recipes with turmeric have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[ginger](../ingredients/ginger.md)**: 39 of our 146 recipes with turmeric have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[garam masala](../ingredients/garam-masala.md)**: 19 of our 146 recipes with turmeric have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 18 of our 146 recipes with turmeric have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 25 of our 146 recipes with turmeric have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 67 of our 146 recipes with turmeric have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[asafoetida](../ingredients/asafoetida.md)**: 14 of our 146 recipes with turmeric have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[garlic paste](../ingredients/garlic-paste.md)**: 11 of our 146 recipes with turmeric have it, 21.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes

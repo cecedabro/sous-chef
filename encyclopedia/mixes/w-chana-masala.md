@@ -6,11 +6,11 @@ Source: [Chana masala](../../catalogue/mixes/chana-masala.md). A script picked t
 
 ## Looks like
 
-- [Awaze](../mixes/w-awaze.md): shares onion, garlic, ginger, coriander seed, cumin
 - [Curry powder](../mixes/w-curry-powder.md): shares ginger, chili pepper, coriander seed, cumin, turmeric
 - [Bafat](../mixes/w-bafat.md): shares chili pepper, coriander seed, cumin, turmeric
-- [Berbere](../mixes/w-berbere.md): shares garlic, ginger, chili pepper, coriander seed
-- [Sofrito](../mixes/w-sofrito.md): shares tomato, onion, garlic, chili pepper, tomato sauce, coriander seed, cumin, cilantro
+- [Meat Masala](../mixes/m-meat-masala.md): shares chili pepper, coriander seed, cumin, turmeric
+- [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md): shares ginger, coriander seed, cumin, cilantro
+- [Advieh](../mixes/w-advieh.md): shares ginger, coriander seed, cumin, turmeric
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

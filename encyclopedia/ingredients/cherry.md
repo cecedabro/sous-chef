@@ -17,7 +17,6 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 3 of our 8 recipes with cherry have it, 1.9 times as often as by chance
 - **[kirsch](../ingredients/kirsch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[red currant](../ingredients/red-currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

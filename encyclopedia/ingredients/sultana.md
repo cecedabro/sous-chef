@@ -19,7 +19,6 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 - **[currant](../ingredients/currant.md)**: 3 of our 6 recipes with sultana have it, 92.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[almond](../ingredients/almond.md)**: 3 of our 6 recipes with sultana have it, 37.2 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 3 of our 6 recipes with sultana have it, 2.6 times as often as by chance
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 1 of our own recipes
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 1 of our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes

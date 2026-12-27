@@ -18,16 +18,15 @@ decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 ## Goes with
 
 - **[star anise](../ingredients/star-anise.md)**: 4 of our 11 recipes with fennel seed have it, 128.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 11 recipes with fennel seed have it, 34.0 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 5 of our 11 recipes with fennel seed have it, 14.8 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 4 of our 11 recipes with fennel seed have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[chicken](../ingredients/chicken.md)**: 3 of our 11 recipes with fennel seed have it, 8.5 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 11 recipes with fennel seed have it, 8.2 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 11 recipes with fennel seed have it, 7.9 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 5 of our 11 recipes with fennel seed have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 4 of our 11 recipes with fennel seed have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 11 recipes with fennel seed have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[cloves](../ingredients/cloves.md)**: 5 of our 11 recipes with fennel seed have it, 14.8 times as often as by chance
+- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 11 recipes with fennel seed have it, 34.0 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 11 recipes with fennel seed have it, 6.7 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 11 recipes with fennel seed have it, 3.7 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 11 recipes with fennel seed have it, 3.1 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 11 recipes with fennel seed have it, 8.2 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 11 recipes with fennel seed have it, 8.5 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 11 recipes with fennel seed have it, 7.9 times as often as by chance
 - **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -35,20 +34,20 @@ decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[white poppy seed](../ingredients/white-poppy-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
+- **[sausage casing](../ingredients/sausage-casing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## In threes
 
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [fennel seed](../ingredients/fennel-seed.md): 5 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [fennel seed](../ingredients/fennel-seed.md) + [star anise](../ingredients/star-anise.md): 4 recipes
 - [cloves](../ingredients/cloves.md) + [fennel seed](../ingredients/fennel-seed.md) + [star anise](../ingredients/star-anise.md): 4 recipes
+- [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [fennel seed](../ingredients/fennel-seed.md): 3 recipes
+- [cardamom](../ingredients/cardamom.md) + [cloves](../ingredients/cloves.md) + [fennel seed](../ingredients/fennel-seed.md): 3 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [cumin](../ingredients/cumin.md) + [fennel seed](../ingredients/fennel-seed.md): 3 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [fennel seed](../ingredients/fennel-seed.md): 3 recipes
-- [cumin](../ingredients/cumin.md) + [fennel seed](../ingredients/fennel-seed.md) + [garam masala](../ingredients/garam-masala.md): 3 recipes
 
 ## In spice mixes and flavour bases
 

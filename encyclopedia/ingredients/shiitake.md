@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of fungus. Latin: *Lentinula edodes*. [Wikipedia](https://en.wikipedia.org/wiki/Shiitake) · [Nederlands](https://nl.wikipedia.org/wiki/Shiitake) · [Wikidata Q320999](https://www.wikidata.org/wiki/Q320999)
+Latin: *Lentinula edodes*. [Wikipedia](https://en.wikipedia.org/wiki/Shiitake) · [Nederlands](https://nl.wikipedia.org/wiki/Shiitake) · [Wikidata Q320999](https://www.wikidata.org/wiki/Q320999)
 
 ## What it weighs
 
@@ -31,10 +31,6 @@ piece: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-
-## In spice mixes and flavour bases
-
-[Dashi](../mixes/w-dashi.md)
 
 ## Nutrition per 100 g
 

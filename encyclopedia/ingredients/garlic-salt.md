@@ -17,9 +17,6 @@ Seasoned salt made of a mixture of dried, ground garlic and table salt. [Wikiped
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 11 recipes with garlic salt have it, 13.0 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 3 of our 11 recipes with garlic salt have it, 10.4 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 3 of our 11 recipes with garlic salt have it, 7.8 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 11 recipes with garlic salt have it, 4.5 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 3 of our 11 recipes with garlic salt have it, 4.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 11 recipes with garlic salt have it, 1.8 times as often as by chance
 - **[celery salt](../ingredients/celery-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 
 ## In threes

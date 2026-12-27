@@ -26,17 +26,16 @@ Egg dish. [Wikipedia](https://en.wikipedia.org/wiki/Boiled_egg) · [Nederlands](
 ## Goes with
 
 - **[black olive](../ingredients/black-olive.md)**: 8 of our 44 recipes with hard boiled egg have it, 27.5 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 44 recipes with hard boiled egg have it, 13.1 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 4 of our 44 recipes with hard boiled egg have it, 9.9 times as often as by chance
-- **[evaporated milk](../ingredients/evaporated-milk.md)**: 3 of our 44 recipes with hard boiled egg have it, 9.3 times as often as by chance
-- **[mustard](../ingredients/mustard.md)**: 5 of our 44 recipes with hard boiled egg have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 7 of our 44 recipes with hard boiled egg have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[ketchup](../ingredients/ketchup.md)**: 4 of our 44 recipes with hard boiled egg have it, 6.4 times as often as by chance
-- **[bread](../ingredients/bread.md)**: 3 of our 44 recipes with hard boiled egg have it, 6.1 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 4 of our 44 recipes with hard boiled egg have it, 5.8 times as often as by chance
-- **[corn](../ingredients/corn.md)**: 3 of our 44 recipes with hard boiled egg have it, 5.5 times as often as by chance
-- **[pea](../ingredients/pea.md)**: 3 of our 44 recipes with hard boiled egg have it, 5.2 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 15 of our 44 recipes with hard boiled egg have it, 5.0 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 5 of our 44 recipes with hard boiled egg have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[lettuce](../ingredients/lettuce.md)**: 4 of our 44 recipes with hard boiled egg have it, 9.9 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 44 recipes with hard boiled egg have it, 13.1 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 11 of our 44 recipes with hard boiled egg have it, 2.9 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 8 of our 44 recipes with hard boiled egg have it, 3.4 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 4 of our 44 recipes with hard boiled egg have it, 6.4 times as often as by chance
+- **[evaporated milk](../ingredients/evaporated-milk.md)**: 3 of our 44 recipes with hard boiled egg have it, 9.3 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 4 of our 44 recipes with hard boiled egg have it, 5.8 times as often as by chance
 - **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[pickle juice](../ingredients/pickle-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes

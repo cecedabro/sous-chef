@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of fungus. Latin: *Agaricus bisporus*. [Wikipedia](https://en.wikipedia.org/wiki/Agaricus_bisporus) · [Nederlands](https://nl.wikipedia.org/wiki/Champignon) · [Wikidata Q227690](https://www.wikidata.org/wiki/Q227690)
+Latin: *Agaricus bisporus*. [Wikipedia](https://en.wikipedia.org/wiki/Agaricus_bisporus) · [Nederlands](https://nl.wikipedia.org/wiki/Champignon) · [Wikidata Q227690](https://www.wikidata.org/wiki/Q227690)
 
 ## What it weighs
 

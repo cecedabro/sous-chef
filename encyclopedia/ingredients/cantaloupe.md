@@ -4,7 +4,7 @@
 
 ## What it is
 
-Variety of plants. Latin: *Cucumis melo var. cantalupensis*. [Wikipedia](https://en.wikipedia.org/wiki/Cantaloupe) · [Nederlands](https://nl.wikipedia.org/wiki/Cantaloupe) · [Wikidata Q477179](https://www.wikidata.org/wiki/Q477179)
+Latin: *Cucumis melo var. cantalupensis*. [Wikipedia](https://en.wikipedia.org/wiki/Cantaloupe) · [Nederlands](https://nl.wikipedia.org/wiki/Cantaloupe) · [Wikidata Q477179](https://www.wikidata.org/wiki/Q477179)
 
 ## What it weighs
 

@@ -19,17 +19,16 @@ Meat from a pig. [Wikipedia](https://en.wikipedia.org/wiki/Pork) · [Nederlands]
 ## Goes with
 
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 3 of our 42 recipes with pork have it, 50.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[bean](../ingredients/bean.md)**: 4 of our 42 recipes with pork have it, 13.9 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 5 of our 42 recipes with pork have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 42 recipes with pork have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[shrimp](../ingredients/shrimp.md)**: 5 of our 42 recipes with pork have it, 9.7 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 5 of our 42 recipes with pork have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[bean](../ingredients/bean.md)**: 4 of our 42 recipes with pork have it, 13.9 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 7 of our 42 recipes with pork have it, 5.4 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 7 of our 42 recipes with pork have it, 5.2 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 5 of our 42 recipes with pork have it, 5.1 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 4 of our 42 recipes with pork have it, 4.2 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 42 recipes with pork have it, 4.0 times as often as by chance
-- **[vinegar](../ingredients/vinegar.md)**: 4 of our 42 recipes with pork have it, 3.9 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 14 of our 42 recipes with pork have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[ground beef](../ingredients/ground-beef.md)**: 4 of our 42 recipes with pork have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[chili pepper](../ingredients/chili-pepper.md)**: 5 of our 42 recipes with pork have it, 5.1 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 6 of our 42 recipes with pork have it, 3.4 times as often as by chance
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); not in our own recipes
 - **[veal](../ingredients/veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 2 of our own recipes
 - **[sausage casing](../ingredients/sausage-casing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes

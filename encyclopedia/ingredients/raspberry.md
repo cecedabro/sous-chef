@@ -18,11 +18,9 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 13 recipes with raspberry have it, 17.5 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 13 recipes with raspberry have it, 6.0 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 13 recipes with raspberry have it, 13.2 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 13 recipes with raspberry have it, 6.7 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 13 recipes with raspberry have it, 6.0 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 13 recipes with raspberry have it, 4.1 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 5 of our 13 recipes with raspberry have it, 2.0 times as often as by chance
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
 - **[blackberry](../ingredients/blackberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 2 of our own recipes
 - **[red currant](../ingredients/red-currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

@@ -13,10 +13,13 @@ SCHEMA, DB = ROOT/'data/schema.sql', ROOT/'data/knowledge.db'
 SENSES = ('sweet', 'sour', 'bitter', 'umami', 'salt', 'fat')
 
 
+DULL = re.compile(r'(?i)(?:edible |flowering )?(?:(?:notho)?species|genus|genera|variety|family|cultivar|group|type) of (?:edible |flowering |the )?(?:plants?|fung(?:us|i)|vines?|fruit trees?|vegetables?|herbs?)(?: in the \w+ family| in the family \w+)?|fruit|spice|vegetable|herb|food|plant|food ingredient')      # that says nothing
+
+
 def for_readers(description):
     """'spice; for the species, use Q158468' -> 'spice'. That part is a note between the people of Wikidata."""
     text = re.sub(r'[\s;,.(]*(?:\b(?:but )?for (?:the|its|this|a|egg)\b[^;.()]*?,? ?)?\b(?:please )?(?:use|see)\b[^()]*\bQ\d+.*$', '', description or '').strip()
-    return text if text and text not in ('species of plant', 'species of fruit tree', 'fruit', 'spice') else None      # that says nothing
+    return None if not text or DULL.fullmatch(text) else text
 
 
 def add_taste(db):

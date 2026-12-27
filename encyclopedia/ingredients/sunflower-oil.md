@@ -26,13 +26,7 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[cabbage](../ingredients/cabbage.md)**: 3 of our 22 recipes with sunflower oil have it, 12.6 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 3 of our 22 recipes with sunflower oil have it, 6.1 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 6 of our 22 recipes with sunflower oil have it, 4.0 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 22 recipes with sunflower oil have it, 3.3 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 5 of our 22 recipes with sunflower oil have it, 2.8 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 5 of our 22 recipes with sunflower oil have it, 2.6 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 3 of our 22 recipes with sunflower oil have it, 2.5 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 22 recipes with sunflower oil have it, 2.2 times as often as by chance
 - **[honey](../ingredients/honey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

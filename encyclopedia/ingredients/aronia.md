@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of plants. Latin: *Aronia*. [Wikipedia](https://en.wikipedia.org/wiki/Aronia) · [Nederlands](https://nl.wikipedia.org/wiki/Appelbes_%28geslacht%29) · [Wikidata Q158983](https://www.wikidata.org/wiki/Q158983)
+Latin: *Aronia*. [Wikipedia](https://en.wikipedia.org/wiki/Aronia) · [Nederlands](https://nl.wikipedia.org/wiki/Appelbes_%28geslacht%29) · [Wikidata Q158983](https://www.wikidata.org/wiki/Q158983)
 
 ## What it weighs
 

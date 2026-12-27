@@ -15,16 +15,15 @@ Species of plant, caper. Latin: *Capparis spinosa*. [Wikipedia](https://en.wikip
 
 - **[anchovy](../ingredients/anchovy.md)**: 5 of our 27 recipes with capers have it, 60.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[olive](../ingredients/olive.md)**: 4 of our 27 recipes with capers have it, 48.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[olive oil](../ingredients/olive-oil.md)**: 19 of our 27 recipes with capers have it, 4.7 times as often as by chance
+- **[black olive](../ingredients/black-olive.md)**: 3 of our 27 recipes with capers have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[basil](../ingredients/basil.md)**: 7 of our 27 recipes with capers have it, 9.8 times as often as by chance
 - **[white onion](../ingredients/white-onion.md)**: 3 of our 27 recipes with capers have it, 18.8 times as often as by chance
 - **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 27 recipes with capers have it, 16.8 times as often as by chance
-- **[black olive](../ingredients/black-olive.md)**: 3 of our 27 recipes with capers have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[green bean](../ingredients/green-bean.md)**: 3 of our 27 recipes with capers have it, 14.3 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 7 of our 27 recipes with capers have it, 9.8 times as often as by chance
 - **[red onion](../ingredients/red-onion.md)**: 3 of our 27 recipes with capers have it, 7.5 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 4 of our 27 recipes with capers have it, 5.1 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 19 of our 27 recipes with capers have it, 4.7 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 27 recipes with capers have it, 4.1 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 27 recipes with capers have it, 4.0 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 5 of our 27 recipes with capers have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[green olive](../ingredients/green-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes

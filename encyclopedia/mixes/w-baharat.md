@@ -9,8 +9,8 @@ Source: [Baharat](../../catalogue/mixes/baharat.md). A script picked the names f
 - [Ras el hanout](../mixes/w-ras-el-hanout.md): shares nutmeg, cloves, cardamom, allspice, black pepper, coriander seed, cumin, ginger, turmeric, saffron, paprika, cinnamon, chili pepper, anise
 - [Hawaij](../mixes/w-hawaij.md): shares nutmeg, cloves, cardamom, black pepper, coriander seed, cumin, ginger, turmeric, saffron, cinnamon, anise
 - [Advieh](../mixes/w-advieh.md): shares nutmeg, cloves, cardamom, black pepper, coriander seed, cumin, ginger, turmeric, saffron, cinnamon
+- [Speculaaskruiden](../mixes/nl-speculaaskruiden.md): shares nutmeg, cloves, cardamom, allspice, coriander seed, cinnamon, anise, white pepper
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares nutmeg, cloves, cardamom, allspice, black pepper, coriander seed, cumin, cinnamon
-- [Curry powder](../mixes/w-curry-powder.md): shares cardamom, black pepper, coriander seed, cumin, ginger, turmeric, saffron, cinnamon, chili pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

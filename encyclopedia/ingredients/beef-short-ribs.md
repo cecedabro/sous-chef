@@ -14,8 +14,8 @@
 
 ## Goes with
 
-- **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[red wine](../ingredients/red-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[stout](../ingredients/stout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[thyme](../ingredients/thyme.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes

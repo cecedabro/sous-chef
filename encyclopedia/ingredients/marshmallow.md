@@ -22,7 +22,6 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 - **[graham cracker](../ingredients/graham-cracker.md)**: 3 of our 17 recipes with marshmallow have it, 106.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 17 recipes with marshmallow have it, 6.5 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 4 of our 17 recipes with marshmallow have it, 2.1 times as often as by chance
 - **[puffed rice](../ingredients/puffed-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[liquorice root](../ingredients/liquorice-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[fruit cocktail](../ingredients/fruit-cocktail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

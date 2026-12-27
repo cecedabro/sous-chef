@@ -16,10 +16,6 @@ Source: [Honey Apple Marinade](../../catalogue/recipes/h/honey-apple-marinade.md
 ## Looks like
 
 - [Honey Bourbon Marinade](../mixes/h-honey-bourbon-marinade.md): shares apple cider vinegar, honey, salt, black pepper
-- [Firecracker Rub](../mixes/f-firecracker-rub.md): shares salt, black pepper, smoked paprika
-- [Chop Rub](../mixes/c-chop-rub.md): shares salt, black pepper, smoked paprika
-- [Merkén](../mixes/w-merken.md): shares salt, black pepper
-- [Balsamic Marinade](../mixes/b-balsamic-marinade.md): shares salt, black pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

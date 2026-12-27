@@ -27,9 +27,8 @@ Type of meat cut. [Wikipedia](https://en.wikipedia.org/wiki/Pork_chop) · [Wikid
 ## Goes with
 
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 4 of our 8 recipes with pork chop have it, 26.2 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 3 of our 8 recipes with pork chop have it, 11.1 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 8 recipes with pork chop have it, 9.3 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 8 recipes with pork chop have it, 2.5 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 8 recipes with pork chop have it, 11.1 times as often as by chance
 
 ## Nutrition per 100 g
 

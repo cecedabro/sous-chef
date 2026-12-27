@@ -4,7 +4,7 @@
 
 ## What it is
 
-Food. [Wikidata Q10403757](https://www.wikidata.org/wiki/Q10403757)
+[Wikidata Q10403757](https://www.wikidata.org/wiki/Q10403757)
 
 ## What it weighs
 

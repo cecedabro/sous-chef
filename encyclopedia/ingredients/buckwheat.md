@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of flowering plant in the family Polygonaceae. Latin: *Fagopyrum esculentum*. [Wikipedia](https://en.wikipedia.org/wiki/Buckwheat) · [Nederlands](https://nl.wikipedia.org/wiki/Boekweit) · [Wikidata Q132734](https://www.wikidata.org/wiki/Q132734)
+Latin: *Fagopyrum esculentum*. [Wikipedia](https://en.wikipedia.org/wiki/Buckwheat) · [Nederlands](https://nl.wikipedia.org/wiki/Boekweit) · [Wikidata Q132734](https://www.wikidata.org/wiki/Q132734)
 
 ## What it weighs
 

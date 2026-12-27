@@ -13,13 +13,11 @@ Water containing dissolved carbon dioxide gas and intended for drinking. [Wikipe
 
 ## Goes with
 
-- **[orange](../ingredients/orange.md)**: 5 of our 26 recipes with sparkling water have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[lime juice](../ingredients/lime-juice.md)**: 7 of our 26 recipes with sparkling water have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[lime](../ingredients/lime.md)**: 3 of our 26 recipes with sparkling water have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[mint](../ingredients/mint.md)**: 4 of our 26 recipes with sparkling water have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[orange](../ingredients/orange.md)**: 5 of our 26 recipes with sparkling water have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[lemon](../ingredients/lemon.md)**: 7 of our 26 recipes with sparkling water have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 26 recipes with sparkling water have it, 3.0 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 26 recipes with sparkling water have it, 2.9 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 4 of our 26 recipes with sparkling water have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[lime](../ingredients/lime.md)**: 3 of our 26 recipes with sparkling water have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes

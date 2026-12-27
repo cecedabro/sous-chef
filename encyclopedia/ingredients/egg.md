@@ -23,18 +23,18 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[lemon extract](../ingredients/lemon-extract.md)**: 4 of our 822 recipes with egg have it, 5.2 times as often as by chance
-- **[cacao powder](../ingredients/cacao-powder.md)**: 3 of our 822 recipes with egg have it, 5.2 times as often as by chance
-- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 822 recipes with egg have it, 4.5 times as often as by chance
-- **[cocoa mass](../ingredients/cocoa-mass.md)**: 7 of our 822 recipes with egg have it, 4.5 times as often as by chance
-- **[gochujang](../ingredients/gochujang.md)**: 4 of our 822 recipes with egg have it, 4.1 times as often as by chance
-- **[candied cherry](../ingredients/candied-cherry.md)**: 4 of our 822 recipes with egg have it, 4.1 times as often as by chance
-- **[cake flour](../ingredients/cake-flour.md)**: 8 of our 822 recipes with egg have it, 4.1 times as often as by chance
-- **[bonito flakes](../ingredients/bonito-flakes.md)**: 4 of our 822 recipes with egg have it, 4.1 times as often as by chance
-- **[mixed spice](../ingredients/mixed-spice.md)**: 10 of our 822 recipes with egg have it, 4.0 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 6 of our 822 recipes with egg have it, 3.9 times as often as by chance
-- **[old gouda](../ingredients/old-gouda.md)**: 3 of our 822 recipes with egg have it, 3.9 times as often as by chance
-- **[coffee extract](../ingredients/coffee-extract.md)**: 3 of our 822 recipes with egg have it, 3.9 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 376 of our 822 recipes with egg have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[baking powder](../ingredients/baking-powder.md)**: 148 of our 822 recipes with egg have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 163 of our 822 recipes with egg have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[baking soda](../ingredients/baking-soda.md)**: 87 of our 822 recipes with egg have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[milk](../ingredients/milk.md)**: 218 of our 822 recipes with egg have it, 2.4 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 70 of our 822 recipes with egg have it, 2.8 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 52 of our 822 recipes with egg have it, 3.0 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 35 of our 822 recipes with egg have it, 3.2 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 83 of our 822 recipes with egg have it, 2.0 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 35 of our 822 recipes with egg have it, 3.0 times as often as by chance
+- **[ricotta](../ingredients/ricotta.md)**: 21 of our 822 recipes with egg have it, 3.7 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 65 of our 822 recipes with egg have it, 1.9 times as often as by chance
 - **[serrano chili](../ingredients/serrano-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Choosing and keeping

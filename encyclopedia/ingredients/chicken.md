@@ -22,18 +22,18 @@ piece: about 990 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[rabbit](../ingredients/rabbit.md)**: 3 of our 136 recipes with chicken have it, 11.7 times as often as by chance
-- **[turkey](../ingredients/turkey.md)**: 3 of our 136 recipes with chicken have it, 9.4 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 136 recipes with chicken have it, 9.4 times as often as by chance
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 136 recipes with chicken have it, 9.4 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 28 of our 136 recipes with chicken have it, 6.1 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 24 of our 136 recipes with chicken have it, 4.2 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 16 of our 136 recipes with chicken have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cilantro](../ingredients/cilantro.md)**: 21 of our 136 recipes with chicken have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[celery](../ingredients/celery.md)**: 19 of our 136 recipes with chicken have it, 4.0 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 10 of our 136 recipes with chicken have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 10 of our 136 recipes with chicken have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 21 of our 136 recipes with chicken have it, 3.5 times as often as by chance
+- **[garam masala](../ingredients/garam-masala.md)**: 6 of our 136 recipes with chicken have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 136 recipes with chicken have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 136 recipes with chicken have it, 8.5 times as often as by chance
 - **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 136 recipes with chicken have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 136 recipes with chicken have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[pickle](../ingredients/pickle.md)**: 6 of our 136 recipes with chicken have it, 7.5 times as often as by chance
-- **[coconut oil](../ingredients/coconut-oil.md)**: 3 of our 136 recipes with chicken have it, 7.2 times as often as by chance
-- **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 136 recipes with chicken have it, 7.2 times as often as by chance
-- **[basmati rice](../ingredients/basmati-rice.md)**: 4 of our 136 recipes with chicken have it, 6.6 times as often as by chance
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes

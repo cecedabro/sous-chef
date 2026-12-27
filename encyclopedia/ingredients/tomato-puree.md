@@ -18,17 +18,13 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[oregano](../ingredients/oregano.md)**: 7 of our 26 recipes with tomato purée have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[red wine](../ingredients/red-wine.md)**: 3 of our 26 recipes with tomato purée have it, 8.4 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 5 of our 26 recipes with tomato purée have it, 7.3 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 8 of our 26 recipes with tomato purée have it, 7.0 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 3 of our 26 recipes with tomato purée have it, 5.9 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 4 of our 26 recipes with tomato purée have it, 5.8 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 26 recipes with tomato purée have it, 5.8 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 5 of our 26 recipes with tomato purée have it, 7.3 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 5 of our 26 recipes with tomato purée have it, 5.5 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 3 of our 26 recipes with tomato purée have it, 5.2 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 5 of our 26 recipes with tomato purée have it, 4.9 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 26 recipes with tomato purée have it, 4.8 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 3 of our 26 recipes with tomato purée have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[lemon](../ingredients/lemon.md)**: 5 of our 26 recipes with tomato purée have it, 4.9 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 4 of our 26 recipes with tomato purée have it, 5.8 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 3 of our 26 recipes with tomato purée have it, 8.4 times as often as by chance
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Food. [Wikipedia](https://en.wikipedia.org/wiki/Maple_sugar) · [Wikidata Q402587](https://www.wikidata.org/wiki/Q402587)
+[Wikipedia](https://en.wikipedia.org/wiki/Maple_sugar) · [Wikidata Q402587](https://www.wikidata.org/wiki/Q402587)
 
 ## What it weighs
 

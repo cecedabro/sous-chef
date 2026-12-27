@@ -17,18 +17,12 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[shallot](../ingredients/shallot.md)**: 5 of our 44 recipes with white pepper have it, 5.9 times as often as by chance
-- **[dill](../ingredients/dill.md)**: 3 of our 44 recipes with white pepper have it, 5.5 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 5 of our 44 recipes with white pepper have it, 5.1 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 3 of our 44 recipes with white pepper have it, 4.3 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 6 of our 44 recipes with white pepper have it, 4.0 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 3 of our 44 recipes with white pepper have it, 3.7 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 44 recipes with white pepper have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 44 recipes with white pepper have it, 3.3 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 44 recipes with white pepper have it, 3.1 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 6 of our 44 recipes with white pepper have it, 3.1 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 44 recipes with white pepper have it, 2.8 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 6 of our 44 recipes with white pepper have it, 2.5 times as often as by chance
+- **[shallot](../ingredients/shallot.md)**: 5 of our 44 recipes with white pepper have it, 5.9 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 5 of our 44 recipes with white pepper have it, 5.1 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 6 of our 44 recipes with white pepper have it, 4.0 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 5 of our 44 recipes with white pepper have it, 2.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cumin](../ingredients/cumin.md)**: 4 of our 44 recipes with white pepper have it, 1.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[green peppercorn](../ingredients/green-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[pink peppercorn](../ingredients/pink-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

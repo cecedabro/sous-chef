@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of flowering plant. Latin: *Centaurea cyanus*. [Wikipedia](https://en.wikipedia.org/wiki/Centaurea_cyanus) · [Nederlands](https://nl.wikipedia.org/wiki/Korenbloem) · [Wikidata Q156921](https://www.wikidata.org/wiki/Q156921)
+Latin: *Centaurea cyanus*. [Wikipedia](https://en.wikipedia.org/wiki/Centaurea_cyanus) · [Nederlands](https://nl.wikipedia.org/wiki/Korenbloem) · [Wikidata Q156921](https://www.wikidata.org/wiki/Q156921)
 
 ## Diet
 

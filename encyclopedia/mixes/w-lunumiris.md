@@ -6,11 +6,9 @@ Source: [Lunumiris](../../catalogue/mixes/lunumiris.md). A script picked the nam
 
 ## Looks like
 
-- [Merkén](../mixes/w-merken.md): shares salt, chili pepper, black pepper
 - [Nam phrik](../mixes/w-nam-phrik.md): shares salt, chili pepper, shallot, lime juice
-- [Mexican Tequila Marinade](../mixes/m-mexican-tequila-marinade.md): shares salt, black pepper, lime juice
-- [Shichimi](../mixes/w-shichimi.md): shares chili pepper, black pepper
-- [Pork Marinade](../mixes/p-pork-marinade.md): shares salt, black pepper, lime juice
+- [Sambal](../mixes/w-sambal.md): shares salt, chili pepper, shallot, lime juice
+- [Sofrito](../mixes/w-sofrito.md): shares chili pepper, shallot, black pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

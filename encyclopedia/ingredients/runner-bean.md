@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of flowering plant. Latin: *Phaseolus coccineus*. [Wikipedia](https://en.wikipedia.org/wiki/Phaseolus_coccineus) · [Nederlands](https://nl.wikipedia.org/wiki/Pronkboon) · [Wikidata Q159753](https://www.wikidata.org/wiki/Q159753)
+Latin: *Phaseolus coccineus*. [Wikipedia](https://en.wikipedia.org/wiki/Phaseolus_coccineus) · [Nederlands](https://nl.wikipedia.org/wiki/Pronkboon) · [Wikidata Q159753](https://www.wikidata.org/wiki/Q159753)
 
 ## Diet
 

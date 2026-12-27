@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of fungus. Latin: *Lactarius deliciosus*. [Wikipedia](https://en.wikipedia.org/wiki/Lactarius_deliciosus) · [Nederlands](https://nl.wikipedia.org/wiki/Smakelijke_melkzwam) · [Wikidata Q62138](https://www.wikidata.org/wiki/Q62138)
+Latin: *Lactarius deliciosus*. [Wikipedia](https://en.wikipedia.org/wiki/Lactarius_deliciosus) · [Nederlands](https://nl.wikipedia.org/wiki/Smakelijke_melkzwam) · [Wikidata Q62138](https://www.wikidata.org/wiki/Q62138)
 
 ## What it weighs
 

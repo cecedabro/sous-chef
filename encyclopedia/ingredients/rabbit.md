@@ -19,7 +19,6 @@ Mammals of the family Leporidae. [Wikipedia](https://en.wikipedia.org/wiki/Rabbi
 ## Goes with
 
 - **[chicken](../ingredients/chicken.md)**: 3 of our 8 recipes with rabbit have it, 11.7 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 8 recipes with rabbit have it, 2.5 times as often as by chance
 - **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[rosemary](../ingredients/rosemary.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes

@@ -14,8 +14,8 @@ Olive cultivar originating from Greece. [Wikipedia](https://en.wikipedia.org/wik
 ## Goes with
 
 - **[feta](../ingredients/feta.md)**: 3 of our 5 recipes with kalamata olive have it, 121.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[parsley](../ingredients/parsley.md)**: 3 of our 5 recipes with kalamata olive have it, 7.3 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 5 of our 5 recipes with kalamata olive have it, 6.7 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 3 of our 5 recipes with kalamata olive have it, 7.3 times as often as by chance
 - **[capers](../ingredients/capers.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[pepperoncini](../ingredients/pepperoncini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[hummus](../ingredients/hummus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

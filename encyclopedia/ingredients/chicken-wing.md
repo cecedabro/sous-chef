@@ -20,13 +20,10 @@ Section of a chicken. [Wikidata Q7196602](https://www.wikidata.org/wiki/Q7196602
 
 - **[hot sauce](../ingredients/hot-sauce.md)**: 8 of our 19 recipes with chicken wing have it, 52.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[cornmeal](../ingredients/cornmeal.md)**: 6 of our 19 recipes with chicken wing have it, 25.7 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 19 recipes with chicken wing have it, 15.9 times as often as by chance
-- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 19 recipes with chicken wing have it, 8.8 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 19 recipes with chicken wing have it, 6.9 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 19 recipes with chicken wing have it, 4.3 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 19 recipes with chicken wing have it, 3.9 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 4 of our 19 recipes with chicken wing have it, 3.9 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 19 recipes with chicken wing have it, 3.2 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 19 recipes with chicken wing have it, 15.9 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 19 recipes with chicken wing have it, 6.9 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 19 recipes with chicken wing have it, 8.8 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Cuisines that use it most

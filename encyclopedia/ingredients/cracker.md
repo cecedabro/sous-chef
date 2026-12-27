@@ -4,7 +4,7 @@
 
 ## What it is
 
-Food. [Wikipedia](https://en.wikipedia.org/wiki/Cracker_%28food%29) · [Nederlands](https://nl.wikipedia.org/wiki/Cracker_%28voedsel%29) · [Wikidata Q856330](https://www.wikidata.org/wiki/Q856330)
+[Wikipedia](https://en.wikipedia.org/wiki/Cracker_%28food%29) · [Nederlands](https://nl.wikipedia.org/wiki/Cracker_%28voedsel%29) · [Wikidata Q856330](https://www.wikidata.org/wiki/Q856330)
 
 ## Safety
 
@@ -12,8 +12,6 @@ Food. [Wikipedia](https://en.wikipedia.org/wiki/Cracker_%28food%29) · [Nederlan
 
 ## Goes with
 
-- **[potato](../ingredients/potato.md)**: 3 of our 10 recipes with cracker have it, 4.4 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 3 of our 10 recipes with cracker have it, 1.5 times as often as by chance
 - **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[cocktail sauce](../ingredients/cocktail-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

@@ -10,10 +10,6 @@ decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 - Dried mushroom: heated; natural toxins partly break down ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 
-## In spice mixes and flavour bases
-
-[Dashi](../mixes/w-dashi.md)
-
 ## Nutrition per 100 g
 
 Mushroom, dried (as-sold; same food).

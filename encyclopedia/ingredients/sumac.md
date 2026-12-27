@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of plants. Latin: *Rhus*. [Wikipedia](https://en.wikipedia.org/wiki/Sumac) · [Nederlands](https://nl.wikipedia.org/wiki/Sumak_%28geslacht%29) · [Wikidata Q157649](https://www.wikidata.org/wiki/Q157649)
+Latin: *Rhus*. [Wikipedia](https://en.wikipedia.org/wiki/Sumac) · [Nederlands](https://nl.wikipedia.org/wiki/Sumak_%28geslacht%29) · [Wikidata Q157649](https://www.wikidata.org/wiki/Q157649)
 
 ## Diet
 

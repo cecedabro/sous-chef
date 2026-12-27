@@ -7,10 +7,6 @@ Source: [Pesto](../../catalogue/mixes/pesto.md). A script picked the names from 
 ## Looks like
 
 - [Pistou](../mixes/w-pistou.md): shares basil, olive oil, pine nut, garlic
-- [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md): shares basil, olive oil, garlic
-- [Mrs. Dash](../mixes/w-mrs-dash.md): shares basil, garlic
-- [Chimichurri](../mixes/w-chimichurri.md): shares olive oil, garlic
-- [Fred Steak Marinade](../mixes/f-fred-steak-marinade.md): shares olive oil, garlic
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

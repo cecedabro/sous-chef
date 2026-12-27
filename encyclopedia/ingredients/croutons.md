@@ -21,7 +21,6 @@ decilitre: about 12.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 13 recipes with croutons have it, 10.5 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 13 recipes with croutons have it, 5.7 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with croutons have it, 3.1 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 4 of our 13 recipes with croutons have it, 1.6 times as often as by chance
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[anchovy paste](../ingredients/anchovy-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[anchovy](../ingredients/anchovy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

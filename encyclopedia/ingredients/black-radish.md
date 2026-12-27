@@ -4,7 +4,7 @@
 
 ## What it is
 
-Variety of plants. Latin: *Raphanus sativus var. niger*. [Wikipedia](https://en.wikipedia.org/wiki/Black_radish) · [Nederlands](https://nl.wikipedia.org/wiki/Rammenas) · [Wikidata Q159587](https://www.wikidata.org/wiki/Q159587)
+Latin: *Raphanus sativus var. niger*. [Wikipedia](https://en.wikipedia.org/wiki/Black_radish) · [Nederlands](https://nl.wikipedia.org/wiki/Rammenas) · [Wikidata Q159587](https://www.wikidata.org/wiki/Q159587)
 
 ## What it weighs
 

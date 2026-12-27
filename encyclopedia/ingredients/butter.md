@@ -30,18 +30,18 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[old gouda](../ingredients/old-gouda.md)**: 4 of our 1007 recipes with butter have it, 4.2 times as often as by chance
-- **[grits](../ingredients/grits.md)**: 4 of our 1007 recipes with butter have it, 4.2 times as often as by chance
-- **[candied ginger](../ingredients/candied-ginger.md)**: 4 of our 1007 recipes with butter have it, 4.2 times as often as by chance
-- **[pearl sugar](../ingredients/pearl-sugar.md)**: 3 of our 1007 recipes with butter have it, 4.2 times as often as by chance
-- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 1007 recipes with butter have it, 4.2 times as often as by chance
-- **[cake flour](../ingredients/cake-flour.md)**: 9 of our 1007 recipes with butter have it, 3.8 times as often as by chance
-- **[white chocolate](../ingredients/white-chocolate.md)**: 7 of our 1007 recipes with butter have it, 3.7 times as often as by chance
-- **[apricot jam](../ingredients/apricot-jam.md)**: 5 of our 1007 recipes with butter have it, 3.5 times as often as by chance
-- **[madeira](../ingredients/madeira.md)**: 4 of our 1007 recipes with butter have it, 3.4 times as often as by chance
-- **[eel](../ingredients/eel.md)**: 4 of our 1007 recipes with butter have it, 3.4 times as often as by chance
-- **[quark](../ingredients/quark.md)**: 7 of our 1007 recipes with butter have it, 3.3 times as often as by chance
-- **[rye flour](../ingredients/rye-flour.md)**: 3 of our 1007 recipes with butter have it, 3.2 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 431 of our 1007 recipes with butter have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 159 of our 1007 recipes with butter have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[milk](../ingredients/milk.md)**: 228 of our 1007 recipes with butter have it, 2.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[egg](../ingredients/egg.md)**: 367 of our 1007 recipes with butter have it, 1.9 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 92 of our 1007 recipes with butter have it, 2.6 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 36 of our 1007 recipes with butter have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 107 of our 1007 recipes with butter have it, 2.1 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 75 of our 1007 recipes with butter have it, 2.4 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 74 of our 1007 recipes with butter have it, 2.4 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 108 of our 1007 recipes with butter have it, 2.0 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 76 of our 1007 recipes with butter have it, 2.2 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 52 of our 1007 recipes with butter have it, 2.5 times as often as by chance
 - **[skim milk](../ingredients/skim-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## In spice mixes and flavour bases

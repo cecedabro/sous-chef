@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of fungus. Latin: *Pleurotus ostreatus*. [Wikipedia](https://en.wikipedia.org/wiki/Pleurotus_ostreatus) · [Nederlands](https://nl.wikipedia.org/wiki/Gewone_oesterzwam) · [Wikidata Q186451](https://www.wikidata.org/wiki/Q186451)
+Latin: *Pleurotus ostreatus*. [Wikipedia](https://en.wikipedia.org/wiki/Pleurotus_ostreatus) · [Nederlands](https://nl.wikipedia.org/wiki/Gewone_oesterzwam) · [Wikidata Q186451](https://www.wikidata.org/wiki/Q186451)
 
 ## What it weighs
 

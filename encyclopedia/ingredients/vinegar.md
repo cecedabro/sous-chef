@@ -17,21 +17,15 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[pickle](../ingredients/pickle.md)**: 5 of our 104 recipes with vinegar have it, 8.2 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: 11 of our 104 recipes with vinegar have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[lemon juice](../ingredients/lemon-juice.md)**: 20 of our 104 recipes with vinegar have it, 2.6 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 8 of our 104 recipes with vinegar have it, 4.9 times as often as by chance
-- **[sambal](../ingredients/sambal.md)**: 3 of our 104 recipes with vinegar have it, 3.9 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 5 of our 104 recipes with vinegar have it, 8.2 times as often as by chance
 - **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 104 recipes with vinegar have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[pork](../ingredients/pork.md)**: 4 of our 104 recipes with vinegar have it, 3.9 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 4 of our 104 recipes with vinegar have it, 3.7 times as often as by chance
-- **[allspice](../ingredients/allspice.md)**: 4 of our 104 recipes with vinegar have it, 3.3 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 4 of our 104 recipes with vinegar have it, 2.8 times as often as by chance
-- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 104 recipes with vinegar have it, 2.7 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 104 recipes with vinegar have it, 2.7 times as often as by chance
-- **[bread](../ingredients/bread.md)**: 3 of our 104 recipes with vinegar have it, 2.6 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 18 of our 104 recipes with vinegar have it, 2.0 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 24 of our 104 recipes with vinegar have it, 1.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 24 of our own recipes
 - **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 

@@ -29,18 +29,18 @@ tablespoon: about 22 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[quick oats](../ingredients/quick-oats.md)**: 3 of our 143 recipes with honey have it, 17.8 times as often as by chance
-- **[dried cranberry](../ingredients/dried-cranberry.md)**: 3 of our 143 recipes with honey have it, 14.8 times as often as by chance
-- **[dried apricot](../ingredients/dried-apricot.md)**: 3 of our 143 recipes with honey have it, 14.8 times as often as by chance
-- **[pork ribs](../ingredients/pork-ribs.md)**: 5 of our 143 recipes with honey have it, 13.5 times as often as by chance
-- **[pork loin](../ingredients/pork-loin.md)**: 8 of our 143 recipes with honey have it, 13.2 times as often as by chance
-- **[pork chop](../ingredients/pork-chop.md)**: 3 of our 143 recipes with honey have it, 11.1 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 27 of our 143 recipes with honey have it, 9.9 times as often as by chance
 - **[ice](../ingredients/ice.md)**: 16 of our 143 recipes with honey have it, 8.9 times as often as by chance
-- **[dried apple](../ingredients/dried-apple.md)**: 3 of our 143 recipes with honey have it, 8.9 times as often as by chance
-- **[cornbread](../ingredients/cornbread.md)**: 3 of our 143 recipes with honey have it, 8.9 times as often as by chance
-- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 143 recipes with honey have it, 8.9 times as often as by chance
-- **[apple cider](../ingredients/apple-cider.md)**: 3 of our 143 recipes with honey have it, 8.9 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 12 of our 143 recipes with honey have it, 8.5 times as often as by chance
+- **[pork loin](../ingredients/pork-loin.md)**: 8 of our 143 recipes with honey have it, 13.2 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 14 of our 143 recipes with honey have it, 5.0 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 16 of our 143 recipes with honey have it, 3.6 times as often as by chance
+- **[pork ribs](../ingredients/pork-ribs.md)**: 5 of our 143 recipes with honey have it, 13.5 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 9 of our 143 recipes with honey have it, 5.4 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 16 of our 143 recipes with honey have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 6 of our 143 recipes with honey have it, 6.8 times as often as by chance
+- **[quick oats](../ingredients/quick-oats.md)**: 3 of our 143 recipes with honey have it, 17.8 times as often as by chance
+- **[maple syrup](../ingredients/maple-syrup.md)**: 6 of our 143 recipes with honey have it, 6.4 times as often as by chance
 - **[coconut oil](../ingredients/coconut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[almond butter](../ingredients/almond-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[pork tenderloin](../ingredients/pork-tenderloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes

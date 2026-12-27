@@ -18,11 +18,8 @@ decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[celery](../ingredients/celery.md)**: 4 of our 11 recipes with fennel have it, 10.4 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 11 recipes with fennel have it, 6.2 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 11 recipes with fennel have it, 6.0 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 3 of our 11 recipes with fennel have it, 4.0 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 11 recipes with fennel have it, 3.7 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 11 recipes with fennel have it, 3.7 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 4 of our 11 recipes with fennel have it, 6.0 times as often as by chance
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes

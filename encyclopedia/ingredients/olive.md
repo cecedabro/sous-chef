@@ -23,9 +23,8 @@ Fruit of the olive tree. [Wikipedia](https://en.wikipedia.org/wiki/Olive) · [Wi
 
 - **[capers](../ingredients/capers.md)**: 4 of our 13 recipes with olive have it, 48.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[oregano](../ingredients/oregano.md)**: 4 of our 13 recipes with olive have it, 10.7 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 3 of our 13 recipes with olive have it, 8.7 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 5 of our 13 recipes with olive have it, 4.4 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 3 of our 13 recipes with olive have it, 3.4 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 3 of our 13 recipes with olive have it, 8.7 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with olive have it, 3.1 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cumin](../ingredients/cumin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes

@@ -17,9 +17,6 @@ Source: [Honey Bourbon Marinade](../../catalogue/recipes/h/honey-bourbon-marinad
 
 - [Honey Apple Marinade](../mixes/h-honey-apple-marinade.md): shares honey, salt, black pepper, apple cider vinegar
 - [Chicken Marinade](../mixes/c-chicken-marinade.md): shares honey, salt, black pepper, worcestershire sauce
-- [Merkén](../mixes/w-merken.md): shares salt, black pepper
-- [Balsamic Marinade](../mixes/b-balsamic-marinade.md): shares salt, black pepper
-- [Chile Lime Marinade](../mixes/c-chile-lime-marinade.md): shares honey, salt
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

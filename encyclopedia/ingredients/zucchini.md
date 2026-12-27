@@ -22,18 +22,18 @@ Edible summer squash, typically green in colour, vegetable. Latin: *Cucurbita pe
 
 ## Goes with
 
-- **[cherry tomato](../ingredients/cherry-tomato.md)**: 3 of our 32 recipes with zucchini have it, 39.7 times as often as by chance
 - **[eggplant](../ingredients/eggplant.md)**: 7 of our 32 recipes with zucchini have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[bell pepper](../ingredients/bell-pepper.md)**: 8 of our 32 recipes with zucchini have it, 12.0 times as often as by chance
-- **[chickpea](../ingredients/chickpea.md)**: 3 of our 32 recipes with zucchini have it, 11.7 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 32 recipes with zucchini have it, 8.8 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 3 of our 32 recipes with zucchini have it, 5.9 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 32 recipes with zucchini have it, 5.9 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 32 recipes with zucchini have it, 5.8 times as often as by chance
+- **[cherry tomato](../ingredients/cherry-tomato.md)**: 3 of our 32 recipes with zucchini have it, 39.7 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 11 of our 32 recipes with zucchini have it, 3.9 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 8 of our 32 recipes with zucchini have it, 4.1 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 6 of our 32 recipes with zucchini have it, 5.4 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 32 recipes with zucchini have it, 8.8 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 6 of our 32 recipes with zucchini have it, 5.1 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 32 recipes with zucchini have it, 5.0 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 32 recipes with zucchini have it, 4.8 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 32 recipes with zucchini have it, 5.8 times as often as by chance
+- **[chickpea](../ingredients/chickpea.md)**: 3 of our 32 recipes with zucchini have it, 11.7 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 32 recipes with zucchini have it, 5.9 times as often as by chance
 - **[yellow squash](../ingredients/yellow-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 
 ## In threes

@@ -6,11 +6,11 @@ Source: [Merkén](../../catalogue/mixes/merken.md). A script picked the names fr
 
 ## Looks like
 
-- [Lunumiris](../mixes/w-lunumiris.md): shares chili pepper, black pepper, salt
-- [Shichimi](../mixes/w-shichimi.md): shares chili pepper, black pepper
-- [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md): shares black pepper, coriander seed, salt
-- [Prime Rib Seasoning](../mixes/p-prime-rib-seasoning.md): shares black pepper, coriander seed, salt
-- [Seasoned Pepper](../mixes/s-seasoned-pepper.md): shares black pepper, coriander seed, salt
+- [Harissa](../mixes/w-harissa.md): shares chili pepper, black pepper, coriander seed
+- [Bafat](../mixes/w-bafat.md): shares chili pepper, black pepper, coriander seed
+- [Berbere](../mixes/w-berbere.md): shares chili pepper, coriander seed
+- [Kala masala](../mixes/w-kala-masala.md): shares chili pepper, coriander seed
+- [Meat Masala](../mixes/m-meat-masala.md): shares chili pepper, black pepper, coriander seed
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

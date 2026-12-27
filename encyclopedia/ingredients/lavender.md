@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of plants. Latin: *Lavandula*. [Wikipedia](https://en.wikipedia.org/wiki/Lavandula) · [Nederlands](https://nl.wikipedia.org/wiki/Lavendel) · [Wikidata Q171892](https://www.wikidata.org/wiki/Q171892)
+Latin: *Lavandula*. [Wikipedia](https://en.wikipedia.org/wiki/Lavandula) · [Nederlands](https://nl.wikipedia.org/wiki/Lavendel) · [Wikidata Q171892](https://www.wikidata.org/wiki/Q171892)
 
 ## Diet
 

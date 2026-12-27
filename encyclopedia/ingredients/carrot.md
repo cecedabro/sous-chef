@@ -27,18 +27,18 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[chicken carcass](../ingredients/chicken-carcass.md)**: 3 of our 257 recipes with carrot have it, 16.5 times as often as by chance
-- **[fried egg](../ingredients/fried-egg.md)**: 3 of our 257 recipes with carrot have it, 12.4 times as often as by chance
-- **[celeriac](../ingredients/celeriac.md)**: 8 of our 257 recipes with carrot have it, 12.0 times as often as by chance
-- **[turnip](../ingredients/turnip.md)**: 9 of our 257 recipes with carrot have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[parsnip](../ingredients/parsnip.md)**: 6 of our 257 recipes with carrot have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[celery](../ingredients/celery.md)**: 78 of our 257 recipes with carrot have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[cauliflower](../ingredients/cauliflower.md)**: 12 of our 257 recipes with carrot have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[mussel](../ingredients/mussel.md)**: 3 of our 257 recipes with carrot have it, 8.2 times as often as by chance
-- **[tomato juice](../ingredients/tomato-juice.md)**: 4 of our 257 recipes with carrot have it, 8.2 times as often as by chance
-- **[beef bone](../ingredients/beef-bone.md)**: 4 of our 257 recipes with carrot have it, 8.2 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 73 of our 257 recipes with carrot have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 50 of our 257 recipes with carrot have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[pea](../ingredients/pea.md)**: 26 of our 257 recipes with carrot have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[cabbage](../ingredients/cabbage.md)**: 21 of our 257 recipes with carrot have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[leek](../ingredients/leek.md)**: 29 of our 257 recipes with carrot have it, 7.1 times as often as by chance
+- **[cauliflower](../ingredients/cauliflower.md)**: 12 of our 257 recipes with carrot have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[turnip](../ingredients/turnip.md)**: 9 of our 257 recipes with carrot have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[green bean](../ingredients/green-bean.md)**: 12 of our 257 recipes with carrot have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[parsley](../ingredients/parsley.md)**: 55 of our 257 recipes with carrot have it, 2.6 times as often as by chance
+- **[parsnip](../ingredients/parsnip.md)**: 6 of our 257 recipes with carrot have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[beef stock](../ingredients/beef-stock.md)**: 19 of our 257 recipes with carrot have it, 5.4 times as often as by chance
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[pattypan squash](../ingredients/pattypan-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes

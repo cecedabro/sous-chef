@@ -26,9 +26,7 @@ Flat cut of beef. [Wikipedia](https://en.wikipedia.org/wiki/Beefsteak) · [Neder
 
 ## Goes with
 
-- **[rice](../ingredients/rice.md)**: 3 of our 17 recipes with beef steak have it, 4.2 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 8 of our 17 recipes with beef steak have it, 3.2 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 17 recipes with beef steak have it, 2.9 times as often as by chance
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[port](../ingredients/port.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

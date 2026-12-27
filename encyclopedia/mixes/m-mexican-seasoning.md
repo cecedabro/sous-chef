@@ -6,11 +6,11 @@ Source: [Mexican Seasoning](../../catalogue/recipes/m/mexican-seasoning.md).
 
 ## Looks like
 
+- [Niter kibbeh](../mixes/w-niter-kibbeh.md): shares cumin, basil, coriander seed, cinnamon
 - [Chili Mix](../mixes/c-chili-mix.md): shares chili powder, salt, cumin, cinnamon, black pepper
-- [Chaat masala](../mixes/w-chaat-masala.md): shares chili powder, salt, cumin, coriander seed, black pepper
-- [Awaze](../mixes/w-awaze.md): shares cumin, garlic, coriander seed, onion, cinnamon
 - [Dhana jiru](../mixes/w-dhana-jiru.md): shares cumin, coriander seed, cinnamon, black pepper
-- [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md): shares salt, garlic, coriander seed, black pepper
+- [Xawaash](../mixes/w-xawaash.md): shares cumin, coriander seed, cinnamon, black pepper
+- [Bafat](../mixes/w-bafat.md): shares cumin, coriander seed, cinnamon, black pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

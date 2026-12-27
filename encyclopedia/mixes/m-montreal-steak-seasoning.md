@@ -18,9 +18,9 @@ Source: [Montreal Steak Seasoning](../../catalogue/recipes/m/montreal-steak-seas
 
 - [Salmon Seasoning](../mixes/s-salmon-seasoning.md): shares garlic powder, salt, paprika, chile flakes, black pepper
 - [Seasoned Pepper](../mixes/s-seasoned-pepper.md): shares garlic powder, coriander seed, salt, black pepper
-- [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md): shares garlic powder, salt, paprika, black pepper
+- [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md): shares garlic powder, salt, paprika, chile flakes
+- [Poultry Shake](../mixes/p-poultry-shake.md): shares garlic powder, salt, paprika
 - [Grill Seasoning](../mixes/g-grill-seasoning.md): shares garlic powder, salt, paprika, chile flakes, black pepper
-- [Merkén](../mixes/w-merken.md): shares coriander seed, salt, black pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

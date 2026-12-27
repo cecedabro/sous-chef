@@ -17,18 +17,18 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[chipotle](../ingredients/chipotle.md)**: 3 of our 99 recipes with canned tomato have it, 25.7 times as often as by chance
-- **[italian sausage](../ingredients/italian-sausage.md)**: 4 of our 99 recipes with canned tomato have it, 21.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[salsa](../ingredients/salsa.md)**: 4 of our 99 recipes with canned tomato have it, 14.3 times as often as by chance
-- **[kale](../ingredients/kale.md)**: 4 of our 99 recipes with canned tomato have it, 14.3 times as often as by chance
 - **[black bean](../ingredients/black-bean.md)**: 8 of our 99 recipes with canned tomato have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[pecorino](../ingredients/pecorino.md)**: 3 of our 99 recipes with canned tomato have it, 14.3 times as often as by chance
-- **[turnip](../ingredients/turnip.md)**: 3 of our 99 recipes with canned tomato have it, 8.6 times as often as by chance
-- **[kidney bean](../ingredients/kidney-bean.md)**: 4 of our 99 recipes with canned tomato have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[italian seasoning](../ingredients/italian-seasoning.md)**: 4 of our 99 recipes with canned tomato have it, 8.6 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 15 of our 99 recipes with canned tomato have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[ground beef](../ingredients/ground-beef.md)**: 14 of our 99 recipes with canned tomato have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[chili powder](../ingredients/chili-powder.md)**: 9 of our 99 recipes with canned tomato have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[basil](../ingredients/basil.md)**: 13 of our 99 recipes with canned tomato have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[italian sausage](../ingredients/italian-sausage.md)**: 4 of our 99 recipes with canned tomato have it, 21.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cumin](../ingredients/cumin.md)**: 24 of our 99 recipes with canned tomato have it, 3.7 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 17 of our 99 recipes with canned tomato have it, 4.9 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 21 of our 99 recipes with canned tomato have it, 3.5 times as often as by chance
 - **[okra](../ingredients/okra.md)**: 5 of our 99 recipes with canned tomato have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[pasta](../ingredients/pasta.md)**: 6 of our 99 recipes with canned tomato have it, 6.8 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 13 of our 99 recipes with canned tomato have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[olive oil](../ingredients/olive-oil.md)**: 34 of our 99 recipes with canned tomato have it, 2.3 times as often as by chance
 - **[buffalo mozzarella](../ingredients/buffalo-mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[taco shell](../ingredients/taco-shell.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

@@ -29,18 +29,17 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
+- **[rice](../ingredients/rice.md)**: 8 of our 32 recipes with peanut have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[asafoetida](../ingredients/asafoetida.md)**: 6 of our 32 recipes with peanut have it, 29.4 times as often as by chance
 - **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 32 recipes with peanut have it, 16.6 times as often as by chance
-- **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 32 recipes with peanut have it, 9.7 times as often as by chance
-- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 32 recipes with peanut have it, 8.8 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 32 recipes with peanut have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 32 recipes with peanut have it, 6.6 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 8 of our 32 recipes with peanut have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[turmeric](../ingredients/turmeric.md)**: 5 of our 32 recipes with peanut have it, 4.5 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 15 of our 32 recipes with peanut have it, 2.6 times as often as by chance
+- **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 32 recipes with peanut have it, 9.7 times as often as by chance
 - **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 32 recipes with peanut have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[ginger](../ingredients/ginger.md)**: 5 of our 32 recipes with peanut have it, 3.6 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 4 of our 32 recipes with peanut have it, 3.2 times as often as by chance
+- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 32 recipes with peanut have it, 8.8 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 5 of our 32 recipes with peanut have it, 4.5 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 32 recipes with peanut have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cilantro](../ingredients/cilantro.md)**: 4 of our 32 recipes with peanut have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[thai chili](../ingredients/thai-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
@@ -50,8 +49,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[tamarind](../ingredients/tamarind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[rice vermicelli](../ingredients/rice-vermicelli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[yardlong bean](../ingredients/yardlong-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
-- **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 
 ## In threes

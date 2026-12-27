@@ -7,10 +7,10 @@ Source: [Pumpkin pie spice](../../catalogue/mixes/pumpkin-pie-spice.md). A scrip
 ## Looks like
 
 - [Mixed spice](../mixes/w-mixed-spice.md): shares cinnamon, nutmeg, ginger, cloves, allspice
-- [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md): shares cinnamon, nutmeg, cloves, allspice
 - [Quatre épices](../mixes/w-quatre-epices.md): shares cinnamon, nutmeg, ginger, cloves, allspice
-- [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md): shares cinnamon, nutmeg, cloves, allspice
+- [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md): shares cinnamon, nutmeg, cloves, allspice
 - [Sweetened Mulling Spice Mix](../mixes/s-sweetened-mulling-spice-mix.md): shares cinnamon, nutmeg, cloves, allspice
+- [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md): shares cinnamon, nutmeg, cloves, allspice
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

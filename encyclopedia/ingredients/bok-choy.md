@@ -16,7 +16,6 @@ Subspecies of plant. Latin: *Brassica rapa subsp. chinensis*. [Wikipedia](https:
 - **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 6 recipes with bok choy have it, 73.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 6 recipes with bok choy have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[rice](../ingredients/rice.md)**: 3 of our 6 recipes with bok choy have it, 12.0 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 6 recipes with bok choy have it, 2.8 times as often as by chance
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes

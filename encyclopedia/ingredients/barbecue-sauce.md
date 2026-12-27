@@ -24,13 +24,8 @@ decilitre: about 113 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 - **[chili powder](../ingredients/chili-powder.md)**: 4 of our 16 recipes with barbecue sauce have it, 22.1 times as often as by chance
 - **[lettuce](../ingredients/lettuce.md)**: 3 of our 16 recipes with barbecue sauce have it, 20.4 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 3 of our 16 recipes with barbecue sauce have it, 11.9 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 4 of our 16 recipes with barbecue sauce have it, 9.5 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 16 recipes with barbecue sauce have it, 5.4 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 16 recipes with barbecue sauce have it, 3.7 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 16 recipes with barbecue sauce have it, 3.5 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 16 recipes with barbecue sauce have it, 2.1 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 16 recipes with barbecue sauce have it, 2.1 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 16 recipes with barbecue sauce have it, 11.9 times as often as by chance
 - **[pork ribs](../ingredients/pork-ribs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[barbecue rub](../ingredients/barbecue-rub.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

@@ -17,18 +17,16 @@ piece: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[yam](../ingredients/yam.md)**: 3 of our 34 recipes with sweet potato have it, 28.8 times as often as by chance
-- **[orange zest](../ingredients/orange-zest.md)**: 3 of our 34 recipes with sweet potato have it, 15.0 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 7 of our 34 recipes with sweet potato have it, 14.5 times as often as by chance
+- **[yam](../ingredients/yam.md)**: 3 of our 34 recipes with sweet potato have it, 28.8 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 34 recipes with sweet potato have it, 3.6 times as often as by chance
+- **[orange zest](../ingredients/orange-zest.md)**: 3 of our 34 recipes with sweet potato have it, 15.0 times as often as by chance
 - **[okra](../ingredients/okra.md)**: 3 of our 34 recipes with sweet potato have it, 13.9 times as often as by chance
 - **[orange juice](../ingredients/orange-juice.md)**: 3 of our 34 recipes with sweet potato have it, 12.9 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 7 of our 34 recipes with sweet potato have it, 3.7 times as often as by chance
 - **[eggplant](../ingredients/eggplant.md)**: 3 of our 34 recipes with sweet potato have it, 8.9 times as often as by chance
 - **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 34 recipes with sweet potato have it, 7.5 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 34 recipes with sweet potato have it, 4.7 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 34 recipes with sweet potato have it, 3.8 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 7 of our 34 recipes with sweet potato have it, 3.7 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 34 recipes with sweet potato have it, 3.6 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 34 recipes with sweet potato have it, 3.5 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 34 recipes with sweet potato have it, 3.4 times as often as by chance
 - **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## In threes

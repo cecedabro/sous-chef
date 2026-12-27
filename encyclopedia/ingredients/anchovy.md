@@ -29,6 +29,10 @@ Family of fishes. Latin: *Engraulidae*. [Wikipedia](https://en.wikipedia.org/wik
 - **[croutons](../ingredients/croutons.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## In spice mixes and flavour bases
+
+[Dashi](../mixes/w-dashi.md)
+
 ## Choosing and keeping
 
 Selection of fresh anchovies is much like any other finned fish. It should be shiny, moist, and firm, with no fishy smell. Cured anchovies should still be meaty, with a very savory flavor—over-cured anchovies tend to get a metallic flavor and grainy texture.

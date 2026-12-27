@@ -17,9 +17,9 @@ Source: [Country Roast Chicken Seasoning](../../catalogue/recipes/c/country-roas
 
 - [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md): shares paprika, salt, rosemary, thyme, chipotle powder
 - [Spice Rub](../mixes/s-spice-rub.md): shares paprika, salt, rosemary, chipotle powder
+- [Barbecue Rub](../mixes/b-barbecue-rub.md): shares paprika, salt, rosemary, chipotle powder
 - [Poultry Shake](../mixes/p-poultry-shake.md): shares paprika, salt, lemon pepper
 - [Sharena sol](../mixes/w-sharena-sol.md): shares paprika, salt, thyme
-- [Barbecue Rub](../mixes/b-barbecue-rub.md): shares paprika, salt, rosemary, chipotle powder
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

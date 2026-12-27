@@ -7,13 +7,13 @@ Counted in our own 186 open recipes, so this shows what those cooks do, not a wh
 - [curry leaf](../ingredients/curry-leaf.md): in 26 recipes, 19 times as often as in all recipes
 - [garam masala](../ingredients/garam-masala.md): in 26 recipes, 17 times as often as in all recipes
 - [chaat masala](../ingredients/chaat-masala.md): in 3 recipes, 17 times as often as in all recipes
-- [black cardamom](../ingredients/black-cardamom.md): in 3 recipes, 17 times as often as in all recipes
 - [asafoetida](../ingredients/asafoetida.md): in 19 recipes, 16 times as often as in all recipes
 - [fenugreek leaf](../ingredients/fenugreek-leaf.md): in 4 recipes, 15 times as often as in all recipes
 - [mustard seed](../ingredients/mustard-seed.md): in 27 recipes, 14 times as often as in all recipes
+- [black cardamom](../ingredients/black-cardamom.md): in 3 recipes, 14 times as often as in all recipes
 - [chile powder](../ingredients/chile-powder.md): in 48 recipes, 13 times as often as in all recipes
 - [fenugreek](../ingredients/fenugreek.md): in 7 recipes, 11 times as often as in all recipes
-- [cardamom](../ingredients/cardamom.md): in 33 recipes, 10 times as often as in all recipes
+- [cardamom](../ingredients/cardamom.md): in 34 recipes, 10 times as often as in all recipes
 - [turmeric](../ingredients/turmeric.md): in 57 recipes, 9 times as often as in all recipes
 - [rosewater](../ingredients/rosewater.md): in 5 recipes, 8 times as often as in all recipes
 

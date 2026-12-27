@@ -22,17 +22,17 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[pistachio](../ingredients/pistachio.md)**: 12 of our 57 recipes with almond have it, 47.0 times as often as by chance
-- **[sultana](../ingredients/sultana.md)**: 3 of our 57 recipes with almond have it, 37.2 times as often as by chance
 - **[cashew](../ingredients/cashew.md)**: 7 of our 57 recipes with almond have it, 21.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[date](../ingredients/date.md)**: 5 of our 57 recipes with almond have it, 19.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[currant](../ingredients/currant.md)**: 5 of our 57 recipes with almond have it, 16.2 times as often as by chance
-- **[rosewater](../ingredients/rosewater.md)**: 3 of our 57 recipes with almond have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[brandy](../ingredients/brandy.md)**: 3 of our 57 recipes with almond have it, 9.7 times as often as by chance
-- **[ghee](../ingredients/ghee.md)**: 8 of our 57 recipes with almond have it, 9.2 times as often as by chance
-- **[maple syrup](../ingredients/maple-syrup.md)**: 3 of our 57 recipes with almond have it, 8.0 times as often as by chance
-- **[saffron](../ingredients/saffron.md)**: 3 of our 57 recipes with almond have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[cardamom](../ingredients/cardamom.md)**: 7 of our 57 recipes with almond have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[raisin](../ingredients/raisin.md)**: 10 of our 57 recipes with almond have it, 7.0 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 6 of our 57 recipes with almond have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[rosewater](../ingredients/rosewater.md)**: 3 of our 57 recipes with almond have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ghee](../ingredients/ghee.md)**: 8 of our 57 recipes with almond have it, 9.2 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 5 of our 57 recipes with almond have it, 16.2 times as often as by chance
+- **[sultana](../ingredients/sultana.md)**: 3 of our 57 recipes with almond have it, 37.2 times as often as by chance
+- **[saffron](../ingredients/saffron.md)**: 3 of our 57 recipes with almond have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[milk](../ingredients/milk.md)**: 16 of our 57 recipes with almond have it, 2.5 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 13 of our 57 recipes with almond have it, 2.8 times as often as by chance
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -48,11 +48,11 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## In threes
 
 - [almond](../ingredients/almond.md) + [cardamom](../ingredients/cardamom.md) + [cashew](../ingredients/cashew.md): 3 recipes
+- [almond](../ingredients/almond.md) + [cardamom](../ingredients/cardamom.md) + [pistachio](../ingredients/pistachio.md): 3 recipes
 - [almond](../ingredients/almond.md) + [cashew](../ingredients/cashew.md) + [pistachio](../ingredients/pistachio.md): 3 recipes
 - [almond](../ingredients/almond.md) + [cashew](../ingredients/cashew.md) + [raisin](../ingredients/raisin.md): 3 recipes
 - [almond](../ingredients/almond.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 3 recipes
 - [almond](../ingredients/almond.md) + [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md): 3 recipes
-- [almond](../ingredients/almond.md) + [cinnamon](../ingredients/cinnamon.md) + [pistachio](../ingredients/pistachio.md): 3 recipes
 
 ## Choosing and keeping
 
@@ -123,8 +123,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Marsepein](../../catalogue/recipes/nl/marsepein.md)
 - [Almond-Cowitch Matcha Smoothie](../../catalogue/recipes/a/almond-cowitch-matcha-smoothie.md)
 - [Almond Milk I](../../catalogue/recipes/a/almond-milk-i.md)
-- [Kulfi (South Asian Frozen Custard)](../../catalogue/recipes/k/kulfi-south-asian-frozen-custard.md)
 - [Nutty Brownie Bars](../../catalogue/recipes/n/nutty-brownie-bars.md)
+- [Sharbat bil Loz](../../catalogue/recipes/s/sharbat-bil-loz.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

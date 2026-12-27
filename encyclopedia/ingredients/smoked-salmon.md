@@ -26,7 +26,6 @@ Smoked food. [Wikipedia](https://en.wikipedia.org/wiki/Smoked_salmon) · [Wikida
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 3 of our 8 recipes with smoked salmon have it, 1.9 times as often as by chance
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes

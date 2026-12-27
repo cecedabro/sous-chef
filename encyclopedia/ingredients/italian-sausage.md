@@ -28,8 +28,8 @@ slice: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 - **[parmesan](../ingredients/parmesan.md)**: 7 of our 8 recipes with italian sausage have it, 33.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 8 recipes with italian sausage have it, 21.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[basil](../ingredients/basil.md)**: 3 of our 8 recipes with italian sausage have it, 14.2 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 8 recipes with italian sausage have it, 13.5 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 3 of our 8 recipes with italian sausage have it, 14.2 times as often as by chance
 - **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[broccoli rabe](../ingredients/broccoli-rabe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[pizza sauce](../ingredients/pizza-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes

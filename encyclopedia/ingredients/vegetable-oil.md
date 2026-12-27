@@ -25,23 +25,22 @@ decilitre: about 92 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 ## Goes with
 
-- **[buckwheat](../ingredients/buckwheat.md)**: 3 of our 763 recipes with vegetable oil have it, 5.6 times as often as by chance
-- **[chana dal](../ingredients/chana-dal.md)**: 8 of our 763 recipes with vegetable oil have it, 5.6 times as often as by chance
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 6 of our 763 recipes with vegetable oil have it, 4.8 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 47 of our 763 recipes with vegetable oil have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[turmeric](../ingredients/turmeric.md)**: 67 of our 763 recipes with vegetable oil have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 68 of our 763 recipes with vegetable oil have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[tomato](../ingredients/tomato.md)**: 140 of our 763 recipes with vegetable oil have it, 2.1 times as often as by chance
 - **[curry leaf](../ingredients/curry-leaf.md)**: 27 of our 763 recipes with vegetable oil have it, 4.7 times as often as by chance
-- **[mung bean](../ingredients/mung-bean.md)**: 4 of our 763 recipes with vegetable oil have it, 4.4 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 95 of our 763 recipes with vegetable oil have it, 2.2 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 100 of our 763 recipes with vegetable oil have it, 2.0 times as often as by chance
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 11 of our 763 recipes with vegetable oil have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[ground chicken](../ingredients/ground-chicken.md)**: 3 of our 763 recipes with vegetable oil have it, 4.2 times as often as by chance
-- **[fresh turmeric](../ingredients/fresh-turmeric.md)**: 3 of our 763 recipes with vegetable oil have it, 4.2 times as often as by chance
-- **[black cardamom](../ingredients/black-cardamom.md)**: 3 of our 763 recipes with vegetable oil have it, 4.2 times as often as by chance
-- **[asafoetida](../ingredients/asafoetida.md)**: 19 of our 763 recipes with vegetable oil have it, 3.9 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 19 of our 763 recipes with vegetable oil have it, 3.8 times as often as by chance
-- **[corn tortilla](../ingredients/corn-tortilla.md)**: 8 of our 763 recipes with vegetable oil have it, 3.7 times as often as by chance
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 42 of our 763 recipes with vegetable oil have it, 2.8 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 41 of our 763 recipes with vegetable oil have it, 2.8 times as often as by chance
+- **[garam masala](../ingredients/garam-masala.md)**: 18 of our 763 recipes with vegetable oil have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[baking powder](../ingredients/baking-powder.md)**: 78 of our 763 recipes with vegetable oil have it, 1.9 times as often as by chance
 - **[spelt flour](../ingredients/spelt-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[black lentil](../ingredients/black-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 3 of our own recipes
-- **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 24 of our own recipes
 - **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In spice mixes and flavour bases

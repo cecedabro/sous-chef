@@ -4,7 +4,7 @@
 
 ## What it is
 
-Variety of plants. Latin: *Brassica oleracea var. capitata*. [Wikipedia](https://en.wikipedia.org/wiki/Cabbage) · [Wikidata Q35051](https://www.wikidata.org/wiki/Q35051)
+Latin: *Brassica oleracea var. capitata*. [Wikipedia](https://en.wikipedia.org/wiki/Cabbage) · [Wikidata Q35051](https://www.wikidata.org/wiki/Q35051)
 
 ## What it weighs
 
@@ -17,18 +17,18 @@ piece: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[gochujang](../ingredients/gochujang.md)**: 3 of our 46 recipes with cabbage have it, 55.3 times as often as by chance
-- **[bonito flakes](../ingredients/bonito-flakes.md)**: 3 of our 46 recipes with cabbage have it, 55.3 times as often as by chance
-- **[beetroot](../ingredients/beetroot.md)**: 4 of our 46 recipes with cabbage have it, 24.6 times as often as by chance
-- **[tabasco](../ingredients/tabasco.md)**: 3 of our 46 recipes with cabbage have it, 16.3 times as often as by chance
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 46 recipes with cabbage have it, 16.3 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 46 recipes with cabbage have it, 15.9 times as often as by chance
-- **[sunflower oil](../ingredients/sunflower-oil.md)**: 3 of our 46 recipes with cabbage have it, 12.6 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 4 of our 46 recipes with cabbage have it, 9.5 times as often as by chance
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: 4 of our 46 recipes with cabbage have it, 8.6 times as often as by chance
-- **[green bean](../ingredients/green-bean.md)**: 3 of our 46 recipes with cabbage have it, 8.4 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 21 of our 46 recipes with cabbage have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 46 recipes with cabbage have it, 7.5 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 16 of our 46 recipes with cabbage have it, 5.1 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 8 of our 46 recipes with cabbage have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[spring onion](../ingredients/spring-onion.md)**: 10 of our 46 recipes with cabbage have it, 6.3 times as often as by chance
+- **[bonito flakes](../ingredients/bonito-flakes.md)**: 3 of our 46 recipes with cabbage have it, 55.3 times as often as by chance
+- **[gochujang](../ingredients/gochujang.md)**: 3 of our 46 recipes with cabbage have it, 55.3 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 46 recipes with cabbage have it, 15.9 times as often as by chance
+- **[beetroot](../ingredients/beetroot.md)**: 4 of our 46 recipes with cabbage have it, 24.6 times as often as by chance
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 46 recipes with cabbage have it, 16.3 times as often as by chance
+- **[tabasco](../ingredients/tabasco.md)**: 3 of our 46 recipes with cabbage have it, 16.3 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 6 of our 46 recipes with cabbage have it, 5.6 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 4 of our 46 recipes with cabbage have it, 9.5 times as often as by chance
 - **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 2 of our own recipes
 - **[corned beef](../ingredients/corned-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

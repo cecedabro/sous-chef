@@ -6,11 +6,11 @@ Source: [Chili Powder II](../../catalogue/recipes/c/chili-powder-ii.md).
 
 ## Looks like
 
-- [Kala masala](../mixes/w-kala-masala.md): shares chili pepper, cumin, coriander seed, cloves
 - [Bafat](../mixes/w-bafat.md): shares chili pepper, cumin, coriander seed, cloves
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cumin, coriander seed, allspice, cloves
-- [Chili Powder I](../mixes/c-chili-powder-i.md): shares ancho chile, cumin, oregano
+- [Kala masala](../mixes/w-kala-masala.md): shares chili pepper, cumin, coriander seed, cloves
 - [Meat Masala](../mixes/m-meat-masala.md): shares chili pepper, cumin, coriander seed, cloves
+- [Recado rojo](../mixes/w-recado-rojo.md): shares cumin, allspice, cloves, oregano
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

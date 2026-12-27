@@ -8,8 +8,8 @@ Source: [Khmeli suneli](../../catalogue/mixes/khmeli-suneli.md). A script picked
 
 - [Svan salt](../mixes/w-svan-salt.md): shares coriander seed, dill, blue fenugreek, marigold
 - [Bouquet garni](../mixes/w-bouquet-garni.md): shares basil, parsley, savory, bay leaf
-- [Herbes de Provence](../mixes/w-herbes-de-provence.md): shares basil, savory, bay leaf
 - [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md): shares coriander seed, celery seed, dill, parsley
+- [Herbes de Provence](../mixes/w-herbes-de-provence.md): shares basil, savory, bay leaf
 - [Ajika](../mixes/w-ajika.md): shares coriander seed, blue fenugreek
 
 ---

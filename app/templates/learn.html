@@ -2,14 +2,15 @@
 {% block main %}
 <h1>Learn</h1>
 <form class="row" action="/learn"><div class="grow"><input name="q" data-suggest autocomplete="off" aria-label="Search" placeholder="prei, curry, frying"></div><button class="main">Search</button></form>
-{% if today %}<a class="card hero" href="/learn/ingredients/{{ today }}"><div><p class="soft">Today</p><p class="display first">{{ names[today] }}</p><p class="soft">{{ (k.identity(today).description or '')|capitalize }}</p></div>{{ pic(today, lazy=False) }}</a>{% endif %}
+{% if today %}<a class="card hero" href="/learn/ingredients/{{ today }}"><div><p class="soft">Today</p><p class="display first">{{ names[today] }}</p><p class="soft">{{ text }}</p>{% if three %}<p>Try <b>{{ three|map('name_of')|join(' + ') }}</b></p>{% endif %}</div>{{ pic(today, lazy=False) }}</a>{% endif %}
 <h2>Ingredients</h2>
 <div class="tiles">{% for g, face in groups.items() %}<a class="tile" href="/learn?kind=ingredients&group={{ g|urlencode }}">{{ pic(face) }}<b class="first">{{ g }}</b><small>{{ group_size[g] }}</small></a>{% endfor %}</div>
 <h2>More</h2>
 <div class="rows">
-{% for x, about in (('mixes', 'Which spices belong together: garam masala, berbere, za’atar'), ('cuisines', 'What makes a kitchen Thai, French or Mexican'), ('methods', 'What frying, steaming and resting do'), ('wild', 'Weeds and herbs you can pick, and what they are mistaken for'), ('articles', 'Techniques, guides and tools from the open cookbook')) %}
+{% for x, about in (('mixes', 'Which spices belong together: garam masala, berbere, za’atar'), ('cuisines', 'What makes a kitchen Thai, French or Mexican'), ('lessons', 'Small things that make you cook better, each with where we read it'), ('methods', 'What frying, steaming and resting do'), ('wild', 'Weeds and herbs you can pick, and what they are mistaken for'), ('articles', 'Techniques, guides and tools from the open cookbook')) %}
 <a href="/learn?kind={{ x }}"><span><b>{{ kinds[x] }}</b><br><small>{{ about }}</small></span><small>{{ sizes[x] }}</small></a>
 {% endfor %}
+<a href="/learn/taste"><span><b>Taste</b><br><small>Make it deeper, fresher or rounder: what is strongest in what</small></span><small>6</small></a>
 <a href="/sources"><span><b>Sources</b><br><small>Where all of this comes from</small></span><small>{{ k.cards|length }}</small></a>
 </div>
 {% endblock %}

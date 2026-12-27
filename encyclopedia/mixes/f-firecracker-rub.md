@@ -18,10 +18,10 @@ Source: [Firecracker Rub](../../catalogue/recipes/f/firecracker-rub.md).
 ## Looks like
 
 - [Rib Rub](../mixes/r-rib-rub.md): shares smoked paprika, salt, cayenne pepper, brown sugar, garlic powder, rosemary
-- [Grill Seasoning](../mixes/g-grill-seasoning.md): shares smoked paprika, salt, cayenne pepper, black pepper, brown sugar, garlic powder, rosemary
 - [Steak Rub](../mixes/s-steak-rub.md): shares smoked paprika, cayenne pepper, black pepper, coriander seed, garlic powder
+- [Grill Seasoning](../mixes/g-grill-seasoning.md): shares smoked paprika, salt, cayenne pepper, black pepper, brown sugar, garlic powder, rosemary
 - [Chop Rub](../mixes/c-chop-rub.md): shares smoked paprika, salt, black pepper, brown sugar, garlic powder, rosemary
-- [Spice Rub](../mixes/s-spice-rub.md): shares salt, cayenne pepper, black pepper, brown sugar, rosemary
+- [Barbecue Rub](../mixes/b-barbecue-rub.md): shares salt, cayenne pepper, brown sugar, garlic powder, rosemary
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

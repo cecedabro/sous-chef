@@ -6,11 +6,8 @@ Source: [Persillade](../../catalogue/mixes/persillade.md). A script picked the n
 
 ## Looks like
 
-- [Gremolata](../mixes/w-gremolata.md): shares parsley, garlic
-- [Adobo](../mixes/w-adobo.md): shares garlic, vinegar
 - [Epis](../mixes/w-epis.md): shares parsley, garlic, vinegar
-- [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md): shares garlic, vegetable oil
-- [Chimichurri](../mixes/w-chimichurri.md): shares parsley, garlic
+- [Chermoula](../mixes/w-chermoula.md): shares parsley, garlic, vegetable oil, vinegar
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

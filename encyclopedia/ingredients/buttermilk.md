@@ -30,17 +30,12 @@ decilitre: about 102 g ([Swiss Food Composition Database 7.1](../../data/sources
 ## Goes with
 
 - **[baking soda](../ingredients/baking-soda.md)**: 24 of our 45 recipes with buttermilk have it, 17.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 45 recipes with buttermilk have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[baking powder](../ingredients/baking-powder.md)**: 16 of our 45 recipes with buttermilk have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 45 recipes with buttermilk have it, 5.0 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 13 of our 45 recipes with buttermilk have it, 4.5 times as often as by chance
-- **[ground ginger](../ingredients/ground-ginger.md)**: 3 of our 45 recipes with buttermilk have it, 4.0 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 32 of our 45 recipes with buttermilk have it, 3.6 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 13 of our 45 recipes with buttermilk have it, 4.5 times as often as by chance
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 45 recipes with buttermilk have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[milk](../ingredients/milk.md)**: 15 of our 45 recipes with buttermilk have it, 3.0 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 20 of our 45 recipes with buttermilk have it, 2.3 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 45 recipes with buttermilk have it, 2.1 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 45 recipes with buttermilk have it, 2.0 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 3 of our 45 recipes with buttermilk have it, 1.9 times as often as by chance
 - **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

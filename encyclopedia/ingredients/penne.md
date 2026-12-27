@@ -22,7 +22,6 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 6 recipes with penne have it, 3.3 times as often as by chance
 - **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[ricotta salata](../ingredients/ricotta-salata.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[alfredo sauce](../ingredients/alfredo-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

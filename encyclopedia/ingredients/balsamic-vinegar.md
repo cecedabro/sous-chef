@@ -21,13 +21,10 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
+- **[olive oil](../ingredients/olive-oil.md)**: 17 of our 28 recipes with balsamic vinegar have it, 4.1 times as often as by chance
 - **[red wine](../ingredients/red-wine.md)**: 3 of our 28 recipes with balsamic vinegar have it, 7.8 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 4 of our 28 recipes with balsamic vinegar have it, 5.4 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 4 of our 28 recipes with balsamic vinegar have it, 5.0 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 3 of our 28 recipes with balsamic vinegar have it, 4.2 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 17 of our 28 recipes with balsamic vinegar have it, 4.1 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 28 recipes with balsamic vinegar have it, 2.7 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 4 of our 28 recipes with balsamic vinegar have it, 1.6 times as often as by chance
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[radicchio](../ingredients/radicchio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 

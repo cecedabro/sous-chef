@@ -18,17 +18,17 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Goes with
 
 - **[onion powder](../ingredients/onion-powder.md)**: 20 of our 113 recipes with garlic powder have it, 28.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.74)
-- **[hickory smoke powder](../ingredients/hickory-smoke-powder.md)**: 3 of our 113 recipes with garlic powder have it, 18.8 times as often as by chance
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 6 of our 113 recipes with garlic powder have it, 18.8 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 7 of our 113 recipes with garlic powder have it, 15.4 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 113 recipes with garlic powder have it, 13.8 times as often as by chance
-- **[celery seed](../ingredients/celery-seed.md)**: 3 of our 113 recipes with garlic powder have it, 10.2 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 10 of our 113 recipes with garlic powder have it, 7.8 times as often as by chance
-- **[italian seasoning](../ingredients/italian-seasoning.md)**: 4 of our 113 recipes with garlic powder have it, 7.5 times as often as by chance
-- **[chile flakes](../ingredients/chile-flakes.md)**: 11 of our 113 recipes with garlic powder have it, 7.0 times as often as by chance
-- **[savory](../ingredients/savory.md)**: 3 of our 113 recipes with garlic powder have it, 6.6 times as often as by chance
-- **[sage](../ingredients/sage.md)**: 3 of our 113 recipes with garlic powder have it, 6.3 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 38 of our 113 recipes with garlic powder have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[paprika](../ingredients/paprika.md)**: 26 of our 113 recipes with garlic powder have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 113 recipes with garlic powder have it, 13.8 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 18 of our 113 recipes with garlic powder have it, 6.2 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 12 of our 113 recipes with garlic powder have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 7 of our 113 recipes with garlic powder have it, 15.4 times as often as by chance
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 6 of our 113 recipes with garlic powder have it, 18.8 times as often as by chance
+- **[chile flakes](../ingredients/chile-flakes.md)**: 11 of our 113 recipes with garlic powder have it, 7.0 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 10 of our 113 recipes with garlic powder have it, 7.8 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 12 of our 113 recipes with garlic powder have it, 5.6 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 12 of our 113 recipes with garlic powder have it, 4.0 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[pork shoulder](../ingredients/pork-shoulder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes

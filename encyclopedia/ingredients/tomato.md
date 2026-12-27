@@ -25,18 +25,18 @@ piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 370 recipes with tomato have it, 11.5 times as often as by chance
-- **[chorizo](../ingredients/chorizo.md)**: 6 of our 370 recipes with tomato have it, 7.6 times as often as by chance
-- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 370 recipes with tomato have it, 6.9 times as often as by chance
-- **[broad bean](../ingredients/broad-bean.md)**: 4 of our 370 recipes with tomato have it, 6.5 times as often as by chance
-- **[bean](../ingredients/bean.md)**: 15 of our 370 recipes with tomato have it, 5.9 times as often as by chance
-- **[bulgur](../ingredients/bulgur.md)**: 4 of our 370 recipes with tomato have it, 5.7 times as often as by chance
-- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: 3 of our 370 recipes with tomato have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[injera](../ingredients/injera.md)**: 3 of our 370 recipes with tomato have it, 5.7 times as often as by chance
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 370 recipes with tomato have it, 5.7 times as often as by chance
-- **[couscous](../ingredients/couscous.md)**: 3 of our 370 recipes with tomato have it, 5.7 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 76 of our 370 recipes with tomato have it, 3.6 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 140 of our 370 recipes with tomato have it, 2.1 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 45 of our 370 recipes with tomato have it, 4.5 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 33 of our 370 recipes with tomato have it, 5.6 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 11 of our 370 recipes with tomato have it, 5.3 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 37 of our 370 recipes with tomato have it, 4.8 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 17 of our 370 recipes with tomato have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cumin](../ingredients/cumin.md)**: 67 of our 370 recipes with tomato have it, 2.8 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 59 of our 370 recipes with tomato have it, 3.0 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 45 of our 370 recipes with tomato have it, 3.5 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 72 of our 370 recipes with tomato have it, 2.4 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 44 of our 370 recipes with tomato have it, 3.0 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 32 of our 370 recipes with tomato have it, 3.7 times as often as by chance
 
 ## In threes
 

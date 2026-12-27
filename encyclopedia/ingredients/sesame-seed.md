@@ -17,18 +17,16 @@ Seed of Sesamum indicum. [Wikidata Q12000036](https://www.wikidata.org/wiki/Q120
 
 ## Goes with
 
-- **[nigella](../ingredients/nigella.md)**: 3 of our 41 recipes with sesame seed have it, 62.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[sesame oil](../ingredients/sesame-oil.md)**: 8 of our 41 recipes with sesame seed have it, 25.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 5 of our 41 recipes with sesame seed have it, 19.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[peanut](../ingredients/peanut.md)**: 3 of our 41 recipes with sesame seed have it, 9.7 times as often as by chance
-- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 41 recipes with sesame seed have it, 9.7 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 41 recipes with sesame seed have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 41 recipes with sesame seed have it, 6.1 times as often as by chance
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 5 of our 41 recipes with sesame seed have it, 19.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[nigella](../ingredients/nigella.md)**: 3 of our 41 recipes with sesame seed have it, 62.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 19 of our 41 recipes with sesame seed have it, 2.6 times as often as by chance
+- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 41 recipes with sesame seed have it, 9.7 times as often as by chance
+- **[peanut](../ingredients/peanut.md)**: 3 of our 41 recipes with sesame seed have it, 9.7 times as often as by chance
 - **[dry yeast](../ingredients/dry-yeast.md)**: 4 of our 41 recipes with sesame seed have it, 5.5 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 3 of our 41 recipes with sesame seed have it, 5.4 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 3 of our 41 recipes with sesame seed have it, 5.3 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: 4 of our 41 recipes with sesame seed have it, 5.0 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 5 of our 41 recipes with sesame seed have it, 3.6 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 41 recipes with sesame seed have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes

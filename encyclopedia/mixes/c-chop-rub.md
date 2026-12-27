@@ -18,11 +18,11 @@ Source: [Chop Rub](../../catalogue/recipes/c/chop-rub.md).
 
 ## Looks like
 
+- [Barbecue Rub](../mixes/b-barbecue-rub.md): shares salt, brown sugar, lemon zest, rosemary, garlic powder, chipotle powder
 - [Firecracker Rub](../mixes/f-firecracker-rub.md): shares smoked paprika, salt, brown sugar, black pepper, rosemary, garlic powder
 - [Spice Rub](../mixes/s-spice-rub.md): shares salt, brown sugar, lemon zest, black pepper, rosemary, chipotle powder
-- [Barbecue Rub](../mixes/b-barbecue-rub.md): shares salt, brown sugar, lemon zest, rosemary, garlic powder, chipotle powder
-- [Grill Seasoning](../mixes/g-grill-seasoning.md): shares smoked paprika, salt, brown sugar, black pepper, rosemary, garlic powder
 - [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md): shares salt, brown sugar, lemon zest, rosemary, chipotle powder
+- [Rib Rub](../mixes/r-rib-rub.md): shares smoked paprika, salt, brown sugar, rosemary, garlic powder
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

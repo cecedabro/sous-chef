@@ -4,7 +4,7 @@
 
 ## What it is
 
-Group of plants. Latin: *Pisum sativum Macrocarpon Group*. [Wikipedia](https://en.wikipedia.org/wiki/Snap_pea) · [Nederlands](https://nl.wikipedia.org/wiki/Sugarsnap) · [Wikidata Q12097128](https://www.wikidata.org/wiki/Q12097128)
+Latin: *Pisum sativum Macrocarpon Group*. [Wikipedia](https://en.wikipedia.org/wiki/Snap_pea) · [Nederlands](https://nl.wikipedia.org/wiki/Sugarsnap) · [Wikidata Q12097128](https://www.wikidata.org/wiki/Q12097128)
 
 ## What it weighs
 

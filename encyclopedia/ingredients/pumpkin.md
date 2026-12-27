@@ -26,17 +26,12 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[squash](../ingredients/squash.md)**: 3 of our 23 recipes with pumpkin have it, 79.0 times as often as by chance
-- **[eggplant](../ingredients/eggplant.md)**: 3 of our 23 recipes with pumpkin have it, 13.2 times as often as by chance
 - **[ground ginger](../ingredients/ground-ginger.md)**: 5 of our 23 recipes with pumpkin have it, 13.0 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 4 of our 23 recipes with pumpkin have it, 9.2 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 5 of our 23 recipes with pumpkin have it, 8.2 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 4 of our 23 recipes with pumpkin have it, 9.2 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 3 of our 23 recipes with pumpkin have it, 13.2 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 3 of our 23 recipes with pumpkin have it, 7.7 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 23 recipes with pumpkin have it, 5.6 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 4 of our 23 recipes with pumpkin have it, 3.2 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 23 recipes with pumpkin have it, 3.0 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 5 of our 23 recipes with pumpkin have it, 2.5 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 9 of our 23 recipes with pumpkin have it, 2.2 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 23 recipes with pumpkin have it, 2.2 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 23 recipes with pumpkin have it, 1.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[pumpkin pie spice](../ingredients/pumpkin-pie-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[nutmeg](../ingredients/nutmeg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[evaporated milk](../ingredients/evaporated-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes

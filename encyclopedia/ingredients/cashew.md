@@ -29,18 +29,18 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[jaggery](../ingredients/jaggery.md)**: 3 of our 24 recipes with cashew have it, 53.0 times as often as by chance
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 24 recipes with cashew have it, 37.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[basmati rice](../ingredients/basmati-rice.md)**: 4 of our 24 recipes with cashew have it, 37.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[ghee](../ingredients/ghee.md)**: 13 of our 24 recipes with cashew have it, 35.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[pistachio](../ingredients/pistachio.md)**: 3 of our 24 recipes with cashew have it, 27.9 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 5 of our 24 recipes with cashew have it, 26.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cardamom](../ingredients/cardamom.md)**: 11 of our 24 recipes with cashew have it, 25.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[saffron](../ingredients/saffron.md)**: 4 of our 24 recipes with cashew have it, 24.4 times as often as by chance
-- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 24 recipes with cashew have it, 22.1 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 11 of our 24 recipes with cashew have it, 25.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[almond](../ingredients/almond.md)**: 7 of our 24 recipes with cashew have it, 21.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: 4 of our 24 recipes with cashew have it, 21.4 times as often as by chance
+- **[garam masala](../ingredients/garam-masala.md)**: 5 of our 24 recipes with cashew have it, 26.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[basmati rice](../ingredients/basmati-rice.md)**: 4 of our 24 recipes with cashew have it, 37.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[raisin](../ingredients/raisin.md)**: 10 of our 24 recipes with cashew have it, 16.7 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 24 recipes with cashew have it, 37.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 8 of our 24 recipes with cashew have it, 17.2 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 6 of our 24 recipes with cashew have it, 12.9 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 5 of our 24 recipes with cashew have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[jaggery](../ingredients/jaggery.md)**: 3 of our 24 recipes with cashew have it, 53.0 times as often as by chance
+- **[saffron](../ingredients/saffron.md)**: 4 of our 24 recipes with cashew have it, 24.4 times as often as by chance
 - **[nutritional yeast](../ingredients/nutritional-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[chow mein noodle](../ingredients/chow-mein-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[coconut oil](../ingredients/coconut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes

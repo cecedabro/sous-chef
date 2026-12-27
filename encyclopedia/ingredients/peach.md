@@ -27,12 +27,8 @@ piece: about 150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 - **[strawberry](../ingredients/strawberry.md)**: 3 of our 21 recipes with peach have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[orange](../ingredients/orange.md)**: 3 of our 21 recipes with peach have it, 14.1 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 21 recipes with peach have it, 7.7 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 21 recipes with peach have it, 3.5 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 3 of our 21 recipes with peach have it, 3.3 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 21 recipes with peach have it, 2.7 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 5 of our 21 recipes with peach have it, 2.1 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 21 recipes with peach have it, 1.9 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 21 recipes with peach have it, 7.7 times as often as by chance
 - **[dried pear](../ingredients/dried-pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); not in our own recipes
 - **[dried apple](../ingredients/dried-apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes

@@ -6,11 +6,8 @@ Source: [Gremolata](../../catalogue/mixes/gremolata.md). A script picked the nam
 
 ## Looks like
 
-- [Persillade](../mixes/w-persillade.md): shares parsley, garlic
-- [Chimichurri](../mixes/w-chimichurri.md): shares parsley, garlic
-- [Seasoned Salt I](../mixes/s-seasoned-salt-i.md): shares parsley, lemon zest
 - [Seafood Marinade](../mixes/s-seafood-marinade.md): shares parsley, lemon zest
-- [Tatbila](../mixes/w-tatbila.md): shares parsley, garlic
+- [Seasoned Salt I](../mixes/s-seasoned-salt-i.md): shares parsley, lemon zest
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

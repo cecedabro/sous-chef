@@ -17,7 +17,6 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 5 recipes with greek yogurt have it, 4.0 times as often as by chance
 - **[stevia sweetener](../ingredients/stevia-sweetener.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[naan](../ingredients/naan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sweetener](../ingredients/sweetener.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

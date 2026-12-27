@@ -21,17 +21,17 @@ decilitre: about 93.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
+- **[cilantro](../ingredients/cilantro.md)**: 20 of our 60 recipes with vegetable stock have it, 5.9 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 20 of our 60 recipes with vegetable stock have it, 5.1 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 22 of our 60 recipes with vegetable stock have it, 4.5 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 18 of our 60 recipes with vegetable stock have it, 4.9 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 13 of our 60 recipes with vegetable stock have it, 6.3 times as often as by chance
 - **[sweet potato](../ingredients/sweet-potato.md)**: 7 of our 60 recipes with vegetable stock have it, 14.5 times as often as by chance
-- **[berbere](../ingredients/berbere.md)**: 4 of our 60 recipes with vegetable stock have it, 12.8 times as often as by chance
-- **[long grain rice](../ingredients/long-grain-rice.md)**: 3 of our 60 recipes with vegetable stock have it, 10.1 times as often as by chance
-- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 60 recipes with vegetable stock have it, 9.2 times as often as by chance
-- **[broccoli](../ingredients/broccoli.md)**: 3 of our 60 recipes with vegetable stock have it, 9.2 times as often as by chance
-- **[zucchini](../ingredients/zucchini.md)**: 4 of our 60 recipes with vegetable stock have it, 8.8 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 13 of our 60 recipes with vegetable stock have it, 5.5 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 15 of our 60 recipes with vegetable stock have it, 4.6 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 25 of our 60 recipes with vegetable stock have it, 2.8 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 14 of our 60 recipes with vegetable stock have it, 4.3 times as often as by chance
 - **[chickpea](../ingredients/chickpea.md)**: 4 of our 60 recipes with vegetable stock have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 3 of our 60 recipes with vegetable stock have it, 8.2 times as often as by chance
-- **[habanero](../ingredients/habanero.md)**: 3 of our 60 recipes with vegetable stock have it, 6.8 times as often as by chance
-- **[peanut](../ingredients/peanut.md)**: 3 of our 60 recipes with vegetable stock have it, 6.6 times as often as by chance
-- **[green bean](../ingredients/green-bean.md)**: 3 of our 60 recipes with vegetable stock have it, 6.4 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 9 of our 60 recipes with vegetable stock have it, 6.4 times as often as by chance
 - **[risotto rice](../ingredients/risotto-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes

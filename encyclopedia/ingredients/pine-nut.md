@@ -25,15 +25,10 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[mint](../ingredients/mint.md)**: 3 of our 18 recipes with pine nut have it, 9.7 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 4 of our 18 recipes with pine nut have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[raisin](../ingredients/raisin.md)**: 3 of our 18 recipes with pine nut have it, 6.7 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 3 of our 18 recipes with pine nut have it, 6.3 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 18 recipes with pine nut have it, 6.3 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 9 of our 18 recipes with pine nut have it, 3.3 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 18 recipes with pine nut have it, 2.2 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 3 of our 18 recipes with pine nut have it, 2.0 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 18 recipes with pine nut have it, 1.9 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 3 of our 18 recipes with pine nut have it, 9.7 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 3 of our 18 recipes with pine nut have it, 6.7 times as often as by chance
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[sardine](../ingredients/sardine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

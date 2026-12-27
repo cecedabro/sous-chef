@@ -13,18 +13,11 @@
 
 ## Goes with
 
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 14 of our 26 recipes with mixed vegetables have it, 3.0 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 26 recipes with mixed vegetables have it, 16.7 times as often as by chance
 - **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 26 recipes with mixed vegetables have it, 15.3 times as often as by chance
 - **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 26 recipes with mixed vegetables have it, 10.9 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 26 recipes with mixed vegetables have it, 8.2 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 3 of our 26 recipes with mixed vegetables have it, 5.9 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 26 recipes with mixed vegetables have it, 5.4 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 3 of our 26 recipes with mixed vegetables have it, 5.1 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 26 recipes with mixed vegetables have it, 4.3 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 14 of our 26 recipes with mixed vegetables have it, 3.0 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 26 recipes with mixed vegetables have it, 2.8 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 3 of our 26 recipes with mixed vegetables have it, 2.6 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 3 of our 26 recipes with mixed vegetables have it, 2.1 times as often as by chance
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[cracker](../ingredients/cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

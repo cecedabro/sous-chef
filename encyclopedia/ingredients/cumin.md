@@ -17,18 +17,18 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[black cardamom](../ingredients/black-cardamom.md)**: 3 of our 275 recipes with cumin have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[ancho chile](../ingredients/ancho-chile.md)**: 3 of our 275 recipes with cumin have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[berbere](../ingredients/berbere.md)**: 15 of our 275 recipes with cumin have it, 10.5 times as often as by chance
-- **[garlic paste](../ingredients/garlic-paste.md)**: 10 of our 275 recipes with cumin have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 104 of our 275 recipes with cumin have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
-- **[mung bean](../ingredients/mung-bean.md)**: 3 of our 275 recipes with cumin have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[annatto](../ingredients/annatto.md)**: 3 of our 275 recipes with cumin have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 9 of our 275 recipes with cumin have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[red lentil](../ingredients/red-lentil.md)**: 5 of our 275 recipes with cumin have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[lamb](../ingredients/lamb.md)**: 11 of our 275 recipes with cumin have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cilantro](../ingredients/cilantro.md)**: 98 of our 275 recipes with cumin have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[turmeric](../ingredients/turmeric.md)**: 76 of our 275 recipes with cumin have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 7 of our 275 recipes with cumin have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[paprika](../ingredients/paprika.md)**: 75 of our 275 recipes with cumin have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[chile powder](../ingredients/chile-powder.md)**: 34 of our 275 recipes with cumin have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 54 of our 275 recipes with cumin have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 25 of our 275 recipes with cumin have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[chili powder](../ingredients/chili-powder.md)**: 19 of our 275 recipes with cumin have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 18 of our 275 recipes with cumin have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[cardamom](../ingredients/cardamom.md)**: 23 of our 275 recipes with cumin have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[garam masala](../ingredients/garam-masala.md)**: 15 of our 275 recipes with cumin have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[garlic paste](../ingredients/garlic-paste.md)**: 10 of our 275 recipes with cumin have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes

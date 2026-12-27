@@ -26,7 +26,6 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 18 recipes with almond flour have it, 6.1 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 18 recipes with almond flour have it, 4.1 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 9 of our 18 recipes with almond flour have it, 2.6 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 8 of our 18 recipes with almond flour have it, 2.3 times as often as by chance
 - **[coconut flour](../ingredients/coconut-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes

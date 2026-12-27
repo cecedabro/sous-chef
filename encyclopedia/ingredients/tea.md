@@ -25,7 +25,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 7 recipes with tea have it, 24.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 7 recipes with tea have it, 23.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[cloves](../ingredients/cloves.md)**: 3 of our 7 recipes with tea have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 7 recipes with tea have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

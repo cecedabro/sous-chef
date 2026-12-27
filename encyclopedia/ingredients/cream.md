@@ -21,18 +21,18 @@ decilitre: about 101 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Goes with
 
-- **[oyster](../ingredients/oyster.md)**: 3 of our 85 recipes with cream have it, 15.0 times as often as by chance
-- **[gelatin](../ingredients/gelatin.md)**: 5 of our 85 recipes with cream have it, 13.9 times as often as by chance
-- **[croutons](../ingredients/croutons.md)**: 3 of our 85 recipes with cream have it, 11.5 times as often as by chance
-- **[date](../ingredients/date.md)**: 3 of our 85 recipes with cream have it, 7.9 times as often as by chance
-- **[strawberry](../ingredients/strawberry.md)**: 4 of our 85 recipes with cream have it, 6.0 times as often as by chance
-- **[crème fraîche](../ingredients/creme-fraiche.md)**: 3 of our 85 recipes with cream have it, 5.5 times as often as by chance
-- **[chocolate](../ingredients/chocolate.md)**: 3 of our 85 recipes with cream have it, 5.2 times as often as by chance
 - **[egg yolk](../ingredients/egg-yolk.md)**: 12 of our 85 recipes with cream have it, 4.9 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 7 of our 85 recipes with cream have it, 4.4 times as often as by chance
+- **[gelatin](../ingredients/gelatin.md)**: 5 of our 85 recipes with cream have it, 13.9 times as often as by chance
+- **[oyster](../ingredients/oyster.md)**: 3 of our 85 recipes with cream have it, 15.0 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 8 of our 85 recipes with cream have it, 4.2 times as often as by chance
-- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 3 of our 85 recipes with cream have it, 4.0 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 7 of our 85 recipes with cream have it, 4.4 times as often as by chance
+- **[croutons](../ingredients/croutons.md)**: 3 of our 85 recipes with cream have it, 11.5 times as often as by chance
+- **[strawberry](../ingredients/strawberry.md)**: 4 of our 85 recipes with cream have it, 6.0 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 8 of our 85 recipes with cream have it, 3.0 times as often as by chance
+- **[date](../ingredients/date.md)**: 3 of our 85 recipes with cream have it, 7.9 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 9 of our 85 recipes with cream have it, 2.7 times as often as by chance
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: 5 of our 85 recipes with cream have it, 4.0 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 6 of our 85 recipes with cream have it, 3.4 times as often as by chance
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
@@ -40,11 +40,11 @@ decilitre: about 101 g ([Swiss Food Composition Database 7.1](../../data/sources
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
-- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 4 of our own recipes
 - **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 3 of our own recipes
 - **[cashew](../ingredients/cashew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Choosing and keeping
 

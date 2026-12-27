@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of plants. Latin: *Macadamia*. [Wikipedia](https://en.wikipedia.org/wiki/Macadamia) · [Nederlands](https://nl.wikipedia.org/wiki/Macadamia) · [Wikidata Q310041](https://www.wikidata.org/wiki/Q310041)
+Latin: *Macadamia*. [Wikipedia](https://en.wikipedia.org/wiki/Macadamia) · [Nederlands](https://nl.wikipedia.org/wiki/Macadamia) · [Wikidata Q310041](https://www.wikidata.org/wiki/Q310041)
 
 ## What it weighs
 

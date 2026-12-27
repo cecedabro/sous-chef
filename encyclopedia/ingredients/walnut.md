@@ -29,18 +29,18 @@ decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[dried apple](../ingredients/dried-apple.md)**: 4 of our 58 recipes with walnut have it, 29.2 times as often as by chance
-- **[cornbread](../ingredients/cornbread.md)**: 4 of our 58 recipes with walnut have it, 29.2 times as often as by chance
-- **[pistachio](../ingredients/pistachio.md)**: 3 of our 58 recipes with walnut have it, 11.5 times as often as by chance
-- **[date](../ingredients/date.md)**: 3 of our 58 recipes with walnut have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[jam](../ingredients/jam.md)**: 3 of our 58 recipes with walnut have it, 8.4 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 58 recipes with walnut have it, 7.3 times as often as by chance
-- **[evaporated milk](../ingredients/evaporated-milk.md)**: 3 of our 58 recipes with walnut have it, 7.1 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 7 of our 58 recipes with walnut have it, 6.5 times as often as by chance
 - **[raisin](../ingredients/raisin.md)**: 8 of our 58 recipes with walnut have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 58 recipes with walnut have it, 5.3 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 19 of our 58 recipes with walnut have it, 4.0 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 4 of our 58 recipes with walnut have it, 29.2 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 4 of our 58 recipes with walnut have it, 29.2 times as often as by chance
+- **[date](../ingredients/date.md)**: 3 of our 58 recipes with walnut have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[apple](../ingredients/apple.md)**: 7 of our 58 recipes with walnut have it, 6.5 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 12 of our 58 recipes with walnut have it, 3.2 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 6 of our 58 recipes with walnut have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[pistachio](../ingredients/pistachio.md)**: 3 of our 58 recipes with walnut have it, 11.5 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 58 recipes with walnut have it, 7.3 times as often as by chance
+- **[jam](../ingredients/jam.md)**: 3 of our 58 recipes with walnut have it, 8.4 times as often as by chance
 - **[almond](../ingredients/almond.md)**: 4 of our 58 recipes with walnut have it, 5.1 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 4 of our 58 recipes with walnut have it, 4.8 times as often as by chance
 - **[walnut oil](../ingredients/walnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[brazil nut](../ingredients/brazil-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 

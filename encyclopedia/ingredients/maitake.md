@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of fungus. Latin: *Grifola frondosa*. [Wikipedia](https://en.wikipedia.org/wiki/Grifola_frondosa) · [Nederlands](https://nl.wikipedia.org/wiki/Eikhaas) · [Wikidata Q1165686](https://www.wikidata.org/wiki/Q1165686)
+Latin: *Grifola frondosa*. [Wikipedia](https://en.wikipedia.org/wiki/Grifola_frondosa) · [Nederlands](https://nl.wikipedia.org/wiki/Eikhaas) · [Wikidata Q1165686](https://www.wikidata.org/wiki/Q1165686)
 
 ## What it weighs
 

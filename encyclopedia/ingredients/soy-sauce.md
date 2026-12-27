@@ -30,18 +30,18 @@ decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[wheat gluten](../ingredients/wheat-gluten.md)**: 3 of our 130 recipes with soy sauce have it, 32.6 times as often as by chance
-- **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: 4 of our 130 recipes with soy sauce have it, 32.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
-- **[black vinegar](../ingredients/black-vinegar.md)**: 3 of our 130 recipes with soy sauce have it, 32.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[rice wine](../ingredients/rice-wine.md)**: 3 of our 130 recipes with soy sauce have it, 24.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[mirin](../ingredients/mirin.md)**: 8 of our 130 recipes with soy sauce have it, 23.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[thai chili](../ingredients/thai-chili.md)**: 4 of our 130 recipes with soy sauce have it, 21.7 times as often as by chance
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 4 of our 130 recipes with soy sauce have it, 21.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 17 of our 130 recipes with soy sauce have it, 21.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[sake](../ingredients/sake.md)**: 5 of our 130 recipes with soy sauce have it, 20.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[pork ribs](../ingredients/pork-ribs.md)**: 6 of our 130 recipes with soy sauce have it, 17.8 times as often as by chance
 - **[sesame oil](../ingredients/sesame-oil.md)**: 17 of our 130 recipes with soy sauce have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[nutritional yeast](../ingredients/nutritional-yeast.md)**: 3 of our 130 recipes with soy sauce have it, 16.3 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 30 of our 130 recipes with soy sauce have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[spring onion](../ingredients/spring-onion.md)**: 24 of our 130 recipes with soy sauce have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[mirin](../ingredients/mirin.md)**: 8 of our 130 recipes with soy sauce have it, 23.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[tofu](../ingredients/tofu.md)**: 9 of our 130 recipes with soy sauce have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[cornstarch](../ingredients/cornstarch.md)**: 16 of our 130 recipes with soy sauce have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: 4 of our 130 recipes with soy sauce have it, 32.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[sake](../ingredients/sake.md)**: 5 of our 130 recipes with soy sauce have it, 20.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[peanut oil](../ingredients/peanut-oil.md)**: 9 of our 130 recipes with soy sauce have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 6 of our 130 recipes with soy sauce have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[sesame seed](../ingredients/sesame-seed.md)**: 9 of our 130 recipes with soy sauce have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

@@ -26,18 +26,18 @@ Wine produced by fermentation of uncoloured grape juice without skin contact. [W
 
 ## Goes with
 
-- **[risotto rice](../ingredients/risotto-rice.md)**: 6 of our 79 recipes with white wine have it, 32.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[linguine](../ingredients/linguine.md)**: 3 of our 79 recipes with white wine have it, 20.1 times as often as by chance
-- **[scallop](../ingredients/scallop.md)**: 3 of our 79 recipes with white wine have it, 17.9 times as often as by chance
 - **[shallot](../ingredients/shallot.md)**: 14 of our 79 recipes with white wine have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[crème fraîche](../ingredients/creme-fraiche.md)**: 4 of our 79 recipes with white wine have it, 7.9 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 9 of our 79 recipes with white wine have it, 5.0 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 79 recipes with white wine have it, 4.6 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 9 of our 79 recipes with white wine have it, 4.4 times as often as by chance
-- **[cream](../ingredients/cream.md)**: 7 of our 79 recipes with white wine have it, 4.4 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 3 of our 79 recipes with white wine have it, 4.2 times as often as by chance
+- **[risotto rice](../ingredients/risotto-rice.md)**: 6 of our 79 recipes with white wine have it, 32.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[parsley](../ingredients/parsley.md)**: 25 of our 79 recipes with white wine have it, 3.9 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 13 of our 79 recipes with white wine have it, 4.2 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 11 of our 79 recipes with white wine have it, 4.2 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 9 of our 79 recipes with white wine have it, 5.0 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 9 of our 79 recipes with white wine have it, 4.4 times as often as by chance
+- **[linguine](../ingredients/linguine.md)**: 3 of our 79 recipes with white wine have it, 20.1 times as often as by chance
+- **[scallop](../ingredients/scallop.md)**: 3 of our 79 recipes with white wine have it, 17.9 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 11 of our 79 recipes with white wine have it, 3.4 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 24 of our 79 recipes with white wine have it, 2.0 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 79 recipes with white wine have it, 4.6 times as often as by chance
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes

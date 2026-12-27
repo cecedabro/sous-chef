@@ -12,18 +12,13 @@ decilitre: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[shortening](../ingredients/shortening.md)**: 6 of our 27 recipes with cream of tartar have it, 15.4 times as often as by chance
 - **[egg white](../ingredients/egg-white.md)**: 7 of our 27 recipes with cream of tartar have it, 14.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[baking soda](../ingredients/baking-soda.md)**: 10 of our 27 recipes with cream of tartar have it, 12.0 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 27 recipes with cream of tartar have it, 4.6 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 27 recipes with cream of tartar have it, 4.1 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 8 of our 27 recipes with cream of tartar have it, 3.6 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 27 recipes with cream of tartar have it, 3.6 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 5 of our 27 recipes with cream of tartar have it, 3.5 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 6 of our 27 recipes with cream of tartar have it, 15.4 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 16 of our 27 recipes with cream of tartar have it, 3.0 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 15 of our 27 recipes with cream of tartar have it, 2.9 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 27 recipes with cream of tartar have it, 2.7 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 27 recipes with cream of tartar have it, 2.0 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 8 of our 27 recipes with cream of tartar have it, 3.6 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 27 recipes with cream of tartar have it, 4.1 times as often as by chance
 - **[cake flour](../ingredients/cake-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[meringue](../ingredients/meringue.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 

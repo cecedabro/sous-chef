@@ -18,9 +18,6 @@ piece: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 ## Goes with
 
 - **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 10 recipes with rhubarb have it, 7.8 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 10 recipes with rhubarb have it, 4.7 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 10 recipes with rhubarb have it, 3.7 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 3 of our 10 recipes with rhubarb have it, 1.5 times as often as by chance
 - **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[tapioca pearls](../ingredients/tapioca-pearls.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes

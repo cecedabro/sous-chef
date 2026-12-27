@@ -7,10 +7,10 @@ Source: [Mole (sauce)](../../catalogue/mixes/mole-sauce.md). A script picked the
 ## Looks like
 
 - [Bafat](../mixes/w-bafat.md): shares chili pepper, black pepper, cinnamon, cumin
-- [Meat Masala](../mixes/m-meat-masala.md): shares chili pepper, black pepper, cinnamon, cumin
+- [Kala masala](../mixes/w-kala-masala.md): shares chili pepper, cinnamon, cumin
 - [Mitmita](../mixes/w-mitmita.md): shares chili pepper, black pepper, cinnamon, cumin
-- [Dhana jiru](../mixes/w-dhana-jiru.md): shares black pepper, cinnamon, cumin
-- [Powder-forte](../mixes/w-powder-forte.md): shares black pepper, cinnamon
+- [Meat Masala](../mixes/m-meat-masala.md): shares chili pepper, black pepper, cinnamon, cumin
+- [Chili Powder I](../mixes/c-chili-powder-i.md): shares cumin, ancho chile
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

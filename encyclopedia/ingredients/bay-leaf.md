@@ -17,18 +17,18 @@ decilitre crumbled: about 12.2 g ([USDA FoodData Central, SR Legacy 2018](../../
 
 ## Goes with
 
-- **[smoked haddock](../ingredients/smoked-haddock.md)**: 3 of our 187 recipes with bay leaf have it, 22.7 times as often as by chance
-- **[chicken carcass](../ingredients/chicken-carcass.md)**: 3 of our 187 recipes with bay leaf have it, 22.7 times as often as by chance
-- **[pearl onion](../ingredients/pearl-onion.md)**: 3 of our 187 recipes with bay leaf have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[celeriac](../ingredients/celeriac.md)**: 7 of our 187 recipes with bay leaf have it, 14.4 times as often as by chance
-- **[stewing beef](../ingredients/stewing-beef.md)**: 7 of our 187 recipes with bay leaf have it, 12.2 times as often as by chance
-- **[mexican oregano](../ingredients/mexican-oregano.md)**: 3 of our 187 recipes with bay leaf have it, 11.3 times as often as by chance
-- **[juniper berry](../ingredients/juniper-berry.md)**: 3 of our 187 recipes with bay leaf have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[white bean](../ingredients/white-bean.md)**: 7 of our 187 recipes with bay leaf have it, 8.8 times as often as by chance
-- **[fennel seed](../ingredients/fennel-seed.md)**: 4 of our 187 recipes with bay leaf have it, 8.2 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 53 of our 187 recipes with bay leaf have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[celery](../ingredients/celery.md)**: 40 of our 187 recipes with bay leaf have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[carrot](../ingredients/carrot.md)**: 50 of our 187 recipes with bay leaf have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[cloves](../ingredients/cloves.md)**: 29 of our 187 recipes with bay leaf have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[red wine](../ingredients/red-wine.md)**: 17 of our 187 recipes with bay leaf have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 25 of our 187 recipes with bay leaf have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[parsley](../ingredients/parsley.md)**: 34 of our 187 recipes with bay leaf have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[beef stock](../ingredients/beef-stock.md)**: 11 of our 187 recipes with bay leaf have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[savory](../ingredients/savory.md)**: 6 of our 187 recipes with bay leaf have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[scallop](../ingredients/scallop.md)**: 3 of our 187 recipes with bay leaf have it, 7.6 times as often as by chance
-- **[tomato purée](../ingredients/tomato-puree.md)**: 8 of our 187 recipes with bay leaf have it, 7.0 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 16 of our 187 recipes with bay leaf have it, 5.4 times as often as by chance
+- **[celeriac](../ingredients/celeriac.md)**: 7 of our 187 recipes with bay leaf have it, 14.4 times as often as by chance
+- **[pearl onion](../ingredients/pearl-onion.md)**: 3 of our 187 recipes with bay leaf have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[grana padano](../ingredients/grana-padano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
@@ -36,7 +36,7 @@ decilitre crumbled: about 12.2 g ([USDA FoodData Central, SR Legacy 2018](../../
 - **[oxtail](../ingredients/oxtail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[beef shank](../ingredients/beef-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[nutmeg](../ingredients/nutmeg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 9 of our own recipes
-- **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 - **[green lentil](../ingredients/green-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes

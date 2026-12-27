@@ -4,7 +4,7 @@
 
 ## What it is
 
-Variety of plant. Latin: *Apium graveolens var. rapaceum*. [Wikipedia](https://en.wikipedia.org/wiki/Celeriac) · [Nederlands](https://nl.wikipedia.org/wiki/Knolselderij) · [Wikidata Q575174](https://www.wikidata.org/wiki/Q575174)
+Latin: *Apium graveolens var. rapaceum*. [Wikipedia](https://en.wikipedia.org/wiki/Celeriac) · [Nederlands](https://nl.wikipedia.org/wiki/Knolselderij) · [Wikidata Q575174](https://www.wikidata.org/wiki/Q575174)
 
 ## What it weighs
 
@@ -30,13 +30,11 @@ decilitre: about 65.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[leek](../ingredients/leek.md)**: 8 of our 11 recipes with celeriac have it, 46.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 11 recipes with celeriac have it, 14.5 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 11 recipes with celeriac have it, 14.4 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 8 of our 11 recipes with celeriac have it, 12.0 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 11 recipes with celeriac have it, 14.4 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 3 of our 11 recipes with celeriac have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 11 recipes with celeriac have it, 14.5 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 4 of our 11 recipes with celeriac have it, 5.4 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 3 of our 11 recipes with celeriac have it, 3.3 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 11 recipes with celeriac have it, 1.5 times as often as by chance
 - **[parsley root](../ingredients/parsley-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 1 of our own recipes
 - **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[jerusalem artichoke](../ingredients/jerusalem-artichoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes

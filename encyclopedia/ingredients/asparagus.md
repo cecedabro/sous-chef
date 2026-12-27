@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of edible plant. Latin: *Asparagus officinalis*. [Wikipedia](https://en.wikipedia.org/wiki/Asparagus) · [Nederlands](https://nl.wikipedia.org/wiki/Asperge) · [Wikidata Q28367](https://www.wikidata.org/wiki/Q28367)
+Latin: *Asparagus officinalis*. [Wikipedia](https://en.wikipedia.org/wiki/Asparagus) · [Nederlands](https://nl.wikipedia.org/wiki/Asperge) · [Wikidata Q28367](https://www.wikidata.org/wiki/Q28367)
 
 ## What it weighs
 
@@ -18,7 +18,6 @@ piece: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 ## Goes with
 
 - **[olive oil](../ingredients/olive-oil.md)**: 5 of our 9 recipes with asparagus have it, 3.7 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 3 of our 9 recipes with asparagus have it, 1.7 times as often as by chance
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes

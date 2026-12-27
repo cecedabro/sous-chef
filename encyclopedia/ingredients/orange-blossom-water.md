@@ -15,9 +15,8 @@ Clear, perfumed distillation of fresh bitter-orange blossoms. [Wikipedia](https:
 
 - **[rosewater](../ingredients/rosewater.md)**: 5 of our 11 recipes with orange blossom water have it, 137.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[pistachio](../ingredients/pistachio.md)**: 3 of our 11 recipes with orange blossom water have it, 60.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 11 recipes with orange blossom water have it, 11.3 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 11 recipes with orange blossom water have it, 6.7 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 4 of our 11 recipes with orange blossom water have it, 3.2 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 11 recipes with orange blossom water have it, 11.3 times as often as by chance
 - **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[semolina](../ingredients/semolina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[ricotta](../ingredients/ricotta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

@@ -17,26 +17,24 @@ decilitre: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[tilapia](../ingredients/tilapia.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
-- **[sourdough starter](../ingredients/sourdough-starter.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
-- **[scent leaf](../ingredients/scent-leaf.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
-- **[salt pork](../ingredients/salt-pork.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
-- **[mutton](../ingredients/mutton.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 14 of our 2348 recipes with salt have it, 1.8 times as often as by chance
-- **[eel](../ingredients/eel.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
-- **[cornbread](../ingredients/cornbread.md)**: 10 of our 2348 recipes with salt have it, 1.8 times as often as by chance
-- **[chipotle](../ingredients/chipotle.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
-- **[bitterleaf](../ingredients/bitterleaf.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
-- **[venison](../ingredients/venison.md)**: 3 of our 2348 recipes with salt have it, 1.8 times as often as by chance
-- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 2348 recipes with salt have it, 1.8 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 485 of our 2348 recipes with salt have it, 1.4 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 205 of our 2348 recipes with salt have it, 1.6 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 587 of our 2348 recipes with salt have it, 1.3 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 228 of our 2348 recipes with salt have it, 1.5 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 188 of our 2348 recipes with salt have it, 1.5 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 527 of our 2348 recipes with salt have it, 1.2 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 266 of our 2348 recipes with salt have it, 1.4 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 126 of our 2348 recipes with salt have it, 1.6 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 190 of our 2348 recipes with salt have it, 1.4 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 272 of our 2348 recipes with salt have it, 1.3 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 70 of our 2348 recipes with salt have it, 1.7 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 67 of our 2348 recipes with salt have it, 1.7 times as often as by chance
 - **[oyster](../ingredients/oyster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 5 of our own recipes
 - **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[coconut flour](../ingredients/coconut-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 38 of our own recipes
 - **[egg](../ingredients/egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 528 of our own recipes
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 5 of our own recipes
-- **[coconut oil](../ingredients/coconut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 9 of our own recipes
 - **[semolina](../ingredients/semolina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 17 of our own recipes
 
 ## In spice mixes and flavour bases

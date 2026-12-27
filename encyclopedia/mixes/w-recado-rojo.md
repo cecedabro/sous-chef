@@ -7,10 +7,10 @@ Source: [Recado rojo](../../catalogue/mixes/recado-rojo.md). A script picked the
 ## Looks like
 
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cumin, cloves, cinnamon, black pepper, allspice
+- [Chili Powder II](../mixes/c-chili-powder-ii.md): shares oregano, cumin, cloves, allspice
+- [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md): shares cloves, cinnamon, allspice
 - [Chili Mix](../mixes/c-chili-mix.md): shares oregano, cumin, cinnamon, black pepper
-- [Garam masala](../mixes/w-garam-masala.md): shares cumin, cloves, cinnamon, black pepper
-- [Xawaash](../mixes/w-xawaash.md): shares cumin, cloves, cinnamon, black pepper
-- [Bafat](../mixes/w-bafat.md): shares cumin, cloves, cinnamon, black pepper
+- [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md): shares cloves, cinnamon, allspice
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

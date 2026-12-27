@@ -17,22 +17,21 @@ decilitre: about 46.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[berbere](../ingredients/berbere.md)**: 14 of our 229 recipes with paprika have it, 11.8 times as often as by chance
-- **[celery seed](../ingredients/celery-seed.md)**: 6 of our 229 recipes with paprika have it, 10.1 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 10 of our 229 recipes with paprika have it, 9.3 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 8 of our 229 recipes with paprika have it, 8.7 times as often as by chance
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 5 of our 229 recipes with paprika have it, 7.7 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 80 of our 229 recipes with paprika have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[onion powder](../ingredients/onion-powder.md)**: 8 of our 229 recipes with paprika have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[savory](../ingredients/savory.md)**: 5 of our 229 recipes with paprika have it, 5.4 times as often as by chance
-- **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: 5 of our 229 recipes with paprika have it, 5.1 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 46 of our 229 recipes with paprika have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[cumin](../ingredients/cumin.md)**: 75 of our 229 recipes with paprika have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 46 of our 229 recipes with paprika have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[parsley](../ingredients/parsley.md)**: 70 of our 229 recipes with paprika have it, 3.7 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 32 of our 229 recipes with paprika have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cilantro](../ingredients/cilantro.md)**: 53 of our 229 recipes with paprika have it, 4.1 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 26 of our 229 recipes with paprika have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[tomato](../ingredients/tomato.md)**: 59 of our 229 recipes with paprika have it, 3.0 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 29 of our 229 recipes with paprika have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[berbere](../ingredients/berbere.md)**: 14 of our 229 recipes with paprika have it, 11.8 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 29 of our 229 recipes with paprika have it, 4.7 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 29 of our 229 recipes with paprika have it, 3.4 times as often as by chance
 - **[pork shoulder](../ingredients/pork-shoulder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[beef shank](../ingredients/beef-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[chile powder](../ingredients/chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 6 of our own recipes
 - **[preserved lemon](../ingredients/preserved-lemon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes

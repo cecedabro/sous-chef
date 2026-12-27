@@ -4,7 +4,7 @@
 
 ## What it is
 
-Vegetable. [Wikipedia](https://en.wikipedia.org/wiki/Red_cabbage) · [Nederlands](https://nl.wikipedia.org/wiki/Rodekool) · [Wikidata Q263203](https://www.wikidata.org/wiki/Q263203)
+[Wikipedia](https://en.wikipedia.org/wiki/Red_cabbage) · [Nederlands](https://nl.wikipedia.org/wiki/Rodekool) · [Wikidata Q263203](https://www.wikidata.org/wiki/Q263203)
 
 ## What it weighs
 

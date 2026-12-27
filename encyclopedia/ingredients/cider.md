@@ -18,9 +18,9 @@ Fermented alcoholic beverage from apple juice. [Wikipedia](https://en.wikipedia.
 
 ## Goes with
 
+- **[mace](../ingredients/mace.md)**: 3 of our 7 recipes with cider have it, 82.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[wine](../ingredients/wine.md)**: 3 of our 7 recipes with cider have it, 201.9 times as often as by chance
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 7 recipes with cider have it, 129.8 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 7 recipes with cider have it, 82.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[apple](../ingredients/apple.md)**: 4 of our 7 recipes with cider have it, 30.7 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 7 recipes with cider have it, 10.6 times as often as by chance
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes

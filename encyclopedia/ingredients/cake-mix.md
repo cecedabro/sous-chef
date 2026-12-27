@@ -18,7 +18,6 @@ Dry foodstuff used in baking. [Wikipedia](https://en.wikipedia.org/wiki/Baking_m
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 4 of our 8 recipes with cake mix have it, 2.6 times as often as by chance
 - **[pudding mix](../ingredients/pudding-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[frosting](../ingredients/frosting.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[liquorice root](../ingredients/liquorice-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

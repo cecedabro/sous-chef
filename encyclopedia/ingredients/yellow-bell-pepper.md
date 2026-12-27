@@ -19,10 +19,6 @@ piece large: about 186 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
 
-## Goes with
-
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 7 recipes with yellow bell pepper have it, 2.4 times as often as by chance
-
 ## Nutrition per 100 g
 
 Sweet pepper, yellow, raw (raw; same food).

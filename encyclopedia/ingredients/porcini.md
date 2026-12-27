@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of fungus. Latin: *Boletus edulis*. [Wikipedia](https://en.wikipedia.org/wiki/Boletus_edulis) · [Nederlands](https://nl.wikipedia.org/wiki/Gewoon_eekhoorntjesbrood) · [Wikidata Q19740](https://www.wikidata.org/wiki/Q19740)
+Latin: *Boletus edulis*. [Wikipedia](https://en.wikipedia.org/wiki/Boletus_edulis) · [Nederlands](https://nl.wikipedia.org/wiki/Gewoon_eekhoorntjesbrood) · [Wikidata Q19740](https://www.wikidata.org/wiki/Q19740)
 
 ## Diet
 

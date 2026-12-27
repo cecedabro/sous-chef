@@ -6,11 +6,9 @@ Source: [Ajika](../../catalogue/mixes/ajika.md). A script picked the names from 
 
 ## Looks like
 
-- [Merkén](../mixes/w-merken.md): shares coriander seed, black pepper
-- [Dhana jiru](../mixes/w-dhana-jiru.md): shares coriander seed, black pepper
-- [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md): shares coriander seed, black pepper
-- [Prime Rib Seasoning](../mixes/p-prime-rib-seasoning.md): shares coriander seed, black pepper
-- [Seasoned Pepper](../mixes/s-seasoned-pepper.md): shares coriander seed, black pepper
+- [Svan salt](../mixes/w-svan-salt.md): shares coriander seed, blue fenugreek
+- [Khmeli suneli](../mixes/w-khmeli-suneli.md): shares coriander seed, blue fenugreek
+- [Sofrito](../mixes/w-sofrito.md): shares bell pepper, coriander seed, black pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

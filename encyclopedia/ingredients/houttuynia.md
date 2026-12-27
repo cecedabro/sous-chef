@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of plants. Latin: *Houttuynia*. [Wikipedia](https://en.wikipedia.org/wiki/Houttuynia) · [Wikidata Q162194](https://www.wikidata.org/wiki/Q162194)
+Latin: *Houttuynia*. [Wikipedia](https://en.wikipedia.org/wiki/Houttuynia) · [Wikidata Q162194](https://www.wikidata.org/wiki/Q162194)
 
 ## Nutrition per 100 g
 

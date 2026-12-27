@@ -17,18 +17,18 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 82 recipes with green chili pepper have it, 29.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 13 of our 82 recipes with green chili pepper have it, 21.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[tortilla chips](../ingredients/tortilla-chips.md)**: 3 of our 82 recipes with green chili pepper have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[urad dal](../ingredients/urad-dal.md)**: 3 of our 82 recipes with green chili pepper have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[cashew](../ingredients/cashew.md)**: 8 of our 82 recipes with green chili pepper have it, 17.2 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 11 of our 82 recipes with green chili pepper have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[cilantro](../ingredients/cilantro.md)**: 36 of our 82 recipes with green chili pepper have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[chile powder](../ingredients/chile-powder.md)**: 21 of our 82 recipes with green chili pepper have it, 13.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[turmeric](../ingredients/turmeric.md)**: 25 of our 82 recipes with green chili pepper have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 13 of our 82 recipes with green chili pepper have it, 21.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[ginger](../ingredients/ginger.md)**: 22 of our 82 recipes with green chili pepper have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[garam masala](../ingredients/garam-masala.md)**: 11 of our 82 recipes with green chili pepper have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[cumin](../ingredients/cumin.md)**: 25 of our 82 recipes with green chili pepper have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 82 recipes with green chili pepper have it, 29.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[mustard seed](../ingredients/mustard-seed.md)**: 11 of our 82 recipes with green chili pepper have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[asafoetida](../ingredients/asafoetida.md)**: 6 of our 82 recipes with green chili pepper have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[garlic paste](../ingredients/garlic-paste.md)**: 3 of our 82 recipes with green chili pepper have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[fenugreek](../ingredients/fenugreek.md)**: 3 of our 82 recipes with green chili pepper have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 82 recipes with green chili pepper have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[yogurt](../ingredients/yogurt.md)**: 13 of our 82 recipes with green chili pepper have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 15 of our 82 recipes with green chili pepper have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 42 of our 82 recipes with green chili pepper have it, 2.8 times as often as by chance
 - **[white poppy seed](../ingredients/white-poppy-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes

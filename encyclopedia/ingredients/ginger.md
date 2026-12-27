@@ -17,18 +17,18 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[candlenut](../ingredients/candlenut.md)**: 3 of our 186 recipes with ginger have it, 17.1 times as often as by chance
-- **[galangal](../ingredients/galangal.md)**: 5 of our 186 recipes with ginger have it, 16.3 times as often as by chance
-- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: 3 of our 186 recipes with ginger have it, 13.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[turmeric](../ingredients/turmeric.md)**: 39 of our 186 recipes with ginger have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cilantro](../ingredients/cilantro.md)**: 42 of our 186 recipes with ginger have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 30 of our 186 recipes with ginger have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 22 of our 186 recipes with ginger have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[lemongrass](../ingredients/lemongrass.md)**: 10 of our 186 recipes with ginger have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[thai chili](../ingredients/thai-chili.md)**: 3 of our 186 recipes with ginger have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 5 of our 186 recipes with ginger have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[urad dal](../ingredients/urad-dal.md)**: 4 of our 186 recipes with ginger have it, 10.1 times as often as by chance
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 7 of our 186 recipes with ginger have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 4 of our 186 recipes with ginger have it, 9.1 times as often as by chance
-- **[chana dal](../ingredients/chana-dal.md)**: 3 of our 186 recipes with ginger have it, 8.5 times as often as by chance
 - **[sesame oil](../ingredients/sesame-oil.md)**: 12 of our 186 recipes with ginger have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[mirin](../ingredients/mirin.md)**: 4 of our 186 recipes with ginger have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[spring onion](../ingredients/spring-onion.md)**: 23 of our 186 recipes with ginger have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 24 of our 186 recipes with ginger have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 7 of our 186 recipes with ginger have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 8 of our 186 recipes with ginger have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 11 of our 186 recipes with ginger have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 5 of our 186 recipes with ginger have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[fermented black bean](../ingredients/fermented-black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

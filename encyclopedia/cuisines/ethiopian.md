@@ -9,7 +9,7 @@ Counted in our own 39 open recipes, so this shows what those cooks do, not a who
 - [cilantro](../ingredients/cilantro.md): in 26 recipes, 12 times as often as in all recipes
 - [paprika](../ingredients/paprika.md): in 20 recipes, 9 times as often as in all recipes
 - [cumin](../ingredients/cumin.md): in 22 recipes, 9 times as often as in all recipes
-- [cardamom](../ingredients/cardamom.md): in 6 recipes, 9 times as often as in all recipes
+- [cardamom](../ingredients/cardamom.md): in 6 recipes, 8 times as often as in all recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md): in 16 recipes, 8 times as often as in all recipes
 - [parsley](../ingredients/parsley.md): in 24 recipes, 7 times as often as in all recipes
 - [coriander seed](../ingredients/coriander-seed.md): in 10 recipes, 7 times as often as in all recipes

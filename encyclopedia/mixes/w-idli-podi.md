@@ -6,7 +6,6 @@ Source: [Idli podi](../../catalogue/mixes/idli-podi.md). A script picked the nam
 
 ## Looks like
 
-- [Sesame Ginger Marinade](../mixes/s-sesame-ginger-marinade.md): shares sesame seed, sesame oil
 - [Kala masala](../mixes/w-kala-masala.md): shares chili pepper, sesame seed
 
 ---

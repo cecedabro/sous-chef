@@ -6,11 +6,11 @@ Source: [Adobo](../../catalogue/mixes/adobo.md). A script picked the names from 
 
 ## Looks like
 
-- [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md): shares paprika, salt, garlic
-- [Persillade](../mixes/w-persillade.md): shares garlic, vinegar
-- [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md): shares oregano, salt, garlic
-- [Poultry Shake](../mixes/p-poultry-shake.md): shares paprika, salt
-- [Sharena sol](../mixes/w-sharena-sol.md): shares paprika, salt
+- [Cajunkruiden](../mixes/nl-cajunkruiden.md): shares paprika, oregano
+- [Recado rojo](../mixes/w-recado-rojo.md): shares oregano, vinegar
+- [Chili Powder II](../mixes/c-chili-powder-ii.md): shares paprika, oregano
+- [Seafood Seasoning](../mixes/s-seafood-seasoning.md): shares paprika, oregano
+- [Chermoula](../mixes/w-chermoula.md): shares paprika, salt, garlic, vinegar
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

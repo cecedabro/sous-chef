@@ -8,15 +8,11 @@ Condiment prepared with chili peppers. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Goes with
 
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 13 recipes with chili sauce have it, 10.2 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 13 recipes with chili sauce have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 13 recipes with chili sauce have it, 9.6 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 4 of our 13 recipes with chili sauce have it, 8.9 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 13 recipes with chili sauce have it, 10.2 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 13 recipes with chili sauce have it, 9.6 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 3 of our 13 recipes with chili sauce have it, 7.2 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 13 recipes with chili sauce have it, 3.8 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 13 recipes with chili sauce have it, 2.6 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 13 recipes with chili sauce have it, 2.1 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 13 recipes with chili sauce have it, 1.5 times as often as by chance
 - **[wheat starch](../ingredients/wheat-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes

@@ -28,12 +28,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 12 recipes with hazelnut have it, 48.2 times as often as by chance
-- **[egg white](../ingredients/egg-white.md)**: 3 of our 12 recipes with hazelnut have it, 14.1 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 12 recipes with hazelnut have it, 10.8 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 12 recipes with hazelnut have it, 3.1 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 3 of our 12 recipes with hazelnut have it, 2.2 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 5 of our 12 recipes with hazelnut have it, 2.1 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 5 of our 12 recipes with hazelnut have it, 2.1 times as often as by chance
+- **[egg white](../ingredients/egg-white.md)**: 3 of our 12 recipes with hazelnut have it, 14.1 times as often as by chance
 - **[chocolate hazelnut spread](../ingredients/chocolate-hazelnut-spread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[brazil nut](../ingredients/brazil-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

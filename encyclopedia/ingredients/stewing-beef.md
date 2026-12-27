@@ -15,13 +15,11 @@
 ## Goes with
 
 - **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 13 recipes with stewing beef have it, 12.2 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 3 of our 13 recipes with stewing beef have it, 8.7 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 13 recipes with stewing beef have it, 8.3 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 4 of our 13 recipes with stewing beef have it, 7.5 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 3 of our 13 recipes with stewing beef have it, 8.7 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 3 of our 13 recipes with stewing beef have it, 7.5 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 3 of our 13 recipes with stewing beef have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 13 recipes with stewing beef have it, 2.1 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 4 of our 13 recipes with stewing beef have it, 1.6 times as often as by chance
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[stock cube](../ingredients/stock-cube.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[sirloin](../ingredients/sirloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes

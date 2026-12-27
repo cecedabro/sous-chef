@@ -17,18 +17,18 @@ decilitre: about 6.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sourc
 
 ## Goes with
 
-- **[berbere](../ingredients/berbere.md)**: 19 of our 239 recipes with cilantro have it, 15.3 times as often as by chance
-- **[injera](../ingredients/injera.md)**: 5 of our 239 recipes with cilantro have it, 14.8 times as often as by chance
-- **[mustard oil](../ingredients/mustard-oil.md)**: 3 of our 239 recipes with cilantro have it, 13.3 times as often as by chance
-- **[culantro](../ingredients/culantro.md)**: 3 of our 239 recipes with cilantro have it, 13.3 times as often as by chance
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 5 of our 239 recipes with cilantro have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[guacamole](../ingredients/guacamole.md)**: 4 of our 239 recipes with cilantro have it, 11.8 times as often as by chance
-- **[serrano chili](../ingredients/serrano-chili.md)**: 5 of our 239 recipes with cilantro have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[garlic paste](../ingredients/garlic-paste.md)**: 8 of our 239 recipes with cilantro have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[salsa](../ingredients/salsa.md)**: 6 of our 239 recipes with cilantro have it, 8.9 times as often as by chance
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 7 of our 239 recipes with cilantro have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[cumin](../ingredients/cumin.md)**: 98 of our 239 recipes with cilantro have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[turmeric](../ingredients/turmeric.md)**: 57 of our 239 recipes with cilantro have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 50 of our 239 recipes with cilantro have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 36 of our 239 recipes with cilantro have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[chile powder](../ingredients/chile-powder.md)**: 29 of our 239 recipes with cilantro have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[ginger](../ingredients/ginger.md)**: 42 of our 239 recipes with cilantro have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[parsley](../ingredients/parsley.md)**: 77 of our 239 recipes with cilantro have it, 3.9 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 76 of our 239 recipes with cilantro have it, 3.6 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 20 of our 239 recipes with cilantro have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[garam masala](../ingredients/garam-masala.md)**: 16 of our 239 recipes with cilantro have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[urad dal](../ingredients/urad-dal.md)**: 4 of our 239 recipes with cilantro have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[berbere](../ingredients/berbere.md)**: 19 of our 239 recipes with cilantro have it, 15.3 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 53 of our 239 recipes with cilantro have it, 4.1 times as often as by chance
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

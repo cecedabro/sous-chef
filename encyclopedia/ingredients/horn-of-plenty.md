@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of edible fungus. Latin: *Craterellus cornucopioides*. [Wikipedia](https://en.wikipedia.org/wiki/Craterellus_cornucopioides) · [Nederlands](https://nl.wikipedia.org/wiki/Hoorn-van-overvloed) · [Wikidata Q857903](https://www.wikidata.org/wiki/Q857903)
+Latin: *Craterellus cornucopioides*. [Wikipedia](https://en.wikipedia.org/wiki/Craterellus_cornucopioides) · [Nederlands](https://nl.wikipedia.org/wiki/Hoorn-van-overvloed) · [Wikidata Q857903](https://www.wikidata.org/wiki/Q857903)
 
 ## What it weighs
 

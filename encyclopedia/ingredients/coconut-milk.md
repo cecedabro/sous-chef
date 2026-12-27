@@ -18,17 +18,17 @@ decilitre: about 102 g ([Swiss Food Composition Database 7.1](../../data/sources
 ## Goes with
 
 - **[pandan leaf](../ingredients/pandan-leaf.md)**: 7 of our 59 recipes with coconut milk have it, 50.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 4 of our 59 recipes with coconut milk have it, 28.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[palm sugar](../ingredients/palm-sugar.md)**: 5 of our 59 recipes with coconut milk have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 59 recipes with coconut milk have it, 25.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[glutinous rice flour](../ingredients/glutinous-rice-flour.md)**: 3 of our 59 recipes with coconut milk have it, 23.9 times as often as by chance
-- **[cassava](../ingredients/cassava.md)**: 3 of our 59 recipes with coconut milk have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[rice flour](../ingredients/rice-flour.md)**: 5 of our 59 recipes with coconut milk have it, 15.6 times as often as by chance
+- **[palm sugar](../ingredients/palm-sugar.md)**: 5 of our 59 recipes with coconut milk have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 4 of our 59 recipes with coconut milk have it, 28.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[fish sauce](../ingredients/fish-sauce.md)**: 5 of our 59 recipes with coconut milk have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[cashew](../ingredients/cashew.md)**: 3 of our 59 recipes with coconut milk have it, 9.0 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 59 recipes with coconut milk have it, 6.3 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 5 of our 59 recipes with coconut milk have it, 4.8 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 6 of our 59 recipes with coconut milk have it, 4.2 times as often as by chance
+- **[cassava](../ingredients/cassava.md)**: 3 of our 59 recipes with coconut milk have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[ginger](../ingredients/ginger.md)**: 9 of our 59 recipes with coconut milk have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[rice flour](../ingredients/rice-flour.md)**: 5 of our 59 recipes with coconut milk have it, 15.6 times as often as by chance
+- **[glutinous rice flour](../ingredients/glutinous-rice-flour.md)**: 3 of our 59 recipes with coconut milk have it, 23.9 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 10 of our 59 recipes with coconut milk have it, 3.0 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 4 of our 59 recipes with coconut milk have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[chicken](../ingredients/chicken.md)**: 7 of our 59 recipes with coconut milk have it, 3.7 times as often as by chance
 - **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[green curry paste](../ingredients/green-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes

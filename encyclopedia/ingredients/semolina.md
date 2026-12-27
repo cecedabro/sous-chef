@@ -22,8 +22,6 @@ decilitre: about 70.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[yeast](../ingredients/yeast.md)**: 3 of our 26 recipes with semolina have it, 9.4 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 3 of our 26 recipes with semolina have it, 1.8 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 9 of our 26 recipes with semolina have it, 1.8 times as often as by chance
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes

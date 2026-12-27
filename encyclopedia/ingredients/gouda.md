@@ -27,10 +27,6 @@ slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
 
-## Goes with
-
-- **[flour](../ingredients/flour.md)**: 4 of our 7 recipes with gouda have it, 2.9 times as often as by chance
-
 ## Nutrition per 100 g
 
 Gouda cheese, from cow's milk (as-sold; same food).

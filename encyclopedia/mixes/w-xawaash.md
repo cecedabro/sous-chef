@@ -9,8 +9,8 @@ Source: [Xawaash](../../catalogue/mixes/xawaash.md). A script picked the names f
 - [Meat Masala](../mixes/m-meat-masala.md): shares black pepper, cinnamon, cloves, coriander seed, cumin, cardamom, turmeric
 - [Bafat](../mixes/w-bafat.md): shares black pepper, cinnamon, cloves, coriander seed, cumin, turmeric
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares black pepper, cinnamon, cloves, coriander seed, cumin, cardamom
+- [Niter kibbeh](../mixes/w-niter-kibbeh.md): shares cinnamon, coriander seed, cumin, cardamom, turmeric
 - [Thuna paha](../mixes/w-thuna-paha.md): shares black pepper, cinnamon, cloves, coriander seed, cumin, cardamom
-- [Advieh](../mixes/w-advieh.md): shares black pepper, cinnamon, cloves, coriander seed, cumin, cardamom, turmeric
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

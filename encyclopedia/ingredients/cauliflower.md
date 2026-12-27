@@ -26,18 +26,18 @@ floret: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[broccoli](../ingredients/broccoli.md)**: 4 of our 23 recipes with cauliflower have it, 32.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 23 recipes with cauliflower have it, 19.7 times as often as by chance
-- **[green bean](../ingredients/green-bean.md)**: 3 of our 23 recipes with cauliflower have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 23 recipes with cauliflower have it, 16.3 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 4 of our 23 recipes with cauliflower have it, 11.0 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 23 recipes with cauliflower have it, 9.2 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 12 of our 23 recipes with cauliflower have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 4 of our 23 recipes with cauliflower have it, 8.4 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 4 of our 23 recipes with cauliflower have it, 32.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[green bean](../ingredients/green-bean.md)**: 3 of our 23 recipes with cauliflower have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[potato](../ingredients/potato.md)**: 9 of our 23 recipes with cauliflower have it, 5.8 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 23 recipes with cauliflower have it, 5.0 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 23 recipes with cauliflower have it, 19.7 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 4 of our 23 recipes with cauliflower have it, 11.0 times as often as by chance
+- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 23 recipes with cauliflower have it, 16.3 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 5 of our 23 recipes with cauliflower have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[bell pepper](../ingredients/bell-pepper.md)**: 4 of our 23 recipes with cauliflower have it, 8.4 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 7 of our 23 recipes with cauliflower have it, 3.7 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 5 of our 23 recipes with cauliflower have it, 5.0 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 23 recipes with cauliflower have it, 4.9 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 23 recipes with cauliflower have it, 9.2 times as often as by chance
 
 ## In threes
 

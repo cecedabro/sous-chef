@@ -17,10 +17,10 @@ Source: [Dry Rub](../../catalogue/recipes/d/dry-rub.md).
 ## Looks like
 
 - [Spice Rub](../mixes/s-spice-rub.md): shares paprika, brown sugar, salt, black pepper, cayenne pepper
-- [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md): shares paprika, salt, black pepper, cayenne pepper
-- [Grill Seasoning](../mixes/g-grill-seasoning.md): shares paprika, brown sugar, salt, black pepper, cayenne pepper
 - [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md): shares paprika, brown sugar, salt, cayenne pepper
-- [Firecracker Rub](../mixes/f-firecracker-rub.md): shares brown sugar, salt, black pepper, cayenne pepper
+- [Rib Rub](../mixes/r-rib-rub.md): shares brown sugar, salt, mustard powder, cayenne pepper
+- [Barbecue Rub](../mixes/b-barbecue-rub.md): shares paprika, brown sugar, salt, cayenne pepper
+- [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md): shares paprika, brown sugar, salt, cayenne pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -21,18 +21,18 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[jaggery](../ingredients/jaggery.md)**: 6 of our 65 recipes with ghee have it, 39.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[cardamom](../ingredients/cardamom.md)**: 22 of our 65 recipes with ghee have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
 - **[cashew](../ingredients/cashew.md)**: 13 of our 65 recipes with ghee have it, 35.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[toor dal](../ingredients/toor-dal.md)**: 4 of our 65 recipes with ghee have it, 32.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[jaggery](../ingredients/jaggery.md)**: 6 of our 65 recipes with ghee have it, 39.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[turmeric](../ingredients/turmeric.md)**: 15 of our 65 recipes with ghee have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 6 of our 65 recipes with ghee have it, 27.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[cardamom](../ingredients/cardamom.md)**: 22 of our 65 recipes with ghee have it, 19.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 65 recipes with ghee have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[chile powder](../ingredients/chile-powder.md)**: 11 of our 65 recipes with ghee have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[asafoetida](../ingredients/asafoetida.md)**: 7 of our 65 recipes with ghee have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 65 recipes with ghee have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[curry leaf](../ingredients/curry-leaf.md)**: 7 of our 65 recipes with ghee have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[rosewater](../ingredients/rosewater.md)**: 3 of our 65 recipes with ghee have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[pistachio](../ingredients/pistachio.md)**: 4 of our 65 recipes with ghee have it, 13.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cumin](../ingredients/cumin.md)**: 17 of our 65 recipes with ghee have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[toor dal](../ingredients/toor-dal.md)**: 4 of our 65 recipes with ghee have it, 32.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[saffron](../ingredients/saffron.md)**: 6 of our 65 recipes with ghee have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 9 of our 65 recipes with ghee have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[khoya](../ingredients/khoya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 1 of our own recipes
 - **[moong dal](../ingredients/moong-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

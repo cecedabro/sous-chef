@@ -9,8 +9,8 @@ Source: [Dhana jiru](../../catalogue/mixes/dhana-jiru.md). A script picked the n
 - [Xawaash](../mixes/w-xawaash.md): shares cumin, coriander seed, cinnamon, black pepper
 - [Bafat](../mixes/w-bafat.md): shares cumin, coriander seed, cinnamon, black pepper
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cumin, coriander seed, cinnamon, black pepper
-- [Meat Masala](../mixes/m-meat-masala.md): shares cumin, coriander seed, cinnamon, black pepper
-- [Thuna paha](../mixes/w-thuna-paha.md): shares cumin, coriander seed, cinnamon, black pepper
+- [Kala masala](../mixes/w-kala-masala.md): shares cumin, coriander seed, cinnamon
+- [Mexican Seasoning](../mixes/m-mexican-seasoning.md): shares cumin, coriander seed, cinnamon, black pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

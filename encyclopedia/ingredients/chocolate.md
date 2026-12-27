@@ -18,18 +18,14 @@ Nutritionally dense or sweet food product from the seed of Theobroma cacao - coc
 
 ## Goes with
 
-- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 29 recipes with chocolate have it, 19.9 times as often as by chance
-- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 29 recipes with chocolate have it, 11.2 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 29 recipes with chocolate have it, 7.9 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 29 recipes with chocolate have it, 7.8 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 6 of our 29 recipes with chocolate have it, 7.1 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 5 of our 29 recipes with chocolate have it, 5.6 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 29 recipes with chocolate have it, 5.2 times as often as by chance
-- **[cream](../ingredients/cream.md)**: 3 of our 29 recipes with chocolate have it, 5.2 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 29 recipes with chocolate have it, 4.9 times as often as by chance
+- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 29 recipes with chocolate have it, 11.2 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 6 of our 29 recipes with chocolate have it, 7.1 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 29 recipes with chocolate have it, 19.9 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 29 recipes with chocolate have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 29 recipes with chocolate have it, 3.4 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 6 of our 29 recipes with chocolate have it, 1.8 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 29 recipes with chocolate have it, 7.9 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 5 of our 29 recipes with chocolate have it, 5.6 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 29 recipes with chocolate have it, 7.8 times as often as by chance
 - **[cocoa mass](../ingredients/cocoa-mass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[glucose syrup](../ingredients/glucose-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

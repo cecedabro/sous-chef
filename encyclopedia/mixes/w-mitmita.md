@@ -7,8 +7,8 @@ Source: [Mitmita](../../catalogue/mixes/mitmita.md). A script picked the names f
 ## Looks like
 
 - [Meat Masala](../mixes/m-meat-masala.md): shares black pepper, cardamom, cloves, cinnamon, cumin, chili pepper
-- [Berbere](../mixes/nl-berbere.md): shares black pepper, cardamom, salt, cinnamon, ginger
 - [Garam masala](../mixes/w-garam-masala.md): shares black pepper, cardamom, cloves, cinnamon, cumin
+- [Niter kibbeh](../mixes/nl-niter-kibbeh.md): shares cardamom, cloves, cinnamon, ginger
 - [Xawaash](../mixes/w-xawaash.md): shares black pepper, cardamom, cloves, cinnamon, cumin
 - [Bafat](../mixes/w-bafat.md): shares black pepper, cloves, cinnamon, cumin, chili pepper
 

@@ -21,12 +21,8 @@ decilitre: about 85.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[savory](../ingredients/savory.md)**: 3 of our 18 recipes with white bean have it, 41.6 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 18 recipes with white bean have it, 8.8 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 18 recipes with white bean have it, 3.7 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 5 of our 18 recipes with white bean have it, 3.4 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 4 of our 18 recipes with white bean have it, 2.5 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 18 recipes with white bean have it, 2.2 times as often as by chance
+- **[savory](../ingredients/savory.md)**: 3 of our 18 recipes with white bean have it, 41.6 times as often as by chance
 - **[salt pork](../ingredients/salt-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 

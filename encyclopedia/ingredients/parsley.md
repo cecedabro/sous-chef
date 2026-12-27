@@ -17,18 +17,18 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 348 recipes with parsley have it, 12.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 122 of our 348 recipes with parsley have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[cilantro](../ingredients/cilantro.md)**: 77 of our 348 recipes with parsley have it, 3.9 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 70 of our 348 recipes with parsley have it, 3.7 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 44 of our 348 recipes with parsley have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[lemon juice](../ingredients/lemon-juice.md)**: 62 of our 348 recipes with parsley have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[celery](../ingredients/celery.md)**: 35 of our 348 recipes with parsley have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[berbere](../ingredients/berbere.md)**: 17 of our 348 recipes with parsley have it, 9.4 times as often as by chance
-- **[bulgur](../ingredients/bulgur.md)**: 6 of our 348 recipes with parsley have it, 9.1 times as often as by chance
-- **[injera](../ingredients/injera.md)**: 4 of our 348 recipes with parsley have it, 8.1 times as often as by chance
-- **[kalamata olive](../ingredients/kalamata-olive.md)**: 3 of our 348 recipes with parsley have it, 7.3 times as often as by chance
-- **[celery seed](../ingredients/celery-seed.md)**: 5 of our 348 recipes with parsley have it, 5.5 times as often as by chance
-- **[scallop](../ingredients/scallop.md)**: 4 of our 348 recipes with parsley have it, 5.4 times as often as by chance
-- **[marjoram](../ingredients/marjoram.md)**: 11 of our 348 recipes with parsley have it, 5.2 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 8 of our 348 recipes with parsley have it, 4.9 times as often as by chance
-- **[chives](../ingredients/chives.md)**: 12 of our 348 recipes with parsley have it, 4.9 times as often as by chance
-- **[long grain rice](../ingredients/long-grain-rice.md)**: 8 of our 348 recipes with parsley have it, 4.6 times as often as by chance
-- **[feta](../ingredients/feta.md)**: 8 of our 348 recipes with parsley have it, 4.6 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 30 of our 348 recipes with parsley have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[dill](../ingredients/dill.md)**: 18 of our 348 recipes with parsley have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[cumin](../ingredients/cumin.md)**: 61 of our 348 recipes with parsley have it, 2.7 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 72 of our 348 recipes with parsley have it, 2.4 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 53 of our 348 recipes with parsley have it, 2.8 times as often as by chance
 - **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[cuttlefish](../ingredients/cuttlefish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -37,8 +37,8 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[beef shank](../ingredients/beef-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[veal shank](../ingredients/veal-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[pecorino](../ingredients/pecorino.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[veal shank](../ingredients/veal-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[piquillo pepper](../ingredients/piquillo-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 

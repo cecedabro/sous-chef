@@ -20,8 +20,8 @@ Source: [Spice Rub](../../catalogue/recipes/s/spice-rub.md).
 - [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md): shares paprika, salt, chipotle powder, brown sugar, lemon zest, rosemary, cayenne pepper
 - [Barbecue Rub](../mixes/b-barbecue-rub.md): shares paprika, salt, chipotle powder, brown sugar, lemon zest, rosemary, cayenne pepper
 - [Chop Rub](../mixes/c-chop-rub.md): shares salt, black pepper, chipotle powder, brown sugar, lemon zest, rosemary
-- [Dry Rub](../mixes/d-dry-rub.md): shares paprika, salt, black pepper, brown sugar, cayenne pepper
-- [Grill Seasoning](../mixes/g-grill-seasoning.md): shares paprika, salt, black pepper, brown sugar, rosemary, cayenne pepper
+- [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md): shares paprika, salt, brown sugar, lemon zest, cayenne pepper
+- [Country Roast Chicken Seasoning](../mixes/c-country-roast-chicken-seasoning.md): shares paprika, salt, chipotle powder, rosemary
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

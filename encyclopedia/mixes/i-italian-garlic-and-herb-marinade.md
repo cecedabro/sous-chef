@@ -18,11 +18,11 @@ Source: [Italian Garlic and Herb Marinade](../../catalogue/recipes/i/italian-gar
 
 ## Looks like
 
-- [Chimichurri](../mixes/w-chimichurri.md): shares garlic, parsley, oregano, olive oil
 - [Italian seasoning](../mixes/w-italian-seasoning.md): shares rosemary, parsley, black pepper, oregano, basil
+- [Herbes de Provence](../mixes/w-herbes-de-provence.md): shares rosemary, black pepper, oregano, basil
+- [Italian Seasoning](../mixes/i-italian-seasoning.md): shares rosemary, oregano, basil
+- [Chimichurri](../mixes/w-chimichurri.md): shares garlic, parsley, oregano, olive oil
 - [Seafood Marinade](../mixes/s-seafood-marinade.md): shares rosemary, parsley, black pepper, olive oil
-- [Pesto](../mixes/w-pesto.md): shares garlic, basil, olive oil
-- [Pistou](../mixes/w-pistou.md): shares garlic, basil, olive oil
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

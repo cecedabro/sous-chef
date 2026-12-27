@@ -6,7 +6,7 @@ Words we look for: wash, rinse. Named in 511 of 4239 recipes.
 
 ## Ingredients that get this most
 
-[long grain rice](../ingredients/long-grain-rice.md) (13 of 21), [scotch bonnet](../ingredients/scotch-bonnet.md) (11 of 24), [basmati rice](../ingredients/basmati-rice.md) (8 of 19), [bean](../ingredients/bean.md) (12 of 29), [ground crayfish](../ingredients/ground-crayfish.md) (16 of 40), [palm oil](../ingredients/palm-oil.md) (28 of 72), [fish](../ingredients/fish.md) (16 of 43), [saffron](../ingredients/saffron.md) (10 of 29), [bean sprout](../ingredients/bean-sprout.md) (9 of 29), [peanut oil](../ingredients/peanut-oil.md) (10 of 36), [strawberry](../ingredients/strawberry.md) (9 of 33), [mixed vegetables](../ingredients/mixed-vegetables.md) (7 of 26), [leek](../ingredients/leek.md) (18 of 67), [stock cube](../ingredients/stock-cube.md) (27 of 101), [sliced almond](../ingredients/sliced-almond.md) (4 of 15)
+[long grain rice](../ingredients/long-grain-rice.md) (13 of 21), [scotch bonnet](../ingredients/scotch-bonnet.md) (11 of 24), [basmati rice](../ingredients/basmati-rice.md) (8 of 19), [bean](../ingredients/bean.md) (12 of 29), [ground crayfish](../ingredients/ground-crayfish.md) (16 of 40), [palm oil](../ingredients/palm-oil.md) (28 of 72), [fish](../ingredients/fish.md) (16 of 43), [saffron](../ingredients/saffron.md) (10 of 29), [bean sprout](../ingredients/bean-sprout.md) (9 of 29), [peanut oil](../ingredients/peanut-oil.md) (10 of 36), [strawberry](../ingredients/strawberry.md) (9 of 33), [mixed vegetables](../ingredients/mixed-vegetables.md) (7 of 26), [leek](../ingredients/leek.md) (18 of 67), [stock cube](../ingredients/stock-cube.md) (27 of 101), [chickpea](../ingredients/chickpea.md) (9 of 34)
 
 ## Cuisines that do it most
 

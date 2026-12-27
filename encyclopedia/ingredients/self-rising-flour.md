@@ -12,18 +12,18 @@ Flour premixed with chemical leavening agents. [Nederlands](https://nl.wikipedia
 
 ## Goes with
 
-- **[speculaas spice](../ingredients/speculaas-spice.md)**: 3 of our 56 recipes with self rising flour have it, 75.7 times as often as by chance
-- **[cooking apple](../ingredients/cooking-apple.md)**: 3 of our 56 recipes with self rising flour have it, 25.2 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: 20 of our 56 recipes with self rising flour have it, 20.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[raspberry](../ingredients/raspberry.md)**: 3 of our 56 recipes with self rising flour have it, 17.5 times as often as by chance
-- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 56 recipes with self rising flour have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[currant](../ingredients/currant.md)**: 3 of our 56 recipes with self rising flour have it, 9.9 times as often as by chance
-- **[jam](../ingredients/jam.md)**: 3 of our 56 recipes with self rising flour have it, 8.7 times as often as by chance
-- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 4 of our 56 recipes with self rising flour have it, 8.2 times as often as by chance
-- **[chocolate](../ingredients/chocolate.md)**: 3 of our 56 recipes with self rising flour have it, 7.8 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 13 of our 56 recipes with self rising flour have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 56 recipes with self rising flour have it, 5.8 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 3 of our 56 recipes with self rising flour have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 17 of our 56 recipes with self rising flour have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[egg](../ingredients/egg.md)**: 35 of our 56 recipes with self rising flour have it, 3.2 times as often as by chance
+- **[speculaas spice](../ingredients/speculaas-spice.md)**: 3 of our 56 recipes with self rising flour have it, 75.7 times as often as by chance
+- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 56 recipes with self rising flour have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 9 of our 56 recipes with self rising flour have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[margarine](../ingredients/margarine.md)**: 10 of our 56 recipes with self rising flour have it, 5.0 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 12 of our 56 recipes with self rising flour have it, 4.0 times as often as by chance
+- **[cooking apple](../ingredients/cooking-apple.md)**: 3 of our 56 recipes with self rising flour have it, 25.2 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 6 of our 56 recipes with self rising flour have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[milk](../ingredients/milk.md)**: 16 of our 56 recipes with self rising flour have it, 2.5 times as often as by chance
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes

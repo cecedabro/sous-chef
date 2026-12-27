@@ -23,10 +23,10 @@ Source: [Chicken Marinade](../../catalogue/recipes/c/chicken-marinade.md).
 ## Looks like
 
 - [Seafood Marinade](../mixes/s-seafood-marinade.md): shares white wine, rosemary, olive oil, lemon zest, thyme, black pepper
-- [Firecracker Marinade](../mixes/f-firecracker-marinade.md): shares white wine, garlic, olive oil, lemon zest, salt, black pepper
 - [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md): shares cayenne pepper, rosemary, lemon zest, thyme, salt
+- [Barbecue Chicken Rub](../mixes/b-barbecue-chicken-rub.md): shares lemon pepper, cayenne pepper, rosemary, salt
+- [Country Roast Chicken Seasoning](../mixes/c-country-roast-chicken-seasoning.md): shares lemon pepper, rosemary, thyme, salt
 - [Spice Rub](../mixes/s-spice-rub.md): shares cayenne pepper, rosemary, lemon zest, salt, black pepper
-- [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md): shares garlic, rosemary, olive oil, salt, black pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

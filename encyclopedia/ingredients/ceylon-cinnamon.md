@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of flowering plant. Latin: *Cinnamomum verum*. [Wikipedia](https://en.wikipedia.org/wiki/Cinnamomum_verum) · [Nederlands](https://nl.wikipedia.org/wiki/Cinnamomum_verum) · [Wikidata Q370239](https://www.wikidata.org/wiki/Q370239)
+Latin: *Cinnamomum verum*. [Wikipedia](https://en.wikipedia.org/wiki/Cinnamomum_verum) · [Nederlands](https://nl.wikipedia.org/wiki/Cinnamomum_verum) · [Wikidata Q370239](https://www.wikidata.org/wiki/Q370239)
 
 ## What it weighs
 

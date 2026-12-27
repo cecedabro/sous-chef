@@ -9,8 +9,8 @@ Source: [Sambal](../../catalogue/mixes/sambal.md). A script picked the names fro
 - [Nam phrik](../mixes/w-nam-phrik.md): shares chili pepper, shallot, garlic, shrimp paste, salt, lime juice
 - [Lunumiris](../mixes/w-lunumiris.md): shares chili pepper, shallot, salt, lime juice
 - [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md): shares chili pepper, galangal, ginger, tamarind
+- [Powder-douce](../mixes/w-powder-douce.md): shares galangal, ginger, long pepper
 - [Curry paste](../mixes/w-curry-paste.md): shares chili pepper, garlic, galangal, ginger, tamarind
-- [Ras el hanout](../mixes/w-ras-el-hanout.md): shares chili pepper, garlic, galangal, ginger, salt, long pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

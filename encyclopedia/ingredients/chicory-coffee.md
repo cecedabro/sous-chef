@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of plants. Latin: *Cichorium*. [Wikipedia](https://en.wikipedia.org/wiki/Cichorium) · [Nederlands](https://nl.wikipedia.org/wiki/Cichorei) · [Wikidata Q158514](https://www.wikidata.org/wiki/Q158514)
+Latin: *Cichorium*. [Wikipedia](https://en.wikipedia.org/wiki/Cichorium) · [Nederlands](https://nl.wikipedia.org/wiki/Cichorei) · [Wikidata Q158514](https://www.wikidata.org/wiki/Q158514)
 
 ## Diet
 

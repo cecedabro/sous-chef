@@ -18,18 +18,17 @@ Snack food consisting of any mixture of mechanically or manually combined nuts. 
 
 ## Goes with
 
-- **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 33 recipes with mixed nuts have it, 48.2 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 33 recipes with mixed nuts have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 18 of our 33 recipes with mixed nuts have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[yeast](../ingredients/yeast.md)**: 3 of our 33 recipes with mixed nuts have it, 7.4 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 6 of our 33 recipes with mixed nuts have it, 7.3 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: 7 of our 33 recipes with mixed nuts have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[baking powder](../ingredients/baking-powder.md)**: 12 of our 33 recipes with mixed nuts have it, 6.8 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 3 of our 33 recipes with mixed nuts have it, 5.9 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 33 recipes with mixed nuts have it, 5.9 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 33 recipes with mixed nuts have it, 4.9 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 33 recipes with mixed nuts have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[cinnamon](../ingredients/cinnamon.md)**: 13 of our 33 recipes with mixed nuts have it, 4.8 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 4 of our 33 recipes with mixed nuts have it, 3.4 times as often as by chance
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 33 recipes with mixed nuts have it, 48.2 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 17 of our 33 recipes with mixed nuts have it, 2.7 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 17 of our 33 recipes with mixed nuts have it, 2.6 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 6 of our 33 recipes with mixed nuts have it, 7.3 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 33 recipes with mixed nuts have it, 5.9 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 3 of our 33 recipes with mixed nuts have it, 7.4 times as often as by chance
 - **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

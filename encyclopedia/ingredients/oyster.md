@@ -21,9 +21,9 @@ Salt-water bivalve mollusc. [Wikipedia](https://en.wikipedia.org/wiki/Oyster) ·
 
 - **[mace](../ingredients/mace.md)**: 5 of our 10 recipes with oyster have it, 96.3 times as often as by chance
 - **[cream](../ingredients/cream.md)**: 3 of our 10 recipes with oyster have it, 15.0 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 10 recipes with oyster have it, 7.4 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 3 of our 10 recipes with oyster have it, 9.8 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 3 of our 10 recipes with oyster have it, 7.6 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 10 recipes with oyster have it, 7.4 times as often as by chance
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[hollandaise](../ingredients/hollandaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

@@ -21,18 +21,18 @@ decilitre: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[sultana](../ingredients/sultana.md)**: 3 of our 23 recipes with currant have it, 92.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[suet](../ingredients/suet.md)**: 4 of our 23 recipes with currant have it, 92.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[brandy](../ingredients/brandy.md)**: 5 of our 23 recipes with currant have it, 40.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[sliced almond](../ingredients/sliced-almond.md)**: 3 of our 23 recipes with currant have it, 36.9 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 5 of our 23 recipes with currant have it, 16.2 times as often as by chance
+- **[sultana](../ingredients/sultana.md)**: 3 of our 23 recipes with currant have it, 92.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[lemon zest](../ingredients/lemon-zest.md)**: 7 of our 23 recipes with currant have it, 14.5 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 5 of our 23 recipes with currant have it, 16.2 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 14 of our 23 recipes with currant have it, 3.1 times as often as by chance
+- **[sliced almond](../ingredients/sliced-almond.md)**: 3 of our 23 recipes with currant have it, 36.9 times as often as by chance
 - **[apple](../ingredients/apple.md)**: 5 of our 23 recipes with currant have it, 11.7 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 23 recipes with currant have it, 9.9 times as often as by chance
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 23 recipes with currant have it, 8.4 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 23 recipes with currant have it, 7.4 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 23 recipes with currant have it, 4.3 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 23 recipes with currant have it, 3.7 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 23 recipes with currant have it, 9.9 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 23 recipes with currant have it, 7.2 times as often as by chance
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes

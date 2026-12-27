@@ -6,11 +6,11 @@ Source: [Yaji (spice blend)](../../catalogue/mixes/yaji-spice-blend.md). A scrip
 
 ## Looks like
 
+- [Tandoori masala](../mixes/w-tandoori-masala.md): shares ginger, cayenne pepper
 - [Mitmita](../mixes/w-mitmita.md): shares chili pepper, ginger, salt, black pepper, cloves
-- [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md): shares onion powder, salt, black pepper, cayenne pepper
-- [Merkén](../mixes/w-merken.md): shares chili pepper, salt, black pepper
-- [Balsamic Marinade](../mixes/b-balsamic-marinade.md): shares salt, black pepper, cayenne pepper
-- [Lunumiris](../mixes/w-lunumiris.md): shares chili pepper, salt, black pepper
+- [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md): shares ginger, cloves
+- [Cajunkruiden](../mixes/nl-cajunkruiden.md): shares onion powder, black pepper, cayenne pepper
+- [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md): shares onion powder, salt, cayenne pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

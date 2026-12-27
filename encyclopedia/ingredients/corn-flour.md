@@ -11,10 +11,6 @@ Flour made from dried maize (corn). [Wikipedia](https://en.wikipedia.org/wiki/Ma
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
-## Goes with
-
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 12 recipes with corn flour have it, 2.8 times as often as by chance
-
 ## Choosing and keeping
 
 Corn flour can be kept at room temperature in an airtight container for a long time. However, if it's a whole-grain variety, it's best to store it in the freezer to prevent it from going rancid as quickly.

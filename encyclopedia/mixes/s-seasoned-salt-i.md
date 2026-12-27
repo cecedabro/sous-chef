@@ -17,10 +17,10 @@ Source: [Seasoned Salt I](../../catalogue/recipes/s/seasoned-salt-i.md).
 ## Looks like
 
 - [Barbecue Rub](../mixes/b-barbecue-rub.md): shares salt, garlic powder, paprika, lemon zest, rosemary
-- [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md): shares salt, garlic powder, paprika, celery seed
-- [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md): shares salt, paprika, lemon zest, rosemary
 - [Salmon Seasoning](../mixes/s-salmon-seasoning.md): shares salt, garlic powder, paprika, lemon zest
-- [Spice Rub](../mixes/s-spice-rub.md): shares salt, paprika, lemon zest, rosemary
+- [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md): shares salt, garlic powder, paprika, celery seed
+- [Seafood Seasoning](../mixes/s-seafood-seasoning.md): shares paprika, celery seed, lemon zest, rosemary
+- [Gremolata](../mixes/w-gremolata.md): shares lemon zest, parsley
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

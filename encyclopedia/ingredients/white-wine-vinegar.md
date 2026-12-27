@@ -23,13 +23,7 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 - **[oregano](../ingredients/oregano.md)**: 5 of our 18 recipes with white wine vinegar have it, 9.7 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 5 of our 18 recipes with white wine vinegar have it, 5.1 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 18 recipes with white wine vinegar have it, 4.3 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 3 of our 18 recipes with white wine vinegar have it, 4.1 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 18 recipes with white wine vinegar have it, 3.8 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 18 recipes with white wine vinegar have it, 3.0 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 4 of our 18 recipes with white wine vinegar have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 18 recipes with white wine vinegar have it, 2.6 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 3 of our 18 recipes with white wine vinegar have it, 2.6 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 3 of our own recipes
 - **[dijon mustard](../ingredients/dijon-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 

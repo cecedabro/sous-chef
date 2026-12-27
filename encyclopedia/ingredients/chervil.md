@@ -17,8 +17,6 @@ decilitre: about 12.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[parsley](../ingredients/parsley.md)**: 3 of our 8 recipes with chervil have it, 4.6 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 3 of our 8 recipes with chervil have it, 1.9 times as often as by chance
 - **[salsify](../ingredients/salsify.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes

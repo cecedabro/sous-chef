@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of plants. Latin: *Morus*. [Wikipedia](https://en.wikipedia.org/wiki/Morus_%28plant%29) · [Nederlands](https://nl.wikipedia.org/wiki/Moerbei) · [Wikidata Q44789](https://www.wikidata.org/wiki/Q44789)
+Latin: *Morus*. [Wikipedia](https://en.wikipedia.org/wiki/Morus_%28plant%29) · [Nederlands](https://nl.wikipedia.org/wiki/Moerbei) · [Wikidata Q44789](https://www.wikidata.org/wiki/Q44789)
 
 ## What it weighs
 

@@ -6,11 +6,11 @@ Source: [Chimichurri](../../catalogue/mixes/chimichurri.md). A script picked the
 
 ## Looks like
 
-- [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md): shares parsley, garlic, olive oil, oregano
 - [Zhug](../mixes/w-zhug.md): shares parsley, chili pepper, olive oil, lemon juice
-- [Gremolata](../mixes/w-gremolata.md): shares parsley, garlic
+- [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md): shares parsley, garlic, olive oil, oregano
 - [Seafood Marinade](../mixes/s-seafood-marinade.md): shares parsley, olive oil, lemon juice
 - [Tatbila](../mixes/w-tatbila.md): shares parsley, garlic, lemon juice
+- [Chermoula](../mixes/w-chermoula.md): shares parsley, chili pepper, garlic, olive oil, lemon juice
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

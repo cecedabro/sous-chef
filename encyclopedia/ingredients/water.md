@@ -21,28 +21,25 @@ Chemical compound whose molecules are formed by two hydrogen atoms and one oxyge
 
 ## Goes with
 
-- **[wheat gluten](../ingredients/wheat-gluten.md)**: 3 of our 1022 recipes with water have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[periwinkle](../ingredients/periwinkle.md)**: 4 of our 1022 recipes with water have it, 4.1 times as often as by chance
-- **[millet flour](../ingredients/millet-flour.md)**: 4 of our 1022 recipes with water have it, 4.1 times as often as by chance
-- **[brown lentil](../ingredients/brown-lentil.md)**: 4 of our 1022 recipes with water have it, 4.1 times as often as by chance
-- **[black cumin](../ingredients/black-cumin.md)**: 4 of our 1022 recipes with water have it, 4.1 times as often as by chance
-- **[barley](../ingredients/barley.md)**: 5 of our 1022 recipes with water have it, 4.1 times as often as by chance
-- **[squash](../ingredients/squash.md)**: 6 of our 1022 recipes with water have it, 3.6 times as often as by chance
 - **[dry yeast](../ingredients/dry-yeast.md)**: 64 of our 1022 recipes with water have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
-- **[soybean](../ingredients/soybean.md)**: 4 of our 1022 recipes with water have it, 3.3 times as often as by chance
-- **[sourdough starter](../ingredients/sourdough-starter.md)**: 4 of our 1022 recipes with water have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[mung bean](../ingredients/mung-bean.md)**: 4 of our 1022 recipes with water have it, 3.3 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 29 of our 1022 recipes with water have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[bread flour](../ingredients/bread-flour.md)**: 11 of our 1022 recipes with water have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[flour](../ingredients/flour.md)**: 241 of our 1022 recipes with water have it, 1.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[ghee](../ingredients/ghee.md)**: 33 of our 1022 recipes with water have it, 2.1 times as often as by chance
+- **[wheat gluten](../ingredients/wheat-gluten.md)**: 3 of our 1022 recipes with water have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 16 of our 1022 recipes with water have it, 2.6 times as often as by chance
+- **[barley](../ingredients/barley.md)**: 5 of our 1022 recipes with water have it, 4.1 times as often as by chance
+- **[milk powder](../ingredients/milk-powder.md)**: 5 of our 1022 recipes with water have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cassava flour](../ingredients/cassava-flour.md)**: 8 of our 1022 recipes with water have it, 3.3 times as often as by chance
 - **[citric acid](../ingredients/citric-acid.md)**: 8 of our 1022 recipes with water have it, 3.3 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 20 of our own recipes
+- **[sourdough starter](../ingredients/sourdough-starter.md)**: 4 of our 1022 recipes with water have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[jelly powder](../ingredients/jelly-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 8 of our own recipes
 - **[malt extract](../ingredients/malt-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[wheat starch](../ingredients/wheat-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[textured vegetable protein](../ingredients/textured-vegetable-protein.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[green tea](../ingredients/green-tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 241 of our own recipes
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[egg white powder](../ingredients/egg-white-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 

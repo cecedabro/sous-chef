@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of plants. Latin: *Amaranthus*. [Wikipedia](https://en.wikipedia.org/wiki/Amaranth) · [Nederlands](https://nl.wikipedia.org/wiki/Amarant_%28geslacht%29) · [Wikidata Q156344](https://www.wikidata.org/wiki/Q156344)
+Latin: *Amaranthus*. [Wikipedia](https://en.wikipedia.org/wiki/Amaranth) · [Nederlands](https://nl.wikipedia.org/wiki/Amarant_%28geslacht%29) · [Wikidata Q156344](https://www.wikidata.org/wiki/Q156344)
 
 ## What it weighs
 

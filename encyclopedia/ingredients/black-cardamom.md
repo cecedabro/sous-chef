@@ -13,24 +13,35 @@ Latin: *Amomum subulatum*. [Wikipedia](https://en.wikipedia.org/wiki/Black_carda
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 3 of our 4 recipes with black cardamom have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 4 recipes with black cardamom have it, 4.2 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 2 of our own recipes
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 5 recipes with black cardamom have it, 33.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
+- **[cumin](../ingredients/cumin.md)**: 4 of our 5 recipes with black cardamom have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[cloves](../ingredients/cloves.md)**: 3 of our 5 recipes with black cardamom have it, 19.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 5 recipes with black cardamom have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
-- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
+- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[chile powder](../ingredients/chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
-- **[cinnamon](../ingredients/cinnamon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 2 of our own recipes
 - **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
-- **[cloves](../ingredients/cloves.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
+- **[basmati rice](../ingredients/basmati-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
+
+## In threes
+
+- [black cardamom](../ingredients/black-cardamom.md) + [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md): 3 recipes
+- [black cardamom](../ingredients/black-cardamom.md) + [cardamom](../ingredients/cardamom.md) + [cloves](../ingredients/cloves.md): 3 recipes
+- [black cardamom](../ingredients/black-cardamom.md) + [cardamom](../ingredients/cardamom.md) + [cumin](../ingredients/cumin.md): 3 recipes
+- [black cardamom](../ingredients/black-cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 3 recipes
+- [black cardamom](../ingredients/black-cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [cumin](../ingredients/cumin.md): 3 recipes
+- [black cardamom](../ingredients/black-cardamom.md) + [cloves](../ingredients/cloves.md) + [cumin](../ingredients/cumin.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
-[Buknu](../mixes/w-buknu.md)
+[Buknu](../mixes/w-buknu.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md)
 
 ## Choosing and keeping
 
@@ -50,9 +61,10 @@ Not known: no clear match in our nutrition tables.
 
 [GBIF 5301632](https://www.gbif.org/species/5301632) · [NCBI taxonomy 1008370](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1008370) · [World Flora Online wfo-0000339263](https://www.worldfloraonline.org/taxon/wfo-0000339263)
 
-## Recipes (4)
+## Recipes (5)
 
 - [Quorn Pitta](../../catalogue/recipes/q/quorn-pitta.md)
+- [Homemade Garam Masala](../../catalogue/recipes/h/homemade-garam-masala.md)
 - [Katchi Biryani](../../catalogue/recipes/k/katchi-biryani.md)
 - [Prawn Curry](../../catalogue/recipes/p/prawn-curry.md)
 - [Murgh Musallam (Indian Stewed Spiced Chicken)](../../catalogue/recipes/m/murgh-musallam-indian-stewed-spiced-chicken.md)

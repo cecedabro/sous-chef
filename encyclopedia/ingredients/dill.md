@@ -17,18 +17,16 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[pickle](../ingredients/pickle.md)**: 4 of our 53 recipes with dill have it, 12.8 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 9 of our 53 recipes with dill have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[mint](../ingredients/mint.md)**: 7 of our 53 recipes with dill have it, 7.7 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 9 of our 53 recipes with dill have it, 7.7 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 6 of our 53 recipes with dill have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[white pepper](../ingredients/white-pepper.md)**: 3 of our 53 recipes with dill have it, 5.5 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 53 recipes with dill have it, 5.2 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 18 of our 53 recipes with dill have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 53 recipes with dill have it, 4.0 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 9 of our 53 recipes with dill have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cucumber](../ingredients/cucumber.md)**: 6 of our 53 recipes with dill have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[yogurt](../ingredients/yogurt.md)**: 9 of our 53 recipes with dill have it, 7.7 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 7 of our 53 recipes with dill have it, 7.7 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 4 of our 53 recipes with dill have it, 12.8 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 6 of our 53 recipes with dill have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[oregano](../ingredients/oregano.md)**: 6 of our 53 recipes with dill have it, 3.9 times as often as by chance
-- **[spinach](../ingredients/spinach.md)**: 3 of our 53 recipes with dill have it, 3.9 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 53 recipes with dill have it, 3.6 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 8 of our 53 recipes with dill have it, 2.8 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 6 of our 53 recipes with dill have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[smoked salmon](../ingredients/smoked-salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

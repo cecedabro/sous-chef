@@ -8,9 +8,9 @@ Source: [Bouquet garni](../../catalogue/mixes/bouquet-garni.md). A script picked
 
 - [Herbes de Provence](../mixes/w-herbes-de-provence.md): shares thyme, bay leaf, basil, rosemary, black pepper, savory, tarragon
 - [Italian seasoning](../mixes/w-italian-seasoning.md): shares thyme, parsley, basil, rosemary, black pepper, savory
-- [Seafood Marinade](../mixes/s-seafood-marinade.md): shares thyme, parsley, rosemary, black pepper
-- [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md): shares parsley, basil, rosemary, black pepper
 - [Italian Seasoning](../mixes/i-italian-seasoning.md): shares thyme, basil, rosemary, savory
+- [Fines herbes](../mixes/w-fines-herbes.md): shares parsley, chervil, tarragon
+- [Homemade Fines Herbes](../mixes/h-homemade-fines-herbes.md): shares parsley, chervil, tarragon
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of plants. Latin: *Sambucus*. [Wikipedia](https://en.wikipedia.org/wiki/Sambucus) · [Nederlands](https://nl.wikipedia.org/wiki/Vlier_%28geslacht%29) · [Wikidata Q131448](https://www.wikidata.org/wiki/Q131448)
+Latin: *Sambucus*. [Wikipedia](https://en.wikipedia.org/wiki/Sambucus) · [Nederlands](https://nl.wikipedia.org/wiki/Vlier_%28geslacht%29) · [Wikidata Q131448](https://www.wikidata.org/wiki/Q131448)
 
 ## What it weighs
 

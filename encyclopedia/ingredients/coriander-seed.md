@@ -17,30 +17,30 @@ teaspoon: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 166 recipes with coriander seed have it, 14.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 166 recipes with coriander seed have it, 14.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
-- **[garlic paste](../ingredients/garlic-paste.md)**: 6 of our 166 recipes with coriander seed have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[cumin](../ingredients/cumin.md)**: 104 of our 166 recipes with coriander seed have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
 - **[turmeric](../ingredients/turmeric.md)**: 55 of our 166 recipes with coriander seed have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
-- **[toor dal](../ingredients/toor-dal.md)**: 3 of our 166 recipes with coriander seed have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 6 of our 166 recipes with coriander seed have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[fennel seed](../ingredients/fennel-seed.md)**: 4 of our 166 recipes with coriander seed have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[red lentil](../ingredients/red-lentil.md)**: 3 of our 166 recipes with coriander seed have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[cilantro](../ingredients/cilantro.md)**: 50 of our 166 recipes with coriander seed have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[paprika](../ingredients/paprika.md)**: 46 of our 166 recipes with coriander seed have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[chile powder](../ingredients/chile-powder.md)**: 26 of our 166 recipes with coriander seed have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 68 of our 166 recipes with coriander seed have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cardamom](../ingredients/cardamom.md)**: 18 of our 166 recipes with coriander seed have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 40 of our 166 recipes with coriander seed have it, 4.5 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 166 recipes with coriander seed have it, 14.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 13 of our 166 recipes with coriander seed have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[ginger](../ingredients/ginger.md)**: 24 of our 166 recipes with coriander seed have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[curry leaf](../ingredients/curry-leaf.md)**: 10 of our 166 recipes with coriander seed have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[lamb](../ingredients/lamb.md)**: 6 of our 166 recipes with coriander seed have it, 7.7 times as often as by chance
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 2 of our own recipes
 - **[ajwain](../ingredients/ajwain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
-- **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
+- **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[fennel](../ingredients/fennel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[cream](../ingredients/cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 4 of our own recipes
+- **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 
 ## In threes
 

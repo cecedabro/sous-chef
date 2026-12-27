@@ -13,18 +13,18 @@ Paste made from tomatoes. [Wikipedia](https://en.wikipedia.org/wiki/Tomato_paste
 
 ## Goes with
 
-- **[lasagna sheet](../ingredients/lasagna-sheet.md)**: 4 of our 157 recipes with tomato paste have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[brown lentil](../ingredients/brown-lentil.md)**: 3 of our 157 recipes with tomato paste have it, 20.2 times as often as by chance
-- **[italian sausage](../ingredients/italian-sausage.md)**: 4 of our 157 recipes with tomato paste have it, 13.5 times as often as by chance
-- **[squash](../ingredients/squash.md)**: 3 of our 157 recipes with tomato paste have it, 11.6 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 7 of our 157 recipes with tomato paste have it, 9.5 times as often as by chance
-- **[stewing beef](../ingredients/stewing-beef.md)**: 4 of our 157 recipes with tomato paste have it, 8.3 times as often as by chance
-- **[malt vinegar](../ingredients/malt-vinegar.md)**: 3 of our 157 recipes with tomato paste have it, 8.1 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 7 of our 157 recipes with tomato paste have it, 7.0 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 15 of our 157 recipes with tomato paste have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[beef stock](../ingredients/beef-stock.md)**: 15 of our 157 recipes with tomato paste have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[macaroni](../ingredients/macaroni.md)**: 3 of our 157 recipes with tomato paste have it, 6.2 times as often as by chance
-- **[ricotta](../ingredients/ricotta.md)**: 6 of our 157 recipes with tomato paste have it, 5.6 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 15 of our 157 recipes with tomato paste have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 25 of our 157 recipes with tomato paste have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[oregano](../ingredients/oregano.md)**: 17 of our 157 recipes with tomato paste have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[lasagna sheet](../ingredients/lasagna-sheet.md)**: 4 of our 157 recipes with tomato paste have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[carrot](../ingredients/carrot.md)**: 32 of our 157 recipes with tomato paste have it, 3.4 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 37 of our 157 recipes with tomato paste have it, 2.9 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 29 of our 157 recipes with tomato paste have it, 3.4 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 16 of our 157 recipes with tomato paste have it, 5.2 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 27 of our 157 recipes with tomato paste have it, 3.2 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 17 of our 157 recipes with tomato paste have it, 4.1 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 26 of our 157 recipes with tomato paste have it, 2.9 times as often as by chance
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes

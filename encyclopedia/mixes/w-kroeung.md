@@ -6,11 +6,11 @@ Source: [Kroeung](../../catalogue/mixes/kroeung.md). A script picked the names f
 
 ## Looks like
 
-- [Curry paste](../mixes/w-curry-paste.md): shares lemongrass, galangal, turmeric, garlic
 - [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md): shares lemongrass, galangal, turmeric
+- [Curry paste](../mixes/w-curry-paste.md): shares lemongrass, galangal, turmeric, garlic
+- [Seeni sambol](../mixes/w-seeni-sambol.md): shares lemongrass, red chili pepper
 - [Sambal](../mixes/w-sambal.md): shares galangal, garlic, shallot
-- [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md): shares turmeric, garlic
-- [Tamil Spice Mix (Milagai Podi)](../mixes/t-tamil-spice-mix-milagai-podi.md): shares turmeric, garlic
+- [Ras el hanout](../mixes/w-ras-el-hanout.md): shares galangal, turmeric, garlic
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

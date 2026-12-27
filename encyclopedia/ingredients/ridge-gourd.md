@@ -4,7 +4,7 @@
 
 ## What it is
 
-Genus of vines. Latin: *Luffa*. [Wikipedia](https://en.wikipedia.org/wiki/Luffa) · [Nederlands](https://nl.wikipedia.org/wiki/Luffa) · [Wikidata Q232909](https://www.wikidata.org/wiki/Q232909)
+Latin: *Luffa*. [Wikipedia](https://en.wikipedia.org/wiki/Luffa) · [Nederlands](https://nl.wikipedia.org/wiki/Luffa) · [Wikidata Q232909](https://www.wikidata.org/wiki/Q232909)
 
 ## Nutrition per 100 g
 

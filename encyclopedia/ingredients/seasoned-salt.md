@@ -20,9 +20,6 @@ Blend of table salt, herbs, spices, etc.. [Wikipedia](https://en.wikipedia.org/w
 - **[onion powder](../ingredients/onion-powder.md)**: 3 of our 25 recipes with seasoned salt have it, 19.6 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 4 of our 25 recipes with seasoned salt have it, 6.7 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 25 recipes with seasoned salt have it, 6.0 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 3 of our 25 recipes with seasoned salt have it, 2.9 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 4 of our 25 recipes with seasoned salt have it, 1.8 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 7 of our 25 recipes with seasoned salt have it, 1.6 times as often as by chance
 - **[rice milk](../ingredients/rice-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[coffee creamer](../ingredients/coffee-creamer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 3 of our own recipes

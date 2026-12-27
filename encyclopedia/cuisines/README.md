@@ -14,7 +14,7 @@ Only cuisines with at least 25 recipes, because fewer say too little.
 | [french](french.md) | 94 | bouquet garni, thyme, bay leaf, white pepper, nutmeg, parsley |
 | [german](german.md) | 26 | cloves, cinnamon, vanilla extract |
 | [greek](greek.md) | 30 | dill, oregano, mint, rosemary, cinnamon, thyme |
-| [indian](indian.md) | 186 | curry leaf, garam masala, chaat masala, black cardamom, asafoetida, fenugreek leaf |
+| [indian](indian.md) | 186 | curry leaf, garam masala, chaat masala, asafoetida, fenugreek leaf, mustard seed |
 | [indonesian](indonesian.md) | 36 | fresh turmeric, candlenut, salam leaf, turmeric, coriander seed |
 | [italian](italian.md) | 163 | italian seasoning, basil, oregano, rosemary, chile flakes, parsley |
 | [japanese](japanese.md) | 40 | sesame seed |

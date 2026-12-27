@@ -13,18 +13,18 @@
 
 ## Goes with
 
-- **[anise](../ingredients/anise.md)**: 3 of our 50 recipes with allspice have it, 19.6 times as often as by chance
-- **[orange zest](../ingredients/orange-zest.md)**: 5 of our 50 recipes with allspice have it, 17.0 times as often as by chance
-- **[dark rum](../ingredients/dark-rum.md)**: 3 of our 50 recipes with allspice have it, 15.9 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 4 of our 50 recipes with allspice have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[cloves](../ingredients/cloves.md)**: 23 of our 50 recipes with allspice have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[onion powder](../ingredients/onion-powder.md)**: 3 of our 50 recipes with allspice have it, 9.8 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 17 of our 50 recipes with allspice have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[ground ginger](../ingredients/ground-ginger.md)**: 5 of our 50 recipes with allspice have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[cinnamon](../ingredients/cinnamon.md)**: 22 of our 50 recipes with allspice have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 4 of our 50 recipes with allspice have it, 4.1 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 4 of our 50 recipes with allspice have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 8 of our 50 recipes with allspice have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[lemon zest](../ingredients/lemon-zest.md)**: 4 of our 50 recipes with allspice have it, 3.8 times as often as by chance
+- **[ground ginger](../ingredients/ground-ginger.md)**: 5 of our 50 recipes with allspice have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[orange zest](../ingredients/orange-zest.md)**: 5 of our 50 recipes with allspice have it, 17.0 times as often as by chance
+- **[anise](../ingredients/anise.md)**: 3 of our 50 recipes with allspice have it, 19.6 times as often as by chance
+- **[dark rum](../ingredients/dark-rum.md)**: 3 of our 50 recipes with allspice have it, 15.9 times as often as by chance
+- **[onion powder](../ingredients/onion-powder.md)**: 3 of our 50 recipes with allspice have it, 9.8 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 7 of our 50 recipes with allspice have it, 3.4 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 50 recipes with allspice have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[apple cider](../ingredients/apple-cider.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

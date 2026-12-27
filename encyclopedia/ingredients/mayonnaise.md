@@ -30,18 +30,18 @@ decilitre: about 93.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[beef chuck](../ingredients/beef-chuck.md)**: 4 of our 89 recipes with mayonnaise have it, 23.8 times as often as by chance
-- **[chipotle in adobo](../ingredients/chipotle-in-adobo.md)**: 3 of our 89 recipes with mayonnaise have it, 17.9 times as often as by chance
 - **[lettuce](../ingredients/lettuce.md)**: 14 of our 89 recipes with mayonnaise have it, 17.1 times as often as by chance
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 6 of our 89 recipes with mayonnaise have it, 15.0 times as often as by chance
-- **[tuna](../ingredients/tuna.md)**: 3 of our 89 recipes with mayonnaise have it, 14.3 times as often as by chance
-- **[garlic salt](../ingredients/garlic-salt.md)**: 3 of our 89 recipes with mayonnaise have it, 13.0 times as often as by chance
-- **[celery seed](../ingredients/celery-seed.md)**: 3 of our 89 recipes with mayonnaise have it, 13.0 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: 13 of our 89 recipes with mayonnaise have it, 11.3 times as often as by chance
-- **[crab](../ingredients/crab.md)**: 3 of our 89 recipes with mayonnaise have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[mustard powder](../ingredients/mustard-powder.md)**: 6 of our 89 recipes with mayonnaise have it, 9.2 times as often as by chance
-- **[broccoli](../ingredients/broccoli.md)**: 4 of our 89 recipes with mayonnaise have it, 8.3 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 7 of our 89 recipes with mayonnaise have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[ketchup](../ingredients/ketchup.md)**: 10 of our 89 recipes with mayonnaise have it, 7.9 times as often as by chance
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 6 of our 89 recipes with mayonnaise have it, 15.0 times as often as by chance
+- **[beef chuck](../ingredients/beef-chuck.md)**: 4 of our 89 recipes with mayonnaise have it, 23.8 times as often as by chance
+- **[crab](../ingredients/crab.md)**: 3 of our 89 recipes with mayonnaise have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[lemon juice](../ingredients/lemon-juice.md)**: 19 of our 89 recipes with mayonnaise have it, 2.9 times as often as by chance
+- **[mustard powder](../ingredients/mustard-powder.md)**: 6 of our 89 recipes with mayonnaise have it, 9.2 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 8 of our 89 recipes with mayonnaise have it, 4.7 times as often as by chance
+- **[chipotle in adobo](../ingredients/chipotle-in-adobo.md)**: 3 of our 89 recipes with mayonnaise have it, 17.9 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 7 of our 89 recipes with mayonnaise have it, 5.0 times as often as by chance
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[white cabbage](../ingredients/white-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -50,7 +50,6 @@ decilitre: about 93.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[red cabbage](../ingredients/red-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[cream cheese](../ingredients/cream-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pickle juice](../ingredients/pickle-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 7 of our own recipes
 - **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes

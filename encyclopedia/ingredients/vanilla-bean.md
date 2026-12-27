@@ -13,12 +13,10 @@ Seed pod of Vanilla planifolia. [Wikidata Q12008959](https://www.wikidata.org/wi
 
 ## Goes with
 
-- **[egg yolk](../ingredients/egg-yolk.md)**: 6 of our 17 recipes with vanilla bean have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[heavy cream](../ingredients/heavy-cream.md)**: 7 of our 17 recipes with vanilla bean have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 17 recipes with vanilla bean have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 17 recipes with vanilla bean have it, 3.4 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 6 of our 17 recipes with vanilla bean have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[milk](../ingredients/milk.md)**: 6 of our 17 recipes with vanilla bean have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[egg](../ingredients/egg.md)**: 5 of our 17 recipes with vanilla bean have it, 1.5 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 17 recipes with vanilla bean have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[demerara sugar](../ingredients/demerara-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
