@@ -1,9 +1,12 @@
-{% extends 'base.html' %}{% from 'parts.html' import tile, out with context %}{% block title %}{{ title }}{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import tile, dish, out with context %}{% block title %}{{ title }}{% endblock %}
 {% block main %}
 <p class="soft"><a href="/learn">Learn</a>{% if kind in ('mixes', 'cuisines', 'methods') %} › <a href="/learn?kind={{ kind }}">{{ kind|capitalize }}</a>{% endif %}</p>
 <h1 class="first">{{ title }}</h1>
 {% if url %}<p class="soft">From {{ out(url, url) }}</p>{% endif %}
 {% if cook %}<p><a class="btn main" href="{{ cook }}">Cook something {{ title }}</a></p>{% endif %}
 {% if faces_of %}<div class="strip">{% for i in faces_of %}{{ tile(i) }}{% endfor %}</div>{% endif %}
-<div class="text">{{ body }}</div>
+{% if lead %}<div class="text">{{ lead|markdown }}</div><p class="proof"><a href="/read/{{ article }}">Read the whole article</a></p>{% endif %}
+{% for x in lessons %}<aside class="lesson"><b>{{ x.title }}</b><br>{{ x.do }} <span class="soft">{{ x.why }} <a href="/read/{{ x.source }}">Where we read this</a></span></aside>{% endfor %}
+{% if dishes %}<h2>{{ 'Dishes with it' if kind == 'mixes' else 'Good ones to start with' }}</h2><div class="dishes">{% for r in dishes %}{% call dish(r, k.titles[r]) %}{% endcall %}{% endfor %}</div>{% endif %}
+{% if kind in ('cuisines', 'methods') %}<details style="margin-top:22px"><summary>What we counted in our recipes</summary><div class="text">{{ body }}</div></details>{% else %}<div class="text">{{ body }}</div>{% endif %}
 {% endblock %}

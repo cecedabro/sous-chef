@@ -56,7 +56,7 @@ def add(app, c):
         first = sorted((x.days(today), i) for i, x in stock.items() if x.days(today) is not None and x.days(today) <= 3 and not (x.date_kind == 'use_by' and x.days(today) < 0))
         passed = [i for i, x in stock.items() if x.date_kind == 'use_by' and x.days(today) is not None and x.days(today) < 0]
         listed = {x['ingredient'] for x in kitchen.shopping()}
-        return c.show(request, 'kitchen', shelves=shelves(), stock=stock, nudge=nudge, first=first, passed=passed, start=START,
+        return c.show(request, 'kitchen', tonight=c.tonight.picks(kitchen, c.mine, c.soon()) if len(stock) >= 5 else [], shelves=shelves(), stock=stock, nudge=nudge, first=first, passed=passed, start=START,
                       low=[i for i, x in stock.items() if x.level == 'low' and i not in listed])
 
     @app.post('/stock')

@@ -8,9 +8,10 @@ from fastapi.responses import JSONResponse
 
 from engine import baking, cooking, ideas, questions
 from engine.amounts import state_of
-from engine.scale import scale
+from engine.scale import scale, scale_step
 from .. import goals
 from ..find import FREE, minutes, servings
+from ..tonight import LESSONS, lesson_for
 from ..helper import Helper, Off
 
 SHOWN = 24
@@ -41,7 +42,9 @@ def add(app, c):
                 hits, meal = search(rest, ''), ''
             if want and rest and not hits:
                 hits, note = search((), ''), f"No dish has \"{' '.join(rest)}\" in its name, so these are all dishes with the food you named."
-        return c.show(request, 'cook', q=q, want=want, either=either, note=note, hits=hits[:shown], total=len(hits), more=page + 1 if len(hits) > shown else None, stock=stock,
+        asked = q or cuisine or diet or most or minutes or page > 1
+        tonight = c.tonight.picks(kitchen, c.mine, c.soon()) if len(stock) >= 5 and not asked else []
+        return c.show(request, 'cook', tonight=tonight, q=q, want=want, either=either, note=note, hits=hits[:shown], total=len(hits), more=page + 1 if len(hits) > shown else None, stock=stock,
                       most=most, cuisine=cuisine, diet=diet, meal=meal, minutes=minutes, kinds=KINDS, mine=c.mine, exact=c.exact, cuisines_of=c.cuisines_of, times=finder.minutes)
 
     @app.post('/ask')
@@ -93,12 +96,16 @@ def add(app, c):
         return out
 
     @app.get('/recipe/{r:path}')
-    def recipe(request: Request, r: str, x: float = 1):
-        """x: how many times the recipe"""
-        x = x if 0 < x <= 20 else 1
+    def recipe(request: Request, r: str, x: float = 0):
+        """x: how many times the recipe. Not said: for as many people as you cook for"""
         if r not in finder.info:
             raise HTTPException(404)
         page, stock = finder.page(r), kitchen.stock()
+        serves, people = servings(page['servings']), kitchen.get('people', 0)
+        x = x if 0 < x <= 20 else min(20, people / serves) if serves and people else 1
+        ingredients = [l.options[0] for l, _ in page['lines'] if l.sure and l.options]
+        lesson = lesson_for(k, page['steps'], ingredients, kitchen.learned())
+        steps = [(h, scale_step(t, x)) for h, t in page['steps']]
         home = finder.home(stock)
         lines = []
         for line, weight in page['lines']:
@@ -107,8 +114,8 @@ def add(app, c):
                               grams=weight and weight.grams * x, estimate=weight and state != 'free' and not re.search(r'\d\s*(?:g|kg|grams?|kilos?)\b', line.text)))
         food, counted, total = goals.of_recipe(k, page['lines'])
         shown = [(x, food[x]) for x in ('energy-kcal', 'protein', 'carbohydrate', 'fat', 'fat-saturated', 'fibre', 'salt') if x in food]
-        return c.show(request, 'recipe', p=page, lines=lines, care=safety_of([l for l, _ in page['lines']], kitchen.get('vulnerable', False)),
-                      bad=finder.allergens(r, c.mine), mine=c.mine, food=shown, counted=counted, total=total, sv=servings(page['servings']), x=x, planned=r in {p['recipe'] for p in kitchen.plan()}, today=kitchen.today().isoformat(), minutes=minutes,
+        return c.show(request, 'recipe', p=page, steps=steps, lesson=lesson, lines=lines, care=safety_of([l for l, _ in page['lines']], kitchen.get('vulnerable', False)),
+                      bad=finder.allergens(r, c.mine), mine=c.mine, food=shown, counted=counted, total=total, sv=serves, x=x, planned=r in {p['recipe'] for p in kitchen.plan()}, today=kitchen.today().isoformat(), minutes=minutes,
                       cuisines=c.cuisines_of.get(r, []), exact=next((n for n, e in c.exact.items() if e.source == r), None), fits=[d for d in ('vegan', 'vegetarian') if finder.fits(r, d)][:1])
 
     @app.post('/cooked')
@@ -137,6 +144,8 @@ def add(app, c):
         used = [i for i in form.getlist('used') if i in k.names]
         batch, _ = kitchen.cooked(r, page['title'], items, used, eaten, serves or None, day)
         kitchen.drop_plan(r)
+        if form.get('lesson') in LESSONS:
+            kitchen.learn(form['lesson'], r, page['title'])
         return c.go('/week', f"Logged: {page['title']}", batch)
 
     # ---- bread and other exact recipes

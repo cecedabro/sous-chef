@@ -14,6 +14,7 @@ from .words import Words
 
 ROOT = Path(__file__).resolve().parent.parent
 FREE = {'water', 'ice'}                                 # everybody has these
+EASY = re.compile(r'-(?:juice|zest|crumbs?|paste|yolk|white)$|^(?:ground|grated|minced|chopped|sliced|crushed|toasted|cooked|boiled|mashed)-')      # what you make at the counter from the whole thing
 QUALITY = {'A': 0, 'B': 1, 'C': 2}                      # how well we could read the recipe
 MEALS = yaml.safe_load((ROOT/'knowledge/meals.yaml').read_text(encoding='utf-8'))
 NOISE = set(MEALS['words that say nothing'])
@@ -48,7 +49,7 @@ class Finder:
         for recipe, _, text, sure, options in k.recipe_lines():
             self.lines[recipe].append(Line(text, sure, options))
         self.title_words = {i: set(words(x['title'])) for i, x in self.info.items()}
-        self.meal = {i: meal_of(x['category']) for i, x in self.info.items()}
+        self.meal = {i: meal_of(x['category'], x['title']) for i, x in self.info.items()}
         self.minutes = {i: total_minutes(x['time']) for i, x in self.info.items()}
         self.words = Words(k)
         self._named = {}                                # recipe -> every ingredient that its words name
@@ -94,7 +95,7 @@ class Finder:
     def maybe(self, options, stock):
         """What you have that may do: it is made from it, it is a part of it, or it is the plain kind (rice for jasmine rice)"""
         for o in options:
-            near = [*self.k.made_from.get(o, ()), *self.k.family(o)[1:]]
+            near = [*(self.k.made_from.get(o, ()) if EASY.search(o) else ()), *self.k.family(o)[1:]]      # no chickpeas for chickpea flour
             near += [s for s in stock if self.k.group[s] == 'meat' and o in self.k.family(s)]
             for s in near:
                 if s in stock:
@@ -180,15 +181,25 @@ class Finder:
         info = self.info[recipe]
         intro, steps = read_recipe((DB.parent.parent/'catalogue'/info['file']).read_text(encoding='utf-8'))
         lines = [(l, amounts.grams(self.k, l.options[0], l.text) if l.sure and l.options else None) for l in self.lines[recipe]]
-        return {**info, 'intro': intro, 'steps': steps, 'lines': lines}
+        frying = [l.text for l, w in lines if self.stays_in_the_pan(recipe, l, w)]
+        return {**info, 'intro': intro, 'steps': steps, 'lines': [(l, None if l.text in frying else w) for l, w in lines], 'frying': frying}
+
+    def stays_in_the_pan(self, recipe, line, weight):
+        """Oil to fry in: most of it is not eaten, so it does not count"""
+        if not (line.sure and line.options and self.k.group[line.options[0]] == 'oil and fat'):
+            return False
+        return bool(re.search(r'(?i)\bfor (?:deep[- ]|shallow[- ])?(?:fat )?frying|to fry|deep[- ]fry', line.text)) or bool(weight and weight.grams >= 200 and 'fry' in self.k.recipe_methods.get(recipe, ()))
 
 
 ALLERGEN_WORDS = {'peanut', 'groundnut', 'satay', 'nut', 'almond', 'walnut', 'cashew', 'hazelnut', 'pistachio', 'egg', 'fish', 'shrimp', 'prawn', 'crab', 'lobster', 'milk', 'cheese', 'butter', 'cream', 'yogurt',
                   'soy', 'tofu', 'wheat', 'flour', 'bread', 'pasta', 'noodle', 'sesame', 'tahini', 'mustard', 'celery', 'mussel', 'oyster', 'clam', 'squid', 'lupin'}      # counted even inside a longer name
 
 
-def meal_of(category):
+def meal_of(category, title=''):
     """'Cake recipes' -> sweet. What is in no list is dinner; without a category we do not know."""
+    name = words(re.sub(r'\(.*|\b[IVX]+$', '', title).strip())
+    if name and len(name) <= 3 and name[-1] in MEALS['not dinner by name']:
+        return 'extra'
     said = set(words((category or '').replace('Recipes for', '').replace('recipes', '')))
     if not said:
         return 'unknown'

@@ -16,6 +16,7 @@ CREATE TABLE IF NOT EXISTS event (id INTEGER PRIMARY KEY, at TEXT NOT NULL, batc
   date TEXT, date_kind TEXT CHECK (date_kind IN ('use_by','best_before')), undone INTEGER NOT NULL DEFAULT 0);
 CREATE TABLE IF NOT EXISTS meal (id INTEGER PRIMARY KEY, day TEXT NOT NULL, recipe TEXT NOT NULL, title TEXT NOT NULL, eaten REAL NOT NULL, servings REAL, rating INTEGER, note TEXT, batch INTEGER);
 CREATE TABLE IF NOT EXISTS meal_item (meal INTEGER NOT NULL REFERENCES meal(id) ON DELETE CASCADE, ingredient TEXT NOT NULL, grams REAL, state TEXT);
+CREATE TABLE IF NOT EXISTS learned (lesson TEXT PRIMARY KEY, day TEXT NOT NULL, recipe TEXT NOT NULL, title TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS idea (id INTEGER PRIMARY KEY, at TEXT NOT NULL, question TEXT NOT NULL, data TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS shopping (id INTEGER PRIMARY KEY, at TEXT NOT NULL, ingredient TEXT, text TEXT NOT NULL, recipe TEXT, amount TEXT NOT NULL DEFAULT '', bought INTEGER);
 CREATE TABLE IF NOT EXISTS plan (id INTEGER PRIMARY KEY, recipe TEXT NOT NULL, factor REAL NOT NULL DEFAULT 1);
@@ -93,6 +94,13 @@ class Kitchen:
     def meals(self, days=None):
         since = (self.today() - dt.timedelta(days=days - 1)).isoformat() if days else ''
         return [dict(zip(('id', 'day', 'recipe', 'title', 'eaten', 'servings', 'rating', 'batch'), r)) for r in self.db.execute('SELECT id, day, recipe, title, eaten, servings, rating, batch FROM meal WHERE day >= ? ORDER BY id DESC', (since,))]
+    def learn(self, lesson, recipe, title):
+        """A lesson you have cooked with. The first time counts"""
+        with self.db: self.db.execute('INSERT OR IGNORE INTO learned VALUES (?,?,?,?)', (lesson, self.today().isoformat(), recipe, title))
+    def learned(self):
+        """{lesson: (day, recipe, title of the dish)}, the newest first"""
+        return {r[0]: r[1:] for r in self.db.execute('SELECT lesson, day, recipe, title FROM learned ORDER BY day DESC, lesson')}
+
     def eaten(self, meal): return self.db.execute('SELECT ingredient, grams, state FROM meal_item WHERE meal = ?', (meal,)).fetchall()
 
     def save_idea(self, question, data):

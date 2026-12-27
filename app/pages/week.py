@@ -13,7 +13,15 @@ def add(app, c):
     def week(request: Request):
         w = goals.week(k, kitchen)
         low = goals.on_the_low_side(w)
-        return c.show(request, 'week', w=w, plate=goals.plate(k, kitchen), meals=kitchen.meals(28), enough=nudges.ENOUGH, recipes=c.finder.info,
+        wants = low[0] if low else None
+        dish = None
+        if wants:                                                              # one dish with a food that has much of it
+            for food in goals.rich_in(k, wants['id'], 5, kitchen.stock(), c.finder.avoid(kitchen)):
+                hits = c.finder.find(kitchen.stock(), [food], mine=c.mine, meal='dinner', limit=30)
+                dish = next(((h, food) for h in hits if c.tonight.is_dinner(h.id)), None)
+                if dish:
+                    break
+        return c.show(request, 'week', wants=wants, dish=dish, learned=len(kitchen.learned()), w=w, plate=goals.plate(k, kitchen), meals=kitchen.meals(28), enough=nudges.ENOUGH, recipes=c.finder.info,
                       low=[(r, goals.rich_in(k, r['id'], 5, kitchen.stock(), c.finder.avoid(kitchen))) for r in low], reference=goals.reference(kitchen), guidelines=goals.GUIDELINES)
 
     @app.post('/meal')

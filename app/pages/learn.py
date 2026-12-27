@@ -7,9 +7,11 @@ import re
 from fastapi import HTTPException, Request
 
 from engine.dossier import dossier
+from engine.encyclopedia import first_part
 from engine.matching import key
 from .. import goals
 from ..context import ROOT
+from ..tonight import LESSONS
 
 KINDS = {'ingredients': 'Ingredients', 'mixes': 'Spice mixes', 'cuisines': 'Cuisines', 'methods': 'Methods', 'wild': 'Wild plants', 'articles': 'Articles'}
 HEAT = {'dry': 'dry heat', 'wet': 'wet heat', 'none': 'no heat'}
@@ -19,6 +21,15 @@ MAY_READ = ('catalogue', 'docs', 'data/sources', 'encyclopedia', 'knowledge', 's
 FACE = {'vegetable': 'tomato', 'fruit': 'lemon', 'herb': 'basil', 'spice': 'star-anise', 'meat': 'beef-steak', 'fish': 'salmon', 'dairy and egg': 'cheese', 'grain, pasta and bread': 'bread',
         'plant protein and pulse': 'chickpea', 'nut and seed': 'walnut', 'oil and fat': 'olive-oil', 'sauce and condiment': 'soy-sauce', 'stock and soup': 'chicken-stock', 'baking and sweet': 'honey',
         'drink and liquid': 'red-wine', 'wild plant': 'dandelion'}
+
+
+METHOD_ARTICLE = {x: f'catalogue/techniques/{f}.md' for x, f in {'bake': 'baking', 'boil': 'boiling', 'fry': 'frying', 'steam': 'steaming', 'simmer': 'simmering', 'grill': 'grilling', 'knead': 'bread-making', 'mix': 'mixing',
+                  'marinate': 'marination-wikipedia', 'caramelise': 'caramelization', 'reduce': 'reduction-cooking-wikipedia', 'cut': 'knife-skills', 'melt': 'melting-chocolate'}.items()}
+
+
+def body_of(text):
+    """An article without the lines about its source and its own title"""
+    return re.sub(r'(?m)^# .+$', '', re.sub(r'^---\n.*?\n---\n', '', text, flags=re.S), count=1)
 
 
 def season_of(day):
@@ -90,8 +101,13 @@ def add(app, c):
         if kind not in make or name not in make[kind][0]:
             raise HTTPException(404)
         title, _, body = make[kind][1]().partition('\n')
+        article = {'mixes': c.mixes[name].file if kind == 'mixes' else '', 'cuisines': f'catalogue/cuisines/{name}.md', 'methods': METHOD_ARTICLE.get(name, f'catalogue/techniques/{name}ing.md')}[kind]
+        lead = first_part(body_of((ROOT/article).read_text(encoding='utf-8')), 500) if (ROOT/article).is_file() else ''
+        lessons = [x for x in LESSONS.values() if kind == 'methods' and any(re.search(x['step'], w) for w in c.methods.all[name]['words']) and x['step'] != '.']
+        some = {'cuisines': lambda: k.cuisines[name], 'methods': lambda: [r for r in k.recipes if name in k.recipe_methods.get(r, ())], 'mixes': lambda: [r for r in k.recipes if c.mixes[name].title.lower() in k.titles[r].lower()]}[kind]()
+        dishes = [r for r in sorted(some, key=lambda r: (c.finder.info[r]['quality'], len(k.recipes[r]), r)) if kind == 'mixes' or (c.finder.meal[r] == 'dinner' and 5 <= len(k.recipes[r]) <= 12)][:6]
         faces = list(c.mixes[name].items)[:8] if kind == 'mixes' else [i for _, i, _ in book.signature(name, n=8)] if kind == 'cuisines' else []
-        return c.show(request, 'page', title=title[2:], body=c.markdown(body), kind=kind, faces_of=faces, cook=f'/cook?cuisine={name}' if kind == 'cuisines' else None)
+        return c.show(request, 'page', title=title[2:], body=c.markdown(body), kind=kind, lead=lead, article=article, lessons=lessons, dishes=dishes, faces_of=faces, cook=f'/cook?cuisine={name}' if kind == 'cuisines' else None)
 
     @app.get('/read/{f:path}')
     def read(request: Request, f: str):

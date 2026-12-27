@@ -38,6 +38,7 @@ const shelf = make('div', '', 'timers'); document.body.append(shelf);
 const left = end => { const s = Math.max(0, Math.round((end - Date.now()) / 1000)); return s ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` : 'Time is up' };
 const here = $('h1')?.textContent || '';
 function tick() { const all = recall('timers', []);
+  document.body.classList.toggle('has-timers', all.length > 0);
   shelf.replaceChildren(...all.map(t => { const a = make('a', `${left(t.end)}  ${t.name}`, t.end <= Date.now() ? 'done' : ''); a.href = t.page; const x = make('button', '×'); x.setAttribute('aria-label', 'Stop this timer');
     x.onclick = e => { e.preventDefault(); store('timers', recall('timers', []).filter(o => o.id !== t.id)); tick() }; a.append(x);
     if (t.end <= Date.now() && !t.rung) { t.rung = true; store('timers', all); beep() } return a })) }
@@ -47,7 +48,10 @@ tick(); setInterval(tick, 1000);
 
 // steps you ticked stay ticked for half a day
 $$('[data-remember]').forEach(list => { const k = 'steps ' + location.pathname, was = recall(k, {}), done = new Set(Date.now() - (was.at || 0) < 432e5 ? was.done : []);
-  $$('li', list).forEach((l, i) => { l.classList.toggle('past', done.has(i)); l.addEventListener('click', e => { if (e.target.closest('button,a')) return; l.classList.toggle('past') ? done.add(i) : done.delete(i); store(k, {at: Date.now(), done: [...done]}) }) }) });
+  $$('li', list).forEach((l, i) => { const box = $('input', l), show = () => { l.classList.toggle('past', done.has(i)); if (box) box.checked = done.has(i) }; show();
+    l.addEventListener('click', e => { if (e.target.closest('button,a,aside')) return; if (!e.target.closest('label') || e.target === box) { done.has(i) ? done.delete(i) : done.add(i); store(k, {at: Date.now(), done: [...done]}); setTimeout(show) } }) }) });
+// choosing in a filter is enough, without pressing Find
+$$('.filters select').forEach(s => s.addEventListener('change', () => s.form.submit()));
 $$('.steps:not([data-remember]) li').forEach(l => l.addEventListener('click', e => { if (!e.target.closest('button,a')) l.classList.toggle('past') }));
 if ($('[data-awake]') && 'wakeLock' in navigator) { const hold = () => { if (document.visibilityState === 'visible') navigator.wakeLock.request('screen').catch(() => {}) }; hold(); document.addEventListener('visibilitychange', hold) }
 

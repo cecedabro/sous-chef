@@ -29,3 +29,11 @@ def scale(text, factor):
         return out + rest
     either = re.compile(r'(\(|/|\bor\s)(\s*)(' + NUMBER + r')(\s*-?\s*(?:g|kg|ml|cl|dl|l|grams?|ounces?|oz|pounds?|lbs?|cups?|tablespoons?|tbsp|teaspoons?|tsp)\b)', re.I)
     return out + either.sub(lambda e: e[1] + e[2] + grow(e[3]) + e[e.lastindex], rest)          # "4 cups (500 g) flour": both
+
+
+def scale_step(text, factor):
+    """In the steps the original stays, with the new amount behind it: "add 1 cup [2 cup] of the milk". Only amounts with a unit, never times or temperatures."""
+    if factor == 1:
+        return text
+    unit = r'(\s*-?\s*)(g|kg|ml|cl|dl|l|grams?|ounces?|oz|pounds?|lbs?|cups?|tablespoons?|tbsp|teaspoons?|tsp|litres?|liters?|pints?|quarts?)\b(?!\s*(?:pan|pot|dish|tin|ramekin|ladle|measure|baking|each))'
+    return re.sub(r'(?<![\d./½¼¾⅓⅔⅛])' + NUMBER + unit, lambda m: f'{m[0]} [{nice(number(m) * factor)} {m[m.lastindex]}]', text)

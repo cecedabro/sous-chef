@@ -16,4 +16,5 @@
 <p class="row"><button class="main">Bought: put in my kitchen</button><button name="only_remove" value="1">Take off the list</button></p>
 </form>
 {% else %}<p class="soft">Nothing to buy.</p>{% endif %}
+{% if check %}<h2>Check this yourself</h2><p class="soft">Your dishes also ask for these, and the app does not know them. So they are not on the list by themselves.</p>{% for title, some in check.items() %}<h3>{{ title }}</h3><ul class="lines">{% for t in some %}<li><span>{{ t|metric }}</span><form method="post" action="/shopping"><input type="hidden" name="name" value="{{ t|replace(',', ' ')|truncate(70, True, '') }}"><button class="plain">Put on the list</button></form></li>{% endfor %}</ul>{% endfor %}{% endif %}
 {% endblock %}

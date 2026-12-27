@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from 'parts.html' import pic with context %}
+{% extends 'base.html' %}{% from 'parts.html' import pic, dish, three with context %}
 {% macro due(days) %}{{ 'date passed' if days < 0 else 'today' if days == 0 else 'tomorrow' if days == 1 else days ~ ' days' }}{% endmacro %}
 {% block main %}
 <h1>Your kitchen</h1>
@@ -9,15 +9,11 @@
 <form method="post" action="/stock"><div class="row"><div class="grow"><textarea name="name" rows="3" aria-label="What you have">{% for i in start %}{{ names[i] }}{{ ', ' if not loop.last }}{% endfor %}</textarea></div></div><p><button class="main">Put these in my kitchen</button></p></form></section>
 {% endif %}
 
-{% if nudge %}
-<section class="card hero"><div>
-<p class="soft">Idea for today</p><p class="display">{{ nudge.text }}</p>
-<div class="row"><a class="btn main" href="{{ nudge.link }}">{{ nudge.link_text }}</a><form method="post" action="/nudge"><input type="hidden" name="kind" value="{{ nudge.kind }}"><button class="plain">Not today</button>{% if nudge.kind != 'use_soon' %}<button class="plain" name="never" value="1">Not for me</button>{% endif %}</form></div>
-<details><summary class="soft">Why this?</summary><ul class="soft">{% for b in nudge.because %}<li>{{ b }}</li>{% endfor %}</ul></details>
-</div>{% if nudge.picture %}{{ pic(nudge.picture) }}{% endif %}</section>
-{% endif %}
-
 {% if passed %}<p class="card warn">The use-by date has passed: {% for i in passed %}{{ names[i] }}{{ ', ' if not loop.last }}{% endfor %}. Do not eat it.</p>{% endif %}
+
+{% if tonight %}<h2>Tonight, and one thing you'll learn</h2>
+{{ three(tonight) }}
+{% endif %}
 
 {% if first %}
 <h2>Use first</h2>
@@ -26,6 +22,14 @@
 
 {% if low %}
 <form class="row" method="post" action="/shopping"><input type="hidden" name="back" value="/"><span class="soft">Running low: {% for i in low %}{{ names[i] }}{{ ', ' if not loop.last }}<input type="hidden" name="ingredient" value="{{ i }}">{% endfor %}</span><button>Put on the shopping list</button></form>
+{% endif %}
+
+{% if nudge %}
+<section class="card hero"><div>
+<p class="soft">Idea for today</p><p class="display">{{ nudge.text }}</p>
+<div class="row"><a class="btn main" href="{{ nudge.link }}">{{ nudge.link_text }}</a><form method="post" action="/nudge"><input type="hidden" name="kind" value="{{ nudge.kind }}"><button class="plain">Not today</button>{% if nudge.kind != 'use_soon' %}<button class="plain" name="never" value="1">Not for me</button>{% endif %}</form></div>
+<details><summary class="soft">Why this?</summary><ul class="soft">{% for b in nudge.because %}<li>{{ b }}</li>{% endfor %}</ul></details>
+</div>{% if nudge.picture %}{{ pic(nudge.picture) }}{% endif %}</section>
 {% endif %}
 
 {% if stock %}

@@ -21,7 +21,7 @@
 <a href="/{{ id }}"{% if part == id %} class="on" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ icon }}"/></svg>{{ name }}{% if id == 'shopping' and to_buy %}<span class="count" aria-label="{{ to_buy }} things to buy">{{ to_buy }}</span>{% endif %}</a>
 {% endfor %}
 </nav>
-<a class="me{{ ' on' if part == 'me' }}" href="/me"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg><span>Me</span></a>
+<a class="me{{ ' on' if part == 'me' }}" href="/me" aria-label="Me"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg><span>Me</span></a>
 </div></header>
 <main id="main">
 {% if said %}

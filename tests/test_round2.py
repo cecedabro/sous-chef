@@ -87,6 +87,72 @@ class Search(unittest.TestCase):
             self.assertEqual(F.read(said)[0], [i], said)
 
 
+class Tonight(unittest.TestCase):
+    def setUp(self):
+        import collections
+        from app.tonight import Tonight as T
+        self.cuisines = collections.defaultdict(list)
+        for c, found in K.cuisines.items():
+            for r in found:
+                self.cuisines[r].append(c)
+        self.make = T(K, F, self.cuisines)
+        self.kitchen = Kitchen(':memory:')
+        for i in ('salt', 'olive-oil', 'butter', 'egg', 'milk', 'onion', 'garlic', 'potato', 'rice', 'pasta', 'flour', 'cheese', 'canned-tomato', 'leek', 'salmon'):
+            self.kitchen.put(i)
+
+    def test_three_real_dinners_with_a_reason(self):
+        picks = self.make.picks(self.kitchen, [], {'leek'})
+        self.assertEqual(len({p['id'] for p in picks}), 3)
+        for p in picks:
+            self.assertEqual(F.meal[p['id']], 'dinner')
+            self.assertTrue(p['because'])
+
+    def test_allergy_wins(self):
+        for p in self.make.picks(self.kitchen, ['fish', 'milk'], {'leek'}):
+            self.assertFalse(F.allergens(p['id'], ['fish', 'milk']))
+
+    def test_a_sauce_is_no_dinner(self):
+        from app.find import meal_of
+        self.assertEqual(meal_of('Egg recipes', 'Egg Butter'), 'extra')
+        self.assertEqual(meal_of('Pasta recipes', 'Spaghetti with Butter and Cheese Sauce'), 'dinner')
+
+    def test_every_lesson_has_a_source_we_have(self):
+        import re
+        from app.tonight import LESSONS, ROOT
+        for name, x in LESSONS.items():
+            self.assertTrue((ROOT/x['source']).is_file(), name)
+            re.compile(x['step'])
+            for need in x['needs']:
+                self.assertTrue(need in K.names or need.removeprefix('group:') in K.group.values(), need)
+
+    def test_a_lesson_comes_once(self):
+        from app.tonight import lesson_for
+        steps, food = [('', 'Boil the pasta.')], ['pasta']
+        self.assertEqual(lesson_for(K, steps, food)[1], 'pasta-water')
+        self.assertNotEqual((lesson_for(K, steps, food, {'pasta-water'}) or (0, 0))[1], 'pasta-water')
+
+    def test_learned_is_kept(self):
+        self.kitchen.learn('flat', 'r', 'Soup')
+        self.kitchen.learn('flat', 'r2', 'Other')
+        self.assertEqual(self.kitchen.learned()['flat'][1:], ('r', 'Soup'))
+
+
+class Cooking(unittest.TestCase):
+    def test_amounts_in_the_steps(self):
+        from engine.scale import scale_step
+        self.assertEqual(scale_step('Add 1 cup of milk, bake 20 minutes at 180 °C', 2), 'Add 1 cup [2 cup] of milk, bake 20 minutes at 180 °C')
+        self.assertEqual(scale_step('Use a 2 quart pan', 2), 'Use a 2 quart pan')
+
+    def test_no_chickpeas_for_chickpea_flour(self):
+        self.assertIsNone(F.maybe(('chickpea-flour',), {'chickpea': 1}))
+        self.assertEqual(F.maybe(('lemon-juice',), {'lemon': 1}), 'lemon')
+
+    def test_oil_to_fry_in_is_not_eaten(self):
+        from app.find import Line
+        self.assertTrue(F.stays_in_the_pan('x', Line('Oil for deep frying', True, ('vegetable-oil',)), None))
+        self.assertFalse(F.stays_in_the_pan('x', Line('2 tablespoons oil', True, ('vegetable-oil',)), None))
+
+
 class Sources(unittest.TestCase):
     """Values read by hand in the original files"""
     def test_german_table(self):

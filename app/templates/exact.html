@@ -1,6 +1,6 @@
 {% extends 'base.html' %}{% from 'parts.html' import finding with context %}{% block title %}{{ r.title }}{% endblock %}
 {% block main %}
-<h1>{{ r.title }}</h1><p class="soft">Exact steps, made from <a href="/recipe/{{ r.source }}">the original recipe</a>.</p>
+<h1>{{ r.title }}</h1><p class="soft">Every step with its time. Fill in when it must be ready, and the plan tells you when to start. Made from <a href="/recipe/{{ r.source }}">the original recipe</a>.</p>
 <div class="two"><section>
 {% if d %}<h2 style="margin-top:14px">The dough</h2><table class="plan">{% for i, x in d.percent.items() %}<tr><td>{{ '%.3g'|format(x) }}%</td><td>{{ names[i] }}</td></tr>{% endfor %}</table>
 <p>Water: <b>{{ '%.0f'|format(d.all_water) }}%</b>{% if d.all_water - d.water > 1 %}, also counting what is in {{ d.because[1:]|map('replace', ':', ',')|map('truncate', 60)|join('; ') }}{% endif %}</p>

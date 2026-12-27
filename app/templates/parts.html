@@ -20,3 +20,10 @@
 {# One answer of the engine, with its reason #}
 <p><b class="{{ {'problem': 'missing', 'advice': 'low', 'unknown': 'low'}.get(f.status, 'have') }}">{{ {'ok': 'Good', 'problem': 'Stop', 'advice': 'Advice', 'unknown': 'Unknown'}[f.status] }}</b> {{ f.text }}<br><span class="soft">{{ f.because|cite }}</span></p>
 {% endmacro %}
+
+{% macro three(picks) %}
+{# Tonight: up to three dishes, each with its reason and one thing to learn #}
+<div class="tonight">{% for p in picks %}{% call dish(p.id, p.title) %}<p class="kind">{{ p.kind }}</p><p class="first">{{ p.because }}.</p>
+<p class="soft">{% if p.hit.missing %}Missing: {{ p.hit.missing[:3]|join(', ') }}{{ ' and ' ~ (p.hit.missing|length - 3) ~ ' more' if p.hit.missing|length > 3 }}{% else %}You have what we recognise{% endif %}{% if p.kind != 'Quick' %} · about {{ (p.minutes / 5)|round|int * 5 or 5 }} min{{ ' (our estimate)' if p.guess }}{% endif %}</p>
+{% if p.lesson %}<p class="soft learnt">You learn: <b>{{ p.lesson[2].title }}</b></p>{% endif %}{% endcall %}{% endfor %}</div>
+{% endmacro %}

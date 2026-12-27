@@ -20,6 +20,7 @@ from .find import Finder
 from .helper import config
 from .kitchen import Kitchen
 from .links import links
+from .tonight import Tonight
 from .looks import DEFAULT, LOOKS, Pictures
 from .words import Words
 
@@ -41,7 +42,12 @@ def cite(reasons):
 def plain(reason):
     """'18 of our 134 recipes with lemon have it, 14.1 times as often as by chance' -> without the statistics. Those are in the sources."""
     m = re.match(r'(\d+) of our (\d+) recipes', reason)
-    return f'together in {m[1]} of {m[2]} recipes' if m else 'often together in other recipe collections' if 'FlavorGraph' in reason else reason
+    if m:
+        return f'together in {m[1]} of {m[2]} recipes'
+    text = re.sub(r' \(catalogue/\S+\)|, by chance [\d.]+|, more than usual', '', reason)
+    text = re.sub(r'FlavorGraph link [\d.]+, strong from [\d.]+', 'often together in a collection of a million recipes', text)
+    text = text.replace(', and no link in FlavorGraph', '').replace('. New for our data; someone may well have made it', '. Somebody may well have made it')
+    return 'often together in other recipe collections' if 'FlavorGraph' in text else text
 
 
 def number(x):
@@ -67,6 +73,7 @@ class Context:
         for c, found in self.k.cuisines.items():
             for r in found:
                 self.cuisines_of[r].append(c)
+        self.tonight = Tonight(self.k, self.finder, self.cuisines_of)
         self._markdown = MarkdownIt('commonmark', {'html': False}).enable('table')
         self._pages = Jinja2Templates(HERE/'templates')
         self._pages.env.trim_blocks = self._pages.env.lstrip_blocks = True

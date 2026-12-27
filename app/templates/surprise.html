@@ -4,7 +4,7 @@
 <p class="soft">An idea from the data, not a tested recipe</p>
 <div class="tiles" style="grid-template-columns:repeat(3,minmax(0,220px))">{% for y in (x.start, x.bridge, x.surprise) %}<a class="tile" href="/learn/ingredients/{{ y }}">{{ pic(y, lazy=False) }}<b>{{ names[y] }}</b><small>{{ ('you start with', 'joins them', 'the surprise')[loop.index0] }}</small></a>{% endfor %}</div>
 <h1 style="margin-top:22px" class="first">{{ names[x.start] }} with {{ names[x.surprise] }}, joined by {{ names[x.bridge] }}</h1><p>Method: {{ x.method }}</p>
-<h2>Why it may work</h2><ul class="text">{% for b in x.because %}<li>{{ b }}</li>{% endfor %}</ul><p class="warn">{{ x.warning }}</p>
+<h2>Why it may work</h2><ul class="text">{% for b in x.because %}<li class="first">{{ b|plain }}</li>{% endfor %}</ul><p class="warn">{{ "It has meat or fish: heat it well, see Safety on the page of the ingredient." if "core" in x.warning else x.warning }}</p>
 <div class="row"><a class="btn main" href="/surprise/{{ i }}?n={{ n + 1 }}">Another one</a><a class="btn" href="/cook?q={{ (names[x.start] ~ ', ' ~ names[x.bridge])|urlencode }}">Dishes with {{ names[x.start] }} and {{ names[x.bridge] }}</a></div>
 {% else %}<h1>No idea for {{ names[i] }}</h1><p>We have too little proof about it to say something sensible.</p><p><a class="btn" href="/learn/ingredients/{{ i }}">Back</a></p>{% endif %}
 {% endblock %}

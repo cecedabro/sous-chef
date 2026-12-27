@@ -35,7 +35,12 @@ def add(app, c):
         listed = {x['ingredient'] for x in kitchen.shopping()}
         low = [i for i, x in kitchen.stock().items() if x.level == 'low' and i not in listed]
         plan = [dict(p, title=k.titles[p['recipe']], people=(n := servings(finder.info[p['recipe']]['servings'])) and round(n * p['factor'], 1)) for p in kitchen.plan() if p['recipe'] in finder.info]
-        return c.show(request, 'shopping', shelves=sorted(by.items(), key=lambda x: order.index(x[0])), low=low, plan=plan)
+        check = {}                      # what the list cannot know: the lines we did not understand
+        for p in plan:
+            for line in finder.lines[p['recipe']]:
+                if not line.sure or not line.options:
+                    check.setdefault(p['title'], []).append(scale(line.text, p['factor']))
+        return c.show(request, 'shopping', check=check, shelves=sorted(by.items(), key=lambda x: order.index(x[0])), low=low, plan=plan)
 
     @app.post('/shopping')
     def want(name: str = Form(''), ingredient: list[str] = Form([]), back: str = Form('/shopping')):
