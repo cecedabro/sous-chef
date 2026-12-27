@@ -91,6 +91,7 @@ class ADay(unittest.TestCase):
         self.assertEqual((highest['iron'].amount, highest['calcium'].amount, women['iron'].amount), (16, 1000, 11))
         self.assertEqual(goals.of_a_day({'sex': 'men', 'after_menopause': True})['iron'].amount, 11)
         self.assertEqual(list(highest), goals.DISH['nutrients'])
+        self.assertEqual([highest[n].name for n in ('iron', 'vitamin-c', 'vitamin-b12')], ['Iron', 'Vitamin C', 'Vitamin B12'])
 
     def test_more_than_a_day(self):
         say = lambda n, goal, **some: goals.too_much(n, {k.replace('_', '-'): v for k, v in some.items()}, goal)
