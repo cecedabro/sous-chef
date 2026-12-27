@@ -107,6 +107,20 @@ CREATE TABLE recipe_tool (
   sentence TEXT NOT NULL,                   -- the words of the recipe
   PRIMARY KEY (recipe_id, tool), CHECK ((need = 'one of') = (one_of IS NOT NULL)));
 
+-- What is in one serving, counted before cooking by engine/portion.py. One row for every recipe; `why` says why there are no numbers, NULL = there are.
+CREATE TABLE recipe_serving (
+  recipe_id TEXT PRIMARY KEY REFERENCES recipe(id),
+  servings INTEGER CHECK (servings > 0),    -- NULL: the recipe does not say for how many people it is
+  why TEXT, lines INTEGER NOT NULL,
+  left_out TEXT NOT NULL,                   -- JSON: the lines that are not in the numbers
+  CHECK (why IS NOT NULL OR servings IS NOT NULL));
+-- The numbers of the recipes that have them.
+CREATE TABLE recipe_nutrition (
+  recipe_id TEXT NOT NULL REFERENCES recipe_serving(recipe_id), nutrient TEXT NOT NULL REFERENCES nutrient(id),
+  amount REAL,                              -- in one serving. NULL: of none of its foods. Never zero because we do not know
+  missing TEXT NOT NULL,                    -- JSON: the foods without a number. Not empty = the real amount is this or MORE
+  PRIMARY KEY (recipe_id, nutrient));
+
 -- Taste, measured by a panel: 0 to 100. A missing row means NOT MEASURED, never zero.
 CREATE TABLE taste_food (
   code TEXT PRIMARY KEY, name_en TEXT NOT NULL, name_nl TEXT NOT NULL, product TEXT, grp TEXT, preparation TEXT,

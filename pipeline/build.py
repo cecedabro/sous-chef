@@ -6,7 +6,7 @@ import collections, csv, json, re, sqlite3
 import yaml
 from engine import mixes
 from engine.matching import Matcher, key, load_list
-from . import botanicals, cards, check_links, dutchcookbook, edible, footprint, guides, link, openfoodfacts, outliers, recipes, review, season, tables, world
+from . import botanicals, cards, check_links, dutchcookbook, edible, footprint, guides, link, openfoodfacts, outliers, portions, recipes, review, season, tables, world
 from .cards import LINKS, ROOT, SOURCES
 
 SCHEMA, DB = ROOT/'data/schema.sql', ROOT/'data/knowledge.db'
@@ -212,6 +212,8 @@ def build(log=None):
     add_botanicals(db)
     add_guides(db, alias)
     add_mixes(db, alias, log)
+    db.commit()
+    portions.add(db, fresh)
     db.commit()
     bad = db.execute('PRAGMA foreign_key_check').fetchall()
     if bad:

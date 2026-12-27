@@ -4,6 +4,7 @@ import unittest
 from app.logic import goals
 from app.logic.find import Finder
 from app.logic.kitchen import Kitchen
+from engine.portion import stays_in_the_pan
 from engine import amounts
 from engine.knowledge import Knowledge
 from engine.safety import Safety
@@ -160,8 +161,8 @@ class Cooking(unittest.TestCase):
 
     def test_oil_to_fry_in_is_not_eaten(self):
         from app.logic.find import Line
-        self.assertTrue(F.stays_in_the_pan('x', Line('Oil for deep frying', True, ('vegetable-oil',)), None))
-        self.assertFalse(F.stays_in_the_pan('x', Line('2 tablespoons oil', True, ('vegetable-oil',)), None))
+        self.assertTrue(stays_in_the_pan(K, 'x', Line('Oil for deep frying', True, ('vegetable-oil',)), None))
+        self.assertFalse(stays_in_the_pan(K, 'x', Line('2 tablespoons oil', True, ('vegetable-oil',)), None))
 
 
 class Sources(unittest.TestCase):
