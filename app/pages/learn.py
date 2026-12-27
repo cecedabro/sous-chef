@@ -83,7 +83,9 @@ def add(app, c):
             some = [(i, m) for i, m in c.mixes.items() if fits(m.title, *(n for x in m.items for n in names_of[x]))]
             return [(i, m.title, ', '.join(k.names[x] for x in list(m.items)[:5]), next(iter(m.items), None)) for i, m in sorted(some, key=lambda x: (not fits(x[1].title), x[1].title.lower()))]
         if kind == 'cuisines':
-            return [(x, x.title(), f'{len(rs)} recipes', next((i for _, i, _ in book.signature(x)[:1]), None)) for x, rs in sorted(k.cuisines.items()) if fits(x) or x in dutch_cuisine(words)]
+            ours = [(x, x.title(), f'{len(rs)} recipes', next((i for _, i, _ in book.signature(x)[:1]), None)) for x, rs in sorted(k.cuisines.items()) if fits(x) or x in dutch_cuisine(words)]
+            known = {x: [i for i, _, _ in book.known_for(x, 3)] for x in k.world if x not in k.cuisines and fits(x.replace('-', ' '))}
+            return ours + [(x, x.replace('-', ' ').title(), ', '.join(k.names[i] for i in some), some[0] if some else None) for x, some in known.items()]
         if kind == 'methods':
             return [(m, m, HEAT[x['heat']], None) for m, x in sorted(c.methods.all.items()) if m in told_methods and fits(m, *x['words']) or words and m in dutch.methods(words)]
         if kind == 'lessons':
@@ -108,6 +110,13 @@ def add(app, c):
         threes = [three for three, _ in book.groups_of_three(k.used_in[i], n=40) if i in three]
         return i, about(i), threes[0] if threes else None
 
+    def of_this_week(day):
+        """Another cuisine every week -> (its id, title, what it is known for)"""
+        some = [x for x in k.world if len(book.known_for(x)) >= 5]
+        random.Random(2).shuffle(some)
+        x = some[day.toordinal() // 7 % len(some)]
+        return x, k.world[x][0], [i for i, _, _ in book.known_for(x, 5)]
+
     def about(i):
         """One sentence that says something: from the cookbook, else from Wikidata"""
         guide = next((text for topic, (text, _) in k.guides(i).items() if topic == 'what-it-is'), '')
@@ -131,8 +140,8 @@ def add(app, c):
         words, group = key(re.sub(r'(?i)^\s*(?:what|wat) (?:goes|gaat|past) (?:with|goed bij|bij|met)\s+', '', q[:80]).strip(' ?')), group if group in FACE else ''
         if not (words or kind or group):
             i, text, three = of_today(c.kitchen.today())
-            return c.show(request, 'learn', q='', groups=FACE, group_size=collections.Counter(k.group.values()), kinds=KINDS, today=i, text=text, three=three,
-                          sizes={'lessons': len(LESSONS), 'ingredients': len(k.names), 'mixes': len(c.mixes), 'cuisines': len(k.cuisines), 'methods': len(told_methods), 'wild': len(book.wild), 'articles': len(articles)})
+            return c.show(request, 'learn', q='', groups=FACE, group_size=collections.Counter(k.group.values()), kinds=KINDS, today=i, text=text, three=three, week=of_this_week(c.kitchen.today()), home=c.finder.home(c.kitchen.stock()),
+                          sizes={'lessons': len(LESSONS), 'ingredients': len(k.names), 'mixes': len(c.mixes), 'cuisines': len({*k.cuisines, *k.world}), 'methods': len(told_methods), 'wild': len(book.wild), 'articles': len(articles)})
         found = {x: find(x, words, group if x == 'ingredients' else '') for x in KINDS} if words else {}
         if kind not in KINDS:
             kind = next((x for x in KINDS if found.get(x)), 'ingredients')
@@ -157,7 +166,7 @@ def add(app, c):
 
     @app.get('/learn/{kind}/{name}')
     def page(request: Request, kind: str, name: str):
-        make = {'mixes': (c.mixes, lambda: book.mix_page(c.mixes[name])), 'cuisines': (k.cuisines, lambda: book.cuisine_page(name)), 'methods': (c.methods.all, lambda: book.method_page(name))}
+        make = {'mixes': (c.mixes, lambda: book.mix_page(c.mixes[name])), 'cuisines': ({**k.world, **k.cuisines}, lambda: book.cuisine_page(name) if name in k.cuisines else book.world_page(name)), 'methods': (c.methods.all, lambda: book.method_page(name))}
         if kind not in make or name not in make[kind][0]:
             raise HTTPException(404)
         title, _, body = make[kind][1]().partition('\n')
@@ -165,13 +174,14 @@ def add(app, c):
         lead = first_part(body_of((ROOT/article).read_text(encoding='utf-8')), 500) if article and c.mixes.get(name, None) is None or article.startswith('catalogue/mixes') else ''
         lessons = [x for x in LESSONS.values() if kind == 'methods' and name in x['methods']]
         odd = lambda r: sum(len(k.used_in[i]) < 40 for i in k.recipes[r]) // 2 + len(re.findall('(?i)condiment|sauce|snout|paste', k.titles[r]))      # things you do not find in every shop
-        some = {'cuisines': lambda: k.cuisines[name], 'methods': lambda: [r for r in k.recipes if name in k.recipe_methods.get(r, ())], 'mixes': lambda: with_mix(c.mixes[name])}[kind]()
+        some = {'cuisines': lambda: k.cuisines.get(name, ()), 'methods': lambda: [r for r in k.recipes if name in k.recipe_methods.get(r, ())], 'mixes': lambda: with_mix(c.mixes[name])}[kind]()
         dishes = [r for r in sorted(some, key=lambda r: (c.finder.info[r]['quality'], odd(r), len(k.recipes[r]), r)) if c.finder.meal[r] == 'dinner' and 5 <= len(k.recipes[r]) <= 12][:6]
-        faces = list(c.mixes[name].items)[:8] if kind == 'mixes' else [i for _, i, _ in book.signature(name, n=8)] if kind == 'cuisines' else []
+        faces = list(c.mixes[name].items)[:8] if kind == 'mixes' else ([i for _, i, _ in book.signature(name, n=8)] if name in k.cuisines else [i for i, _, _ in book.known_for(name)]) if kind == 'cuisines' else []
+        like = book.dishes_like(name) if kind == 'cuisines' and name not in k.cuisines else []
         mix = c.mixes[name] if kind == 'mixes' else None
         return c.show(request, 'page', title=title[2:], body=c.markdown(body), kind=kind, mix=mix, home=c.finder.home(c.kitchen.stock()) if mix else (),
                       parts=sorted(mix.items.items(), key=lambda x: -(x[1] or 0)) if mix and any(mix.items.values()) else [], bought=book.as_ingredient(mix) if mix else None,
-                      lead=lead, article=article, lessons=lessons, dishes=dishes, faces_of=faces, cook=f'/cook?cuisine={name}' if kind == 'cuisines' else None)
+                      lead=lead, article=article, lessons=lessons, dishes=dishes, faces_of=faces, like=like, cook=f'/cook?cuisine={name}' if kind == 'cuisines' and name in k.cuisines else None)
 
     @app.get('/read/{f:path}')
     def read(request: Request, f: str):

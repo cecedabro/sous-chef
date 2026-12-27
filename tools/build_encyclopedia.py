@@ -44,6 +44,8 @@ def main():
     for x in k.mixes.values(): write(OUT/f'mixes/{x.id.replace("/", "-")}.md', e.mix_page(x))
     write(OUT/'mixes/README.md', e.mixes_index())
     for c in k.cuisines: write(OUT/f'cuisines/{c}.md', e.cuisine_page(c))
+    known = lambda c: ', '.join(e.ing(i) for i, _, _ in e.known_for(c))
+    write(OUT/'cuisines/world.md', f'# {len(k.world)} cuisines of the world\n\nWhat the article about each cuisine names often, and the other articles seldom. Counted by [world.py](../../pipeline/world.py).\n\n| Cuisine | Known for |\n|---|---|\n' + '\n'.join(f'| [{title}](../../{file}) | {known(c)} |' for c, (title, file, _) in k.world.items()))
     write(OUT/'cuisines/README.md', '# Cuisines\n\nOnly cuisines with at least 25 recipes, because fewer say too little.\n\n' + table(('Cuisine', 'Recipes', 'Spices and herbs that stand out'), [(f'[{c}]({c}.md)', len(r), ', '.join(k.names[i] for _, i, _ in e.signature(c, ('spice', 'herb'), 6))) for c, r in sorted(k.cuisines.items())]))
     for x in m.all: write(OUT/f'methods/{x}.md', e.method_page(x))
     write(OUT/'methods/README.md', '# Methods\n\n' + table(('Method', 'Heat'), [(f'[{x}]({x}.md)', v['heat']) for x, v in m.all.items()]))

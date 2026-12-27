@@ -6,7 +6,7 @@ import collections, csv, json, re, sqlite3
 import yaml
 from engine import mixes
 from engine.matching import Matcher, key, load_list
-from . import botanicals, cards, check_links, dutchcookbook, footprint, guides, link, openfoodfacts, recipes, season, tables
+from . import botanicals, cards, check_links, dutchcookbook, edible, footprint, guides, link, openfoodfacts, recipes, season, tables, world
 from .cards import LINKS, ROOT, SOURCES
 
 SCHEMA, DB = ROOT/'data/schema.sql', ROOT/'data/knowledge.db'
@@ -73,6 +73,19 @@ def add_portions(db, foods):
             for unit, grams in by[code].weighs.items():
                 if fits(i, unit, grams, state, match):
                     db.execute('INSERT OR IGNORE INTO portion VALUES (?,?,?,?)', (i, unit, grams, code))
+
+
+def add_edible(db, foods):
+    links = {}
+    for code, i in db.execute("SELECT code, ingredient_id FROM nutrition_link WHERE state IN ('raw', 'as-sold') AND match = 'same' ORDER BY code, ingredient_id"):
+        links.setdefault(code, []).append(i)
+    db.executemany('INSERT INTO edible VALUES (?,?,?,?,?)', edible.read(foods['cofid'], links))
+
+
+def add_world(db, alias):
+    cuisines, named = world.read(alias)
+    db.executemany('INSERT INTO cuisine VALUES (?,?,?,?)', cuisines)
+    db.executemany('INSERT INTO cuisine_word VALUES (?,?,?,?)', named)
 
 
 def add_footprints(db, alias):
@@ -185,6 +198,8 @@ def build(log=None):
     add_taste(db)
     add_nutrition(db, foods, alias, group, log)
     add_portions(db, foods)
+    add_edible(db, foods)
+    add_world(db, alias)
     add_footprints(db, alias)
     openfoodfacts.add(db, alias, log)
     add_identity(db)

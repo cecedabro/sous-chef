@@ -202,6 +202,24 @@ class Knowledge:
         return out
 
     @cached_property
+    def world(self):
+        """cuisine -> (title, file, url) of its article. Many more than `cuisines`, which are the ones we have recipes of."""
+        return {c: (title, file, url) for c, title, file, url in self.db.execute('SELECT id, title, file, url FROM cuisine ORDER BY id')}
+
+    @cached_property
+    def cuisine_words(self):
+        """cuisine -> [(ingredient, how often its article names it, in how many of all articles)]"""
+        out = collections.defaultdict(list)
+        for c, i, times, articles in self.db.execute('SELECT cuisine_id, ingredient_id, times, articles FROM cuisine_word ORDER BY cuisine_id, ingredient_id'):
+            out[c].append((i, times, articles))
+        return dict(out)
+
+    def edible(self, ingredient):
+        """(what goes away, share that is left, food with it, food without it), or None. A kind of apple peels like an apple."""
+        q = 'SELECT away, share, a.name_en, b.name_en FROM edible JOIN nutrition_food a ON a.code = code_with JOIN nutrition_food b ON b.code = code_without WHERE ingredient_id = ?'
+        return self.db.execute(q, (ingredient,)).fetchone()
+
+    @cached_property
     def seasons(self):
         """ingredient -> {spring, summer ...}, in the climate of the Netherlands. Not in here = not known, not "out of season"."""
         out = collections.defaultdict(set)

@@ -26,6 +26,7 @@ class Dossier:
     care: list                            # Finding: text and because
     allergens: list                       # [(allergen, level, a source says so too)]
     diet: dict
+    edible: tuple | None                  # what is left after peeling
     weights: list                         # [(unit, grams, food, source)]
     tastes: list                          # Taste
     goes_with: list                       # [(id, name, because)]
@@ -76,6 +77,7 @@ def dossier(book, i, daily):
         allergens=[(a, level, a in sure) for a, level in k.allergens(i)],
         diet=k.diet(i),
         weights=k.portions(i),
+        edible=k.edible(i),
         tastes=k.tastes(i),
         goes_with=[(book.by_name(f.text), f.text, f.because) for f in questions.goes_with(k, i, 40)] if i in k.used_in else [],
         threes=[(three, n) for three, n in book.groups_of_three(k.used_in.get(i, ()), n=40) if i in three][:6],

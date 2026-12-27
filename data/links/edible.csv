@@ -1,0 +1,13 @@
+# Which food of the British table tells how much of an ingredient is left after peeling or boning, where the food has no link for its nutrition. Read by pipeline/edible.py.
+# food_code: the food WITHOUT the peel or bone. DRAFT: chosen by the AI from the names, not yet checked by a person.
+ingredient,food_code
+avocado,14-386
+chicken,18-297
+mandarin,14-326
+cantaloupe,14-339
+passion-fruit,14-178
+plum,14-220
+pomegranate,14-226
+pork-belly,18-557
+pork-chop,18-536
+turkey,18-352

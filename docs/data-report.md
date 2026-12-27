@@ -20,7 +20,7 @@
 | with vegan or vegetarian known | 1,278 | 74% |
 | with an allergen that a source confirms | 237 | 14% |
 | recipes | 4,267 |  |
-| claims with a source | 13,240 |  |
+| claims with a source | 13,284 |  |
 
 Of the 36,922 ingredient lines in the recipes we understand 87% with confidence.
 

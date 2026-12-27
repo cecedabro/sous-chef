@@ -1,5 +1,5 @@
 """The encyclopedia: pages built from the data, for people and for the AI. No sentence here is made up; every number names its source."""
-import collections, itertools, re
+import collections, itertools, math, re
 from pathlib import Path
 import yaml
 from . import ingredient_page, questions
@@ -33,6 +33,7 @@ class Encyclopedia:
         pages += [self.mix_page(m) for m in self.k.mixes.values() if key(m.title) == n]
         if pages: return '\n\n'.join(pages)
         if n in self.k.cuisines: return self.cuisine_page(n)
+        if n in self.k.world: return self.world_page(n)
         x = self.methods.by_word.get(n)
         return self.method_page(x) if x else None
 
@@ -95,6 +96,25 @@ class Encyclopedia:
         like = self.like(m)
         if like: out += ['', '## Looks like', '', *(f'- {self.mix(o)}: shares {", ".join(self.k.names[i] for i in m.items if i in o.items)}' for _, o in like)]
         return '\n'.join(out)
+
+    def known_for(self, c, n=8):
+        """[(ingredient, how often its article names it, in how many of all articles)]: often in this article and seldom in the others comes first"""
+        special = lambda x: x[1] * math.log(len(self.k.world) / x[2])
+        some = [x for x in self.k.cuisine_words.get(c, ()) if x[0] not in self.k.basics]
+        often = [x for x in some if x[1] >= 2]
+        return sorted(often if len(often) >= 4 else some, key=lambda x: (-special(x), x[0]))[:n]
+
+    def world_page(self, c):
+        """A cuisine we have an article about, and too few recipes to count"""
+        title, file, _ = self.k.world[c]
+        out = [f'# {title}', '', f'Counted in [the article]({"../../" + file}), next to those about {len(self.k.world) - 1} other cuisines. It says what the article writes about, not what people eat most.', '']
+        return '\n'.join(out + [f'- {self.ing(i)}: named {times} time{"s" if times > 1 else ""}, and in {articles - 1} other articles' for i, times, articles in self.known_for(c, 12)])
+
+    def dishes_like(self, c, n=6):
+        """Our dishes that use at least three things this cuisine is known for: [(recipe, [ingredients])]. The dish itself can be from anywhere."""
+        known = [i for i, _, _ in self.known_for(c, 12)]
+        got = {r: [i for i in known if any(i in self.k.family(x) for x in items)] for r, items in self.k.recipes.items()}
+        return sorted(((r, some) for r, some in got.items() if len(some) >= 3), key=lambda x: (-len(x[1]), len(self.k.recipes[x[0]]), x[0]))[:n]
 
     def cuisine_page(self, c):
         """What we counted in the recipes of one cuisine"""

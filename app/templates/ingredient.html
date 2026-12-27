@@ -18,7 +18,7 @@
 {% if d.care %}<section class="card"><h2 style="margin-top:0">Good to know</h2><ul class="lines">{% for f in d.care %}<li><span class="first">{{ f.text }}<br><span class="soft">{{ f.because|cite }}</span></span></li>{% endfor %}</ul></section>{% endif %}
 
 <nav class="jump" aria-label="On this page">
-{% if d.guides %}<a href="#guide">Choose and use</a>{% endif %}{% if d.goes_with or d.mixes %}<a href="#pairs">Goes with</a>{% endif %}{% if d.swaps or d.instead %}<a href="#swaps">Instead of it</a>{% endif %}{% if d.nutrition %}<a href="#food">Nutrition</a>{% endif %}{% if d.tastes %}<a href="#taste">Taste</a>{% endif %}{% if d.weights %}<a href="#weight">Weights</a>{% endif %}{% if d.recipes %}<a href="#dishes">Dishes</a>{% endif %}<a href="#proof">Sources</a>
+{% if d.guides %}<a href="#guide">Choose and use</a>{% endif %}{% if d.goes_with or d.mixes %}<a href="#pairs">Goes with</a>{% endif %}{% if d.swaps or d.instead %}<a href="#swaps">Instead of it</a>{% endif %}{% if d.nutrition %}<a href="#food">Nutrition</a>{% endif %}{% if d.tastes %}<a href="#taste">Taste</a>{% endif %}{% if d.weights or d.edible %}<a href="#weight">Weights</a>{% endif %}{% if d.recipes %}<a href="#dishes">Dishes</a>{% endif %}<a href="#proof">Sources</a>
 </nav>
 
 {% for x in lessons %}<aside class="lesson"><b>{{ x.title }}</b><br>{{ x.do }} <span class="soft">{{ x.why }} <a href="/read/{{ x.source }}">Where we read this</a></span></aside>{% endfor %}
@@ -57,7 +57,7 @@
 
 <div class="even">
 {% if d.tastes %}<section id="taste"><h2>Taste</h2>{% set states = d.tastes|map(attribute='state')|unique|list %}{% for state in states[:2] %}{% if states|length > 1 %}<h3 class="first">{{ state|replace('-', ' ') }}</h3>{% endif %}<table class="facts">{% set seen = namespace(s=[]) %}{% for t in d.tastes if t.state == state and t.sense not in seen.s %}{% set seen.s = seen.s + [t.sense] %}<tr><td style="width:28%" class="first">{{ t.sense }}</td><td><div class="level" role="img" aria-label="{{ t.score|round|int }} of 100"><i style="width:{{ t.score }}%"></i></div></td><td class="n">{{ t.score|round|int }}</td></tr>{% endfor %}</table>{% endfor %}<p class="soft">0 to 100, by a trained tasting panel: {{ source('dutch-taste-database') }}. <a href="/learn/taste">The strongest of each taste</a></p></section>{% endif %}
-{% if d.weights %}<section id="weight"><h2>What it weighs</h2><table class="facts">{% for unit, grams, food, src in d.weights %}<tr><td>1 {{ unit }}</td><td class="n">{{ grams|number }} g</td><td class="proof">{{ source(src) }}</td></tr>{% endfor %}</table></section>{% endif %}
+{% if d.weights or d.edible %}<section id="weight"><h2>What it weighs</h2>{% if d.edible %}{% set away, share, whole, bare = d.edible %}<p>Without {{ away }} about <b>{{ (share * 100)|round|int }}%</b> is left: buy {{ (1000 / share)|round(-1)|int }} g for 1 kg. <span class="proof">Worked out by us from two foods in {{ source('cofid') }}: "{{ whole }}" and "{{ bare }}"</span></p>{% endif %}<table class="facts">{% for unit, grams, food, src in d.weights %}<tr><td>1 {{ unit }}</td><td class="n">{{ grams|number }} g</td><td class="proof">{{ source(src) }}</td></tr>{% endfor %}</table></section>{% endif %}
 </div>
 
 {% if d.footprints %}

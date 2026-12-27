@@ -121,6 +121,17 @@ CREATE TABLE portion (
   ingredient_id TEXT NOT NULL REFERENCES ingredient(id), unit TEXT NOT NULL, grams REAL NOT NULL CHECK (grams > 0), code TEXT NOT NULL REFERENCES nutrition_food(code),
   PRIMARY KEY (ingredient_id, unit));
 
+-- How much is left after peeling, boning or shelling. Worked out by us from one table that has the food with and without (pipeline/edible.py).
+CREATE TABLE edible (
+  ingredient_id TEXT PRIMARY KEY REFERENCES ingredient(id), away TEXT NOT NULL, share REAL NOT NULL CHECK (share > 0 AND share < 1),
+  code_with TEXT NOT NULL REFERENCES nutrition_food(code), code_without TEXT NOT NULL REFERENCES nutrition_food(code));
+
+-- The cuisines of the world that have an article, and which ingredients that article names. articles = in how many of all these articles it is named.
+CREATE TABLE cuisine (id TEXT PRIMARY KEY, title TEXT NOT NULL, file TEXT NOT NULL, url TEXT NOT NULL);
+CREATE TABLE cuisine_word (
+  cuisine_id TEXT NOT NULL REFERENCES cuisine(id), ingredient_id TEXT NOT NULL REFERENCES ingredient(id), times INTEGER NOT NULL, articles INTEGER NOT NULL,
+  PRIMARY KEY (cuisine_id, ingredient_id));
+
 -- What it is, outside our own list. The number links to Wikidata, which links to everything else.
 CREATE TABLE identity (
   ingredient_id TEXT PRIMARY KEY REFERENCES ingredient(id), wikidata TEXT NOT NULL, label TEXT, description TEXT, latin TEXT, article_en TEXT, article_nl TEXT,
@@ -172,6 +183,7 @@ CREATE VIEW claim AS
   SELECT ingredient_id, what, says, source_id, record, coalesce(said.url, source.url) AS url, how FROM (          -- no page for this one thing: then the page of the source
   SELECT ingredient_id, 'nutrition, ' || state AS what, name_en AS says, source_id, code AS record, url, match || ', by ' || how AS how FROM nutrition_link JOIN nutrition_food USING (code)
   UNION ALL SELECT ingredient_id, 'weight of a ' || unit, grams || ' g', source_id, code, url, name_en FROM portion JOIN nutrition_food USING (code)
+  UNION ALL SELECT ingredient_id, 'left without ' || away, round(share * 100) || '%', source_id, code_with || ' next to ' || code_without, url, 'worked out by us: ' || name_en FROM edible JOIN nutrition_food ON code = code_with
   UNION ALL SELECT ingredient_id, 'taste, ' || state, name_en, source_id, code, NULL, 'by hand' FROM taste_link JOIN taste_food USING (code)
   UNION ALL SELECT ingredient_id, 'what it is', label || coalesce(': ' || description, ''), source_id, wikidata, 'https://www.wikidata.org/wiki/' || wikidata, CASE how WHEN 'hand' THEN 'by hand' WHEN 'article' THEN 'by the title of the article' ELSE 'by name' END FROM identity
   UNION ALL SELECT ingredient_id, 'allergen', allergen || ' (' || level || ')', coalesce(source_id, 'our own draft'), record, NULL, CASE WHEN source_id IS NULL THEN 'not checked by a person' ELSE 'also in our draft or added by them' END FROM allergen

@@ -120,6 +120,22 @@ What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 
 950 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
 
+## edible
+
+How much is left after peeling, boning or shelling. Worked out by us from one table that has the food with and without (pipeline/edible.py).
+
+44 rows. Columns: `ingredient_id`, `away`, `share`, `code_with`, `code_without`.
+
+## cuisine
+
+The cuisines of the world that have an article, and which ingredients that article names. articles = in how many of all these articles it is named.
+
+128 rows. Columns: `id`, `title`, `file`, `url`.
+
+## cuisine_word
+
+16,333 rows. Columns: `cuisine_id`, `ingredient_id`, `times`, `articles`.
+
 ## identity
 
 What it is, outside our own list. The number links to Wikidata, which links to everything else.
@@ -178,5 +194,5 @@ LINEAGE. Every single thing we claim about an ingredient, with who says it and w
 
 ## claim
 
-14,180 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+14,224 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
 
