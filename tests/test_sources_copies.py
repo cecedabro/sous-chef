@@ -15,7 +15,8 @@ sha = lambda f: hashlib.sha256(f.read_bytes()).hexdigest()
 
 class Copies(unittest.TestCase):
     def test_every_source_has_a_copy(self):
-        needed = {'daily-intake', 'reference-intakes', *read('safety/sources.yaml'), *read('knowledge/weekly-goals.yaml')['sources'], *read('knowledge/guidelines.yaml')['sources']}
+        needed = {'daily-intake', 'reference-intakes', *read('safety/sources.yaml'), *read('knowledge/weekly-goals.yaml')['sources'], *read('knowledge/guidelines.yaml')['sources'],
+                  *read('knowledge/allergen-checks.yaml')['sources']}
         proved = [p for c in OURS.values() for d in c['documents'] for p in d['proves']]
         self.assertEqual(sorted(proved), sorted(needed), 'a source without a copy, a copy of nothing, or one twice')
 

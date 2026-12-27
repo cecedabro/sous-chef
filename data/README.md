@@ -1,6 +1,6 @@
 # Data
 
-Everything the app knows comes from here, and can be traced back to here. **You can update all of it without AI**: 15 of the 18 sources with one command, the other three by hand. See below.
+Everything the app knows comes from here, and can be traced back to here. **You can update all of it without AI**: 15 of the 18 datasets with one command, the other three by hand. See below.
 
 | Folder or file | What | Who changes it |
 |---|---|---|
@@ -174,7 +174,15 @@ The build stops when a card misses something, a file was changed, a link points 
 
 The record of the RIVM footprint, like `nl:191`, is the row number in their sheet, because it has no codes. In a new edition those numbers can move; the links are made again by name, so only a line in `never.csv` has to be checked.
 
+## Reports and web pages
+
+The advice behind the goals, the safety rules and the allergens is not a dataset, but we keep a copy too, so the proof stays when a page disappears. Each maker has a card in `sources/`, and `documents:` says which source name in `knowledge/` or `safety/` stands on which file.
+`copy: in git` means the licence allows sharing it. `copy: not in git` means it does not, or is not clear: the file is only in `~/sous-chef-sources/<name>/` on one Mac, and the card has its SHA-256. **That folder is not in git, so it needs its own backup.**
+When the advice changes: read it again, change our rule, and then take the new copy.
+
 ## Attribution
+
+Reports and pages: European Union (EUR-Lex); EFSA; BfR, CC BY 4.0; FSANZ, CC BY 4.0; WHO, CC BY-NC-SA 3.0 IGO; Morton and others 2018, CC BY-NC 4.0; ISSN 2017, CC BY 4.0. Not changed. See their cards.
 
 Nutrition: Anses. 2025. Ciqual French food composition table, [doi.org/10.5281/zenodo.17550133](https://doi.org/10.5281/zenodo.17550133). The original is unchanged;
 the link table is ours.

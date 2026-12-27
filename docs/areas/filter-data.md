@@ -34,10 +34,10 @@ Change only the rows of your own part. State: open, busy, ready (with the functi
 
 | # | First | What | State |
 |---|---|---|---|
-| D0 | 1 | Our own copy of every source behind `knowledge/weekly-goals.yaml` and `safety/`, see the rules below | open |
+| D0 | 1 | Our own copy of every source behind `knowledge/weekly-goals.yaml` and `safety/`, see the rules below | ready: 15 cards in `data/sources/`, 6 with the file in git and 9 only on the Mac; `tests/test_sources_copies.py` |
 | D13 | 1 | Which daily goal belongs to "15% of goal" | ready: `dish_filter` in `knowledge/weekly-goals.yaml`; S7 proposed |
 | D14 | 1 | What to say above the goal, and the upper limits | ready: the same place; S8 proposed |
-| D17 | 1 | Allergens of the 100 most used ingredients, then the next | open |
+| D17 | 1 | Allergens of the 100 most used ingredients, then the next | ready for the first 100: `knowledge/allergen-checks.yaml`; the other 1,634 are open. Checked by AI in the sources, not by a person |
 | D15 | 1 | Missing values, the foods in most recipes first | open |
 | D16 | 1 | Weights of a cup, a piece, a slice | open |
 | D18 | 3 | Cuisines over borders and regional kitchens | open |

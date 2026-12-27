@@ -19,6 +19,9 @@ slice large: about 32 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - allergen: contains gluten
 - allergen: may contain milk
 - allergen: may contain egg
+- allergen: may contain lupin
+- allergen: may contain mustard
+- allergen: may contain nut
 - allergen: may contain sesame
 - allergen: may contain soy
 

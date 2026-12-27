@@ -9,8 +9,8 @@
 
 ## Safety
 
-- allergen: contains crustacean
 - allergen: may contain celery
+- allergen: contains crustacean
 - allergen: may contain gluten
 
 ## Goes with

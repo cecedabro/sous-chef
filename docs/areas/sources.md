@@ -8,6 +8,8 @@ You decide what is true, and you can prove it. Every fact in the app leads back 
 |---|---|
 | Advice and daily amounts | `knowledge/guidelines.yaml`, `daily-intake.yaml`, `reference-intakes.yaml` |
 | The rules for a weekly goal: energy, protein, sport, upper limits, the percent in the dish filter, and pretend people to test with | [weekly-goals.yaml](../../knowledge/weekly-goals.yaml) |
+| Which allergens an official source confirms, and which are only our draft | [allergen-checks.yaml](../../knowledge/allergen-checks.yaml) |
+| Our own copy of a report or web page | `data/sources/<name>/source.yaml`. `copy: not in git` = the file is in `~/sous-chef-sources/` on the Mac |
 | Safety rules, and where they come from | `safety/rules.yaml`, `safety/sources.yaml` |
 | The ingredients, their other names and allergens | [ingredients.txt](../../data/ingredients.txt) |
 | Which food in a table is our ingredient | `data/links/*.csv`; what must never be linked: `never.csv`, `never-values.csv` |
@@ -27,7 +29,7 @@ You decide what is true, and you can prove it. Every fact in the app leads back 
 
 | What | Why |
 |---|---|
-| Check the 2026-12-27 allergen draft against official or label data, the most used ingredients first | No person has checked it |
+| Allergens after the first 100 ingredients, and a person who looks at the first 100 | The first 100 are checked by AI in the sources |
 | Seasons: only 25 ingredients have one | Needs a better source |
 | How long food keeps: no official Dutch table found yet | The kitchen could then propose dates |
 
@@ -43,3 +45,4 @@ You decide what is true, and you can prove it. Every fact in the app leads back 
 | S6 | 2026-12-27 | Vitamin D, iodine, B3, B5, E, phosphorus, manganese and selenium are no weekly goal. The first screen shows energy, protein, fibre and saturated fat | Proposed. Reasons in the file; for five of them the Health Council itself advises against using the number |
 | S7 | 2026-12-27 | "15% of goal" in the dish filter is one serving next to the EFSA amount for one day, by sex and age, not the food label. Vitamin D, E and selenium may be in it, each with a short note | Proposed. EFSA follows S1. A filter says what is in a dish, not that you lack something |
 | S8 | 2026-12-27 | Over 100% is called "more than a whole day", not better. Above the upper limit there is a calm warning, for seven nutrients; for vitamin A only retinol counts | Proposed. Words and the list: `dish_filter` in weekly-goals.yaml |
+| S9 | 2026-12-27 | An allergen stands on one of three lists: contains, check the label, or not on the EU list. An official source may add a warning; it never takes one of our own away | Proposed. A warning too many costs a look at the label, one too few can hurt someone |

@@ -2,8 +2,8 @@ id: voedingscentrum
 name: "Voedingscentrum: safe food, pregnancy and sport"
 makers: "Voedingscentrum"
 url: https://www.voedingscentrum.nl/
-licence: "Not found on the site"
-licence_url: "https://www.voedingscentrum.nl/nl/service/over-ons/privacy.aspx"
+licence: "Not clear: we did not find where the site says it"
+licence_url: "https://www.voedingscentrum.nl/"
 retrieved: 2026-12-27
 kind: written
 gives: "Dutch advice on heating, fish, eggs, grains, pulses, potatoes, mushrooms, pregnancy and sport"
@@ -23,6 +23,8 @@ documents:              # which source name in knowledge/ and safety/ stands on 
   - {file: vc-potato.html, proves: [vc-potato], url: "https://www.voedingscentrum.nl/encyclopedie/aardappelen.aspx"}
   - {file: vc-pregnant.pdf, proves: [vc-pregnant], url: "https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf"}
   - {file: vc-sport.pdf, proves: [vc-sport], url: "https://mobiel.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Professionals/Pers/Factsheets/Factsheet%20Sport%20en%20voeding.pdf"}
+  - {file: vc-allergens.html, proves: [vc-allergens], url: "https://www.voedingscentrum.nl/encyclopedie/allergenen.aspx"}
+  - {file: vc-soy.html, proves: [vc-soy], url: "https://www.voedingscentrum.nl/encyclopedie/soja.aspx"}
 files: {}
 files_not_in_git:       # SHA-256, to see that it is still the same file
   vc-core-temperature.html: 305be874d38b9bbbcf619498812377b287986f399e91485535d3178f6cb64c73
@@ -36,3 +38,5 @@ files_not_in_git:       # SHA-256, to see that it is still the same file
   vc-potato.html: a431a1bb9b17714757e5ad312da779d62371330ff3094f44a40c55dcce5347fc
   vc-pregnant.pdf: 22801c6b552abf8f31525f1098d4aec079ba672edcae4b82c63da835d2d238ef
   vc-sport.pdf: 8cb1bf5213f118bb5163f3c013960662df1669d64d9d2cb4f2e3a98a37bcc96d
+  vc-allergens.html: bbd895a65c4efa5cf7f598f40dd219021c5288f64ca7ba099484c58c8ecfe157
+  vc-soy.html: 1679d2c1cae5b146e761cfcd0edd6b4886f94256e45cb78d90d532310c0ebfc7

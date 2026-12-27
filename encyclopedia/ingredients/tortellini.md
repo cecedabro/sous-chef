@@ -20,6 +20,7 @@ decilitre: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - allergen: contains gluten
 - allergen: may contain milk
 - allergen: may contain nut
+- allergen: may contain lupin
 
 ## Goes with
 
