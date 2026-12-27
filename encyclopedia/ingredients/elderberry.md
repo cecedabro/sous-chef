@@ -26,34 +26,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Elderberry, berries, raw (raw; same food).
+Elderberries, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 0.66 g |
+| Energy | 47 kcal |
+| Protein | 0.7 g |
 | Fat | 0.5 g |
-| Saturated fat | 0.023 g |
-| Carbohydrate | 11.4 g |
-| Sugars | 6.52 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 6.5 g |
+| Sugars | 6.5 g |
 | Fibre | 7 g |
-| Salt | 0.015 g |
-| Calcium | 38 mg |
-| Iron | 1.6 mg |
-| Magnesium | 5 mg |
-| Potassium | 280 mg |
-| Zinc | 0.11 mg |
-| Iodine | 2.5 µg |
-| Selenium | 0.6 µg |
+| Salt | 0 g |
+| Calcium | 47 mg |
+| Iron | 0.9 mg |
+| Magnesium | 32 mg |
+| Potassium | 321 mg |
+| Zinc | 0.2 mg |
+| Iodine | 3 µg |
+| Selenium | 1 µg |
+| Vitamin A | 54 µg |
 | Vitamin B1 (thiamin) | 0.07 mg |
 | Vitamin B2 (riboflavin) | 0.06 mg |
-| Vitamin B3 (niacin) | 0.5 mg |
-| Vitamin B6 | 0.23 mg |
+| Vitamin B3 (niacin) | 1.7 mg |
+| Vitamin B6 | 0.18 mg |
+| Folate (vitamin B11) | 17 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 36 mg |
+| Vitamin C | 29 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13126. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.598. A nutrient that is not listed is not known.
 
 ## Footprint
 

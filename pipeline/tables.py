@@ -46,6 +46,8 @@ def fill_in(food):
     v = food.values
     if 'salt' not in v and 'sodium' in v:                    # the rule for EU labels, Regulation 1169/2011
         v['salt'] = (round(v['sodium'][0] * 2.5 / 1000, 4), 'calculated')
+    if v.get('salt', (0, ''))[1] == 'below' and 'sodium' in v and v['salt'][0] > v['sodium'][0] * 2.5 / 1000 + .1:              # red wine: "salt < 2 g" where they mean mg
+        v['salt'] = (round(v['sodium'][0] * 2.5 / 1000, 4), v['sodium'][1] or 'calculated')
     if v.get('salt', (0, ''))[1] != 'calculated' and v.get('sodium', (0, 'x'))[1] is None:      # a few salt values do not fit the sodium in the same row: then the sodium counts
         from_sodium = v['sodium'][0] * 2.5 / 1000
         if 'salt' in v and v['salt'][0] > 2 * from_sodium + .1:
@@ -91,7 +93,7 @@ def norway():
         for ours, theirs in (('energy-kcal', 'calories'), ('energy-kj', 'energy')):
             if f[theirs].get('quantity') is not None:
                 values[ours] = (f[theirs]['quantity'], None)
-        weighs = {p['portionName'].replace('pcs', 'piece'): p['quantity'] for p in f['portions'] if p['unit'] == 'g' and p['quantity'] > 0 and THING.match(p['portionName'])}
+        weighs = {re.sub(r'[()]', '', p['portionName'].replace('pcs', 'piece')): p['quantity'] for p in f['portions'] if p['unit'] == 'g' and p['quantity'] > 0 and THING.match(p['portionName'])}
         yield fill_in(Food('no:' + f['foodId'], f['foodName'].strip(), latin=f.get('latinName') or None, url=f.get('uri'), values=values, weighs=weighs))
 
 

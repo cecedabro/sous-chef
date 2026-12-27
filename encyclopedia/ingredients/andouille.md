@@ -6,6 +6,10 @@
 
 Type of sausage. [Wikipedia](https://en.wikipedia.org/wiki/Andouille) · [Nederlands](https://nl.wikipedia.org/wiki/Andouille) · [Wikidata Q492769](https://www.wikidata.org/wiki/Q492769)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))

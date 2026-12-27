@@ -36,10 +36,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[couscous](../ingredients/couscous.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[great northern bean](../ingredients/great-northern-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[harissa](../ingredients/harissa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[black eyed pea](../ingredients/black-eyed-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Choosing and keeping
 

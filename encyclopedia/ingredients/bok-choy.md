@@ -18,6 +18,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[tamari](../ingredients/tamari.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[dried shiitake](../ingredients/dried-shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -25,7 +26,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[spring onion](../ingredients/spring-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[udon](../ingredients/udon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 
 ## In threes
 

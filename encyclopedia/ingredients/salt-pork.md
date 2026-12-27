@@ -6,6 +6,10 @@
 
 Salt-cured pork, usually prepared from pork belly, or, more rarely, fatback.. [Wikipedia](https://en.wikipedia.org/wiki/Salt_pork) · [Wikidata Q7406005](https://www.wikidata.org/wiki/Q7406005)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -21,7 +25,7 @@ Salt-cured pork, usually prepared from pork belly, or, more rarely, fatback.. [W
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[haddock](../ingredients/haddock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[great northern bean](../ingredients/great-northern-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[bean](../ingredients/bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[collard greens](../ingredients/collard-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes

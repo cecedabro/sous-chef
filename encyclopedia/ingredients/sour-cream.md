@@ -43,7 +43,7 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Nutrition per 100 g
 
-Cream, sour, 35 % fat (as-sold; same food).
+Cream, sour, 35 % fat (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|

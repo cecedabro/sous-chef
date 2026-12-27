@@ -6,6 +6,10 @@
 
 Beef steak from the rib area. [Wikipedia](https://en.wikipedia.org/wiki/Rib_eye_steak) · [Nederlands](https://nl.wikipedia.org/wiki/Rib-eye) · [Wikidata Q12480676](https://www.wikidata.org/wiki/Q12480676)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 55 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))

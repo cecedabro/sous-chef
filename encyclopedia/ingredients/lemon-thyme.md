@@ -8,7 +8,7 @@ Species of plant. Latin: *Thymus ×citriodorus*. [Wikipedia](https://en.wikipedi
 
 ## What it weighs
 
-teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Thyme, raw"); decilitre: about 16.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Thyme, fresh"); decilitre ground: about 28.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, thyme, dried").
+teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Thyme, raw"); decilitre: about 16.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Thyme, fresh").
 
 ## Nutrition per 100 g
 

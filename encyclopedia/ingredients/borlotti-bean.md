@@ -8,7 +8,7 @@ October beans. [Wikipedia](https://en.wikipedia.org/wiki/Cranberry_bean) · [Wik
 
 ## What it weighs
 
-decilitre: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cranberry beans, uncooked").
+decilitre: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cranberry beans, uncooked"); tablespoon: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Beans, white, uncooked").
 
 ## Diet
 

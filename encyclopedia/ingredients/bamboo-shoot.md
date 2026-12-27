@@ -26,7 +26,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[yellow bean sauce](../ingredients/yellow-bean-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
-- **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[dried shiitake](../ingredients/dried-shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[wheat starch](../ingredients/wheat-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[black vinegar](../ingredients/black-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[egg noodle](../ingredients/egg-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

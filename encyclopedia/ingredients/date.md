@@ -8,7 +8,7 @@ Edible fruit of a date palm. [Wikipedia](https://en.wikipedia.org/wiki/Date_%28f
 
 ## What it weighs
 
-piece (small): about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Dates, dried"); piece (large): about 19 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Dates, dried").
+piece small: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Dates, dried"); piece large: about 19 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Dates, dried").
 
 ## Diet
 

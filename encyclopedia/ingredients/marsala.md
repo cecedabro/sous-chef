@@ -19,6 +19,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 - **[veal escalope](../ingredients/veal-escalope.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[ladyfinger](../ingredients/ladyfinger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[mascarpone](../ingredients/mascarpone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[mushroom](../ingredients/mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes

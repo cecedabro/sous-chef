@@ -6,6 +6,10 @@
 
 Whole seasoned chicken roasted in a rotisserie machine. [Wikipedia](https://en.wikipedia.org/wiki/Rotisserie_chicken) · [Wikidata Q24190322](https://www.wikidata.org/wiki/Q24190322)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))

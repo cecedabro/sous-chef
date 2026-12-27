@@ -8,7 +8,7 @@ Apple that is used primarily for cooking rather than eating raw. [Wikipedia](htt
 
 ## What it weighs
 
-piece (medium): about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apple, imported, raw"); piece (small): about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apple, imported, raw"); piece (large): about 165 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apple, imported, raw"); piece large: about 216 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Apples, raw, without skin"); piece medium: about 161 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Apples, raw, without skin"); piece small: about 132 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Apples, raw, without skin").
+piece medium: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apple, imported, raw"); piece small: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apple, imported, raw"); piece large: about 165 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apple, imported, raw").
 
 ## Diet
 

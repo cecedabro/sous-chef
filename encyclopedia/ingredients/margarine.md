@@ -29,6 +29,7 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 ## Goes with
 
 - **[cane sugar](../ingredients/cane-sugar.md)**: 3 of our 135 recipes with margarine have it, 27.2 times as often as by chance
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: 4 of our 135 recipes with margarine have it, 13.6 times as often as by chance
 - **[pear](../ingredients/pear.md)**: 3 of our 135 recipes with margarine have it, 10.2 times as often as by chance
 - **[mixed spice](../ingredients/mixed-spice.md)**: 4 of our 135 recipes with margarine have it, 8.4 times as often as by chance
 - **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 135 recipes with margarine have it, 6.8 times as often as by chance
@@ -39,7 +40,6 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 8 of our 135 recipes with margarine have it, 5.4 times as often as by chance
 - **[pecan](../ingredients/pecan.md)**: 5 of our 135 recipes with margarine have it, 5.0 times as often as by chance
 - **[tofu](../ingredients/tofu.md)**: 3 of our 135 recipes with margarine have it, 4.5 times as often as by chance
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 9 of our 135 recipes with margarine have it, 4.3 times as often as by chance
 - **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

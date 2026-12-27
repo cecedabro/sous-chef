@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, muenster"); decilitre shredded: about 47.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, muenster").
+decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, muenster"); decilitre shredded: about 47.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, muenster"); decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
 
 ## Diet
 

@@ -6,6 +6,10 @@
 
 Italian cheese. [Wikipedia](https://en.wikipedia.org/wiki/Caciocavallo) · [Nederlands](https://nl.wikipedia.org/wiki/Caciocavallo) · [Wikidata Q293037](https://www.wikidata.org/wiki/Q293037)
 
+## What it weighs
+
+decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
+
 ## Diet
 
 vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

@@ -6,6 +6,10 @@
 
 Membrane around food animals' internal organs. [Wikipedia](https://en.wikipedia.org/wiki/Caul_fat) · [Wikidata Q662490](https://www.wikidata.org/wiki/Q662490)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))

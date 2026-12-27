@@ -16,7 +16,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[great northern bean](../ingredients/great-northern-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

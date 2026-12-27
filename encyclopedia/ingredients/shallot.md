@@ -8,7 +8,7 @@ Botanical variety of the onion species Allium cepa. Latin: *Allium ascalonicum*.
 
 ## What it weighs
 
-piece (large): about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw"); piece (small): about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw"); decilitre chopped: about 67.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Shallots, raw").
+piece large: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw"); piece small: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw"); decilitre chopped: about 67.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Shallots, raw").
 
 ## Diet
 

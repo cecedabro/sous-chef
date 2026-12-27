@@ -6,6 +6,10 @@
 
 Family of birds. Latin: *Numididae*. [Wikipedia](https://en.wikipedia.org/wiki/Guinea_fowl) · [Nederlands](https://nl.wikipedia.org/wiki/Parelhoenders) · [Wikidata Q171953](https://www.wikidata.org/wiki/Q171953)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))

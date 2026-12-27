@@ -6,6 +6,10 @@
 
 Soft washed-rind and smear-ripened French cheese made in the Alpine region of Savoy from raw cow's milk. [Wikipedia](https://en.wikipedia.org/wiki/Reblochon) · [Nederlands](https://nl.wikipedia.org/wiki/Reblochon) · [Wikidata Q543805](https://www.wikidata.org/wiki/Q543805)
 
+## What it weighs
+
+decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

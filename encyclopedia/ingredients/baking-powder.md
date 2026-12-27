@@ -8,7 +8,7 @@ Dry chemical leavening agent. [Wikipedia](https://en.wikipedia.org/wiki/Baking_p
 
 ## What it weighs
 
-teaspoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Baking powder").
+teaspoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Baking powder"); decilitre: about 93.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Leavening agents, baking powder, double-acting, sodium aluminum sulfate").
 
 ## Diet
 
@@ -26,8 +26,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[buttermilk](../ingredients/buttermilk.md)**: 16 of our 222 recipes with baking powder have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 9 of our 222 recipes with baking powder have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 3 of our 222 recipes with baking powder have it, 6.2 times as often as by chance
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 222 recipes with baking powder have it, 6.2 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: 45 of our 222 recipes with baking powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[dark chocolate](../ingredients/dark-chocolate.md)**: 7 of our 222 recipes with baking powder have it, 5.5 times as often as by chance
 
 ## Choosing and keeping
 

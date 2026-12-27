@@ -6,6 +6,10 @@
 
 French variety of the common bean. [Wikipedia](https://en.wikipedia.org/wiki/Flageolet_bean) · [Nederlands](https://nl.wikipedia.org/wiki/Flageolet_%28peulvrucht%29) · [Wikidata Q581040](https://www.wikidata.org/wiki/Q581040)
 
+## What it weighs
+
+decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Beans, white, uncooked"); tablespoon: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Beans, white, uncooked").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

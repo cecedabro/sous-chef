@@ -28,7 +28,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[tapioca pearls](../ingredients/tapioca-pearls.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[pork belly](../ingredients/pork-belly.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[dried shiitake](../ingredients/dried-shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 

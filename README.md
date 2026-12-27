@@ -25,7 +25,7 @@ library of checked rules, code that guards amounts and safety, and a person who 
 | [Data report](docs/data-report.md) | What we have, what is missing, what looks odd. [Every table and column](docs/data-dictionary.md) |
 | [Pictures](art/README.md) | How the pictures are made, in three styles |
 | [Mock-up](mockup/README.md) | Clickable drawing of the salmon evening |
-| [Ingredient list](data/ingredients.txt) | 1,727 ingredients in English and Dutch, how they relate, draft allergens. Linked to [real sources](data/README.md) |
+| [Ingredient list](data/ingredients.txt) | 1,732 ingredients in English and Dutch, how they relate, draft allergens. Linked to [real sources](data/README.md) |
 | [Sources](docs/sources.md) | Every source, and how thoroughly it was read |
 | [Thinking log](docs/thinking-log.md) | What changed my mind, rejected options, doubts, open questions |
 

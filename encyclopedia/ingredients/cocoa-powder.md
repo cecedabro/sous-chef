@@ -19,7 +19,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[kirsch](../ingredients/kirsch.md)**: 3 of our 57 recipes with cocoa powder have it, 38.7 times as often as by chance
 - **[mascarpone](../ingredients/mascarpone.md)**: 7 of our 57 recipes with cocoa powder have it, 26.5 times as often as by chance
 - **[soy milk](../ingredients/soy-milk.md)**: 3 of our 57 recipes with cocoa powder have it, 14.9 times as often as by chance
-- **[dark chocolate](../ingredients/dark-chocolate.md)**: 4 of our 57 recipes with cocoa powder have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[dark chocolate](../ingredients/dark-chocolate.md)**: 4 of our 57 recipes with cocoa powder have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 57 recipes with cocoa powder have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 13 of our 57 recipes with cocoa powder have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[cream](../ingredients/cream.md)**: 5 of our 57 recipes with cocoa powder have it, 6.2 times as often as by chance

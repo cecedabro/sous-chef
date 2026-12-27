@@ -16,10 +16,10 @@
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[dried shiitake](../ingredients/dried-shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[ground pork](../ingredients/ground-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Nutrition per 100 g
 

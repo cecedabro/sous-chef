@@ -6,20 +6,20 @@
 
 | What | How many | Of all |
 |---|---|---|
-| ingredients | 1,727 |  |
-| with a nutrition profile of their own | 1,212 | 70% |
-| with a weight for a piece or a spoon | 525 | 30% |
+| ingredients | 1,732 |  |
+| with a nutrition profile of their own | 1,215 | 70% |
+| with a weight for a piece or a spoon | 533 | 31% |
 | with a number in Wikidata | 1,311 | 76% |
-| with numbers in other databases | 770 | 45% |
+| with numbers in other databases | 770 | 44% |
 | with a page in the open cookbook | 366 | 21% |
 | with something that can replace it | 49 | 3% |
 | in the season calendar | 25 |  |
 | on the list of EFSA | 92 |  |
-| with a footprint | 541 | 31% |
+| with a footprint | 540 | 31% |
 | with a measured taste | 134 | 8% |
-| with vegan or vegetarian known | 1,207 | 70% |
+| with vegan or vegetarian known | 1,277 | 74% |
 | recipes | 3,699 |  |
-| claims with a source | 12,843 |  |
+| claims with a source | 12,839 |  |
 
 Of the 32,194 ingredient lines in the recipes we understand 88% with confidence.
 
@@ -29,13 +29,13 @@ A profile always comes from one table. The first table that has the food wins; w
 
 | Table | Foods | Links by hand | Links by name |
 |---|---|---|---|
-| Ciqual French food composition table 2025 | 3484 | 857 | 36 |
-| McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID) | 2887 | 649 | 35 |
+| Ciqual French food composition table 2025 | 3484 | 856 | 36 |
+| McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID) | 2887 | 647 | 36 |
 | Bundeslebensmittelschlüssel (BLS) 4.0 | 7140 | 1 | 664 |
-| Norwegian Food Composition Table (Matvaretabellen) 2026 | 2121 | 517 | 22 |
-| Swedish Food Composition Database (Livsmedelsdatabasen) | 2606 | 1 | 345 |
-| Swiss Food Composition Database 7.1 | 1215 | 4 | 340 |
-| USDA FoodData Central, SR Legacy 2018 | 7793 | 169 | 454 |
+| Norwegian Food Composition Table (Matvaretabellen) 2026 | 2121 | 516 | 22 |
+| Swedish Food Composition Database (Livsmedelsdatabasen) | 2606 | 1 | 341 |
+| Swiss Food Composition Database 7.1 | 1215 | 4 | 342 |
+| USDA FoodData Central, SR Legacy 2018 | 7793 | 169 | 453 |
 
 ## Sources
 
@@ -67,9 +67,9 @@ Nothing.
 
 **No nutrition:** dijon-mustard (50), barbecue-rub (43), ground-crayfish (41), food-coloring (28), rice-vinegar (26), plum-tomato (24), berbere (23), ginger-paste (18), italian-seasoning (18), lemon-pepper (18), garlic-paste (15), palm-sugar (15), pandan-leaf (15), rosewater (15), garlic-salt (14), ginger-garlic-paste (14), mixed-spice (13), shrimp-paste (13), star-anise (13), chipotle-powder (12), locust-bean (12), malt-vinegar (12), orange-blossom-water (12), almond-extract (11), banana-leaf (11), chipotle-in-adobo (11), sambal (11), adobo-sauce (10), apple-cider (10), jaggery (10).
 
-**No weight:** water (1029), tomato-paste (138), beef (118), stock-cube (107), oregano (106), bacon (103), cheese (102), ground-beef (91), mixed-meat (86), chile-powder (82), white-wine (78), stock (72), fish (65), vegetable-stock (62), chile-flakes (60), seasoned-salt (58), shrimp (58), mixed-vegetables (57), mozzarella (56), chocolate-chips (52), pork (52), tomato-sauce (51), bean (50), chocolate (50), dijon-mustard (50), smoked-paprika (49), self-rising-flour (47), allspice (46), hard-boiled-egg (45), yeast (45).
+**No weight:** water (1029), tomato-paste (138), beef (118), stock-cube (107), oregano (106), bacon (103), ground-beef (91), mixed-meat (86), white-wine (78), stock (72), fish (65), seasoned-salt (58), shrimp (58), mixed-vegetables (57), mozzarella (56), chocolate-chips (52), pork (52), tomato-sauce (51), chocolate (50), dijon-mustard (50), smoked-paprika (49), self-rising-flour (47), allspice (46), hard-boiled-egg (45), yeast (45), ice (44), barbecue-rub (43), mixed-herbs (43), ground-crayfish (41), ham (40).
 
-**No wikidata number:** egg (734), brown-sugar (209), mixed-meat (86), dry-yeast (77), chile-flakes (60), red-chili-pepper (50), smoked-paprika (49), barbecue-rub (43), mixed-herbs (43), ground-crayfish (41), desiccated-coconut (35), lamb (29), hamburger-bun (23), zucchini (23), ginger-paste (18), tabasco (18), mixed-minced-meat (17), bacon-fat (14), ginger-garlic-paste (14), sliced-almond (14), corn-flour (13), chipotle-powder (12), hot-dog (12), locust-bean (12), squash (12), chipotle-in-adobo (11), stewing-beef (11), adobo-sauce (10), whipped-topping (10), yellow-bell-pepper (9).
+**No wikidata number:** egg (734), brown-sugar (209), mixed-meat (86), dry-yeast (77), chile-flakes (60), red-chili-pepper (50), smoked-paprika (49), barbecue-rub (43), mixed-herbs (43), ground-crayfish (41), desiccated-coconut (35), lamb (29), hamburger-bun (23), zucchini (23), ginger-paste (18), tabasco (18), mixed-minced-meat (17), bacon-fat (14), ginger-garlic-paste (14), sliced-almond (14), corn-flour (13), chipotle-powder (12), hot-dog (12), locust-bean (12), squash (12), chipotle-in-adobo (11), stewing-beef (11), adobo-sauce (10), whipped-topping (10), cocoa-mass (9).
 
 ## Numbers to look at
 
@@ -113,24 +113,25 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | norwegian-food-table | Coriander, dried | coriander-seed | protein is 21.9, the others say about 12.4 |
 | norwegian-food-table | Jam, without added sugar | jam | energy-kcal is 22, the others say about 235 |
 | norwegian-food-table | Salad dressing, no fat | salad-dressing | energy-kcal is 61, the others say about 303 |
+| norwegian-food-table | Bouillon powder | stock-cube | water is 70, the others say about 5.7 |
 | german-food-table | Chocolate ice cream | ice-cream | chocolate |
 | german-food-table | Liquorice | liquorice-root | sweets |
 | german-food-table | Wheat beer 0.0 % vol | wheat-beer | without alcohol |
+| german-food-table | Light beer | lager | light beer |
 | german-food-table | Sour cream 40 % fat | sour-cream | 40% fat |
 | german-food-table | Pralines | hazelnut-paste | pralines |
 | german-food-table | Onions fried | fried-onion | home fried, not the crispy ones |
 | german-food-table | Polenta (Maize semolina prepared with water, fat and salt) boiled | polenta | with fat and salt |
 | german-food-table | Sushi rice (ground recipe) | sushi-rice | already cooked and dressed |
 | german-food-table | Herb vinegar | vinegar | herb vinegar |
-| german-food-table | Chicken giblets, raw | chicken-gizzard | all giblets |
 | german-food-table | Parma ham boiled | prosciutto | nobody boils it |
+| german-food-table | Fried onions | fried-onion | fried at home and not the crispy ones |
 | german-food-table | Potatoes boiled with salt | potato | with salt |
 | german-food-table | Tomato stewed | canned-tomato | fresh tomatoes, stewed |
 | german-food-table | Herb butter | butter | herb butter |
 | german-food-table | Eggs boiled, salted | salted-egg | an ordinary egg with salt |
-| german-food-table | Chicken giblets, braised without fat | chicken-gizzard | all giblets |
+| german-food-table | Polenta (Maize semolina prepared with water, fat and salt) boiled, baked | polenta | made with fat and salt |
 | german-food-table | Chilli sauce (Sambal Oelek) | chili-sauce | sambal |
-| german-food-table | Alaska pollock stewed | alaska-pollock | protein is 11, the others say about 24.4 |
 | german-food-table | Anchovy raw | anchovy | energy-kcal is 204, the others say about 129 |
 | german-food-table | Avocado raw | avocado | energy-kcal is 132, the others say about 203 |
 | german-food-table | Baking powder | baking-powder | energy-kcal is 88, the others say about 163 |
@@ -138,7 +139,7 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | german-food-table | Beef round, boiled | beef-roast | energy-kcal is 187, the others say about 102 |
 | german-food-table | Beef steak (loin) raw | beef-steak | energy-kcal is 130, the others say about 229 |
 | german-food-table | Fillet blood sausage | black-pudding | protein is 19.57, the others say about 9.1 |
-| german-food-table | Broad bean mature | broad-bean | water is 11.4, the others say about 80.3 |
+| german-food-table | Broad bean mature | broad-bean | energy-kcal is 349, the others say about 59 |
 | german-food-table | Cherry candied | candied-cherry | water is 50.6, the others say about 23.6 |
 | german-food-table | Caramel sauce | caramel-sauce | energy-kcal is 138, the others say about 280 |
 | german-food-table | Chicken heart, braised without fat | chicken-heart | protein is 15.85, the others say about 26.4 |
@@ -175,12 +176,12 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | german-food-table | Rice noodles boiled | rice-noodle | energy-kcal is 91, the others say about 180 |
 | german-food-table | Rum 80 % vol | rum | energy-kcal is 455, the others say about 234 |
 | german-food-table | Salmon roe raw | salmon-roe | energy-kcal is 113, the others say about 240 |
-| german-food-table | Shiitake mushroom dried | shiitake | protein is 22.8, the others say about 9.58 |
 | german-food-table | Sprat stewed | sprat | energy-kcal is 174, the others say about 415 |
 | german-food-table | Swordfish stewed | swordfish | energy-kcal is 96, the others say about 266 |
 | german-food-table | Tomato sauce of canned tomatoes | tomato-sauce | energy-kcal is 108, the others say about 24 |
 | german-food-table | Tuna poached | tuna | protein is 21, the others say about 32.3 |
 | german-food-table | Veal shank, grilled | veal-shank | protein is 23.16, the others say about 37.4 |
+| german-food-table | Waffles (cake batter) | waffle | water is 15, the others say about 52 |
 | cofid | Apricots, dried, stewed without sugar | apricot | stewed |
 | cofid | Beef, fat, average, cooked | beef-tallow | raw fat, not melted |
 | cofid | Cabbage, green, boiled in unsalted water | white-cabbage | green cabbage |
@@ -197,6 +198,7 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | swiss-food-table | Chicken, breast, with skin, raw | chicken-breast | with skin |
 | swiss-food-table | Endive, raw | endive | probably frisee, not witlof |
 | swiss-food-table | Puff pastry sticks | puff-pastry | baked sticks |
+| swiss-food-table | Tofu, smoked (average), roasted (without addition of fat and salt) | tofu | smoked tofu |
 | swiss-food-table | Tomato, stewed (without addition of fat and salt) | canned-tomato | cooked fresh tomato |
 | swiss-food-table | Tuna in water, drained | tuna | tinned |
 | swiss-food-table | Black pudding | black-pudding | energy-kcal is 149, the others say about 277 |
@@ -210,7 +212,6 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | swiss-food-table | Lamb (sheep), cutlet, raw (Switzerland) | lamb-chop | energy-kcal is 179, the others say about 277 |
 | swiss-food-table | Liver sausage | liver-pate | fat is 19.1, the others say about 32.7 |
 | swiss-food-table | Margarine, 35 - 40 % fat | margarine | energy-kcal is 357, the others say about 898 |
-| swiss-food-table | Chestnut puree (for vermicelli) | marron-glace | water is 41.3, the others say about 18.2 |
 | swiss-food-table | Nut sticks | mixed-nuts | protein is 10.7, the others say about 23.8 |
 | swiss-food-table | Seaweed, Nori, dried | nori | water is 6.5, the others say about 37 |
 | swiss-food-table | Popcorn | popcorn | fat is 4.2, the others say about 23.5 |
@@ -220,7 +221,6 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | swiss-food-table | Raw sausages (average) | sausage | energy-kcal is 443, the others say about 288 |
 | swiss-food-table | Sour cream 15% fat | sour-cream | energy-kcal is 173, the others say about 335 |
 | swiss-food-table | Tzatziki | tzatziki | energy-kcal is 138, the others say about 76 |
-| swiss-food-table | Waffle, fresh | waffle | energy-kcal is 301, the others say about 459 |
 | swiss-food-table | Wasabi Paste | wasabi | energy-kcal is 308, the others say about 103 |
 | swiss-food-table | Water ice | water | energy-kcal is 88, the others say about 0.024 |
 | swiss-food-table | Yeast, dried | yeast | energy-kcal is 354, the others say about 169 |
@@ -230,6 +230,10 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | swedish-food-table | Stewed apples | apple | stewed with sugar |
 | swedish-food-table | Hot dog bun | bread-roll | hot dog bun |
 | swedish-food-table | Squash | squash | a summer squash |
+| swedish-food-table | Blueberries dried | blueberry | Vaccinium myrtillus is the bilberry |
+| swedish-food-table | Yoghurt plain 10% fat | yogurt | 10% fat |
+| swedish-food-table | Grape leaves | grape-leaf | in brine: 7.1 g salt |
+| swedish-food-table | Cardamom black | black-cardamom | the Latin name is that of green cardamom |
 | swedish-food-table | Agar dried | agar | energy-kcal is 165, the others say about 16 |
 | swedish-food-table | Bearnaise sauce 8% fat | bearnaise | energy-kcal is 112, the others say about 455 |
 | swedish-food-table | Black pudding cooked | black-pudding | fat is 9.4, the others say about 21.5 |
@@ -250,23 +254,23 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | swedish-food-table | Rice noodles boiled | rice-noodle | energy-kcal is 108, the others say about 180 |
 | swedish-food-table | Sour cream 12% fat | sour-cream | energy-kcal is 128, the others say about 335 |
 | swedish-food-table | Wasabi paste | wasabi | energy-kcal is 280, the others say about 103 |
-| usda-sr-legacy | Baking chocolate, unsweetened, liquid | dark-chocolate | unsweetened baking chocolate |
 | usda-sr-legacy | Smelt, dried (Alaska Native) | smelt | dried |
 | usda-sr-legacy | Pectin, liquid | pectin | liquid |
+| usda-sr-legacy | Plums, dried (prunes), stewed, without added sugar | plum | stewed prunes |
 | usda-sr-legacy | Mango nectar, canned | mango-juice | nectar |
 | usda-sr-legacy | Roselle, raw | hibiscus-flower | fresh, we mean dried |
 | usda-sr-legacy | Endive, raw | endive | frisee, not witlof |
 | usda-sr-legacy | Escarole, cooked, boiled, drained, no salt added | curly-endive | escarole |
 | usda-sr-legacy | Ice creams, chocolate | ice-cream | chocolate |
+| usda-sr-legacy | Salsify, (vegetable oyster), raw | salsify | vegetable oyster is the white salsify and ours is the black one |
 | usda-sr-legacy | Epazote, raw | epazote | a raw spice is a fresh plant, not what is in the jar |
 | usda-sr-legacy | Jellies | jam | jelly |
 | usda-sr-legacy | Tomatoes, red, ripe, canned, stewed | tomato | stewed with other things |
 | usda-sr-legacy | Carrot, dehydrated | carrot | dehydrated |
 | usda-sr-legacy | Buckwheat groats, roasted, dry | buckwheat | dry, not cooked |
+| usda-sr-legacy | Horseradish, prepared | horseradish | prepared with salt |
+| usda-sr-legacy | Peanuts, all types, oil-roasted, with salt | peanut-oil | these are peanuts roasted in oil |
 | usda-sr-legacy | Figs, dried, stewed | fig | stewed |
-| usda-sr-legacy | Beans, great northern, mature seeds, raw (Includes foods for USDA's Food Distribution Program) | cannellini-bean | great northern bean |
-| usda-sr-legacy | Beans, great northern, mature seeds, cooked, boiled, without salt | cannellini-bean | great northern bean |
-| usda-sr-legacy | Beans, great northern, mature seeds, canned | cannellini-bean | great northern bean |
 | usda-sr-legacy | Peanuts, all types, oil-roasted, without salt | peanut-oil | these are peanuts |
 | usda-sr-legacy | Arrowroot, raw | arrowroot | energy-kcal is 65, the others say about 355 |
 | usda-sr-legacy | Beef, retail cuts, separable fat, cooked | beef | energy-kcal is 680, the others say about 167 |

@@ -46,7 +46,7 @@ Spelt flour (as-sold; same food).
 | Carbohydrate | 64 g |
 | Sugars | 1.3 g |
 | Fibre | 9.3 g |
-| Salt | below 0.13 g |
+| Salt | below 0.0125 g |
 | Calcium | 31 mg |
 | Iron | 3 mg |
 | Magnesium | 92 mg |

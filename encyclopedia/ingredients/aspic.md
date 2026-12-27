@@ -6,6 +6,10 @@
 
 Molded meat gelatin dish. [Wikipedia](https://en.wikipedia.org/wiki/Aspic) · [Nederlands](https://nl.wikipedia.org/wiki/Aspic) · [Wikidata Q837480](https://www.wikidata.org/wiki/Q837480)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))

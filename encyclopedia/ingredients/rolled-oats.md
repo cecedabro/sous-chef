@@ -51,39 +51,42 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Oat, raw (raw; same food).
+Oat flakes (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 378 kcal |
-| Protein | 16.9 g |
-| Fat | 6.9 g |
-| Saturated fat | 1.22 g |
-| Carbohydrate | 55.7 g |
-| Sugars | 1.2 g |
-| Fibre | 10.6 g |
-| Salt | 0.005 g |
-| Calcium | 54 mg |
-| Iron | 4.72 mg |
-| Magnesium | 177 mg |
-| Potassium | 429 mg |
-| Zinc | 3.97 mg |
-| Selenium | 9 µg |
-| Vitamin B1 (thiamin) | 0.76 mg |
-| Vitamin B2 (riboflavin) | 0.14 mg |
-| Vitamin B3 (niacin) | 0.96 mg |
-| Vitamin B6 | 0.12 mg |
+| Energy | 369 kcal |
+| Protein | 10.6 g |
+| Fat | 7.82 g |
+| Saturated fat | 1.37 g |
+| Carbohydrate | 57.7 g |
+| Sugars | 1.04 g |
+| Fibre | 11.2 g |
+| Salt | 0.011 g |
+| Calcium | 52 mg |
+| Iron | 3.8 mg |
+| Magnesium | 101 mg |
+| Potassium | 362 mg |
+| Zinc | 2.6 mg |
+| Iodine | 0.5 µg |
+| Selenium | below 3.35 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.2 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 1.13 mg |
+| Vitamin B6 | 0.1 mg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 1.09 mg |
+| Vitamin E | 0.42 mg |
+| Vitamin K1 | 2 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9310. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 32140. A nutrient that is not listed is not known.
 
 ## Footprint
 
 - 1.0 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Oatmeal"
-- 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Oat, raw"
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Oat flakes, pre-cooked, raw"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 

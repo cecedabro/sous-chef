@@ -17,7 +17,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[lentil](../ingredients/lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[black eyed pea](../ingredients/black-eyed-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[great northern bean](../ingredients/great-northern-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[barley](../ingredients/barley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

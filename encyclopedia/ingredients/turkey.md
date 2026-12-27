@@ -17,13 +17,13 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[chicken](../ingredients/chicken.md)**: 3 of our 9 recipes with turkey have it, 9.7 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 10 recipes with turkey have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[chicken](../ingredients/chicken.md)**: 3 of our 10 recipes with turkey have it, 8.7 times as often as by chance
 - **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[stuffing mix](../ingredients/stuffing-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[cranberry sauce](../ingredients/cranberry-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[gravy](../ingredients/gravy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[celery](../ingredients/celery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[mashed potato](../ingredients/mashed-potato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -79,16 +79,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_8016](http://aims.fao.org/aos/agrovoc/c_8016)
 
-## Recipes (9)
+## Recipes (10)
 
 - [Deep Fried Turkey](../../catalogue/recipes/d/deep-fried-turkey.md)
 - [Turkey Wrap](../../catalogue/recipes/t/turkey-wrap.md)
 - [Roasted Brined Turkey I](../../catalogue/recipes/r/roasted-brined-turkey-i.md)
+- [Roasted Brined Turkey II](../../catalogue/recipes/r/roasted-brined-turkey-ii.md)
 - [Taco Meat](../../catalogue/recipes/t/taco-meat.md)
 - [Taco Soup](../../catalogue/recipes/t/taco-soup.md)
 - [Peanut Chicken Stir-Fry](../../catalogue/recipes/p/peanut-chicken-stir-fry.md)
 - [Turkey with Plantain Stuffing (Pavo Relleno de Mofongo)](../../catalogue/recipes/t/turkey-with-plantain-stuffing-pavo-relleno-de-mofongo.md)
-- [Roast Turkey with Stuffing](../../catalogue/recipes/r/roast-turkey-with-stuffing.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

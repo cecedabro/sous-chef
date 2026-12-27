@@ -30,29 +30,33 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Dill seeds (as-sold; same food).
+Spices, dill seed (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 16 g |
-| Fat | 14.5 g |
-| Saturated fat | 0.7 g |
+| Energy | 305 kcal |
+| Protein | 15.98 g |
+| Fat | 14.54 g |
+| Saturated fat | 0.73 g |
+| Carbohydrate | below 34.07 g |
+| Fibre | 21.1 g |
 | Salt | below 0.05 g |
-| Calcium | 1520 mg |
-| Iron | 16.3 mg |
-| Magnesium | 260 mg |
-| Potassium | 1190 mg |
-| Zinc | 4.5 mg |
-| Vitamin A | 5 µg |
-| Vitamin B1 (thiamin) | 0.42 mg |
-| Vitamin B2 (riboflavin) | 0.28 mg |
-| Vitamin B3 (niacin) | 2.8 mg |
-| Folate (vitamin B11) | 0 µg |
+| Calcium | 1516 mg |
+| Iron | 16.33 mg |
+| Magnesium | 256 mg |
+| Potassium | 1186 mg |
+| Zinc | 5.2 mg |
+| Selenium | 12.1 µg |
+| Vitamin B1 (thiamin) | 0.418 mg |
+| Vitamin B2 (riboflavin) | 0.284 mg |
+| Vitamin B3 (niacin) | 2.807 mg |
+| Vitamin B6 | 0.25 mg |
+| Folate (vitamin B11) | 10 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 0 mg |
+| Vitamin C | 21 mg |
 | Vitamin D | 0 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-826. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170925. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

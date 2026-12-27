@@ -21,9 +21,9 @@ teaspoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[molasses](../ingredients/molasses.md)**: 9 of our 131 recipes with baking soda have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
 - **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 131 recipes with baking soda have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[mixed nuts](../ingredients/mixed-nuts.md)**: 7 of our 131 recipes with baking soda have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[dark chocolate](../ingredients/dark-chocolate.md)**: 4 of our 131 recipes with baking soda have it, 6.2 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 59 of our 131 recipes with baking soda have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 5 of our 131 recipes with baking soda have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[baking powder](../ingredients/baking-powder.md)**: 45 of our 131 recipes with baking soda have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 2 of our own recipes
 - **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

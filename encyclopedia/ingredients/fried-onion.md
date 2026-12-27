@@ -21,37 +21,37 @@ Snack food or garnish; sliced onions pan-fried or sautéed until soft and somewh
 
 ## Nutrition per 100 g
 
-Fried onions (as-sold; same food).
+Onion fried without fat (pan) (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 161 kcal |
-| Protein | 2.47 g |
-| Fat | 9.5 g |
-| Saturated fat | 0.69 g |
-| Carbohydrate | 15.13 g |
-| Sugars | 7.29 g |
-| Fibre | 2.3 g |
-| Salt | 0.028 g |
-| Calcium | 31 mg |
-| Iron | 0.908 mg |
-| Magnesium | 14 mg |
-| Potassium | 226 mg |
-| Zinc | 0.31 mg |
+| Energy | 53 kcal |
+| Protein | 1.835 g |
+| Fat | 0.238 g |
+| Saturated fat | 0.0398 g |
+| Carbohydrate | 9.54 g |
+| Sugars | 9.54 g |
+| Fibre | 2.2 g |
+| Salt | 0.035 g |
+| Calcium | 40 mg |
+| Iron | 1.087 mg |
+| Magnesium | 16 mg |
+| Potassium | 276 mg |
+| Zinc | 0.33 mg |
 | Iodine | 3 µg |
-| Vitamin A | 2 µg |
-| Vitamin B1 (thiamin) | 0.077 mg |
-| Vitamin B2 (riboflavin) | 0.026 mg |
-| Vitamin B3 (niacin) | 0.45 mg |
-| Vitamin B6 | 0.078 mg |
-| Folate (vitamin B11) | 14 µg |
+| Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | 0.086 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.452 mg |
+| Vitamin B6 | 0.0967 mg |
+| Folate (vitamin B11) | 9 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 7.59 mg |
+| Vitamin C | 9.984 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.441 mg |
-| Vitamin K1 | 11 µg |
+| Vitamin E | 0.063 mg |
+| Vitamin K1 | 0.6 µg |
 
-Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food X5A9030. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G480182. A nutrient that is not listed is not known.
 
 ## Recipes (6)
 

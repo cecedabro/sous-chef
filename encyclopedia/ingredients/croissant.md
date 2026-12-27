@@ -8,7 +8,7 @@ French pastry. [Wikipedia](https://en.wikipedia.org/wiki/Croissant) · [Nederlan
 
 ## What it weighs
 
-piece (small): about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Croissant, plain, industrially made"); piece (large): about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Croissant, plain, industrially made").
+piece small: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Croissant, plain, industrially made"); piece large: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Croissant, plain, industrially made").
 
 ## Diet
 

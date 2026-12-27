@@ -8,7 +8,7 @@ Brined white cheese from Greece. [Wikipedia](https://en.wikipedia.org/wiki/Feta)
 
 ## What it weighs
 
-decilitre crumbled: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, feta").
+decilitre crumbled: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, feta"); decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
 
 ## Diet
 
@@ -49,28 +49,36 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Feta_Cheese
 
 ## Nutrition per 100 g
 
-Feta or Feta-type cheese, 100% from ewe's milk (as-sold; same food).
+Cheese, Feta (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 16.3 g |
-| Fat | 21.8 g |
-| Saturated fat | 15.1 g |
-| Carbohydrate | 0.83 g |
-| Sugars | 0.83 g |
+| Energy | 250 kcal |
+| Protein | 15.6 g |
+| Fat | 20.2 g |
+| Saturated fat | 13.7 g |
+| Carbohydrate | 1.5 g |
+| Sugars | 1.5 g |
 | Fibre | 0 g |
-| Salt | 2.7 g |
-| Calcium | 276 mg |
+| Salt | below 2.5 g |
+| Calcium | 360 mg |
 | Iron | 0.2 mg |
-| Magnesium | 16.5 mg |
-| Zinc | 1.15 mg |
-| Vitamin A | 137 µg |
-| Vitamin B1 (thiamin) | 0.07 mg |
-| Vitamin B2 (riboflavin) | 0.37 mg |
-| Folate (vitamin B11) | 36 µg |
-| Vitamin B12 | 0.43 µg |
+| Magnesium | 20 mg |
+| Potassium | 95 mg |
+| Zinc | 0.9 mg |
+| Selenium | 5 µg |
+| Vitamin A | 226 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.21 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 23 µg |
+| Vitamin B12 | 1.1 µg |
+| Vitamin C | trace |
+| Vitamin D | 0.5 µg |
+| Vitamin E | 0.37 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12061. A nutrient that is not listed is not known.
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-525. A nutrient that is not listed is not known.
 
 ## Footprint
 

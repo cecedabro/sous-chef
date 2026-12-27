@@ -8,7 +8,7 @@ Species of plant. Latin: *Vigna angularis*. [Wikipedia](https://en.wikipedia.org
 
 ## What it weighs
 
-decilitre: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Adzuki beans, uncooked").
+decilitre: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Adzuki beans, uncooked"); tablespoon: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Beans, white, uncooked").
 
 ## Diet
 

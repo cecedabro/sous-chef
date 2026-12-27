@@ -40,34 +40,36 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Tamarind, mature fruit, flesh without skin, with seeds, raw (raw; same food).
+Tamarinds, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 256 kcal |
 | Protein | 2.8 g |
 | Fat | 0.6 g |
-| Saturated fat | 0.27 g |
+| Saturated fat | 0.3 g |
 | Carbohydrate | 57.4 g |
 | Sugars | 38.8 g |
-| Fibre | 5.1 g |
-| Salt | 0.07 g |
+| Fibre | 5 g |
+| Salt | 0.1 g |
 | Calcium | 74 mg |
 | Iron | 2.8 mg |
 | Magnesium | 92 mg |
 | Potassium | 628 mg |
 | Zinc | 0.1 mg |
-| Vitamin A | 1.5 µg |
+| Selenium | 1 µg |
+| Vitamin A | 3 µg |
 | Vitamin B1 (thiamin) | 0.43 mg |
 | Vitamin B2 (riboflavin) | 0.15 mg |
-| Vitamin B3 (niacin) | 1.94 mg |
-| Vitamin B6 | 0.066 mg |
+| Vitamin B3 (niacin) | 1.9 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 14 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 3.5 mg |
+| Vitamin C | 4 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin K1 | 2.8 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13080. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.632. A nutrient that is not listed is not known.
 
 ## Footprint
 

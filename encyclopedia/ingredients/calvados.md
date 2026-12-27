@@ -20,19 +20,36 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Nutrition per 100 g
 
-Apple brandy, Calvados type (as-sold; same food).
+Calvados (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 227 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0 g |
+| Salt | 0.002 g |
+| Calcium | 0 mg |
+| Iron | 0.04 mg |
+| Magnesium | 0 mg |
+| Potassium | 2 mg |
+| Zinc | 0.04 mg |
+| Iodine | 1.1 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.006 mg |
+| Vitamin B2 (riboflavin) | 0.004 mg |
+| Vitamin B3 (niacin) | 0.013 mg |
+| Vitamin B6 | 0.001 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin K1 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1024. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food P640000. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

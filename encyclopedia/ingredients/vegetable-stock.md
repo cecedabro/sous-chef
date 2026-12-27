@@ -6,6 +6,10 @@
 
 Vegetable-based food. [Wikidata Q42366457](https://www.wikidata.org/wiki/Q42366457)
 
+## What it weighs
+
+decilitre: about 93.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Soup, vegetable broth, ready to serve").
+
 ## Diet
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

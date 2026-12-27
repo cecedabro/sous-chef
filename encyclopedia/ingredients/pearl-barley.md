@@ -24,7 +24,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[wheat berry](../ingredients/wheat-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[lentil](../ingredients/lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 

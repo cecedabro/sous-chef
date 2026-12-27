@@ -15,7 +15,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[radicchio](../ingredients/radicchio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[hazelnut oil](../ingredients/hazelnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[endive](../ingredients/endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
+- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[walnut oil](../ingredients/walnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[mizuna](../ingredients/mizuna.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[corn salad](../ingredients/corn-salad.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes

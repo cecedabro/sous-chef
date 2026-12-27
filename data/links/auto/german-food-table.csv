@@ -2,6 +2,7 @@
 ingredient,state,food_code,food
 aioli,as-sold,X344260,Aioli
 ajvar,tinned,G898400,Ajvar canned
+alaska-pollock,cooked,T213152,Alaska pollock stewed
 alaska-pollock,raw,T213100,Alaska pollock raw
 almond-oil,as-sold,Q190000,Almond oil
 amaranth,cooked,C335032,Amaranth boiled
@@ -194,6 +195,8 @@ dried-apricot,dried,F201400,Apricot dried
 dried-fig,dried,F505400,Fig dried
 dried-mango,dried,F516400,Mango dried
 dried-pear,dried,F130400,Pear dried
+dried-porcini,dried,K718400,Porcini mushroom dried
+dried-shiitake,dried,K724400,Shiitake mushroom dried
 duck-breast,cooked,V466172,"Duck breast, with skin, grilled"
 duck-egg,cooked,E131132,Duck egg boiled
 duck-egg,raw,E131100,Duck egg raw
@@ -220,7 +223,7 @@ freshwater-bream,cooked,T502132,Common bream poached
 freshwater-bream,raw,T502100,Common bream raw
 freshwater-bream,smoked,T502600,Common bream smoked
 fried-egg,as-sold,Y710142,Fried egg
-fried-onion,as-sold,X5A9030,Fried onions
+fried-onion,as-sold,G480182,Onion fried without fat (pan)
 fructose,as-sold,S118000,Fructose
 fruit-syrup,as-sold,S154000,Fruit syrup
 garden-cress,raw,G280100,Garden cress raw
@@ -305,7 +308,6 @@ kohlrabi,tinned,G331902,"Kohlrabi canned, drained"
 kumquat,raw,F613100,Kumquat raw
 lactic-acid,as-sold,R551000,Lactic acid 80 % (E 270)
 lactose,as-sold,S116000,Lactose
-lager,as-sold,P1A4000,Light beer
 lamb-chop,cooked,U727172,Lamb chop (loin) grilled
 lamb-chop,raw,U727100,Lamb chop (loin) raw
 lamb-kidney,cooked,V575142,"Lamb kidney, braised without fat"
@@ -449,12 +451,11 @@ plum,cooked,F220152,Plum stewed
 plum,raw,F220100,Plum raw
 pointed-cabbage,cooked,G344162,Pointed cabbage baked
 pointed-cabbage,raw,G344100,Pointed cabbage raw
-polenta,cooked,C526062,"Polenta (Maize semolina prepared with water, fat and salt) boiled, baked"
+polenta,cooked,X986143,"Polenta (maize porridge prepared with water, rapeseed oil and salt) baked"
 pomegranate,raw,F506100,Pomegranate raw
 pomelo,raw,F605100,Pomelo raw
 poppy-seed,as-sold,H450100,Poppy seed
 porcini,cooked,K718162,Porcini mushroom baked
-porcini,dried,K718400,Porcini mushroom dried
 porcini,raw,K718100,Porcini mushroom raw
 porcini,tinned,K718902,"Porcini mushroom canned, drained"
 pork-belly,cooked,Y381352,Pork belly boiled
@@ -635,7 +636,6 @@ vegetable-stock,as-sold,X416243,Vegetable stock
 vermouth,as-sold,P341300,Vermouth dry
 vinegar,as-sold,R122000,Distilled vinegar
 vodka,as-sold,P712000,Vodka
-waffle,as-sold,D621000,Waffles (cake batter)
 walnut,as-sold,H120100,Walnut
 walnut,cooked,H120610,Walnut roasted without fat
 walnut-oil,as-sold,Q310000,Walnut oil

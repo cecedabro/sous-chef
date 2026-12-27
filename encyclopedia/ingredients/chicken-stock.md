@@ -37,10 +37,10 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[half and half](../ingredients/half-and-half.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[cooking spray](../ingredients/cooking-spray.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[ground turkey](../ingredients/ground-turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## In spice mixes and flavour bases

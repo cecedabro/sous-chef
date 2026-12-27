@@ -8,7 +8,7 @@ Herb with culinary, medicinal and ornamental uses. [Wikipedia](https://en.wikipe
 
 ## What it weighs
 
-teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Thyme, raw"); decilitre: about 16.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Thyme, fresh"); decilitre ground: about 28.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, thyme, dried").
+teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Thyme, raw"); decilitre: about 16.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Thyme, fresh").
 
 ## Diet
 
@@ -34,7 +34,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[quatre épices](../ingredients/quatre-epices.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[beef short ribs](../ingredients/beef-short-ribs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[beef shank](../ingredients/beef-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[lager](../ingredients/lager.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[pale ale](../ingredients/pale-ale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

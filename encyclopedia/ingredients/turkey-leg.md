@@ -13,34 +13,36 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Nutrition per 100 g
 
-Turkey, leg, raw (raw; same food).
+Turkey leg, without skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Fat | 3.69 g |
-| Saturated fat | 0.78 g |
+| Energy | 114 kcal |
+| Protein | 20.5 g |
+| Fat | 3.61 g |
+| Saturated fat | 1.39 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.19 g |
-| Calcium | 4 mg |
-| Iron | 1.42 mg |
-| Magnesium | 22 mg |
-| Potassium | 269 mg |
-| Zinc | 2.95 mg |
-| Vitamin A | 19 µg |
-| Vitamin B1 (thiamin) | 0.059 mg |
-| Vitamin B2 (riboflavin) | 0.31 mg |
-| Vitamin B3 (niacin) | 6.18 mg |
-| Vitamin B6 | 0.48 mg |
-| Folate (vitamin B11) | 7 µg |
-| Vitamin B12 | 2.17 µg |
-| Vitamin C | 0 mg |
-| Vitamin D | 0.5 µg |
-| Vitamin E | 0.18 mg |
+| Salt | 0.215 g |
+| Calcium | 15 mg |
+| Iron | 2 mg |
+| Magnesium | 17 mg |
+| Potassium | 289 mg |
+| Zinc | 2.4 mg |
+| Vitamin A | 13 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.18 mg |
+| Vitamin B3 (niacin) | 4.7 mg |
+| Vitamin B6 | 0.386 mg |
+| Folate (vitamin B11) | 16 µg |
+| Vitamin B12 | 0.07 µg |
+| Vitamin C | 2.5 mg |
+| Vitamin D | 0.3 µg |
+| Vitamin E | 0.8545 mg |
 | Vitamin K1 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36311. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food V485100. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

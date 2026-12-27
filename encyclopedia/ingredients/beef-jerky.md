@@ -6,6 +6,10 @@
 
 Lean meat preparation. [Wikipedia](https://en.wikipedia.org/wiki/Jerky) · [Wikidata Q1072897](https://www.wikidata.org/wiki/Q1072897)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))

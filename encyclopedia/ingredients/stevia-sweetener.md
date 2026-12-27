@@ -15,7 +15,7 @@ Stevia sweetener (as-sold; same food).
 | Carbohydrate | 0.3 g |
 | Sugars | trace |
 | Fibre | 0 g |
-| Salt | below 4 g |
+| Salt | below 0.01 g |
 | Calcium | below 10 mg |
 | Iron | below 0.5 mg |
 | Magnesium | below 2 mg |

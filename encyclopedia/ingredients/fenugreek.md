@@ -65,29 +65,33 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fenugreek),
 
 ## Nutrition per 100 g
 
-Fenugreek seeds (as-sold; same food).
+Spices, fenugreek seed (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 23.8 g |
-| Fat | 7.4 g |
-| Saturated fat | 1.1 g |
-| Salt | below 0.1075 g |
-| Calcium | 130 mg |
-| Iron | 23.3 mg |
-| Magnesium | 170 mg |
-| Potassium | 650 mg |
-| Zinc | 6.9 mg |
-| Vitamin A | 17 µg |
-| Vitamin B1 (thiamin) | 0.33 mg |
-| Vitamin B2 (riboflavin) | 0.35 mg |
-| Vitamin B3 (niacin) | 1.3 mg |
-| Folate (vitamin B11) | 71 µg |
+| Energy | 323 kcal |
+| Protein | 23 g |
+| Fat | 6.41 g |
+| Saturated fat | 1.46 g |
+| Carbohydrate | below 33.75 g |
+| Fibre | 24.6 g |
+| Salt | below 0.1675 g |
+| Calcium | 176 mg |
+| Iron | 33.53 mg |
+| Magnesium | 191 mg |
+| Potassium | 770 mg |
+| Zinc | 2.5 mg |
+| Selenium | 6.3 µg |
+| Vitamin B1 (thiamin) | 0.322 mg |
+| Vitamin B2 (riboflavin) | 0.366 mg |
+| Vitamin B3 (niacin) | 1.64 mg |
+| Vitamin B6 | 0.6 mg |
+| Folate (vitamin B11) | 57 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | trace |
+| Vitamin C | 3 mg |
 | Vitamin D | 0 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-828. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171324. A nutrient that is not listed is not known.
 
 ## Footprint
 

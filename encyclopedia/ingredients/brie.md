@@ -8,7 +8,7 @@ Soft cow's-milk cheese named after Brie, the French region from which it origina
 
 ## What it weighs
 
-decilitre sliced: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, brie").
+decilitre sliced: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, brie"); decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
 
 ## Diet
 

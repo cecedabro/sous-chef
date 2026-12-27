@@ -1,8 +1,8 @@
 """Fahrenheit and inches in a recipe, with Celsius and centimetres behind them. The words of the recipe stay as they are."""
 import re
 
-FAHRENHEIT = re.compile(r'(\d{2,3})(?:\s*(?:-|–|to)\s*(\d{2,3}))?\s*(?:°\s*F\b|º\s*F\b|degrees\s+F(?:ahrenheit)?\b)(?!\s*[(/]\s*\d+\s*(?:–\s*\d+\s*)?°?\s*C)', re.I)
-INCH = re.compile(r'(?<![\d/.])(\d+(?:\.\d+)?)\s*(?:x|×|by)\s*(\d+(?:\.\d+)?)[\s-]*(?:inch(?:es)?|in\.)(?!\w)(?!\s*\()', re.I)
+FAHRENHEIT = re.compile(r'(?<![\d.,])(\d{2,4})(?:\s*(?:-|–|to)\s*(\d{2,3}))?\s*(?:°\s*F\b|º\s*F\b|degrees\s+F(?:ahrenheit)?\b)(?!\s*[(/]\s*\d+\s*(?:–\s*\d+\s*)?°?\s*C)', re.I)
+INCH = re.compile(r'(?<![\d/.])(?<!\d x )(?<!\d × )(\d+(?:\.\d+)?)\s*(?:x|×|by)\s*(\d+(?:\.\d+)?)[\s-]*(?:inch(?:es)?|in\.)(?!\w)(?!\s*\()', re.I)
 
 
 def celsius(f):

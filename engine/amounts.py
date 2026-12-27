@@ -15,45 +15,91 @@ class Weight:
     because: str
 
 def number(m):
-    a, b, c, d, e, f, g, h = m.groups()[:8]
-    if a: return int(a) + int(b) / (int(c) or 1)
-    if d: return int(d) / (int(e) or 1)
-    if g: return float((f or '0').replace(',', '.')) + FRACTIONS[g]
-    return float(h.replace(',', '.'))
+    """The number in a match of NUMBER: "1 1/2", "1/2", "1½", or 1.5"""
+    whole, over, under, half, of, before, sign, plain = m.groups()[:8]
+    if whole: return int(whole) + int(over) / (int(under) or 1)
+    if half: return int(half) / (int(of) or 1)
+    if sign: return float((before or '0').replace(',', '.')) + FRACTIONS[sign]
+    return float(plain.replace(',', '.'))
+
+
+def tidy(line):
+    """The same number in one way of writing: "1,000 g" -> "1000 g", "1-1/2 cups" -> "1 1/2 cups", "2 dozen eggs" -> 24 eggs"""
+    line = re.sub(r'(?<![\d.,])([1-9]\d{0,2}),(\d{3})(?![\d,])', r'\1\2', line)
+    line = re.sub(r'(?<!\d)(\d+)-(\d/\d)', r'\1 \2', line)
+    return re.sub(r'(?i)^\s*(\d+|a|one|half a)? ?dozen\b', lambda m: str({'a': 12, 'one': 12, 'half a': 6, '': 12}.get((m[1] or '').lower()) or int(m[1]) * 12), line)
+
+
+PACKS = r'(?=.*\b(?:cans?|tins?|packs?|packages?|packets?|bags?|jars?|boxe?s?|each)\b)'
+CUT = r'chopped|sliced|diced|grated|shredded|crumbled|mashed|ground|cubes|halves|packed'
+PART = r'\b(cloves?|slices?|stalks?|fillets?|lea(?:f|ves)|wedges?|florets?|ribs?|halves|half|pieces?|segments?|strips?|cubes?|juiced|juice|zest|peel|rind)\b'
+NOT_ONE = re.compile(r'(?:can|tin|pack|package|packet|bag|box|jar|bottle|bunch|handful|head|stick|pinch|dash|sprig|piece|inch|cm|strip|cube|part|drop|glass|bowl|scoop|block|sheet|bulb|knob|spoon|ladle|envelope|container|carton)')
+UNSURE = object()                                              # "2 cans (400 g)": each, or together?
+
 
 def grams(k, ingredient, line):
-    """-> Weight, or None when we do not know. Of "2-3 onions" it takes the 2."""
-    for m in re.finditer(NUMBER + RANGE + r'\s*-?\s*([a-zA-Z]+)\b', line):                    # a weight always wins: "4 fillets (24 ounces)"
-        unit = m[9].lower(); unit = unit if unit in GRAMS else unit.rstrip('s')
-        if unit not in GRAMS: continue
-        packs = re.match(r'\s*' + NUMBER + r'(?=.*\b(?:cans?|tins?|packs?|packages?|packets?|bags?|jars?|boxe?s?|each)\b)', line) if m.start() else None
-        if not packs or number(packs) == 1: return Weight(number(m) * GRAMS[unit], f'{number(m):g} {m[9]}, in the recipe')
-        if re.match(r'\s*\S+\s*(?:x|×|\()', line) or 'each' in line: return Weight(number(packs) * number(m) * GRAMS[unit], f'{number(packs):g} times {number(m):g} {m[9]}, in the recipe')
-        return None                                                                           # "2 cans (400 g)": each, or together?
+    """-> Weight, or None when we do not know. Of "2-3 onions" it takes the 2. A weight in the recipe always wins."""
+    line = tidy(line)
+    said = said_weight(line)
+    if said: return None if said is UNSURE else said
     first = re.match(r'\s*' + NUMBER + RANGE + r'\s*([a-zA-Z]+)?', line)
     if not first: return None
-    n, unit = number(first), (first[9] or '').lower(); unit = unit if unit in VOLUME else unit.rstrip('s')
+    n, word = number(first), first[9] or ''
     known = {u: (g, f'"{food}", {k.sources[source][0]}') for u, g, food, source in k.portions(ingredient)}
-    if unit in VOLUME:
-        if ingredient == 'water': return Weight(n * VOLUME[unit] * 100, f'{n:g} {first[9]} of water, 100 g per decilitre')
-        if 'tablespoon' in known and 'decilitre' not in known and unit in ('tablespoon', 'tbsp', 'teaspoon', 'tsp'):
-            g, food = known['tablespoon']; part = 1 if unit in ('tablespoon', 'tbsp') else 1/3
-            return Weight(n * g * part, f'{n:g} {first[9]}; a tablespoon is {g:g} g ({food})')
-        if 'decilitre' in known:
-            g, food = known['decilitre']
-            return Weight(n * VOLUME[unit] * g, f'{n:g} {first[9]}; a decilitre is {g:g} g ({food})')
-        return None
-    part = re.search(r'\b(cloves?|slices?|stalks?|fillets?|lea(?:f|ves)|wedges?|florets?|ribs?|halves|half|pieces?|segments?|strips?|cubes?|juiced|juice|zest|peel|rind)\b', re.split(r'[,(]', line)[0].lower())
-    if part and unit not in VOLUME:                                                           # "3 garlic cloves" are not three bulbs
-        unit = part[1] if part[1] in THINGS else 'leaf' if part[1] == 'leaves' else part[1].rstrip('s')
-        if THINGS.get(unit) not in known: return None
-        g, food = known[THINGS[unit]]; return Weight(n * g, f'{n:g} {part[1]}; one is {g:g} g ({food})')
-    if unit in ('can', 'tin') and (tin := known.get('can drained') or known.get('can')):
-        g, food = tin; return Weight(n * g, f'{n:g} {first[9]}; one is {g:g} g ({food})')
-    if 'piece' not in known and 'piece medium' in known: known['piece'] = known['piece medium']
-    if 'piece' in known and not re.match(r'(?:can|tin|pack|package|packet|bag|box|jar|bottle|bunch|handful|head|stick|pinch|dash|sprig|piece|inch|cm|strip|cube|part|drop|glass|bowl|scoop|block|sheet|bulb|knob|spoon|ladle|envelope|container|carton)', unit):
-        g, food = known['piece']; return Weight(n * g, f'{n:g} of about {g:g} g ({food})')
+    unit = word.lower() if word.lower() in VOLUME else word.lower().rstrip('s')
+    if unit in VOLUME: return by_volume(ingredient, n, word, unit, known, line)
+    if unit in ('can', 'tin'): return times(n, word, known.get('can drained') or known.get('can'))
+    part = re.search(PART, re.split(r'[,(]', line)[0].lower())
+    if part: return by_part(n, part[1], known)
+    return None if NOT_ONE.match(unit) else by_piece(n, unit, known)
+
+
+def times(n, word, one):
+    """n of something that weighs `one` = (grams, food)"""
+    return Weight(n * one[0], f'{n:g} {word}; one is {one[0]:g} g ({one[1]})') if one else None
+
+
+def said_weight(line):
+    """"4 fillets (24 ounces)", "3 (400 g) tins" -> the weight that stands there. None = no weight in it."""
+    for m in re.finditer(NUMBER + RANGE + r'\s*-?\s*([a-zA-Z]+)\b', line):
+        unit = m[9].lower() if m[9].lower() in GRAMS else m[9].lower().rstrip('s')
+        if unit not in GRAMS: continue
+        n = number(m)
+        packs = re.match(r'\s*' + NUMBER + PACKS, line) if m.start() else None
+        if packs and number(packs) != 1:
+            each = re.match(r'\s*\S+\s*(?:x|×|\()', line) or 'each' in line
+            return Weight(number(packs) * n * GRAMS[unit], f'{number(packs):g} times {n:g} {m[9]}, in the recipe') if each else UNSURE
+        more = re.match(r'\s*' + NUMBER + r'\s*(?:oz|ounces?)\b', line[m.end():]) if unit in ('lb', 'pound') else None                 # 1 lb 4 oz
+        extra = number(more) * GRAMS['oz'] if more else 0
+        return Weight(n * GRAMS[unit] + extra, f'{n:g} {m[9]}{more[0] if more else ""}, in the recipe')
     return None
+
+
+def by_volume(ingredient, n, word, unit, known, line):
+    """Cups and spoons, with what a decilitre or a spoon of this food weighs. Chopped onion weighs another amount than whole."""
+    if ingredient == 'water': return Weight(n * VOLUME[unit] * 100, f'{n:g} {word} of water, 100 g per decilitre')
+    if 'tablespoon' in known and 'decilitre' not in known and unit in ('tablespoon', 'tbsp', 'teaspoon', 'tsp'):
+        g, food = known['tablespoon']
+        return Weight(n * g * (1 if unit in ('tablespoon', 'tbsp') else 1/3), f'{n:g} {word}; a tablespoon is {g:g} g ({food})')
+    cut = re.search(rf'(?i)\b({CUT})\b', line)
+    measure = next((u for u in (cut and f'decilitre {cut[1].lower()}', 'decilitre') if u in known), None)
+    if not measure: return None
+    g, food = known[measure]
+    return Weight(n * VOLUME[unit] * g, f'{n:g} {word}; a {measure} is {g:g} g ({food})')
+
+
+def by_part(n, word, known):
+    """"3 garlic cloves" are not three bulbs, and "2 lemons, juiced" are two lemons"""
+    thing = THINGS.get('leaf' if word == 'leaves' else word if word in THINGS else word.rstrip('s'))
+    return times(n, word, known.get(thing))
+
+
+def by_piece(n, word, known):
+    """"4 potatoes", "1 small onion". A size that the table does not have: the ordinary one."""
+    size = f'piece {word}' if word in ('small', 'medium', 'large') else 'piece'
+    one = known.get(size) or known.get('piece') or known.get('piece medium')
+    return Weight(n * one[0], f'{n:g} of about {one[0]:g} g ({one[1]})') if one else None
+
 
 def state_of(line):
     """"2 cans of chickpeas" are not dry chickpeas: that differs a factor three. None = as the recipe says nothing about it."""

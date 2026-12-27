@@ -58,7 +58,7 @@ Rice flour (as-sold; same food).
 | Carbohydrate | 73.9 g |
 | Sugars | 0.9 g |
 | Fibre | 3.3 g |
-| Salt | below 0.13 g |
+| Salt | below 0.0125 g |
 | Calcium | 9.5 mg |
 | Iron | 0.79 mg |
 | Magnesium | 110 mg |

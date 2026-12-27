@@ -6,6 +6,10 @@
 
 French culinary dish. [Wikipedia](https://en.wikipedia.org/wiki/Foie_gras) · [Nederlands](https://nl.wikipedia.org/wiki/Foie_gras) · [Wikidata Q34807](https://www.wikidata.org/wiki/Q34807)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))

@@ -26,28 +26,35 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Purslane, leaf, raw (raw; same food).
+Purslane, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 2.03 g |
-| Fat | 0.36 g |
-| Salt | 0.11 g |
-| Calcium | 65 mg |
-| Iron | 1.99 mg |
+| Energy | 13 kcal |
+| Protein | 1 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 1 g |
+| Sugars | 1 g |
+| Fibre | 3 g |
+| Salt | 0.1 g |
+| Calcium | 125 mg |
+| Iron | 3 mg |
 | Magnesium | 68 mg |
-| Potassium | 494 mg |
-| Zinc | 0.17 mg |
-| Iodine | 0.4 µg |
-| Vitamin B1 (thiamin) | 0.047 mg |
-| Vitamin B2 (riboflavin) | 0.11 mg |
-| Vitamin B3 (niacin) | 0.48 mg |
-| Vitamin B6 | 0.073 mg |
+| Potassium | 800 mg |
+| Zinc | 0.2 mg |
+| Iodine | 4 µg |
+| Vitamin A | 365 µg |
+| Vitamin B1 (thiamin) | 0.06 mg |
+| Vitamin B2 (riboflavin) | 0.04 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.06 mg |
+| Folate (vitamin B11) | 131 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 21 mg |
+| Vitamin C | 20 mg |
 | Vitamin D | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20127. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.261. A nutrient that is not listed is not known.
 
 ## The same in other databases
 

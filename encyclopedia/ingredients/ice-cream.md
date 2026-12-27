@@ -6,6 +6,10 @@
 
 Frozen dessert made from frozen milk or cream, sugar, and a flavour. [Wikipedia](https://en.wikipedia.org/wiki/Ice_cream) · [Nederlands](https://nl.wikipedia.org/wiki/Consumptie-ijs) · [Wikidata Q13233](https://www.wikidata.org/wiki/Q13233)
 
+## What it weighs
+
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ice cream, dairy, vanilla").
+
 ## Diet
 
 vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

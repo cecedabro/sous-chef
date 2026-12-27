@@ -69,34 +69,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cumin), CC 
 
 ## Nutrition per 100 g
 
-Cumin seeds (as-sold; same food).
+Spices, cumin seed (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 17.8 g |
-| Fat | 22.3 g |
-| Saturated fat | 1.54 g |
-| Sugars | 2.3 g |
+| Energy | 375 kcal |
+| Protein | 17.81 g |
+| Fat | 22.27 g |
+| Saturated fat | 1.535 g |
+| Carbohydrate | below 33.74 g |
+| Sugars | 2.25 g |
 | Fibre | 10.5 g |
 | Salt | below 0.42 g |
 | Calcium | 931 mg |
 | Iron | 66.36 mg |
 | Magnesium | 366 mg |
-| Potassium | 1790 mg |
+| Potassium | 1788 mg |
 | Zinc | 4.8 mg |
-| Vitamin A | 127 µg |
-| Vitamin B1 (thiamin) | 0.63 mg |
-| Vitamin B2 (riboflavin) | 0.33 mg |
-| Vitamin B3 (niacin) | 4.6 mg |
-| Vitamin B6 | 0.44 mg |
+| Selenium | 5.2 µg |
+| Vitamin A | below 127 µg |
+| Vitamin B1 (thiamin) | 0.628 mg |
+| Vitamin B2 (riboflavin) | 0.327 mg |
+| Vitamin B3 (niacin) | 4.579 mg |
+| Vitamin B6 | 0.435 mg |
 | Folate (vitamin B11) | 10 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 8 mg |
+| Vitamin C | 7.7 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 3.33 mg |
 | Vitamin K1 | 5.4 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-889. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170923. A nutrient that is not listed is not known.
 
 ## Footprint
 

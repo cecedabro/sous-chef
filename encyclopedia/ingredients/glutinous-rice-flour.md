@@ -6,6 +6,10 @@
 
 Flour made from glutinous rice. [Wikidata Q18235491](https://www.wikidata.org/wiki/Q18235491)
 
+## What it weighs
+
+decilitre: about 66.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Rice flour, white, unenriched").
+
 ## Goes with
 
 - **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 9 recipes with glutinous rice flour have it, 22.3 times as often as by chance

@@ -30,7 +30,6 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 ## Goes with
 
 - **[quark](../ingredients/quark.md)**: 5 of our 851 recipes with butter have it, 4.3 times as often as by chance
-- **[porcini](../ingredients/porcini.md)**: 3 of our 851 recipes with butter have it, 4.3 times as often as by chance
 - **[ground veal](../ingredients/ground-veal.md)**: 3 of our 851 recipes with butter have it, 4.3 times as often as by chance
 - **[grits](../ingredients/grits.md)**: 4 of our 851 recipes with butter have it, 4.3 times as often as by chance
 - **[eel](../ingredients/eel.md)**: 3 of our 851 recipes with butter have it, 4.3 times as often as by chance
@@ -38,9 +37,10 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 - **[cake flour](../ingredients/cake-flour.md)**: 9 of our 851 recipes with butter have it, 3.9 times as often as by chance
 - **[white chocolate](../ingredients/white-chocolate.md)**: 7 of our 851 recipes with butter have it, 3.8 times as often as by chance
 - **[madeira](../ingredients/madeira.md)**: 4 of our 851 recipes with butter have it, 3.5 times as often as by chance
-- **[cocoa mass](../ingredients/cocoa-mass.md)**: 4 of our 851 recipes with butter have it, 3.5 times as often as by chance
 - **[vermouth](../ingredients/vermouth.md)**: 3 of our 851 recipes with butter have it, 3.2 times as often as by chance
 - **[phyllo dough](../ingredients/phyllo-dough.md)**: 6 of our 851 recipes with butter have it, 3.2 times as often as by chance
+- **[peach nectar](../ingredients/peach-nectar.md)**: 3 of our 851 recipes with butter have it, 3.2 times as often as by chance
+- **[ground lamb](../ingredients/ground-lamb.md)**: 3 of our 851 recipes with butter have it, 3.2 times as often as by chance
 - **[skim milk](../ingredients/skim-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## In spice mixes and flavour bases

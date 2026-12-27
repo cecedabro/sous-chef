@@ -17,7 +17,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## Goes with
 
 - **[bonito flakes](../ingredients/bonito-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
-- **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
+- **[dried shiitake](../ingredients/dried-shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[white miso](../ingredients/white-miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes

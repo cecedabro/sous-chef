@@ -27,8 +27,9 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[demi-glace](../ingredients/demi-glace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[chicken liver](../ingredients/chicken-liver.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 

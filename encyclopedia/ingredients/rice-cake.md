@@ -8,7 +8,7 @@ Asian rice dish. [Wikipedia](https://en.wikipedia.org/wiki/Rice_cake) · [Wikida
 
 ## What it weighs
 
-piece (large): about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rice cake, with salt"); piece (small): about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rice cake, with salt").
+piece large: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rice cake, with salt"); piece small: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rice cake, with salt").
 
 ## Nutrition per 100 g
 

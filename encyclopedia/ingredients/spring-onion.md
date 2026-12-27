@@ -27,7 +27,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[bulgur](../ingredients/bulgur.md)**: 4 of our 137 recipes with spring onion have it, 13.4 times as often as by chance
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: 5 of our 137 recipes with spring onion have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[wine](../ingredients/wine.md)**: 3 of our 137 recipes with spring onion have it, 11.5 times as often as by chance
-- **[sake](../ingredients/sake.md)**: 3 of our 137 recipes with spring onion have it, 11.5 times as often as by chance
+- **[shiitake](../ingredients/shiitake.md)**: 3 of our 137 recipes with spring onion have it, 11.5 times as often as by chance
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes

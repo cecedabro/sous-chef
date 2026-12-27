@@ -22,34 +22,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Morello cherry, raw (raw; same food).
+Sour cherry raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1 g |
-| Fat | 0.3 g |
-| Saturated fat | 0.068 g |
-| Carbohydrate | 10.6 g |
-| Sugars | 8.49 g |
-| Fibre | 1.6 g |
-| Salt | 0.0075 g |
-| Calcium | 16 mg |
-| Iron | 0.32 mg |
-| Magnesium | 9 mg |
-| Potassium | 173 mg |
-| Zinc | 0.1 mg |
-| Vitamin A | 64.2 µg |
-| Vitamin B1 (thiamin) | 0.03 mg |
-| Vitamin B2 (riboflavin) | 0.04 mg |
+| Energy | 69 kcal |
+| Protein | 0.9 g |
+| Fat | 0.5 g |
+| Saturated fat | 0.11 g |
+| Carbohydrate | 13.746 g |
+| Sugars | 12.746 g |
+| Fibre | 1.1 g |
+| Salt | 0.002 g |
+| Calcium | 9.1 mg |
+| Iron | 0.7623 mg |
+| Magnesium | 7.9 mg |
+| Potassium | 124.2 mg |
+| Zinc | 0.091 mg |
+| Iodine | 1 µg |
+| Vitamin A | 95 µg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
 | Vitamin B3 (niacin) | 0.4 mg |
-| Vitamin B6 | 0.044 mg |
+| Vitamin B6 | 0.045 mg |
+| Folate (vitamin B11) | 74.7 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 10 mg |
+| Vitamin C | 12 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.07 mg |
-| Vitamin K1 | 2.1 µg |
+| Vitamin E | 0.13 mg |
+| Vitamin K1 | 7 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13110. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F212100. A nutrient that is not listed is not known.
 
 ## Footprint
 

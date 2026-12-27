@@ -16,35 +16,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Black mulberry, raw (raw; same food).
+Mulberry raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.44 g |
+| Energy | 51 kcal |
+| Protein | 1.37 g |
 | Fat | 0.39 g |
-| Saturated fat | 0.027 g |
+| Saturated fat | 0.03 g |
 | Carbohydrate | 8.1 g |
 | Sugars | 8.1 g |
 | Fibre | 1.7 g |
-| Salt | 0.025 g |
-| Calcium | 39 mg |
-| Iron | 1.85 mg |
-| Magnesium | 18 mg |
-| Potassium | 194 mg |
-| Zinc | 0.12 mg |
-| Iodine | 0.4 µg |
-| Vitamin A | 0.75 µg |
-| Vitamin B1 (thiamin) | 0.029 mg |
-| Vitamin B2 (riboflavin) | 0.1 mg |
-| Vitamin B3 (niacin) | 0.62 mg |
-| Vitamin B6 | 0.05 mg |
+| Salt | 0.015 g |
+| Calcium | 38 mg |
+| Iron | 1.72 mg |
+| Magnesium | 16 mg |
+| Potassium | 227 mg |
+| Zinc | 0.2 mg |
+| Iodine | 0.21 µg |
+| Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 0.7 mg |
+| Vitamin B6 | 0.06 mg |
+| Folate (vitamin B11) | 20 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 36.4 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.87 mg |
-| Vitamin K1 | 7.8 µg |
+| Vitamin E | 0.79 mg |
+| Vitamin K1 | 9 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13071. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F331100. A nutrient that is not listed is not known.
 
 ## Footprint
 

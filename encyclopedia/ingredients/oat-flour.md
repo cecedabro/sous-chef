@@ -12,7 +12,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Safety
 
-- allergen: may contain gluten
+- allergen: contains gluten
 
 ## Goes with
 

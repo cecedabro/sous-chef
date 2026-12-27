@@ -17,7 +17,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[dark chocolate](../ingredients/dark-chocolate.md)**: 3 of our 31 recipes with mixed nuts have it, 16.9 times as often as by chance
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 31 recipes with mixed nuts have it, 44.4 times as often as by chance
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 31 recipes with mixed nuts have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[yeast](../ingredients/yeast.md)**: 3 of our 31 recipes with mixed nuts have it, 9.4 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 18 of our 31 recipes with mixed nuts have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)

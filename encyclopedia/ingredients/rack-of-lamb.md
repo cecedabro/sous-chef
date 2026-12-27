@@ -6,6 +6,10 @@
 
 Cut of lamb cut perpendicularly to the spine. [Wikipedia](https://en.wikipedia.org/wiki/Rack_of_lamb) · [Wikidata Q7279779](https://www.wikidata.org/wiki/Q7279779)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))

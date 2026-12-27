@@ -35,32 +35,37 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Nutrition per 100 g
 
-Milk, whole, raw (raw; same food).
+Milk, whole (average) (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Fat | 4.4 g |
+| Energy | 63.9 kcal |
+| Protein | 3.42 g |
+| Fat | 3.49 g |
+| Saturated fat | 2.12 g |
+| Carbohydrate | 4.78 g |
+| Sugars | 4.29 g |
 | Fibre | 0 g |
 | Salt | 0.12 g |
-| Calcium | 120 mg |
-| Iron | 0.048 mg |
-| Magnesium | 11 mg |
+| Calcium | 119 mg |
+| Iron | 0.043 mg |
+| Magnesium | 10.6 mg |
 | Potassium | 153 mg |
-| Zinc | 0.37 mg |
-| Iodine | 9.5 µg |
-| Selenium | 2.21 µg |
-| Vitamin A | 38.4 µg |
-| Vitamin B1 (thiamin) | 0.038 mg |
+| Zinc | 0.4 mg |
+| Iodine | 17.7 µg |
+| Selenium | 2.26 µg |
+| Vitamin A | 34.6 µg |
+| Vitamin B1 (thiamin) | 0.041 mg |
 | Vitamin B2 (riboflavin) | 0.17 mg |
-| Vitamin B3 (niacin) | 0.088 mg |
-| Vitamin B6 | 0.045 mg |
-| Folate (vitamin B11) | 5.29 µg |
-| Vitamin B12 | 0.39 µg |
-| Vitamin C | 1.38 mg |
-| Vitamin D | 0.06 µg |
-| Vitamin E | 0.093 mg |
+| Vitamin B3 (niacin) | 0.097 mg |
+| Vitamin B6 | 0.033 mg |
+| Vitamin B12 | 0.2 µg |
+| Vitamin C | 1.1 mg |
+| Vitamin D | 0.11 µg |
+| Vitamin E | 0.11 mg |
+| Vitamin K1 | 0.15 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19010. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19016. A nutrient that is not listed is not known.
 
 ## Footprint
 

@@ -51,35 +51,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Lemon zest, raw (raw; same food).
+Lemon peel, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 47 kcal |
 | Protein | 1.5 g |
 | Fat | 0.3 g |
 | Saturated fat | 0.039 g |
-| Carbohydrate | 5.4 g |
+| Carbohydrate | below 5.4 g |
 | Sugars | 4.17 g |
 | Fibre | 10.6 g |
-| Salt | 0.015 g |
+| Salt | below 0.015 g |
 | Calcium | 134 mg |
 | Iron | 0.8 mg |
 | Magnesium | 15 mg |
 | Potassium | 160 mg |
 | Zinc | 0.25 mg |
-| Selenium | 7 µg |
-| Vitamin A | 0.58 µg |
+| Selenium | 0.7 µg |
+| Vitamin A | below 5 µg |
 | Vitamin B1 (thiamin) | 0.06 mg |
 | Vitamin B2 (riboflavin) | 0.08 mg |
 | Vitamin B3 (niacin) | 0.4 mg |
-| Vitamin B6 | 0.17 mg |
+| Vitamin B6 | 0.172 mg |
+| Folate (vitamin B11) | 13 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 129 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.25 mg |
 | Vitamin K1 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13125. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 167749. A nutrient that is not listed is not known.
 
 ## Footprint
 

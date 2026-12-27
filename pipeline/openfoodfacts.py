@@ -84,6 +84,7 @@ def add(db, alias, log):
 def strict_diet(db):
     """The strictest answer wins: with milk, egg, fish, crab or mussel in it nothing is vegan, and with the last three nothing is vegetarian."""
     most = {(i, 'vegetarian'): 'no' for i in NOT_VEGETARIAN}
+    most |= {(i, diet): 'no' for i, in db.execute("SELECT id FROM ingredient WHERE grp IN ('meat', 'fish')").fetchall() for diet in ('vegan', 'vegetarian')}
     for i, a, level in db.execute('SELECT ingredient_id, allergen, level FROM allergen').fetchall():
         for diet, bad in (('vegan', FROM_ANIMALS | {'milk', 'egg'}), ('vegetarian', FROM_ANIMALS)):
             if a in bad and most.get((i, diet)) != 'no':

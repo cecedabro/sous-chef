@@ -40,7 +40,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Peppers, hot chili, red, raw (raw; same food).
+Peppers, hot chili, red, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|

@@ -6,6 +6,10 @@
 
 Piglet fed on its mother's milk. [Wikipedia](https://en.wikipedia.org/wiki/Suckling_pig) · [Nederlands](https://nl.wikipedia.org/wiki/Speenvarken) · [Wikidata Q23015](https://www.wikidata.org/wiki/Q23015)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))

@@ -69,7 +69,7 @@ Wheat flour, type 55 (for bread) (as-sold; same food).
 | Carbohydrate | 73.7 g |
 | Sugars | 1.5 g |
 | Fibre | 3.2 g |
-| Salt | below 0.13 g |
+| Salt | below 0.0125 g |
 | Calcium | 23 mg |
 | Iron | 1 mg |
 | Magnesium | 27 mg |

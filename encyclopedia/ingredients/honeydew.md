@@ -8,7 +8,7 @@ Species of plant. Latin: *Cucumis melo*. [Wikipedia](https://en.wikipedia.org/wi
 
 ## What it weighs
 
-slice: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Melon, honeydew, raw"); piece: about 370 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Melon, honeydew, raw"); decilitre diced: about 71.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Melons, honeydew, raw").
+slice: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Melon, honeydew, raw"); decilitre diced: about 71.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Melons, honeydew, raw").
 
 ## Diet
 

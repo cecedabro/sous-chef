@@ -46,32 +46,36 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 
 ## Nutrition per 100 g
 
-Bouillon powder (as-sold; the closest food in the table).
+Soup, chicken broth cubes, dry (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Energy | 145 kcal |
-| Protein | 17 g |
-| Fat | 4.5 g |
-| Saturated fat | 2.2 g |
-| Carbohydrate | 9 g |
-| Sugars | 9 g |
+| Energy | 198 kcal |
+| Protein | 14.6 g |
+| Fat | 4.7 g |
+| Saturated fat | 1.2 g |
+| Carbohydrate | below 23.5 g |
+| Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 55 g |
-| Calcium | 40 mg |
-| Iron | 1.1 mg |
-| Magnesium | 120 mg |
-| Potassium | 1500 mg |
-| Zinc | 1.6 mg |
-| Iodine | 390 µg |
-| Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0.15 mg |
-| Vitamin B2 (riboflavin) | 0.9 mg |
-| Vitamin B12 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin D | 0 µg |
+| Salt | below 60 g |
+| Calcium | 190 mg |
+| Iron | 1.87 mg |
+| Magnesium | 56 mg |
+| Potassium | 374 mg |
+| Zinc | 0.2 mg |
+| Selenium | 27.9 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.19 mg |
+| Vitamin B2 (riboflavin) | 0.38 mg |
+| Vitamin B3 (niacin) | 3.9 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 32 µg |
+| Vitamin B12 | 0.3 µg |
+| Vitamin C | 1 mg |
+| Vitamin E | 0.09 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.100. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171563. A nutrient that is not listed is not known.
 
 ## Footprint
 

@@ -2,6 +2,10 @@
 
 *chilivlokken*, spice. 
 
+## What it weighs
+
+decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, pepper, red or cayenne").
+
 ## Goes with
 
 - **[pecorino](../ingredients/pecorino.md)**: 3 of our 57 recipes with chile flakes have it, 21.5 times as often as by chance

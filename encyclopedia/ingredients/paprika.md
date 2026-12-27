@@ -56,33 +56,36 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Paprika (as-sold; same food).
+Paprika (spice) (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 14.1 g |
-| Fat | 12.9 g |
-| Saturated fat | 2.14 g |
-| Sugars | 10.3 g |
-| Fibre | 34.9 g |
-| Salt | below 0.17 g |
-| Calcium | 229 mg |
-| Iron | 21.14 mg |
-| Magnesium | 178 mg |
-| Potassium | 2280 mg |
-| Zinc | 4.3 mg |
-| Selenium | 6 µg |
-| Vitamin A | 4926 µg |
-| Vitamin B1 (thiamin) | 0.33 mg |
-| Vitamin B2 (riboflavin) | 1.23 mg |
-| Vitamin B3 (niacin) | 10.1 mg |
-| Vitamin B6 | 2.14 mg |
-| Folate (vitamin B11) | 49 µg |
+| Energy | 358 kcal |
+| Protein | 14.8 g |
+| Fat | 13 g |
+| Saturated fat | 2.1 g |
+| Carbohydrate | 34.9 g |
+| Sugars | 33.2 g |
+| Fibre | 20.9 g |
+| Salt | 0.1 g |
+| Calcium | 180 mg |
+| Iron | 24 mg |
+| Magnesium | 190 mg |
+| Potassium | 2340 mg |
+| Zinc | 4.1 mg |
+| Iodine | 5 µg |
+| Vitamin A | 6060 µg |
+| Vitamin B1 (thiamin) | 0.65 mg |
+| Vitamin B2 (riboflavin) | 1.74 mg |
+| Vitamin B3 (niacin) | 15.3 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 1 mg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-879. A nutrient that is not listed is not known.
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 663. A nutrient that is not listed is not known.
 
 ## Footprint
 

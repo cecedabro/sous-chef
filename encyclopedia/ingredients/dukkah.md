@@ -8,8 +8,8 @@ Egyptian condiment or food flavour. [Wikipedia](https://en.wikipedia.org/wiki/Du
 
 ## Safety
 
-- allergen: may contain nut
-- allergen: may contain sesame
+- allergen: contains nut
+- allergen: contains sesame
 
 ## Nutrition per 100 g
 

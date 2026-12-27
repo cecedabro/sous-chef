@@ -48,7 +48,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[beef cheek](../ingredients/beef-cheek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
-- **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[duck](../ingredients/duck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
@@ -76,7 +76,7 @@ Wine, red (as-sold; same food).
 | Carbohydrate | 0 g |
 | Sugars | trace |
 | Fibre | below 1 g |
-| Salt | below 2 g |
+| Salt | below 0.005 g |
 | Calcium | 6.31 mg |
 | Iron | 0.36 mg |
 | Magnesium | 10.5 mg |

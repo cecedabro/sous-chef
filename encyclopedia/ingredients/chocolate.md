@@ -37,7 +37,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[corn syrup](../ingredients/corn-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[marron glacé](../ingredients/marron-glace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[chestnut puree](../ingredients/chestnut-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[amaretti](../ingredients/amaretti.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[espresso](../ingredients/espresso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[instant coffee](../ingredients/instant-coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

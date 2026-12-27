@@ -20,9 +20,9 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 - **[lemon extract](../ingredients/lemon-extract.md)**: 4 of our 718 recipes with egg have it, 5.1 times as often as by chance
 - **[cooking apple](../ingredients/cooking-apple.md)**: 4 of our 718 recipes with egg have it, 5.1 times as often as by chance
-- **[cocoa mass](../ingredients/cocoa-mass.md)**: 5 of our 718 recipes with egg have it, 5.1 times as often as by chance
 - **[chocolate hazelnut spread](../ingredients/chocolate-hazelnut-spread.md)**: 3 of our 718 recipes with egg have it, 5.1 times as often as by chance
 - **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 718 recipes with egg have it, 4.5 times as often as by chance
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: 7 of our 718 recipes with egg have it, 4.5 times as often as by chance
 - **[quark](../ingredients/quark.md)**: 4 of our 718 recipes with egg have it, 4.1 times as often as by chance
 - **[gochujang](../ingredients/gochujang.md)**: 4 of our 718 recipes with egg have it, 4.1 times as often as by chance
 - **[candied cherry](../ingredients/candied-cherry.md)**: 4 of our 718 recipes with egg have it, 4.1 times as often as by chance

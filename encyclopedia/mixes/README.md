@@ -66,7 +66,7 @@ Salt and black pepper are in most of them and are left out here. Pairs that sit 
 | [Country Roast Chicken Seasoning](c-country-roast-chicken-seasoning.md) | with amounts | paprika, salt, lemon pepper, rosemary, thyme, chipotle powder |
 | [Curry paste](w-curry-paste.md) | names | vegetable oil, turmeric, chili pepper, garlic, ginger, onion, cardamom, tamarind, lemongrass ... |
 | [Curry powder](w-curry-powder.md) | names | coriander seed, saffron, chili pepper, mustard seed, black pepper, cumin, turmeric, fenugreek, ginger ... |
-| [Dashi](w-dashi.md) | names | kombu, shiitake, dried mushroom |
+| [Dashi](w-dashi.md) | names | kombu, shiitake, dried shiitake, dried mushroom |
 | [Dhana jiru](w-dhana-jiru.md) | names | cumin, coriander seed, chile powder, cassia, cinnamon, black pepper |
 | [Doubanjiang](w-doubanjiang.md) | names | broad bean, chili pepper, salt |
 | [Dry Rub](d-dry-rub.md) | with amounts | paprika, brown sugar, salt, mustard powder, black pepper, cayenne pepper, cumin |

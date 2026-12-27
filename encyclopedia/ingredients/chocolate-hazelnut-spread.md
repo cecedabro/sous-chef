@@ -19,37 +19,37 @@ vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.y
 
 ## Nutrition per 100 g
 
-Chocolate spread (as-sold; same food).
+Hazelnut-chocolate spread (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 575 kcal |
-| Protein | 3.3 g |
-| Fat | 37.7 g |
-| Saturated fat | 8.13 g |
-| Carbohydrate | 59.4 g |
-| Sugars | 59.4 g |
-| Fibre | 2 g |
-| Salt | below 0.145 g |
-| Calcium | 91 mg |
-| Iron | 4.87 mg |
-| Magnesium | 51 mg |
-| Potassium | 362 mg |
-| Zinc | 0.7 mg |
-| Iodine | 15 µg |
-| Selenium | 1 µg |
-| Vitamin A | trace |
-| Vitamin B1 (thiamin) | 0.17 mg |
-| Vitamin B2 (riboflavin) | trace |
-| Vitamin B3 (niacin) | 0.3 mg |
-| Vitamin B6 | 0.19 mg |
-| Folate (vitamin B11) | 10 µg |
-| Vitamin B12 | trace |
-| Vitamin C | 0 mg |
-| Vitamin D | trace |
-| Vitamin E | 7.7 mg |
+| Energy | 549 kcal |
+| Protein | 6 g |
+| Fat | 32.8 g |
+| Saturated fat | 12.6 g |
+| Carbohydrate | 55.9 g |
+| Sugars | 54.5 g |
+| Fibre | 2.7 g |
+| Salt | 0.1 g |
+| Calcium | 130 mg |
+| Iron | 3 mg |
+| Magnesium | 55 mg |
+| Potassium | 420 mg |
+| Zinc | 1 mg |
+| Iodine | 3.9 µg |
+| Selenium | 1.5 µg |
+| Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.19 mg |
+| Vitamin B3 (niacin) | 0.32 mg |
+| Vitamin B6 | 0.09 mg |
+| Folate (vitamin B11) | 17 µg |
+| Vitamin B12 | 0.18 µg |
+| Vitamin C | 0.4 mg |
+| Vitamin D | 0.1 µg |
+| Vitamin E | 3.8 mg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-659. A nutrient that is not listed is not known.
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 703. A nutrient that is not listed is not known.
 
 ## Footprint
 

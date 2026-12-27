@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-piece (large): about 20 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Taco shells"); piece (small): about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Taco shells").
+piece large: about 20 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Taco shells"); piece small: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Taco shells").
 
 ## Nutrition per 100 g
 

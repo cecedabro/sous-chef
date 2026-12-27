@@ -23,7 +23,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 126 recipes with chicken have it, 10.9 times as often as by chance
 - **[pickle](../ingredients/pickle.md)**: 6 of our 126 recipes with chicken have it, 10.3 times as often as by chance
-- **[turkey](../ingredients/turkey.md)**: 3 of our 126 recipes with chicken have it, 9.7 times as often as by chance
+- **[turkey](../ingredients/turkey.md)**: 3 of our 126 recipes with chicken have it, 8.7 times as often as by chance
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 126 recipes with chicken have it, 8.7 times as often as by chance
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 126 recipes with chicken have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 126 recipes with chicken have it, 8.0 times as often as by chance

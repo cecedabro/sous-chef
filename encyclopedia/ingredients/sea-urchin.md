@@ -6,6 +6,10 @@
 
 Class of marine invertebrates. Latin: *Echinoidea*. [Wikipedia](https://en.wikipedia.org/wiki/Sea_urchin) · [Nederlands](https://nl.wikipedia.org/wiki/Zee-egels) · [Wikidata Q83483](https://www.wikidata.org/wiki/Q83483)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))

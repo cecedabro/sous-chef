@@ -480,7 +480,7 @@ monkfish,cooked,26081,same
 monkfish,raw,26018,same
 whiting,cooked,26022,same
 whiting,raw,26095,same
-alaska-pollock,cooked,26192,same
+pollack,cooked,26192,same
 alaska-pollock,raw,26006,same
 alaska-pollock,smoked,26152,same
 pollack,raw,26129,same
@@ -650,7 +650,6 @@ wild-rice,cooked,9111,same
 wild-rice,raw,9108,same
 rolled-oats,as-sold,32140,same
 rolled-oats,cooked,9313,same
-rolled-oats,raw,9310,same
 bulgur,cooked,9691,same
 bulgur,dried,9690,same
 couscous,cooked,9683,same
@@ -827,7 +826,7 @@ green-tea,as-sold,18155,same
 wine,as-sold,5210,same
 white-wine,as-sold,5215,same
 red-wine,as-sold,5214,same
-sparkling-wine,as-sold,5207,same
+sparkling-wine,as-sold,5207,close
 marsala,as-sold,1015,same
 rice-wine,as-sold,1026,same
 sake,as-sold,1026,same

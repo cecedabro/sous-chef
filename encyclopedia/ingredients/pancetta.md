@@ -6,6 +6,10 @@
 
 Italian bacon. [Wikipedia](https://en.wikipedia.org/wiki/Pancetta) · [Nederlands](https://nl.wikipedia.org/wiki/Pancetta) · [Wikidata Q538296](https://www.wikidata.org/wiki/Q538296)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -17,7 +21,7 @@ Italian bacon. [Wikipedia](https://en.wikipedia.org/wiki/Pancetta) · [Nederland
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[parmesan](../ingredients/parmesan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[chestnut](../ingredients/chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[borlotti bean](../ingredients/borlotti-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

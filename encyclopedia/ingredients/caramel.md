@@ -8,7 +8,7 @@ Confectionery product made by heating sugars. [Wikipedia](https://en.wikipedia.o
 
 ## What it weighs
 
-piece (small): about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Caramel"); piece (large): about 15 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Caramel").
+piece small: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Caramel"); piece large: about 15 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Caramel").
 
 ## Diet
 

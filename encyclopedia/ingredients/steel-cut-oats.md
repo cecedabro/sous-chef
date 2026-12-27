@@ -8,7 +8,7 @@ Groats of whole oats cut into pieces. [Wikipedia](https://en.wikipedia.org/wiki/
 
 ## Safety
 
-- allergen: may contain gluten
+- allergen: contains gluten
 
 ## Goes with
 

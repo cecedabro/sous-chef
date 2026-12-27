@@ -25,14 +25,13 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[clam](../ingredients/clam.md)**: 3 of our 122 recipes with celery have it, 12.9 times as often as by chance
 - **[beetroot](../ingredients/beetroot.md)**: 3 of our 122 recipes with celery have it, 11.3 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 67 of our 122 recipes with celery have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[turkey](../ingredients/turkey.md)**: 3 of our 122 recipes with celery have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[garlic salt](../ingredients/garlic-salt.md)**: 3 of our 122 recipes with celery have it, 8.2 times as often as by chance
 - **[sage](../ingredients/sage.md)**: 4 of our 122 recipes with celery have it, 7.5 times as often as by chance
 - **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 122 recipes with celery have it, 7.5 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 36 of our 122 recipes with celery have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[beef stock](../ingredients/beef-stock.md)**: 12 of our 122 recipes with celery have it, 6.8 times as often as by chance
 - **[tomato purée](../ingredients/tomato-puree.md)**: 5 of our 122 recipes with celery have it, 6.5 times as often as by chance
-- **[long grain rice](../ingredients/long-grain-rice.md)**: 4 of our 122 recipes with celery have it, 6.3 times as often as by chance
-- **[turkey](../ingredients/turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

@@ -278,11 +278,11 @@ class Knowledge:
         return {a for i in self.family(ingredient) for a, in self.db.execute('SELECT allergen FROM allergen WHERE ingredient_id = ? AND source_id IS NOT NULL', (i,))}
 
     def nutrition(self, ingredient, state=None):
-        """The profile in this state. Without a state: raw, else as it is sold. Nothing of its own: that of its family, and it says so. None = not known."""
+        """The profile in this state. Without a state: raw, else as it is sold; one with calories before one without. Nothing of its own: that of its family, and it says so. None = not known."""
         for i in self.family(ingredient):
-            got = [r for r in self.db.execute('SELECT state, code, match, source_id, name_en FROM nutrition_link JOIN nutrition_food USING (code) WHERE ingredient_id = ?', (i,)) if state in (None, r[0])]
+            got = [r for r in self.db.execute("SELECT state, code, match, source_id, name_en, EXISTS (SELECT 1 FROM nutrition_value v WHERE v.code = nutrition_link.code AND nutrient = 'energy-kcal') FROM nutrition_link JOIN nutrition_food USING (code) WHERE ingredient_id = ?", (i,)) if state in (None, r[0])]
             if not got: continue
-            s, code, match, source, food = min(got, key=lambda r: (r[0] not in ('raw', 'as-sold'), r[2] == 'close', STATES.index(r[0]), TABLES.index(r[3]), r[1]))
+            s, code, match, source, food, _ = min(got, key=lambda r: (r[0] not in ('raw', 'as-sold'), not r[5], r[2] == 'close', STATES.index(r[0]), TABLES.index(r[3]), r[1]))
             note = f'borrowed from {self.names[i]}' if i != ingredient else 'the closest food in the table' if match == 'close' else 'same food'
             values = {n: (name, a, unit, q) for n, name, a, unit, q in self.db.execute('SELECT id, name, amount, unit, note FROM nutrition_value JOIN nutrient ON nutrient = id WHERE code = ? ORDER BY pos', (code,))}
             return Nutrition(food, code, s, note, values, source)

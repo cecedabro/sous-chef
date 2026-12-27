@@ -49,7 +49,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[truffle](../ingredients/truffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[orecchiette](../ingredients/orecchiette.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[butternut squash](../ingredients/butternut-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[cannelloni](../ingredients/cannelloni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Cuisines that use it most

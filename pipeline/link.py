@@ -53,7 +53,7 @@ ALIKE = {'raw': 'fresh', 'as-sold': 'fresh', 'cooked': 'cooked', 'tinned': 'tinn
 def by_name(tables, alias, group):
     """-> {table: [(ingredient, state, code, food name)]} and the links we threw away with the reason."""
     known = names.index(alias)
-    never = {(r['table'], r['food_code']): r['why'] for r in read(LINKS/'never.csv')}
+    never = {(r['table'], r['food_code'], r['ingredient']): r['why'] for r in read(LINKS/'never.csv')}
     accepted = collections.defaultdict(list)                                     # (ingredient, kind of state) -> foods we already trust
     code = {t: {f.code: f for f in foods} for t, foods in tables.items()}
     hand = {t: by_hand(t) for t in tables}
@@ -72,8 +72,8 @@ def by_name(tables, alias, group):
             if f.code in used or not f.values or not (hit := names.find(f.name, known)):
                 continue
             i, state = hit
-            if (t, short) in never:
-                dropped.append((t, f.name, i, never[t, short]))
+            if (t, short, i) in never:
+                dropped.append((t, f.name, i, never[t, short, i]))
             elif group[i] == 'spice' and state == 'raw':
                 dropped.append((t, f.name, i, 'a raw spice is a fresh plant, not what is in the jar'))
             elif (i, state) not in done:

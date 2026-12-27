@@ -6,6 +6,10 @@
 
 Class of echinoderms. Latin: *Holothuroidea*. [Wikipedia](https://en.wikipedia.org/wiki/Sea_cucumber) · [Nederlands](https://nl.wikipedia.org/wiki/Zeekomkommers) · [Wikidata Q127470](https://www.wikidata.org/wiki/Q127470)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))

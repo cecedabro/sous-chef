@@ -35,36 +35,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cranberry),
 
 ## Nutrition per 100 g
 
-Cranberry, raw (raw; same food).
+Cranberries, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 0.88 g |
-| Fat | 0.17 g |
-| Saturated fat | 0.011 g |
-| Carbohydrate | 7.6 g |
-| Sugars | 4.04 g |
-| Fibre | 5.65 g |
-| Salt | 0.035 g |
-| Calcium | 14 mg |
-| Iron | 0.63 mg |
-| Magnesium | 6 mg |
-| Potassium | 113 mg |
-| Zinc | 0.1 mg |
-| Iodine | 0.15 µg |
+| Energy | 28 kcal |
+| Protein | 0.4 g |
+| Fat | 0.1 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 4 g |
+| Sugars | 4 g |
+| Fibre | 5 g |
+| Salt | 0 g |
+| Calcium | 15 mg |
+| Iron | 0.7 mg |
+| Magnesium | 8 mg |
+| Potassium | 80 mg |
+| Zinc | 0.3 mg |
+| Iodine | 0 µg |
 | Selenium | 0 µg |
-| Vitamin A | 3 µg |
-| Vitamin B1 (thiamin) | 0.012 mg |
-| Vitamin B2 (riboflavin) | 0.015 mg |
-| Vitamin B3 (niacin) | 0.5 mg |
-| Vitamin B6 | 0.057 mg |
+| Vitamin A | 6 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.06 mg |
+| Folate (vitamin B11) | 1 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 14.2 mg |
+| Vitamin C | 13 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.2 mg |
-| Vitamin K1 | 5.1 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13113. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.765. A nutrient that is not listed is not known.
 
 ## Footprint
 

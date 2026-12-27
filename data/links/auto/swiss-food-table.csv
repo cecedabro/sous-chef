@@ -70,6 +70,7 @@ cheese,as-sold,1196,Cheese grated
 cherry,cooked,1052,"Cherry, stewed, drained (without addition of sugar)"
 cherry,raw,394,"Cherry, raw"
 chestnut,raw,272,"Chestnut, raw"
+chestnut-puree,as-sold,14300,Chestnut puree (for vermicelli)
 chia-seed,as-sold,13457,Chia seed
 chicken,cooked,13309,"Chicken, whole with skin, roasted (without addition of fat and salt)"
 chicken,raw,711,"Chicken, whole, with skin, raw"
@@ -312,7 +313,7 @@ tea,as-sold,803,"Tea, no sugar added"
 tempeh,as-sold,14251,"Tempeh, plain"
 thyme,as-sold,460,"Thyme, fresh"
 tofu,as-sold,13437,"Tofu, firm, plain (average)"
-tofu,cooked,14168,"Tofu, smoked (average), roasted (without addition of fat and salt)"
+tofu,cooked,14167,"Tofu, firm, plain (average), roasted (without addition of fat and salt)"
 tomato,dried,13463,"Tomato, dried"
 tomato,raw,348,"Tomato, raw"
 tomato-juice,as-sold,564,Tomato juice
@@ -324,6 +325,7 @@ turkey-breast,raw,713,"Turkey, breast (schnitzel, ground), raw"
 vacherin,as-sold,536,Vacherin Fribourgeois
 veal,raw,1106,"Veal (average excluding offal, chop), raw"
 vinegar,as-sold,1693,Vinegar
+waffle,as-sold,14016,"Waffle, fresh"
 walnut,as-sold,271,Walnut
 walnut-oil,as-sold,13402,Walnut oil
 watermelon,as-sold,402,"Watermelon, fresh"

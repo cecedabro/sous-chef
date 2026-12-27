@@ -6,6 +6,10 @@
 
 Salt-cured beef product. [Wikipedia](https://en.wikipedia.org/wiki/Corned_beef) · [Nederlands](https://nl.wikipedia.org/wiki/Cornedbeef) · [Wikidata Q1133209](https://www.wikidata.org/wiki/Q1133209)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))

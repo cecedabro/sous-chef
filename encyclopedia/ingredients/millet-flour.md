@@ -38,7 +38,7 @@ Millet flour (as-sold; same food).
 | Carbohydrate | 63.2 g |
 | Sugars | 0.5 g |
 | Fibre | 9.7 g |
-| Salt | below 0.13 g |
+| Salt | below 0.0125 g |
 | Calcium | 12 mg |
 | Iron | 3.8 mg |
 | Magnesium | 140 mg |

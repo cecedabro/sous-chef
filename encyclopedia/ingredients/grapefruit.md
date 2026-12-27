@@ -42,7 +42,7 @@ Grapefruit, flesh without skin, without seeds, raw (raw; same food).
 | Carbohydrate | 5.92 g |
 | Sugars | 5.87 g |
 | Fibre | 1.1 g |
-| Salt | below 2 g |
+| Salt | below 0.005 g |
 | Calcium | 23 mg |
 | Iron | below 0.25 mg |
 | Magnesium | 9.97 mg |

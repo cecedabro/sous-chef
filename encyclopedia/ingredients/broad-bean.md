@@ -40,36 +40,35 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fava_Bean),
 
 ## Nutrition per 100 g
 
-Broad beans, uncooked (raw; same food).
+Beans, broad, whole, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 316 kcal |
-| Protein | 25 g |
-| Fat | 1.7 g |
-| Saturated fat | 0.2 g |
-| Carbohydrate | 41.9 g |
-| Sugars | 3.5 g |
-| Fibre | 16 g |
-| Salt | 0 g |
-| Calcium | 102 mg |
-| Iron | 7.1 mg |
-| Magnesium | 192 mg |
-| Potassium | 1530 mg |
-| Zinc | 2.8 mg |
-| Selenium | 2 µg |
-| Vitamin A | 70 µg |
-| Vitamin B1 (thiamin) | 0.5 mg |
-| Vitamin B2 (riboflavin) | 0.3 mg |
-| Vitamin B3 (niacin) | 2.5 mg |
-| Vitamin B6 | 0.56 mg |
-| Folate (vitamin B11) | 423 µg |
+| Energy | 59 kcal |
+| Protein | 5.7 g |
+| Fat | 1 g |
+| Saturated fat | 0.1 g |
+| Carbohydrate | 7.2 g |
+| Sugars | 1.3 g |
+| Salt | below 0.0025 g |
+| Calcium | 23 mg |
+| Iron | 0.9 mg |
+| Magnesium | 24 mg |
+| Potassium | 310 mg |
+| Zinc | 0.9 mg |
+| Iodine | 4 µg |
+| Vitamin A | 28 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.04 mg |
+| Vitamin B3 (niacin) | 3.2 mg |
+| Vitamin B6 | 0.06 mg |
+| Folate (vitamin B11) | 145 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 0 mg |
+| Vitamin C | 32 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.3 mg |
+| Vitamin E | 0.46 mg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.180. A nutrient that is not listed is not known.
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-064. A nutrient that is not listed is not known.
 
 ## Footprint
 

@@ -6,6 +6,10 @@
 
 Greek/Turkish sheep's milk cheese. [Wikipedia](https://en.wikipedia.org/wiki/Kasseri) · [Wikidata Q532726](https://www.wikidata.org/wiki/Q532726)
 
+## What it weighs
+
+decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
+
 ## Diet
 
 vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

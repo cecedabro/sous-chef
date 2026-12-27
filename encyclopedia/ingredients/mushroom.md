@@ -28,7 +28,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[shiitake](../ingredients/shiitake.md)**: 3 of our 72 recipes with mushroom have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[shiitake](../ingredients/shiitake.md)**: 3 of our 72 recipes with mushroom have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 72 recipes with mushroom have it, 11.8 times as often as by chance
 - **[cooking spray](../ingredients/cooking-spray.md)**: 3 of our 72 recipes with mushroom have it, 9.6 times as often as by chance
 - **[broccoli](../ingredients/broccoli.md)**: 3 of our 72 recipes with mushroom have it, 9.6 times as often as by chance
@@ -41,7 +41,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[shrimp](../ingredients/shrimp.md)**: 5 of our 72 recipes with mushroom have it, 5.5 times as often as by chance
 - **[red wine](../ingredients/red-wine.md)**: 5 of our 72 recipes with mushroom have it, 5.5 times as often as by chance
 - **[mushroom stock](../ingredients/mushroom-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[madeira](../ingredients/madeira.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[marsala](../ingredients/marsala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
@@ -50,6 +50,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[lardons](../ingredients/lardons.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[rabbit](../ingredients/rabbit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes

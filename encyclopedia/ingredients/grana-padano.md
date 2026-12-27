@@ -8,7 +8,7 @@ Italian PDO cheese. [Wikipedia](https://en.wikipedia.org/wiki/Grana_Padano) · [
 
 ## What it weighs
 
-tablespoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, hard, Grana padano").
+tablespoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, hard, Grana padano"); decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
 
 ## Diet
 

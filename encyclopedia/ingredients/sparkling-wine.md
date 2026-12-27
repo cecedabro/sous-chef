@@ -17,7 +17,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Nutrition per 100 g
 
-Champagne (as-sold; same food).
+Champagne (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
@@ -48,12 +48,6 @@ Champagne (as-sold; same food).
 | Vitamin E | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 5207. A nutrient that is not listed is not known.
-
-## Footprint
-
-- 2.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Champagne"
-
-Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## The same in other databases
 

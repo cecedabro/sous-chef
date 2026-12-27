@@ -8,13 +8,21 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 5 of our 5 recipes with cocoa mass have it, 5.1 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 8 recipes with cocoa mass have it, 44.4 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 4 of our 8 recipes with cocoa mass have it, 13.6 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 8 recipes with cocoa mass have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 8 recipes with cocoa mass have it, 6.2 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 7 of our 8 recipes with cocoa mass have it, 4.5 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 4 of our 8 recipes with cocoa mass have it, 2.5 times as often as by chance
 - **[chocolate](../ingredients/chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[amaretti](../ingredients/amaretti.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+
+## Cuisines that use it most
+
+- [american](../cuisines/american.md): in 3 of 463 recipes
 
 ## Nutrition per 100 g
 
@@ -50,10 +58,13 @@ Cocoa mass (as-sold; same food).
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food S790000. A nutrient that is not listed is not known.
 
-## Recipes (5)
+## Recipes (8)
 
+- [Fudge Frosting](../../catalogue/recipes/f/fudge-frosting.md)
 - [Bête Noire (Flourless Chocolate Cake)](../../catalogue/recipes/b/bete-noire-flourless-chocolate-cake.md)
 - [Brown Sugar Brownies](../../catalogue/recipes/b/brown-sugar-brownies.md)
+- [Rich Brownies](../../catalogue/recipes/r/rich-brownies.md)
+- [Saucepan Fudge Crackle Cookies](../../catalogue/recipes/s/saucepan-fudge-crackle-cookies.md)
 - [Mexican Chocolate Cake with Mocha Buttercream](../../catalogue/recipes/m/mexican-chocolate-cake-with-mocha-buttercream.md)
 - [Whole-Wheat Chocolate Cake with Nuts](../../catalogue/recipes/w/whole-wheat-chocolate-cake-with-nuts.md)
 - [Indulgent Chocolate Torte](../../catalogue/recipes/i/indulgent-chocolate-torte.md)

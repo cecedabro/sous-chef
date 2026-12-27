@@ -6,6 +6,10 @@
 
 Spanish protected designation of origin for Manchego cheese. [Wikipedia](https://en.wikipedia.org/wiki/Manchego) · [Nederlands](https://nl.wikipedia.org/wiki/Manchego_%28kaas%29) · [Wikidata Q72305](https://www.wikidata.org/wiki/Q72305)
 
+## What it weighs
+
+decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

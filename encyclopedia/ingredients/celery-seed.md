@@ -65,26 +65,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Celery_Seed
 
 ## Nutrition per 100 g
 
-Celery seeds (as-sold; same food).
+Spices, celery seed (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 18.1 g |
-| Fat | 25.3 g |
-| Saturated fat | 2.2 g |
+| Energy | 392 kcal |
+| Protein | 18.07 g |
+| Fat | 25.27 g |
+| Saturated fat | 2.19 g |
+| Carbohydrate | below 29.55 g |
+| Sugars | 0.67 g |
+| Fibre | 11.8 g |
 | Salt | below 0.4 g |
-| Calcium | 1770 mg |
+| Calcium | 1767 mg |
 | Iron | 44.9 mg |
 | Magnesium | 440 mg |
 | Potassium | 1400 mg |
-| Zinc | 5.7 mg |
-| Vitamin A | 5 µg |
-| Folate (vitamin B11) | 0 µg |
+| Zinc | 6.93 mg |
+| Selenium | 12.1 µg |
+| Vitamin A | below 5.2 µg |
+| Vitamin B1 (thiamin) | 0.34 mg |
+| Vitamin B2 (riboflavin) | 0.29 mg |
+| Vitamin B3 (niacin) | 3.06 mg |
+| Vitamin B6 | 0.89 mg |
+| Folate (vitamin B11) | 10 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 0 mg |
+| Vitamin C | 17.1 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 1.07 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-810. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170920. A nutrient that is not listed is not known.
 
 ## Recipes (11)
 

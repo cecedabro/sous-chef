@@ -16,20 +16,20 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 9 recipes with shiitake have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 9 recipes with shiitake have it, 8.9 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 7 recipes with shiitake have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 7 recipes with shiitake have it, 11.5 times as often as by chance
 - **[oyster mushroom](../ingredients/oyster-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
-- **[kombu](../ingredients/kombu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
-- **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
-- **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
-- **[chinese sausage](../ingredients/chinese-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
-- **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
-- **[glutinous rice](../ingredients/glutinous-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[enoki](../ingredients/enoki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[udon](../ingredients/udon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -72,16 +72,15 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica science/shiitake-mushroom](https://www.britannica.com/science/shiitake-mushroom) · [GBIF 2537743](https://www.gbif.org/species/2537743) · [NCBI taxonomy 5353](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5353)
 
-## Recipes (9)
+## Recipes (7)
 
-- [Dashi (Japanese Soup Stock)](../../catalogue/recipes/d/dashi-japanese-soup-stock.md)
 - [Pan-Fried Shanghai Noodles](../../catalogue/recipes/p/pan-fried-shanghai-noodles.md)
 - [Ground Tofu](../../catalogue/recipes/g/ground-tofu.md)
 - [Mushroom Soup](../../catalogue/recipes/m/mushroom-soup.md)
 - [Quinoa, Shiitake Mushrooms and Adzuki Beans](../../catalogue/recipes/q/quinoa-shiitake-mushrooms-and-adzuki-beans.md)
 - [Sukiyaki](../../catalogue/recipes/s/sukiyaki.md)
-- [Pork Spare Rib Soup (Bah Kut Teh)](../../catalogue/recipes/p/pork-spare-rib-soup-bah-kut-teh.md)
 - [Chow Mein](../../catalogue/recipes/c/chow-mein.md)
+- [Mushroom Fried Rice](../../catalogue/recipes/m/mushroom-fried-rice.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

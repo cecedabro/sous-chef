@@ -6,6 +6,10 @@
 
 Beef steak cut from the rear of a cow. [Wikipedia](https://en.wikipedia.org/wiki/Rump_steak) · [Nederlands](https://nl.wikipedia.org/wiki/Kogelbiefstuk) · [Wikidata Q2142880](https://www.wikidata.org/wiki/Q2142880)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 55 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))

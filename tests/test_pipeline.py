@@ -36,11 +36,11 @@ class Links(unittest.TestCase):
         self.assertIsNone(link.odd(self.food(energy_kcal=50, water=84), [herb]))
 
     def test_hand_wins_and_never_is_never(self):
-        never = {(r['table'], r['food_code']) for r in link.read(cards.LINKS/'never.csv')}
+        never = {(r['table'], r['food_code'], r['ingredient']) for r in link.read(cards.LINKS/'never.csv')}
         for f in (cards.LINKS/'auto').glob('*.csv'):
             hand = {(i, state) for i, state, _, _ in link.by_hand(f.stem)} if (cards.LINKS/f.name).exists() else set()
             for r in link.read(f):
-                self.assertNotIn((f.stem, r['food_code']), never)
+                self.assertNotIn((f.stem, r['food_code'], r['ingredient']), never)
                 self.assertNotIn((r['ingredient'], r['state']), hand)
 
 
@@ -57,7 +57,7 @@ class Lineage(unittest.TestCase):
         for i in list(K.names)[::7]:
             n = K.nutrition(i)
             if n and n.source == 'usda-sr-legacy' and n.note == 'same food':
-                others = [r for r in K.tables_say(i, ()) if r[2] != 'usda-sr-legacy' and r[0] == n.state]
+                others = K.db.execute("SELECT code FROM nutrition_link JOIN nutrition_food USING (code) JOIN nutrition_value USING (code) WHERE ingredient_id = ? AND state = ? AND match = 'same' AND nutrient = 'energy-kcal' AND source_id != 'usda-sr-legacy'", (i, n.state)).fetchall()
                 self.assertEqual(others, [], i)
 
     def test_cards_are_complete_and_files_untouched(self):

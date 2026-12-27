@@ -83,6 +83,9 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 76 | 2026-12-27 | "Tonight, and one thing you'll learn": three dinners from home, each with a reason, and one small lesson with a source at the step where it matters. What you cooked with stays in "What I learned" | This is what no recipe site has: the knowledge base comes to the stove | Proposed |
 | 77 | 2026-12-27 | Every file that people edit is checked before a build; all mistakes in one list | A correction that is silently ignored looks like success | Proposed |
 | 78 | 2026-12-27 | Oil to fry in does not count in the nutrition, and the page says so | Most stays in the pan; we do not know how much | Proposed |
+| 79 | 2026-12-27 | Tonight only proposes dishes whose main thing (meat, fish, beans, else a vegetable) is at home, with at most four things to buy and two hours of work | "You have the salt and the pepper" is no reason to propose a steak | Proposed |
+| 80 | 2026-12-27 | No total for a dish when we do not know the weight of something heavy in it | 17 kcal for a curry is worse than no number | Proposed |
+| 81 | 2026-12-27 | A profile with calories goes before one without; a cup or spoon may be weighed with the closest food, a piece may not | Half an answer hid a whole one | Proposed |
 
 ## Still open
 

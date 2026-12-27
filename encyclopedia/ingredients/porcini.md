@@ -12,18 +12,17 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[oyster mushroom](../ingredients/oyster-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[marsala](../ingredients/marsala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[mushroom](../ingredients/mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[risotto rice](../ingredients/risotto-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[chicken stock](../ingredients/chicken-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
-- **[red wine](../ingredients/red-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[pancetta](../ingredients/pancetta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[mushroom](../ingredients/mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[fontina](../ingredients/fontina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[portobello](../ingredients/portobello.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[madeira](../ingredients/madeira.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[chestnut](../ingredients/chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Choosing and keeping
 
@@ -66,10 +65,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [GBIF 5954958](https://www.gbif.org/species/5954958) · [NCBI taxonomy 36056](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=36056)
 
-## Recipes (3)
+## Recipes (2)
 
 - [Risotto ai Funghi](../../catalogue/recipes/r/risotto-ai-funghi.md)
-- [Kyselo (Czech Sourdough Mushroom Soup)](../../catalogue/recipes/k/kyselo-czech-sourdough-mushroom-soup.md)
 - [Tuscan Mushroom Risotto](../../catalogue/recipes/t/tuscan-mushroom-risotto.md)
 
 ---

@@ -6,6 +6,10 @@
 
 Cypriot semi-hard, unripened brined cheese. [Wikipedia](https://en.wikipedia.org/wiki/Halloumi) · [Nederlands](https://nl.wikipedia.org/wiki/Halloumi) · [Wikidata Q549793](https://www.wikidata.org/wiki/Q549793)
 
+## What it weighs
+
+decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

@@ -26,7 +26,7 @@ jerusalem-artichoke,raw,06.109,same
 fennel,raw,06.112,same
 potato,cooked,06.274,same
 potato,tinned,06.005,same
-mashed-potato,dried,06.008,close
+mashed-potato,as-sold,06.008,close
 sweet-potato,cooked,06.101,same
 sweet-potato,raw,06.136,same
 cassava,raw,06.122,same
@@ -48,7 +48,7 @@ baby-corn,tinned,06.148,same
 pea,as-sold,06.027,same
 pea,tinned,06.028,same
 sugar-snap-pea,raw,06.031,same
-broad-bean,raw,06.180,same
+dried-broad-bean,dried,06.180,same
 asparagus,raw,06.012,same
 asparagus,tinned,06.014,same
 artichoke-heart,tinned,06.270,same
@@ -106,7 +106,7 @@ grapefruit-juice,as-sold,06.776,same
 strawberry,raw,06.504,same
 raspberry,raw,06.503,same
 blackberry,raw,06.501,same
-blueberry,raw,06.502,same
+bilberry,raw,06.502,same
 cranberry,raw,06.765,same
 dried-cranberry,dried,06.228,same
 red-currant,raw,06.512,same
@@ -312,7 +312,7 @@ egg-white,raw,02.002,same
 milk,as-sold,01.291,same
 condensed-milk,as-sold,10.147,same
 heavy-cream,as-sold,01.015,same
-sour-cream,as-sold,01.086,same
+sour-cream,as-sold,01.086,close
 creme-fraiche,as-sold,01.089,same
 yogurt,as-sold,01.011,same
 quark,as-sold,01.036,same
@@ -344,7 +344,7 @@ vanilla-ice-cream,as-sold,01.018,same
 bean,cooked,06.251,close
 bean,raw,06.084,close
 black-bean,as-sold,06.132,same
-lima-bean,raw,06.179,same
+lima-bean,dried,06.179,same
 black-eyed-pea,raw,06.191,same
 red-lentil,raw,06.184,same
 red-lentil,tinned,06.131,same
@@ -423,7 +423,7 @@ croissant,as-sold,05.312,same
 rusk,as-sold,05.073,same
 bread-roll,as-sold,05.063,close
 sponge-cake,as-sold,05.111,same
-waffle,dried,05.349,same
+waffle,as-sold,05.349,same
 granola,as-sold,05.483,same
 wheat-biscuits,as-sold,05.244,same
 almond,as-sold,06.107,same
@@ -479,7 +479,6 @@ remoulade,as-sold,08.013,same
 caesar-dressing,as-sold,08.257,same
 tzatziki,as-sold,06.673,same
 red-pesto,as-sold,06.269,same
-stock-cube,as-sold,10.100,close
 caster-sugar,as-sold,09.002,same
 brown-sugar,as-sold,09.001,same
 vanilla-sugar,as-sold,09.108,same

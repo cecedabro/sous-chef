@@ -38,14 +38,17 @@ def add_nutrition(db, foods, alias, group, log):
     log['links thrown away'] = dropped
 
 
+SPOONS = ('decilitre', 'tablespoon', 'teaspoon')                    # these may come from the closest food; what one piece weighs may not
+
+
 def add_portions(db, foods):
     """What one piece or a decilitre weighs. European tables first; the American one fills the holes."""
     by, order = {f.code: f for some in foods.values() for f in some}, {t: n for n, t in enumerate(foods)}
     wrong = {(r['ingredient'], r['unit'], r['grams']) for r in link.read(LINKS/'never-weights.csv')}
-    links = db.execute("SELECT ingredient_id, state, code, source_id, how FROM nutrition_link JOIN nutrition_food USING (code) WHERE match = 'same'").fetchall()
-    for i, state, code, source, how in sorted(links, key=lambda r: (r[0], order[r[3]], r[1] != 'raw', r[1] != 'as-sold', r[1], r[4], r[2])):
+    links = db.execute("SELECT ingredient_id, state, code, source_id, how, match FROM nutrition_link JOIN nutrition_food USING (code)").fetchall()
+    for i, state, code, source, how, match in sorted(links, key=lambda r: (r[0], r[5] != 'same', order[r[3]], r[1] != 'raw', r[1] != 'as-sold', r[1], r[4], r[2])):
         if state in ('raw', 'as-sold', 'dried', 'tinned'):
-            db.executemany('INSERT OR IGNORE INTO portion VALUES (?,?,?,?)', [(i, unit, g, code) for unit, g in by[code].weighs.items() if (state == 'tinned') == unit.startswith('can') and not {(i, unit, ''), (i, unit, f'{g:g}')} & wrong])
+            db.executemany('INSERT OR IGNORE INTO portion VALUES (?,?,?,?)', [(i, unit, g, code) for unit, g in by[code].weighs.items() if (state == 'tinned') == unit.startswith('can') and (match == 'same' or unit in SPOONS) and not {(i, unit, ''), (i, unit, f'{g:g}')} & wrong])
 
 
 def add_footprints(db, alias):

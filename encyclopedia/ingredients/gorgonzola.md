@@ -8,7 +8,7 @@ Pungent Italian blue cheese made from unskimmed cow's milk. [Wikipedia](https://
 
 ## What it weighs
 
-decilitre crumbled: about 57.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, blue").
+decilitre crumbled: about 57.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, blue"); decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
 
 ## Diet
 

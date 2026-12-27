@@ -22,34 +22,33 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Breadfruit)
 
 ## Nutrition per 100 g
 
-Breadfruit, raw (raw; same food).
+Breadfruit raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.07 g |
-| Fat | 0.23 g |
-| Saturated fat | 0.048 g |
-| Carbohydrate | 22.2 g |
-| Sugars | 11 g |
-| Fibre | 4.9 g |
-| Salt | 0.005 g |
-| Calcium | 17 mg |
-| Iron | 0.54 mg |
+| Energy | 100 kcal |
+| Protein | 1.3 g |
+| Fat | 0.3 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 22.529 g |
+| Sugars | 2.9 g |
+| Fibre | 0.9 g |
+| Salt | 0.02 g |
+| Calcium | 28.75 mg |
+| Iron | 0.55 mg |
 | Magnesium | 25 mg |
-| Potassium | 490 mg |
-| Zinc | 0.12 mg |
-| Vitamin A | 0 µg |
-| Vitamin B1 (thiamin) | 0.11 mg |
-| Vitamin B2 (riboflavin) | 0.03 mg |
-| Vitamin B3 (niacin) | 0.9 mg |
-| Vitamin B6 | 0.1 mg |
+| Potassium | 318.556 mg |
+| Zinc | 0.133 mg |
+| Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.235 mg |
+| Vitamin B2 (riboflavin) | 0.085 mg |
+| Vitamin B3 (niacin) | 1.525 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 29 mg |
+| Vitamin C | 21 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 0.1 mg |
-| Vitamin K1 | 0.5 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 54500. A nutrient that is not listed is not known.
+Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F523100. A nutrient that is not listed is not known.
 
 ## Footprint
 

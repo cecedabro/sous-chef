@@ -24,12 +24,10 @@ beef-shank,raw,955,Beef shank raw
 beetroot,as-sold,294,Beetroot
 bell-pepper,cooked,6442,Bell pepper grilled
 bilberry,as-sold,555,Bilberries (European blueberries)
-black-cardamom,as-sold,7195,Cardamom black
 black-pudding,as-sold,1430,Black pudding 10% fat
 blackberry,as-sold,554,Blackberries
 blackcurrant,as-sold,586,Black currant
 blue-cheese,as-sold,102,Blue cheese 43% fat
-blueberry,dried,601,Blueberries dried
 bok-choy,as-sold,7192,Pak choi
 bolognese-sauce,as-sold,5756,Bolognese sauce
 brazil-nut,as-sold,1568,Brazil nuts
@@ -137,7 +135,6 @@ golden-syrup,as-sold,1894,Golden syrup
 goose,raw,1158,Goose raw
 gooseberry,as-sold,566,Gooseberries
 grape,as-sold,587,Grapes
-grape-leaf,as-sold,7029,Grape leaves
 grapefruit,as-sold,521,Grapefruit
 grapeseed-oil,as-sold,33,Grapeseed oil
 green-bean,as-sold,331,Green beans
@@ -344,4 +341,3 @@ white-currant,as-sold,4589,White currant
 wild-boar,raw,5049,Wild boar fillet raw
 wild-rice,dried,817,Wild rice dried
 yellow-bell-pepper,as-sold,381,Bell pepper yellow
-yogurt,as-sold,6113,Yoghurt plain 10% fat

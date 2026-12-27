@@ -27,10 +27,10 @@ Counted in our own 463 open recipes, so this shows what those cooks do, not a wh
 - [pepperoni](../ingredients/pepperoni.md): in 5 recipes, 6 times as often as in all recipes
 - [cream of chicken soup](../ingredients/cream-of-chicken-soup.md): in 4 recipes, 5 times as often as in all recipes
 - [bourbon](../ingredients/bourbon.md): in 4 recipes, 5 times as often as in all recipes
-- [turkey](../ingredients/turkey.md): in 6 recipes, 5 times as often as in all recipes
 - [adobo sauce](../ingredients/adobo-sauce.md): in 6 recipes, 5 times as often as in all recipes
 - [cooking spray](../ingredients/cooking-spray.md): in 10 recipes, 5 times as often as in all recipes
 - [beef chuck](../ingredients/beef-chuck.md): in 5 recipes, 5 times as often as in all recipes
+- [flour tortilla](../ingredients/flour-tortilla.md): in 8 recipes, 5 times as often as in all recipes
 
 ## Flavours that return in threes
 

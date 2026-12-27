@@ -24,7 +24,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Peas, green, split, mature seeds, raw (raw; same food).
+Peas, green, split, mature seeds, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|

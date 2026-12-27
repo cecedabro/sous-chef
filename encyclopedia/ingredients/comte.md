@@ -6,6 +6,10 @@
 
 French cheese. [Wikipedia](https://en.wikipedia.org/wiki/Comté_cheese) · [Nederlands](https://nl.wikipedia.org/wiki/Comté_%28kaas%29) · [Wikidata Q249310](https://www.wikidata.org/wiki/Q249310)
 
+## What it weighs
+
+decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

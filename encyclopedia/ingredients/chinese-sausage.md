@@ -6,6 +6,10 @@
 
 One of many different types of sausages originating from China. [Wikipedia](https://en.wikipedia.org/wiki/Chinese_sausage) · [Wikidata Q2566922](https://www.wikidata.org/wiki/Q2566922)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))

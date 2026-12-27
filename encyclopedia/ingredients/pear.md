@@ -8,7 +8,7 @@ Genus of plants. Latin: *Pyrus*. [Wikipedia](https://en.wikipedia.org/wiki/Pear)
 
 ## What it weighs
 
-piece (large): about 205 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pear, imported, raw"); piece (small): about 145 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pear, imported, raw"); decilitre cubes: about 68 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pears, raw"); piece small: about 148 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pears, raw"); piece medium: about 178 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pears, raw"); piece large: about 230 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pears, raw").
+piece large: about 205 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pear, imported, raw"); piece small: about 145 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pear, imported, raw"); decilitre cubes: about 68 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pears, raw"); piece medium: about 178 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pears, raw").
 
 ## Diet
 

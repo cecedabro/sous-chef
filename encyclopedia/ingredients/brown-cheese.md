@@ -8,7 +8,7 @@ Norwegian cheese. [Wikipedia](https://en.wikipedia.org/wiki/Brunost) · [Nederla
 
 ## What it weighs
 
-slice: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, whey, unspecified").
+slice: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, whey, unspecified"); decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
 
 ## Diet
 

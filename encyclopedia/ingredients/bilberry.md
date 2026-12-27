@@ -6,6 +6,10 @@
 
 Mostly dark blue and edible fruit from genus Vaccinium. [Wikipedia](https://en.wikipedia.org/wiki/Bilberry) · [Wikidata Q60708120](https://www.wikidata.org/wiki/Q60708120)
 
+## What it weighs
+
+decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Blueberries, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -24,35 +28,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bilberry), 
 
 ## Nutrition per 100 g
 
-Blueberries, wild, raw (Alaska Native) (raw; same food).
+Blueberries, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 61 kcal |
-| Protein | 1.22 g |
-| Fat | 0.76 g |
-| Carbohydrate | below 9.71 g |
-| Sugars | 6.46 g |
-| Fibre | 2.6 g |
-| Salt | below 0.015 g |
-| Calcium | 13 mg |
-| Iron | 0.37 mg |
-| Magnesium | 7 mg |
-| Potassium | 75 mg |
-| Zinc | 0.2 mg |
-| Vitamin A | below 11.5 µg |
-| Vitamin B1 (thiamin) | 0.067 mg |
-| Vitamin B2 (riboflavin) | 0.414 mg |
-| Vitamin B3 (niacin) | 0.597 mg |
-| Vitamin B6 | 0.026 mg |
-| Folate (vitamin B11) | 33 µg |
+| Energy | 51 kcal |
+| Protein | 1 g |
+| Fat | 0.9 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 7.5 g |
+| Sugars | 7.5 g |
+| Fibre | 5 g |
+| Salt | 0 g |
+| Calcium | 29 mg |
+| Iron | 0.4 mg |
+| Magnesium | 11 mg |
+| Potassium | 122 mg |
+| Zinc | 0.3 mg |
+| Iodine | 1 µg |
+| Selenium | 0 µg |
+| Vitamin A | 16 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.7 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 31 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 18.3 mg |
+| Vitamin C | 12 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 1.69 mg |
-| Vitamin K1 | 17.2 µg |
+| Vitamin E | 2 mg |
 
-Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 167640. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.502. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

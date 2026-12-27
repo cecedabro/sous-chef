@@ -6,6 +6,10 @@
 
 Genus of mammals in the family Leporidae. Latin: *Lepus*. [Wikipedia](https://en.wikipedia.org/wiki/Hare) · [Nederlands](https://nl.wikipedia.org/wiki/Echte_hazen) · [Wikidata Q46076](https://www.wikidata.org/wiki/Q46076)
 
+## Diet
+
+vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))

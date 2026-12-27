@@ -8,7 +8,7 @@ The richest of our ingredients per 100 g, herbs, spices and baking goods left ou
 
 ## Fibre
 
-[psyllium husk](../ingredients/psyllium-husk.md) (78 g), [wheat bran](../ingredients/wheat-bran.md) (45.1 g), [chia seed](../ingredients/chia-seed.md) (40.23 g), [carob powder](../ingredients/carob-powder.md) (39.8 g), [sea lettuce](../ingredients/sea-lettuce.md) (33.5 g), [dulse](../ingredients/dulse.md) (29.2 g), [dried red chili](../ingredients/dried-red-chili.md) (28.7 g), [flax seed](../ingredients/flax-seed.md) (26.9 g), [pasilla chile](../ingredients/pasilla-chile.md) (26.8 g), [winged bean](../ingredients/winged-bean.md) (25.9 g), [split pea](../ingredients/split-pea.md) (25.5 g), [coconut flour](../ingredients/coconut-flour.md) (25 g)
+[psyllium husk](../ingredients/psyllium-husk.md) (78 g), [wheat bran](../ingredients/wheat-bran.md) (45.1 g), [chia seed](../ingredients/chia-seed.md) (40.23 g), [carob powder](../ingredients/carob-powder.md) (39.8 g), [dried shiitake](../ingredients/dried-shiitake.md) (38.09 g), [dried porcini](../ingredients/dried-porcini.md) (35.093 g), [sea lettuce](../ingredients/sea-lettuce.md) (33.5 g), [dulse](../ingredients/dulse.md) (29.2 g), [dried red chili](../ingredients/dried-red-chili.md) (28.7 g), [flax seed](../ingredients/flax-seed.md) (26.9 g), [pasilla chile](../ingredients/pasilla-chile.md) (26.8 g), [winged bean](../ingredients/winged-bean.md) (25.9 g)
 
 ## Iron
 
@@ -24,7 +24,7 @@ The richest of our ingredients per 100 g, herbs, spices and baking goods left ou
 
 ## Zinc
 
-[oyster](../ingredients/oyster.md) (22.5 mg), [wheat germ](../ingredients/wheat-germ.md) (14 mg), [hemp seed](../ingredients/hemp-seed.md) (9.9 mg), [wheat bran](../ingredients/wheat-bran.md) (9.2 mg), [crab](../ingredients/crab.md) (7.7 mg), [flank steak](../ingredients/flank-steak.md) (6.8 mg), [chicken heart](../ingredients/chicken-heart.md) (6.59 mg), [pumpkin seed](../ingredients/pumpkin-seed.md) (6.15039 mg), [rice bran](../ingredients/rice-bran.md) (6.04 mg), [elk](../ingredients/elk.md) (6 mg), [cashew](../ingredients/cashew.md) (5.78 mg), [pork liver](../ingredients/pork-liver.md) (5.76 mg)
+[oyster](../ingredients/oyster.md) (22.5 mg), [wheat germ](../ingredients/wheat-germ.md) (14 mg), [hemp seed](../ingredients/hemp-seed.md) (9.9 mg), [wheat bran](../ingredients/wheat-bran.md) (9.2 mg), [crab](../ingredients/crab.md) (7.7 mg), [dried shiitake](../ingredients/dried-shiitake.md) (6.94 mg), [flank steak](../ingredients/flank-steak.md) (6.8 mg), [chicken heart](../ingredients/chicken-heart.md) (6.59 mg), [pumpkin seed](../ingredients/pumpkin-seed.md) (6.15039 mg), [rice bran](../ingredients/rice-bran.md) (6.04 mg), [elk](../ingredients/elk.md) (6 mg), [cashew](../ingredients/cashew.md) (5.78 mg)
 
 ## Iodine
 
@@ -32,11 +32,11 @@ The richest of our ingredients per 100 g, herbs, spices and baking goods left ou
 
 ## Vitamin C
 
-[rose hip](../ingredients/rose-hip.md) (601 mg), [guacamole](../ingredients/guacamole.md) (359 mg), [stinging nettle](../ingredients/stinging-nettle.md) (333 mg), [green chili pepper](../ingredients/green-chili-pepper.md) (243 mg), [guava](../ingredients/guava.md) (228 mg), [blackcurrant](../ingredients/blackcurrant.md) (181 mg), [drumstick pod](../ingredients/drumstick-pod.md) (160 mg), [wild garlic](../ingredients/wild-garlic.md) (150 mg), [chili pepper](../ingredients/chili-pepper.md) (144 mg), [red chili pepper](../ingredients/red-chili-pepper.md) (144 mg), [thai chili](../ingredients/thai-chili.md) (143.7 mg), [orange zest](../ingredients/orange-zest.md) (136 mg)
+[rose hip](../ingredients/rose-hip.md) (601 mg), [guacamole](../ingredients/guacamole.md) (359 mg), [stinging nettle](../ingredients/stinging-nettle.md) (333 mg), [green chili pepper](../ingredients/green-chili-pepper.md) (243 mg), [guava](../ingredients/guava.md) (228 mg), [blackcurrant](../ingredients/blackcurrant.md) (181 mg), [drumstick pod](../ingredients/drumstick-pod.md) (160 mg), [wild garlic](../ingredients/wild-garlic.md) (150 mg), [chili pepper](../ingredients/chili-pepper.md) (144 mg), [red chili pepper](../ingredients/red-chili-pepper.md) (144 mg), [orange zest](../ingredients/orange-zest.md) (136 mg), [horseradish](../ingredients/horseradish.md) (134 mg)
 
 ## Folate (B9)
 
-[yeast extract](../ingredients/yeast-extract.md) (2620 µg), [calf liver](../ingredients/calf-liver.md) (1180 µg), [duck liver](../ingredients/duck-liver.md) (738 µg), [black eyed pea](../ingredients/black-eyed-pea.md) (633 µg), [moong dal](../ingredients/moong-dal.md) (625 µg), [adzuki bean](../ingredients/adzuki-bean.md) (622 µg), [borlotti bean](../ingredients/borlotti-bean.md) (604 µg), [chicken liver](../ingredients/chicken-liver.md) (588 µg), [chana dal](../ingredients/chana-dal.md) (557 µg), [beef liver](../ingredients/beef-liver.md) (529 µg), [pinto bean](../ingredients/pinto-bean.md) (525 µg), [lentil](../ingredients/lentil.md) (479 µg)
+[yeast extract](../ingredients/yeast-extract.md) (2620 µg), [calf liver](../ingredients/calf-liver.md) (1180 µg), [duck liver](../ingredients/duck-liver.md) (738 µg), [black eyed pea](../ingredients/black-eyed-pea.md) (633 µg), [moong dal](../ingredients/moong-dal.md) (625 µg), [adzuki bean](../ingredients/adzuki-bean.md) (622 µg), [borlotti bean](../ingredients/borlotti-bean.md) (604 µg), [chicken liver](../ingredients/chicken-liver.md) (588 µg), [chana dal](../ingredients/chana-dal.md) (557 µg), [beef liver](../ingredients/beef-liver.md) (529 µg), [pinto bean](../ingredients/pinto-bean.md) (525 µg), [great northern bean](../ingredients/great-northern-bean.md) (482 µg)
 
 ## Vitamin B12
 
@@ -44,7 +44,7 @@ The richest of our ingredients per 100 g, herbs, spices and baking goods left ou
 
 ## Vitamin D
 
-[cod liver](../ingredients/cod-liver.md) (100 µg), [smoked eel](../ingredients/smoked-eel.md) (48 µg), [anchovy paste](../ingredients/anchovy-paste.md) (31 µg), [maitake](../ingredients/maitake.md) (28.1 µg), [salmon roe](../ingredients/salmon-roe.md) (27 µg), [perch](../ingredients/perch.md) (21.4 µg), [tilapia](../ingredients/tilapia.md) (19.6 µg), [sprat](../ingredients/sprat.md) (18.7 µg), [malted milk powder](../ingredients/malted-milk-powder.md) (18.5 µg), [canned salmon](../ingredients/canned-salmon.md) (18.1 µg), [eel](../ingredients/eel.md) (16 µg), [sardine](../ingredients/sardine.md) (14 µg)
+[cod liver](../ingredients/cod-liver.md) (100 µg), [smoked eel](../ingredients/smoked-eel.md) (48 µg), [anchovy paste](../ingredients/anchovy-paste.md) (31 µg), [maitake](../ingredients/maitake.md) (28.1 µg), [salmon roe](../ingredients/salmon-roe.md) (27 µg), [perch](../ingredients/perch.md) (21.4 µg), [tilapia](../ingredients/tilapia.md) (19.6 µg), [sprat](../ingredients/sprat.md) (18.7 µg), [malted milk powder](../ingredients/malted-milk-powder.md) (18.5 µg), [dried porcini](../ingredients/dried-porcini.md) (18.1 µg), [canned salmon](../ingredients/canned-salmon.md) (18.1 µg), [eel](../ingredients/eel.md) (16 µg)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

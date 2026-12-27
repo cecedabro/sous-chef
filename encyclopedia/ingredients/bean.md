@@ -6,6 +6,10 @@
 
 Seed of several plants in the legume family. [Wikipedia](https://en.wikipedia.org/wiki/Bean) · [Nederlands](https://nl.wikipedia.org/wiki/Boon) · [Wikidata Q379813](https://www.wikidata.org/wiki/Q379813)
 
+## What it weighs
+
+decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Beans, white, uncooked"); tablespoon: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Beans, white, uncooked").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

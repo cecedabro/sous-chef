@@ -6,6 +6,10 @@
 
 Dried, pulverized fruit of one or more varieties of chili pepper. [Wikipedia](https://en.wikipedia.org/wiki/Chili_powder) · [Nederlands](https://nl.wikipedia.org/wiki/Chilipoeder) · [Wikidata Q1072946](https://www.wikidata.org/wiki/Q1072946)
 
+## What it weighs
+
+decilitre: about 54.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, chili powder").
+
 ## Goes with
 
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 4 of our 77 recipes with chile powder have it, 31.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
@@ -52,33 +56,37 @@ Dried, pulverized fruit of one or more varieties of chili pepper. [Wikipedia](ht
 
 ## Nutrition per 100 g
 
-Chilli powder (as-sold; same food).
+Spices, chili powder (dried; the closest food in the table).
 
 | What | Amount |
 |---|---|
-| Protein | 13.5 g |
-| Fat | 14.3 g |
-| Saturated fat | 2.46 g |
-| Sugars | 7.2 g |
+| Energy | 282 kcal |
+| Protein | 13.46 g |
+| Fat | 14.28 g |
+| Saturated fat | 2.462 g |
+| Carbohydrate | below 14.9 g |
+| Sugars | 7.19 g |
 | Fibre | 34.8 g |
-| Salt | below 10 g |
+| Salt | below 7.1675 g |
 | Calcium | 330 mg |
 | Iron | 17.3 mg |
 | Magnesium | 149 mg |
 | Potassium | 1950 mg |
 | Zinc | 4.3 mg |
-| Vitamin A | 2965 µg |
+| Selenium | 20.4 µg |
+| Vitamin A | below 2965 µg |
 | Vitamin B1 (thiamin) | 0.25 mg |
 | Vitamin B2 (riboflavin) | 0.94 mg |
 | Vitamin B3 (niacin) | 11.6 mg |
-| Vitamin B6 | 2.1 mg |
+| Vitamin B6 | 2.094 mg |
 | Folate (vitamin B11) | 28 µg |
 | Vitamin B12 | 0 µg |
-| Vitamin C | 1 mg |
+| Vitamin C | 0.7 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 38.14 mg |
 | Vitamin K1 | 105.7 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-873. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171319. A nutrient that is not listed is not known.
 
 ## Recipes (77)
 

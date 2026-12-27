@@ -32,7 +32,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[cumin](../ingredients/cumin.md)**: 10 of our 23 recipes with black bean have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 23 recipes with black bean have it, 5.8 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 23 recipes with black bean have it, 4.7 times as often as by chance
-- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[great northern bean](../ingredients/great-northern-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[black eyed pea](../ingredients/black-eyed-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes

@@ -6,6 +6,10 @@
 
 Yellow or white, creamy or solid food made from the pressed curds of milk. [Wikipedia](https://en.wikipedia.org/wiki/Cheese) · [Nederlands](https://nl.wikipedia.org/wiki/Kaas) · [Wikidata Q10943](https://www.wikidata.org/wiki/Q10943)
 
+## What it weighs
+
+decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

@@ -47,22 +47,25 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Vinegar, cider (as-sold; same food).
+Vinegar, apple cider (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 0 g |
+| Energy | 4 kcal |
+| Protein | 0.4 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | 0.93 g |
-| Sugars | 0.4 g |
+| Carbohydrate | 0.6 g |
+| Sugars | 0.6 g |
 | Fibre | 0 g |
-| Salt | 0.013 g |
-| Calcium | 7 mg |
+| Salt | 0 g |
+| Calcium | 9 mg |
 | Iron | 0.2 mg |
-| Magnesium | 5 mg |
-| Potassium | 73 mg |
-| Zinc | 0.04 mg |
+| Magnesium | 3 mg |
+| Potassium | 17 mg |
+| Zinc | 0.1 mg |
+| Iodine | 0 µg |
+| Selenium | 0 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
@@ -73,9 +76,8 @@ Vinegar, cider (as-sold; same food).
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin K1 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11090. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.178. A nutrient that is not listed is not known.
 
 ## Footprint
 

@@ -8,7 +8,7 @@ Species of plant, use Q961769 for the fruit. Latin: *Persea americana*. [Wikiped
 
 ## What it weighs
 
-piece (large): about 220 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Avocado, raw"); piece (small): about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Avocado, raw"); decilitre cubes: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Avocados, raw, all commercial varieties"); decilitre sliced: about 61.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Avocados, raw, all commercial varieties").
+piece large: about 220 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Avocado, raw"); piece small: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Avocado, raw"); decilitre cubes: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Avocados, raw, all commercial varieties"); decilitre sliced: about 61.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Avocados, raw, all commercial varieties").
 
 ## Diet
 
