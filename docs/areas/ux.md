@@ -31,13 +31,13 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 
 | # | What | State |
 |---|---|---|
-| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, first for the kitchen, later the same one on Cook | Busy: mock-up round 7, three ways to choose from |
+| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, first for the kitchen, later the same one on Cook | Busy: round 7 seen, [plan for round 8](#plan-for-the-filter-round-8) waits for his yes |
 | 2 | **A kitchen that feels real** (5, 7): fridge, freezer, pantry, spice rack with the food in them, your food first, ideas at the bottom | After 1. Mock-up first |
 | 3 | Timer that covers the Ingredients button (12), tables that break words on a phone (13) | Done, in the pull request of this chat |
 | 4 | Smooth (14): pages loaded ahead, soft changes | Nothing needed first |
 | 5 | Me: "I must not have" without the long list (3), no save button (4) | Mock-up first |
-| 6 | Cook: the filter of 1 with cuisine, at home, time, effort, diet, tools (8, 10) | Needs engine: tools, effort, filters |
-| 7 | Cook: the map (9) | Needs engine: numbers for the map |
+| 6 | Cook: the filter of 1 with cuisine, at home, time, effort, diet, tools (8, 10) | Engine has tools, effort and filters since pull request 2. The rest is in the plan below |
+| 7 | Cook: the map (9) | The numbers are there. Thinking about it comes later, the button is in the filter |
 | 8 | Me: weekly goals that fill themselves in (2). Recipe: share of your week (11) | Needs engine: weekly goals |
 
 ## What Cédric said
@@ -46,9 +46,35 @@ Newest on top, short and close to his words. Feedback on a mock-up also gets one
 
 | Date | About | What he said |
 |---|---|---|
+| 2026-12-27 | Mock-up round 7, in general | "I don't really like it." Keep the smooth animations, "that's great". It is a big list of items and nothing more, "sad", but the kitchen comes later. The row of words for the places is fine for now |
+| 2026-12-27 | Round 7, the filter box | It comes from the top, not from below. Great looking, clear, in theme, "not random AI slop". Big sections, each its own box that opens; never all options at once. Different functions get different controls: a switch is a switch, a tick is a tick. The buttons are too big and too in your face |
+| 2026-12-27 | Round 7, the kitchen | "Under the name" becomes a list of boxes to tick: date added, amount, last used, days until spoiled. The order follows one of those. "By place" says nothing |
+| 2026-12-27 | Round 7, Cook | Any, all in stock and buy up to 3 are solid, but is this the place? "Duration" with a slider and a box you can type in. Diet comes from the profile, visible, and can be changed here |
+| 2026-12-27 | Round 7, cuisine | More than one. All by default, or from the profile. Layers that open: continent, then Greek or Indian, then regional ones like Scottish or from the Pyrenees, and Mediterranean has a place too. A map button next to it, a heat map to choose a region with |
+| 2026-12-27 | Round 7, new sections | Nutrients per serving with a minimum. Allergies and preferences, from the profile and changeable, also for "I do not like tomatoes" |
+| 2026-12-27 | How we work | The filter is made hand in hand with the engine chat, which knows what data there is |
 | 2026-12-27 | Mock-up round 6 | "It didn't feel like a real kitchen, and the rounded crop with glow just doesn't fit the aesthetic" |
 | 2026-12-27 | What comes first | Most important is how we build in the filter: "good looking, functional, smooth" |
 | 2026-12-27 | How we work | Keep a list of what is left, start with the first item, and write feedback in one sensible place, not scattered over the repo |
+
+## Plan for the filter, round 8
+
+**Proposed, waits for his yes.** One panel that comes down from the top, the same on Kitchen and Cook, with other sections in it. Closed, each section is one line with its choice behind it, so the closed panel is also the summary. One section open at a time. Results change at once, with the animation of round 7.
+
+| Section | Control | What the data can do today (counted on 4,267 recipes) |
+|---|---|---|
+| Kitchen: show with each item | Tick boxes: days until spoiled, amount, date added, last used. One of them, or the name, is the order | First two: ready. Added and last used: the log has it, engine makes the function |
+| Cook: at home | A small switch outside the panel: any, all in stock, buy up to 3 | Ready |
+| Cook: duration | Slider with a box to type in. The end of the slider is "no limit" | 1,788 have a time |
+| Cook: diet | One line, "from your profile", to change for now or for good | Ready. No meat fits 1,285 for sure and is unknown for 1,334; vegetarian 535 and 1,776; vegan 133 and 640 |
+| Cook: cuisine | A tree with ticks: continent, region, cuisine, regional kitchen. Groups over borders, such as Mediterranean, apart. A map button | 2,159 name a cuisine, 105 cuisines have a dish. Continent and region: ready. Regional: almost only Scottish. Groups: not there. The filter takes one cuisine now, must take more |
+| Cook: nutrition per serving | A line for each wish: nutrient, at least or at most, a number. "+ Add" for more | 694 have numbers we dare to show |
+| Cook: allergies and preferences | Allergies from the profile; "I do not like" with a search field | Allergies: ready, a draft. Dislikes: not kept anywhere yet |
+| Cook: effort and tools | Ticks | Ready |
+
+Two rules for all sections: what comes from the profile says so, and a change here is only for now, unless you press "make this my standard". Every section can say how many dishes it hides because we do not know.
+
+Needs, to ask after his yes. **Engine:** more cuisines at once, groups and layers of cuisines, a nutrition filter, dislikes, date added and last used. **Sources:** the list of regional kitchens and groups over borders, with a source, and which recipes belong to them. **Main:** nothing yet.
 
 ## Decisions
 
@@ -57,3 +83,5 @@ Newest on top, short and close to his words. Feedback on a mock-up also gets one
 | U1 | 2026-12-27 | No rounded cut-outs and no glow around the food pictures | Agreed |
 | U2 | 2026-12-27 | The filter comes first, then the look of the kitchen | Agreed |
 | U3 | 2026-12-27 | The list and the feedback of this chat live in this file, nowhere else | Proposed |
+| U4 | 2026-12-27 | The filter comes from the top of the screen and has sections that open one by one | Agreed |
+| U5 | 2026-12-27 | Changes in a list stay animated, like in round 7 | Agreed |

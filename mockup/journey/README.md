@@ -45,7 +45,7 @@ Cédric chose Dutch master as the only look. [Clickable](06-feedback-one-look/in
 
 ## 7. The filter (27 December 2026)
 
-One filter for the kitchen and for Cook, drawn in three ways to choose from: [clickable](07-the-filter/index.html). Tabs with a sheet, a sentence with words you tap, and a row that opens. Every choice says how many things are left. The food pictures are whole now, side by side, so their tables make one shelf. The kitchen itself is the next round. **Cédric:** not seen yet.
+One filter for the kitchen and for Cook, drawn in three ways to choose from: [clickable](07-the-filter/index.html). Tabs with a sheet, a sentence with words you tap, and a row that opens. Every choice says how many things are left. The food pictures are whole now, side by side, so their tables make one shelf. The kitchen itself is the next round. **Cédric:** "I don't really like it", but keep the smooth animations. The filter must come from the top, in sections that open, with other controls for other functions. All his points: [the guide of UX](../../docs/areas/ux.md#what-cédric-said).
 
 ![Tabs](07-the-filter/01-tabs.png)
 ![Tabs, the sheet](07-the-filter/02-tabs-sheet.png)
