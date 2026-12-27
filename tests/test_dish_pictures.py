@@ -20,12 +20,13 @@ GOOD = {'foods': ['stew'], 'seen': ['clear', 'clear'], 'strange': [], 'people': 
 class Pretend(BaseHTTPRequestHandler):
     answers, asked = [], []
     blind, fits = {'details': 'brown', 'what': 'a stew', 'real': True}, {'fits': 'yes'}
+    made = {'made': 'a stew', 'visible': ['stew']}
     ours = {'not_ours': [], 'forgotten': [], 'finished': True, 'looks': 'A brown stew in a bowl.', 'must': ['stew', 'bowl']}
     def do_POST(self):
         form = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
         asks = form['response_format']['json_schema']['schema']['properties']
-        a = Pretend.blind if 'real' in asks else Pretend.fits if 'fits' in asks else Pretend.ours if 'not_ours' in asks else Pretend.answers.pop(0)
-        if a not in (Pretend.blind, Pretend.fits, Pretend.ours): Pretend.asked.append(form)
+        a = Pretend.blind if 'real' in asks else Pretend.fits if 'fits' in asks else Pretend.ours if 'not_ours' in asks else Pretend.made if 'made' in asks else Pretend.answers.pop(0)
+        if a not in (Pretend.blind, Pretend.fits, Pretend.ours, Pretend.made): Pretend.asked.append(form)
         self.send_response(a if isinstance(a, int) else 200)
         self.send_header('Retry-After', '0')
         self.end_headers()
