@@ -87,7 +87,7 @@ C worked out, with [a look for each kind of button](../../docs/areas/ux.md#a-loo
 
 ## 11. The quiet cabinet (27 December 2026)
 
-Round 10 without wood: [clickable](11-the-quiet-cabinet/index.html). The filter button has a sign and sits below the row; the profile is at the top right. Facts about the food are on the picture and below the name, apart from each other. Sliders all start at "any" on the left. Micros have a list: 15, 50 or 100% of the daily goal, or more. Only what changes is redrawn, so ticks, blocks and lists move softly. **Cédric:** not seen yet.
+Round 10 without wood: [clickable](11-the-quiet-cabinet/index.html). The filter button has a sign and sits below the row; the profile is at the top right. Facts about the food are on the picture and below the name, apart from each other. Sliders all start at "any" on the left. Micros have a list: 15, 50 or 100% of the daily goal, or more. Only what changes is redrawn, so ticks, blocks and lists move softly. **Cédric:** this is the first version of the filter.
 
 ![The kitchen](11-the-quiet-cabinet/01-kitchen.png)
 ![Show with each](11-the-quiet-cabinet/02-kitchen-show.png)

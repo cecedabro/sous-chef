@@ -31,7 +31,7 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 
 | # | What | State |
 |---|---|---|
-| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, first for the kitchen, later the same one on Cook | Busy: [mock-up round 11](../../mockup/journey/11-the-quiet-cabinet/index.html), the cabinet without wood. Waits for his opinion |
+| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, first for the kitchen, later the same one on Cook | Busy: [mock-up round 11](../../mockup/journey/11-the-quiet-cabinet/index.html), the cabinet without wood, is version 1. The [list of what it needs](#what-version-1-of-the-filter-needs) is with the other chats |
 | 2 | **A kitchen that feels real** (5, 7): fridge, freezer, pantry, spice rack with the food in them, your food first, ideas at the bottom | After 1. Mock-up first |
 | 3 | Timer that covers the Ingredients button (12), tables that break words on a phone (13) | Done, in the pull request of this chat |
 | 4 | Smooth (14): pages loaded ahead, soft changes | Nothing needed first |
@@ -122,7 +122,56 @@ About the numbers in the nutrition part:
 - A whole daily goal in one serving is rare, so the list also has 15% and 50%. "100%" means at least 100, "over my goal" means more than 100: nearly the same.
 - Folate is not in the tables for most of the foods in this mock-up, so it is not in the list yet.
 
-Needs from the other chats, for Cédric to take along: own aims for macros in the profile (today it only keeps which official table he compares with), a place to keep own quick picks, and recipes filtered by part of the daily goal.
+## What version 1 of the filter needs
+
+Cédric chose [round 11](../../mockup/journey/11-the-quiet-cabinet/index.html) as the first version. Counted on 27 December 2026 on our 4,267 recipes. **1** = version 1 does not work without it, **2** = makes it much better, **3** = later.
+
+**Already there, thank you:** days left and amount in the kitchen; at home, time, effort, diet, tools and one cuisine in `app/logic/filters.py`; allergies in the kitchen settings; continent and region per cuisine.
+
+### Engine and data model
+
+| # | First | What | What the page needs back |
+|---|---|---|---|
+| D1 | 1 | Date added and last used for each thing in the kitchen. The log has the raw facts | Per item two dates, or "not yet". Only changing the amount is not "added" |
+| D2 | 1 | Nutrition per serving for a dish: energy, protein, carbohydrate, fat, fibre, and the vitamins and minerals | Per nutrient: amount, unit, part of the daily goal, and yes or no for "complete". Or unknown, with the reason |
+| D3 | 1 | A nutrition filter in `Wish`: at most or at least for energy and macros; for vitamins and minerals at least 15, 50 or 100% of the daily goal, or above it | Yes, no or unknown, like the other filters, with how many it hides. The page can choose to show the unknown ones too |
+| D4 | 1 | More cuisines at once, and a whole continent or region | A dish fits when one of them fits, with the number of dishes per cuisine, region and continent |
+| D5 | 1 | Allergies in `Wish` | The same three answers. Never "free from" |
+| D6 | 1 | "I do not like": ingredients to leave out, for now or always | A place to keep them, and a search by name |
+| D7 | 1 | Own quick picks: a name and a set of choices | Save, change, remove. A choice that no longer exists must not break it |
+| D8 | 1 | Own standard for energy and macros in the profile | The numbers the sliders start with. Empty = "any" |
+| D9 | 1 | How many dishes fit, while he moves a slider | Fast enough for each change. Now about 0.15 s on the Mac; not measured on the server |
+| D10 | 2 | More recipes with nutrition. Only 694 have numbers we dare to show. 2,641 do not say for how many people, and for 1,102 that is the only thing missing | An idea how to handle those, for example an estimate that says it is one. Not a silent guess |
+| D11 | 2 | Heavy ingredients without a weight: 1,889 recipes, for 365 the only problem. Most often flour, cheese, bacon, potato, chicken, butter, sugar, rice, beef, bread | Fewer of them |
+| D12 | 2 | More recipes with a time: 1,788 have one | A time from the steps, marked as an estimate |
+
+### Guidelines, sources and lineage
+
+| # | First | What | Why |
+|---|---|---|---|
+| D13 | 1 | Which daily goal belongs to "15% of goal" for iron, calcium, magnesium, zinc, potassium, selenium and vitamins A, C, D, E and B12 | The mock-up uses the EU food label numbers. S6 says D, E and selenium are no weekly goal. May they be in this list, with which number and which words? |
+| D14 | 1 | What to say at "over my goal", and for which nutrients there is an upper limit | More is not always better, and "over" must not look like advice |
+| D15 | 2 | Missing values in the food tables, for the foods that are used most. See below | One missing food makes the whole dish uncertain |
+| D16 | 2 | Weights for a cup, a piece or a slice of the foods in D11, from a source | Without a weight no nutrition |
+| D17 | 2 | A check of the allergens for the most used ingredients | They are still an unchecked draft, and this filter leans on them |
+| D18 | 3 | Cuisines over borders, such as Mediterranean, and regional kitchens, with a source and the recipes that belong to them | 105 cuisines have a dish, but regional is almost only Scottish. 2,108 recipes name no cuisine |
+
+For D15, of the 694 dishes with numbers, this many have a value for every food of 25 g or more per serving:
+
+| Nutrient | Complete | Missing most often in |
+|---|---|---|
+| Folate | 162 | onion, water, milk, flour, sugar, potato. Left out of the filter for now |
+| Selenium | 301 | flour, sugar, potato, tomato, chicken stock |
+| Vitamin D | 541 | tomato, butter, chicken stock |
+| Vitamin B12 | 574 | tomato, chicken, basmati rice |
+| Vitamin A | 597 | cheese, spaghetti, shrimp |
+| Vitamin C | 625 | chicken breast, cheese, basmati rice |
+| Iron | 628 | rice, chicken, leek |
+| Vitamin E, zinc | 629, 634 | basmati rice; butter |
+| Magnesium, potassium, calcium | 661, 669, 671 | basmati rice, self-raising flour |
+| Fibre, salt, protein, carbohydrate, fat | 677 to 694 | almost complete |
+
+Some gaps may be a real zero that the table leaves empty, such as B12 in a tomato or folate in water. Only fill in zero when a source says so.
 
 ## Plan for the filter, round 8
 
@@ -141,7 +190,7 @@ Needs from the other chats, for Cédric to take along: own aims for macros in th
 
 Two rules for all sections: what comes from the profile says so, and a change here is only for now, unless you press "make this my standard". Every section can say how many dishes it hides because we do not know.
 
-Needs, for Cédric to take to the other chats. **Engine:** more cuisines at once, groups and layers of cuisines, a nutrition filter, dislikes, date added and last used. **Sources:** the list of regional kitchens and groups over borders, with a source, and which recipes belong to them. **Main:** nothing yet.
+What it needs from the other chats: see [the list above](#what-version-1-of-the-filter-needs).
 
 ## Decisions
 
@@ -156,3 +205,4 @@ Needs, for Cédric to take to the other chats. **Engine:** more cuisines at once
 | U7 | 2026-12-27 | Every kind of button has its own look and colour, see the table above. Which ones exactly | Proposed |
 | U8 | 2026-12-27 | No wood or other texture for now. Only if the picture generator makes it | Agreed |
 | U9 | 2026-12-27 | The profile is at the top right, the filter button below the row of places or the switch | Agreed |
+| U10 | 2026-12-27 | Round 11 is the first version of the filter | Agreed |
