@@ -35,7 +35,7 @@ You decide what is true, and you can prove it. Every fact in the app leads back 
 
 | # | Date | Decision | Status |
 |---|---|---|---|
-| S1 | 2026-12-27 | Goals start from EFSA (EU). The Dutch numbers are next to them, as a second choice | Proposed: he asked for the EU guidelines, but the Dutch ones are newer for some nutrients |
+| S1 | 2026-12-27 | Goals start from EFSA (EU). The Dutch numbers are next to them, as a second choice | Agreed ("the EU numbers are good") |
 | S2 | 2026-12-27 | Protein is 0.83 g per kg. For strength training 1.6, only when you choose it, and shown as "advice for sport, not an official norm" | Proposed. The Health Council has no number for sport; the 1.6 is from the Voedingscentrum |
 | S3 | 2026-12-27 | Protein counts your own weight up to BMI 25, not above it | Proposed, our own choice. The official tables use a healthy weight too |
 | S4 | 2026-12-27 | No sex given: energy is the middle of the formula for men and women, shown with both ends. Other nutrients take the highest | Proposed, our own choice |
