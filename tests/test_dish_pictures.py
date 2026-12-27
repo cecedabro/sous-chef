@@ -20,11 +20,12 @@ GOOD = {'foods': ['stew'], 'seen': ['clear', 'clear'], 'strange': [], 'people': 
 class Pretend(BaseHTTPRequestHandler):
     answers, asked = [], []
     blind, fits = {'details': 'brown', 'what': 'a stew', 'real': True}, {'fits': 'yes'}
+    ours = {'not_ours': [], 'forgotten': [], 'finished': True, 'looks': 'A brown stew in a bowl.', 'must': ['stew', 'bowl']}
     def do_POST(self):
         form = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
         asks = form['response_format']['json_schema']['schema']['properties']
-        a = Pretend.blind if 'real' in asks else Pretend.fits if 'fits' in asks else Pretend.answers.pop(0)
-        if a not in (Pretend.blind, Pretend.fits): Pretend.asked.append(form)
+        a = Pretend.blind if 'real' in asks else Pretend.fits if 'fits' in asks else Pretend.ours if 'not_ours' in asks else Pretend.answers.pop(0)
+        if a not in (Pretend.blind, Pretend.fits, Pretend.ours): Pretend.asked.append(form)
         self.send_response(a if isinstance(a, int) else 200)
         self.send_header('Retry-After', '0')
         self.end_headers()
@@ -87,6 +88,12 @@ for line in open(sys.argv[2]): Image.new('RGB', (64, 64), 'brown').save(to/(line
         d.everything(self.f)
         self.assertFalse((self.f/'paintings').exists())
 
+    def test_a_dough_is_not_a_dish(self):
+        with mock.patch.object(Pretend, 'ours', {**Pretend.ours, 'finished': False}):
+            Pretend.answers = [LOOK]
+            d.look(self.f)
+        self.assertIsNone(d.read(self.f/'stew/look-1.json')['photo'])
+
     def test_the_script_decides(self):
         for change, good in (({}, True), ({'seen': ['clear', 'maybe']}, True), ({'seen': ['maybe', 'clear']}, False), ({'strange': ['a hand of soup']}, False),
                              ({'people': True}, False), ({'letters': True}, False), ({'dishes': 5}, False)):
@@ -94,7 +101,7 @@ for line in open(sys.argv[2]): Image.new('RGB', (64, 64), 'brown').save(to/(line
             self.assertEqual(d.judge(self.f/'stew/photo-1.jpg', ['stew', 'bowl'])['good'], good, change)
 
     def test_what_it_sees_without_a_hint_counts(self):
-        for name, value in (('blind', {**Pretend.blind, 'real': False}), ('fits', {'fits': 'no'})):
+        for name, value in (('blind', {**Pretend.blind, 'real': False}), ('fits', {'fits': 'partly'})):
             with mock.patch.object(Pretend, name, value):
                 Pretend.answers = [GOOD]
                 self.assertFalse(d.judge(self.f/'stew/photo-1.jpg', ['stew', 'bowl'])['good'], name)
