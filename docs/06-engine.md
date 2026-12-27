@@ -371,7 +371,7 @@ One model: a filter is a field in `Wish` and a method with `@filter` above it, t
 | allergies | we found nothing. That is no proof and never "free from": the allergen lists are an unchecked draft, and the reason says so | one line that we do not fully understand |
 | without | no line names it, or something made from it | one line that we do not understand at all |
 
-**Quick picks** keep only what differs from Me. Allergies and tools always come from Me, so an old quick pick cannot hide a new allergy. A choice that no longer exists is left out and named.
+**Quick picks** keep only the filters you ticked, or else what differs from Me; the other filters stay as they are on the screen. Allergies and tools always come from Me, so an old quick pick cannot hide a new allergy. A choice that no longer exists is left out and named.
 
 ### Map
 

@@ -92,18 +92,20 @@ class Filters:
                  'allergies': self.finder.all_allergens, 'without': self.k.names.keys()}
         return [(name, x) for name, some in known.items() for x in getattr(wish, name) if x not in some]
 
-    # ---- quick picks: only what differs from Me is kept
-    def choices(self, wish, mine):
-        """What to keep of this wish: {filter: value}, for Kitchen.save_pick. Never allergies or tools; those always come from Me."""
+    # ---- quick picks
+    def choices(self, wish, mine, only=None):
+        """What to keep of this wish: {filter: value}, for Kitchen.save_pick. Never allergies or tools; those always come from Me.
+
+        only: the filters he ticked, kept also when they are the same as in Me. Not said: everything that differs from Me."""
         me = self.standard(mine)
-        out = {f.name: getattr(wish, f.name) for f in dataclasses.fields(Wish) if f.name not in FROM_ME and getattr(wish, f.name) != getattr(me, f.name)}
+        out = {f.name: getattr(wish, f.name) for f in dataclasses.fields(Wish) if f.name not in FROM_ME and (getattr(wish, f.name) != getattr(me, f.name) if only is None else f.name in only)}
         if 'without' in out:
             out['without'] = tuple(i for i in wish.without if i not in me.without)
         return {name: list(x) if isinstance(x, tuple) else x for name, x in out.items() if x or name != 'without'}
 
-    def pick(self, choices, mine):
-        """-> Picked: the choices of a quick pick on top of what is in Me now. What no longer exists is left out, and named."""
-        me, good, gone = self.standard(mine), {}, []
+    def pick(self, choices, mine, now=None):
+        """-> Picked: the choices of a quick pick on top of now, the wish on the screen, or else of Me. What no longer exists is left out, and named."""
+        base, good, gone = now or self.standard(mine), {}, []
         for name, x in choices.items():
             if name not in ALL or name in FROM_ME:
                 gone.append(name)
@@ -116,8 +118,8 @@ class Filters:
                 except (ValueError, TypeError):
                     gone.append(f'{name}: {one}')
         if 'without' in good:
-            good['without'] = (*me.without, *good['without'])
-        return Picked(dataclasses.replace(me, **good), tuple(gone))
+            good['without'] = (*base.without, *good['without'])
+        return Picked(dataclasses.replace(base, **good), tuple(gone))
 
     def effort(self, recipe):
         """-> Effort with its level and reasons, or None when we cannot read the steps"""

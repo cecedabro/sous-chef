@@ -147,7 +147,14 @@ class QuickPicks(unittest.TestCase):
         kept = F.choices(wish, self.s)
         self.assertEqual(kept, {'cuisine': ['Asia'], 'minutes': 30, 'without': ['celery']})
         self.s.save_pick('Quick Asia', kept)
-        self.assertEqual(F.pick(self.s.picks()['Quick Asia'], self.s), Picked(wish, ()))
+        self.assertEqual(F.pick(self.s.picks()['Quick Asia']['choices'], self.s), Picked(wish, ()))
+
+    def test_only_what_he_ticked(self):
+        wish = F.standard(self.s, minutes=30, home='few')
+        kept = F.choices(wish, self.s, only=('minutes', 'diet', 'allergies'))
+        self.assertEqual(kept, {'minutes': 30, 'diet': 'no meat'})                  # diet: also when Me changes later
+        now = F.standard(self.s, home='all', minutes=90, allergies=())
+        self.assertEqual(F.pick(kept, self.s, now).wish, dataclasses.replace(now, minutes=30))
 
     def test_everything_is_a_choice_too(self):
         self.assertEqual(F.pick(F.choices(F.standard(self.s, diet=''), self.s), self.s).wish.diet, '')
@@ -155,7 +162,7 @@ class QuickPicks(unittest.TestCase):
     def test_a_new_allergy_holds_for_an_old_pick(self):
         self.s.save_pick('Old', F.choices(F.standard(self.s, minutes=30), self.s))
         self.s.set('allergies', ['nut'])
-        self.assertEqual(F.pick(self.s.picks()['Old'], self.s).wish.allergies, ('nut',))
+        self.assertEqual(F.pick(self.s.picks()['Old']['choices'], self.s).wish.allergies, ('nut',))
         self.assertEqual(F.pick({'allergies': []}, self.s).wish.allergies, ('nut',))
 
     def test_what_no_longer_exists_does_not_break_it(self):
@@ -167,10 +174,10 @@ class QuickPicks(unittest.TestCase):
         s = self.s
         s.save_pick('One', {'minutes': 20})
         s.save_pick('Two', {})
-        s.save_pick(' First  one ', {'minutes': 25}, old='One')
-        self.assertEqual(list(s.picks().items()), [('First one', {'minutes': 25}), ('Two', {})])
+        s.save_pick(' First  one ', {'minutes': 25}, 'salmon', old='One')
+        self.assertEqual(list(s.picks().items()), [('First one', {'choices': {'minutes': 25}, 'picture': 'salmon'}), ('Two', {'choices': {}, 'picture': None})])
         for wrong in (('', None), ('two', None), ('x' * 41, None), ('Three', 'never')):
-            self.assertRaises(ValueError, s.save_pick, wrong[0], {}, wrong[1])
+            self.assertRaises(ValueError, s.save_pick, wrong[0], {}, None, wrong[1])
         s.drop_pick('Two')
         self.assertEqual(list(s.picks()), ['First one'])
 

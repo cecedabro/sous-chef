@@ -51,5 +51,5 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | E9 | 2026-12-27 | "Added" starts again when a thing was gone, or was bought from the shopping list. "Last used" is a dish you logged since then; eating leftovers does not count | Proposed |
 | E10 | 2026-12-27 | An allergy filter hides a dish with one line that we do not fully understand. "I do not like" is milder: it only doubts a line that we do not understand at all | Proposed |
 | E11 | 2026-12-27 | "I do not like tomato" also leaves out what is made from it, and a dish where it is one of two choices | Proposed |
-| E12 | 2026-12-27 | A quick pick keeps only what differs from Me, and never allergies or tools. So a new allergy also holds for an old quick pick | Proposed |
+| E12 | 2026-12-27 | A quick pick keeps only what you ticked, or else what differs from Me, and never allergies or tools. So a new allergy also holds for an old quick pick | Proposed |
 | E13 | 2026-12-27 | Tonight leaves out what you do not like | Proposed |

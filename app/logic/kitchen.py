@@ -229,16 +229,17 @@ class Kitchen:
             if not all(x is None or 0 <= x <= PER_SERVING[n] for x in (least, most)) or None not in (least, most) and least > most: raise ValueError(f'{n}: from {least} to {most} cannot be right')
         self.set('per_serving', {n: x for n, x in {**self.get('per_serving', {}), **some}.items() if tuple(x) != (None, None)})
     def picks(self):
-        """Your own quick picks: {name: choices}, the oldest first. Filters.pick opens one"""
+        """Your own quick picks: {name: {choices, picture}}, the oldest first. Filters.pick opens the choices"""
         return self.get('picks', {})
-    def save_pick(self, name, choices, old=None):
-        """choices: from Filters.choices. old: the name it had, to change one; it keeps its place."""
+    def save_pick(self, name, choices, picture=None, old=None):
+        """choices: from Filters.choices. picture: an ingredient. old: the name it had, to change one; it keeps its place."""
         name, some = ' '.join(name.split()), self.picks()
         if not 0 < len(name) <= 40: raise ValueError('a name of 1 to 40 letters, please')
         taken = {n.lower(): n for n in some if n != old}
         if name.lower() in taken: raise ValueError(f'there is a quick pick {taken[name.lower()]} already')
         if old is not None and old not in some: raise ValueError(f'no quick pick {old}')
-        self.set('picks', {(name if n == old else n): (choices if n == old else x) for n, x in some.items()} if old is not None else {**some, name: choices})
+        new = dict(choices=choices, picture=picture)
+        self.set('picks', {(name if n == old else n): (new if n == old else x) for n, x in some.items()} if old is not None else {**some, name: new})
     def drop_pick(self, name): self.set('picks', {n: x for n, x in self.picks().items() if n != name})
 
     def get(self, key, default=None):
