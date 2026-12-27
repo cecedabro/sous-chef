@@ -10,6 +10,10 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | A question to the data | `engine/knowledge.py`, the only file in `engine/` with SQL |
 | Reading recipes, amounts, safety, taste | `engine/`: no AI, no web, no screen |
 | Search, tonight, goals, your kitchen, the AI helper | `app/logic/`: knows the user, but no HTML |
+| Which words name a kitchen tool, in English and Dutch | `knowledge/tools.yaml`, read by `engine/tools.py`. Check it by hand: `tools/sample_tools.py` |
+| When a dish is easy, some work or a project | `engine/effort.py`, the borders are on top |
+| A filter for dishes, and what it hides | `app/logic/filters.py` |
+| The country of a cuisine | `knowledge/cuisine-places.yaml` |
 | How the data is built from the sources | `pipeline/`, everything with `python3 -m pipeline` |
 
 ## Fixed
@@ -24,9 +28,9 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 
 | Point | What | Needs first |
 |---|---|---|
-| 10 | Tools for each recipe, read from its text by a script, with the sentence that proves it. Which ones you have | Nothing |
-| 8 | "Effort" in three steps, from the number of steps, techniques and time, with the reason. Filters for cuisine, time, diet, what you have | Nothing |
-| 9 | Dishes per cuisine for the map; 2,159 of 4,267 recipes name one | Nothing |
+| 10 | **Built:** tools for each recipe, with the sentence that proves it, and which ones you have. See [06-engine.md, section 11](../06-engine.md) | UX: the pages |
+| 8 | **Built:** effort in three steps with the reason, and filters for cuisine, what is at home, time, effort, diet and tools | UX: the pages |
+| 9 | **Built:** dishes per cuisine with country and region; 2,159 of 4,267 recipes name one | UX: the map |
 | 2 | Weekly profiles: filled in from body and lifestyle, changed by hand, saved under a name | Sources: the rules |
 | 11 | Share of the week for a recipe | Weekly profiles |
 
@@ -34,3 +38,11 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 
 | # | Date | Decision | Status |
 |---|---|---|---|
+| E1 | 2026-12-27 | A tool is needed, one of a few, or optional. "A wok or a pan" makes the wok optional, because everybody has a pan. The notes of a recipe are not read | Proposed |
+| E2 | 2026-12-27 | Pans, bowls, knives, a whisk and a sieve are no tools in our list: a list with a knife on it for every dish says nothing | Proposed |
+| E3 | 2026-12-27 | Effort gives 0 to 2 points each for steps, techniques and time. No time known gives no points and is said, so such a dish may be more work than it looks | Proposed |
+| E4 | 2026-12-27 | A filter shows only what surely fits, and counts apart what does not fit and what we do not know | Proposed |
+| E5 | 2026-12-27 | "All at home", "buy a few" and "buy more" are 0, at most 3 and at most 8 things to buy. A line we do not understand counts as a thing you may have to buy | Proposed |
+| E6 | 2026-12-27 | Tools are kept as yes or no for each tool. A tool that was never asked is not known, also one that we add later | Proposed |
+| E7 | 2026-12-27 | Tonight follows the standard diet and leaves out dishes that need a tool you said no to. Nothing changes until you fill them in | Proposed |
+| E8 | 2026-12-27 | Congolese and Korean light up two countries; Jewish is counted but has no country | Proposed |

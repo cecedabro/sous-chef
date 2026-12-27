@@ -317,6 +317,56 @@ Step C matters most. A model that only knows salmon proves little.
 | All ingredients first, or one evening first? | One evening first |
 | Which second dish for step C? | Bread: no pan, long waiting times, weights matter. The most different from salmon |
 
+## 11. Tools, effort, filters and the map
+
+Built on 27 December 2026, points 8, 9 and 10 of [the feedback](feedback/2026-12-27-1226.md). All by script, no AI.
+
+### Tools
+
+`engine/tools.py` reads the equipment list and the steps with the words in [tools.yaml](../knowledge/tools.yaml), and keeps the sentence as proof (table `recipe_tool`).
+
+| Answer | Example |
+|---|---|
+| needed | "Preheat the oven to 180 °C" |
+| one of | "in a blender or food processor"; also "purée the soup", which names no machine |
+| optional | "if desired, use a stick blender", "a wok or frying pan" |
+| none | The steps name no special tool. That is something else than not known: 7 recipes have no steps we can read |
+
+2,332 recipes name a tool. **How often is it right?** Checked by reading whole recipes, random ones, each time new ones. A recipe is only right when every tool is right and none is missing.
+
+| Round | Right | What was wrong |
+|---|---|---|
+| 1 | 44 of 50 | Two ways in one recipe, a tool only named in the title, "deep pan of oil" |
+| 2 | 40 of 50 | "Grind" and "pound" without a machine, "alternatively" in the middle of a sentence, "cast-iron skillet" |
+| 3 | 43 of 50 | "A wok or pan" and later "the wok" |
+| 4 | **49 of 50** | "You may want to do this with a mixer" |
+
+After each round the causes were repaired, so only round 4 says something about the reader of now. The one mistake of round 4 is repaired too, and that repair was not measured again. With 50 recipes the real number can lie between about 89% and 100%, and the four rounds together suggest: do not count on 98%.
+The AI did the checking, no person. Do it yourself: `.venv/bin/python tools/sample_tools.py 7 50` (7 is any number you like).
+
+Known limits: "grill" can mean a grill pan or the grill in an oven; the word alone does not tell. "Bake" counts as an oven. Lists inside a step are not read.
+
+### Effort
+
+`engine/effort.py` gives 0, 1 or 2 points for each of three things. 0 or 1 is easy, 2 or 3 some work, 4 or more a project.
+
+| | 1 point from | 2 points from |
+|---|---|---|
+| Steps (or half the sentences, when the steps are long) | 7 | 12 |
+| Techniques | 6 | 8 |
+| Time | more than 1 hour | more than 2½ hours |
+
+2,787 are easy, 1,083 some work, 390 a project, 7 not known. The borders are our choice, not science. For most recipes the time is not known; then the longest single step counts, and the reason says "time not known".
+
+### Filters
+
+`app/logic/filters.py`. Each filter says yes, no or unknown for a dish, with the reason. Only yes is shown. For each filter you get how many dishes it hides by itself, "no" apart from "unknown".
+The search leaves out 624 of the 4,267 recipes before any filter, because we understand too little of them. That was so already.
+
+### Map
+
+`engine/cuisines.py`, `world_map`. Countries and regions follow the [list of the United Nations](https://unstats.un.org/unsd/methodology/m49/overview/), in [cuisine-places.yaml](../knowledge/cuisine-places.yaml). 2,108 recipes name no cuisine and are not on it.
+
 ## How far I read the sources
 
 Read in the source itself, in part: MUHAI, action graph, Bikakis, Corel, Cooklang, the front page of Recipe Grid and the Tandoor code. Only

@@ -80,6 +80,18 @@ Which cooking methods a recipe names. Found by word, see knowledge/methods.yaml.
 
 19,256 rows. Columns: `recipe_id`, `method`.
 
+## recipe_work
+
+How much work the text of a recipe is, for engine/effort.py. No row = no steps that we can read: work and tools are UNKNOWN.
+
+4,260 rows. Columns: `recipe_id`, `steps`, `sentences`, `longest`.
+
+## recipe_tool
+
+Which kitchen tools a recipe asks for, with the sentence that proves it. Found by word, see knowledge/tools.yaml and engine/tools.py. No row for a recipe that is in recipe_work: it names no special tool.
+
+3,676 rows. Columns: `recipe_id`, `tool`, `need`, `one_of`, `how`, `place`, `sentence`.
+
 ## taste_food
 
 Taste, measured by a panel: 0 to 100. A missing row means NOT MEASURED, never zero.
@@ -141,6 +153,12 @@ The cuisines of the world that have an article, and which ingredients that artic
 ## cuisine_word
 
 15,287 rows. Columns: `cuisine_id`, `ingredient_id`, `times`, `articles`.
+
+## cuisine_place
+
+The country of a cuisine, for a map (knowledge/cuisine-places.yaml, by the list of the United Nations). Two rows: the word covers two countries. No row: no single country.
+
+134 rows. Columns: `cuisine`, `country`, `country_name`, `place`, `region`, `continent`.
 
 ## identity
 

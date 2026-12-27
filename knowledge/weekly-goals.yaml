@@ -1,0 +1,256 @@
+# The rules for a weekly goal: from weight, height, age, sex and activity to an amount per nutrient.
+# For app/logic/goals.py. Every number was read in the source itself on the date in `sources`; `at` says where. PDF pages are the numbers printed on the page.
+# "ours: true" = our own choice, not in a source. Those are proposals, listed as S1 to S6 in docs/areas/sources.md.
+# All amounts are per DAY. A week is 7 times that. tests/test_sources_weekly_goals.py calculates every example below.
+
+sources:
+  efsa-drv:
+    {who: EFSA, title: "Dietary Reference Values for nutrients: summary report (EN-15121)", date: 2017-09, read: 2026-12-27,
+     url: "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"}
+  efsa-ul:
+    {who: EFSA, title: "Overview on Tolerable Upper Intake Levels, version 11", date: 2025-08, read: 2026-12-27,
+     url: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"}
+  efsa-sodium:
+    {who: EFSA, title: "Dietary reference values for sodium, EFSA Journal 2019;17(9):5778", date: 2019-09-04, read: 2026-12-27, url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009309/"}
+  henry-2005:
+    {who: "C.J.K. Henry, Public Health Nutrition 8(7a), 1133-1152", title: "Basal metabolic rate studies in humans: measurement and development of new equations", date: 2005, read: 2026-12-27,
+     url: "https://doi.org/10.1079/PHN2005801"}
+  gr-energy:
+    {who: Health Council of the Netherlands, title: "Dietary reference values for energy, No. 2022/19e", date: 2022-08-16, read: 2026-12-27,
+     url: "https://www.healthcouncil.nl/site/binaries/site-content/collections/documents/2022/08/16/dietary-reference-values-for-energy/Advisory_report-Dietary-reference-values-for-energy.pdf"}
+  gr-energy-background:
+    {who: Health Council of the Netherlands, title: "Evaluation of dietary reference values for energy, background document No. 2022/19A", date: 2022-08-16, read: 2026-12-27,
+     url: "https://www.healthcouncil.nl/site/binaries/site-content/collections/documents/2022/08/16/dietary-reference-values-for-energy/Background-document_+DRVs-for-energy.pdf"}
+  gr-protein:
+    {who: Health Council of the Netherlands (Gezondheidsraad), title: "Voedingsnormen voor eiwitten, nr. 2021/10", date: 2021-03-02, read: 2026-12-27,
+     url: "https://www.gezondheidsraad.nl/site/binaries/site-content/collections/documents/2021/03/02/voedingsnormen-voor-eiwitten/Advies-Voedingsnormen-voor-eiwitten-referentiewaarden-voor-de-inname-van-eiwitten.pdf"}
+  gr-vitamins:
+    {who: Health Council of the Netherlands (Gezondheidsraad), title: "Voedingsnormen voor vitamines en mineralen voor volwassenen, nr. 2018/19", date: 2018-09-18, read: 2026-12-27,
+     url: "https://www.gezondheidsraad.nl/site/binaries/site-content/collections/documents/2018/09/18/voedingsnormen-voor-vitamines-en-mineralen-voor-volwassenen/kernadvies+Voedingsnormen+voor+vitamines+en+mineralen+voor+volwassenen.pdf"}
+  gr-fats:
+    {who: Health Council of the Netherlands (Gezondheidsraad), title: "Voedingsnormen voor vetten, vetzuren, verteerbare koolhydraten en voedingsvezels, nr. 2026/14, samenvatting", date: 2026-07-07, read: 2026-12-27,
+     url: "https://www.gezondheidsraad.nl/site/binaries/site-content/collections/documents/2026/07/07/samenvatting-advies-voedingsnormen-voor-vetten-vetzuren-verteerbare-koolhydraten-en-voedingsvezels/14-voedingsnormen-voor-vetten-vetzuren-verteerbare-koolhydraten-en-voedingsvezels-samenvatting.pdf"}
+  gr-2015:
+    {who: Health Council of the Netherlands (Gezondheidsraad), title: "Richtlijnen goede voeding 2015, nr. 2015/24", date: 2015-11-04, read: 2026-12-27,
+     url: "https://www.gezondheidsraad.nl/site/binaries/site-content/collections/documents/2015/11/04/richtlijnen-goede-voeding-2015/201524_Richtlijnen+goede+voeding+2015.pdf"}
+  eu-label:
+    {who: European Union, title: "Regulation (EU) No 1169/2011, Annex I and XIV", date: 2011-10-25, read: 2026-12-27, url: "https://www.legislation.gov.uk/eur/2011/1169/annex/XIV"}
+  vc-sport:
+    {who: Netherlands Nutrition Centre (Voedingscentrum), title: "Factsheet Sport en voeding", date: 2023-03, read: 2026-12-27,
+     url: "https://mobiel.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Professionals/Pers/Factsheets/Factsheet%20Sport%20en%20voeding.pdf"}
+  morton-2018:
+    {who: "Morton and others, British Journal of Sports Medicine 52:376-384", title: "Systematic review, meta-analysis and meta-regression of protein supplementation and resistance training", date: 2018, read: 2026-12-27,
+     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"}
+  sport-dietitians-2016:
+    {who: "Academy of Nutrition and Dietetics, Dietitians of Canada, American College of Sports Medicine", title: "Nutrition and Athletic Performance, position paper", date: 2016-02, read: 2026-12-27,
+     url: "https://www.dietitians.ca/DietitiansOfCanada/media/Documents/Resources/noap-position-paper.pdf?ext=.pdf"}
+  issn-2017:
+    {who: International Society of Sports Nutrition, title: "Position stand: protein and exercise", date: 2017, read: 2026-12-27, url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"}
+
+# Who may get goals that fill themselves in. For anybody else: fill in nothing and say why.
+who:
+  from_age: 18
+  not_for:
+    - {who: "Under 18", why: "children need other amounts, and energy for growth", source: efsa-drv, at: "tables 1 to 11"}
+    - {who: "Pregnant or breastfeeding", why: "need more of many things", source: efsa-drv, at: "tables 1, 3, 7 and 11"}
+    - {who: "Ill, frail, underweight or on a diet from a doctor", why: "the numbers are for healthy people", source: gr-protein, at: "p. 9 and 22"}
+  say: "For healthy adults. An average or a safe amount for a group, not personal medical advice."
+  start: "An energy goal is a first guess. Watch your weight and change it."        # source: efsa-drv, p. 10
+
+energy:
+  # resting energy = weight * kg + height * m + plus, in kcal a day. HEIGHT IN METRES, weight in kg.
+  # energy = resting energy x activity. EFSA and the Health Council both do it like this (efsa-drv table 1; gr-energy p. 21).
+  source: henry-2005
+  at: "table 15, p. 1146"
+  also: {source: gr-energy-background, at: "table A1, p. 64"}
+  resting:                                # `to` is included: 18 up to and including 29. Those borders: gr-energy, p. 22, note d
+    - {from: 18, to: 29, men: {kg: 14.4, m: 313, plus: 113}, women: {kg: 10.4, m: 615, plus: -282}}
+    - {from: 30, to: 59, men: {kg: 11.4, m: 541, plus: -137}, women: {kg: 8.18, m: 502, plus: -11.6}}
+    - {from: 60, to: null, men: {kg: 11.4, m: 541, plus: -256}, women: {kg: 8.52, m: 421, plus: 10.7}}
+  round_to: 10                            # kcal; gr-energy, p. 22, note c
+  kcal_per_mj: 238.83                     # efsa-drv, table 1, note a
+  activity:                               # value: efsa-drv table 1, note c, p. 22. Daily life: gr-energy p. 10 and table 1, p. 12 (our words)
+    - {id: low, value: 1.4, name: Low active, means: "Work sitting down, travel by car or train, light housework. Little or no sport."}
+    - {id: moderate, value: 1.6, name: Moderately active, means: "Work sitting down, and an hour of cycling to work, or about two hours of walking, easy cycling or gym in a day."}
+    - {id: active, value: 1.8, name: Active, means: "Work standing up, or an office job with an hour of cycling and an hour of running, swimming or football in a day."}
+    - {id: very-active, value: 2.0, name: Very active, means: "Heavy work on your feet, or an office job with an hour of cycling and two hours of hard sport in a day. Builders, people training for a marathon."}
+  activity_note: "Three times an hour in the gym in a week is less than half an hour a day: that alone does not make you active."      # ours: 3 h / 7 days = 26 minutes
+  limits:
+    - {text: "An average: half of the people like you need more, half need less.", source: gr-energy, at: "p. 14"}
+    - {text: "The Health Council says the average is not meant for one person. EFSA says it can be a first goal when you watch your weight.", source: gr-energy, at: "p. 14", also: {source: efsa-drv, at: "p. 10"}}
+    - {text: "Made for a healthy, stable weight. It does not say how much to eat to lose or gain weight.", source: gr-energy, at: "p. 15"}
+    - {text: "Which activity fits you is a rough guess.", source: efsa-drv, at: "p. 12"}
+    - {text: "From 70 up there is little data. EFSA gives no average from 80 up; the Health Council uses one group of 70 and over.", source: gr-energy, at: "p. 21"}
+
+# Between these the weight is healthy. Outside: still calculate energy, but show `outside`.
+healthy_weight:
+  bmi: [18.5, 25]                         # weight / (height x height). 18.5 to 24.9 is "normal"
+  source: gr-energy-background
+  at: "note d, p. 72"
+  outside: "The formula was made for a healthy weight. Take this number as rough, and ask a dietitian when you want to change your weight."
+  ours: true                              # that we still calculate it
+
+no_sex_given:
+  energy: mean                            # calculate men and women, take the middle, and show both as the range
+  why_energy: "EFSA does the same with body weight when it needs one number for both (efsa-drv, table 17, note b, p. 91)."
+  nutrients: highest                      # so that nobody gets too little; all of them stay under the upper limits below
+  ours: true
+
+protein:
+  unit: g
+  per_kg: 0.83
+  source: efsa-drv
+  at: "table 3, p. 24"
+  also: {source: gr-protein, at: "table 7 and 8, p. 33 and 34"}
+  means: "Enough for nearly every healthy adult, men and women the same."
+  older:
+    {per_kg: 0.83, text: "The same from 60 or 65. The Health Council looked at the newer studies and found the proof for more not strong enough. Frail or underfed older people may need more: ask a doctor or dietitian.",
+     source: gr-protein, at: "p. 19 to 23", also: {source: efsa-drv, at: "p. 19"}}
+  # Both councils multiply by a healthy weight for your height, not by what the scale says. So extra body fat does not ask for extra protein.
+  weight_to_use:
+    {rule: "your own weight, but never more than bmi_max x height x height", bmi_max: 25, ours: true,
+     instead_of: {text: "The Health Council takes BMI 22 (18 to 49 years), 23 (50 to 69) and 24 (70 and over) for its table", source: gr-protein, at: "p. 33, note b"}}
+  upper: {amount: null, text: "No upper limit: not enough data. No sign that up to twice 0.83 harms healthy people.", source: efsa-ul, at: "table 4, p. 5", also: {source: gr-protein, at: "p. 30"}}
+  training:                               # Only when somebody chooses it. NOT an official norm.
+    official: false
+    say: "Advice for sport, not an official norm. The Health Council says very heavy sport may need more, but gives no number."
+    said_by: {source: gr-protein, at: "p. 9"}
+    strength:
+      {name: "Strength training, to build muscle", per_kg: 1.6, from: 1.2, to: 2.0, source: vc-sport, at: "1.2 to 2.0 on p. 4; 1.6 is enough for most people on p. 8"}
+    endurance:
+      {name: "A lot of endurance sport", per_kg: 1.4, source: vc-sport, at: "p. 4", note: "No proof that more makes you faster; maybe less sore muscles."}
+    proof:
+      - {source: morton-2018, at: "abstract, and the break point analysis (figure 5)", strength: moderate,
+         text: "49 trials, 1,863 people. Above 1.62 g per kg a day extra protein gave no more muscle. But the uncertainty is wide (1.03 to 2.20) and the turning point itself was not statistically significant (p = 0.079). The effect was small: 0.3 kg extra lean mass on average.",
+         note: "One author had grants from the American dairy council."}
+      - {source: sport-dietitians-2016, at: "Protein Needs, PDF page 18", strength: expert opinion, text: "1.2 to 2.0 g per kg a day."}
+      - {source: issn-2017, at: "summary, point 2, and conclusion", strength: expert opinion, text: "1.4 to 2.0 g per kg a day.", note: "Several authors were paid by companies that sell protein, so we do not lean on it."}
+    first: "The training makes the muscle, protein helps a little. The Dutch already eat 1.21 g per kg a day on average."
+    first_from: {source: vc-sport, at: "p. 4"}
+
+# Grams from a share of the energy: kcal x percent / 100 / kcal_per_g
+kcal_per_g: {fat: 9, carbohydrate: 4, protein: 4, fibre: 2, alcohol: 7, source: eu-label, at: "Annex XIV"}
+
+# week: goal    = fill in, and more is good until it is full
+#       range   = fill in from and to
+#       limit   = fill in as "no more than"
+#       extra   = we can show it, but do not fill it in as a goal; `why` says why
+# men and women per day. `share` = percent of the energy. `per_mj` = times the energy in MJ.
+# kind: PRI = enough for nearly everybody. AI = seems enough, could not be calculated exactly.
+# dutch = the Health Council, only where it differs from EFSA. dutch: same = it took over the number of EFSA.
+# upper = most per day for a long time, for adults. compare: false = it is not about what is in normal food, so do not test the week against it.
+standard: efsa                            # the other choice is dutch
+nutrients:
+  fibre:
+    {week: goal, unit: g, kind: AI, efsa: [{from: 18, men: 25, women: 25}], at: "table 2, p. 23", dutch: {per_mj: [3.0, 3.5], source: gr-fats, at: "p. 3"}}
+  fat:
+    {week: range, unit: g, efsa: {share: [20, 35]}, at: "table 2, p. 23", dutch: {share: [20, 40], source: gr-fats, at: "p. 2"}}
+  fat-saturated:
+    {week: limit, unit: g, efsa: {text: as low as possible}, at: "table 2, p. 23", dutch: {share: 10, source: gr-fats, at: "p. 2"},
+     use: dutch, note: "EFSA gives no number, so we take the Dutch one: as low as possible, with 10% of the energy as a step on the way."}
+  salt:
+    {week: limit, unit: g, efsa: {amount: 5, from_sodium: 2.0}, source: efsa-sodium, at: "abstract; salt = sodium x 2.5 (eu-label, Annex I)", dutch: {amount: 6, source: gr-2015, at: "p. 63 of the PDF"},
+     note: "\"Salt to taste\" has no amount, so a week from recipes always says too little. Show it as \"at least\"."}
+  epa-and-dha:
+    {week: goal, unit: mg, kind: AI, efsa: [{from: 18, men: 250, women: 250}], at: "table 2, p. 23", dutch: {rows: [{from: 18, men: 200, women: 200}], source: gr-fats, at: "p. 2"}, note: "One portion of oily fish can fill a week."}
+  calcium:
+    {week: goal, unit: mg, kind: PRI, efsa: [{from: 18, to: 24, men: 1000, women: 1000}, {from: 25, men: 950, women: 950}], at: "tables 5 and 7, p. 45 and 47",
+     dutch: {rows: [{from: 18, to: 24, men: 1000, women: 1000}, {from: 25, to: 49, men: 950, women: 950}, {from: 50, to: 69, men: 950, women: 1100}, {from: 70, men: 1200, women: 1200}], source: gr-vitamins, at: "table 3, p. 25"},
+     upper: {amount: 2500, compare: true, at: "table 1, p. 2"}}
+  iron:
+    {week: goal, unit: mg, kind: PRI, efsa: [{from: 18, men: 11, women: 16}], after_menopause: 11, at: "tables 5 and 7, p. 45 and 47", dutch: same, dutch_at: "table 3, p. 25",
+     upper: {amount: 40, compare: true, at: "table 2, p. 3", note: "A \"safe level\", softer than an upper limit: above it is not known to be harmful."}}
+  zinc:
+    {week: goal, unit: mg, kind: PRI, efsa: [{from: 18, men: 11.7, women: 9.3}], at: "tables 5 and 7, p. 45 and 47",
+     by_phytate: {300: [9.4, 7.5], 600: [11.7, 9.3], 900: [14.0, 11.0], 1200: [16.3, 12.7]}, note: "Goes up with whole grain and pulses (phytate, mg a day; men, women). We take 600.",
+     dutch: {rows: [{from: 18, men: 9, women: 7}], source: gr-vitamins, at: "table 3, p. 25"}, upper: {amount: 25, compare: true, at: "table 1, p. 2"}}
+  magnesium:
+    {week: goal, unit: mg, kind: AI, efsa: [{from: 18, men: 350, women: 300}], at: "tables 5 and 7, p. 45 and 47", dutch: same, dutch_at: "table 3, p. 25",
+     upper: {amount: 250, compare: false, at: "table 1, note g, p. 2", note: "Only for pills and what is added. Not for magnesium that is in food by nature."}}
+  potassium:
+    {week: goal, unit: mg, kind: AI, efsa: [{from: 18, men: 3500, women: 3500}], at: "tables 5 and 7, p. 45 and 47", dutch: same, dutch_at: "table 3, p. 25", upper: {amount: null, at: "table 1, p. 2"}}
+  copper:
+    {week: goal, unit: mg, kind: AI, efsa: [{from: 18, men: 1.6, women: 1.3}], at: "tables 5 and 7, p. 45 and 47", dutch: {rows: [{from: 18, men: 0.9, women: 0.9}], source: gr-vitamins, at: "table 3, p. 25"},
+     upper: {amount: 5, compare: true, at: "table 1, p. 2", note: "EFSA set a newer limit in 2023: 0.07 mg per kg of body weight (note d)."}}
+  vitamin-a:
+    {week: goal, unit: µg, kind: PRI, efsa: [{from: 18, men: 750, women: 650}], at: "tables 9 and 11, p. 72 and 74",
+     dutch: {rows: [{from: 18, men: 800, women: 680}], source: gr-vitamins, at: "table 3, p. 25", compare: false, note: "Counted in another unit (RAE) than our food tables (RE). Keep the EFSA number."},
+     upper: {amount: 3000, of: retinol, compare: true, at: "table 3, note e, p. 4", note: "Only for retinol, from liver and pills. Not for carotene from vegetables."}}
+  vitamin-b1:
+    {week: goal, unit: mg, kind: PRI, efsa: {per_mj: 0.1}, at: "tables 9 and 11, p. 72 and 74", dutch: same, dutch_at: "table 3, p. 25", upper: {amount: null, at: "table 3, p. 4"}}
+  vitamin-b2:
+    {week: goal, unit: mg, kind: PRI, efsa: [{from: 18, men: 1.6, women: 1.6}], at: "tables 9 and 11, p. 72 and 74", dutch: same, dutch_at: "table 3, p. 25", upper: {amount: null, at: "table 3, p. 4"}}
+  vitamin-b6:
+    {week: goal, unit: mg, kind: PRI, efsa: [{from: 18, men: 1.7, women: 1.6}], at: "tables 9 and 11, p. 72 and 74",
+     dutch: {rows: [{from: 18, to: 50, men: 1.5, women: 1.5}, {from: 51, men: 1.8, women: 1.5}], source: gr-vitamins, at: "table 3, p. 25"}, upper: {amount: 12, compare: true, at: "table 3, p. 4"}}
+  folate:
+    {week: goal, unit: µg, kind: PRI, efsa: [{from: 18, men: 330, women: 330}], at: "tables 9 and 11, p. 72 and 74", dutch: {rows: [{from: 18, men: 300, women: 300}], source: gr-vitamins, at: "table 3, p. 25"},
+     upper: {amount: 1000, compare: false, at: "table 3, note d, p. 4", note: "Only for folic acid from pills and what is added. Not for folate that is in food by nature."}}
+  vitamin-b12:
+    {week: goal, unit: µg, kind: AI, efsa: [{from: 18, men: 4, women: 4}], at: "tables 9 and 11, p. 72 and 74", dutch: {rows: [{from: 18, men: 2.8, women: 2.8}], source: gr-vitamins, at: "table 3, p. 25"},
+     upper: {amount: null, at: "table 3, p. 4"}}
+  vitamin-c:
+    {week: goal, unit: mg, kind: PRI, efsa: [{from: 18, men: 110, women: 95}], at: "tables 9 and 11, p. 72 and 74", dutch: {rows: [{from: 18, men: 75, women: 75}], source: gr-vitamins, at: "table 3, p. 25"},
+     upper: {amount: null, at: "table 3, p. 4"}}
+  vitamin-k1:
+    {week: goal, unit: µg, kind: AI, efsa: [{from: 18, men: 70, women: 70}], at: "tables 9 and 11, p. 72 and 74", dutch: same, dutch_at: "table 3, p. 25", upper: {amount: null, at: "table 3, p. 4"}}
+
+  vitamin-d:
+    {week: extra, unit: µg, kind: AI, efsa: [{from: 18, men: 15, women: 15}], at: "tables 9 and 11, p. 72 and 74",
+     dutch: {rows: [{from: 18, to: 69, men: 10, women: 10}, {from: 70, men: 20, women: 20}], source: gr-vitamins, at: "table 3, p. 25"}, upper: {amount: 100, compare: true, at: "table 3, p. 4"},
+     why: "The skin makes it in the sun, so the need from food can be lower, even zero. The Health Council advises a supplement for some groups (gr-vitamins, table 3, note e). An empty bar would worry people for nothing."}
+  iodine:
+    {week: extra, unit: µg, kind: AI, efsa: [{from: 18, men: 150, women: 150}], at: "tables 5 and 7, p. 45 and 47", dutch: same, dutch_at: "table 3, p. 25", upper: {amount: 600, compare: true, at: "table 1, p. 2"},
+     why: "Comes for a good part from salt with iodine. EFSA says that counting food does not measure it well (efsa-drv, p. 30)."}
+  vitamin-b3:
+    {week: extra, unit: mg, kind: PRI, efsa: {per_mj: 1.6}, at: "tables 9 and 11, p. 72 and 74", dutch: same, dutch_at: "table 3, p. 25",
+     upper: {amount: null, compare: false, at: "table 3, p. 4", note: "Two limits, 900 mg for nicotinamide and 10 mg for nicotinic acid. Food tables do not tell them apart."},
+     why: "The advice also counts what the body makes from protein (tryptophan). Our column is niacin alone, so we would always say too little."}
+  # The Health Council took these over from EFSA but calls the proof weak, sees no shortages, and advises NOT to use them to inform people (gr-vitamins, p. 24 and table 4, p. 26).
+  vitamin-b5: {week: extra, weak: true, unit: mg, kind: AI, efsa: [{from: 18, men: 5, women: 5}], at: "tables 9 and 11, p. 72 and 74", dutch: same, dutch_at: "table 4, p. 26", upper: {amount: null, at: "table 3, p. 4"}}
+  vitamin-e:
+    {week: extra, weak: true, unit: mg, kind: AI, efsa: [{from: 18, men: 13, women: 11}], at: "tables 9 and 11, p. 72 and 74", dutch: same, dutch_at: "table 4, p. 26",
+     upper: {amount: 300, compare: true, at: "table 3, p. 4", note: "EFSA is reviewing it (note f)."}}
+  phosphorus: {week: extra, weak: true, unit: mg, kind: AI, efsa: [{from: 18, men: 550, women: 550}], at: "tables 5 and 7, p. 45 and 47", dutch: same, dutch_at: "table 4, p. 26", upper: {amount: null, at: "table 1, p. 2"}}
+  manganese:
+    {week: extra, weak: true, unit: mg, kind: AI, efsa: [{from: 18, men: 3, women: 3}], at: "tables 5 and 7, p. 45 and 47", dutch: same, dutch_at: "table 4, p. 26", upper: {amount: 8, compare: true, at: "table 2, p. 3", note: "A \"safe level\", softer than an upper limit."}}
+  selenium: {week: extra, weak: true, unit: µg, kind: AI, efsa: [{from: 18, men: 70, women: 70}], at: "tables 5 and 7, p. 45 and 47", dutch: same, dutch_at: "table 4, p. 26", upper: {amount: 255, compare: true, at: "table 1, p. 2"}}
+why_weak: "Shortages do not seem to happen, and the proof for the number is weak. The Health Council advises not to use it to inform people."
+
+# Not a goal at all, and why
+no_goal:
+  carbohydrate: "What is left after protein and fat. EFSA: 45 to 60% of the energy (efsa-drv, table 2, p. 23). The Dutch advice is about the kind: whole grain, vegetables, fruit, pulses, dairy (gr-fats, p. 3)."
+  sugars: "The advice is about free sugars: as low as possible, 10% of the energy as a step (gr-fats, p. 3). Our food tables give all sugars together, also those in fruit and milk."
+  water: "2.5 litres for men, 2.0 for women, from food and drink together (efsa-drv, table 2, p. 23). What you drink is not logged."
+  cholesterol: "No number in the sources we read."
+  linoleic-acid: "4% of the energy (efsa-drv, table 2, p. 23). Not a thing to steer on; it comes with the fat."
+  alpha-linolenic-acid: "0.5% of the energy (efsa-drv, table 2, p. 23). The same."
+
+# On the first screen; the rest behind "more". Energy and protein come from their own rules above.
+show_first: {nutrients: [energy, protein, fibre, fat-saturated], ours: true}
+why_a_week: {text: "An upper limit is about what you get day after day for a long time, and an advice about what you usually eat. So one day over or under says little.", source: efsa-ul, at: "p. 1", also: {source: efsa-drv, at: "p. 10"}}
+
+# Pretend people, for the tests. Per day, except `week`. The first three have the weight and height of a table of the Health Council,
+# so `published` is what the council itself calculated (gr-energy, tables 3 and 4, p. 22 and 23; protein: gr-protein, tables 7 and 8).
+examples:
+  - input: {sex: women, age: 40, kg: 62.8, m: 1.690, activity: moderate}
+    published: {energy: 2160, protein: 52}
+    day: {resting: 1350, energy: 2160, mj: 9.04, protein: 52, fibre: 25, fat: [48, 84], fat-saturated: 24, vitamin-b1: 0.90, iron: 16, calcium: 950, vitamin-c: 95}
+    dutch: {fibre: [27, 32], fat: [48, 96], vitamin-c: 75, zinc: 7}
+    week: {energy: 15120, protein: 365, fibre: 175, iron: 112, calcium: 6650}
+  - input: {sex: men, age: 25, kg: 75.6, m: 1.850, activity: active, training: strength}
+    published: {energy: 3210}
+    day: {resting: 1781, energy: 3210, protein: 121, protein_range: [91, 151], fibre: 25, iron: 11, calcium: 950}
+    week: {energy: 22470, protein: 847}
+  - input: {sex: men, age: 72, kg: 73.6, m: 1.751, activity: low}
+    published: {energy: 2140, protein: 61}
+    day: {resting: 1530, energy: 2140, protein: 61}
+  - input: {sex: null, age: 35, kg: 70, m: 1.75, activity: low}
+    day: {resting: 1524, energy: 2130, energy_range: [2020, 2250], protein: 58, iron: 16, vitamin-c: 110}
+  - input: {sex: men, age: 45, kg: 100, m: 1.80, activity: low}          # above a healthy weight: energy from 100 kg with a warning, protein from 81 kg
+    outside: true
+    day: {resting: 1977, energy: 2770, protein: 67, protein_kg: 81}
+not_known:
+  - "The full EFSA opinions on energy (2013) and protein (2012): the site refused us. We read EFSA's own summary, and the formula in Henry's paper and in the Dutch report."
+  - "How well the formula works for people who are overweight. The Health Council asks for more research."
+  - "An official number for protein in sport. The EU and the Health Council have none that we found."

@@ -20,6 +20,9 @@
 | with vegan or vegetarian known | 1,304 | 75% |
 | with an allergen that a source confirms | 237 | 14% |
 | recipes | 4,267 |  |
+| recipes with steps we can read | 4,260 |  |
+| recipes that name a kitchen tool | 2,332 |  |
+| cuisines on the map | 132 |  |
 | claims with a source | 13,319 |  |
 
 Of the 36,922 ingredient lines in the recipes we understand 87% with confidence.

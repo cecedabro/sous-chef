@@ -5,9 +5,10 @@ import json
 import math
 import re
 
-from engine import allergens
+from engine import allergens, tools
 from engine.matching import Matcher, ingredient_lines, key
 from engine.methods import Methods
+from engine.recipe_text import read_recipe, times
 from . import dutchcookbook
 from .cards import LINKS, ROOT, SOURCES
 from .link import read
@@ -39,6 +40,16 @@ def above_chance(both, a, b, total):
     return math.log(both * total / (a * b)) / -math.log(both / total)
 
 
+def add_work(db, name, text, language):
+    """The steps, and the tools with their proof. Nothing at all when we cannot read the steps: then it is not known"""
+    steps = [s for _, s in read_recipe(text)[1]]
+    if not steps:
+        return
+    sentences = sum(len(tools.SENTENCE.split(s)) for s in steps)
+    db.execute('INSERT INTO recipe_work VALUES (?,?,?,?)', (name, len(steps), sentences, max((t for s in steps for t in times(s)), default=None)))
+    db.executemany('INSERT INTO recipe_tool VALUES (?,?,?,?,?,?,?)', [(name, n.tool, n.need, n.one_of, n.how, n.where, n.sentence) for n in tools.of_recipe(text, language)])
+
+
 def add_recipes(db, alias, names, log):
     """Every recipe with its lines, cuisines and methods; then the pairs. -> the matcher, for the next steps"""
     methods, matcher, better = Methods(), Matcher(alias), cuisines_by_hand()
@@ -50,6 +61,7 @@ def add_recipes(db, alias, names, log):
         db.executemany('INSERT INTO recipe_cuisine VALUES (?,?)', [(name, c) for c in dict.fromkeys(better.get(name) or r.get('cuisines', []))])
         text = (ROOT/'catalogue'/r['file']).read_text(encoding='utf-8')
         db.executemany('INSERT INTO recipe_method VALUES (?,?)', [(name, m) for m in sorted(methods.in_recipe(text, r.get('language')))])
+        add_work(db, name, text, r.get('language', 'en'))
         said = re.split(r'(?m)^## (?:Notes|Tips|Variations|Warnings|See|Uses|References|External|Related)', re.sub(r'(?s)^---.*?^---', '', text, count=1, flags=re.M))[0]
         said = re.sub(r'\]\([^)]*\)', '] ', said)                                 # not the address of a link
         db.executemany('INSERT INTO recipe_word VALUES (?,?)', [(name, a) for a in sorted(allergens.named(said, r.get('language', 'en')))])

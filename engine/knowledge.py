@@ -4,6 +4,9 @@ from dataclasses import dataclass
 from functools import cached_property
 from pathlib import Path
 
+from .effort import Work
+from .tools import Need
+
 DB = Path(__file__).resolve().parent.parent/'data/knowledge.db'
 STRONG_LINK = 0.28       # the strongest third of the FlavorGraph links
 STATES = ('raw', 'as-sold', 'dried', 'tinned', 'cooked', 'smoked')          # which one to show first
@@ -119,9 +122,31 @@ class Knowledge:
             if r in self.recipes: out[c].add(r)
         return dict(out)
     @cached_property
+    def dishes_of(self):
+        """cuisine -> every recipe that names it, also the few of which we understand no line: to count for the map"""
+        out = collections.defaultdict(set)
+        for r, c in self.db.execute('SELECT recipe_id, cuisine FROM recipe_cuisine ORDER BY cuisine, recipe_id'): out[c].add(r)
+        return dict(out)
+    @cached_property
     def recipe_methods(self):
         out = collections.defaultdict(set)
         for r, m in self.db.execute('SELECT recipe_id, method FROM recipe_method'): out[r].add(m)
+        return dict(out)
+    @cached_property
+    def recipe_work(self):
+        """recipe -> Work: its steps, sentences and longest step. Not in it: we cannot read the steps"""
+        return {r: Work(*rest) for r, *rest in self.db.execute('SELECT recipe_id, steps, sentences, longest FROM recipe_work')}
+    @cached_property
+    def recipe_tools(self):
+        """recipe -> (Need, ...). An empty one names no special tool. Not in it: not known"""
+        out = {r: [] for r in self.recipe_work}
+        for r, *rest in self.db.execute('SELECT recipe_id, tool, need, one_of, how, place, sentence FROM recipe_tool ORDER BY rowid'): out[r].append(Need(*rest))
+        return {r: tuple(some) for r, some in out.items()}
+    @cached_property
+    def places(self):
+        """cuisine -> [(country code, country, place, region, continent)]"""
+        out = collections.defaultdict(list)
+        for c, *rest in self.db.execute('SELECT cuisine, country, country_name, place, region, continent FROM cuisine_place ORDER BY rowid'): out[c].append(tuple(rest))
         return dict(out)
     @cached_property
     def _flavorgraph(self): return {(a, b): s for a, b, s in self.db.execute("SELECT a_id, b_id, score FROM pairing WHERE source_id = 'flavorgraph'")}
