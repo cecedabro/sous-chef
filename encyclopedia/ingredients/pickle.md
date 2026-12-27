@@ -30,12 +30,12 @@ slice: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[cucumber](../ingredients/cucumber.md)**: 7 of our 25 recipes with pickle have it, 17.7 times as often as by chance
 - **[fried egg](../ingredients/fried-egg.md)**: 3 of our 25 recipes with pickle have it, 127.2 times as often as by chance
 - **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 3 of our 25 recipes with pickle have it, 127.2 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 6 of our 25 recipes with pickle have it, 17.0 times as often as by chance
 - **[rice](../ingredients/rice.md)**: 8 of our 25 recipes with pickle have it, 7.7 times as often as by chance
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 25 recipes with pickle have it, 50.9 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 5 of our 25 recipes with pickle have it, 12.7 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 6 of our 25 recipes with pickle have it, 7.5 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 25 recipes with pickle have it, 13.3 times as often as by chance
 - **[dill](../ingredients/dill.md)**: 4 of our 25 recipes with pickle have it, 12.8 times as often as by chance

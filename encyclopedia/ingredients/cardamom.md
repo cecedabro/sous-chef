@@ -17,8 +17,8 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[cinnamon](../ingredients/cinnamon.md)**: 41 of our 77 recipes with cardamom have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[cloves](../ingredients/cloves.md)**: 29 of our 77 recipes with cardamom have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[cinnamon](../ingredients/cinnamon.md)**: 40 of our 77 recipes with cardamom have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[ghee](../ingredients/ghee.md)**: 22 of our 77 recipes with cardamom have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
 - **[cashew](../ingredients/cashew.md)**: 11 of our 77 recipes with cardamom have it, 25.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[cumin](../ingredients/cumin.md)**: 23 of our 77 recipes with cardamom have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)

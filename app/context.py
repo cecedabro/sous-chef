@@ -76,7 +76,7 @@ class Context:
         self.exact = {f.stem: recipes.load(f.stem, self.k.names, self.methods) for f in sorted(recipes.FOLDER.glob('*.yaml'))}
         self.all_allergens = sorted({a for i in self.k.names for a, _ in self.k.allergens(i)})
         self.cuisines_of = collections.defaultdict(list)                   # recipe -> its cuisines
-        for c, found in self.k.cuisines.items():
+        for c, found in self.k.every_cuisine.items():
             for r in found:
                 self.cuisines_of[r].append(c)
         self.tonight = Tonight(self.k, self.finder, self.cuisines_of)

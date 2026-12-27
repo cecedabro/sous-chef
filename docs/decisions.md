@@ -110,6 +110,12 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 94 | 2026-12-27 | Buy more of something you still have, and the date of the old pack stays until you say it is gone or give a new date | The old pack is the one that makes you ill | Proposed |
 | 95 | 2026-12-27 | We leave out the water of the Norwegian table, and what grows in the pan is worked out inside one table | It is exactly 100 minus the rest in 9 of 10 foods, also in salt: worked out, not measured. Mixing it with others gave lentils that grow too little | Proposed |
 | 96 | 2026-12-27 | "Without" in the search leaves out every recipe that names it anywhere, also as a choice, and says what it could not leave out | Somebody may search like that around an allergy | Proposed |
+| 97 | 2026-12-27 | 128 cuisines have a page. For most we have few recipes, so we count what their article names often and the others seldom, and say that | He wants to be nudged to new cuisines. An article is no statistic about what people eat | Proposed |
+| 98 | 2026-12-27 | "What is left after peeling" is the difference between two foods in one British table, and names both | Measured by one maker in one way. No pair in the table = we say nothing | Proposed |
+| 99 | 2026-12-27 | A can without a size weighs what our other recipes write for that can: the middle of three, or two that agree | A third of the dinners had no total because of it. It comes from recipes and says so | Proposed |
+| 100 | 2026-12-27 | A link that the AI made is called "chosen by AI, not checked by a person". `python3 -m pipeline review` asks a person, and only that changes the label | "By hand" sounded as if somebody had looked | Proposed |
+| 101 | 2026-12-27 | Dinners alone get no judgement about fruit, whole grain and nuts | Those are eaten at breakfast and lunch, and we would nag every week | Proposed |
+| 102 | 2026-12-27 | "Zonder vlees" leaves out all meat and what is made from it, also when a word in the steps names it. Fish stays | That is what people mean. Vegetarian is a stricter filter | Proposed |
 
 ## Where we are
 

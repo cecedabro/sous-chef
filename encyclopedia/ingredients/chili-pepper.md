@@ -27,8 +27,8 @@ decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 38 of our 98 recipes with chili pepper have it, 2.2 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 12 of our 98 recipes with chili pepper have it, 5.1 times as often as by chance
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 98 recipes with chili pepper have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 8 of our 98 recipes with chili pepper have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[garam masala](../ingredients/garam-masala.md)**: 7 of our 98 recipes with chili pepper have it, 8.9 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 19 of our 98 recipes with chili pepper have it, 3.0 times as often as by chance
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[tamarind](../ingredients/tamarind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes

@@ -23,7 +23,7 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[chili oil](../ingredients/chili-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[ginger](../ingredients/ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[ginger](../ingredients/ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

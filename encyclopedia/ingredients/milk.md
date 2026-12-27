@@ -30,7 +30,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[flour](../ingredients/flour.md)**: 229 of our 476 recipes with milk have it, 2.5 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 218 of our 476 recipes with milk have it, 2.4 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 217 of our 476 recipes with milk have it, 2.4 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 92 of our 476 recipes with milk have it, 3.6 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 82 of our 476 recipes with milk have it, 2.7 times as often as by chance
 - **[raisin](../ingredients/raisin.md)**: 34 of our 476 recipes with milk have it, 2.9 times as often as by chance

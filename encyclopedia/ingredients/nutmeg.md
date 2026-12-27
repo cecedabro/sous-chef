@@ -19,7 +19,7 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 - **[cinnamon](../ingredients/cinnamon.md)**: 60 of our 172 recipes with nutmeg have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[cloves](../ingredients/cloves.md)**: 31 of our 172 recipes with nutmeg have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[allspice](../ingredients/allspice.md)**: 17 of our 172 recipes with nutmeg have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[allspice](../ingredients/allspice.md)**: 16 of our 172 recipes with nutmeg have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 5 of our 172 recipes with nutmeg have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[egg](../ingredients/egg.md)**: 65 of our 172 recipes with nutmeg have it, 1.9 times as often as by chance
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 7 of our 172 recipes with nutmeg have it, 12.3 times as often as by chance

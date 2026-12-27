@@ -18,7 +18,7 @@ Variety of orange liqueur. [Wikipedia](https://en.wikipedia.org/wiki/Triple_sec)
 ## Goes with
 
 - **[lemon](../ingredients/lemon.md)**: 3 of our 6 recipes with orange liqueur have it, 12.7 times as often as by chance
-- **[tequila](../ingredients/tequila.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 2 of our own recipes
+- **[tequila](../ingredients/tequila.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 1 of our own recipes
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
 - **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[cranberry juice](../ingredients/cranberry-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

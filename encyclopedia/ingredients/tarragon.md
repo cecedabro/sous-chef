@@ -18,8 +18,8 @@ decilitre ground: about 32.5 g ([USDA FoodData Central, SR Legacy 2018](../../da
 ## Goes with
 
 - **[shallot](../ingredients/shallot.md)**: 6 of our 18 recipes with tarragon have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[basil](../ingredients/basil.md)**: 3 of our 18 recipes with tarragon have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[parsley](../ingredients/parsley.md)**: 4 of our 18 recipes with tarragon have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[basil](../ingredients/basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
 - **[tarragon vinegar](../ingredients/tarragon-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[oregano](../ingredients/oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
@@ -27,11 +27,10 @@ decilitre ground: about 32.5 g ([USDA FoodData Central, SR Legacy 2018](../../da
 - **[bearnaise](../ingredients/bearnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[chives](../ingredients/chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[thyme](../ingredients/thyme.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
+- **[thyme](../ingredients/thyme.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[fromage frais](../ingredients/fromage-frais.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[salmon](../ingredients/salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In spice mixes and flavour bases
 

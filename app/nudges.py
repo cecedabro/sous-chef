@@ -29,7 +29,7 @@ def _new_cuisine(k, finder, kitchen, stock, mine, rnd, recipe_cuisine):
     c = rnd.choice(new); hits = [h for h in finder.find(stock, mine=mine, limit=2000, meal='dinner') if h.id in k.cuisines[c]][:5]
     if not hits: return None
     h = rnd.choice(hits); miss = ', '.join(h.missing[:4]) + (' and more' if len(h.missing) > 4 else '')
-    return dict(text=f'Try something {c.title()}: {h.title}.', because=[f'you have not logged a {c.title()} dish yet', f'you miss: {miss}' if miss else 'you have everything we recognise in it'], link=f'/recipe/{h.id}', link_text='See the recipe')
+    return dict(text=f'Try something {c.title()}: {h.title}.', because=[f'you have not logged {'an' if c[0] in 'aeiou' else 'a'} {c.title()} dish yet', f'you miss: {miss}' if miss else 'you have everything we recognise in it'], link=f'/recipe/{h.id}', link_text='See the recipe')
 
 def _new_method(k, finder, kitchen, stock, mine, rnd, _):
     meals = kitchen.meals(); done = {x for m in meals for x in k.recipe_methods.get(m['recipe'], ())}

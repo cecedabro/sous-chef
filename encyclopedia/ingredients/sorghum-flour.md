@@ -16,7 +16,7 @@ decilitre: about 51.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.72); not in our own recipes
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.67); not in our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes
-- **[millet flour](../ingredients/millet-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); in 1 of our own recipes
+- **[millet flour](../ingredients/millet-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
 - **[guar gum](../ingredients/guar-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); not in our own recipes
 - **[glutinous rice flour](../ingredients/glutinous-rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[teff flour](../ingredients/teff-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes

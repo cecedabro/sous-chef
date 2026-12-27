@@ -8,7 +8,7 @@ Mexican avocado-based dip, spread, or salad. [Wikipedia](https://en.wikipedia.or
 
 ## Goes with
 
-- **[sour cream](../ingredients/sour-cream.md)**: 6 of our 6 recipes with guacamole have it, 50.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[sour cream](../ingredients/sour-cream.md)**: 4 of our 6 recipes with guacamole have it, 33.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 6 recipes with guacamole have it, 57.3 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 4 of our 6 recipes with guacamole have it, 11.8 times as often as by chance
 - **[cheese](../ingredients/cheese.md)**: 3 of our 6 recipes with guacamole have it, 22.3 times as often as by chance

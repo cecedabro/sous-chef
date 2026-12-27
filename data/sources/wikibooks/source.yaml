@@ -7,4 +7,6 @@ retrieved: 2026-12-25
 kind: written
 gives: 3,699 recipes with cuisine and steps, and counts made from them
 limits: Written by volunteers. Mostly American and European; small numbers for most cuisines.
-files: {}                 # the texts are in catalogue/recipes
+files: {}
+folders:                  # one checksum of all English recipes and their index (pipeline/cards.py); each text names its revision
+  catalogue/recipes: ea80d8cce23af39dcb2045839581de0b194d3d6a0d4ef53ed63e35c8f283f3ff

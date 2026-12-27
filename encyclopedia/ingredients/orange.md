@@ -25,7 +25,7 @@ piece: about 195 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[lemon](../ingredients/lemon.md)**: 22 of our 43 recipes with orange have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[lemon](../ingredients/lemon.md)**: 21 of our 43 recipes with orange have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
 - **[sparkling water](../ingredients/sparkling-water.md)**: 5 of our 43 recipes with orange have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[pineapple](../ingredients/pineapple.md)**: 4 of our 43 recipes with orange have it, 17.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[cinnamon](../ingredients/cinnamon.md)**: 11 of our 43 recipes with orange have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)

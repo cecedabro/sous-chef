@@ -17,9 +17,9 @@ Subtropical tree with leaves used culinarily. Latin: *Murraya koenigii*. [Wikipe
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 27 of our 32 recipes with curry leaf have it, 4.7 times as often as by chance
 - **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 32 recipes with curry leaf have it, 75.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 7 of our 32 recipes with curry leaf have it, 18.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[cilantro](../ingredients/cilantro.md)**: 12 of our 32 recipes with curry leaf have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[chana dal](../ingredients/chana-dal.md)**: 4 of our 32 recipes with curry leaf have it, 66.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 10 of our 32 recipes with curry leaf have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[ghee](../ingredients/ghee.md)**: 7 of our 32 recipes with curry leaf have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 2 of our own recipes
 - **[black lentil](../ingredients/black-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 2 of our own recipes

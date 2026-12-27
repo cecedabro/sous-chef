@@ -18,17 +18,17 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[olive oil](../ingredients/olive-oil.md)**: 122 of our 348 recipes with parsley have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[cilantro](../ingredients/cilantro.md)**: 77 of our 348 recipes with parsley have it, 3.9 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 70 of our 348 recipes with parsley have it, 3.7 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 44 of our 348 recipes with parsley have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[thyme](../ingredients/thyme.md)**: 43 of our 348 recipes with parsley have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[lemon juice](../ingredients/lemon-juice.md)**: 62 of our 348 recipes with parsley have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[celery](../ingredients/celery.md)**: 35 of our 348 recipes with parsley have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[berbere](../ingredients/berbere.md)**: 17 of our 348 recipes with parsley have it, 9.4 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 30 of our 348 recipes with parsley have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[dill](../ingredients/dill.md)**: 18 of our 348 recipes with parsley have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[celery](../ingredients/celery.md)**: 33 of our 348 recipes with parsley have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[cumin](../ingredients/cumin.md)**: 61 of our 348 recipes with parsley have it, 2.7 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 72 of our 348 recipes with parsley have it, 2.4 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 53 of our 348 recipes with parsley have it, 2.8 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 28 of our 348 recipes with parsley have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[carrot](../ingredients/carrot.md)**: 55 of our 348 recipes with parsley have it, 2.6 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 34 of our 348 recipes with parsley have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[cuttlefish](../ingredients/cuttlefish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

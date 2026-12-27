@@ -37,6 +37,8 @@
 </div>{% if nudge.picture %}{{ pic(nudge.picture) }}{% endif %}</section>
 {% endif %}
 
+{% if mix %}{% set m, id, miss = mix %}<a class="card hero" href="/learn/mixes/{{ id }}"><div><p class="soft">Mix it from your own jars</p><p class="display">{{ m.title }}</p><p class="soft">{{ m.items|map('name_of')|join(', ') }}</p><p>{% if miss %}You only miss {{ names[miss[0]] }}{% else %}<span class="have">You have everything</span>{% endif %}</p></div></a>{% endif %}
+
 {% if stock %}
 <div class="kitchen">
 {% for part in (('fridge', 'freezer'), ('cupboard',)) %}<div>

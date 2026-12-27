@@ -26,7 +26,7 @@ floret: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[cauliflower](../ingredients/cauliflower.md)**: 4 of our 23 recipes with broccoli have it, 32.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 23 recipes with broccoli have it, 24.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[green bean](../ingredients/green-bean.md)**: 4 of our 23 recipes with broccoli have it, 22.3 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 5 of our 23 recipes with broccoli have it, 9.6 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 7 of our 23 recipes with broccoli have it, 5.0 times as often as by chance

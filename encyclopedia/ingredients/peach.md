@@ -31,7 +31,7 @@ piece: about 150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 - **[apple](../ingredients/apple.md)**: 3 of our 21 recipes with peach have it, 7.7 times as often as by chance
 - **[dried pear](../ingredients/dried-pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); not in our own recipes
 - **[dried apple](../ingredients/dried-apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
-- **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[dried fig](../ingredients/dried-fig.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

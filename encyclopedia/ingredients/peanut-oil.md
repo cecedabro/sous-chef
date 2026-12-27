@@ -26,7 +26,6 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[cornmeal](../ingredients/cornmeal.md)**: 4 of our 36 recipes with peanut oil have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 36 recipes with peanut oil have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 36 recipes with peanut oil have it, 11.8 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 36 recipes with peanut oil have it, 8.2 times as often as by chance
 - **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 36 recipes with peanut oil have it, 10.4 times as often as by chance
 - **[beef](../ingredients/beef.md)**: 4 of our 36 recipes with peanut oil have it, 5.7 times as often as by chance
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

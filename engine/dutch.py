@@ -44,3 +44,10 @@ STEMS['bake'] = re.compile(r'(?i)\boven')                       # "bak" is for t
 def methods(text):
     """The cooking methods that these Dutch words name"""
     return {name for name, stem in STEMS.items() if stem.search(text)}
+
+
+def cuisine(word):
+    """'indiaas', 'indiase' -> 'indian'. None when it is no cuisine."""
+    word = word.lower()
+    known = WORDS['cuisines']
+    return next((known[w] for w in (word, word + 'e', re.sub('aas$', 'ase', word)) if w in known), None)

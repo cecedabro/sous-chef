@@ -81,7 +81,7 @@ class Amounts(unittest.TestCase):
     def test_a_curry_is_not_17_kcal(self):
         food, _, _, heavy = goals.of_recipe(K, F.page('p/potato-chickpea-curry')['lines'])
         self.assertGreater(food['energy-kcal'][1], 700)
-        self.assertEqual(heavy, ['coconut milk'])                         # a tin of it has no known weight, so the page gives no total
+        self.assertEqual(heavy, [])                                       # a tin of coconut milk: the size that our other recipes name
 
 
 class Food(unittest.TestCase):
@@ -136,7 +136,7 @@ class Pages(unittest.TestCase):
             k.cooked('x', 'Dish', [('carrot', 20, None), ('beef', None, None), ('rice', None, None)], [], 1, 2, None)
         page = TestClient(create(k), base_url='http://localhost').get('/week').text
         self.assertNotIn('doing fine', page)
-        self.assertIn('that we could count', page)
+        self.assertIn('could count too little', page)
 
 
 class DutchWords(unittest.TestCase):

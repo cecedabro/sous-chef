@@ -16,16 +16,16 @@
 
 - **[cumin](../ingredients/cumin.md)**: 11 of our 20 recipes with lamb have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[paprika](../ingredients/paprika.md)**: 10 of our 20 recipes with lamb have it, 9.3 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 7 of our 20 recipes with lamb have it, 17.9 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 7 of our 20 recipes with lamb have it, 9.5 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 8 of our 20 recipes with lamb have it, 7.4 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 6 of our 20 recipes with lamb have it, 11.5 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 11 of our 20 recipes with lamb have it, 3.7 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 20 recipes with lamb have it, 7.7 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 8 of our 20 recipes with lamb have it, 4.9 times as often as by chance
 - **[bell pepper](../ingredients/bell-pepper.md)**: 4 of our 20 recipes with lamb have it, 9.6 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 6 of our 20 recipes with lamb have it, 5.3 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 7 of our 20 recipes with lamb have it, 4.0 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 6 of our 20 recipes with lamb have it, 4.4 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 20 recipes with lamb have it, 5.8 times as often as by chance
 - **[lamb stock](../ingredients/lamb-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes

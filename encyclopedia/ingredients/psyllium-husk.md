@@ -18,7 +18,7 @@ Thickening agent. [Wikipedia](https://en.wikipedia.org/wiki/Psyllium) · [Nederl
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[chia seed](../ingredients/chia-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[rice flour](../ingredients/rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## Cuisines that use it most

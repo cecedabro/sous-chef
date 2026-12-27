@@ -14,8 +14,8 @@
 ## Goes with
 
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 14 of our 26 recipes with mixed vegetables have it, 3.0 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 26 recipes with mixed vegetables have it, 16.7 times as often as by chance
 - **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 26 recipes with mixed vegetables have it, 15.3 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 26 recipes with mixed vegetables have it, 12.5 times as often as by chance
 - **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 26 recipes with mixed vegetables have it, 10.9 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 26 recipes with mixed vegetables have it, 8.2 times as often as by chance
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes

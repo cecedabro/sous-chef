@@ -6,7 +6,7 @@ import collections, csv, json, re, sqlite3
 import yaml
 from engine import mixes
 from engine.matching import Matcher, key, load_list
-from . import botanicals, cards, check_links, dutchcookbook, edible, footprint, guides, link, openfoodfacts, recipes, season, tables, world
+from . import botanicals, cards, check_links, dutchcookbook, edible, footprint, guides, link, openfoodfacts, recipes, review, season, tables, world
 from .cards import LINKS, ROOT, SOURCES
 
 SCHEMA, DB = ROOT/'data/schema.sql', ROOT/'data/knowledge.db'
@@ -35,10 +35,11 @@ def add_taste(db):
 def add_nutrition(db, foods, alias, group, log):
     """All food tables, and the links to our ingredients: by hand first, then by name."""
     db.executemany('INSERT INTO nutrient VALUES (?,?,?,?,?,?)', [(i, n['en'], n['nl'], n['unit'], n['group'], pos) for pos, (i, n) in enumerate(tables.nutrients().items())])
+    right = review.checked()
     for t, some in foods.items():
         db.executemany('INSERT INTO nutrition_food VALUES (?,?,?,?,?)', [(f.code, f.name, f.group, t, f.url) for f in some])
         db.executemany('INSERT INTO nutrition_value VALUES (?,?,?,?)', [(f.code, n, v, note) for f in some for n, (v, note) in f.values.items()])
-        db.executemany("INSERT INTO nutrition_link VALUES (?,?,?,?,'hand')", link.by_hand(t))
+        db.executemany('INSERT INTO nutrition_link VALUES (?,?,?,?,?)', [(i, state, code, match, 'checked' if (t, i, state, code.removeprefix(tables.PREFIX[t])) in right else 'hand') for i, state, code, match in link.by_hand(t)])
     auto, dropped = link.by_name(foods, alias, group)
     link.write(auto)
     for links in auto.values():
@@ -59,7 +60,7 @@ def add_portions(db, foods):
     def first(link):
         """The best link of an ingredient comes first, and the first weight stays"""
         i, state, code, source, how, match = link
-        return i, match != 'same', order[source], state != 'raw', state != 'as-sold', state, how, code
+        return i, match != 'same', order[source], state != 'raw', state != 'as-sold', state, how == 'name', code
 
     def fits(i, unit, grams, state, match):
         if (i, unit, '') in wrong or (i, unit, f'{grams:g}') in wrong:

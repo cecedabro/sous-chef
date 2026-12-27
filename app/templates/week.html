@@ -2,9 +2,9 @@
 {% block main %}
 <h1>Your week</h1>
 {% if w.meals %}
-<section class="card"><p class="display first" style="font-size:21px">{% if wants %}{% if share < 100 %}The meals you logged have little {{ wants.name|lower }} for their size.{% else %}You had little {{ wants.name|lower }} this week.{% endif %}{% elif w.meals < enough %}{{ w.meals }} meal{{ 's' if w.meals != 1 }} logged. From {{ enough }} on, the app can say something about your week.{% elif few %}Few {{ few.name|lower }}: {{ few.had|number }} g that we could count, in {{ w.meals }} meals.{% elif not judged %}We could count too little of these dishes to judge your week.{% else %}Nothing stands out: from what you logged, you are doing fine.{% endif %}</p>
+<section class="card"><p class="display first" style="font-size:21px">{% if wants %}{% if share < 100 %}Your dinners had little {{ wants.name[0]|lower }}{{ wants.name[1:] }}.{% else %}You had little {{ wants.name[0]|lower }}{{ wants.name[1:] }} this week.{% endif %}{% elif w.meals < enough %}{{ w.meals }} meal{{ 's' if w.meals != 1 }} logged. From {{ enough }} on, the app can say something about your week.{% elif few %}We saw {% if few.had %}only {{ few.had|number }} g of{% else %}no{% endif %} {{ few.name|lower }} in your {{ w.meals }} meals.{% elif not judged %}We could count too little of these dishes to judge your week.{% else %}Nothing stands out: from what you logged, you are doing fine.{% endif %}</p>
 {% if dish %}<p>{{ names[dish[1]]|capitalize }} has a lot of it. For example in <b>{{ dish[0].title }}</b>.</p><p><a class="btn main" href="/recipe/{{ dish[0].id }}">See the dish</a></p>{% endif %}
-<p class="soft">Counted from {{ w.meals }} meal{{ 's' if w.meals != 1 }} on {{ w.days }} day{{ 's' if w.days != 1 }}, {{ w.counted }} of {{ w.lines }} ingredient lines. {% if share < 100 %}They are about {{ share|round|int }}% of the energy of a day, so we compare them with that part of the advice, not with a whole day.{% else %}What you ate but did not log is not in here.{% endif %}{% if learned %} You also learned <a href="/me#learned">{{ learned }} thing{{ 's' if learned != 1 }}</a> so far.{% endif %}</p></section>
+<p class="soft">Counted from {{ w.meals }} meal{{ 's' if w.meals != 1 }} on {{ w.days }} day{{ 's' if w.days != 1 }}, {{ w.counted }} of {{ w.lines }} ingredient lines. {% if share < 100 %}You logged about {{ share|round|int }}% of the energy of a day, so we compare with that part of the advice.{% else %}What you ate but did not log is not in here.{% endif %}{% if learned %} You also learned <a href="/me#learned">{{ learned }} thing{{ 's' if learned != 1 }}</a> so far.{% endif %}</p></section>
 
 <h2>Next to the Dutch advice</h2>
 <table class="facts">{% for g in plate %}{% set s = guidelines.sources[g.source] %}
@@ -13,7 +13,7 @@
 <td class="n">{{ g.had|number }} g{% if g.grams %}<br><span class="soft">{{ 'of' if g.more else 'max' }} {{ g.grams|number }} g</span>{% endif %}</td></tr>{% endfor %}</table>
 <p class="soft">Raw weights; dry beans are counted as cooked ones. From the Health Council of the Netherlands: {{ out(guidelines.sources['gr-2025'].url, 'advice 2025') }} and {{ out(guidelines.sources['gr-2015'].url, 'advice 2015') }}.</p>
 
-{% if low %}<h2>More of this</h2>{% for r, foods in low %}<p><b>{{ r.name }}</b> <span class="soft">{{ r.percent|round|int }}%</span></p><div class="chips">{% for i in foods[:6] %}<a class="chip" href="/cook?q={{ names[i]|urlencode }}">{% if picture(i) %}<img src="{{ picture(i) }}" alt="">{% endif %}{{ names[i] }}</a>{% endfor %}</div>{% endfor %}
+{% if low %}<h2>More of this</h2>{% for r, foods in low %}<p><a href="/learn/nutrients/{{ r.id }}"><b>{{ r.name }}</b></a> <span class="soft">{{ r.percent|round|int }}%</span></p><div class="chips">{% for i in foods[:6] %}<a class="chip" href="/cook?q={{ names[i]|urlencode }}">{% if picture(i) %}<img src="{{ picture(i) }}" alt="">{% endif %}{{ names[i] }}</a>{% endfor %}</div>{% endfor %}
 {% endif %}
 
 <details><summary>All nutrients, for the {{ w.days }} day{{ 's' if w.days != 1 }} you logged</summary>

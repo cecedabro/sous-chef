@@ -14,7 +14,7 @@
 
 ## Goes with
 
-- **[hazelnut](../ingredients/hazelnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
+- **[hazelnut](../ingredients/hazelnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 
 ## Nutrition per 100 g
 

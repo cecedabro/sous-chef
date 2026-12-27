@@ -13,9 +13,9 @@
 
 ## Goes with
 
-- **[cloves](../ingredients/cloves.md)**: 23 of our 50 recipes with allspice have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[nutmeg](../ingredients/nutmeg.md)**: 17 of our 50 recipes with allspice have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[cloves](../ingredients/cloves.md)**: 22 of our 50 recipes with allspice have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
 - **[cinnamon](../ingredients/cinnamon.md)**: 22 of our 50 recipes with allspice have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[nutmeg](../ingredients/nutmeg.md)**: 16 of our 50 recipes with allspice have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[mace](../ingredients/mace.md)**: 4 of our 50 recipes with allspice have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 8 of our 50 recipes with allspice have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[ground ginger](../ingredients/ground-ginger.md)**: 5 of our 50 recipes with allspice have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)

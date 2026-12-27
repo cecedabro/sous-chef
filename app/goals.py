@@ -19,9 +19,11 @@ EFSA = load('reference-intakes.yaml')                   # EFSA: men and women ap
 GUIDELINES = load('guidelines.yaml')                    # Health Council of the Netherlands: food groups
 REFERENCES = {'label': 'the EU food label (one number for all adults)', 'men': 'EFSA, men', 'women': 'EFSA, women'}
 NOT_AS_SUCH = {'spice', 'herb', 'baking and sweet', 'drink and liquid', 'oil and fat', 'stock and soup', 'sauce and condiment'}       # nobody eats 100 g of these
+BY_THE_SPOON = {'lemongrass', 'sun-dried-tomato', 'garlic', 'horseradish', 'capers', 'tamarind', 'maraschino-cherry', 'candied-cherry', 'chili-pepper', 'green-chili-pepper', 'red-chili-pepper', 'jalapeno', 'ghee', 'suet'}      # nor of these
 EATEN_COOKED = {'plant protein and pulse', 'grain, pasta and bread'}
 HEAVY = {'meat', 'fish', 'plant protein and pulse', 'grain, pasta and bread', 'potato', 'sweet-potato', 'coconut-milk', 'cream', 'cheese'}      # without these a total says nothing
 RICH = {'flour', 'sugar', 'butter'}                     # the same, when the recipe names an amount that we cannot weigh
+NAMES = {'epa-and-dha': 'Omega 3 from fish (EPA and DHA)', 'vitamin-b5': 'Vitamin B5'}
 NO_GOAL = {'energy-kcal', 'energy-kj', 'energy', 'carbohydrate', 'fat', 'water'}      # a range or a means, not something to get more of
 SALT = {'iodine'}                                       # comes mostly from salt, and "salt to taste" has no amount: we would always say too little
 WHOLE_DAY = 60                                          # percent of a day's energy. With less, breakfast and lunch are not logged
@@ -34,10 +36,20 @@ def reference(kitchen):
     daily = {n: tuple(v) for n, v in INTAKE['amounts'].items()}
     if choice in ('men', 'women'):
         for n, (men, women, unit, _) in EFSA['amounts'].items():
-            name = daily[n][2] if n in daily else n.replace('-', ' ').capitalize()
+            name = daily[n][2] if n in daily else NAMES.get(n, n.replace('-', ' ').capitalize())
             daily[n] = (men if choice == 'men' else women, unit, name)
     source = EFSA if choice in ('men', 'women') else INTAKE
     return dict(choice=choice, name=REFERENCES[choice], daily=daily, source=source['source'], url=source['url'])
+
+
+def advice(kitchen):
+    """{nutrient: (amount, unit, name, who says it, url)}: your own list, and what only EFSA has, such as fibre and omega 3"""
+    mine = reference(kitchen)
+    out = {n: (*v, mine['name'], mine['url']) for n, v in mine['daily'].items() if n not in NO_GOAL}
+    for n, (men, women, unit, _) in EFSA['amounts'].items():
+        if n not in out and men == women:
+            out[n] = (men, unit, NAMES.get(n, n.replace('-', ' ').capitalize()), 'EFSA, the same for men and women', EFSA['url'])
+    return out
 
 
 def of_recipe(k, lines):
@@ -96,7 +108,7 @@ def judged(result):
 
 def few(plate, result):
     """The food group you had least of, by what we could count: under a third of the advice for the days you logged. Grams of a group are a lower limit, so the page says "at least"."""
-    if result['meals'] < ENOUGH:
+    if not judged(result) or part_of_a_day(result) < 100:                      # dinners alone say nothing about the fruit and the bread of a day
         return None
     some = [g for g in plate if g['grams'] and g['more'] and g['had'] < g['grams'] * result['days'] / 7 / 3]
     return min(some, key=lambda g: g['had'] / g['grams'], default=None)
@@ -142,17 +154,22 @@ def plate(k, kitchen, days=7):
             for name, rule in GUIDELINES['food'].items()]
 
 
-def rich_in(k, nutrient, n=8, stock=(), avoid=lambda i: False):
-    """Foods with the most of it per 100 g as you eat them, what you have at home first. avoid: what must not be proposed to you."""
+def foods_with(k, nutrient, avoid=lambda i: False):
+    """[(per 100 g as you eat it, ingredient, its nutrition)], the most first. avoid: what must not be proposed to you."""
     got = []
     for i in k.names:
-        if k.group[i] in NOT_AS_SUCH or i.endswith(('-zest', '-peel', '-powder', '-flour')) or len(k.used_in.get(i, ())) < 5 or avoid(i):
+        if k.group[i] in NOT_AS_SUCH or i in BY_THE_SPOON or i.endswith(('-zest', '-peel', '-powder', '-flour')) or len(k.used_in.get(i, ())) < 5 or avoid(i):
             continue
         nutrition = amounts.profile(k, i, 'cooked') if k.group[i] in EATEN_COOKED else k.nutrition(i)
         if k.group[i] in EATEN_COOKED and nutrition and nutrition.state not in ('cooked', 'tinned', 'as-sold'):
             continue
         per_100 = nutrition and nutrition.note == 'same food' and nutrition.state != 'dried' and amount_of(nutrition, nutrient)
         if per_100:
-            got.append((per_100, i))
-    top = [i for _, i in sorted(got, key=lambda x: -x[0])[:40]]
+            got.append((per_100, i, nutrition))
+    return sorted(got, key=lambda x: (-x[0], x[1]))
+
+
+def rich_in(k, nutrient, n=8, stock=(), avoid=lambda i: False):
+    """The ingredients of foods_with: up to three that you have at home, then the others"""
+    top = [i for _, i, _ in foods_with(k, nutrient, avoid)[:40]]
     return [i for i in top if i in stock][:3] + [i for i in top if i not in stock][:n]

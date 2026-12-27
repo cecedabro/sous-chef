@@ -13,14 +13,14 @@ Latin: *Origanum vulgare*. [Wikipedia](https://en.wikipedia.org/wiki/Oregano) ·
 
 ## Goes with
 
-- **[basil](../ingredients/basil.md)**: 32 of our 122 recipes with oregano have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[thyme](../ingredients/thyme.md)**: 27 of our 122 recipes with oregano have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
+- **[basil](../ingredients/basil.md)**: 31 of our 122 recipes with oregano have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[thyme](../ingredients/thyme.md)**: 26 of our 122 recipes with oregano have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
 - **[cumin](../ingredients/cumin.md)**: 28 of our 122 recipes with oregano have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[marjoram](../ingredients/marjoram.md)**: 9 of our 122 recipes with oregano have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[olive oil](../ingredients/olive-oil.md)**: 54 of our 122 recipes with oregano have it, 3.0 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 30 of our 122 recipes with oregano have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[rosemary](../ingredients/rosemary.md)**: 16 of our 122 recipes with oregano have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[canned tomato](../ingredients/canned-tomato.md)**: 15 of our 122 recipes with oregano have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[marjoram](../ingredients/marjoram.md)**: 8 of our 122 recipes with oregano have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[parsley](../ingredients/parsley.md)**: 28 of our 122 recipes with oregano have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[feta](../ingredients/feta.md)**: 7 of our 122 recipes with oregano have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 17 of our 122 recipes with oregano have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[tomato purée](../ingredients/tomato-puree.md)**: 7 of our 122 recipes with oregano have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)

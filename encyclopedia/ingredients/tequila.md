@@ -19,7 +19,7 @@ Alcoholic beverage originating from Mexico. [Wikipedia](https://en.wikipedia.org
 
 - **[lime juice](../ingredients/lime-juice.md)**: 5 of our 11 recipes with tequila have it, 25.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[habanero](../ingredients/habanero.md)**: 4 of our 11 recipes with tequila have it, 49.7 times as often as by chance
-- **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 2 of our own recipes
+- **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 1 of our own recipes
 - **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[lime](../ingredients/lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

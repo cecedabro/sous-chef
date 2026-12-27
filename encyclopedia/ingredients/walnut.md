@@ -37,10 +37,10 @@ decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[apple](../ingredients/apple.md)**: 7 of our 58 recipes with walnut have it, 6.5 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 12 of our 58 recipes with walnut have it, 3.2 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: 6 of our 58 recipes with walnut have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[pistachio](../ingredients/pistachio.md)**: 3 of our 58 recipes with walnut have it, 11.5 times as often as by chance
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 58 recipes with walnut have it, 7.3 times as often as by chance
 - **[jam](../ingredients/jam.md)**: 3 of our 58 recipes with walnut have it, 8.4 times as often as by chance
 - **[almond](../ingredients/almond.md)**: 4 of our 58 recipes with walnut have it, 5.1 times as often as by chance
+- **[evaporated milk](../ingredients/evaporated-milk.md)**: 3 of our 58 recipes with walnut have it, 7.1 times as often as by chance
 - **[walnut oil](../ingredients/walnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[brazil nut](../ingredients/brazil-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 

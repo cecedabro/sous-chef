@@ -18,7 +18,6 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Goes with
 
 - **[mustard](../ingredients/mustard.md)**: 11 of our 104 recipes with vinegar have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[lemon juice](../ingredients/lemon-juice.md)**: 20 of our 104 recipes with vinegar have it, 2.6 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 8 of our 104 recipes with vinegar have it, 4.9 times as often as by chance
 - **[pickle](../ingredients/pickle.md)**: 5 of our 104 recipes with vinegar have it, 8.2 times as often as by chance
 - **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 104 recipes with vinegar have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)

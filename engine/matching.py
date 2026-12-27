@@ -117,7 +117,7 @@ class Matcher:
         if not t: return [], 'unknown'
         raw, rest = ' , '.join(parts), parts[parts.index(t) + 1:]
         # "peanut, canola or corn oil", "chicken or vegetable broth": the last word belongs to every item
-        m = re.search(r'(?i)(?:,|\bor\b|/).*?\b(oil|broth|stock|vinegar|flour|juice|leaves)\b', raw)
+        m = re.search(r'(?i)(?:,|\bor\b|/).*?\b(oil|broth|stock|vinegar|flour|juice|leaves|tortillas?)\b', raw)
         if m and key(t + ' ' + m[1]) and s.one(t + ' ' + m[1])[1] == 'sure' and ' or ' not in t and not t.lower().endswith(m[1].lower()): t += ' ' + m[1]
         if re.search(r'(?i)\b(tsp|teaspoons?|pinch|dash|ground)\b.*\bred pepper\b(?! (?:flake|paste))', t): t = 'cayenne pepper'
         full = s.one(t)
@@ -127,7 +127,7 @@ class Matcher:
         parts = [p for p in re.split(r'\bor\b|/| and (?=\w)|\band/or\b|&|\+', t) if words(p) and not all(x in SKIP for x in words(p))]
         if len(parts) > 1:
             tail = parts[-1].split()[-1].strip('.').lower()
-            if tail in ('oil', 'broth', 'stock', 'vinegar', 'flour', 'juice', 'leaves'):
+            if tail in ('oil', 'broth', 'stock', 'vinegar', 'flour', 'juice', 'leaves', 'tortilla', 'tortillas'):
                 parts = [f'{p} {tail}' if not p.strip().lower().endswith(tail) and s.one(f'{p} {tail}')[1] == 'sure' else p for p in parts]
             got = [s.one(p) for p in parts]
             hits = list(dict.fromkeys(g[0] for g in got if g[0]))

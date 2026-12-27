@@ -24,14 +24,14 @@ Basic food ingredient, derived by grinding or mashing the whole grain of wheat. 
 - **[yeast](../ingredients/yeast.md)**: 3 of our 26 recipes with whole wheat flour have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[milk](../ingredients/milk.md)**: 10 of our 26 recipes with whole wheat flour have it, 3.4 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 26 recipes with whole wheat flour have it, 2.4 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 8 of our 26 recipes with whole wheat flour have it, 1.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[flour](../ingredients/flour.md)**: 7 of our 26 recipes with whole wheat flour have it, 1.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[wheat bran](../ingredients/wheat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[oat bran](../ingredients/oat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[dry yeast](../ingredients/dry-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[whey powder](../ingredients/whey-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

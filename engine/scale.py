@@ -18,11 +18,12 @@ def nice(x):
     return f'{whole or ""}{sign}' or f'{x:.2g}'
 
 
-UNIT = r'(?:g|kg|ml|cl|dl|l|grams?|fl\.? oz|fluid ounces?|ounces?|oz|pounds?|lbs?|cups?|tablespoons?|tbsp|teaspoons?|tsp|lit(?:re|er)s?|pints?|quarts?|sticks?)'
+UNIT = r'(?:g|kg|ml|cl|dl|l|gr|grams?|el|tl|eetlepels?|theelepels?|fl\.? oz|fluid ounces?|ounces?|oz|pounds?|lbs?|cups?|tablespoons?|tbsp|teaspoons?|tsp|lit(?:re|er)s?|pints?|quarts?|sticks?)'
 BEFORE = r"""(\s*(?:(?:about|ca\.?|c\.a\.|approximately|circa|ongeveer|ruim|minimaal|maximaal|minstens|at\ least|up\ to|±|~)\s*)?
               (?:(?:the\s+)?(?:(?:grated|finely grated)\s+)?(?:juice|zest|sap|rasp)(?:\s+(?:and|en|\+|&)\s+(?:juice|zest|sap|rasp))?\s+(?:of|van)\s+(?:about\s+)?)?)"""
+PACK = r'(?:cans?|tins?|packages?|packets?|packs?|pkgs?\.?|jars?|bottles?|bags?|boxes|box|containers?|blik(?:ken|jes?)?|pak(?:ken|jes?)?|pot(?:ten|jes?)|zak(?:ken|jes?)?)'
 BETWEEN = r'\s*(?:-|–|to|or|à|á|a|tot|of)\s*'
-EITHER = re.compile(rf'(\(\s*(?:about |~)?|/|\bor\s|\bplus\s|\+\s?|\band\s|(?<=lb)\s|(?<=pound)\s|(?<=pounds)\s)(\s*)(?P<much>{NUMBER}(?:\s*(?:-|–|to)\s*{NUMBER})?)(?=\s*-?\s*{UNIT}\b)', re.I)
+EITHER = re.compile(rf'(\(\s*(?:about |~)?|/|\bor\s|\bplus\s|\+\s?|\band\s|\ben\s|(?<=lb)\s|(?<=pound)\s|(?<=pounds)\s)(\s*)(?P<much>{NUMBER}(?:\s*(?:-|–|to)\s*{NUMBER})?)(?=\s*-?\s*{UNIT}\b)', re.I)
 PER_PIECE = re.compile(r'(?i)\b(?:each|per|every|apiece|at a time|elke?|ieder|balls?|patties|portions of|pieces of|balletjes)\b')          # says how much for one, and one stays one
 
 
@@ -45,6 +46,8 @@ def scale(text, factor):
         return text
     if re.match(r'\s*-?\s*\(', rest):                                      # "2 (400 g) cans": the size of one can
         return out + rest
+    if number(re.match(NUMBER, m['much'])) == 1 and re.match(rf'(?i)\s*{PACK}\b[^(]{{0,12}}\([^)]*\d[^)]*{UNIT}\b[^)]*\)', rest):      # "1 can (6 oz)": the size of one, too
+        return out + (rest if re.search(r'(?i)\([^)]*\b(?:each|elk)\b', rest) else re.sub(r'(,[^)]*)?\)', lambda e: ' each' + e[0], rest, count=1))
     return out + EITHER.sub(lambda e: e[1] + e[2] + _grow(e['much'], factor), rest)          # "4 cups (500 g) flour": both
 
 
@@ -62,7 +65,7 @@ def scale_step(text, factor, things=()):
     """
     if factor == 1:
         return text
-    unit = r'(?P<unit>g|kg|ml|cl|dl|l|grams?|ounces?|oz|pounds?|lbs?|cups?|tablespoons?|tbsp|teaspoons?|tsp|litres?|liters?|pints?|quarts?|el|tl|eetlepels?|theelepels?)\b(?!\s*(?:pan|pot|dish|tin|ramekin|ladle|measure|baking|each))'
+    unit = rf'(?P<unit>{UNIT})\b(?!\s*(?:pan|pot|dish|tin|ramekin|ladle|measure|baking|each))'
     grown = lambda m, new: m[0] if PER_PIECE.search(_clause(m.string, m.start())) else f'{m[0]} [{new}]'
     names = '|'.join(re.escape(t) for t in sorted(things, key=len, reverse=True))
     if names:

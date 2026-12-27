@@ -18,7 +18,6 @@ piece: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 ## Goes with
 
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 7 of our 34 recipes with sweet potato have it, 14.5 times as often as by chance
-- **[yam](../ingredients/yam.md)**: 3 of our 34 recipes with sweet potato have it, 28.8 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 34 recipes with sweet potato have it, 3.6 times as often as by chance
 - **[orange zest](../ingredients/orange-zest.md)**: 3 of our 34 recipes with sweet potato have it, 15.0 times as often as by chance
 - **[okra](../ingredients/okra.md)**: 3 of our 34 recipes with sweet potato have it, 13.9 times as often as by chance

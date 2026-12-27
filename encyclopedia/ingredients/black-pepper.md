@@ -25,9 +25,9 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[cumin](../ingredients/cumin.md)**: 142 of our 1326 recipes with black pepper have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[rosemary](../ingredients/rosemary.md)**: 77 of our 1326 recipes with black pepper have it, 2.3 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 93 of our 1326 recipes with black pepper have it, 2.1 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 83 of our 1326 recipes with black pepper have it, 2.2 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 131 of our 1326 recipes with black pepper have it, 1.8 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 143 of our 1326 recipes with black pepper have it, 1.8 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 82 of our 1326 recipes with black pepper have it, 2.1 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 129 of our 1326 recipes with black pepper have it, 1.8 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 95 of our 1326 recipes with black pepper have it, 1.9 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 22 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 10 of our own recipes
@@ -37,7 +37,7 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[beef tongue](../ingredients/beef-tongue.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 3 of our own recipes
 - **[pink peppercorn](../ingredients/pink-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[cinnamon](../ingredients/cinnamon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 68 of our own recipes
+- **[cinnamon](../ingredients/cinnamon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 67 of our own recipes
 - **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[pork trotter](../ingredients/pork-trotter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[tripe](../ingredients/tripe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes

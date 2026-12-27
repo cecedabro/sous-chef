@@ -27,7 +27,6 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 - **[ricotta](../ingredients/ricotta.md)**: 6 of our 62 recipes with spinach have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[salsa](../ingredients/salsa.md)**: 4 of our 62 recipes with spinach have it, 22.8 times as often as by chance
-- **[bitterleaf](../ingredients/bitterleaf.md)**: 3 of our 62 recipes with spinach have it, 41.0 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 9 of our 62 recipes with spinach have it, 5.5 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 7 of our 62 recipes with spinach have it, 6.6 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 62 recipes with spinach have it, 8.8 times as often as by chance
@@ -37,6 +36,7 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 62 recipes with spinach have it, 6.8 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 6 of our 62 recipes with spinach have it, 4.3 times as often as by chance
 - **[chili pepper](../ingredients/chili-pepper.md)**: 6 of our 62 recipes with spinach have it, 4.2 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 62 recipes with spinach have it, 7.1 times as often as by chance
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

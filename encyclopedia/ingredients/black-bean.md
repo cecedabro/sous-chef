@@ -25,7 +25,6 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 24 recipes with black bean have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[cumin](../ingredients/cumin.md)**: 11 of our 24 recipes with black bean have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[chili powder](../ingredients/chili-powder.md)**: 5 of our 24 recipes with black bean have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[pinto bean](../ingredients/pinto-bean.md)**: 3 of our 24 recipes with black bean have it, 66.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[salsa](../ingredients/salsa.md)**: 3 of our 24 recipes with black bean have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[corn](../ingredients/corn.md)**: 3 of our 24 recipes with black bean have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[cilantro](../ingredients/cilantro.md)**: 5 of our 24 recipes with black bean have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
@@ -33,18 +32,18 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[sour cream](../ingredients/sour-cream.md)**: 4 of our 24 recipes with black bean have it, 8.4 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 4 of our 24 recipes with black bean have it, 5.8 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 24 recipes with black bean have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 2 of our own recipes
 - **[great northern bean](../ingredients/great-northern-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[black eyed pea](../ingredients/black-eyed-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
-- **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[white bean](../ingredients/white-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[lentil](../ingredients/lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 
 ## Cuisines that use it most
 

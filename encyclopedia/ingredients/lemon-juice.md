@@ -32,12 +32,12 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[coriander seed](../ingredients/coriander-seed.md)**: 29 of our 316 recipes with lemon juice have it, 2.3 times as often as by chance
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 19 of our 316 recipes with lemon juice have it, 2.9 times as often as by chance
 - **[yogurt](../ingredients/yogurt.md)**: 19 of our 316 recipes with lemon juice have it, 2.7 times as often as by chance
-- **[vinegar](../ingredients/vinegar.md)**: 20 of our 316 recipes with lemon juice have it, 2.6 times as often as by chance
 - **[mint](../ingredients/mint.md)**: 16 of our 316 recipes with lemon juice have it, 2.9 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 15 of our 316 recipes with lemon juice have it, 3.0 times as often as by chance
 - **[arugula](../ingredients/arugula.md)**: 4 of our 316 recipes with lemon juice have it, 8.9 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 33 of our 316 recipes with lemon juice have it, 1.9 times as often as by chance
-- **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 5 of our own recipes
+- **[turmeric](../ingredients/turmeric.md)**: 23 of our 316 recipes with lemon juice have it, 2.1 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 
 ## In threes
 

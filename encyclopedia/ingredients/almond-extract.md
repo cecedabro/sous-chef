@@ -25,7 +25,7 @@ Culinary liquid made from almonds. [Wikidata Q104858254](https://www.wikidata.or
 - **[cherry pie filling](../ingredients/cherry-pie-filling.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[sour cherry](../ingredients/sour-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[almond](../ingredients/almond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
+- **[almond](../ingredients/almond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 

@@ -6,7 +6,6 @@
 
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 5 recipes with bitterleaf have it, 84.8 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 4 of our 5 recipes with bitterleaf have it, 47.1 times as often as by chance
-- **[spinach](../ingredients/spinach.md)**: 3 of our 5 recipes with bitterleaf have it, 41.0 times as often as by chance
 
 ## Nutrition per 100 g
 

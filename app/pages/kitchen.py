@@ -9,6 +9,7 @@ from fastapi.responses import JSONResponse
 from engine.matching import key
 from engine.words import FROZEN, pieces
 from .. import nudges
+from ..find import FREE
 from ..kitchen import LEVELS, PLACES
 
 NOT_COLD = {'potato', 'sweet-potato', 'onion', 'garlic', 'tomato', 'banana', 'avocado', 'pineapple', 'mango', 'melon', 'pumpkin', 'lemon', 'lime', 'orange', 'grapefruit', 'mandarin',
@@ -107,6 +108,16 @@ def add(app, c):
             return c.go(back, 'That was everything for what you have at home. Here are the first ones again')
         return c.go(back)
 
+    def mix_of_today():
+        """A spice mix with amounts, of which you miss one thing at most -> (mix, its id, what you miss) or None. Another one every day."""
+        home, some = c.finder.home(kitchen.stock()), []
+        for x, m in c.mixes.items():
+            if len(m.items) >= 3 and all(m.items.values()) and not any(a in c.mine for i in m.items for a, _ in k.allergens(i)):
+                miss = [i for i in m.items if i not in FREE and not c.finder.at_home([i], home)]
+                if len(miss) <= 1:
+                    some.append((m, x, miss))
+        return some[kitchen.today().toordinal() % len(some)] if some else None
+
     @app.get('/')
     def home(request: Request):
         stock, today = kitchen.stock(), kitchen.today()
@@ -121,7 +132,7 @@ def add(app, c):
         first = sorted((x.days(today), i) for i, x in stock.items() if x.days(today) is not None and x.days(today) <= 3 and not (x.date_kind == 'use_by' and x.days(today) < 0))
         passed = [i for i, x in stock.items() if x.date_kind == 'use_by' and x.days(today) is not None and x.days(today) < 0]
         listed = {x['ingredient'] for x in kitchen.shopping()}
-        return c.show(request, 'kitchen', tonight=tonight, meant=meant, left=left_over(), cooked_today=any(m['day'] == today.isoformat() for m in kitchen.meals(1)), shelves=shelves(), stock=stock, nudge=nudge, first=first, passed=passed, start=START,
+        return c.show(request, 'kitchen', mix=mix_of_today(), tonight=tonight, meant=meant, left=left_over(), cooked_today=any(m['day'] == today.isoformat() for m in kitchen.meals(1)), shelves=shelves(), stock=stock, nudge=nudge, first=first, passed=passed, start=START,
                       low=[i for i, x in stock.items() if x.level == 'low' and i not in listed])
 
     @app.post('/stock')

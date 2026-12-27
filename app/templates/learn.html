@@ -8,7 +8,7 @@
 <div class="tiles">{% for g, face in groups.items() %}<a class="tile" href="/learn?kind=ingredients&group={{ g|urlencode }}">{{ pic(face) }}<b class="first">{{ g }}</b><small>{{ group_size[g] }}</small></a>{% endfor %}</div>
 <h2>More</h2>
 <div class="rows">
-{% for x, about in (('mixes', 'Which spices belong together: garam masala, berbere, za’atar'), ('cuisines', 'What makes a kitchen Thai, Georgian or Peruvian'), ('lessons', 'Small things that make you cook better, each with where we read it'), ('methods', 'What frying, steaming and resting do'), ('wild', 'Weeds and herbs you can pick, and what they are mistaken for'), ('articles', 'Techniques, guides and tools from the open cookbook')) %}
+{% for x, about in (('mixes', 'Which spices belong together: garam masala, berbere, za’atar'), ('cuisines', 'What makes a kitchen Thai, Georgian or Peruvian'), ('nutrients', 'What gives me iron, fibre or omega 3'), ('lessons', 'Small things that make you cook better, each with where we read it'), ('methods', 'What frying, steaming and resting do'), ('wild', 'Weeds and herbs you can pick, and what they are mistaken for'), ('articles', 'Techniques, guides and tools from the open cookbook')) %}
 <a href="/learn?kind={{ x }}"><span><b>{{ kinds[x] }}</b><br><small>{{ about }}</small></span><small>{{ sizes[x] }}</small></a>
 {% endfor %}
 <a href="/learn/taste"><span><b>Taste</b><br><small>Make it deeper, fresher or rounder: what is strongest in what</small></span><small>6</small></a>

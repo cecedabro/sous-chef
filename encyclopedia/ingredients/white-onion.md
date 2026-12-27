@@ -19,7 +19,6 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 - **[capers](../ingredients/capers.md)**: 3 of our 25 recipes with white onion have it, 18.8 times as often as by chance
 - **[green bean](../ingredients/green-bean.md)**: 3 of our 25 recipes with white onion have it, 15.4 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 25 recipes with white onion have it, 5.8 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 5 of our 25 recipes with white onion have it, 4.9 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 3 of our 25 recipes with white onion have it, 7.6 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 9 of our 25 recipes with white onion have it, 2.4 times as often as by chance

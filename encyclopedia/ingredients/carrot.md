@@ -30,7 +30,7 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 - **[celery](../ingredients/celery.md)**: 78 of our 257 recipes with carrot have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[potato](../ingredients/potato.md)**: 73 of our 257 recipes with carrot have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[bay leaf](../ingredients/bay-leaf.md)**: 50 of our 257 recipes with carrot have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[pea](../ingredients/pea.md)**: 26 of our 257 recipes with carrot have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[pea](../ingredients/pea.md)**: 25 of our 257 recipes with carrot have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[cabbage](../ingredients/cabbage.md)**: 21 of our 257 recipes with carrot have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[leek](../ingredients/leek.md)**: 29 of our 257 recipes with carrot have it, 7.1 times as often as by chance
 - **[cauliflower](../ingredients/cauliflower.md)**: 12 of our 257 recipes with carrot have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
@@ -43,7 +43,7 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[pattypan squash](../ingredients/pattypan-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
-- **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
+- **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[blue cheese](../ingredients/blue-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[veal shank](../ingredients/veal-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes

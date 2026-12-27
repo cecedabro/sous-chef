@@ -19,8 +19,6 @@ decilitre: about 132 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 28 recipes with maple syrup have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 28 recipes with maple syrup have it, 9.3 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 6 of our 28 recipes with maple syrup have it, 6.4 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 28 recipes with maple syrup have it, 4.2 times as often as by chance
 - **[almond](../ingredients/almond.md)**: 3 of our 28 recipes with maple syrup have it, 8.0 times as often as by chance
 - **[banana](../ingredients/banana.md)**: 3 of our 28 recipes with maple syrup have it, 7.0 times as often as by chance
 - **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

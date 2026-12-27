@@ -67,7 +67,7 @@ def add_recipes(db, alias, names, log):
         used.update(inside)
         some = sorted(inside)
         together.update((a, b) for n, a in enumerate(some) for b in some[n + 1:])
-    db.executemany("INSERT INTO pairing VALUES (?,?,'wikibooks',?,?)",
+    db.executemany("INSERT INTO pairing VALUES (?,?,'wikibooks',?,?,NULL)",
                    [(a, b, round(above_chance(both, used[a], used[b], len(recipes)), 4), both) for (a, b), both in together.items() if both >= AT_LEAST])
     log['lines'], log['missing'], log['recipes'] = how_sure, not_understood, len(recipes)
     return matcher
@@ -75,9 +75,10 @@ def add_recipes(db, alias, names, log):
 
 def add_flavorgraph(db, matcher, log):
     """The same from about a million recipes, counted by others. Only names that we understand."""
-    folder, node, best = SOURCES/'flavorgraph', {}, {}
+    folder, node, raw, best = SOURCES/'flavorgraph', {}, {}, {}
     for r in csv.DictReader((folder/'nodes_191120.csv').open(encoding='utf-8')):
         if r['node_type'] == 'ingredient':
+            raw[r['node_id']] = r['name']
             found, how = matcher.line(r['name'].replace('_', ' '))
             if how == 'sure' and len(found) == 1:
                 node[r['node_id']] = found[0]
@@ -85,6 +86,6 @@ def add_flavorgraph(db, matcher, log):
         a, b = node.get(e['id_1']), node.get(e['id_2'])
         if e['edge_type'] == 'ingr-ingr' and a and b and a != b:
             pair = min(a, b), max(a, b)
-            best[pair] = max(best.get(pair, 0), float(e['score']))
-    db.executemany("INSERT INTO pairing VALUES (?,?,'flavorgraph',?,NULL)", [(a, b, round(score, 4)) for (a, b), score in best.items()])
+            best[pair] = max(best.get(pair, (0, '')), (float(e['score']), f"{raw[e['id_1']]} + {raw[e['id_2']]}"))
+    db.executemany("INSERT INTO pairing VALUES (?,?,'flavorgraph',?,NULL,?)", [(a, b, round(score, 4), record) for (a, b), (score, record) in best.items()])
     log['flavorgraph'] = f' {len(node)} of its names map to {len(set(node.values()))} ingredients, {len(best)} links'

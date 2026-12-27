@@ -18,10 +18,10 @@ piece: about 830 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 ## Goes with
 
 - **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
-- **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
+- **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[leek](../ingredients/leek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
+- **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[savoy cabbage](../ingredients/savoy-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[potato](../ingredients/potato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes

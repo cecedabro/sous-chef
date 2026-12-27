@@ -25,9 +25,9 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 54 of our 275 recipes with cumin have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 25 of our 275 recipes with cumin have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[chili powder](../ingredients/chili-powder.md)**: 19 of our 275 recipes with cumin have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 18 of our 275 recipes with cumin have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[cardamom](../ingredients/cardamom.md)**: 23 of our 275 recipes with cumin have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[garam masala](../ingredients/garam-masala.md)**: 15 of our 275 recipes with cumin have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 17 of our 275 recipes with cumin have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[garlic paste](../ingredients/garlic-paste.md)**: 10 of our 275 recipes with cumin have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes

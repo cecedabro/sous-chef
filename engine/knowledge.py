@@ -1,5 +1,5 @@
 """Read data/knowledge.db. The rest of the engine asks its questions here and never writes SQL itself."""
-import collections, sqlite3, threading
+import collections, itertools, sqlite3, threading
 from dataclasses import dataclass
 from functools import cached_property
 from pathlib import Path
@@ -109,11 +109,15 @@ class Knowledge:
         return {i for i, r in self.used_in.items() if len(r) > len(self.recipes) / 5} | {'water'}
     @cached_property
     def cuisines(self):
-        """cuisine -> its recipes, for cuisines with enough of them"""
+        """cuisine -> its recipes, for cuisines with enough of them to count in"""
+        return {c: r for c, r in self.every_cuisine.items() if len(r) >= MIN_CUISINE}
+    @cached_property
+    def every_cuisine(self):
+        """The same, also with only one recipe: to look around in, not to count in"""
         out = collections.defaultdict(set)
-        for r, c in self.db.execute('SELECT recipe_id, cuisine FROM recipe_cuisine'):
+        for r, c in self.db.execute('SELECT recipe_id, cuisine FROM recipe_cuisine ORDER BY cuisine, recipe_id'):
             if r in self.recipes: out[c].add(r)
-        return {c: r for c, r in out.items() if len(r) >= MIN_CUISINE}
+        return dict(out)
     @cached_property
     def recipe_methods(self):
         out = collections.defaultdict(set)
@@ -179,10 +183,26 @@ class Knowledge:
         ra, rb = self._related.get(a, set()), self._related.get(b, set())
         return b in ra or bool(ra & rb)
 
+    def plain_lines(self):
+        """[(text, ingredient)]: the lines of all recipes that name one ingredient, and that we are sure about"""
+        return self.db.execute("""SELECT text, min(ingredient_id) FROM recipe_line JOIN recipe_line_ingredient USING (recipe_id, pos)
+                                  WHERE match = 'sure' GROUP BY recipe_id, pos HAVING count(*) = 1 ORDER BY recipe_id, pos""").fetchall()
+
+    @cached_property
+    def _choices(self):
+        """(a, b) -> the recipes where one line says "a or b". There they are never in the pan together."""
+        lines, out = collections.defaultdict(list), collections.defaultdict(set)
+        for r, pos, i in self.db.execute('SELECT recipe_id, pos, ingredient_id FROM recipe_line_ingredient'):
+            lines[r, pos].append(i)
+        for (r, _), some in lines.items():
+            for a, b in itertools.combinations(sorted(some), 2):
+                out[a, b].add(r)
+        return dict(out)
+
     def pair(self, a, b, without=None):
         """`without`: a recipe that may not count as proof for itself."""
         ra, rb = self.used_in.get(a, set()), self.used_in.get(b, set())
-        both = ra & rb - {without}
+        both = (ra & rb) - self._choices.get((min(a, b), max(a, b)), set()) - {without}
         return Pair(len(both), len(ra) * len(rb) / len(self.recipes), self._flavorgraph.get((min(a, b), max(a, b))), {a, b} <= self._in_flavorgraph)
 
     def tastes(self, ingredient):

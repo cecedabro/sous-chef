@@ -22,8 +22,8 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Goes with
 
 - **[cloves](../ingredients/cloves.md)**: 76 of our 345 recipes with cinnamon have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.66)
-- **[cardamom](../ingredients/cardamom.md)**: 41 of our 345 recipes with cinnamon have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[nutmeg](../ingredients/nutmeg.md)**: 60 of our 345 recipes with cinnamon have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[cardamom](../ingredients/cardamom.md)**: 40 of our 345 recipes with cinnamon have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[brown sugar](../ingredients/brown-sugar.md)**: 59 of our 345 recipes with cinnamon have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[raisin](../ingredients/raisin.md)**: 40 of our 345 recipes with cinnamon have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[apple](../ingredients/apple.md)**: 33 of our 345 recipes with cinnamon have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)

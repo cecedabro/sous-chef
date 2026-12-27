@@ -25,15 +25,15 @@ Type of soft, thin flatbread made from finely ground wheat flour. [Wikipedia](ht
 
 ## Goes with
 
-- **[salsa](../ingredients/salsa.md)**: 3 of our 14 recipes with flour tortilla have it, 75.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[cilantro](../ingredients/cilantro.md)**: 6 of our 14 recipes with flour tortilla have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 14 recipes with flour tortilla have it, 15.4 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 14 recipes with flour tortilla have it, 10.8 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 14 recipes with flour tortilla have it, 9.3 times as often as by chance
+- **[salsa](../ingredients/salsa.md)**: 3 of our 15 recipes with flour tortilla have it, 70.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[cilantro](../ingredients/cilantro.md)**: 6 of our 15 recipes with flour tortilla have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 15 recipes with flour tortilla have it, 14.4 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 15 recipes with flour tortilla have it, 10.1 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 15 recipes with flour tortilla have it, 8.7 times as often as by chance
 - **[guacamole](../ingredients/guacamole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[enchilada sauce](../ingredients/enchilada-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[monterey jack](../ingredients/monterey-jack.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[monterey jack](../ingredients/monterey-jack.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[lettuce](../ingredients/lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[cream cheese](../ingredients/cream-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -78,16 +78,16 @@ Wheat tortilla wrap, to be filled (as-sold; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7815. A nutrient that is not listed is not known.
 
-## Recipes (14)
+## Recipes (15)
 
 - [Enchilada](../../catalogue/recipes/nl/enchilada.md)
 - [Sincronizada (Fried Ham and Cheese Tortilla Sandwich)](../../catalogue/recipes/s/sincronizada-fried-ham-and-cheese-tortilla-sandwich.md)
 - [Turkey Wrap](../../catalogue/recipes/t/turkey-wrap.md)
 - [Greek Chicken Wrap](../../catalogue/recipes/g/greek-chicken-wrap.md)
 - [Steak Tacos](../../catalogue/recipes/s/steak-tacos.md)
+- [Mesquite Chicken Wraps](../../catalogue/recipes/m/mesquite-chicken-wraps.md)
 - [Quesadilla](../../catalogue/recipes/q/quesadilla.md)
 - [Microwave Quesadilla](../../catalogue/recipes/m/microwave-quesadilla.md)
-- [Beef Fajitas](../../catalogue/recipes/b/beef-fajitas.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

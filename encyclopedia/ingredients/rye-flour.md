@@ -26,7 +26,7 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[dry yeast](../ingredients/dry-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[yeast](../ingredients/yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[fresh yeast](../ingredients/fresh-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[barley flour](../ingredients/barley-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[anise](../ingredients/anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[fennel seed](../ingredients/fennel-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

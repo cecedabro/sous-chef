@@ -84,6 +84,7 @@ CREATE TABLE pairing (
   source_id TEXT NOT NULL REFERENCES source(id),
   score REAL NOT NULL,                      -- only comparable within one source
   recipes INTEGER,                          -- how many recipes have both, where known
+  record TEXT,                              -- the two names in the file of the source: more names can be one ingredient of ours, the strongest link counts
   PRIMARY KEY (a_id, b_id, source_id), CHECK (a_id < b_id));
 
 -- Which cooking methods a recipe names. Found by word, see knowledge/methods.yaml.
@@ -114,7 +115,7 @@ CREATE TABLE nutrition_value (
 CREATE TABLE nutrition_link (
   ingredient_id TEXT NOT NULL REFERENCES ingredient(id), state TEXT NOT NULL, code TEXT NOT NULL REFERENCES nutrition_food(code),
   match TEXT NOT NULL CHECK (match IN ('same','close')),
-  how TEXT NOT NULL CHECK (how IN ('hand','name')),         -- hand: data/links/<table>.csv. name: found by pipeline/link.py
+  how TEXT NOT NULL CHECK (how IN ('hand','checked','name')),         -- hand: data/links/<table>.csv, chosen by the AI. checked: the same, and a person called it right (pipeline/review.py). name: found by pipeline/link.py
   PRIMARY KEY (ingredient_id, state, code));
 -- What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 CREATE TABLE portion (
@@ -181,14 +182,14 @@ CREATE VIEW number_claim AS
 
 CREATE VIEW claim AS
   SELECT ingredient_id, what, says, source_id, record, coalesce(said.url, source.url) AS url, how FROM (          -- no page for this one thing: then the page of the source
-  SELECT ingredient_id, 'nutrition, ' || state AS what, name_en AS says, source_id, code AS record, url, match || ', by ' || how AS how FROM nutrition_link JOIN nutrition_food USING (code)
+  SELECT ingredient_id, 'nutrition, ' || state AS what, name_en AS says, source_id, code AS record, url, CASE match WHEN 'same' THEN 'the same food, ' ELSE 'the closest food, ' END || CASE how WHEN 'hand' THEN 'chosen by AI, not checked by a person' WHEN 'checked' THEN 'checked by a person' ELSE 'found by name' END AS how FROM nutrition_link JOIN nutrition_food USING (code)
   UNION ALL SELECT ingredient_id, 'weight of a ' || unit, grams || ' g', source_id, code, url, name_en FROM portion JOIN nutrition_food USING (code)
   UNION ALL SELECT ingredient_id, 'left without ' || away, round(share * 100) || '%', source_id, code_with || ' next to ' || code_without, url, 'worked out by us: ' || name_en FROM edible JOIN nutrition_food ON code = code_with
-  UNION ALL SELECT ingredient_id, 'taste, ' || state, name_en, source_id, code, NULL, 'by hand' FROM taste_link JOIN taste_food USING (code)
-  UNION ALL SELECT ingredient_id, 'what it is', label || coalesce(': ' || description, ''), source_id, wikidata, 'https://www.wikidata.org/wiki/' || wikidata, CASE how WHEN 'hand' THEN 'by hand' WHEN 'article' THEN 'by the title of the article' ELSE 'by name' END FROM identity
+  UNION ALL SELECT ingredient_id, 'taste, ' || state, name_en, source_id, code, NULL, 'chosen by AI, not checked by a person' FROM taste_link JOIN taste_food USING (code)
+  UNION ALL SELECT ingredient_id, 'what it is', label || coalesce(': ' || description, ''), source_id, wikidata, 'https://www.wikidata.org/wiki/' || wikidata, CASE how WHEN 'hand' THEN 'chosen by AI, not checked by a person' WHEN 'article' THEN 'by the title of the article' ELSE 'by name' END FROM identity
   UNION ALL SELECT ingredient_id, 'allergen', allergen || ' (' || level || ')', coalesce(source_id, 'our own draft'), record, NULL, CASE WHEN source_id IS NULL THEN 'not checked by a person' ELSE 'also in our draft or added by them' END FROM allergen
   UNION ALL SELECT ingredient_id, diet, answer, source_id, record, NULL, CASE source_id WHEN 'our own draft' THEN 'from our allergen list and food groups' ELSE 'by name' END FROM diet
-  UNION ALL SELECT ingredient_id, 'footprint', name_en || ': ' || co2 || ' kg CO2e per kg, up to the ' || stage, source_id, code, NULL, 'by ' || how FROM footprint_link JOIN footprint_food USING (code)
+  UNION ALL SELECT ingredient_id, 'footprint', name_en || ': ' || co2 || ' kg CO2e per kg, up to the ' || stage, source_id, code, NULL, CASE how WHEN 'hand' THEN 'chosen by AI, not checked by a person' ELSE 'found by name' END FROM footprint_link JOIN footprint_food USING (code)
   UNION ALL SELECT ingredient_id, 'in season', group_concat(season, ', '), source_id, word, 'https://agriculture.ec.europa.eu/farming/crops/fruit-and-vegetables/calendar_en', 'by name' FROM season GROUP BY ingredient_id, source_id
   UNION ALL SELECT ingredient_id, 'substances of possible concern, ' || part, substances, source_id, latin, 'https://doi.org/10.5281/zenodo.1212387', 'by the Latin name' FROM botanical
   UNION ALL SELECT ingredient_id, topic, substr(text, 1, 120), source_id, file, url, 'the title of the page is our name' FROM guide

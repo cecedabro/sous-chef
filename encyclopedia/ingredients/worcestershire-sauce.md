@@ -28,8 +28,8 @@ decilitre: about 122 g ([Swiss Food Composition Database 7.1](../../data/sources
 - **[pork ribs](../ingredients/pork-ribs.md)**: 7 of our 83 recipes with worcestershire sauce have it, 32.5 times as often as by chance
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: 3 of our 83 recipes with worcestershire sauce have it, 30.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[hot sauce](../ingredients/hot-sauce.md)**: 6 of our 83 recipes with worcestershire sauce have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 14 of our 83 recipes with worcestershire sauce have it, 5.5 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 14 of our 83 recipes with worcestershire sauce have it, 5.0 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 13 of our 83 recipes with worcestershire sauce have it, 5.1 times as often as by chance
 - **[molasses](../ingredients/molasses.md)**: 8 of our 83 recipes with worcestershire sauce have it, 9.1 times as often as by chance
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 8 of our 83 recipes with worcestershire sauce have it, 8.3 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 11 of our 83 recipes with worcestershire sauce have it, 5.1 times as often as by chance

@@ -33,7 +33,7 @@ can drained: about 253 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[kale](../ingredients/kale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[couscous](../ingredients/couscous.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

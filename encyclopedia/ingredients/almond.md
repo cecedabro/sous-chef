@@ -21,9 +21,9 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[pistachio](../ingredients/pistachio.md)**: 12 of our 57 recipes with almond have it, 47.0 times as often as by chance
 - **[cashew](../ingredients/cashew.md)**: 7 of our 57 recipes with almond have it, 21.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[date](../ingredients/date.md)**: 5 of our 57 recipes with almond have it, 19.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[pistachio](../ingredients/pistachio.md)**: 7 of our 57 recipes with almond have it, 27.4 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: 7 of our 57 recipes with almond have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[raisin](../ingredients/raisin.md)**: 10 of our 57 recipes with almond have it, 7.0 times as often as by chance
 - **[rosewater](../ingredients/rosewater.md)**: 3 of our 57 recipes with almond have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
@@ -36,7 +36,7 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
+- **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[orange blossom water](../ingredients/orange-blossom-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[almond oil](../ingredients/almond-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes

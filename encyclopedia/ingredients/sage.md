@@ -13,7 +13,7 @@ Latin: *Salvia officinalis*. [Wikipedia](https://en.wikipedia.org/wiki/Salvia_of
 
 ## Goes with
 
-- **[rosemary](../ingredients/rosemary.md)**: 7 of our 18 recipes with sage have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[rosemary](../ingredients/rosemary.md)**: 6 of our 18 recipes with sage have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[thyme](../ingredients/thyme.md)**: 4 of our 18 recipes with sage have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[oregano](../ingredients/oregano.md)**: 3 of our 18 recipes with sage have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[cream cheese](../ingredients/cream-cheese.md)**: 3 of our 18 recipes with sage have it, 10.9 times as often as by chance

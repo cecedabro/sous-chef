@@ -39,7 +39,7 @@ decilitre: about 102.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 - **[jalapeño](../ingredients/jalapeno.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[jicama](../ingredients/jicama.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[lemon juice](../ingredients/lemon-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 5 of our own recipes
+- **[lemon juice](../ingredients/lemon-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes

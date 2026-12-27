@@ -24,11 +24,11 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 41 of our 80 recipes with curry powder have it, 2.8 times as often as by chance
 - **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 8 of our 80 recipes with curry powder have it, 15.1 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 11 of our 80 recipes with curry powder have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[tomato](../ingredients/tomato.md)**: 24 of our 80 recipes with curry powder have it, 3.4 times as often as by chance
 - **[sambal](../ingredients/sambal.md)**: 8 of our 80 recipes with curry powder have it, 13.7 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 13 of our 80 recipes with curry powder have it, 6.2 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 19 of our 80 recipes with curry powder have it, 3.7 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 10 of our 80 recipes with curry powder have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[caraway](../ingredients/caraway.md)**: 6 of our 80 recipes with curry powder have it, 13.8 times as often as by chance
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: 10 of our 80 recipes with curry powder have it, 5.9 times as often as by chance
 - **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 6 of our 80 recipes with curry powder have it, 9.6 times as often as by chance

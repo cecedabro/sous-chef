@@ -8,9 +8,10 @@ from fastapi.responses import JSONResponse
 
 from engine import baking, cooking, dutch, ideas, questions
 from engine.amounts import state_of
+from engine.matching import words
 from engine.scale import scale, scale_step
 from .. import goals
-from ..find import FREE, servings, times
+from ..find import ANY_MEAT, FREE, servings, times
 from ..tonight import LESSONS, lesson_for, named
 from ..helper import Helper, Off
 
@@ -29,21 +30,25 @@ def add(app, c):
     @app.get('/cook')
     def cook(request: Request, q: str = '', most: str = '', cuisine: str = '', diet: str = '', meal: str = 'dinner', minutes: str = '', page: int = 1):
         q, stock = q[:200], kitchen.stock()
-        cuisine = cuisine if cuisine in k.cuisines else ''
+        cuisine = cuisine if cuisine in k.every_cuisine else ''
         diet = diet if diet in ('vegetarian', 'vegan') else ''
         meal = meal if meal in KINDS else ''
         text, out, no_allergens, unknown = finder.without(q)
         diet = diet or next((d for w, d in dutch.WORDS['diets'].items() if re.search(rf'(?i)\b{w}\b', text)), '')
         want, rest, either = finder.read(re.sub(rf"(?i)\b(?:{'|'.join(dutch.WORDS['diets'])})\b", ' ', text) if diet else text)
+        for w in rest:                                                         # "indiaas", "thai": a cuisine, not a word of the title
+            typed = next((x for x in re.findall(r'\w+', text.lower()) if w in words(x)), w)
+            if (found := dutch.cuisine(typed) or w) in k.every_cuisine and not cuisine:
+                cuisine, rest = found, [x for x in rest if x != w]
         avoid = sorted({*c.mine, *no_allergens})
         shown = SHOWN * max(1, min(page, 20))
 
         def search(text, meal, want=want):
             hits = finder.find(stock, want, ' '.join(text), avoid, c.soon(), None, int(most[:3]) if most.isdecimal() else None, either, meal, int(minutes[:4]) if minutes.isdecimal() else None)
-            return [h for h in hits if (not cuisine or h.id in k.cuisines[cuisine]) and (not diet or finder.fits(h.id, diet)) and not (out and finder.has_any(h.id, out))]
+            return [h for h in hits if (not cuisine or h.id in k.every_cuisine[cuisine]) and (not diet or finder.fits(h.id, diet)) and not (out and finder.has_any(h.id, out))]
 
         hits, note = [], ''
-        leaves = [k.names[i] for i in out] + [a for a in no_allergens if a not in {k.names[i] for i in out}]
+        leaves = ['meat' if i in ANY_MEAT else k.names[i] for i in out] + [a for a in no_allergens if a not in {k.names[i] for i in out}]
         if leaves:
             note = f"Without {', '.join(leaves)}, as far as we can read. For an allergy: set it in Me, and always read the labels."
         if unknown:
@@ -61,7 +66,8 @@ def add(app, c):
                 hits, note = search((), ''), f"{note} No dish has \"{' '.join(rest)}\" in its name, so these are all dishes with the food you named."
         asked = meal != 'dinner' or q or cuisine or diet or most or minutes or page > 1
         tonight = c.tonight.picks(kitchen, c.mine, c.soon()) if len(stock) >= 5 and not asked else []
-        return c.show(request, 'cook', tonight=tonight, q=q, want=want, either=either, note=note, hits=hits[:shown], total=len(hits), more=page + 1 if len(hits) > shown else None, stock=stock,
+        meant = c.words.guess(q) if q and not hits else None
+        return c.show(request, 'cook', meant=meant, tonight=tonight, q=q, want=want, either=either, note=note, hits=hits[:shown], total=len(hits), more=page + 1 if len(hits) > shown else None, stock=stock,
                       most=most, cuisine=cuisine, diet=diet, meal=meal, minutes=minutes, kinds=KINDS, mine=c.mine, exact=c.exact, cuisines_of=c.cuisines_of, times=finder.minutes)
 
     @app.post('/ask')
@@ -188,6 +194,7 @@ def add(app, c):
         items = [(l.options[0], w.grams * x if w else None, state_of(l.text)) for l, w in page['lines'] if l.sure and l.options]
         used = [i for i in form.getlist('used') if i in k.names]
         batch, meal = kitchen.cooked(r, page['title'], items, used, eaten, serves or None, day)
+        kitchen.remember(batch, r, form.get('lesson'))
         kitchen.drop_plan(r)
         if serves and 0 < left <= serves:
             kitchen.set_leftovers([*kitchen.get('leftovers', []), dict(meal=meal, recipe=r, title=page['title'], portions=left, serves=serves, day=day or kitchen.today().isoformat())], batch)

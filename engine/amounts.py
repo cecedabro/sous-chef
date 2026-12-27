@@ -1,4 +1,6 @@
 """How much is it: "2 onions" -> 320 g. Only from a weight in the recipe, or from the weights in the food tables. Never guessed."""
+import collections
+import functools
 import re
 from dataclasses import dataclass
 from . import dutch
@@ -37,6 +39,7 @@ OWN_SIZE = {'pearl-onion', 'baby-potato'}                                    # w
 CUT = r'chopped|sliced|diced|grated|shredded|crumbled|mashed|ground|cubes|halves|packed'
 PART = r'\b(cloves?|slices?|stalks?|fillets?|lea(?:f|ves)|wedges?|florets?|ribs?|halves|half|pieces?|segments?|strips?|cubes?|juiced|juice|zest|peel|rind)\b'
 NOT_ONE = re.compile(r'(?:can|tin|pack|package|packet|bag|box|jar|bottle|bunch|handful|head|stick|pinch|dash|sprig|piece|inch|cm|strip|cube|part|drop|glass|bowl|scoop|block|sheet|bulb|knob|spoon|ladle|envelope|container|carton|cup)')
+ONE_CAN = re.compile(r'(?i)^\W*(?:1|one|een)?\s*(?:can|tin|blik|blikje)\b')
 UNSURE = object()                                              # "2 cans (400 g)": each, or together?
 
 
@@ -51,10 +54,29 @@ def grams(k, ingredient, line):
     known = {u: (g, f'"{food}", {k.sources[source][0]}') for u, g, food, source in k.portions(ingredient)}
     unit = word.lower() if word.lower() in VOLUME else word.lower().rstrip('s')
     if unit in VOLUME: return by_volume(ingredient, n, word, unit, known, line)
-    if unit in ('can', 'tin'): return times(n, word, known.get('can drained') or known.get('can'))
+    if unit in ('can', 'tin'): return times(n, word, known.get('can drained') or known.get('can') or can_size(k, ingredient))
     part = re.search(PART, re.split(r'[,(]', line)[0].lower())
     if part: return by_part(n, part[1], known)
     return None if NOT_ONE.match(unit) or n >= MOST or ingredient in OWN_SIZE else by_piece(n, unit, known)
+
+
+
+@functools.lru_cache(maxsize=1)
+def can_sizes(k):
+    """{ingredient: [grams]}: how big a can is, in the recipes that say it, such as "1 can (14 oz) black beans" """
+    out = collections.defaultdict(list)
+    for text, i in k.plain_lines():
+        if ONE_CAN.match(text) and (said := said_weight(dutch.amount(tidy(text)))) and said is not UNSURE:
+            out[i].append(said.grams)
+    return out
+
+
+def can_size(k, ingredient):
+    """-> (grams, why) or None. The middle one of at least three, or two that say about the same."""
+    some = sorted(can_sizes(k).get(ingredient, ()))
+    if len(some) < 2 or len(some) == 2 and some[1] > some[0] * 1.15:
+        return None
+    return some[(len(some) - 1) // 2], f'the usual can of {k.names[ingredient]} in {len(some)} of our recipes'
 
 
 def times(n, word, one):

@@ -23,12 +23,12 @@ decilitre: about 6.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sourc
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 36 of our 239 recipes with cilantro have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[chile powder](../ingredients/chile-powder.md)**: 29 of our 239 recipes with cilantro have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[ginger](../ingredients/ginger.md)**: 42 of our 239 recipes with cilantro have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[parsley](../ingredients/parsley.md)**: 77 of our 239 recipes with cilantro have it, 3.9 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 76 of our 239 recipes with cilantro have it, 3.6 times as often as by chance
 - **[lime](../ingredients/lime.md)**: 20 of our 239 recipes with cilantro have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[garam masala](../ingredients/garam-masala.md)**: 16 of our 239 recipes with cilantro have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[berbere](../ingredients/berbere.md)**: 19 of our 239 recipes with cilantro have it, 15.3 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 53 of our 239 recipes with cilantro have it, 4.1 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 95 of our 239 recipes with cilantro have it, 2.2 times as often as by chance
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

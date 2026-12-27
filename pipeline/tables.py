@@ -224,11 +224,12 @@ def believable(table, read_foods):
                     wrong[code, nutrient] = True
             yield food
         if idle := [f'{code or "every food"}, {nutrient}' for (code, nutrient), done in wrong.items() if not done]:
-            raise SystemExit(f'data/links/never-values.csv, {table}: takes nothing away for {"; ".join(idle)}. Is the name right, or did the table repair it?')
+            raise ValueError(f'data/links/never-values.csv, {table}: takes nothing away for {"; ".join(idle)}. Is the name right, or did the table repair it?')
     return foods
 
 
-# The order is the order of preference: French first (most nutrients), the rest of Europe next, America last.
 _ALL = {'ciqual': ciqual, 'german-food-table': germany, 'norwegian-food-table': norway, 'cofid': britain, 'swiss-food-table': switzerland, 'swedish-food-table': sweden, 'usda-sr-legacy': usa}
-READERS = {t: believable(t, _ALL[t]) for t in TABLES if t in _ALL or exit(f'{t} is in TABLES (engine/knowledge.py) but has no reader in pipeline/tables.py')}                                  # the order is in engine/knowledge.py
+if lost := set(TABLES) - set(_ALL):
+    raise SystemExit(f'{", ".join(lost)}: in TABLES (engine/knowledge.py) but without a reader in pipeline/tables.py')
+READERS = {t: believable(t, _ALL[t]) for t in TABLES}            # which table goes first is decided in engine/knowledge.py
 PREFIX = {'ciqual': '', 'german-food-table': 'de:', 'norwegian-food-table': 'no:', 'cofid': 'uk:', 'swiss-food-table': 'ch:', 'swedish-food-table': 'se:', 'usda-sr-legacy': 'us:'}

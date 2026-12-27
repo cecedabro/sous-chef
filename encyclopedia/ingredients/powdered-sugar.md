@@ -20,10 +20,10 @@ decilitre: about 50.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 49 of our 131 recipes with powdered sugar have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[flour](../ingredients/flour.md)**: 60 of our 131 recipes with powdered sugar have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: 15 of our 131 recipes with powdered sugar have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[caster sugar](../ingredients/caster-sugar.md)**: 16 of our 131 recipes with powdered sugar have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[egg](../ingredients/egg.md)**: 70 of our 131 recipes with powdered sugar have it, 2.8 times as often as by chance
 - **[almond flour](../ingredients/almond-flour.md)**: 9 of our 131 recipes with powdered sugar have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[self rising flour](../ingredients/self-rising-flour.md)**: 13 of our 131 recipes with powdered sugar have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 14 of our 131 recipes with powdered sugar have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[heavy cream](../ingredients/heavy-cream.md)**: 18 of our 131 recipes with powdered sugar have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[cream cheese](../ingredients/cream-cheese.md)**: 11 of our 131 recipes with powdered sugar have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[baking powder](../ingredients/baking-powder.md)**: 24 of our 131 recipes with powdered sugar have it, 3.4 times as often as by chance

@@ -80,10 +80,19 @@ class Kitchen:
         batch = batch or self._batch()
         with self.db: self.db.execute('INSERT INTO event (at, batch, ingredient, level, place, date, date_kind) VALUES (?,?,?,?,?,?,?)', (dt.datetime.now().isoformat(timespec='seconds'), batch, ingredient, level, place, date or None, (date_kind or 'best_before') if date else None))
         return batch
+    def remember(self, batch, recipe, lesson=None):
+        """Before a cooked dish leaves the plan: what undo must put back"""
+        self.set('cooked_before', dict(batch=batch, recipe=recipe, factor=next((p['factor'] for p in self.plan() if p['recipe'] == recipe), None), lesson=lesson if lesson not in self.learned() else None))
     def undo(self, batch):
         """Takes back everything that was done at once. Also the meal that caused it, and what it did to the leftovers."""
         before = self.get('leftovers_before', {})
         if before.get('batch') == batch: self.set('leftovers', before['leftovers'])
+        was = self.get('cooked_before', {})
+        if was.get('batch') == batch:
+            with self.db:
+                self.db.execute('DELETE FROM learned WHERE lesson = ?', (was['lesson'],))
+                if was['factor']: self.db.execute('DELETE FROM plan WHERE recipe = ?', (was['recipe'],)); self.db.execute('INSERT INTO plan (recipe, factor) VALUES (?,?)', (was['recipe'], was['factor']))
+            self.set('cooked_before', {})
         with self.db: self.db.execute('UPDATE event SET undone = 1 WHERE batch = ?', (batch,)); self.db.execute('DELETE FROM meal WHERE batch = ?', (batch,)); self.db.execute('UPDATE shopping SET bought = NULL WHERE bought = ?', (batch,))
 
     def cooked(self, recipe, title, items, used, eaten=1, servings=None, day=None):

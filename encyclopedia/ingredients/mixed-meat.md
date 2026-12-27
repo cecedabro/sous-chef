@@ -23,9 +23,9 @@
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 39 recipes with mixed meat have it, 22.6 times as often as by chance
 - **[chili pepper](../ingredients/chili-pepper.md)**: 7 of our 39 recipes with mixed meat have it, 7.8 times as often as by chance
 - **[potash](../ingredients/potash.md)**: 3 of our 39 recipes with mixed meat have it, 36.2 times as often as by chance
-- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 4 of our 39 recipes with mixed meat have it, 16.7 times as often as by chance
 - **[locust bean](../ingredients/locust-bean.md)**: 3 of our 39 recipes with mixed meat have it, 29.6 times as often as by chance
 - **[spinach](../ingredients/spinach.md)**: 5 of our 39 recipes with mixed meat have it, 8.8 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 7 of our 39 recipes with mixed meat have it, 4.8 times as often as by chance
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In spice mixes and flavour bases

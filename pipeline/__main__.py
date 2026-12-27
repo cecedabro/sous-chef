@@ -6,12 +6,13 @@
   build           make data/knowledge.db again from the files (about 15 seconds)
   check           is the database right? stops with an error when it is not
   suggest [name]  possible Wikidata items for ingredients that have none, for you to choose from
+  review [20]     is this link right? asks you about links at random, and remembers what you said
   report          build, check, and write docs/data-report.md and docs/data-dictionary.md
   update          fetch + report + write the encyclopedia again + all tests. This is the one you want
 """
 import subprocess, sys
 import yaml
-from . import build, cards, fetch, quality, report, wikidata
+from . import build, cards, fetch, quality, report, review, wikidata
 
 
 def status():
@@ -34,8 +35,15 @@ def check():
         sys.exit('WRONG:\n' + '\n'.join(wrong))
 
 
+def make():
+    try:
+        return build.build()
+    except ValueError as e:                                        # a file of ours that no longer fits the sources
+        sys.exit(str(e))
+
+
 def make_report():
-    log = build.build()
+    log = make()
     show(log)
     report.write(log)
     check()
@@ -52,9 +60,10 @@ def main():
     if what == 'status': status()
     elif what == 'news': fetch.main(names, take=False)
     elif what == 'fetch': fetch.main(names)
-    elif what == 'build': show(build.build())
+    elif what == 'build': show(make())
     elif what == 'check': check()
     elif what == 'suggest': wikidata.suggest(names)
+    elif what == 'review': review.main(names)
     elif what == 'report': make_report()
     elif what == 'update':
         failed = fetch.main(names)

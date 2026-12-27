@@ -13,7 +13,7 @@ decilitre: about 50.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[sorghum flour](../ingredients/sorghum-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); in 1 of our own recipes
+- **[sorghum flour](../ingredients/sorghum-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[glutinous rice flour](../ingredients/glutinous-rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes

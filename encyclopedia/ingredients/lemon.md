@@ -17,8 +17,7 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[orange](../ingredients/orange.md)**: 22 of our 167 recipes with lemon have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[lime](../ingredients/lime.md)**: 10 of our 167 recipes with lemon have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[orange](../ingredients/orange.md)**: 21 of our 167 recipes with lemon have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
 - **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 167 recipes with lemon have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[parsley](../ingredients/parsley.md)**: 26 of our 167 recipes with lemon have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[white wine](../ingredients/white-wine.md)**: 13 of our 167 recipes with lemon have it, 4.2 times as often as by chance
@@ -27,8 +26,9 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 - **[cloves](../ingredients/cloves.md)**: 14 of our 167 recipes with lemon have it, 2.7 times as often as by chance
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: 3 of our 167 recipes with lemon have it, 12.7 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 16 of our 167 recipes with lemon have it, 2.4 times as often as by chance
-- **[dill](../ingredients/dill.md)**: 6 of our 167 recipes with lemon have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[lime](../ingredients/lime.md)**: 6 of our 167 recipes with lemon have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[tomato purée](../ingredients/tomato-puree.md)**: 5 of our 167 recipes with lemon have it, 4.9 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 39 of our 167 recipes with lemon have it, 1.6 times as often as by chance
 - **[herbal tea](../ingredients/herbal-tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

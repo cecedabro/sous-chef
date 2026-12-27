@@ -16,6 +16,7 @@ FILES = {                                                      # file: {column: 
     'dutch-taste-database.csv': {'ingredient': 'ingredient', 'state': 'any', 'food_code': 'any'},
     'wikidata.csv': {'ingredient': 'ingredient', 'item': '?wikidata', 'how': 'any'},
     'never.csv': {'table': 'table', 'food_code': 'never code', 'ingredient': 'ingredient', 'why': 'any'},
+    'checked.csv': {'table': 'any', 'ingredient': 'ingredient', 'state': 'any', 'food_code': 'any', 'right': 'yes or no', 'date': 'any'},          # written by pipeline/review.py
     'edible.csv': {'ingredient': 'ingredient', 'food_code': 'any'},                       # the code is checked where it is read
     'never-values.csv': {'table': 'table', 'food_code': '?never code', 'nutrient': 'any', 'why': 'any'},
     'never-weights.csv': {'ingredient': 'ingredient', 'unit': 'any', 'grams': '?number', 'why': 'any'},
@@ -60,6 +61,8 @@ def wrong(kind, value, row, known):
         if table in known['codes'] and value not in known['codes'][table]:
             plain = value.split(':', 1)[-1]
             return f'{table} has no food "{value}"' + (f'. Write {plain}, without the letters in front' if plain != value and plain in known['codes'][table] else '')
+    if kind == 'yes or no' and value not in ('yes', 'no'):
+        return f'"{value}" must be yes or no'
     if kind == 'number' and not value.replace('.', '', 1).isdigit():
         return f'"{value}" is not a number'
     if kind == 'wikidata' and not re.fullmatch(r'Q[1-9]\d*', value):

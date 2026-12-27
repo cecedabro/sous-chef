@@ -34,9 +34,9 @@ decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[mustard](../ingredients/mustard.md)**: 5 of our 39 recipes with lettuce have it, 9.9 times as often as by chance
 - **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 39 recipes with lettuce have it, 20.4 times as often as by chance
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 4 of our 39 recipes with lettuce have it, 9.9 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 4 of our 39 recipes with lettuce have it, 9.5 times as often as by chance
 - **[bread](../ingredients/bread.md)**: 4 of our 39 recipes with lettuce have it, 9.3 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 5 of our 39 recipes with lettuce have it, 6.5 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 39 recipes with lettuce have it, 13.0 times as often as by chance
 - **[taco shell](../ingredients/taco-shell.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

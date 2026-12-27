@@ -27,7 +27,7 @@ floret: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 ## Goes with
 
 - **[carrot](../ingredients/carrot.md)**: 12 of our 23 recipes with cauliflower have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[broccoli](../ingredients/broccoli.md)**: 4 of our 23 recipes with cauliflower have it, 32.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[broccoli](../ingredients/broccoli.md)**: 3 of our 23 recipes with cauliflower have it, 24.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[green bean](../ingredients/green-bean.md)**: 3 of our 23 recipes with cauliflower have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[potato](../ingredients/potato.md)**: 9 of our 23 recipes with cauliflower have it, 5.8 times as often as by chance
 - **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 23 recipes with cauliflower have it, 19.7 times as often as by chance

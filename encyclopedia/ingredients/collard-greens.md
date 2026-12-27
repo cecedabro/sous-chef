@@ -17,7 +17,6 @@ decilitre chopped: about 15.2 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Goes with
 
-- **[kale](../ingredients/kale.md)**: 3 of our 13 recipes with collard greens have it, 81.5 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 13 recipes with collard greens have it, 5.7 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with collard greens have it, 3.1 times as often as by chance
 - **[turnip greens](../ingredients/turnip-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes

@@ -32,15 +32,15 @@ decilitre: about 98 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 11 of our 65 recipes with cream cheese have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 17 of our 65 recipes with cream cheese have it, 4.1 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 30 of our 65 recipes with cream cheese have it, 2.4 times as often as by chance
-- **[ricotta](../ingredients/ricotta.md)**: 4 of our 65 recipes with cream cheese have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[mascarpone](../ingredients/mascarpone.md)**: 5 of our 65 recipes with cream cheese have it, 14.8 times as often as by chance
 - **[pecan](../ingredients/pecan.md)**: 5 of our 65 recipes with cream cheese have it, 12.1 times as often as by chance
 - **[chocolate](../ingredients/chocolate.md)**: 5 of our 65 recipes with cream cheese have it, 11.2 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 7 of our 65 recipes with cream cheese have it, 5.4 times as often as by chance
+- **[ricotta](../ingredients/ricotta.md)**: 3 of our 65 recipes with cream cheese have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 65 recipes with cream cheese have it, 8.2 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 9 of our 65 recipes with cream cheese have it, 4.0 times as often as by chance
 - **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 65 recipes with cream cheese have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[sour cream](../ingredients/sour-cream.md)**: 6 of our 65 recipes with cream cheese have it, 4.7 times as often as by chance
 - **[sage](../ingredients/sage.md)**: 3 of our 65 recipes with cream cheese have it, 10.9 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 65 recipes with cream cheese have it, 8.9 times as often as by chance
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[wafer](../ingredients/wafer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[cherry pie filling](../ingredients/cherry-pie-filling.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes

@@ -18,8 +18,8 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Goes with
 
 - **[self rising flour](../ingredients/self-rising-flour.md)**: 20 of our 74 recipes with caster sugar have it, 20.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 16 of our 74 recipes with caster sugar have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 20 of our 74 recipes with caster sugar have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 14 of our 74 recipes with caster sugar have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[egg white](../ingredients/egg-white.md)**: 14 of our 74 recipes with caster sugar have it, 10.7 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 12 of our 74 recipes with caster sugar have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[golden syrup](../ingredients/golden-syrup.md)**: 4 of our 74 recipes with caster sugar have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)

@@ -23,15 +23,15 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 102 recipes with cornstarch have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[sesame oil](../ingredients/sesame-oil.md)**: 7 of our 102 recipes with cornstarch have it, 8.8 times as often as by chance
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 6 of our 102 recipes with cornstarch have it, 9.6 times as often as by chance
-- **[potato starch](../ingredients/potato-starch.md)**: 4 of our 102 recipes with cornstarch have it, 18.5 times as often as by chance
 - **[egg yolk](../ingredients/egg-yolk.md)**: 12 of our 102 recipes with cornstarch have it, 4.1 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 14 of our 102 recipes with cornstarch have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[kirsch](../ingredients/kirsch.md)**: 3 of our 102 recipes with cornstarch have it, 17.8 times as often as by chance
 - **[light soy sauce](../ingredients/light-soy-sauce.md)**: 4 of our 102 recipes with cornstarch have it, 9.8 times as often as by chance
 - **[sherry](../ingredients/sherry.md)**: 4 of our 102 recipes with cornstarch have it, 8.3 times as often as by chance
+- **[mirin](../ingredients/mirin.md)**: 3 of our 102 recipes with cornstarch have it, 11.3 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[soy flour](../ingredients/soy-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
+- **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[pork tenderloin](../ingredients/pork-tenderloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[peanut sauce](../ingredients/peanut-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[rump steak](../ingredients/rump-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

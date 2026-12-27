@@ -17,7 +17,7 @@ tablespoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[parsley](../ingredients/parsley.md)**: 12 of our 30 recipes with chives have it, 4.9 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 10 of our 30 recipes with chives have it, 4.1 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 5 of our 30 recipes with chives have it, 4.1 times as often as by chance
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes

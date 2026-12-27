@@ -26,8 +26,8 @@ Snack food consisting of any mixture of mechanically or manually combined nuts. 
 - **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 33 recipes with mixed nuts have it, 48.2 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 17 of our 33 recipes with mixed nuts have it, 2.7 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 17 of our 33 recipes with mixed nuts have it, 2.6 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 6 of our 33 recipes with mixed nuts have it, 7.3 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 33 recipes with mixed nuts have it, 5.9 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 5 of our 33 recipes with mixed nuts have it, 6.1 times as often as by chance
 - **[yeast](../ingredients/yeast.md)**: 3 of our 33 recipes with mixed nuts have it, 7.4 times as often as by chance
 - **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

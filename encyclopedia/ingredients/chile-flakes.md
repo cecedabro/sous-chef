@@ -17,7 +17,7 @@ decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[coriander seed](../ingredients/coriander-seed.md)**: 7 of our 59 recipes with chile flakes have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 4 of our 59 recipes with chile flakes have it, 11.1 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 7 of our 59 recipes with chile flakes have it, 5.1 times as often as by chance
-- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 59 recipes with chile flakes have it, 15.4 times as often as by chance
+- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 59 recipes with chile flakes have it, 14.4 times as often as by chance
 - **[sesame oil](../ingredients/sesame-oil.md)**: 4 of our 59 recipes with chile flakes have it, 8.7 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 7 of our 59 recipes with chile flakes have it, 3.9 times as often as by chance
 - **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes

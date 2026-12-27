@@ -17,10 +17,10 @@ decilitre: about 12.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[oregano](../ingredients/oregano.md)**: 9 of our 26 recipes with marjoram have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[oregano](../ingredients/oregano.md)**: 8 of our 26 recipes with marjoram have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[thyme](../ingredients/thyme.md)**: 9 of our 26 recipes with marjoram have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[savory](../ingredients/savory.md)**: 3 of our 26 recipes with marjoram have it, 28.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[parsley](../ingredients/parsley.md)**: 11 of our 26 recipes with marjoram have it, 5.2 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 10 of our 26 recipes with marjoram have it, 4.7 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 9 of our 26 recipes with marjoram have it, 5.1 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 4 of our 26 recipes with marjoram have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[basil](../ingredients/basil.md)**: 3 of our 26 recipes with marjoram have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)

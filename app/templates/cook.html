@@ -7,7 +7,7 @@
 <select name="meal" aria-label="What kind"><option value="">every kind</option>{% for v, t in kinds.items() %}<option value="{{ v }}"{{ ' selected' if v == meal }}>{{ t }}</option>{% endfor %}</select>
 <details class="more-filters"{{ ' open' if most or minutes or cuisine or diet }}><summary>More choices</summary><div class="row"><select name="most" aria-label="How much may be missing">{% for v, t in (('', 'any number missing'), ('0', 'nothing missing'), ('2', 'at most 2 missing'), ('4', 'at most 4 missing')) %}<option value="{{ v }}"{{ ' selected' if v == most }}>{{ t }}</option>{% endfor %}</select>
 <select name="minutes" aria-label="How long">{% for v, t in (('', 'any time'), ('30', 'half an hour'), ('60', 'one hour')) %}<option value="{{ v }}"{{ ' selected' if v == minutes }}>{{ t }}</option>{% endfor %}</select>
-<select name="cuisine" aria-label="Cuisine"><option value="">every cuisine</option>{% for x in k.cuisines|sort %}<option value="{{ x }}"{{ ' selected' if x == cuisine }}>{{ x|title }}</option>{% endfor %}</select>
+<select name="cuisine" aria-label="Cuisine"><option value="">every cuisine</option>{% for x in k.every_cuisine|sort %}<option value="{{ x }}"{{ ' selected' if x == cuisine }}>{{ x|title }}</option>{% endfor %}</select>
 <select name="diet" aria-label="Diet"><option value="">with and without meat</option><option{{ ' selected' if diet == 'vegetarian' }}>vegetarian</option><option{{ ' selected' if diet == 'vegan' }}>vegan</option></select></div></details>
 </div></form>
 
@@ -34,7 +34,7 @@
 </div>
 {% if more %}<p class="row" style="justify-content:center;margin-top:20px"><a class="btn" href="/cook?q={{ q|urlencode }}&most={{ most }}&cuisine={{ cuisine }}&diet={{ diet }}&meal={{ meal }}&minutes={{ minutes }}&page={{ more }}">Show more</a></p>{% endif %}
 {% elif q or cuisine or diet or stock %}
-<section class="card"><p><b>No dish found.</b> Try fewer words, another cuisine, or allow more missing.</p></section>
+<section class="card"><p><b>No dish found.</b> {% if meant %}Did you mean <a href="/cook?q={{ meant|urlencode }}"><b>{{ meant }}</b></a>? {% endif %}Try fewer words, another cuisine, or allow more missing.</p></section>
 {% else %}
 <section class="card"><p>Your kitchen is empty. <a href="/">Add some food</a>, type what you feel like, or pick a cuisine.</p></section>
 <div class="tiles" style="margin-top:18px">{% for x in ('italian', 'thai', 'french', 'indian', 'mexican', 'japanese') if x in k.cuisines %}<a class="btn" href="/cook?cuisine={{ x }}">{{ x|title }}</a>{% endfor %}</div>

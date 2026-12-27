@@ -17,7 +17,7 @@ decilitre: about 48.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[garlic powder](../ingredients/garlic-powder.md)**: 20 of our 26 recipes with onion powder have it, 28.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.74)
+- **[garlic powder](../ingredients/garlic-powder.md)**: 19 of our 26 recipes with onion powder have it, 27.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.74)
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 8 of our 26 recipes with onion powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[paprika](../ingredients/paprika.md)**: 8 of our 26 recipes with onion powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[thyme](../ingredients/thyme.md)**: 6 of our 26 recipes with onion powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)

@@ -16,7 +16,7 @@ Counted in our own 68 open recipes, so this shows what those cooks do, not a who
 - [guacamole](../ingredients/guacamole.md): in 4 recipes, 42 times as often as in all recipes
 - [refried beans](../ingredients/refried-beans.md): in 3 recipes, 37 times as often as in all recipes
 - [corn tortilla](../ingredients/corn-tortilla.md): in 7 recipes, 36 times as often as in all recipes
-- [flour tortilla](../ingredients/flour-tortilla.md): in 8 recipes, 36 times as often as in all recipes
+- [flour tortilla](../ingredients/flour-tortilla.md): in 8 recipes, 33 times as often as in all recipes
 - [salsa](../ingredients/salsa.md): in 6 recipes, 31 times as often as in all recipes
 - [tequila](../ingredients/tequila.md): in 5 recipes, 28 times as often as in all recipes
 - [brown bean](../ingredients/brown-bean.md): in 4 recipes, 25 times as often as in all recipes

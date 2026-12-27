@@ -6,7 +6,7 @@ from fastapi import Form, HTTPException, Request
 from engine.amounts import grams
 from engine.scale import scale
 from engine.words import pieces
-from ..find import servings
+from ..find import FREE, servings
 from .kitchen import MOST, SHELF, SHELVES, place_of
 
 
@@ -42,7 +42,7 @@ def add(app, c):
             for line in finder.lines[p['recipe']]:
                 if not line.sure or not line.options:
                     check.setdefault(p['title'], []).append(scale(line.text, p['factor']))
-        return c.show(request, 'shopping', check=check, shelves=sorted(by.items(), key=lambda x: order.index(x[0])), low=low, plan=plan)
+        return c.show(request, 'shopping', check=check, shelves=sorted(by.items(), key=lambda x: order.index(x[0])), low=low, plan=plan, tonight=c.tonight.picks(kitchen, c.mine, c.soon()) if not plan and len(kitchen.stock()) >= 5 else [])
 
     @app.post('/shopping')
     def want(name: str = Form(''), ingredient: list[str] = Form([]), back: str = Form('/shopping')):
@@ -59,7 +59,7 @@ def add(app, c):
         stock, needed = kitchen.stock(), {}
         home = finder.home(stock)
         for line in finder.lines[recipe]:
-            if not line.sure or not line.options or {'water', 'ice'} & set(line.options) or finder.at_home(line.options, home) or finder.maybe(line.options, stock):
+            if not line.sure or not line.options or FREE & set(line.options) or finder.at_home(line.options, home) or finder.maybe(line.options, stock):
                 continue                                                   # "maybe" is on the page of the recipe: you have lemon, no lemon juice
             i = line.options[0]
             needed.setdefault(i, (k.names[i], []))[1].append(scale(line.text, factor)[:120])      # sugar for the dough and sugar for the glaze

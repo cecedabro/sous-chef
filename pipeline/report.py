@@ -22,7 +22,7 @@ def data_report(log):
            f'Of the {lines:,} ingredient lines in the recipes we understand {log["lines"]["sure"] / lines:.0%} with confidence.', '',
            '## Where the nutrition comes from', '', 'A profile always comes from one table. The first table that has the food wins; we never mix.', '',
            table(('Table', 'Foods', 'Links by hand', 'Links by name'), db.execute('''SELECT s.name, (SELECT count(*) FROM nutrition_food f WHERE f.source_id = s.id),
-               (SELECT count(*) FROM nutrition_link JOIN nutrition_food f USING (code) WHERE f.source_id = s.id AND how = 'hand'),
+               (SELECT count(*) FROM nutrition_link JOIN nutrition_food f USING (code) WHERE f.source_id = s.id AND how <> 'name'),
                (SELECT count(*) FROM nutrition_link JOIN nutrition_food f USING (code) WHERE f.source_id = s.id AND how = 'name')
                FROM source s WHERE EXISTS (SELECT 1 FROM nutrition_food f WHERE f.source_id = s.id) ORDER BY s.rowid''')), '',
            '## Sources', '', table(('Source', 'Kind', 'Version', 'Our copy', 'Licence'), db.execute('SELECT name, kind, version, retrieved, licence FROM source ORDER BY id')), '',

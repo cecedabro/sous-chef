@@ -22,7 +22,7 @@ Edible summer squash, typically green in colour, vegetable. Latin: *Cucurbita pe
 
 ## Goes with
 
-- **[eggplant](../ingredients/eggplant.md)**: 7 of our 32 recipes with zucchini have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[eggplant](../ingredients/eggplant.md)**: 6 of our 32 recipes with zucchini have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[bell pepper](../ingredients/bell-pepper.md)**: 8 of our 32 recipes with zucchini have it, 12.0 times as often as by chance
 - **[cherry tomato](../ingredients/cherry-tomato.md)**: 3 of our 32 recipes with zucchini have it, 39.7 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 11 of our 32 recipes with zucchini have it, 3.9 times as often as by chance

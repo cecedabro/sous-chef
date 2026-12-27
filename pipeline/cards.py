@@ -14,6 +14,14 @@ def checksum(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def folder_checksum(path):
+    """One checksum of all texts in a folder and its folders, with their names. Not the Dutch recipes: we make those ourselves with every build."""
+    out = hashlib.sha256()
+    for f in sorted(p for p in Path(path).rglob('*') if p.suffix in ('.md', '.jsonl') and 'nl' not in p.relative_to(path).parts):
+        out.update(f'{f.relative_to(path).as_posix()} {checksum(f)}\n'.encode())
+    return out.hexdigest()
+
+
 def problems(folder, card):
     """Everything that is wrong with one card. Empty = fine."""
     out = [f'"{k}" is missing' for k in REQUIRED if card.get(k) in (None, '')]
@@ -27,6 +35,9 @@ def problems(folder, card):
             out.append(f'{name} is missing')
         elif checksum(folder/name) != wanted:
             out.append(f'{name} was changed')
+    for path, wanted in (card.get('folders') or {}).items():
+        if (now := folder_checksum(ROOT/path)) != wanted:
+            out.append(f'{path} was changed. On purpose? Then put {now} on the card')
     on_disk = {p.name for p in folder.iterdir()} - {'source.yaml', '.DS_Store'}
     out += [f'{name} is not on the card' for name in sorted(on_disk - set(files))]
     return out

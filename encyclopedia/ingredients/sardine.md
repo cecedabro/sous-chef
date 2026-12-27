@@ -22,7 +22,7 @@ Common names used to refer to various small, oily forage fish within the herring
 
 - **[umeboshi](../ingredients/umeboshi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[fennel frond](../ingredients/fennel-frond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
-- **[anchovy](../ingredients/anchovy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[anchovy](../ingredients/anchovy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

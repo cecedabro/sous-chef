@@ -16,7 +16,7 @@ Leaf of the banana plant. [Wikipedia](https://en.wikipedia.org/wiki/Banana_leaf)
 - **[red snapper](../ingredients/red-snapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[lard](../ingredients/lard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[plantain](../ingredients/plantain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
+- **[plantain](../ingredients/plantain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 

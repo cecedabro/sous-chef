@@ -24,7 +24,7 @@ decilitre chopped: about 42.7 g ([USDA FoodData Central, SR Legacy 2018](../../d
 - **[carrot](../ingredients/carrot.md)**: 78 of our 148 recipes with celery have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[bay leaf](../ingredients/bay-leaf.md)**: 40 of our 148 recipes with celery have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[thyme](../ingredients/thyme.md)**: 28 of our 148 recipes with celery have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[parsley](../ingredients/parsley.md)**: 35 of our 148 recipes with celery have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[parsley](../ingredients/parsley.md)**: 33 of our 148 recipes with celery have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[leek](../ingredients/leek.md)**: 18 of our 148 recipes with celery have it, 7.7 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 22 of our 148 recipes with celery have it, 4.4 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 17 of our 148 recipes with celery have it, 4.9 times as often as by chance
@@ -33,6 +33,7 @@ decilitre chopped: about 42.7 g ([USDA FoodData Central, SR Legacy 2018](../../d
 - **[pea](../ingredients/pea.md)**: 11 of our 148 recipes with celery have it, 5.6 times as often as by chance
 - **[bell pepper](../ingredients/bell-pepper.md)**: 13 of our 148 recipes with celery have it, 4.2 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 25 of our 148 recipes with celery have it, 2.5 times as often as by chance
+- **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes

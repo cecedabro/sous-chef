@@ -18,7 +18,6 @@ decilitre cubes: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 ## Goes with
 
 - **[palm oil](../ingredients/palm-oil.md)**: 5 of our 13 recipes with yam have it, 22.6 times as often as by chance
-- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 13 recipes with yam have it, 28.8 times as often as by chance
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 13 recipes with yam have it, 24.5 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 3 of our 13 recipes with yam have it, 9.7 times as often as by chance
 

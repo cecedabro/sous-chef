@@ -25,10 +25,10 @@ decilitre: about 101 g ([Swiss Food Composition Database 7.1](../../data/sources
 - **[gelatin](../ingredients/gelatin.md)**: 5 of our 85 recipes with cream have it, 13.9 times as often as by chance
 - **[oyster](../ingredients/oyster.md)**: 3 of our 85 recipes with cream have it, 15.0 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 8 of our 85 recipes with cream have it, 4.2 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 7 of our 85 recipes with cream have it, 4.4 times as often as by chance
 - **[croutons](../ingredients/croutons.md)**: 3 of our 85 recipes with cream have it, 11.5 times as often as by chance
 - **[strawberry](../ingredients/strawberry.md)**: 4 of our 85 recipes with cream have it, 6.0 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 8 of our 85 recipes with cream have it, 3.0 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 6 of our 85 recipes with cream have it, 3.8 times as often as by chance
 - **[date](../ingredients/date.md)**: 3 of our 85 recipes with cream have it, 7.9 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 9 of our 85 recipes with cream have it, 2.7 times as often as by chance
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: 5 of our 85 recipes with cream have it, 4.0 times as often as by chance

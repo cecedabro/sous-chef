@@ -28,7 +28,7 @@ piece: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 46 recipes with cabbage have it, 16.3 times as often as by chance
 - **[tabasco](../ingredients/tabasco.md)**: 3 of our 46 recipes with cabbage have it, 16.3 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 6 of our 46 recipes with cabbage have it, 5.6 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 4 of our 46 recipes with cabbage have it, 9.5 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 7 of our 46 recipes with cabbage have it, 4.4 times as often as by chance
 - **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 2 of our own recipes
 - **[corned beef](../ingredients/corned-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

@@ -17,7 +17,7 @@ decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[paprika](../ingredients/paprika.md)**: 80 of our 228 recipes with cayenne pepper have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[paprika](../ingredients/paprika.md)**: 79 of our 228 recipes with cayenne pepper have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[garlic powder](../ingredients/garlic-powder.md)**: 38 of our 228 recipes with cayenne pepper have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[cumin](../ingredients/cumin.md)**: 54 of our 228 recipes with cayenne pepper have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 33 of our 228 recipes with cayenne pepper have it, 12.5 times as often as by chance

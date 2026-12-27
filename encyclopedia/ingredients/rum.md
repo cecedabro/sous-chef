@@ -18,7 +18,6 @@ Distilled alcoholic beverage made from sugarcane. [Wikipedia](https://en.wikiped
 ## Goes with
 
 - **[ice](../ingredients/ice.md)**: 4 of our 22 recipes with rum have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[brandy](../ingredients/brandy.md)**: 4 of our 22 recipes with rum have it, 33.5 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 5 of our 22 recipes with rum have it, 7.4 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 10 of our 22 recipes with rum have it, 2.3 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 3 of our 22 recipes with rum have it, 7.6 times as often as by chance

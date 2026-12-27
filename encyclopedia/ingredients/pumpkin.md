@@ -25,7 +25,6 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[squash](../ingredients/squash.md)**: 3 of our 23 recipes with pumpkin have it, 79.0 times as often as by chance
 - **[ground ginger](../ingredients/ground-ginger.md)**: 5 of our 23 recipes with pumpkin have it, 13.0 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 5 of our 23 recipes with pumpkin have it, 8.2 times as often as by chance
 - **[curry powder](../ingredients/curry-powder.md)**: 4 of our 23 recipes with pumpkin have it, 9.2 times as often as by chance

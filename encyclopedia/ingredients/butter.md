@@ -34,7 +34,6 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 159 of our 1007 recipes with butter have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[milk](../ingredients/milk.md)**: 228 of our 1007 recipes with butter have it, 2.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[egg](../ingredients/egg.md)**: 367 of our 1007 recipes with butter have it, 1.9 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 92 of our 1007 recipes with butter have it, 2.6 times as often as by chance
 - **[self rising flour](../ingredients/self-rising-flour.md)**: 36 of our 1007 recipes with butter have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[brown sugar](../ingredients/brown-sugar.md)**: 107 of our 1007 recipes with butter have it, 2.1 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 75 of our 1007 recipes with butter have it, 2.4 times as often as by chance
@@ -42,6 +41,7 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[baking powder](../ingredients/baking-powder.md)**: 108 of our 1007 recipes with butter have it, 2.0 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 76 of our 1007 recipes with butter have it, 2.2 times as often as by chance
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 52 of our 1007 recipes with butter have it, 2.5 times as often as by chance
+- **[buttermilk](../ingredients/buttermilk.md)**: 25 of our 1007 recipes with butter have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[skim milk](../ingredients/skim-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## In spice mixes and flavour bases

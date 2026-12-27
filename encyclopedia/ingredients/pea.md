@@ -26,7 +26,7 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 26 of our 56 recipes with pea have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[carrot](../ingredients/carrot.md)**: 25 of our 56 recipes with pea have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[corn](../ingredients/corn.md)**: 9 of our 56 recipes with pea have it, 12.9 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 11 of our 56 recipes with pea have it, 5.6 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 14 of our 56 recipes with pea have it, 3.7 times as often as by chance

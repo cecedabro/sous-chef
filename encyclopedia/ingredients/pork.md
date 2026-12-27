@@ -19,20 +19,18 @@ Meat from a pig. [Wikipedia](https://en.wikipedia.org/wiki/Pork) · [Nederlands]
 ## Goes with
 
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 3 of our 42 recipes with pork have it, 50.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[beef](../ingredients/beef.md)**: 5 of our 42 recipes with pork have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 42 recipes with pork have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[shrimp](../ingredients/shrimp.md)**: 5 of our 42 recipes with pork have it, 9.7 times as often as by chance
-- **[bean](../ingredients/bean.md)**: 4 of our 42 recipes with pork have it, 13.9 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 7 of our 42 recipes with pork have it, 5.4 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 7 of our 42 recipes with pork have it, 5.2 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 14 of our 42 recipes with pork have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 42 recipes with pork have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[chili pepper](../ingredients/chili-pepper.md)**: 5 of our 42 recipes with pork have it, 5.1 times as often as by chance
 - **[rice](../ingredients/rice.md)**: 6 of our 42 recipes with pork have it, 3.4 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 42 recipes with pork have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); not in our own recipes
 - **[veal](../ingredients/veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 2 of our own recipes
 - **[sausage casing](../ingredients/sausage-casing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[cabbage](../ingredients/cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 2 of our own recipes
+- **[beef](../ingredients/beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[hominy](../ingredients/hominy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -40,7 +38,6 @@ Meat from a pig. [Wikipedia](https://en.wikipedia.org/wiki/Pork) · [Nederlands]
 - **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[sherry](../ingredients/sherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
 ## Cuisines that use it most
 

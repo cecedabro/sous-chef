@@ -20,7 +20,7 @@ sqlite3 data/knowledge.db "SELECT what, says, source_id, url FROM claim WHERE in
 
 SAME THING, other name. One name, one language, one ingredient.
 
-5,817 rows. Columns: `name`, `lang`, `ingredient_id`.
+5,825 rows. Columns: `name`, `lang`, `ingredient_id`.
 
 ## relation
 
@@ -72,7 +72,7 @@ More than one row for a line means "or": butter OR margarine.
 
 What goes together, with the evidence kept apart per source.
 
-38,004 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`.
+38,003 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`, `record`.
 
 ## recipe_method
 

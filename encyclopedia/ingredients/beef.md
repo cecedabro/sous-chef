@@ -20,17 +20,18 @@ Meat from cattle. [Wikipedia](https://en.wikipedia.org/wiki/Beef) · [Nederlands
 
 - **[beef stock](../ingredients/beef-stock.md)**: 14 of our 83 recipes with beef have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 16 of our 83 recipes with beef have it, 5.2 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 7 of our 83 recipes with beef have it, 17.9 times as often as by chance
 - **[bell pepper](../ingredients/bell-pepper.md)**: 12 of our 83 recipes with beef have it, 7.0 times as often as by chance
-- **[mutton](../ingredients/mutton.md)**: 4 of our 83 recipes with beef have it, 40.9 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 18 of our 83 recipes with beef have it, 4.0 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 23 of our 83 recipes with beef have it, 3.2 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 10 of our 83 recipes with beef have it, 7.1 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 19 of our 83 recipes with beef have it, 3.4 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 11 of our 83 recipes with beef have it, 5.6 times as often as by chance
-- **[pork](../ingredients/pork.md)**: 5 of our 83 recipes with beef have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[parsley](../ingredients/parsley.md)**: 20 of our 83 recipes with beef have it, 2.9 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 16 of our 83 recipes with beef have it, 3.2 times as often as by chance
+- **[mutton](../ingredients/mutton.md)**: 3 of our 83 recipes with beef have it, 30.6 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 5 of our 83 recipes with beef have it, 11.6 times as often as by chance
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[madeira](../ingredients/madeira.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[gravy](../ingredients/gravy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

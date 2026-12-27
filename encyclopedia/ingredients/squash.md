@@ -12,7 +12,6 @@ decilitre cubes: about 49 g ([USDA FoodData Central, SR Legacy 2018](../../data/
 
 ## Goes with
 
-- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 7 recipes with squash have it, 79.0 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 4 of our 7 recipes with squash have it, 21.6 times as often as by chance
 - **[eggplant](../ingredients/eggplant.md)**: 3 of our 7 recipes with squash have it, 43.3 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 7 recipes with squash have it, 11.6 times as often as by chance

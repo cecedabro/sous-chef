@@ -19,18 +19,18 @@ teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 - **[rosemary](../ingredients/rosemary.md)**: 51 of our 173 recipes with thyme have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[bay leaf](../ingredients/bay-leaf.md)**: 53 of our 173 recipes with thyme have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[oregano](../ingredients/oregano.md)**: 27 of our 173 recipes with thyme have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
-- **[parsley](../ingredients/parsley.md)**: 44 of our 173 recipes with thyme have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[oregano](../ingredients/oregano.md)**: 26 of our 173 recipes with thyme have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
 - **[celery](../ingredients/celery.md)**: 28 of our 173 recipes with thyme have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[parsley](../ingredients/parsley.md)**: 43 of our 173 recipes with thyme have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[paprika](../ingredients/paprika.md)**: 29 of our 173 recipes with thyme have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[red wine](../ingredients/red-wine.md)**: 14 of our 173 recipes with thyme have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[marjoram](../ingredients/marjoram.md)**: 9 of our 173 recipes with thyme have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[olive oil](../ingredients/olive-oil.md)**: 61 of our 173 recipes with thyme have it, 2.4 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 34 of our 173 recipes with thyme have it, 3.2 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 23 of our 173 recipes with thyme have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[basil](../ingredients/basil.md)**: 14 of our 173 recipes with thyme have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[chicken stock](../ingredients/chicken-stock.md)**: 21 of our 173 recipes with thyme have it, 3.6 times as often as by chance
 - **[duck leg](../ingredients/duck-leg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
+- **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[borlotti bean](../ingredients/borlotti-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[quatre épices](../ingredients/quatre-epices.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[beef short ribs](../ingredients/beef-short-ribs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes

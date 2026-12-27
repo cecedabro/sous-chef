@@ -11,8 +11,12 @@ meals:
 # A short title that ends with one of these is not dinner, whatever its category: "Egg Butter", "Vegan Mayonnaise".
 not dinner by name: [butter, mayonnaise, sauce, dip, dressing, rub, marinade, salsa, guacamole, pesto, chutney, relish, gravy, stock, broth, seasoning, paste, ketchup, mustard, vinegar, syrup, spread, glaze, topping, croutons, saus, dressing, jus, mayonaise, boter, siroop, fond, bouillon, deeg, beslag, vulling, stroop, azijn]
 
+# These words anywhere in the title: sweet, whatever its category. But a Yorkshire pudding is not.
+sweet with this word: [pudding, custard, candied, fudge, kulfi, jalebi, rosogulla, ladoo, jam, marmalade]
+but not with this word: [yorkshire, pease, kidney, black, blood, corn, savory, savoury, onion, bacon, tomato, chicken, bean, potato, cassava]
+
 # These words anywhere in the title: not dinner either. Baby food, a loose part of a dish, a bite.
-not dinner with this word: [kid, baby, toum, vlaai, lasagnebladen, snack, vlaaideeg, smoothie, gevuld ei, deviled egg, stuffed egg]
+not dinner with this word: [kid, baby, toum, vlaai, lasagnebladen, snack, substitute, vlaaideeg, smoothie, gevuld ei, deviled egg, stuffed egg]
 
 # Left out when you type a wish in the search box; every other word must be in the title.
 words that say nothing: [ik, wil, mijn, een, de, het, met, en, of, op, opmaken, maken, koken, eten, iets, wat, vanavond, snel, lekker, makkelijk, recept, voor, van, i, want, my, a, an, the, with, and, or, use, up, make, cook, something, tonight, quick,

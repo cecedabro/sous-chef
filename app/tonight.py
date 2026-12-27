@@ -28,6 +28,8 @@ REAL_PART = {'meat': 150, 'fish': 150, 'vegetable': 100, 'plant protein and puls
 SHORTLIST = 60                          # dishes we look at more closely
 MUST_WAIT = re.compile(r'(?i)\b(?:overnight|the night before|nacht|dag van tevoren|marineer|weken|refrigerate for (?:at least )?\d+ hours|marinate for (?:at least )?\d+ hours|soak)\b')
 
+GRILL = re.compile(r'(?i)\b(?:charcoal|wood chips|smoker|houtskool)\b')             # not on a weekday, and not for everybody
+
 
 def fits(k, lesson, text, ingredients):
     """Is this step about it? Its words must be there, and in the same step something of the dish that the lesson is about."""
@@ -82,7 +84,7 @@ class Tonight:
             for l, w in page['lines']:
                 if l.sure and w:
                     weighs.update({l.options[0]: w.grams})
-            self._seen[recipe] = dict(weighs=weighs, steps=page['steps'], minutes=time, guess=guess, waits=any(MUST_WAIT.search(t) for _, t in page['steps']),
+            self._seen[recipe] = dict(weighs=weighs, steps=page['steps'], minutes=time, guess=guess, waits=any(MUST_WAIT.search(t) or GRILL.search(t) for t in [*(t for _, t in page['steps']), *(l.text for l, _ in page['lines'])]),
                                       ingredients=[o for l, _ in page['lines'] if l.sure for o in l.options[:1]], servings=servings(page['servings']))
         return self._seen[recipe]
 

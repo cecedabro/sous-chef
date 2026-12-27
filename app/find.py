@@ -22,6 +22,7 @@ MEALS = yaml.safe_load((ROOT/'knowledge/meals.yaml').read_text(encoding='utf-8')
 NOISE = set(MEALS['words that say nothing'])
 HOT_OIL = re.compile(r'(?i)\bheat (?:the |some )?(?:\w+ )?oil\b|\boil .{0,30}(?:skillet|frying pan|deep)')
 WITHOUT = re.compile(r'(?i)\b(?:zonder|without|geen|no)\s+(.+?)(?=\s+(?:met|with|maar|but)\s|$)|\b(\S+)(?:vrije?|[- ]free)\b')          # "kip zonder ui", "glutenvrij"
+ANY_MEAT = {'raw-meat', 'mixed-meat'}                    # what "vlees" and "meat" are in our list
 EITHER = re.compile(r'\b(?:or|of)\b', re.I)             # "kip of zalm"
 
 
@@ -81,18 +82,39 @@ class Finder:
         ingredients, allergens, unknown = [], [], []
 
         def take(m):
-            said = [w for w in re.split(r'[\s,]+', (m[1] or m[2]).lower()) if w in dutch.WORDS['leave out']]
-            found, rest, _ = self.read(' '.join(w for w in re.split(r'[\s,]+', m[1] or m[2]) if w.lower() not in said))
+            text, tail = self.first_only(m[1]) if m[1] else (m[2], '')
+            said = [w for w in re.split(r'[\s,]+', text.lower()) if w in dutch.WORDS['leave out']]
+            found, rest, _ = self.read(' '.join(w for w in re.split(r'[\s,]+', text) if w.lower() not in said))
             if not found and not said and not (m[1] and re.match(r'(?i)zonder|without|geen', m[0])):
                 return m[0]                                                # "no bake cheesecake", "smoke-free"
             allergens.extend(dutch.WORDS['leave out'][w] for w in said)
             ingredients.extend(found)
             unknown.extend(rest)
-            return ' '
+            return f' {tail} '
         return WITHOUT.sub(take, text).strip(), list(dict.fromkeys(ingredients)), list(dict.fromkeys(allergens)), unknown
+
+    def first_only(self, text):
+        """'ui kip' -> ('ui', 'kip'): without the onion, with the chicken. 'ui en kip' and 'noten pinda' stay whole: of allergies we rather leave out too much."""
+        *before, last = re.split(r'(,|\b(?:en|of|and|or)\b)', text)
+        said = last.split()
+        if any(w.lower() in dutch.WORDS['leave out'] for w in said) or len(self.read(last)[0]) < 2:
+            return text, ''
+        for size in range(len(said) - 1, 0, -1):
+            found, rest, _ = self.read(' '.join(said[:size]))
+            if len(found) == 1 and not rest and self.read(' '.join(said[size:]))[0]:
+                return ''.join(before) + ' ' + ' '.join(said[:size]), ' '.join(said[size:])
+        return text, ''
+
+    def is_meat(self, ingredient):
+        """Also what is made from it: chicken stock, lard"""
+        k = self.k
+        line = k.family(ingredient)
+        return any(k.group[x] == 'meat' for y in line for x in (y, *k.made_from.get(y, ())))
 
     def has_any(self, recipe, ingredients):
         """Is one of these, or a kind of it, in the recipe, or named in it? Strict: one choice of two counts."""
+        if ANY_MEAT & set(ingredients) and ('meat' in self.k.recipe_words.get(recipe, ()) or any(map(self.is_meat, self.all_named(recipe)))):
+            return True
         return any(i in self.k.family(there) for there in self.all_named(recipe) for i in ingredients)
 
     def named(self, text):
@@ -237,6 +259,8 @@ def meal_of(category, title=''):
         return 'extra'
     if any(set(some.split()) <= set(name) for some in MEALS['not dinner with this word']):
         return 'small'
+    if set(words(title)) & set(MEALS['sweet with this word']) and not set(words(title)) & set(MEALS['but not with this word']):
+        return 'sweet'
     said = set(words((category or '').replace('Recipes for', '').replace('recipes', '')))
     if not said:
         return 'unknown'
@@ -284,7 +308,7 @@ WORDS_FOR = {'one': '1', 'an': '1', 'a': '1', 'two': '2', 'three': '3', 'four': 
              'twenty': '20', 'twenty-five': '25', 'thirty': '30', 'forty': '40', 'forty-five': '45', 'fifty': '50', 'sixty': '60'}
 ONE_TIME = r'(?:\d+(?:\.\d+)?(?:\s*[½¼¾]|\s+\d/\d)?|[½¼¾]|\d/\d)'
 A_TIME = re.compile(rf"""(?<![\d./])(?P<much>{ONE_TIME})(?:\s*(?:-|–|to|or)\s*{ONE_TIME})?\s*-?\s*(?P<unit>minutes?|mins?|hours?|hrs?)\b
-                         (?:\s*(?:and|en|,)?\s*(?P<more>\d+)\s*(?:minutes?|mins?)\b)?
+                         (?:\s*(?:and|en|,)?\s*(?P<more>\d+)\s*(?:minutes?|mins?)\b)?+
                          (?!\s*(?:per|for\ each|for\ every|a\ pound|a\ side|on\ each|each|/|before(?!\ (?:serving|slicing|cutting|carving|eating))))""", re.X | re.I)
 NOT_A_WAIT = re.compile(r'(?i)\b(?:every|each|elke|iedere?|om de)\s*$')                      # "stir every 5 minutes"
 
@@ -294,6 +318,8 @@ def in_digits(text):
     text = dutch.time(text)
     text = re.sub(r'(?i)\ba couple(?: of)? (hours?|minutes?)\b', r'2 \1', text)
     text = re.sub(r'(?i)\b(?:several|a few) (hours?|minutes?)\b', r'3 \1', text)
+    text = re.sub(r'(?i)\b(?:a )?quarter of an hour\b', '15 minutes', text)
+    text = re.sub(rf'(?i)\b({"|".join(WORDS_FOR)})(?=\s*(?:-|–|to|or)\s*(?:\d+|{"|".join(WORDS_FOR)}) (?:minutes?|hours?)\b)', lambda m: WORDS_FOR[m[1].lower()], text)
     text = re.sub(r'(?i)\b(?:about )?half an? hour\b|\ba half[- ]hour\b', '30 minutes', text)
     text = re.sub(r'(?i)\b(one|an|two) (?:and a half hours?|hours? and a half)\b', lambda m: {'two': '150'}.get(m[1].lower(), '90') + ' minutes', text)
     return re.sub(rf'(?i)\b({"|".join(WORDS_FOR)})(?: more| full| additional)? (minutes?|hours?)\b', lambda m: f'{WORDS_FOR[m[1].lower()]} {m[2]}', text)
@@ -305,8 +331,6 @@ def times(text):
     A range gives its first number. Empty when the time depends on something: "20 minutes per 450 g".
     """
     text = in_digits(text)
-    if re.search(r'\b(?:minutes?|mins?|hours?|hrs?)\s*(?:per|for each|for every|a pound|/)', text):
-        return []
     out = []
     for m in A_TIME.finditer(text):
         if NOT_A_WAIT.search(text[:m.start()]):

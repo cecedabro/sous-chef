@@ -25,12 +25,12 @@ piece: about 325 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[tomato](../ingredients/tomato.md)**: 33 of our 67 recipes with cucumber have it, 5.6 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 32 of our 67 recipes with cucumber have it, 5.5 times as often as by chance
 - **[mint](../ingredients/mint.md)**: 10 of our 67 recipes with cucumber have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[pickle](../ingredients/pickle.md)**: 7 of our 67 recipes with cucumber have it, 17.7 times as often as by chance
 - **[lettuce](../ingredients/lettuce.md)**: 8 of our 67 recipes with cucumber have it, 13.0 times as often as by chance
 - **[dill](../ingredients/dill.md)**: 6 of our 67 recipes with cucumber have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[spring onion](../ingredients/spring-onion.md)**: 13 of our 67 recipes with cucumber have it, 5.6 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 5 of our 67 recipes with cucumber have it, 12.7 times as often as by chance
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: 3 of our 67 recipes with cucumber have it, 31.6 times as often as by chance
 - **[feta](../ingredients/feta.md)**: 3 of our 67 recipes with cucumber have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 67 recipes with cucumber have it, 10.9 times as often as by chance

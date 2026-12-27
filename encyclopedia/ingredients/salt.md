@@ -17,9 +17,9 @@ decilitre: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 485 of our 2348 recipes with salt have it, 1.4 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 205 of our 2348 recipes with salt have it, 1.6 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 587 of our 2348 recipes with salt have it, 1.3 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 484 of our 2348 recipes with salt have it, 1.4 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 203 of our 2348 recipes with salt have it, 1.6 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 586 of our 2348 recipes with salt have it, 1.3 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 228 of our 2348 recipes with salt have it, 1.5 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 188 of our 2348 recipes with salt have it, 1.5 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 527 of our 2348 recipes with salt have it, 1.2 times as often as by chance

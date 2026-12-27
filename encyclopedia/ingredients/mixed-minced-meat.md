@@ -22,7 +22,6 @@
 
 ## Goes with
 
-- **[ground beef](../ingredients/ground-beef.md)**: 20 of our 33 recipes with mixed minced meat have it, 23.1 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 18 of our 33 recipes with mixed minced meat have it, 3.0 times as often as by chance
 - **[curry powder](../ingredients/curry-powder.md)**: 6 of our 33 recipes with mixed minced meat have it, 9.6 times as often as by chance
 - **[brown bean](../ingredients/brown-bean.md)**: 3 of our 33 recipes with mixed minced meat have it, 38.5 times as often as by chance

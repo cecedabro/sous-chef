@@ -24,7 +24,6 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[tomato](../ingredients/tomato.md)**: 15 of our 29 recipes with bean have it, 5.9 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 6 of our 29 recipes with bean have it, 12.2 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 29 recipes with bean have it, 7.6 times as often as by chance
-- **[pork](../ingredients/pork.md)**: 4 of our 29 recipes with bean have it, 13.9 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 7 of our 29 recipes with bean have it, 4.3 times as often as by chance
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 29 recipes with bean have it, 11.0 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 4 of our 29 recipes with bean have it, 5.8 times as often as by chance

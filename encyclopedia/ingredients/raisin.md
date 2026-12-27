@@ -39,8 +39,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[cardamom](../ingredients/cardamom.md)**: 11 of our 106 recipes with raisin have it, 5.7 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 39 of our 106 recipes with raisin have it, 1.9 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 17 of our 106 recipes with raisin have it, 3.1 times as often as by chance
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 6 of our 106 recipes with raisin have it, 7.3 times as often as by chance
 - **[rolled oats](../ingredients/rolled-oats.md)**: 5 of our 106 recipes with raisin have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[rice](../ingredients/rice.md)**: 13 of our 106 recipes with raisin have it, 2.9 times as often as by chance
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
