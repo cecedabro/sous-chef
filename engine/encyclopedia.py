@@ -3,7 +3,7 @@ import collections, itertools, re
 from pathlib import Path
 import yaml
 from . import ingredient_page, questions
-from .ingredient_page import first_part, table
+from .ingredient_page import table
 from .matching import key
 
 ROOT = Path(__file__).resolve().parent.parent

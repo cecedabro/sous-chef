@@ -1,0 +1,83 @@
+"""From 3,699 recipes to: which ingredient is meant by each line, and what is used together more often than by chance."""
+import collections
+import csv
+import json
+import math
+import re
+
+from engine.matching import Matcher, ingredient_lines, key
+from engine.methods import Methods
+from .cards import LINKS, ROOT, SOURCES
+from .link import read
+
+INDEX = ROOT/'catalogue/recipes/index.jsonl'
+AT_LEAST = 3                                                   # recipes with both. Fewer is noise
+
+
+def all_recipes():
+    """[(id, record)]. The id is the path of the file without the folder: a/acorn-crusted-salmon"""
+    out = {}
+    for r in map(json.loads, INDEX.open(encoding='utf-8')):
+        name = re.sub(r'^recipes/|\.md$', '', r['file'])
+        if name in out:
+            raise SystemExit(f'recipe {name} appears twice')
+        out[name] = r
+    return list(out.items())
+
+
+def cuisines_by_hand():
+    out = collections.defaultdict(list)
+    for r in read(LINKS/'cuisines.csv'):
+        out[r['recipe']].append(r['cuisine'])
+    return out
+
+
+def above_chance(both, a, b, total):
+    """Normalised pointwise mutual information: 0 = as often together as by chance, 1 = always together"""
+    return math.log(both * total / (a * b)) / -math.log(both / total)
+
+
+def add_recipes(db, alias, log):
+    """Every recipe with its lines, cuisines and methods; then the pairs. -> the matcher, for the next steps"""
+    methods, matcher, better = Methods(), Matcher(alias), cuisines_by_hand()
+    how_sure, not_understood, used, together = (collections.Counter() for _ in range(4))
+    recipes = all_recipes()
+    for name, r in recipes:
+        db.execute('INSERT INTO recipe VALUES (?,?,?,?,?,?,?,?,?)', (name, r['title'], r['file'], r.get('category'), r.get('servings'), r.get('time'), r.get('quality'), 'wikibooks', r['source']))
+        db.executemany('INSERT INTO recipe_cuisine VALUES (?,?)', [(name, c) for c in dict.fromkeys(better.get(name) or r.get('cuisines', []))])
+        text = (ROOT/'catalogue'/r['file']).read_text(encoding='utf-8')
+        db.executemany('INSERT INTO recipe_method VALUES (?,?)', [(name, m) for m in methods.in_recipe(text)])
+        inside = set()
+        for pos, line in enumerate(ingredient_lines(r.get('ingredients', []))):
+            found, how = matcher.line(line)
+            how_sure[how] += 1
+            db.execute('INSERT INTO recipe_line VALUES (?,?,?,?)', (name, pos, line, how))
+            db.executemany('INSERT INTO recipe_line_ingredient VALUES (?,?,?)', [(name, pos, i) for i in found])
+            if how == 'sure':
+                inside |= set(found)
+            else:
+                not_understood[key(line)] += 1
+        used.update(inside)
+        some = sorted(inside)
+        together.update((a, b) for n, a in enumerate(some) for b in some[n + 1:])
+    db.executemany("INSERT INTO pairing VALUES (?,?,'wikibooks',?,?)",
+                   [(a, b, round(above_chance(both, used[a], used[b], len(recipes)), 4), both) for (a, b), both in together.items() if both >= AT_LEAST])
+    log['lines'], log['missing'], log['recipes'] = how_sure, not_understood, len(recipes)
+    return matcher
+
+
+def add_flavorgraph(db, matcher, log):
+    """The same from about a million recipes, counted by others. Only names that we understand."""
+    folder, node, best = SOURCES/'flavorgraph', {}, {}
+    for r in csv.DictReader((folder/'nodes_191120.csv').open(encoding='utf-8')):
+        if r['node_type'] == 'ingredient':
+            found, how = matcher.line(r['name'].replace('_', ' '))
+            if how == 'sure' and len(found) == 1:
+                node[r['node_id']] = found[0]
+    for e in csv.DictReader((folder/'edges_191120.csv').open(encoding='utf-8')):
+        a, b = node.get(e['id_1']), node.get(e['id_2'])
+        if e['edge_type'] == 'ingr-ingr' and a and b and a != b:
+            pair = min(a, b), max(a, b)
+            best[pair] = max(best.get(pair, 0), float(e['score']))
+    db.executemany("INSERT INTO pairing VALUES (?,?,'flavorgraph',?,NULL)", [(a, b, round(score, 4)) for (a, b), score in best.items()])
+    log['flavorgraph'] = f' {len(node)} of its names map to {len(set(node.values()))} ingredients, {len(best)} links'
