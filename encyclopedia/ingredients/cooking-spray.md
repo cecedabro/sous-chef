@@ -28,6 +28,16 @@ Edible oil delivered as an aerosol. [Wikipedia](https://en.wikipedia.org/wiki/Co
 - **[lemon zest](../ingredients/lemon-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[soy sauce](../ingredients/soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+Make sure to choose the correct variety of spray for your application. Baking spray should not be used on the stovetop, since the flour can scorch and burn over direct heat. Store the spray can away from any heat sources, as heat is dangerous for pressurized, flammable canisters like this.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cooking_Spray), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: "Regular oil can be substituted equivalently for cooking spray, and a brush or paper towel can help apply a thin coating." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cooking_Spray))
+
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 3 of 52 recipes
@@ -39,6 +49,7 @@ Vegetable oil (average) (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
+| Energy | 899 kcal |
 | Protein | 0.18 g |
 | Fat | 99.9 g |
 | Saturated fat | 12.9 g |
@@ -54,15 +65,15 @@ Vegetable oil (average) (as-sold; the closest food in the table).
 | Iodine | 8.84 µg |
 | Selenium | below 18.8 µg |
 | Vitamin A | 8.54 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.11 µg |
 | Vitamin E | 35.2 mg |
 | Vitamin K1 | 36.8 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17001. A nutrient that is not listed is not known.
 

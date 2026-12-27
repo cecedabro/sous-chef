@@ -6,6 +6,10 @@
 
 Japanese soy sauce. [Wikipedia](https://en.wikipedia.org/wiki/Tamari_sauce) · [Wikidata Q3514675](https://www.wikidata.org/wiki/Q3514675)
 
+## What it weighs
+
+decilitre: about 121.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Soy sauce made from soy (tamari)").
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -32,7 +36,37 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Soy sauce made from soy (tamari) (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 60 kcal |
+| Protein | 10.51 g |
+| Fat | 0.1 g |
+| Saturated fat | 0.011 g |
+| Carbohydrate | below 4.77 g |
+| Sugars | 1.7 g |
+| Fibre | 0.8 g |
+| Salt | below 13.965 g |
+| Calcium | 20 mg |
+| Iron | 2.38 mg |
+| Magnesium | 40 mg |
+| Potassium | 212 mg |
+| Zinc | 0.43 mg |
+| Selenium | 0.8 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.059 mg |
+| Vitamin B2 (riboflavin) | 0.152 mg |
+| Vitamin B3 (niacin) | 3.951 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 18 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174278. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

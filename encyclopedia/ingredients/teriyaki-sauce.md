@@ -25,6 +25,7 @@ Teriyaki sauce, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 88.1 kcal |
 | Protein | 5.93 g |
 | Fat | 0.02 g |
 | Saturated fat | 0 g |
@@ -38,16 +39,16 @@ Teriyaki sauce, prepacked (as-sold; same food).
 | Potassium | 225 mg |
 | Zinc | 0.1 mg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.07 mg |
+| Vitamin B3 (niacin) | 1.27 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 8 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.07 mg |
-| Vitamin B3 | 1.27 mg |
-| Vitamin B6 | 0.1 mg |
-| Folate (B9) | 8 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11301. A nutrient that is not listed is not known.
 

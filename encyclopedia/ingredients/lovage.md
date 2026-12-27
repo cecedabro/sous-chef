@@ -19,6 +19,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica plant/lovage](https://www.britannica.com/plant/lovage) · [GBIF 5371772](https://www.gbif.org/species/5371772) · [NCBI taxonomy 48042](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=48042) · [World Flora Online wfo-0000360816](https://www.worldfloraonline.org/taxon/wfo-0000360816)
+
 ## Recipes (1)
 
 - [Frittaten Soup](../../catalogue/recipes/f/frittaten-soup.md)

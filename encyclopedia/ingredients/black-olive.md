@@ -53,6 +53,7 @@ Olives, black (average food) (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 182 kcal |
 | Protein | 1.41 g |
 | Fat | 18 g |
 | Saturated fat | 2.17 g |
@@ -68,16 +69,16 @@ Olives, black (average food) (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 50 µg |
 | Vitamin A | 21.1 µg |
+| Vitamin B1 (thiamin) | 0.019 mg |
+| Vitamin B2 (riboflavin) | 0.0072 mg |
+| Vitamin B3 (niacin) | 0.057 mg |
+| Vitamin B6 | 0.026 mg |
+| Folate (vitamin B11) | 2.66 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.27 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 5.93 mg |
 | Vitamin K1 | 1.4 µg |
-| Vitamin C | 0.27 mg |
-| Vitamin B1 | 0.019 mg |
-| Vitamin B2 | 0.0072 mg |
-| Vitamin B3 | 0.057 mg |
-| Vitamin B6 | 0.026 mg |
-| Folate (B9) | 2.66 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13186. A nutrient that is not listed is not known.
 

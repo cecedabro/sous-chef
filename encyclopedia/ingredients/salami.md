@@ -44,6 +44,7 @@ Salami (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 457 kcal |
 | Protein | 17.7 g |
 | Fat | 41.8 g |
 | Saturated fat | 16.2 g |
@@ -59,18 +60,29 @@ Salami (as-sold; same food).
 | Iodine | 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 10.5 µg |
+| Vitamin B1 (thiamin) | 0.3 mg |
+| Vitamin B2 (riboflavin) | 0.17 mg |
+| Vitamin B3 (niacin) | 3.52 mg |
+| Vitamin B6 | 0.24 mg |
+| Folate (vitamin B11) | 8.54 µg |
+| Vitamin B12 | 1.58 µg |
+| Vitamin C | 3.61 mg |
 | Vitamin D | 0.68 µg |
 | Vitamin E | 1.26 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 3.61 mg |
-| Vitamin B1 | 0.3 mg |
-| Vitamin B2 | 0.17 mg |
-| Vitamin B3 | 3.52 mg |
-| Vitamin B6 | 0.24 mg |
-| Folate (B9) | 8.54 µg |
-| Vitamin B12 | 1.58 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30350. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 12.0 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Salami"
+- 8.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Salami"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/salami](https://www.britannica.com/topic/salami)
 
 ## Recipes (2)
 

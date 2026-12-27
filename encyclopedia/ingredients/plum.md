@@ -8,7 +8,7 @@ Fruit; use Q6401215 for the taxon; Q13223298 for the species. [Wikipedia](https:
 
 ## What it weighs
 
-piece: about 50 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Plums, raw".
+piece: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Plums, raw"); decilitre sliced: about 69.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Plums, raw").
 
 ## Diet
 
@@ -21,12 +21,19 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
+## Season
+
+Plums are a typical summer fruit. Early-season varieties will start halfway through May (in the northern hemisphere), whereas later season varieties will be harvested until the third week of August. Some late varieties keep well enough to last until late November.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Plum), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Plum, flesh and skin, pitted, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 51.6 kcal |
 | Protein | 0.7 g |
 | Fat | 0.28 g |
 | Saturated fat | 0.017 g |
@@ -42,17 +49,23 @@ Plum, flesh and skin, pitted, raw (raw; same food).
 | Iodine | 0.27 µg |
 | Selenium | 0.057 µg |
 | Vitamin A | 15.8 µg |
+| Vitamin B1 (thiamin) | 0.028 mg |
+| Vitamin B2 (riboflavin) | 0.026 mg |
+| Vitamin B3 (niacin) | 0.42 mg |
+| Vitamin B6 | 0.029 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 9.5 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.26 mg |
 | Vitamin K1 | 6.4 µg |
-| Vitamin C | 9.5 mg |
-| Vitamin B1 | 0.028 mg |
-| Vitamin B2 | 0.026 mg |
-| Vitamin B3 | 0.42 mg |
-| Vitamin B6 | 0.029 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13100. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Plum, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (5)
 

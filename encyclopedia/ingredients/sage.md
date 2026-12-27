@@ -41,12 +41,17 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md)
 
+## Instead of it
+
+- **[hyssop](../ingredients/hyssop.md)**: "Try substituting hyssop for sage in savory dishes." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Hyssop))
+
 ## Nutrition per 100 g
 
 Sage, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 34.9 kcal |
 | Protein | 4 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -62,16 +67,26 @@ Sage, fresh (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 54.3 µg |
+| Vitamin B1 (thiamin) | 0.14 mg |
+| Vitamin B2 (riboflavin) | 0.09 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.14 mg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 1.46 mg |
 | Vitamin K1 | 44.9 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.14 mg |
-| Vitamin B2 | 0.09 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.14 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11069. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sage, fresh"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_33867](http://aims.fao.org/aos/agrovoc/c_33867) · [Britannica plant/sage-plant](https://www.britannica.com/plant/sage-plant) · [GBIF 2927004](https://www.gbif.org/species/2927004) · [NCBI taxonomy 38868](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=38868) · [World Flora Online wfo-0000301765](https://www.worldfloraonline.org/taxon/wfo-0000301765)
 
 ## Recipes (16)
 

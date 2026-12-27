@@ -37,6 +37,7 @@ Mutton, meat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 137 kcal |
 | Protein | 20.6 g |
 | Fat | 6.11 g |
 | Carbohydrate | 0 g |
@@ -52,6 +53,16 @@ Mutton, meat, raw (raw; same food).
 | Selenium | 2.97 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 21001. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 33.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Mutton, meat, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_5015](http://aims.fao.org/aos/agrovoc/c_5015)
 
 ## Recipes (4)
 

@@ -10,5 +10,9 @@ French, Dutch and Belgian liquor. [Wikipedia](https://en.wikipedia.org/wiki/Jene
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/Netherlands-gin](https://www.britannica.com/topic/Netherlands-gin)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

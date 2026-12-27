@@ -29,16 +29,16 @@ Turkey, leg, raw (raw; same food).
 | Potassium | 269 mg |
 | Zinc | 2.95 mg |
 | Vitamin A | 19 µg |
+| Vitamin B1 (thiamin) | 0.059 mg |
+| Vitamin B2 (riboflavin) | 0.31 mg |
+| Vitamin B3 (niacin) | 6.18 mg |
+| Vitamin B6 | 0.48 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 2.17 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.5 µg |
 | Vitamin E | 0.18 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.059 mg |
-| Vitamin B2 | 0.31 mg |
-| Vitamin B3 | 6.18 mg |
-| Vitamin B6 | 0.48 mg |
-| Folate (B9) | 7 µg |
-| Vitamin B12 | 2.17 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36311. A nutrient that is not listed is not known.
 

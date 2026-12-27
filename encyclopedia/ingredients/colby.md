@@ -6,6 +6,10 @@
 
 Type of semi-hard cheese. [Wikipedia](https://en.wikipedia.org/wiki/Colby_cheese) · [Wikidata Q1056769](https://www.wikidata.org/wiki/Q1056769)
 
+## What it weighs
+
+decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, colby"); decilitre shredded: about 47.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, colby").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -20,34 +24,37 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Nutrition per 100 g
 
-Cheese (average) (as-sold; borrowed from cheese).
+Cheese, colby (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 21.1 g |
-| Fat | 26.3 g |
-| Saturated fat | 18 g |
-| Carbohydrate | 0.71 g |
-| Sugars | 0.42 g |
-| Fibre | 0.015 g |
-| Salt | 1.44 g |
-| Calcium | 553 mg |
-| Iron | 0.23 mg |
-| Magnesium | 25.3 mg |
-| Potassium | 129 mg |
-| Zinc | 2.63 mg |
-| Iodine | 24 µg |
-| Selenium | 7.44 µg |
-| Vitamin D | 0.35 µg |
-| Vitamin E | 0.55 mg |
-| Vitamin B1 | 0.032 mg |
-| Vitamin B2 | 0.43 mg |
-| Vitamin B3 | 1.56 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (B9) | 53.7 µg |
-| Vitamin B12 | 1.32 µg |
+| Energy | 394 kcal |
+| Protein | 23.76 g |
+| Fat | 32.11 g |
+| Saturated fat | 20.218 g |
+| Carbohydrate | below 2.57 g |
+| Sugars | 0.52 g |
+| Fibre | 0 g |
+| Salt | below 1.51 g |
+| Calcium | 685 mg |
+| Iron | 0.76 mg |
+| Magnesium | 26 mg |
+| Potassium | 127 mg |
+| Zinc | 3.07 mg |
+| Selenium | 14.5 µg |
+| Vitamin A | below 270.7 µg |
+| Vitamin B1 (thiamin) | 0.015 mg |
+| Vitamin B2 (riboflavin) | 0.375 mg |
+| Vitamin B3 (niacin) | 0.093 mg |
+| Vitamin B6 | 0.079 mg |
+| Folate (vitamin B11) | 18 µg |
+| Vitamin B12 | 0.83 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.6 µg |
+| Vitamin E | 0.28 mg |
+| Vitamin K1 | 2.7 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12999. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 173416. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

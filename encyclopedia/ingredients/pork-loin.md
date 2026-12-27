@@ -6,10 +6,6 @@
 
 Cut of meat from a pig. [Wikipedia](https://en.wikipedia.org/wiki/Pork_loin) · [Wikidata Q7230136](https://www.wikidata.org/wiki/Q7230136)
 
-## What it weighs
-
-slice: about 15 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pork loin, smoked".
-
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -40,6 +36,7 @@ Pork, loin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 238 kcal |
 | Protein | 17.1 g |
 | Fat | 18.8 g |
 | Saturated fat | 5.4 g |
@@ -54,13 +51,19 @@ Pork, loin, raw (raw; same food).
 | Zinc | 1.76 mg |
 | Iodine | 3.13 µg |
 | Selenium | 17.9 µg |
-| Vitamin D | 0.24 µg |
-| Vitamin B1 | 0.89 mg |
-| Vitamin B2 | 0.22 mg |
-| Vitamin B3 | 4.5 mg |
+| Vitamin B1 (thiamin) | 0.89 mg |
+| Vitamin B2 (riboflavin) | 0.22 mg |
+| Vitamin B3 (niacin) | 4.5 mg |
 | Vitamin B12 | 0.56 µg |
+| Vitamin D | 0.24 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28302. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pork, loin, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (17)
 

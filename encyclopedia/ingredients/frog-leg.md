@@ -21,6 +21,7 @@ Frog, leg, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 70 kcal |
 | Protein | 16.2 g |
 | Fat | 0.28 g |
 | Saturated fat | 0.073 g |
@@ -35,16 +36,16 @@ Frog, leg, raw (raw; same food).
 | Zinc | 1.5 mg |
 | Iodine | 6 µg |
 | Vitamin A | 15 µg |
+| Vitamin B1 (thiamin) | 0.15 mg |
+| Vitamin B2 (riboflavin) | 0.19 mg |
+| Vitamin B3 (niacin) | 1.2 mg |
+| Vitamin B6 | 0.84 mg |
+| Folate (vitamin B11) | 12.5 µg |
+| Vitamin B12 | 0.4 µg |
+| Vitamin C | 5 mg |
 | Vitamin D | 0.35 µg |
 | Vitamin E | 1 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 5 mg |
-| Vitamin B1 | 0.15 mg |
-| Vitamin B2 | 0.19 mg |
-| Vitamin B3 | 1.2 mg |
-| Vitamin B6 | 0.84 mg |
-| Folate (B9) | 12.5 µg |
-| Vitamin B12 | 0.4 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 34500. A nutrient that is not listed is not known.
 

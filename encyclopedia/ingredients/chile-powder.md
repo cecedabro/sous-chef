@@ -61,22 +61,22 @@ Chilli powder (as-sold; same food).
 | Saturated fat | 2.46 g |
 | Sugars | 7.2 g |
 | Fibre | 34.8 g |
-| Sodium | 4000 mg |
+| Salt | below 10 g |
 | Calcium | 330 mg |
 | Iron | 17.3 mg |
 | Magnesium | 149 mg |
 | Potassium | 1950 mg |
 | Zinc | 4.3 mg |
 | Vitamin A | 2965 µg |
+| Vitamin B1 (thiamin) | 0.25 mg |
+| Vitamin B2 (riboflavin) | 0.94 mg |
+| Vitamin B3 (niacin) | 11.6 mg |
+| Vitamin B6 | 2.1 mg |
+| Folate (vitamin B11) | 28 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0 µg |
 | Vitamin K1 | 105.7 µg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.25 mg |
-| Vitamin B2 | 0.94 mg |
-| Vitamin B3 | 11.6 mg |
-| Vitamin B6 | 2.1 mg |
-| Folate (B9) | 28 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-873. A nutrient that is not listed is not known.
 

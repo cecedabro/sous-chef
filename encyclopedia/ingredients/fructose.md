@@ -6,12 +6,19 @@
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
+## Choosing and keeping
+
+Fructose does not expire, per se, and it can be stored for a long time at room temperature. Crystalline fructose should be stored in an airtight container away from any moisture—it will easily absorb any existing moisture from the air.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fructose), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Fructose (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 399 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -26,17 +33,23 @@ Fructose (as-sold; same food).
 | Zinc | 0.01 mg |
 | Iodine | 5 µg |
 | Selenium | 0.5 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31077. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Fructose"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

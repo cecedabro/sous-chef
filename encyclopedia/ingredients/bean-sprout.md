@@ -58,12 +58,21 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [bean sprout](../ingredients/bean-sprout.md) + [fish sauce](../ingredients/fish-sauce.md) + [lime](../ingredients/lime.md): 4 recipes
 - [bean sprout](../ingredients/bean-sprout.md) + [bok choy](../ingredients/bok-choy.md) + [soy sauce](../ingredients/soy-sauce.md): 3 recipes
 
+## Choosing and keeping
+
+When purchasing bean sprouts, you should only buy those that are crisp and pale. Discard any sprouts that are limp, slimy, or that smell bad.
+
+Bean sprouts should be eaten fresh, and they have a short shelf life. Once you have mature sprouts, they should be kept dry in an airtight container in the fridge—do not wash them until immediately prior to using them. After washing bean sprouts prior to use, discard any that are not crisp and white, then dry them well before using in cooking.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bean_Sprout), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Mung bean, sprouted, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 28.3 kcal |
 | Protein | 2.57 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.0002 g |
@@ -79,17 +88,24 @@ Mung bean, sprouted, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 50 µg |
 | Vitamin A | 0.42 µg |
+| Vitamin B1 (thiamin) | 0.065 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 0.71 mg |
+| Vitamin B6 | 0.06 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4.13 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 0.1 mg |
 | Vitamin K1 | 2.1 µg |
-| Vitamin C | 4.13 mg |
-| Vitamin B1 | 0.065 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 0.71 mg |
-| Vitamin B6 | 0.06 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20183. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.7 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Bean sprouts"
+- 0.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Mung bean, sprouted or soy spouts, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (23)
 

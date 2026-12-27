@@ -36,36 +36,56 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Fred Steak Marinade](../mixes/f-fred-steak-marinade.md)
 
+## Choosing and keeping
+
+Coffee beans are best fresh, and their flavor will degrade as they age. Surface area plays a large part in the degradation process, so ground coffee degrades considerably faster than whole coffee beans. The degradation process is also accelerated by oxidation, so roasted coffee should be stored in airtight containers—and even in the freezer—to minimize oxidation. But in general, freshly ground, newly roasted beans will always give a better cup of coffee than pre-ground, older beans.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Coffee), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
-Coffee, ground (dried; same food).
+Coffee brewed (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 13.9 g |
-| Fat | 13.9 g |
-| Carbohydrate | 20.3 g |
-| Fibre | 39.7 g |
-| Salt | 0.097 g |
-| Calcium | 116 mg |
-| Iron | 9.26 mg |
-| Magnesium | 212 mg |
-| Potassium | 2050 mg |
-| Zinc | 0.77 mg |
-| Iodine | 3.6 µg |
-| Selenium | 7.24 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 2.7 mg |
-| Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.2 mg |
-| Vitamin B3 | 15 mg |
-| Vitamin B6 | 0.001 mg |
-| Folate (B9) | 22 µg |
+| Energy | 2 kcal |
+| Protein | 0 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 0.5 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0 g |
+| Calcium | 3 mg |
+| Iron | 0 mg |
+| Magnesium | 8 mg |
+| Potassium | 102 mg |
+| Zinc | 0 mg |
+| Iodine | 3 µg |
+| Selenium | below 0 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | below 0 mg |
+| Vitamin B2 (riboflavin) | below 0 mg |
+| Vitamin B3 (niacin) | 0.64 mg |
+| Vitamin B6 | below 0 mg |
+| Folate (vitamin B11) | 0.1 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | below 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18003. A nutrient that is not listed is not known.
+Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 1957. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 3.2 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Coffee"
+- 8.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Coffee, ground"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/coffee](https://www.britannica.com/topic/coffee)
 
 ## Recipes (6)
 

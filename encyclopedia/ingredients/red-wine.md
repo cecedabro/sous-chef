@@ -2,9 +2,13 @@
 
 *rode wijn*, drink and liquid. Family: red wine → wine.
 
+## What it is
+
+Wine made from dark-coloured grape varieties with colour from the skin. [Wikipedia](https://en.wikipedia.org/wiki/Red_wine) · [Nederlands](https://nl.wikipedia.org/wiki/Rode_wijn) · [Wikidata Q1827](https://www.wikidata.org/wiki/Q1827)
+
 ## What it weighs
 
-decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Wine, red, dry".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wine, red, dry").
 
 ## Diet
 
@@ -64,6 +68,7 @@ Wine, red (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 75.7 kcal |
 | Protein | 0.16 g |
 | Fat | below 0.5 g |
 | Saturated fat | 0 g |
@@ -79,17 +84,24 @@ Wine, red (as-sold; same food).
 | Iodine | below 1 µg |
 | Selenium | below 0.83 µg |
 | Vitamin A | 1.25 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | below 0.2 mg |
+| Vitamin B6 | 0.05 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 2 mg |
 | Vitamin D | below 0.1 µg |
 | Vitamin E | below 0.1 mg |
 | Vitamin K1 | below 0.1 µg |
-| Vitamin C | below 2 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | below 0.2 mg |
-| Vitamin B6 | 0.05 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 5214. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Red wine"
+- 1.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Wine, red"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (46)
 

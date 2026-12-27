@@ -19,11 +19,12 @@ Dab, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 74 kcal |
 | Protein | 15.7 g |
 | Fat | 1.2 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Sodium | 77 mg |
+| Salt | below 0.1925 g |
 | Calcium | 24 mg |
 | Iron | 0.3 mg |
 | Magnesium | 24 mg |
@@ -31,16 +32,20 @@ Dab, raw (raw; same food).
 | Zinc | 0.5 mg |
 | Iodine | 30 µg |
 | Selenium | 70 µg |
-| Vitamin E | 0.4 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.1 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 2.3 mg |
+| Vitamin B1 (thiamin) | 0.1 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 2.3 mg |
 | Vitamin B6 | 0.19 mg |
-| Folate (B9) | 5 µg |
+| Folate (vitamin B11) | 5 µg |
 | Vitamin B12 | 2 µg |
+| Vitamin C | trace |
+| Vitamin E | 0.4 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-038. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 5213960](https://www.gbif.org/species/5213960) · [NCBI taxonomy 27771](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=27771)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

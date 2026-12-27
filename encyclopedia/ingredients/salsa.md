@@ -2,6 +2,14 @@
 
 *salsa*, sauce and condiment. 
 
+## What it is
+
+Sauce. [Wikipedia](https://en.wikipedia.org/wiki/Salsa_%28food%29) · [Nederlands](https://nl.wikipedia.org/wiki/Salsa_%28saus%29) · [Wikidata Q249114](https://www.wikidata.org/wiki/Q249114)
+
+## What it weighs
+
+decilitre: about 121.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sauce, salsa, ready-to-serve").
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -47,6 +55,7 @@ Tomato salsa (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 25 kcal |
 | Protein | 0.6 g |
 | Fat | 0.9 g |
 | Saturated fat | 0.1 g |
@@ -62,15 +71,15 @@ Tomato salsa (as-sold; same food).
 | Iodine | 0.1 µg |
 | Selenium | 0 µg |
 | Vitamin A | 59 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.04 mg |
+| Vitamin B3 (niacin) | 0.3 mg |
+| Vitamin B6 | 0.09 mg |
+| Folate (vitamin B11) | 19 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 15 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.7 mg |
-| Vitamin C | 15 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.04 mg |
-| Vitamin B3 | 0.3 mg |
-| Vitamin B6 | 0.09 mg |
-| Folate (B9) | 19 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.202. A nutrient that is not listed is not known.
 

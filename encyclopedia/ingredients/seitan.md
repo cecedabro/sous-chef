@@ -29,6 +29,7 @@ Seitan, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 134 kcal |
 | Protein | 20.6 g |
 | Fat | 2.5 g |
 | Saturated fat | 0.38 g |
@@ -44,18 +45,24 @@ Seitan, prepacked (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | 30 µg |
 | Vitamin A | 2.05 µg |
+| Vitamin B1 (thiamin) | 0.036 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 6.92 mg |
+| Vitamin B6 | 0.022 mg |
+| Folate (vitamin B11) | 14.7 µg |
+| Vitamin B12 | 0.038 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 0.51 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.036 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 6.92 mg |
-| Vitamin B6 | 0.022 mg |
-| Folate (B9) | 14.7 µg |
-| Vitamin B12 | 0.038 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25598. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Seitan"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

@@ -30,12 +30,19 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[roasted red pepper](../ingredients/roasted-red-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[parmesan](../ingredients/parmesan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
+## Choosing and keeping
+
+Mortadella can be sourced from various supermarkets, delis, or butchers. The color should be bright pink, with no off-colors, and it's recommended to have the sausage sliced thinly to order instead of pre-sliced to help ensure this by reduction of exposure to light and air. Once sliced and exposed to air for a longer period, mortadella will dry out and lose the soft texture. Like other meats, it should be well wrapped and stored in the fridge for about a week.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mortadella), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Mortadella (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 310 kcal |
 | Protein | 15.2 g |
 | Fat | 27.4 g |
 | Saturated fat | 10.2 g |
@@ -50,16 +57,22 @@ Mortadella (as-sold; same food).
 | Zinc | 1.5 mg |
 | Iodine | 27.8 µg |
 | Selenium | below 5 µg |
+| Vitamin B1 (thiamin) | 0.33 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 4.09 mg |
+| Vitamin B6 | 0.25 mg |
+| Folate (vitamin B11) | 31.5 µg |
+| Vitamin B12 | 0.68 µg |
 | Vitamin D | 0.78 µg |
 | Vitamin E | 0.5 mg |
-| Vitamin B1 | 0.33 mg |
-| Vitamin B2 | 0.16 mg |
-| Vitamin B3 | 4.09 mg |
-| Vitamin B6 | 0.25 mg |
-| Folate (B9) | 31.5 µg |
-| Vitamin B12 | 0.68 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30789. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Mortadella"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

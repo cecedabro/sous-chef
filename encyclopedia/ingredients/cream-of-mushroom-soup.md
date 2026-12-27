@@ -37,12 +37,13 @@ Soup, mushroom, cream of, canned (tinned; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 46 kcal |
 | Protein | 1.1 g |
 | Fat | 3 g |
 | Saturated fat | 0.5 g |
 | Carbohydrate | 3.9 g |
 | Sugars | 0.8 g |
-| Sodium | 230 mg |
+| Salt | below 0.575 g |
 | Calcium | 30 mg |
 | Iron | 0.3 mg |
 | Magnesium | 4 mg |
@@ -51,15 +52,15 @@ Soup, mushroom, cream of, canned (tinned; same food).
 | Iodine | 3 µg |
 | Selenium | 1 µg |
 | Vitamin A | 43 µg |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 0.3 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | trace |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.54 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | trace |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 0.3 mg |
-| Vitamin B6 | 0.01 mg |
-| Folate (B9) | 2 µg |
-| Vitamin B12 | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-713. A nutrient that is not listed is not known.
 

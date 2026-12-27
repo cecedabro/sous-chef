@@ -14,6 +14,7 @@ Noodles, cooked (cooked; borrowed from noodle).
 
 | What | Amount |
 |---|---|
+| Energy | 120 kcal |
 | Protein | 4.2 g |
 | Fat | 0.8 g |
 | Saturated fat | 0.1 g |
@@ -29,15 +30,15 @@ Noodles, cooked (cooked; borrowed from noodle).
 | Iodine | 2 µg |
 | Selenium | 4 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.2 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0.5 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.522. A nutrient that is not listed is not known.
 

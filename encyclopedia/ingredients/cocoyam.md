@@ -24,23 +24,24 @@ Tannia, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 107 kcal |
 | Protein | 1.3 g |
 | Fat | 0.4 g |
 | Carbohydrate | 24.5 g |
 | Sugars | 0.2 g |
-| Sodium | 4 mg |
+| Salt | below 0.01 g |
 | Calcium | 14 mg |
 | Iron | 0.6 mg |
 | Magnesium | 22 mg |
 | Potassium | 480 mg |
 | Zinc | 0.6 mg |
 | Vitamin A | 5 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 16 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 0.3 mg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 0.3 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 16 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-375. A nutrient that is not listed is not known.
 

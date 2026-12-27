@@ -12,9 +12,24 @@ Weak organic acid. [Wikipedia](https://en.wikipedia.org/wiki/Citric_acid) · [Ne
 - **[pectin](../ingredients/pectin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
+## Choosing and keeping
+
+Citric acid keeps very well. Just keep it in a dry container, and it will last for years.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Citric_Acid), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[lemon](../ingredients/lemon.md)**: "In theory, lemon or lime juice could be used instead of citric acid." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Citric_Acid))
+- **[lime juice](../ingredients/lime-juice.md)**: "In theory, lemon or lime juice could be used instead of citric acid." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Citric_Acid))
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
+
+## The same in other databases
+
+[AGROVOC c_1631](http://aims.fao.org/aos/agrovoc/c_1631) · [Britannica science/citric-acid](https://www.britannica.com/science/citric-acid) · [E number E330](https://en.wikipedia.org/wiki/E_number)
 
 ## Recipes (10)
 

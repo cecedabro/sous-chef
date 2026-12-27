@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-tablespoon: about 8 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Frosting".
+tablespoon: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Frosting"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Frosting").
 
 ## Safety
 
@@ -27,6 +27,7 @@ Frosting (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 400 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -42,15 +43,15 @@ Frosting (as-sold; same food).
 | Iodine | 0 µg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 09.004. A nutrient that is not listed is not known.
 

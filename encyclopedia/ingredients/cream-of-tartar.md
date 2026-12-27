@@ -6,6 +6,10 @@
 
 Potassium acid salt of tartaric acid. [Wikipedia](https://en.wikipedia.org/wiki/Potassium_bitartrate) · [Nederlands](https://nl.wikipedia.org/wiki/Kaliumwaterstoftartraat) · [Wikidata Q18745](https://www.wikidata.org/wiki/Q18745)
 
+## What it weighs
+
+decilitre: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Leavening agents, cream of tartar").
+
 ## Goes with
 
 - **[egg white](../ingredients/egg-white.md)**: 7 of our 27 recipes with cream of tartar have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
@@ -23,18 +27,25 @@ Potassium acid salt of tartaric acid. [Wikipedia](https://en.wikipedia.org/wiki/
 - **[cake flour](../ingredients/cake-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[meringue](../ingredients/meringue.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
+## Choosing and keeping
+
+Cream of tartar should be stored in an airtight container at room temperature. It has a very long shelf life.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cream_of_Tartar), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Cream of tartar (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 239 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Sodium | 0 mg |
+| Salt | below 0 g |
 | Calcium | 0 mg |
 | Iron | 0 mg |
 | Magnesium | 0 mg |
@@ -43,17 +54,21 @@ Cream of tartar (as-sold; same food).
 | Iodine | 0 µg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-358. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[E number E336](https://en.wikipedia.org/wiki/E_number)
 
 ## Recipes (27)
 

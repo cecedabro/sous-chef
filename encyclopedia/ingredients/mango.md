@@ -8,7 +8,7 @@ Fruit of the mango tree. [Wikipedia](https://en.wikipedia.org/wiki/Mango) · [Ne
 
 ## What it weighs
 
-piece: about 335 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Mango, raw".
+piece: about 335 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Mango, raw"); decilitre pieces: about 69.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mangos, raw").
 
 ## Diet
 
@@ -39,6 +39,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [cilantro](../ingredients/cilantro.md) + [lime juice](../ingredients/lime-juice.md) + [mango](../ingredients/mango.md): 3 recipes
 - [lime juice](../ingredients/lime-juice.md) + [mango](../ingredients/mango.md) + [red onion](../ingredients/red-onion.md): 3 recipes
 
+## Choosing and keeping
+
+When selecting mangoes, you should determine whether you would like to purchase them ripe or unripe. When ripe, they should be slightly soft and aromatic but not mushy or shriveled/wrinkled. The skin should be smooth and well-colored without blemish, and the flesh should be juicy with an even balance between sweet and sour. Even unripe mangoes should not be rock-hard, since these may not end up ripening properly. Allow unripe mangoes to ripen as desired at room temperature, after which you can keep them in the fridge for a few days before they will spoil.
+
+Mango may also be available processed as dried, canned, frozen, or puréed.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mango), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 3 of 179 recipes
@@ -49,6 +57,7 @@ Mango, flesh without skin, pitted, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 71.1 kcal |
 | Protein | 0.63 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -64,17 +73,27 @@ Mango, flesh without skin, pitted, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 72 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 0.72 mg |
+| Vitamin B6 | 0.1 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 25 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 2.05 mg |
 | Vitamin K1 | 1.12 µg |
-| Vitamin C | 25 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 0.72 mg |
-| Vitamin B6 | 0.1 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13025. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Mango"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/mango-plant-and-fruit](https://www.britannica.com/plant/mango-plant-and-fruit)
 
 ## Recipes (15)
 

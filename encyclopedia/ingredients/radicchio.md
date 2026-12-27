@@ -6,6 +6,10 @@
 
 Variety of chicory (Cichorium intybus), a leaf vegetable. [Wikipedia](https://en.wikipedia.org/wiki/Radicchio) · [Nederlands](https://nl.wikipedia.org/wiki/Roodlof) · [Wikidata Q767765](https://www.wikidata.org/wiki/Q767765)
 
+## What it weighs
+
+decilitre shredded: about 16.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Radicchio, raw"); leaf: about 8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Radicchio, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -27,7 +31,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Radicchio, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 23 kcal |
+| Protein | 1.43 g |
+| Fat | 0.25 g |
+| Saturated fat | 0.06 g |
+| Carbohydrate | below 3.58 g |
+| Sugars | 0.6 g |
+| Fibre | 0.9 g |
+| Salt | below 0.055 g |
+| Calcium | 19 mg |
+| Iron | 0.57 mg |
+| Magnesium | 13 mg |
+| Potassium | 302 mg |
+| Zinc | 0.62 mg |
+| Selenium | 0.9 µg |
+| Vitamin A | below 2.7 µg |
+| Vitamin B1 (thiamin) | 0.016 mg |
+| Vitamin B2 (riboflavin) | 0.028 mg |
+| Vitamin B3 (niacin) | 0.255 mg |
+| Vitamin B6 | 0.057 mg |
+| Folate (vitamin B11) | 60 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 8 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 2.26 mg |
+| Vitamin K1 | 255.2 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168564. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

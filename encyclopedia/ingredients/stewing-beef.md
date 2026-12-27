@@ -33,6 +33,7 @@ Beef, stewing meat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 164 kcal |
 | Protein | 24 g |
 | Fat | 7.5 g |
 | Saturated fat | 2.7 g |
@@ -44,6 +45,12 @@ Beef, stewing meat, raw (raw; same food).
 | Iron | 2.1 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6231. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 28.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beef, stewing meat, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (11)
 

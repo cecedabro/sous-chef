@@ -1,0 +1,17 @@
+{% extends 'base.html' %}{% from 'parts.html' import pic with context %}{% block title %}{{ kinds[kind] }}{% endblock %}
+{% block main %}
+<p class="soft"><a href="/learn">Learn</a></p><h1 class="first">{{ group or kinds[kind] }}</h1>
+<form class="row" action="/learn"><input type="hidden" name="kind" value="{{ kind }}">{% if group %}<input type="hidden" name="group" value="{{ group }}">{% endif %}<div class="grow"><input name="q" value="{{ q }}" aria-label="Search" placeholder="Search, English or Dutch"></div><button class="main">Search</button></form>
+<div class="chips">{% for x, n in kinds.items() %}{% if not q or hits[x] %}<a class="chip{{ ' on' if x == kind }}" href="/learn?kind={{ x }}&q={{ q|urlencode }}">{{ n }}{% if q %} <small>{{ hits[x] }}</small>{% endif %}</a>{% endif %}{% endfor %}</div>
+{% if kind == 'wild' %}<p class="warn">Only eat a wild plant when you are completely sure which plant it is.</p>{% endif %}
+<p class="soft">{{ total }} found</p>
+{% if kind in ('ingredients', 'wild') %}
+<div class="tiles">{% for i, name, below, face in rows %}<a class="tile" href="/learn/ingredients/{{ i }}">{{ pic(face) }}<b>{{ name }}</b><small>{{ below }}</small></a>{% endfor %}</div>
+{% elif kind in ('mixes', 'cuisines') %}
+<div class="tiles">{% for i, name, below, face in rows %}<a class="tile" href="/learn/{{ kind }}/{{ i }}">{% if face %}{{ pic(face) }}{% endif %}<b>{{ name }}</b><small>{{ below }}</small></a>{% endfor %}</div>
+{% else %}
+<div class="rows">{% for i, name, below, _ in rows %}<a href="{{ '/read/' if kind == 'articles' else '/learn/' ~ kind ~ '/' }}{{ i }}"><b class="first">{{ name }}</b><small>{{ below }}</small></a>{% endfor %}</div>
+{% endif %}
+{% if not rows %}<section class="card"><p>Nothing found. Try another word, or the English name.</p></section>{% endif %}
+{% if more %}<p class="row" style="justify-content:center;margin-top:20px"><a class="btn" href="/learn?kind={{ kind }}&group={{ group|urlencode }}&q={{ q|urlencode }}&page={{ more }}">Show more</a></p>{% endif %}
+{% endblock %}

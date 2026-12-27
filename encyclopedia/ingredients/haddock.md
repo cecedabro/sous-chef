@@ -24,12 +24,19 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
+## Choosing and keeping
+
+Haddock may be sold fresh, frozen, or smoked. Select it as you would other fish. When buying fillets specifically, look for those with skin to make sure you're actually getting haddock and not a similar variety.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Haddock), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Haddock, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 76.2 kcal |
 | Protein | 17.3 g |
 | Fat | 0.35 g |
 | Saturated fat | 0.098 g |
@@ -45,18 +52,28 @@ Haddock, raw (raw; same food).
 | Iodine | 126 µg |
 | Selenium | 36 µg |
 | Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | below 0.04 mg |
+| Vitamin B2 (riboflavin) | below 0.04 mg |
+| Vitamin B3 (niacin) | 2.64 mg |
+| Vitamin B6 | 0.32 mg |
+| Folate (vitamin B11) | 11.3 µg |
+| Vitamin B12 | 1.07 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 0.33 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | below 0.04 mg |
-| Vitamin B2 | below 0.04 mg |
-| Vitamin B3 | 2.64 mg |
-| Vitamin B6 | 0.32 mg |
-| Folate (B9) | 11.3 µg |
-| Vitamin B12 | 1.07 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26122. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 12.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Haddock, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/haddock](https://www.britannica.com/animal/haddock) · [GBIF 2415822](https://www.gbif.org/species/2415822) · [NCBI taxonomy 8056](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8056)
 
 ## Recipes (1)
 

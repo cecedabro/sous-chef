@@ -34,36 +34,37 @@ Salt-cured pork, usually prepared from pork belly, or, more rarely, fatback.. [W
 
 ## Nutrition per 100 g
 
-Pork, meat, cooked (average) (cooked; borrowed from pork).
+Pork, cured, salt pork, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 29.4 g |
-| Fat | 9.89 g |
-| Saturated fat | 3.69 g |
-| Carbohydrate | 0.22 g |
+| Energy | 748 kcal |
+| Protein | 5.05 g |
+| Fat | 80.5 g |
+| Saturated fat | 29.38 g |
+| Carbohydrate | below 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.12 g |
-| Calcium | 9.97 mg |
-| Iron | 0.85 mg |
-| Magnesium | 28.4 mg |
-| Potassium | 385 mg |
-| Zinc | 2.44 mg |
-| Iodine | 6.41 µg |
-| Selenium | 16.2 µg |
-| Vitamin D | 0.5 µg |
-| Vitamin E | 0.11 mg |
-| Vitamin K1 | below 0.34 µg |
-| Vitamin C | 0.25 mg |
-| Vitamin B1 | 0.78 mg |
-| Vitamin B2 | 0.14 mg |
-| Vitamin B3 | 6.73 mg |
-| Vitamin B6 | 0.36 mg |
-| Folate (B9) | 7.14 µg |
-| Vitamin B12 | 0.57 µg |
+| Salt | below 6.71 g |
+| Calcium | 6 mg |
+| Iron | 0.44 mg |
+| Magnesium | 7 mg |
+| Potassium | 66 mg |
+| Zinc | 0.9 mg |
+| Selenium | 5.8 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.215 mg |
+| Vitamin B2 (riboflavin) | 0.061 mg |
+| Vitamin B3 (niacin) | 1.62 mg |
+| Vitamin B6 | 0.08 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0.29 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.2 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28205. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168287. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

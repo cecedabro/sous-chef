@@ -13,6 +13,7 @@ Beef, rib, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 251 kcal |
 | Protein | 18.7 g |
 | Fat | 19.6 g |
 | Carbohydrate | 0 g |
@@ -24,15 +25,21 @@ Beef, rib, raw (raw; same food).
 | Magnesium | 18 mg |
 | Potassium | 355 mg |
 | Iodine | 2.4 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.08 mg |
-| Vitamin B2 | 0.17 mg |
-| Vitamin B3 | 4.5 mg |
+| Vitamin B1 (thiamin) | 0.08 mg |
+| Vitamin B2 (riboflavin) | 0.17 mg |
+| Vitamin B3 (niacin) | 4.5 mg |
 | Vitamin B6 | 0.42 mg |
-| Folate (B9) | 6.9 µg |
+| Folate (vitamin B11) | 6.9 µg |
 | Vitamin B12 | 1.4 µg |
+| Vitamin C | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6001. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 29.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beef, rib, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

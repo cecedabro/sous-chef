@@ -6,6 +6,10 @@
 
 Food syrup made from the starch of maize, present in a lot of U.S. food. [Wikipedia](https://en.wikipedia.org/wiki/Corn_syrup) · [Wikidata Q618739](https://www.wikidata.org/wiki/Q618739)
 
+## What it weighs
+
+decilitre: about 138.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Syrups, corn, dark").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -30,6 +34,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[macadamia](../ingredients/macadamia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[peanut](../ingredients/peanut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
+## Choosing and keeping
+
+Corn syrup has a long shelf life. Keep it in a cool, dry place. It may darken very slightly over time.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Corn_Syrup), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 6 of 492 recipes
@@ -40,12 +50,13 @@ Syrup, corn, dark (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 282 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
 | Carbohydrate | 76.6 g |
 | Sugars | 28.1 g |
-| Sodium | 160 mg |
+| Salt | below 0.4 g |
 | Calcium | 18 mg |
 | Iron | 0.4 mg |
 | Magnesium | 8 mg |
@@ -54,17 +65,21 @@ Syrup, corn, dark (as-sold; same food).
 | Iodine | trace |
 | Selenium | trace |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.01 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0.01 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-064. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/corn-syrup](https://www.britannica.com/topic/corn-syrup)
 
 ## Recipes (20)
 

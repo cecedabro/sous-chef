@@ -1,4 +1,4 @@
-"""How much is it: "2 onions" -> 320 g. Only from a weight in the recipe, or from the weights in the Norwegian table. Never guessed."""
+"""How much is it: "2 onions" -> 320 g. Only from a weight in the recipe, or from the weights in the food tables. Never guessed."""
 import re
 from dataclasses import dataclass
 from .mixes import FRACTIONS, GRAMS
@@ -33,23 +33,23 @@ def grams(k, ingredient, line):
     first = re.match(r'\s*' + NUMBER + RANGE + r'\s*([a-zA-Z]+)?', line)
     if not first: return None
     n, unit = number(first), (first[9] or '').lower(); unit = unit if unit in VOLUME else unit.rstrip('s')
-    known = {u: (g, food) for u, g, food in k.portions(ingredient)}
+    known = {u: (g, f'"{food}", {k.sources[source][0]}') for u, g, food, source in k.portions(ingredient)}
     if unit in VOLUME:
         if ingredient == 'water': return Weight(n * VOLUME[unit] * 100, f'{n:g} {first[9]} of water, 100 g per decilitre')
         if 'tablespoon' in known and unit in ('tablespoon', 'tbsp', 'teaspoon', 'tsp'):
             g, food = known['tablespoon']; part = 1 if unit in ('tablespoon', 'tbsp') else 1/3
-            return Weight(n * g * part, f'{n:g} {first[9]}; a tablespoon is {g:g} g ("{food}", Norwegian table)')
+            return Weight(n * g * part, f'{n:g} {first[9]}; a tablespoon is {g:g} g ({food})')
         if 'decilitre' in known:
             g, food = known['decilitre']
-            return Weight(n * VOLUME[unit] * g, f'{n:g} {first[9]}; a decilitre is {g:g} g ("{food}", Norwegian table)')
+            return Weight(n * VOLUME[unit] * g, f'{n:g} {first[9]}; a decilitre is {g:g} g ({food})')
         return None
     part = re.search(r'\b(cloves?|slices?|stalks?|fillets?|lea(?:f|ves)|wedges?|florets?|ribs?|halves|half|pieces?|segments?|strips?|cubes?|juiced|juice|zest|peel|rind)\b', re.split(r'[,(]', line)[0].lower())
     if part and unit not in VOLUME:                                                           # "3 garlic cloves" are not three bulbs
         unit = part[1] if part[1] in THINGS else 'leaf' if part[1] == 'leaves' else part[1].rstrip('s')
         if THINGS.get(unit) not in known: return None
-        g, food = known[THINGS[unit]]; return Weight(n * g, f'{n:g} {part[1]}; one is {g:g} g ("{food}", Norwegian table)')
+        g, food = known[THINGS[unit]]; return Weight(n * g, f'{n:g} {part[1]}; one is {g:g} g ({food})')
     if 'piece' in known and not re.match(r'(?:can|tin|pack|package|packet|bag|box|jar|bottle|bunch|handful|head|stick|pinch|dash|sprig|piece|inch|cm|strip|cube|part|drop|glass|bowl|scoop|block|sheet|bulb|knob|spoon|ladle|envelope|container|carton)', unit):
-        g, food = known['piece']; return Weight(n * g, f'{n:g} of about {g:g} g ("{food}", Norwegian table)')
+        g, food = known['piece']; return Weight(n * g, f'{n:g} of about {g:g} g ({food})')
     return None
 
 def nutrition(k, weighed):

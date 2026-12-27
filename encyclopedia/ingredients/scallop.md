@@ -8,7 +8,7 @@ Family of bivalves. Latin: *Pectinidae*. [Wikipedia](https://en.wikipedia.org/wi
 
 ## What it weighs
 
-piece: about 8 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Scallop, raw".
+piece: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Scallop, raw").
 
 ## Diet
 
@@ -43,6 +43,7 @@ Scallop, without coral, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 83.6 kcal |
 | Protein | 17.9 g |
 | Fat | 0.84 g |
 | Saturated fat | 0.094 g |
@@ -57,15 +58,25 @@ Scallop, without coral, raw (raw; same food).
 | Zinc | 1.56 mg |
 | Iodine | 28 µg |
 | Selenium | 7.7 µg |
-| Vitamin D | below 0.5 µg |
-| Vitamin E | 1.04 mg |
-| Vitamin B1 | below 0.04 mg |
-| Vitamin B2 | 0.046 mg |
-| Vitamin B3 | 1.97 mg |
+| Vitamin B1 (thiamin) | below 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.046 mg |
+| Vitamin B3 (niacin) | 1.97 mg |
 | Vitamin B6 | 0.13 mg |
 | Vitamin B12 | 2 µg |
+| Vitamin D | below 0.5 µg |
+| Vitamin E | 1.04 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10045. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Scallop, without coral, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/scallop-bivalve](https://www.britannica.com/animal/scallop-bivalve) · [GBIF 3472](https://www.gbif.org/species/3472) · [NCBI taxonomy 6566](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6566)
 
 ## Recipes (7)
 

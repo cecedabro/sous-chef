@@ -8,7 +8,7 @@ Starch derived from the corn grain. [Wikipedia](https://en.wikipedia.org/wiki/Co
 
 ## What it weighs
 
-decilitre: about 60 g, tablespoon: about 9 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Corn starch".
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Corn starch"); tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Corn starch").
 
 ## Diet
 
@@ -41,6 +41,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
+## Choosing and keeping
+
+Cornstarch is quite shelf-stable. As long as it is kept segregated from moisture in an airtight container, it will keep on the order of months to years.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cornstarch), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[potato chips](../ingredients/potato-chips.md)**: "When a recipe uses cornstarch to make a crisp coating, you can often substitute cornmeal, some variety of flour, or another starch." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cornstarch))
+- **[cornmeal](../ingredients/cornmeal.md)**: "When a recipe uses cornstarch to make a crisp coating, you can often substitute cornmeal, some variety of flour, or another starch." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cornstarch))
+- **[flour](../ingredients/flour.md)**: "When a recipe uses cornstarch to make a crisp coating, you can often substitute cornmeal, some variety of flour, or another starch." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cornstarch))
+
 ## Cuisines that use it most
 
 - [chinese](../cuisines/chinese.md): in 7 of 29 recipes
@@ -53,6 +65,7 @@ Maize/corn starch (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 365 kcal |
 | Protein | 0.26 g |
 | Fat | 0.05 g |
 | Saturated fat | 0.009 g |
@@ -68,17 +81,27 @@ Maize/corn starch (as-sold; same food).
 | Iodine | 0.6 µg |
 | Selenium | 2.8 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9510. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Maize/corn starch"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/cornstarch](https://www.britannica.com/topic/cornstarch)
 
 ## Recipes (84)
 

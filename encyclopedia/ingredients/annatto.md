@@ -17,9 +17,21 @@ Orange-red condiment and food coloring derived from the seeds of the achiote tre
 
 [Recado rojo](../mixes/w-recado-rojo.md), [Sofrito](../mixes/w-sofrito.md)
 
+## Choosing and keeping
+
+Annatto powder has a long shelf life (up to a couple years) when stored in an airtight container away from light and heat. The paste and oil have a shorter shelf life, remaining good on the order of weeks to months when stored in the fridge.
+
+If you cannot find any annatto, a substitute can be made by combining equal parts of ground turmeric and paprika to approximate its color and flavor profile.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Annatto), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
+
+## The same in other databases
+
+[E number E160b](https://en.wikipedia.org/wiki/E_number)
 
 ## Recipes (5)
 

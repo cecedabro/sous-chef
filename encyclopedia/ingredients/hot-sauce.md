@@ -6,6 +6,10 @@
 
 Chili pepper-based condiment. [Wikipedia](https://en.wikipedia.org/wiki/Hot_sauce) · [Wikidata Q522171](https://www.wikidata.org/wiki/Q522171)
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pepper sauce").
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -35,13 +39,53 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 [Smoky Chipotle Marinade](../mixes/s-smoky-chipotle-marinade.md)
 
+## Choosing and keeping
+
+Select hot sauce based on your heat tolerance and anticipated use. Store hot sauce according to the manufacturer or recipe. Many commercial varieties can be stored at room temperature, but some require refrigeration.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Hot_Sauce), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[sambal](../ingredients/sambal.md)**: "If you don't have hot sauce specifically, it's possible that other chile pastes or sauces can make a reasonable substitute." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Hot_Sauce))
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 12 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Pepper sauce (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 158 kcal |
+| Protein | 1.5 g |
+| Fat | 15.5 g |
+| Saturated fat | 9.8 g |
+| Carbohydrate | 3 g |
+| Sugars | 1.6 g |
+| Fibre | 0.5 g |
+| Salt | 1.2 g |
+| Calcium | 38 mg |
+| Iron | 0.2 mg |
+| Magnesium | 6 mg |
+| Potassium | 64 mg |
+| Zinc | 0.1 mg |
+| Iodine | 11 µg |
+| Selenium | 1 µg |
+| Vitamin A | 157 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 0.09 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | 0.1 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.6 µg |
+| Vitamin E | 0.2 mg |
+
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.202. A nutrient that is not listed is not known.
 
 ## Recipes (34)
 

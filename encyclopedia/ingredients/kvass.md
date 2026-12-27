@@ -14,5 +14,9 @@ Fermented cereal-based non-alcoholic or low alcoholic beverage. [Wikipedia](http
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/kvass](https://www.britannica.com/topic/kvass)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -40,6 +40,7 @@ Condensed milk, no added sugars, whole (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 119 kcal |
 | Protein | 6.44 g |
 | Fat | 5.9 g |
 | Saturated fat | 3.96 g |
@@ -53,15 +54,25 @@ Condensed milk, no added sugars, whole (as-sold; same food).
 | Potassium | 371 mg |
 | Iodine | 28 µg |
 | Selenium | 2.3 µg |
-| Vitamin C | 1.9 mg |
-| Vitamin B1 | 0.05 mg |
-| Vitamin B2 | 0.32 mg |
-| Vitamin B3 | 0.19 mg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.32 mg |
+| Vitamin B3 (niacin) | 0.19 mg |
 | Vitamin B6 | 0.05 mg |
-| Folate (B9) | 30.7 µg |
+| Folate (vitamin B11) | 30.7 µg |
 | Vitamin B12 | 0.16 µg |
+| Vitamin C | 1.9 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19026. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Condensed milk, without sugar, whole"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/evaporated-milk](https://www.britannica.com/topic/evaporated-milk)
 
 ## Recipes (30)
 

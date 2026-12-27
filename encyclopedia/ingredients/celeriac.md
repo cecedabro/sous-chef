@@ -6,6 +6,10 @@
 
 Variety of plant. Latin: *Apium graveolens var. rapaceum*. [Wikipedia](https://en.wikipedia.org/wiki/Celeriac) · [Nederlands](https://nl.wikipedia.org/wiki/Knolselderij) · [Wikidata Q575174](https://www.wikidata.org/wiki/Q575174)
 
+## What it weighs
+
+decilitre: about 65.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Celeriac, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -48,12 +52,25 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Bouquet garni](../mixes/w-bouquet-garni.md), [Mirepoix](../mixes/w-mirepoix.md)
 
+## Choosing and keeping
+
+When picking celery root, look for firm, dense, non-dehydrated bulbs. You'll want to avoid excessively large bulbs, which tend to be spongy in texture. Smaller bulbs have a slightly more pronounced flavor, which may be important if you're planning to cook and serve the vegetable on its own. If you do buy the roots with the tops, trim the stalks and save them for soups and stews. Like other root vegetables, celery root can be kept in a cool, dark, dry place like a root cellar for a few weeks. The refrigerator is also a fine choice.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Celery_Root), CC BY-SA 4.0.
+
+## Season
+
+Celery roots are available year-round with a peak in the fall and winter.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Celery_Root), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Celeriac, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 26.3 kcal |
 | Protein | 1.38 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -69,17 +86,27 @@ Celeriac, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0.059 mg |
+| Vitamin B2 (riboflavin) | 0.041 mg |
+| Vitamin B3 (niacin) | 0.3 mg |
+| Vitamin B6 | 0.2 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2.87 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.12 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 2.87 mg |
-| Vitamin B1 | 0.059 mg |
-| Vitamin B2 | 0.041 mg |
-| Vitamin B3 | 0.3 mg |
-| Vitamin B6 | 0.2 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20055. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Celeriac, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/celeriac](https://www.britannica.com/plant/celeriac) · [GBIF 5539782](https://www.gbif.org/species/5539782) · [World Flora Online wfo-0000750851](https://www.worldfloraonline.org/taxon/wfo-0000750851)
 
 ## Recipes (4)
 

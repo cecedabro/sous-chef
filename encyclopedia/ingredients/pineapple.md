@@ -8,7 +8,7 @@ Species of flowering plant. Latin: *Ananas comosus*. [Wikipedia](https://en.wiki
 
 ## What it weighs
 
-piece: about 665 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pineapple, raw".
+piece: about 665 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pineapple, raw").
 
 ## Diet
 
@@ -42,12 +42,19 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[carambola](../ingredients/carambola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[dried cherry](../ingredients/dried-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Season
+
+Pineapples have their peak season near the end of spring. In some locations, like Hawaii, they are available all year round.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Pineapple), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Pineapple, flesh without skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 51.6 kcal |
 | Protein | 0.25 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -63,17 +70,28 @@ Pineapple, flesh without skin, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 5.58 µg |
+| Vitamin B1 (thiamin) | 0.056 mg |
+| Vitamin B2 (riboflavin) | 0.033 mg |
+| Vitamin B3 (niacin) | 0.31 mg |
+| Vitamin B6 | 0.052 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 46.1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | below 0.08 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 46.1 mg |
-| Vitamin B1 | 0.056 mg |
-| Vitamin B2 | 0.033 mg |
-| Vitamin B3 | 0.31 mg |
-| Vitamin B6 | 0.052 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13002. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Pineapple"
+- 1.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pineapple, pulp, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/pineapple](https://www.britannica.com/plant/pineapple) · [GBIF 5288819](https://www.gbif.org/species/5288819) · [NCBI taxonomy 4615](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4615) · [Plants For A Future Ananas comosus](https://pfaf.org/user/Plant.aspx?LatinName=Ananas%20comosus) · [World Flora Online wfo-0000339432](https://www.worldfloraonline.org/taxon/wfo-0000339432)
 
 ## Recipes (17)
 

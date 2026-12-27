@@ -23,6 +23,7 @@ Whiting, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 79.2 kcal |
 | Protein | 18.8 g |
 | Fat | 0.47 g |
 | Saturated fat | 0.095 g |
@@ -38,18 +39,28 @@ Whiting, raw (raw; same food).
 | Iodine | 94.9 µg |
 | Selenium | 30.2 µg |
 | Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.025 mg |
+| Vitamin B2 (riboflavin) | 0.024 mg |
+| Vitamin B3 (niacin) | 2.26 mg |
+| Vitamin B6 | 0.18 mg |
+| Folate (vitamin B11) | 13 µg |
+| Vitamin B12 | 1.33 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 4.11 µg |
 | Vitamin E | 0.46 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.025 mg |
-| Vitamin B2 | 0.024 mg |
-| Vitamin B3 | 2.26 mg |
-| Vitamin B6 | 0.18 mg |
-| Folate (B9) | 13 µg |
-| Vitamin B12 | 1.33 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26095. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 12.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Whiting, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/whiting-fish-Gadus-genus](https://www.britannica.com/animal/whiting-fish-Gadus-genus) · [GBIF 2415788](https://www.gbif.org/species/2415788) · [NCBI taxonomy 8058](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8058)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

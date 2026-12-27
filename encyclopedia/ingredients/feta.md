@@ -6,6 +6,10 @@
 
 Brined white cheese from Greece. [Wikipedia](https://en.wikipedia.org/wiki/Feta) · [Nederlands](https://nl.wikipedia.org/wiki/Feta) · [Wikidata Q182760](https://www.wikidata.org/wiki/Q182760)
 
+## What it weighs
+
+decilitre crumbled: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, feta").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -35,6 +39,18 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 - **[cherry tomato](../ingredients/cherry-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[italian dressing](../ingredients/italian-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+Feta is typically sold in rectangular blocks, either in its brine or drained. Even if not fully submerged, the cheese should still be a little moist from trace amounts of liquid in the packaging. The hallmarks of a quality feta cheese are a crumbly but creamy texture.
+
+Store feta cheese in the fridge, ideally submerged in its brine. Kept this way, it will last for several weeks to months. Note that the flavor will continue to develop over time.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Feta_Cheese), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[cheese](../ingredients/cheese.md)**: "If you have access to it, teleme cheese from the Balkans is a similar brined variety that makes a good substitute." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Feta_Cheese))
+
 ## Nutrition per 100 g
 
 Feta or Feta-type cheese, 100% from ewe's milk (as-sold; same food).
@@ -53,12 +69,22 @@ Feta or Feta-type cheese, 100% from ewe's milk (as-sold; same food).
 | Magnesium | 16.5 mg |
 | Zinc | 1.15 mg |
 | Vitamin A | 137 µg |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.37 mg |
-| Folate (B9) | 36 µg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.37 mg |
+| Folate (vitamin B11) | 36 µg |
 | Vitamin B12 | 0.43 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12061. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Feta cheese, from ewe's milk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/feta](https://www.britannica.com/topic/feta) · [FoodOn 03307280](http://purl.obolibrary.org/obo/FOODON_03307280)
 
 ## Recipes (17)
 

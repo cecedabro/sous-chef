@@ -2,9 +2,13 @@
 
 *gedroogde appel*, fruit. 
 
+## What it is
+
+Type of food. [Wikidata Q42366258](https://www.wikidata.org/wiki/Q42366258)
+
 ## What it weighs
 
-decilitre: about 25 g, ring: about 5 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Apples, dried".
+decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apples, dried"); ring: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apples, dried").
 
 ## Diet
 
@@ -38,6 +42,7 @@ Apples, dried (dried; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 272 kcal |
 | Protein | 2 g |
 | Fat | 0.5 g |
 | Saturated fat | 0.1 g |
@@ -53,15 +58,15 @@ Apples, dried (dried; same food).
 | Iodine | 8 µg |
 | Selenium | 0 µg |
 | Vitamin A | 15 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 0.9 mg |
+| Vitamin B6 | 0.13 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.5 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0.16 mg |
-| Vitamin B3 | 0.9 mg |
-| Vitamin B6 | 0.13 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.531. A nutrient that is not listed is not known.
 

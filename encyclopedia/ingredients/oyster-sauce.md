@@ -61,6 +61,7 @@ Oyster sauce, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 50.7 kcal |
 | Protein | 1.35 g |
 | Fat | 0.25 g |
 | Saturated fat | 0.043 g |
@@ -74,18 +75,22 @@ Oyster sauce, prepacked (as-sold; same food).
 | Potassium | 54 mg |
 | Zinc | 0.09 mg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 1.47 mg |
+| Vitamin B6 | 0.016 mg |
+| Folate (vitamin B11) | 15 µg |
+| Vitamin B12 | 0.41 µg |
+| Vitamin C | 0.1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0.1 mg |
-| Vitamin B1 | 0.01 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 1.47 mg |
-| Vitamin B6 | 0.016 mg |
-| Folate (B9) | 15 µg |
-| Vitamin B12 | 0.41 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11223. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/oyster-sauce](https://www.britannica.com/topic/oyster-sauce)
 
 ## Recipes (10)
 

@@ -8,7 +8,7 @@ Species of plant (for the food, use Q16587531). Latin: *Solanum tuberosum*. [Wik
 
 ## What it weighs
 
-piece: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Potatoes, canned, drained".
+decilitre diced: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Potatoes, flesh and skin, raw").
 
 ## Diet
 
@@ -54,6 +54,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Merkén](../mixes/w-merken.md), [Persillade](../mixes/w-persillade.md), [Pistou](../mixes/w-pistou.md), [Sofrito](../mixes/w-sofrito.md), [Svan salt](../mixes/w-svan-salt.md)
 
+## Choosing and keeping
+
+Potato storage facilities need to be carefully considered to keep the potatoes alive and slow the natural process of decomposition, which involves the breakdown of starch. It is crucial that the storage area is dark, well ventilated and, for long-term storage, maintained at temperatures near 4 °C (39 °F). For short-term storage before cooking, temperatures of about 7 °C (45 °F) to 10 °C (50 °F) are preferred.  Temperatures below 4 °C convert potatoes' starch into sugar, which alters their taste and cooking qualities and leads to higher acrylamide levels in the cooked product, especially in deep-fried dishes.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Potato), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [spanish](../cuisines/spanish.md): in 4 of 26 recipes
@@ -68,6 +74,7 @@ Potato, peeled, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 80 kcal |
 | Protein | 2.02 g |
 | Fat | 0.09 g |
 | Saturated fat | 0.026 g |
@@ -83,17 +90,27 @@ Potato, peeled, raw (raw; same food).
 | Iodine | 1.74 µg |
 | Selenium | 22.9 µg |
 | Vitamin A | 0.083 µg |
+| Vitamin B1 (thiamin) | 0.08 mg |
+| Vitamin B2 (riboflavin) | 0.032 mg |
+| Vitamin B3 (niacin) | 1.05 mg |
+| Vitamin B6 | 0.3 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 19.7 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.01 mg |
 | Vitamin K1 | 1.9 µg |
-| Vitamin C | 19.7 mg |
-| Vitamin B1 | 0.08 mg |
-| Vitamin B2 | 0.032 mg |
-| Vitamin B3 | 1.05 mg |
-| Vitamin B6 | 0.3 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 4008. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Potato, peeled, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/potato](https://www.britannica.com/plant/potato) · [GBIF 2930262](https://www.gbif.org/species/2930262) · [NCBI taxonomy 4113](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4113) · [World Flora Online wfo-0001031908](https://www.worldfloraonline.org/taxon/wfo-0001031908)
 
 ## Recipes (228)
 

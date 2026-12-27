@@ -25,36 +25,37 @@ Cut of beef. [Wikipedia](https://en.wikipedia.org/wiki/Beef_shank) · [Nederland
 
 ## Nutrition per 100 g
 
-Beef, meat, raw (raw; borrowed from beef).
+Beef shank raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 22 g |
-| Fat | 4.7 g |
-| Saturated fat | 2.2 g |
+| Energy | 108 kcal |
+| Protein | 20.5 g |
+| Fat | 2.8 g |
+| Saturated fat | 1.2 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.1 g |
-| Calcium | 4 mg |
-| Iron | 2.1 mg |
-| Magnesium | 21 mg |
-| Potassium | 347 mg |
-| Zinc | 3.8 mg |
-| Iodine | 2 µg |
-| Selenium | 7 µg |
-| Vitamin A | 3 µg |
-| Vitamin D | 0.1 µg |
-| Vitamin E | 0.3 mg |
+| Salt | 0.2 g |
+| Calcium | 11 mg |
+| Iron | 2.7 mg |
+| Magnesium | 22 mg |
+| Potassium | 325 mg |
+| Zinc | 4.4 mg |
+| Iodine | 2.7 µg |
+| Selenium | 8 µg |
+| Vitamin A | 3.4 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.14 mg |
+| Vitamin B3 (niacin) | 6 mg |
+| Vitamin B6 | 0.5 mg |
+| Folate (vitamin B11) | 12 µg |
+| Vitamin B12 | 1.4 µg |
 | Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.04 mg |
-| Vitamin B3 | 5.3 mg |
-| Vitamin B6 | 0.2 mg |
-| Folate (B9) | 7 µg |
-| Vitamin B12 | 1.2 µg |
+| Vitamin D | 0.6 µg |
+| Vitamin E | 0.3 mg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.476. A nutrient that is not listed is not known.
+Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 955. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

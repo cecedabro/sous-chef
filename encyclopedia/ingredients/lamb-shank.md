@@ -9,24 +9,37 @@
 
 ## Nutrition per 100 g
 
-Lamb, meat, cooked (average) (cooked; borrowed from lamb).
+Lamb shank raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 28.5 g |
-| Fat | 8.78 g |
-| Saturated fat | 3.14 g |
+| Energy | 137 kcal |
+| Protein | 24.5 g |
+| Fat | 4.2 g |
+| Saturated fat | 2 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Iron | 1.56 mg |
-| Zinc | 4.33 mg |
-| Selenium | 9.2 µg |
-| Vitamin B3 | 6.63 mg |
-| Vitamin B6 | 0.23 mg |
-| Vitamin B12 | 2 µg |
+| Salt | 0.2 g |
+| Calcium | 20 mg |
+| Iron | 1.5 mg |
+| Magnesium | 17 mg |
+| Potassium | 220 mg |
+| Zinc | 3.4 mg |
+| Iodine | 4.5 µg |
+| Selenium | 1.4 µg |
+| Vitamin A | 53.6 µg |
+| Vitamin B1 (thiamin) | 0.18 mg |
+| Vitamin B2 (riboflavin) | 0.3 mg |
+| Vitamin B3 (niacin) | 4.3 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | 1.2 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.4 µg |
+| Vitamin E | 0.7 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 21523. A nutrient that is not listed is not known.
+Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 922. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

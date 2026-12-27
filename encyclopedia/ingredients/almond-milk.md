@@ -6,6 +6,10 @@
 
 Plant milk manufactured from almonds. [Wikipedia](https://en.wikipedia.org/wiki/Almond_milk) · [Nederlands](https://nl.wikipedia.org/wiki/Amandelmelk) · [Wikidata Q975953](https://www.wikidata.org/wiki/Q975953)
 
+## What it weighs
+
+decilitre: about 110.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beverages, almond milk, unsweetened, shelf stable").
+
 ## Safety
 
 - allergen: contains nut
@@ -27,7 +31,41 @@ Plant milk manufactured from almonds. [Wikipedia](https://en.wikipedia.org/wiki/
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Beverages, almond milk, unsweetened, shelf stable (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 15 kcal |
+| Protein | 0.4 g |
+| Fat | 0.96 g |
+| Saturated fat | 0.08 g |
+| Carbohydrate | below 1.11 g |
+| Sugars | 0.81 g |
+| Fibre | 0.2 g |
+| Salt | below 0.18 g |
+| Calcium | 184 mg |
+| Iron | 0.28 mg |
+| Magnesium | 6 mg |
+| Potassium | 67 mg |
+| Zinc | 0.06 mg |
+| Selenium | 0.1 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.07 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 1 µg |
+| Vitamin E | 6.33 mg |
+| Vitamin K1 | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174832. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[FoodOn 00003157](http://purl.obolibrary.org/obo/FOODON_00003157)
 
 ## Recipes (2)
 

@@ -6,6 +6,10 @@
 
 Bread made with a sourdough starter. [Wikipedia](https://en.wikipedia.org/wiki/Sourdough) · [Nederlands](https://nl.wikipedia.org/wiki/Zuurdesem) · [Wikidata Q3360560](https://www.wikidata.org/wiki/Q3360560)
 
+## What it weighs
+
+slice: about 139 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bread, french or vienna (includes sourdough)").
+
 ## Safety
 
 - allergen: contains gluten
@@ -16,35 +20,37 @@ Bread made with a sourdough starter. [Wikipedia](https://en.wikipedia.org/wiki/S
 
 ## Nutrition per 100 g
 
-Bread (average) (as-sold; borrowed from bread).
+Bread, french or vienna (includes sourdough) (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 8.18 g |
-| Fat | 1.36 g |
-| Saturated fat | 0.34 g |
-| Carbohydrate | 55 g |
-| Sugars | 2.38 g |
-| Fibre | 3.86 g |
-| Salt | 1.25 g |
-| Calcium | 26.4 mg |
-| Iron | 1.25 mg |
-| Magnesium | 27 mg |
-| Potassium | 163 mg |
-| Zinc | 0.71 mg |
-| Iodine | 3.18 µg |
-| Selenium | 9.82 µg |
-| Vitamin A | 0.36 µg |
-| Vitamin D | 0.25 µg |
-| Vitamin E | 0.25 mg |
-| Vitamin K1 | 0.51 µg |
-| Vitamin C | 0.3 mg |
-| Vitamin B1 | 0.094 mg |
-| Vitamin B2 | 0.0089 mg |
-| Vitamin B3 | 0.57 mg |
-| Vitamin B6 | 0.017 mg |
+| Energy | 272 kcal |
+| Protein | 10.75 g |
+| Fat | 2.42 g |
+| Saturated fat | 0.529 g |
+| Carbohydrate | below 49.68 g |
+| Sugars | 4.62 g |
+| Fibre | 2.2 g |
+| Salt | below 1.505 g |
+| Calcium | 52 mg |
+| Iron | 3.91 mg |
+| Magnesium | 32 mg |
+| Potassium | 117 mg |
+| Zinc | 1.04 mg |
+| Selenium | 28.6 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.71 mg |
+| Vitamin B2 (riboflavin) | 0.427 mg |
+| Vitamin B3 (niacin) | 4.817 mg |
+| Vitamin B6 | 0.107 mg |
+| Folate (vitamin B11) | 123 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.21 mg |
+| Vitamin K1 | 0.7 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7000. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172675. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

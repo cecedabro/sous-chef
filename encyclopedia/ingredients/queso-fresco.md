@@ -2,6 +2,10 @@
 
 *queso fresco*, dairy and egg. Family: queso fresco → cheese.
 
+## What it weighs
+
+decilitre crumbled: about 51.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, fresh, queso fresco").
+
 ## Safety
 
 - allergen: contains milk
@@ -23,34 +27,37 @@
 
 ## Nutrition per 100 g
 
-Cheese (average) (as-sold; borrowed from cheese).
+Cheese, fresh, queso fresco (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 21.1 g |
-| Fat | 26.3 g |
-| Saturated fat | 18 g |
-| Carbohydrate | 0.71 g |
-| Sugars | 0.42 g |
-| Fibre | 0.015 g |
-| Salt | 1.44 g |
-| Calcium | 553 mg |
-| Iron | 0.23 mg |
-| Magnesium | 25.3 mg |
+| Energy | 299 kcal |
+| Protein | 18.09 g |
+| Fat | 23.82 g |
+| Saturated fat | 12.94 g |
+| Carbohydrate | below 2.98 g |
+| Sugars | 2.32 g |
+| Fibre | 0 g |
+| Salt | below 1.8775 g |
+| Calcium | 566 mg |
+| Iron | 0.2 mg |
+| Magnesium | 24 mg |
 | Potassium | 129 mg |
-| Zinc | 2.63 mg |
-| Iodine | 24 µg |
-| Selenium | 7.44 µg |
-| Vitamin D | 0.35 µg |
-| Vitamin E | 0.55 mg |
-| Vitamin B1 | 0.032 mg |
-| Vitamin B2 | 0.43 mg |
-| Vitamin B3 | 1.56 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (B9) | 53.7 µg |
-| Vitamin B12 | 1.32 µg |
+| Zinc | 2.58 mg |
+| Selenium | 19.3 µg |
+| Vitamin A | below 228 µg |
+| Vitamin B1 (thiamin) | 0.042 mg |
+| Vitamin B2 (riboflavin) | 0.173 mg |
+| Vitamin B3 (niacin) | 0.027 mg |
+| Vitamin B6 | 0.076 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 1.68 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 2.7 µg |
+| Vitamin E | 0.37 mg |
+| Vitamin K1 | 1 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12999. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172223. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

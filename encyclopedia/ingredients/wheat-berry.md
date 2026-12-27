@@ -6,6 +6,10 @@
 
 Whole kernel of wheat. [Wikipedia](https://en.wikipedia.org/wiki/Wheat_berry) · [Wikidata Q9207539](https://www.wikidata.org/wiki/Q9207539)
 
+## What it weighs
+
+decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Wheat, hard red winter").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -27,7 +31,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Wheat, hard red winter (raw; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 327 kcal |
+| Protein | 12.61 g |
+| Fat | 1.54 g |
+| Saturated fat | 0.269 g |
+| Carbohydrate | below 58.98 g |
+| Sugars | 0.41 g |
+| Fibre | 12.2 g |
+| Salt | below 0.005 g |
+| Calcium | 29 mg |
+| Iron | 3.19 mg |
+| Magnesium | 126 mg |
+| Potassium | 363 mg |
+| Zinc | 2.65 mg |
+| Selenium | 70.7 µg |
+| Vitamin A | below 0.8 µg |
+| Vitamin B1 (thiamin) | 0.383 mg |
+| Vitamin B2 (riboflavin) | 0.115 mg |
+| Vitamin B3 (niacin) | 5.464 mg |
+| Vitamin B6 | 0.3 mg |
+| Folate (vitamin B11) | 38 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.01 mg |
+| Vitamin K1 | 1.9 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168890. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

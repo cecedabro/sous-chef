@@ -34,6 +34,12 @@ Korean red chilli paste. [Wikipedia](https://en.wikipedia.org/wiki/Gochujang) ·
 
 - [cabbage](../ingredients/cabbage.md) + [gochujang](../ingredients/gochujang.md) + [tabasco](../ingredients/tabasco.md): 3 recipes
 
+## Choosing and keeping
+
+Gochujang is typically available in tubs at East Asian grocery stores. Beware of trendy products that market themselves as gochujang but are primarily intended to be used only as a condiment for cooked food rather than in cooking itself. Once opened, it should be stored in the fridge, where it has a very long shelf life. If anything, you may find that the surface simply darkens or dries out if you let it hang around for too long. Even if this does happen, the moist paste under the surface is still edible.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Gochujang), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 3 of 492 recipes

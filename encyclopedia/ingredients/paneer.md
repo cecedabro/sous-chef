@@ -24,6 +24,7 @@ Cheese, paneer (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 325 kcal |
 | Protein | 26 g |
 | Fat | 24.5 g |
 | Saturated fat | 15.4 g |
@@ -37,13 +38,17 @@ Cheese, paneer (as-sold; same food).
 | Potassium | 69 mg |
 | Zinc | 3.2 mg |
 | Vitamin A | 253 µg |
-| Vitamin E | 0.4 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Folate (vitamin B11) | 25 µg |
 | Vitamin C | 0 mg |
-| Vitamin B2 | 0.2 mg |
-| Vitamin B3 | 0.1 mg |
-| Folate (B9) | 25 µg |
+| Vitamin E | 0.4 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 01.301. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[FoodOn 03601045](http://purl.obolibrary.org/obo/FOODON_03601045)
 
 ## Recipes (3)
 

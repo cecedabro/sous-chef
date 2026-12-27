@@ -23,6 +23,7 @@ Liver, beef, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 124 kcal |
 | Protein | 20.3 g |
 | Fat | 3.2 g |
 | Saturated fat | 1.1 g |
@@ -38,15 +39,15 @@ Liver, beef, raw (raw; same food).
 | Iodine | 3 µg |
 | Selenium | 15 µg |
 | Vitamin A | 23220 µg |
+| Vitamin B1 (thiamin) | 0.3 mg |
+| Vitamin B2 (riboflavin) | 2.8 mg |
+| Vitamin B3 (niacin) | 10 mg |
+| Vitamin B6 | 0.74 mg |
+| Folate (vitamin B11) | 529 µg |
+| Vitamin B12 | 200 µg |
+| Vitamin C | 25 mg |
 | Vitamin D | 1.1 µg |
 | Vitamin E | 1.3 mg |
-| Vitamin C | 25 mg |
-| Vitamin B1 | 0.3 mg |
-| Vitamin B2 | 2.8 mg |
-| Vitamin B3 | 10 mg |
-| Vitamin B6 | 0.74 mg |
-| Folate (B9) | 529 µg |
-| Vitamin B12 | 200 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.122. A nutrient that is not listed is not known.
 

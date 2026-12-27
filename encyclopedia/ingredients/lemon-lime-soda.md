@@ -19,7 +19,37 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Beverages, carbonated, lemon-lime soda, no caffeine (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 41 kcal |
+| Protein | 0.09 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | below 10.42 g |
+| Sugars | 10.38 g |
+| Fibre | 0 g |
+| Salt | below 0.025 g |
+| Calcium | 2 mg |
+| Iron | 0.02 mg |
+| Magnesium | 1 mg |
+| Potassium | 1 mg |
+| Zinc | 0.01 mg |
+| Selenium | 0 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0.015 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 173205. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

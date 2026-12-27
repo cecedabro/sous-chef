@@ -8,7 +8,7 @@ October beans. [Wikipedia](https://en.wikipedia.org/wiki/Cranberry_bean) · [Wik
 
 ## What it weighs
 
-decilitre: about 75 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cranberry beans, uncooked".
+decilitre: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cranberry beans, uncooked").
 
 ## Diet
 
@@ -30,6 +30,7 @@ Cranberry beans, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 308 kcal |
 | Protein | 20.2 g |
 | Fat | 2 g |
 | Saturated fat | 0.3 g |
@@ -43,14 +44,14 @@ Cranberry beans, uncooked (raw; same food).
 | Potassium | 1478 mg |
 | Zinc | 2.9 mg |
 | Selenium | 16 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.5 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 1.5 mg |
+| Vitamin B1 (thiamin) | 0.5 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 1.5 mg |
 | Vitamin B6 | 0.31 mg |
-| Folate (B9) | 604 µg |
+| Folate (vitamin B11) | 604 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.181. A nutrient that is not listed is not known.
 

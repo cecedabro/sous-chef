@@ -31,6 +31,7 @@ Tomato sauce for pizza (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 41.5 kcal |
 | Protein | 2.04 g |
 | Fat | 0.75 g |
 | Saturated fat | 0.097 g |
@@ -42,17 +43,23 @@ Tomato sauce for pizza (as-sold; same food).
 | Iron | 0.9 mg |
 | Magnesium | 18 mg |
 | Potassium | 908 mg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 1.13 mg |
+| Vitamin B6 | 0.15 mg |
+| Folate (vitamin B11) | 22 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 7 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 2.9 mg |
-| Vitamin C | 7 mg |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 1.13 mg |
-| Vitamin B6 | 0.15 mg |
-| Folate (B9) | 22 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25525. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Topping sauce for pizza"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (5)
 

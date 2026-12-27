@@ -6,12 +6,17 @@
 
 Variety of chili pepper. [Wikipedia](https://en.wikipedia.org/wiki/Padrón_pepper) · [Wikidata Q1466464](https://www.wikidata.org/wiki/Q1466464)
 
+## What it weighs
+
+piece: about 45 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw"); decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
+
 ## Nutrition per 100 g
 
 Chili pepper, raw (raw; borrowed from chili pepper).
 
 | What | Amount |
 |---|---|
+| Energy | 37.4 kcal |
 | Protein | 1.87 g |
 | Fat | 0.44 g |
 | Saturated fat | 0.042 g |
@@ -25,15 +30,15 @@ Chili pepper, raw (raw; borrowed from chili pepper).
 | Potassium | 322 mg |
 | Zinc | 0.26 mg |
 | Vitamin A | 44.5 µg |
+| Vitamin B1 (thiamin) | 0.072 mg |
+| Vitamin B2 (riboflavin) | 0.086 mg |
+| Vitamin B3 (niacin) | 1.24 mg |
+| Vitamin B6 | 0.51 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 144 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.69 mg |
 | Vitamin K1 | 14 µg |
-| Vitamin C | 144 mg |
-| Vitamin B1 | 0.072 mg |
-| Vitamin B2 | 0.086 mg |
-| Vitamin B3 | 1.24 mg |
-| Vitamin B6 | 0.51 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
 

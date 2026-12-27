@@ -2,6 +2,10 @@
 
 *kleefrijstmeel*, grain, pasta and bread. 
 
+## What it is
+
+Flour made from glutinous rice. [Wikidata Q18235491](https://www.wikidata.org/wiki/Q18235491)
+
 ## Goes with
 
 - **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 9 recipes with glutinous rice flour have it, 22.3 times as often as by chance
@@ -20,7 +24,37 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Rice flour, white, unenriched (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 366 kcal |
+| Protein | 5.95 g |
+| Fat | 1.42 g |
+| Saturated fat | 0.386 g |
+| Carbohydrate | below 77.73 g |
+| Sugars | 0.12 g |
+| Fibre | 2.4 g |
+| Salt | below 0 g |
+| Calcium | 10 mg |
+| Iron | 0.35 mg |
+| Magnesium | 35 mg |
+| Potassium | 76 mg |
+| Zinc | 0.8 mg |
+| Selenium | 15.1 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.138 mg |
+| Vitamin B2 (riboflavin) | 0.021 mg |
+| Vitamin B3 (niacin) | 2.59 mg |
+| Vitamin B6 | 0.436 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.11 mg |
+| Vitamin K1 | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169714. A nutrient that is not listed is not known.
 
 ## Recipes (9)
 

@@ -1,0 +1,6 @@
+# Which food in this table is which ingredient of ours, and in what state. match: same food, or the closest one there is.
+# DRAFT: chosen by the AI from the names, not yet checked by a person. Only what comparing names cannot find by itself.
+ingredient,state,food_code,match
+bocconcini,as-sold,82,same
+buffalo-mozzarella,as-sold,82,close
+coconut-flakes,dried,742,same

@@ -17,6 +17,7 @@ Beef, cheek, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 136 kcal |
 | Protein | 22.3 g |
 | Fat | 5.02 g |
 | Saturated fat | 1.81 g |
@@ -27,11 +28,17 @@ Beef, cheek, raw (raw; same food).
 | Iron | 3.18 mg |
 | Zinc | 2.7 mg |
 | Selenium | 14.4 µg |
-| Vitamin B3 | 4.67 mg |
+| Vitamin B3 (niacin) | 4.67 mg |
 | Vitamin B6 | 0.15 mg |
 | Vitamin B12 | 7.24 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6140. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 28.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beef, cheek, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

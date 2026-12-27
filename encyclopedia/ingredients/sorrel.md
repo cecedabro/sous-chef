@@ -31,6 +31,7 @@ Sorrel, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 23.4 kcal |
 | Protein | 1.89 g |
 | Fat | 0.65 g |
 | Saturated fat | 0.1 g |
@@ -45,15 +46,25 @@ Sorrel, raw (raw; same food).
 | Zinc | 0.2 mg |
 | Iodine | 0.4 µg |
 | Selenium | 0.9 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 48 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.1 mg |
-| Vitamin B3 | 0.5 mg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
 | Vitamin B6 | 0.12 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 48 mg |
+| Vitamin D | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20111. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sorrel, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/garden-sorrel](https://www.britannica.com/plant/garden-sorrel) · [GBIF 2888951](https://www.gbif.org/species/2888951) · [NCBI taxonomy 41241](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=41241) · [World Flora Online wfo-0000403595](https://www.worldfloraonline.org/taxon/wfo-0000403595)
 
 ## Recipes (2)
 

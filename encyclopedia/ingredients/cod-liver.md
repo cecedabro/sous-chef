@@ -17,6 +17,7 @@ Cod liver, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 623 kcal |
 | Protein | 5 g |
 | Fat | 66.6 g |
 | Saturated fat | 14 g |
@@ -31,15 +32,15 @@ Cod liver, raw (raw; same food).
 | Zinc | 1.94 mg |
 | Iodine | 500 µg |
 | Selenium | 63.5 µg |
+| Vitamin B1 (thiamin) | 0.1 mg |
+| Vitamin B2 (riboflavin) | 0.65 mg |
+| Vitamin B3 (niacin) | 2.5 mg |
+| Vitamin B6 | 0.15 mg |
+| Folate (vitamin B11) | 300 µg |
+| Vitamin B12 | 10 µg |
+| Vitamin C | 4 mg |
 | Vitamin D | 100 µg |
 | Vitamin E | 20 mg |
-| Vitamin C | 4 mg |
-| Vitamin B1 | 0.1 mg |
-| Vitamin B2 | 0.65 mg |
-| Vitamin B3 | 2.5 mg |
-| Vitamin B6 | 0.15 mg |
-| Folate (B9) | 300 µg |
-| Vitamin B12 | 10 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26141. A nutrient that is not listed is not known.
 

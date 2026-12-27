@@ -18,9 +18,19 @@ Chemical compound, flavor enhancer. [Wikipedia](https://en.wikipedia.org/wiki/Mo
 
 [Aromat](../mixes/w-aromat.md), [Vegeta (condiment)](../mixes/w-vegeta-condiment.md)
 
+## Choosing and keeping
+
+Pure MSG can be sourced from grocery stores under various brand names, such as Aji No Moto and Accent, among others. When stored in a cool, dry place, it is very shelf-stable.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:MSG), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
+
+## The same in other databases
+
+[AGROVOC c_12645](http://aims.fao.org/aos/agrovoc/c_12645) · [Britannica topic/monosodium-glutamate](https://www.britannica.com/topic/monosodium-glutamate) · [E number E621](https://en.wikipedia.org/wiki/E_number)
 
 ## Recipes (4)
 

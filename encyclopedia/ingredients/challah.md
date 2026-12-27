@@ -6,6 +6,10 @@
 
 Special bread in Jewish cuisine and religion. [Wikipedia](https://en.wikipedia.org/wiki/Challah) · [Nederlands](https://nl.wikipedia.org/wiki/Challe) · [Wikidata Q790433](https://www.wikidata.org/wiki/Q790433)
 
+## What it weighs
+
+slice: about 29 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bread, wheat").
+
 ## Safety
 
 - allergen: contains egg
@@ -17,6 +21,7 @@ Bread (average) (as-sold; borrowed from bread).
 
 | What | Amount |
 |---|---|
+| Energy | 276 kcal |
 | Protein | 8.18 g |
 | Fat | 1.36 g |
 | Saturated fat | 0.34 g |
@@ -32,16 +37,20 @@ Bread (average) (as-sold; borrowed from bread).
 | Iodine | 3.18 µg |
 | Selenium | 9.82 µg |
 | Vitamin A | 0.36 µg |
+| Vitamin B1 (thiamin) | 0.094 mg |
+| Vitamin B2 (riboflavin) | 0.0089 mg |
+| Vitamin B3 (niacin) | 0.57 mg |
+| Vitamin B6 | 0.017 mg |
+| Vitamin C | 0.3 mg |
 | Vitamin D | 0.25 µg |
 | Vitamin E | 0.25 mg |
 | Vitamin K1 | 0.51 µg |
-| Vitamin C | 0.3 mg |
-| Vitamin B1 | 0.094 mg |
-| Vitamin B2 | 0.0089 mg |
-| Vitamin B3 | 0.57 mg |
-| Vitamin B6 | 0.017 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7000. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[FoodOn 03302198](http://purl.obolibrary.org/obo/FOODON_03302198)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

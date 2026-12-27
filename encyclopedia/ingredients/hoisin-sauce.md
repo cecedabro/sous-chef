@@ -8,7 +8,7 @@ Thick, pungent sauce commonly used in Chinese cuisine as a glaze for meat. [Wiki
 
 ## What it weighs
 
-teaspoon: about 5 g, decilitre: about 100 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Hoisin sauce, home-made".
+teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Hoisin sauce, home-made"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Hoisin sauce, home-made"); tablespoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Hoisin sauce, home-made").
 
 ## Diet
 
@@ -52,6 +52,12 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - [cloves](../ingredients/cloves.md) + [fish sauce](../ingredients/fish-sauce.md) + [hoisin sauce](../ingredients/hoisin-sauce.md): 3 recipes
 - [ginger](../ingredients/ginger.md) + [hoisin sauce](../ingredients/hoisin-sauce.md) + [spring onion](../ingredients/spring-onion.md): 3 recipes
 
+## Choosing and keeping
+
+Hoisin sauce is commonly available in East Asian markets, but it may also be found in well-stocked Western supermarkets. Try to find a brand that does not have sugar as the first ingredient. After opening, it should be kept in the fridge, where it will last for a very long time if uncontaminated.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Hoisin_Sauce), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [chinese](../cuisines/chinese.md): in 4 of 29 recipes
@@ -62,6 +68,7 @@ Hoisin sauce, home-made (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 265 kcal |
 | Protein | 2.6 g |
 | Fat | 18.6 g |
 | Saturated fat | 3 g |
@@ -77,17 +84,21 @@ Hoisin sauce, home-made (as-sold; same food).
 | Iodine | 0.2 µg |
 | Selenium | 1 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 2 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 8 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.5 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 2 mg |
-| Vitamin B6 | 0.1 mg |
-| Folate (B9) | 8 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.197. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/hoisin-sauce](https://www.britannica.com/topic/hoisin-sauce)
 
 ## Recipes (15)
 

@@ -16,5 +16,9 @@ Species of plant. Latin: *Halimione portulacoides*. [Wikipedia](https://en.wikip
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 3756031](https://www.gbif.org/species/3756031) · [Plants For A Future Halimione portulacoides](https://pfaf.org/user/Plant.aspx?LatinName=Halimione%20portulacoides) · [World Flora Online wfo-0000714707](https://www.worldfloraonline.org/taxon/wfo-0000714707)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -19,6 +19,7 @@ Cod, raw (raw; borrowed from cod).
 
 | What | Amount |
 |---|---|
+| Energy | 77.4 kcal |
 | Protein | 18.1 g |
 | Fat | 0.57 g |
 | Saturated fat | 0.1 g |
@@ -34,15 +35,15 @@ Cod, raw (raw; borrowed from cod).
 | Iodine | 101 µg |
 | Selenium | 136 µg |
 | Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | below 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.049 mg |
+| Vitamin B3 (niacin) | 2.18 mg |
+| Vitamin B6 | 0.16 mg |
+| Folate (vitamin B11) | 21.2 µg |
+| Vitamin B12 | 1.32 µg |
+| Vitamin C | 1 mg |
 | Vitamin E | 0.44 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | below 0.04 mg |
-| Vitamin B2 | 0.049 mg |
-| Vitamin B3 | 2.18 mg |
-| Vitamin B6 | 0.16 mg |
-| Folate (B9) | 21.2 µg |
-| Vitamin B12 | 1.32 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26043. A nutrient that is not listed is not known.
 

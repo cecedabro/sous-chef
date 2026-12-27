@@ -17,31 +17,33 @@ Chicken, skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 9.7 g |
-| Fat | 48.3 g |
-| Saturated fat | 13.6 g |
+| Energy | 383 kcal |
+| Protein | 11.7 g |
+| Fat | 37.4 g |
+| Saturated fat | 11.5 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Sodium | 50 mg |
-| Calcium | 8 mg |
+| Fibre | 0 g |
+| Salt | 0.2 g |
+| Calcium | 7 mg |
 | Iron | 0.6 mg |
-| Magnesium | 9 mg |
-| Potassium | 130 mg |
-| Zinc | 0.7 mg |
-| Iodine | 16 µg |
-| Selenium | 9 µg |
-| Vitamin A | 64 µg |
-| Vitamin D | 1.9 µg |
-| Vitamin E | 0.15 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.44 mg |
-| Vitamin B3 | 2.7 mg |
-| Vitamin B6 | 0.08 mg |
-| Folate (B9) | 4 µg |
-| Vitamin B12 | 1 µg |
+| Magnesium | 14 mg |
+| Potassium | 195 mg |
+| Zinc | 0.9 mg |
+| Iodine | 22 µg |
+| Selenium | 11 µg |
+| Vitamin A | 56 µg |
+| Vitamin B1 (thiamin) | 0.08 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 3.8 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 8 µg |
+| Vitamin B12 | 0.4 µg |
+| Vitamin C | 2 mg |
+| Vitamin D | 1.7 µg |
+| Vitamin E | 2.1 mg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-292. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.390. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -6,41 +6,47 @@
 
 Sweet bread made with raisins and flavored with cinnamon. [Wikipedia](https://en.wikipedia.org/wiki/Raisin_bread) · [Nederlands](https://nl.wikipedia.org/wiki/Krentenbrood) · [Wikidata Q3032281](https://www.wikidata.org/wiki/Q3032281)
 
+## What it weighs
+
+slice large: about 32 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bread, raisin, enriched"); slice: about 26 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bread, raisin, enriched").
+
 ## Safety
 
 - allergen: contains gluten
 
 ## Nutrition per 100 g
 
-Bread (average) (as-sold; borrowed from bread).
+Bread, raisin, enriched (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 8.18 g |
-| Fat | 1.36 g |
-| Saturated fat | 0.34 g |
-| Carbohydrate | 55 g |
-| Sugars | 2.38 g |
-| Fibre | 3.86 g |
-| Salt | 1.25 g |
-| Calcium | 26.4 mg |
-| Iron | 1.25 mg |
-| Magnesium | 27 mg |
-| Potassium | 163 mg |
-| Zinc | 0.71 mg |
-| Iodine | 3.18 µg |
-| Selenium | 9.82 µg |
-| Vitamin A | 0.36 µg |
-| Vitamin D | 0.25 µg |
-| Vitamin E | 0.25 mg |
-| Vitamin K1 | 0.51 µg |
-| Vitamin C | 0.3 mg |
-| Vitamin B1 | 0.094 mg |
-| Vitamin B2 | 0.0089 mg |
-| Vitamin B3 | 0.57 mg |
-| Vitamin B6 | 0.017 mg |
+| Energy | 274 kcal |
+| Protein | 7.9 g |
+| Fat | 4.4 g |
+| Saturated fat | 1.081 g |
+| Carbohydrate | below 48 g |
+| Sugars | 5.68 g |
+| Fibre | 4.3 g |
+| Salt | below 0.8675 g |
+| Calcium | 66 mg |
+| Iron | 2.9 mg |
+| Magnesium | 26 mg |
+| Potassium | 227 mg |
+| Zinc | 0.72 mg |
+| Selenium | 20 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.339 mg |
+| Vitamin B2 (riboflavin) | 0.398 mg |
+| Vitamin B3 (niacin) | 3.466 mg |
+| Vitamin B6 | 0.069 mg |
+| Folate (vitamin B11) | 106 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.1 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.28 mg |
+| Vitamin K1 | 1.7 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7000. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172680. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

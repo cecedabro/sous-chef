@@ -45,6 +45,12 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
+## Choosing and keeping
+
+Choose your desired variety of bacon according to its final use—you'll want to take things like fat content and added flavorings into account. Bacon can be bought as slabs or sliced into rashers, depending on the desired use. Unopened bacon typically lasts for several weeks in the fridge, but it can also be frozen for 1–2 months either before or after cooking due to its typical high fat content.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bacon), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [french](../cuisines/french.md): in 3 of 77 recipes
@@ -52,19 +58,47 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Nutrition per 100 g
 
-Pork belly, cured, smoked, raw (raw; the closest food in the table).
+Bacon, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 15.6 g |
-| Fat | 26.1 g |
-| Saturated fat | 9.39 g |
-| Carbohydrate | 0.79 g |
-| Sugars | 0.75 g |
-| Fibre | 1 g |
-| Salt | 2.41 g |
+| Energy | 400 kcal |
+| Protein | 22.1 g |
+| Fat | 34.3 g |
+| Saturated fat | 13.1 g |
+| Carbohydrate | 0.6 g |
+| Sugars | 0.6 g |
+| Fibre | 0 g |
+| Salt | 3.8 g |
+| Calcium | trace |
+| Iron | trace |
+| Magnesium | 22 mg |
+| Potassium | 400 mg |
+| Zinc | 2.3 mg |
+| Iodine | trace |
+| Selenium | 9.6 µg |
+| Vitamin A | 4 µg |
+| Vitamin B1 (thiamin) | 0.56 mg |
+| Vitamin B2 (riboflavin) | 0.14 mg |
+| Vitamin B3 (niacin) | 6.9 mg |
+| Vitamin B6 | 0.3 mg |
+| Folate (vitamin B11) | trace |
+| Vitamin B12 | 0.5 µg |
+| Vitamin C | 8.3 mg |
+| Vitamin D | 1.7 µg |
+| Vitamin E | trace |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28502. A nutrient that is not listed is not known.
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 707. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.5 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Bacon, streaky"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/bacon](https://www.britannica.com/topic/bacon)
 
 ## Recipes (71)
 

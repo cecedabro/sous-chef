@@ -17,25 +17,32 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - allergen: contains fish
 - eaten raw: frozen first, 24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish ([European Union](https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx))
 
+## Choosing and keeping
+
+Hake is usually sold fresh or frozen, though specific preparation will depend on size, type, etc. Avoid buying hake during their breeding season (February to July). Select like you would other other fresh fish. Notably, hake deteriorates particularly quickly since its flesh is naturally softer—look for the freshest possible, and cook immediately. Over-icing and waterlogging will also cause the flesh to soften. It's a good idea to source hake from your local sustainable fishery.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Hake), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Hake, flesh only, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 92 kcal |
 | Protein | 18 g |
 | Fat | 2.2 g |
 | Saturated fat | 0.3 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Sodium | 100 mg |
+| Salt | below 0.25 g |
 | Calcium | 14 mg |
 | Iron | 0.5 mg |
 | Magnesium | 23 mg |
 | Potassium | 270 mg |
 | Zinc | 0.3 mg |
-| Vitamin D | trace |
 | Vitamin C | trace |
+| Vitamin D | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-070. A nutrient that is not listed is not known.
 

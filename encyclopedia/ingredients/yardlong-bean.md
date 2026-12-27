@@ -8,7 +8,7 @@ Subspecies of cowpea plant. Latin: *Vigna unguiculata subsp. sesquipedalis*. [Wi
 
 ## What it weighs
 
-piece: about 13 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Yardlong beans, raw".
+piece: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Yardlong beans, raw").
 
 ## Diet
 
@@ -34,6 +34,7 @@ Yardlong beans, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 45 kcal |
 | Protein | 2.8 g |
 | Fat | 0.4 g |
 | Saturated fat | 0.1 g |
@@ -48,17 +49,21 @@ Yardlong beans, raw (raw; same food).
 | Zinc | 0.4 mg |
 | Selenium | 2 µg |
 | Vitamin A | 80 µg |
+| Vitamin B1 (thiamin) | 0.11 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (vitamin B11) | 62 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 19 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.2 mg |
-| Vitamin C | 19 mg |
-| Vitamin B1 | 0.11 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 0.4 mg |
-| Vitamin B6 | 0.02 mg |
-| Folate (B9) | 62 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.187. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 3911281](https://www.gbif.org/species/3911281) · [NCBI taxonomy 138955](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=138955) · [World Flora Online wfo-0000189557](https://www.worldfloraonline.org/taxon/wfo-0000189557)
 
 ## Recipes (1)
 

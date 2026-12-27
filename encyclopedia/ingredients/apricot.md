@@ -8,7 +8,7 @@ Cultivated fruit. [Wikipedia](https://en.wikipedia.org/wiki/Apricot) · [Nederla
 
 ## What it weighs
 
-piece: about 35 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Apricots, raw".
+piece: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apricots, raw"); decilitre halves: about 65.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Apricots, raw"); decilitre sliced: about 69.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Apricots, raw").
 
 ## Diet
 
@@ -28,12 +28,32 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Cinnamon sugar](../mixes/w-cinnamon-sugar.md)
 
+## Choosing and keeping
+
+Fresh apricots are best when they are locally grown. Otherwise, they will be picked for shipping before ripe and will lack flavor. They should be golden-orange and plump, but not mushy.
+
+Ripe apricots keep for up to a week in the fridge.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Apricot), CC BY-SA 4.0.
+
+## Season
+
+The peak season for apricots falls in in the early summer (May through July on the northern hemisphere).
+
+In North America, Apricots are available throughout the year from different regions:
+- Mid-February through mid-March from Chile
+- Mid-June through mid-July from California
+- Mid-July through mid-August from Washington
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Apricot), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Apricot, pitted, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 44.1 kcal |
 | Protein | 0.81 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -49,17 +69,23 @@ Apricot, pitted, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 196 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.013 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.054 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2.55 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.7 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 2.55 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.013 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.054 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13000. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Apricot, pitted, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

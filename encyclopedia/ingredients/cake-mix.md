@@ -30,7 +30,37 @@ Dry foodstuff used in baking. [Wikipedia](https://en.wikipedia.org/wiki/Baking_m
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Cake, yellow, enriched, dry mix (dried; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 374 kcal |
+| Protein | 3.7 g |
+| Fat | 3.5 g |
+| Saturated fat | 1.62 g |
+| Carbohydrate | below 80.72 g |
+| Sugars | 43.29 g |
+| Fibre | 1.2 g |
+| Salt | below 1.82 g |
+| Calcium | 211 mg |
+| Iron | 2.08 mg |
+| Magnesium | 10 mg |
+| Potassium | 47 mg |
+| Zinc | 0.27 mg |
+| Selenium | 3 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.231 mg |
+| Vitamin B2 (riboflavin) | 0.231 mg |
+| Vitamin B3 (niacin) | 2.315 mg |
+| Vitamin B6 | 0.077 mg |
+| Folate (vitamin B11) | 68 µg |
+| Vitamin B12 | 0.1 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.92 mg |
+| Vitamin K1 | 2.9 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174947. A nutrient that is not listed is not known.
 
 ## Recipes (8)
 

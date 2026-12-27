@@ -17,6 +17,7 @@ Kidney, lamb, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 93.9 kcal |
 | Protein | 14.7 g |
 | Fat | 3.43 g |
 | Saturated fat | 0.93 g |
@@ -31,16 +32,22 @@ Kidney, lamb, raw (raw; same food).
 | Zinc | 2.37 mg |
 | Iodine | 7 µg |
 | Selenium | 93.5 µg |
-| Vitamin E | 0.43 mg |
-| Vitamin C | 11 mg |
-| Vitamin B1 | 0.62 mg |
-| Vitamin B2 | 2.24 mg |
-| Vitamin B3 | 7.51 mg |
+| Vitamin B1 (thiamin) | 0.62 mg |
+| Vitamin B2 (riboflavin) | 2.24 mg |
+| Vitamin B3 (niacin) | 7.51 mg |
 | Vitamin B6 | 0.22 mg |
-| Folate (B9) | 28 µg |
+| Folate (vitamin B11) | 28 µg |
 | Vitamin B12 | 31.5 µg |
+| Vitamin C | 11 mg |
+| Vitamin E | 0.43 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40407. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 21.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Kidney, lamb, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

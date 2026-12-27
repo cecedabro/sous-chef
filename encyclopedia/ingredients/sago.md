@@ -16,28 +16,33 @@ Sago, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 355 kcal |
 | Protein | 0.2 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.1 g |
 | Carbohydrate | 94 g |
 | Sugars | trace |
-| Sodium | 3 mg |
+| Salt | below 0.0075 g |
 | Calcium | 10 mg |
 | Iron | 1.2 mg |
 | Magnesium | 3 mg |
 | Potassium | 5 mg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | trace |
+| Vitamin B6 | trace |
+| Folate (vitamin B11) | trace |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | trace |
-| Vitamin C | 0 mg |
-| Vitamin B1 | trace |
-| Vitamin B2 | trace |
-| Vitamin B3 | trace |
-| Vitamin B6 | trace |
-| Folate (B9) | trace |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-023. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/sago](https://www.britannica.com/topic/sago)
 
 ## Recipes (1)
 

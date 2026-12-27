@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-decilitre: about 100 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Passion fruit juice".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Passion fruit juice"); tablespoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Passion fruit juice").
 
 ## Diet
 
@@ -16,6 +16,7 @@ Passion fruit juice, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 61.7 kcal |
 | Protein | 0.67 g |
 | Fat | 0.18 g |
 | Saturated fat | 0.015 g |
@@ -29,16 +30,16 @@ Passion fruit juice, fresh (raw; same food).
 | Potassium | 278 mg |
 | Zinc | 0.06 mg |
 | Vitamin A | 43.8 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 2.24 mg |
+| Vitamin B6 | 0.06 mg |
+| Folate (vitamin B11) | 8 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 18.2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.01 mg |
 | Vitamin K1 | 0.4 µg |
-| Vitamin C | 18.2 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0.1 mg |
-| Vitamin B3 | 2.24 mg |
-| Vitamin B6 | 0.06 mg |
-| Folate (B9) | 8 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 2024. A nutrient that is not listed is not known.
 

@@ -8,7 +8,7 @@ Species of plant. Latin: *Allium cepa*. [Wikipedia](https://en.wikipedia.org/wik
 
 ## What it weighs
 
-piece: about 160 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Onion, Norwegian, raw".
+piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Onion, Norwegian, raw"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Onion, Norwegian, raw"); decilitre chopped: about 67.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Onions, raw"); decilitre sliced: about 48.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Onions, raw"); piece large: about 150 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Onions, raw"); piece small: about 70 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Onions, raw").
 
 ## Diet
 
@@ -53,6 +53,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Awaze](../mixes/w-awaze.md), [Bouquet garni](../mixes/w-bouquet-garni.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Epis](../mixes/w-epis.md), [Hawaij](../mixes/w-hawaij.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mirepoix](../mixes/w-mirepoix.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Seasoned Pepper](../mixes/s-seasoned-pepper.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Sofrito](../mixes/w-sofrito.md), [Tandoori masala](../mixes/w-tandoori-masala.md), [Vadouvan](../mixes/w-vadouvan.md), [Vegeta (condiment)](../mixes/w-vegeta-condiment.md)
 
+## Instead of it
+
+- **[leek](../ingredients/leek.md)**: "Leeks may in some cases be substituted for onions to get a subtler flavor." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Leek))
+
 ## Cuisines that use it most
 
 - [ethiopian](../cuisines/ethiopian.md): in 28 of 36 recipes
@@ -67,6 +71,7 @@ Onion, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 39 kcal |
 | Protein | 1.1 g |
 | Fat | 0.62 g |
 | Saturated fat | 0.2 g |
@@ -82,17 +87,28 @@ Onion, raw (raw; same food).
 | Iodine | below 10 µg |
 | Selenium | 2.3 µg |
 | Vitamin A | 2.08 µg |
+| Vitamin B1 (thiamin) | below 0.05 mg |
+| Vitamin B2 (riboflavin) | below 0.05 mg |
+| Vitamin B3 (niacin) | below 0.05 mg |
+| Vitamin B6 | 0.1 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 3.9 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.02 mg |
 | Vitamin K1 | 0.35 µg |
-| Vitamin C | 3.9 mg |
-| Vitamin B1 | below 0.05 mg |
-| Vitamin B2 | below 0.05 mg |
-| Vitamin B3 | below 0.05 mg |
-| Vitamin B6 | 0.1 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20034. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Onions raw"
+- 0.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Onion, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/onion-plant](https://www.britannica.com/plant/onion-plant) · [GBIF 2857697](https://www.gbif.org/species/2857697) · [NCBI taxonomy 4679](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4679) · [Plants For A Future Allium cepa](https://pfaf.org/user/Plant.aspx?LatinName=Allium%20cepa) · [World Flora Online wfo-0000755919](https://www.worldfloraonline.org/taxon/wfo-0000755919)
 
 ## Recipes (886)
 

@@ -23,6 +23,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 5371700](https://www.gbif.org/species/5371700) · [NCBI taxonomy 555479](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=555479) · [Plants For A Future Nigella sativa](https://pfaf.org/user/Plant.aspx?LatinName=Nigella%20sativa) · [World Flora Online wfo-0000380671](https://www.worldfloraonline.org/taxon/wfo-0000380671)
+
 ## Recipes (4)
 
 - [Khubz Muluwah (Yemenite Layered Flatbread)](../../catalogue/recipes/k/khubz-muluwah-yemenite-layered-flatbread.md)

@@ -13,13 +13,14 @@ Mackerel, flesh only, smoked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 301 kcal |
 | Protein | 21.1 g |
 | Fat | 24.1 g |
 | Saturated fat | 5.04 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Sodium | 746 mg |
+| Salt | below 1.865 g |
 | Calcium | 33 mg |
 | Iron | 1.13 mg |
 | Magnesium | 38 mg |
@@ -28,17 +29,24 @@ Mackerel, flesh only, smoked (as-sold; same food).
 | Iodine | 28 µg |
 | Selenium | 59 µg |
 | Vitamin A | 36 µg |
+| Vitamin B1 (thiamin) | 0.15 mg |
+| Vitamin B2 (riboflavin) | 0.37 mg |
+| Vitamin B3 (niacin) | 6.9 mg |
+| Vitamin B6 | 0.28 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 10.2 µg |
+| Vitamin C | trace |
 | Vitamin D | 8.2 µg |
 | Vitamin E | 0.46 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.15 mg |
-| Vitamin B2 | 0.37 mg |
-| Vitamin B3 | 6.9 mg |
-| Vitamin B6 | 0.28 mg |
-| Folate (B9) | 4 µg |
-| Vitamin B12 | 10.2 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-414. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.7 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Mackerel fillet, smoked"
+- 2.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Mackerel, smoked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

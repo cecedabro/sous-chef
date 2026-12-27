@@ -8,7 +8,7 @@ Deep-fried or baked thin slice of potato. [Wikipedia](https://en.wikipedia.org/w
 
 ## What it weighs
 
-decilitre: about 12 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Potato crisps".
+decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Potato crisps").
 
 ## Goes with
 
@@ -21,6 +21,7 @@ Potato crisps (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 502 kcal |
 | Protein | 6.1 g |
 | Fat | 29.3 g |
 | Saturated fat | 3 g |
@@ -36,17 +37,27 @@ Potato crisps (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.15 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 4.6 mg |
+| Vitamin B6 | 0.62 mg |
+| Folate (vitamin B11) | 37 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 16 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 6.4 mg |
-| Vitamin C | 16 mg |
-| Vitamin B1 | 0.15 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 4.6 mg |
-| Vitamin B6 | 0.62 mg |
-| Folate (B9) | 37 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.007. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 3.4 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Crisps potato"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[FoodOn 03301833](http://purl.obolibrary.org/obo/FOODON_03301833)
 
 ## Recipes (2)
 

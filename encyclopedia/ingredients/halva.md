@@ -14,5 +14,9 @@ Confections often made from nut butters or flours. [Wikipedia](https://en.wikipe
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/halvah](https://www.britannica.com/topic/halvah)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

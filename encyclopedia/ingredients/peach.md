@@ -8,7 +8,7 @@ Species of fruit tree (for the fruit use Q13202263). Latin: *Prunus persica*. [W
 
 ## What it weighs
 
-piece: about 150 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Peach, raw".
+piece: about 150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Peach, raw").
 
 ## Diet
 
@@ -56,6 +56,7 @@ Peach, flesh and skin, pitted, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 37.9 kcal |
 | Protein | 0.91 g |
 | Fat | 0.25 g |
 | Saturated fat | 0.019 g |
@@ -71,17 +72,27 @@ Peach, flesh and skin, pitted, raw (raw; same food).
 | Iodine | 0.55 µg |
 | Selenium | 0.28 µg |
 | Vitamin A | 13.5 µg |
+| Vitamin B1 (thiamin) | 0.024 mg |
+| Vitamin B2 (riboflavin) | 0.031 mg |
+| Vitamin B3 (niacin) | 0.81 mg |
+| Vitamin B6 | 0.025 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 6.6 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.73 mg |
 | Vitamin K1 | 2.6 µg |
-| Vitamin C | 6.6 mg |
-| Vitamin B1 | 0.024 mg |
-| Vitamin B2 | 0.031 mg |
-| Vitamin B3 | 0.81 mg |
-| Vitamin B6 | 0.025 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13043. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Peach, pulp and peel, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/peach](https://www.britannica.com/plant/peach) · [GBIF 3022511](https://www.gbif.org/species/3022511) · [NCBI taxonomy 3760](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3760) · [World Flora Online wfo-0001005418](https://www.worldfloraonline.org/taxon/wfo-0001005418)
 
 ## Recipes (20)
 

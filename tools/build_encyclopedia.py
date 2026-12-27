@@ -16,7 +16,7 @@ from engine.safety import Safety                                          # noqa
 OUT = ROOT/'encyclopedia'
 MADE = '\n\n---\n*Built from the data by `tools/build_encyclopedia.py`. Do not edit.*'
 SENSES = ('sweet', 'sour', 'bitter', 'umami', 'salt', 'fat')
-NUTRIENTS = {'Protein': 'protein', 'Fibre': 'fibres', 'Iron': 'iron', 'Calcium': 'calcium', 'Magnesium': 'magnesium', 'Zinc': 'zinc', 'Iodine': 'iodine', 'Vitamin C': 'vitamin-c', 'Folate (B9)': 'vitamin-b9-or-total-folates', 'Vitamin B12': 'vitamin-b12', 'Vitamin D': 'vitamin-d'}
+NUTRIENTS = {'Protein': 'protein', 'Fibre': 'fibre', 'Iron': 'iron', 'Calcium': 'calcium', 'Magnesium': 'magnesium', 'Zinc': 'zinc', 'Iodine': 'iodine', 'Vitamin C': 'vitamin-c', 'Folate (B9)': 'folate', 'Vitamin B12': 'vitamin-b12', 'Vitamin D': 'vitamin-d'}
 
 def write(path, text): path.parent.mkdir(parents=True, exist_ok=True); path.write_text(text.rstrip() + MADE + '\n', encoding='utf-8')
 

@@ -28,24 +28,25 @@ Stuffing mix, dried (dried; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 338 kcal |
 | Protein | 9.9 g |
 | Fat | 5.2 g |
 | Saturated fat | 2.4 g |
 | Carbohydrate | 67.2 g |
 | Sugars | 4.4 g |
-| Sodium | 1460 mg |
+| Salt | below 3.65 g |
 | Calcium | 960 mg |
 | Iron | 5.1 mg |
 | Magnesium | 41 mg |
 | Potassium | 240 mg |
 | Zinc | 0.8 mg |
 | Vitamin A | trace |
-| Vitamin D | trace |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 1.42 mg |
-| Vitamin B2 | 0.9 mg |
-| Vitamin B3 | 1.8 mg |
+| Vitamin B1 (thiamin) | 1.42 mg |
+| Vitamin B2 (riboflavin) | 0.9 mg |
+| Vitamin B3 (niacin) | 1.8 mg |
 | Vitamin B12 | trace |
+| Vitamin C | 0 mg |
+| Vitamin D | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-371. A nutrient that is not listed is not known.
 

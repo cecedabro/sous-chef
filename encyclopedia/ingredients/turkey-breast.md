@@ -23,6 +23,7 @@ Turkey, breast, without skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 114 kcal |
 | Protein | 25.3 g |
 | Fat | 1.4 g |
 | Saturated fat | 0.5 g |
@@ -38,15 +39,15 @@ Turkey, breast, without skin, raw (raw; same food).
 | Iodine | 0.5 µg |
 | Selenium | 6 µg |
 | Vitamin A | 7 µg |
+| Vitamin B1 (thiamin) | 0.16 mg |
+| Vitamin B2 (riboflavin) | 0.22 mg |
+| Vitamin B3 (niacin) | 11.4 mg |
+| Vitamin B6 | 0.81 mg |
+| Folate (vitamin B11) | 9 µg |
+| Vitamin B12 | 3.6 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.3 µg |
 | Vitamin E | 0.2 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.16 mg |
-| Vitamin B2 | 0.22 mg |
-| Vitamin B3 | 11.4 mg |
-| Vitamin B6 | 0.81 mg |
-| Folate (B9) | 9 µg |
-| Vitamin B12 | 3.6 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.204. A nutrient that is not listed is not known.
 

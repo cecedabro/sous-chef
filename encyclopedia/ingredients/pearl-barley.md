@@ -2,6 +2,10 @@
 
 *parelgerst*, grain, pasta and bread. Family: pearl barley → barley.
 
+## What it weighs
+
+decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Barley, uncooked"); tablespoon: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Barley, uncooked").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -28,11 +32,12 @@ Barley, pearl, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 360 kcal |
 | Protein | 7.9 g |
 | Fat | 1.7 g |
 | Carbohydrate | 83.6 g |
 | Sugars | trace |
-| Sodium | 3 mg |
+| Salt | below 0.0075 g |
 | Calcium | 20 mg |
 | Iron | 3 mg |
 | Magnesium | 65 mg |
@@ -40,15 +45,15 @@ Barley, pearl, raw (raw; same food).
 | Zinc | 2.1 mg |
 | Selenium | 1 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 2.5 mg |
+| Vitamin B6 | 0.22 mg |
+| Folate (vitamin B11) | 20 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.4 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.12 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 2.5 mg |
-| Vitamin B6 | 0.22 mg |
-| Folate (B9) | 20 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-002. A nutrient that is not listed is not known.
 

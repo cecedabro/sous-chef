@@ -28,6 +28,7 @@ Beef, oxtail, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 203 kcal |
 | Protein | 21.5 g |
 | Fat | 12.9 g |
 | Saturated fat | 4.41 g |
@@ -41,6 +42,12 @@ Beef, oxtail, raw (raw; same food).
 | Vitamin B12 | 1.47 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6311. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 37.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beef, oxtail, boiled/cooked in water"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

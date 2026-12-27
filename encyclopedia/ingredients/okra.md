@@ -8,7 +8,7 @@ Species of edible plant. Latin: *Abelmoschus esculentus*. [Wikipedia](https://en
 
 ## What it weighs
 
-piece: about 7 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Okra, raw".
+piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Okra, raw"); decilitre: about 42.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Okra, raw").
 
 ## Diet
 
@@ -53,6 +53,7 @@ Okra, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 31 kcal |
 | Protein | 1.93 g |
 | Fat | 0.19 g |
 | Saturated fat | 0.026 g |
@@ -66,17 +67,27 @@ Okra, raw (raw; same food).
 | Potassium | 299 mg |
 | Zinc | 0.58 mg |
 | Vitamin A | 34.7 µg |
+| Vitamin B1 (thiamin) | 0.2 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 1 mg |
+| Vitamin B6 | 0.22 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 23 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.27 mg |
 | Vitamin K1 | 31.3 µg |
-| Vitamin C | 23 mg |
-| Vitamin B1 | 0.2 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 1 mg |
-| Vitamin B6 | 0.22 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 58100. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Okra, cooked, without salt"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/okra](https://www.britannica.com/plant/okra) · [GBIF 3152707](https://www.gbif.org/species/3152707) · [NCBI taxonomy 455045](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=455045) · [Plants For A Future Abelmoschus esculentus](https://pfaf.org/user/Plant.aspx?LatinName=Abelmoschus%20esculentus) · [World Flora Online wfo-0000510862](https://www.worldfloraonline.org/taxon/wfo-0000510862)
 
 ## Recipes (27)
 

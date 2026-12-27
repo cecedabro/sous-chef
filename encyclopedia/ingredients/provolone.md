@@ -6,6 +6,10 @@
 
 Italian cheese. [Wikipedia](https://en.wikipedia.org/wiki/Provolone) · [Nederlands](https://nl.wikipedia.org/wiki/Provolone) · [Wikidata Q1900114](https://www.wikidata.org/wiki/Q1900114)
 
+## What it weighs
+
+decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, provolone").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -35,6 +39,7 @@ Provolone cheese, from cow's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 340 kcal |
 | Protein | 25.6 g |
 | Fat | 26.6 g |
 | Saturated fat | 17.1 g |
@@ -48,18 +53,28 @@ Provolone cheese, from cow's milk (as-sold; same food).
 | Potassium | 138 mg |
 | Zinc | 3.23 mg |
 | Vitamin A | 236 µg |
+| Vitamin B1 (thiamin) | 0.019 mg |
+| Vitamin B2 (riboflavin) | 0.32 mg |
+| Vitamin B3 (niacin) | 0.16 mg |
+| Vitamin B6 | 0.073 mg |
+| Folate (vitamin B11) | 10 µg |
+| Vitamin B12 | 1.46 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.5 µg |
 | Vitamin E | 0.23 mg |
 | Vitamin K1 | 2.2 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.019 mg |
-| Vitamin B2 | 0.32 mg |
-| Vitamin B3 | 0.16 mg |
-| Vitamin B6 | 0.073 mg |
-| Folate (B9) | 10 µg |
-| Vitamin B12 | 1.46 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12716. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Provolone cheese, from cow's milk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/provolone](https://www.britannica.com/topic/provolone) · [FoodOn 03302916](http://purl.obolibrary.org/obo/FOODON_03302916)
 
 ## Recipes (3)
 

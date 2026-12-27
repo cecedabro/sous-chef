@@ -8,7 +8,7 @@ Type of tea made from the leaves and buds of the Camellia sinensis that have not
 
 ## What it weighs
 
-decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tea, green, infusion".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tea, green, infusion").
 
 ## Diet
 
@@ -24,6 +24,7 @@ Green tea, brewed, no added sugars (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 5.1 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Carbohydrate | 1.09 g |
@@ -37,15 +38,25 @@ Green tea, brewed, no added sugars (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
-| Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 0.21 mg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 0.21 mg |
 | Vitamin B6 | below 0.01 mg |
-| Folate (B9) | 6.99 µg |
+| Folate (vitamin B11) | 6.99 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18155. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Green tea, brewed, without sugar"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/green-tea](https://www.britannica.com/topic/green-tea)
 
 ## Recipes (1)
 

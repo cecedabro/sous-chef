@@ -16,6 +16,7 @@ Coppa (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 284 kcal |
 | Protein | 25 g |
 | Fat | 20 g |
 | Saturated fat | 6.83 g |
@@ -26,6 +27,12 @@ Coppa (as-sold; same food).
 | Iodine | 12 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28850. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 13.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Coppa"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

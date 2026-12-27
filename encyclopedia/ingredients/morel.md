@@ -6,6 +6,10 @@
 
 Genus of fungi. Latin: *Morchella*. [Wikipedia](https://en.wikipedia.org/wiki/Morchella) · [Nederlands](https://nl.wikipedia.org/wiki/Morielje) · [Wikidata Q371101](https://www.wikidata.org/wiki/Q371101)
 
+## What it weighs
+
+decilitre: about 27.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, morel, raw"); piece: about 12.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, morel, raw"); decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece large: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece medium: about 18 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); slice: about 6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece small: about 10 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -34,6 +38,7 @@ Morel, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 23.5 kcal |
 | Protein | 3.12 g |
 | Fat | 0.57 g |
 | Saturated fat | 0.065 g |
@@ -47,15 +52,25 @@ Morel, raw (raw; same food).
 | Potassium | 411 mg |
 | Zinc | 2.03 mg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.069 mg |
+| Vitamin B2 (riboflavin) | 0.21 mg |
+| Vitamin B3 (niacin) | 2.25 mg |
+| Vitamin B6 | 0.14 mg |
+| Vitamin C | 5 mg |
 | Vitamin D | 5.1 µg |
 | Vitamin E | 0.05 mg |
-| Vitamin C | 5 mg |
-| Vitamin B1 | 0.069 mg |
-| Vitamin B2 | 0.21 mg |
-| Vitamin B3 | 2.25 mg |
-| Vitamin B6 | 0.14 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20105. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Morel, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica science/Morchella](https://www.britannica.com/science/Morchella) · [GBIF 2594601](https://www.gbif.org/species/2594601) · [NCBI taxonomy 5193](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5193)
 
 ## Recipes (2)
 

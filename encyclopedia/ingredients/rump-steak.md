@@ -28,6 +28,7 @@ Beef, rump steak, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 118 kcal |
 | Protein | 23.5 g |
 | Fat | 2.5 g |
 | Saturated fat | 0.78 g |
@@ -43,18 +44,25 @@ Beef, rump steak, raw (raw; same food).
 | Iodine | 0.9 µg |
 | Selenium | 9.3 µg |
 | Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.064 mg |
+| Vitamin B2 (riboflavin) | 0.24 mg |
+| Vitamin B3 (niacin) | 6.43 mg |
+| Vitamin B6 | 0.63 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 1.64 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.5 µg |
 | Vitamin E | 0.23 mg |
 | Vitamin K1 | 1.5 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.064 mg |
-| Vitamin B2 | 0.24 mg |
-| Vitamin B3 | 6.43 mg |
-| Vitamin B6 | 0.63 mg |
-| Folate (B9) | 4 µg |
-| Vitamin B12 | 1.64 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6206. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 19.5 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Beef rump steak"
+- 28.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beef, rump steak, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

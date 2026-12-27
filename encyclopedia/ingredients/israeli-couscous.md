@@ -6,6 +6,10 @@
 
 Toasted pasta in tiny balls. [Wikipedia](https://en.wikipedia.org/wiki/Israeli_couscous) · [Wikidata Q1365139](https://www.wikidata.org/wiki/Q1365139)
 
+## What it weighs
+
+decilitre: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Couscous, uncooked").
+
 ## Safety
 
 - allergen: contains gluten
@@ -16,6 +20,7 @@ Couscous, uncooked (raw; borrowed from couscous).
 
 | What | Amount |
 |---|---|
+| Energy | 391 kcal |
 | Protein | 12 g |
 | Fat | 2.1 g |
 | Saturated fat | 0.3 g |
@@ -31,15 +36,15 @@ Couscous, uncooked (raw; borrowed from couscous).
 | Iodine | 2 µg |
 | Selenium | 5 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.28 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 2.6 mg |
+| Vitamin B6 | 0.15 mg |
+| Folate (vitamin B11) | 28 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.28 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 2.6 mg |
-| Vitamin B6 | 0.15 mg |
-| Folate (B9) | 28 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.225. A nutrient that is not listed is not known.
 

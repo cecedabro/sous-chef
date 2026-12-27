@@ -6,6 +6,10 @@
 
 Syrup usually made from the xylem sap of sugar maple, red maple, or black maple trees. [Wikipedia](https://en.wikipedia.org/wiki/Maple_syrup) · [Nederlands](https://nl.wikipedia.org/wiki/Esdoornsiroop) · [Wikidata Q402563](https://www.wikidata.org/wiki/Q402563)
 
+## What it weighs
+
+decilitre: about 132 g ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), "Maple syrup").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -38,6 +42,7 @@ Maple syrup (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 269 kcal |
 | Protein | 0.04 g |
 | Fat | 0.06 g |
 | Saturated fat | 0.007 g |
@@ -51,17 +56,27 @@ Maple syrup (as-sold; same food).
 | Potassium | 219 mg |
 | Zinc | 1.09 mg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.066 mg |
+| Vitamin B2 (riboflavin) | 1.27 mg |
+| Vitamin B3 (niacin) | 0.081 mg |
+| Vitamin B6 | 0.002 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.066 mg |
-| Vitamin B2 | 1.27 mg |
-| Vitamin B3 | 0.081 mg |
-| Vitamin B6 | 0.002 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31034. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Syrup, maple"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/maple-syrup](https://www.britannica.com/topic/maple-syrup)
 
 ## Recipes (28)
 

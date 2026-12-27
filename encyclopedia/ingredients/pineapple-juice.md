@@ -8,7 +8,7 @@ Fruit juice made from pineapple fruit. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## What it weighs
 
-decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pineapple juice".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pineapple juice").
 
 ## Diet
 
@@ -35,6 +35,7 @@ Pineapple juice (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 46 kcal |
 | Protein | 0.4 g |
 | Fat | 0.1 g |
 | Saturated fat | 0 g |
@@ -50,17 +51,21 @@ Pineapple juice (as-sold; same food).
 | Iodine | 1 µg |
 | Selenium | 0 µg |
 | Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.06 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 18 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 29 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 29 mg |
-| Vitamin B1 | 0.06 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.1 mg |
-| Folate (B9) | 18 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.775. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[AGROVOC c_25496](http://aims.fao.org/aos/agrovoc/c_25496)
 
 ## Recipes (4)
 

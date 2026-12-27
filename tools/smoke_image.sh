@@ -10,7 +10,7 @@ for i in $(seq 30); do curl -fs "$url/healthz" >/dev/null 2>&1 && break; sleep 1
 status() { curl -s -o /dev/null -w '%{http_code}' "$@"; }
 want() { [ "$2" = "$3" ] || { echo "WRONG: $1: $2, expected $3"; docker logs $name | tail -20; exit 1; }; echo "ok: $1"; }
 want health "$(status "$url/healthz")" 200
-for p in / '/cook?q=zalm' /learn /learn/ingredients/salmon /exact/baguette /week /me /read/catalogue/safety.md; do want "$p" "$(status -H 'Host: kitchen.example' "$url$p")" 200; done
+for p in / '/cook?q=zalm' /learn /learn/ingredients/salmon /exact/baguette /shopping /sources /week /me /read/catalogue/safety.md; do want "$p" "$(status -H 'Host: kitchen.example' "$url$p")" 200; done
 want "another name" "$(status -H 'Host: other.example' "$url/")" 403
 want "change from another site" "$(status -H 'Host: kitchen.example' -H 'Origin: http://other.example' -d name=zalm "$url/stock")" 403
 want "add salmon" "$(status -H 'Host: kitchen.example' -H 'Origin: http://kitchen.example' -d name=zalm "$url/stock")" 303

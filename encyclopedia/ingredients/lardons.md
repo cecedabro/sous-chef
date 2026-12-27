@@ -17,19 +17,37 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Nutrition per 100 g
 
-Pork belly, cured, smoked, raw (raw; borrowed from bacon).
+Bacon, raw (raw; borrowed from bacon).
 
 | What | Amount |
 |---|---|
-| Protein | 15.6 g |
-| Fat | 26.1 g |
-| Saturated fat | 9.39 g |
-| Carbohydrate | 0.79 g |
-| Sugars | 0.75 g |
-| Fibre | 1 g |
-| Salt | 2.41 g |
+| Energy | 400 kcal |
+| Protein | 22.1 g |
+| Fat | 34.3 g |
+| Saturated fat | 13.1 g |
+| Carbohydrate | 0.6 g |
+| Sugars | 0.6 g |
+| Fibre | 0 g |
+| Salt | 3.8 g |
+| Calcium | trace |
+| Iron | trace |
+| Magnesium | 22 mg |
+| Potassium | 400 mg |
+| Zinc | 2.3 mg |
+| Iodine | trace |
+| Selenium | 9.6 µg |
+| Vitamin A | 4 µg |
+| Vitamin B1 (thiamin) | 0.56 mg |
+| Vitamin B2 (riboflavin) | 0.14 mg |
+| Vitamin B3 (niacin) | 6.9 mg |
+| Vitamin B6 | 0.3 mg |
+| Folate (vitamin B11) | trace |
+| Vitamin B12 | 0.5 µg |
+| Vitamin C | 8.3 mg |
+| Vitamin D | 1.7 µg |
+| Vitamin E | trace |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28502. A nutrient that is not listed is not known.
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 707. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

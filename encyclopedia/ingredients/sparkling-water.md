@@ -32,12 +32,19 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[pisco](../ingredients/pisco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
+## Choosing and keeping
+
+Carbonated water should be kept cold after opening, since the bubbles escape more quickly in warmer temperatures.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Carbonated_Water), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Mineral sparkling water, bottled (average) (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 0.018 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -53,14 +60,14 @@ Mineral sparkling water, bottled (average) (as-sold; same food).
 | Iodine | below 0 µg |
 | Selenium | below 3.72 µg |
 | Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
 | Vitamin B6 | 0 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18046. A nutrient that is not listed is not known.
 

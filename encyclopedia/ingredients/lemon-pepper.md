@@ -38,6 +38,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Barbecue Chicken Rub](../mixes/b-barbecue-chicken-rub.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Country Roast Chicken Seasoning](../mixes/c-country-roast-chicken-seasoning.md), [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Poultry Shake](../mixes/p-poultry-shake.md)
 
+## Choosing and keeping
+
+As for other dried spice blends, store lemon pepper in an airtight container away from light, heat, and moisture. It will lose flavor and aroma over time.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lemon_Pepper), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 4 of 492 recipes

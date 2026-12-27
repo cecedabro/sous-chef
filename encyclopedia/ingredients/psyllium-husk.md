@@ -30,6 +30,7 @@ Psyllium husk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 206 kcal |
 | Protein | 1.2 g |
 | Fat | 0.5 g |
 | Saturated fat | 0 g |
@@ -45,15 +46,15 @@ Psyllium husk (as-sold; same food).
 | Iodine | 0 µg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 58 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0.4 mg |
-| Vitamin B6 | 0.1 mg |
-| Folate (B9) | 58 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.465. A nutrient that is not listed is not known.
 

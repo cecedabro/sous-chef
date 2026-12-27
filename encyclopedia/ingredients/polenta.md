@@ -2,12 +2,17 @@
 
 *polenta*, grain, pasta and bread. Family: polenta → cornmeal.
 
+## What it weighs
+
+decilitre: about 65 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cornmeal"); tablespoon: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cornmeal").
+
 ## Nutrition per 100 g
 
 Polenta or maize/corn semolina, pre-cooked, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 350 kcal |
 | Protein | 7.88 g |
 | Fat | 1.8 g |
 | Carbohydrate | 74 g |
@@ -22,14 +27,20 @@ Polenta or maize/corn semolina, pre-cooked, raw (raw; same food).
 | Iodine | below 10 µg |
 | Selenium | below 5 µg |
 | Vitamin A | 2.08 µg |
-| Vitamin E | below 1 mg |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | below 0.05 mg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | below 0.05 mg |
 | Vitamin B6 | 0.08 mg |
-| Folate (B9) | 35 µg |
+| Folate (vitamin B11) | 35 µg |
+| Vitamin E | below 1 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9614. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Polenta or Maize/corn semolina, pre-cooked, dried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

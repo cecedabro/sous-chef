@@ -49,12 +49,13 @@ Suet, shredded (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 826 kcal |
 | Protein | trace |
 | Fat | 86.7 g |
 | Saturated fat | 49.9 g |
 | Carbohydrate | 12.1 g |
 | Sugars | 0.2 g |
-| Sodium | trace |
+| Salt | below 0 g |
 | Calcium | trace |
 | Iron | trace |
 | Magnesium | trace |
@@ -63,17 +64,21 @@ Suet, shredded (as-sold; same food).
 | Iodine | 5 µg |
 | Selenium | trace |
 | Vitamin A | 64 µg |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | trace |
+| Vitamin B6 | trace |
+| Folate (vitamin B11) | trace |
+| Vitamin B12 | trace |
+| Vitamin C | 0 mg |
 | Vitamin D | trace |
 | Vitamin E | 1.5 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | trace |
-| Vitamin B2 | trace |
-| Vitamin B3 | trace |
-| Vitamin B6 | trace |
-| Folate (B9) | trace |
-| Vitamin B12 | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-011. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/suet](https://www.britannica.com/topic/suet)
 
 ## Recipes (8)
 

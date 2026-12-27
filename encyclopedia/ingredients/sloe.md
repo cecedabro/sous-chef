@@ -20,5 +20,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica plant/blackthorn-Prunus-spinosa](https://www.britannica.com/plant/blackthorn-Prunus-spinosa) · [GBIF 3023221](https://www.gbif.org/species/3023221) · [NCBI taxonomy 114937](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=114937) · [World Flora Online wfo-0001007437](https://www.worldfloraonline.org/taxon/wfo-0001007437)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

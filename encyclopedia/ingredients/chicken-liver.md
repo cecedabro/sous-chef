@@ -31,31 +31,40 @@ Liver, chicken, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 19.1 g |
-| Fat | 4.1 g |
-| Saturated fat | 1.2 g |
-| Carbohydrate | 5 g |
+| Energy | 114 kcal |
+| Protein | 16.9 g |
+| Fat | 4.83 g |
+| Saturated fat | 1.56 g |
+| Carbohydrate | 0.73 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.2 g |
+| Salt | 0.18 g |
 | Calcium | 8 mg |
-| Iron | 9.2 mg |
+| Iron | 8.99 mg |
 | Magnesium | 19 mg |
-| Potassium | 260 mg |
-| Zinc | 3.7 mg |
-| Iodine | 2 µg |
-| Vitamin A | 9374 µg |
-| Vitamin D | 0.2 µg |
-| Vitamin E | 0.6 mg |
-| Vitamin C | 28 mg |
-| Vitamin B1 | 0.48 mg |
-| Vitamin B2 | 2.16 mg |
-| Vitamin B3 | 10.6 mg |
-| Vitamin B6 | 0.82 mg |
-| Folate (B9) | 995 µg |
-| Vitamin B12 | 35 µg |
+| Potassium | 230 mg |
+| Zinc | 2.67 mg |
+| Iodine | 2.7 µg |
+| Selenium | 56.9 µg |
+| Vitamin A | 3290 µg |
+| Vitamin B1 (thiamin) | 0.31 mg |
+| Vitamin B2 (riboflavin) | 1.78 mg |
+| Vitamin B3 (niacin) | 9.73 mg |
+| Vitamin B6 | 0.85 mg |
+| Folate (vitamin B11) | 588 µg |
+| Vitamin B12 | 16.6 µg |
+| Vitamin C | 17.9 mg |
+| Vitamin D | 0.25 µg |
+| Vitamin E | 0.7 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.259. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40111. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Liver, chicken, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (4)
 

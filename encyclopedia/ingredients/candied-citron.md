@@ -12,6 +12,7 @@ Candied fruit (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
+| Energy | 297 kcal |
 | Protein | 0.25 g |
 | Fat | 0.063 g |
 | Saturated fat | 0.05 g |
@@ -26,15 +27,15 @@ Candied fruit (as-sold; the closest food in the table).
 | Zinc | below 0.05 mg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.49 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | below 0.01 mg |
+| Folate (vitamin B11) | below 5 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.41 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | below 0.01 mg |
-| Folate (B9) | below 5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31027. A nutrient that is not listed is not known.
 

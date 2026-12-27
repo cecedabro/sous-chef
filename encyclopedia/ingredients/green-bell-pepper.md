@@ -2,6 +2,14 @@
 
 *groene paprika*, vegetable. Family: green bell pepper → bell pepper.
 
+## What it is
+
+Type of bell pepper. [Wikidata Q67865843](https://www.wikidata.org/wiki/Q67865843)
+
+## What it weighs
+
+decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); decilitre sliced: about 38.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); piece small: about 74 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -60,6 +68,7 @@ Sweet pepper, green, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 22.5 kcal |
 | Protein | 0.81 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -75,17 +84,23 @@ Sweet pepper, green, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 12.8 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 0.3 mg |
+| Vitamin B6 | 0.21 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 26.9 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.28 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 26.9 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 0.3 mg |
-| Vitamin B6 | 0.21 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20085. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sweet pepper, green, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (111)
 

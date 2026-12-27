@@ -6,6 +6,10 @@
 
 Milk after all the milkfat has been removed. [Wikipedia](https://en.wikipedia.org/wiki/Skimmed_milk) · [Nederlands](https://nl.wikipedia.org/wiki/Taptemelk) · [Wikidata Q2352187](https://www.wikidata.org/wiki/Q2352187)
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Milk, unspecified").
+
 ## Diet
 
 vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -30,35 +34,49 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Nutrition per 100 g
 
-Milk, skimmed, UHT (as-sold; same food).
+Milk, skimmed, pasteurised (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 3.4 g |
-| Fat | 0.1 g |
-| Carbohydrate | 4.9 g |
-| Sugars | 4.9 g |
+| Energy | 32.7 kcal |
+| Protein | 3.37 g |
+| Fat | 0.08 g |
+| Saturated fat | 0.051 g |
+| Carbohydrate | 4.7 g |
+| Sugars | 4.7 g |
 | Fibre | 0 g |
-| Sodium | 40 mg |
-| Calcium | 102 mg |
-| Iron | trace |
-| Magnesium | 10 mg |
-| Potassium | 148 mg |
-| Zinc | 0.3 mg |
-| Iodine | 25 µg |
-| Selenium | 2 µg |
-| Vitamin A | trace |
-| Vitamin D | trace |
-| Vitamin E | 0.02 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.17 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.02 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | 0.6 µg |
+| Salt | 0.11 g |
+| Calcium | 122 mg |
+| Iron | 0.03 mg |
+| Magnesium | 11 mg |
+| Potassium | 156 mg |
+| Zinc | 0.42 mg |
+| Iodine | 16.2 µg |
+| Selenium | 1.27 µg |
+| Vitamin A | 1.58 µg |
+| Vitamin B1 (thiamin) | 0.045 mg |
+| Vitamin B2 (riboflavin) | 0.18 mg |
+| Vitamin B3 (niacin) | 0.094 mg |
+| Vitamin B6 | 0.037 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 0.5 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.01 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-554. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19051. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.2 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Milk, skimmed"
+- 1.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Milk, skimmed, pasteurised"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/skim-milk](https://www.britannica.com/topic/skim-milk)
 
 ## Recipes (6)
 

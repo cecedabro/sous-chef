@@ -6,6 +6,10 @@
 
 Species of plant in the Fabaceae family. Latin: *Glycine max*. [Wikipedia](https://en.wikipedia.org/wiki/Soybean) · [Nederlands](https://nl.wikipedia.org/wiki/Sojaboon) · [Wikidata Q11006](https://www.wikidata.org/wiki/Q11006)
 
+## What it weighs
+
+decilitre: about 78.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Soybeans, mature seeds, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -21,36 +25,47 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Soybean, seed, whole (dried; same food).
+Soybeans, mature seeds, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 36.5 g |
-| Fat | 19.9 g |
-| Saturated fat | 2.88 g |
-| Carbohydrate | 20.9 g |
+| Energy | 446 kcal |
+| Protein | 36.49 g |
+| Fat | 19.94 g |
+| Saturated fat | 2.884 g |
+| Carbohydrate | below 20.86 g |
 | Sugars | 7.33 g |
 | Fibre | 9.3 g |
-| Salt | 0.005 g |
+| Salt | below 0.005 g |
 | Calcium | 277 mg |
 | Iron | 15.7 mg |
 | Magnesium | 280 mg |
-| Potassium | 1800 mg |
+| Potassium | 1797 mg |
 | Zinc | 4.89 mg |
-| Iodine | 3.3 µg |
-| Selenium | 8.8 µg |
-| Vitamin A | 1.08 µg |
+| Selenium | 17.8 µg |
+| Vitamin A | below 2.2 µg |
+| Vitamin B1 (thiamin) | 0.874 mg |
+| Vitamin B2 (riboflavin) | 0.87 mg |
+| Vitamin B3 (niacin) | 1.623 mg |
+| Vitamin B6 | 0.377 mg |
+| Folate (vitamin B11) | 375 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 6 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.85 mg |
 | Vitamin K1 | 47 µg |
-| Vitamin C | 6 mg |
-| Vitamin B1 | 0.87 mg |
-| Vitamin B2 | 0.87 mg |
-| Vitamin B3 | 1.62 mg |
-| Vitamin B6 | 0.38 mg |
-| Vitamin B12 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20901. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174270. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Soybean, whole grain"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_3301](http://aims.fao.org/aos/agrovoc/c_3301) · [Britannica plant/soybean](https://www.britannica.com/plant/soybean) · [GBIF 5359660](https://www.gbif.org/species/5359660) · [NCBI taxonomy 3847](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3847) · [World Flora Online wfo-0000181462](https://www.worldfloraonline.org/taxon/wfo-0000181462)
 
 ## Recipes (5)
 

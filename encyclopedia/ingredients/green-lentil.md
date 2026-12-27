@@ -8,7 +8,7 @@ Type of lentil. [Wikidata Q67445346](https://www.wikidata.org/wiki/Q67445346)
 
 ## What it weighs
 
-decilitre: about 85 g, tablespoon: about 13 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Lentils, green, uncooked".
+decilitre: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lentils, green, uncooked"); tablespoon: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lentils, green, uncooked").
 
 ## Diet
 
@@ -20,6 +20,7 @@ Lentils, green, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 263 kcal |
 | Protein | 20.5 g |
 | Fat | 2 g |
 | Saturated fat | 0.2 g |
@@ -35,17 +36,23 @@ Lentils, green, uncooked (raw; same food).
 | Iodine | 0 µg |
 | Selenium | 32 µg |
 | Vitamin A | 4 µg |
+| Vitamin B1 (thiamin) | 0.3 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 2.2 mg |
+| Vitamin B6 | 0.41 mg |
+| Folate (vitamin B11) | 118 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.6 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.3 mg |
-| Vitamin B2 | 0.16 mg |
-| Vitamin B3 | 2.2 mg |
-| Vitamin B6 | 0.41 mg |
-| Folate (B9) | 118 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.104. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Lentil, green, dried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

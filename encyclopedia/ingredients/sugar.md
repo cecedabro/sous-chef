@@ -6,6 +6,10 @@
 
 Short-chain, water-soluble carbohydrate. [Wikipedia](https://en.wikipedia.org/wiki/Sugar) · [Nederlands](https://nl.wikipedia.org/wiki/Tafelsuiker) · [Wikidata Q11002](https://www.wikidata.org/wiki/Q11002)
 
+## What it weighs
+
+decilitre: about 85.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sugars, granulated").
+
 ## Diet
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -35,6 +39,18 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md), [Seasoned Pepper](../mixes/s-seasoned-pepper.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sweetened Mulling Spice Mix](../mixes/s-sweetened-mulling-spice-mix.md)
 
+## Choosing and keeping
+
+Select the sugar most appropriate for your application. It is stable at room temperature, though it is ideally stored in an airtight container to prevent it from either drying out or attracting too much moisture.*'*'
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Sugar), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[fructose](../ingredients/fructose.md)**: "However, using fructose as a substitute for sugar in a baked cake will produce a similarly sweet product but with a different texture." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Fructose))
+- **[honey](../ingredients/honey.md)**: "Because honey is sweeter than and contains more water than table sugar, it can't be substituted for sugar one-to-one without making other changes." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Honey))
+- **[brown sugar](../ingredients/brown-sugar.md)**: "Swapping white and brown sugars will result in significant flavor and color differences, and sometimes textural differences due to varying moisture and acidity." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Sugar))
+
 ## Cuisines that use it most
 
 - [thai](../cuisines/thai.md): in 21 of 36 recipes
@@ -46,6 +62,7 @@ Sugar, white (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 399 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -61,17 +78,28 @@ Sugar, white (as-sold; same food).
 | Iodine | 0.3 µg |
 | Selenium | below 10 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.019 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0.019 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31016. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Sugar granulated"
+- 0.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sugar, white"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/sugar-chemical-compound](https://www.britannica.com/topic/sugar-chemical-compound)
 
 ## Recipes (879)
 

@@ -1,3 +1,9 @@
-{% extends 'base.html' %}{% from 'base.html' import pic with context %}{% block title %}{{ title }}{% endblock %}{% block main %}{% if item in pictures %}<img class="big" src="/static/items/{{ item }}.webp" alt="">{% endif %}<h1>{{ title }}</h1>
-{% if item %}<div class="row"><form method="post" action="/stock"><input type="hidden" name="ingredient" value="{{ item }}"><input type="hidden" name="back" value="{{ here }}">{% if item in stock %}<span class="tag">at home: {{ stock[item].level }}</span>{% else %}<button>I have this</button>{% endif %}</form><a class="btn" href="/cook?q={{ title|urlencode }}">Cook with it</a><a class="btn" href="/surprise/{{ item }}">Surprise me</a></div>{% endif %}
-{% if url %}<p class="soft">From <a href="{{ url }}" target="_blank" rel="noreferrer noopener">{{ url }}</a></p>{% endif %}<div class="text">{{ body }}</div>{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import tile, out with context %}{% block title %}{{ title }}{% endblock %}
+{% block main %}
+<p class="soft"><a href="/learn">Learn</a>{% if kind in ('mixes', 'cuisines', 'methods') %} › <a href="/learn?kind={{ kind }}">{{ kind|capitalize }}</a>{% endif %}</p>
+<h1 class="first">{{ title }}</h1>
+{% if url %}<p class="soft">From {{ out(url, url) }}</p>{% endif %}
+{% if cook %}<p><a class="btn main" href="{{ cook }}">Cook something {{ title }}</a></p>{% endif %}
+{% if faces_of %}<div class="strip">{% for i in faces_of %}{{ tile(i) }}{% endfor %}</div>{% endif %}
+<div class="text">{{ body }}</div>
+{% endblock %}

@@ -6,6 +6,10 @@
 
 Processed cheese from the United States. [Wikipedia](https://en.wikipedia.org/wiki/American_cheese) · [Wikidata Q2671520](https://www.wikidata.org/wiki/Q2671520)
 
+## What it weighs
+
+decilitre shredded: about 47.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, pasteurized process, American, fortified with vitamin D"); decilitre diced: about 59.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, pasteurized process, American, fortified with vitamin D").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -24,36 +28,37 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Nutrition per 100 g
 
-Cheese, processed, plain (as-sold; borrowed from processed cheese).
+Cheese, pasteurized process, American, fortified with vitamin D (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 17.8 g |
-| Fat | 23 g |
-| Saturated fat | 14.32 g |
-| Carbohydrate | 5 g |
-| Sugars | 5 g |
+| Energy | 366 kcal |
+| Protein | 18.13 g |
+| Fat | 30.71 g |
+| Saturated fat | 18.057 g |
+| Carbohydrate | below 4.78 g |
+| Sugars | 2.26 g |
 | Fibre | 0 g |
-| Sodium | 1000 mg |
-| Calcium | 610 mg |
-| Iron | 0.5 mg |
-| Magnesium | 27 mg |
-| Potassium | 178 mg |
-| Zinc | 2.6 mg |
-| Iodine | 27 µg |
-| Selenium | 5 µg |
-| Vitamin A | 286 µg |
-| Vitamin E | 0.55 mg |
-| Vitamin K1 | 1.6 µg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.06 mg |
-| Vitamin B2 | 0.25 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.07 mg |
-| Folate (B9) | 15 µg |
-| Vitamin B12 | 1.2 µg |
+| Salt | below 4.1775 g |
+| Calcium | 1045 mg |
+| Iron | 0.63 mg |
+| Magnesium | 26 mg |
+| Potassium | 132 mg |
+| Zinc | 2.49 mg |
+| Selenium | 20.2 µg |
+| Vitamin A | below 321.8 µg |
+| Vitamin B1 (thiamin) | 0.015 mg |
+| Vitamin B2 (riboflavin) | 0.234 mg |
+| Vitamin B3 (niacin) | 0.076 mg |
+| Vitamin B6 | 0.054 mg |
+| Folate (vitamin B11) | 8 µg |
+| Vitamin B12 | 1.5 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 7.5 µg |
+| Vitamin E | 0.8 mg |
+| Vitamin K1 | 3.7 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-527. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170853. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

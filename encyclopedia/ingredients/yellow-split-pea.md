@@ -2,6 +2,10 @@
 
 *gele spliterwt*, plant protein and pulse. Family: yellow split pea → split pea.
 
+## What it weighs
+
+decilitre: about 82.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peas, green, split, mature seeds, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -20,36 +24,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Split pea, dried (dried; borrowed from split pea).
+Peas, green, split, mature seeds, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 23.8 g |
-| Fat | 1.16 g |
-| Saturated fat | 0.16 g |
-| Carbohydrate | 47.5 g |
-| Sugars | 2.56 g |
-| Fibre | 25.5 g |
-| Salt | 0.038 g |
-| Calcium | 37 mg |
-| Iron | 4.82 mg |
-| Magnesium | 49 mg |
-| Potassium | 823 mg |
-| Zinc | 3.55 mg |
-| Iodine | 1.25 µg |
-| Selenium | 6.2 µg |
-| Vitamin A | 7.42 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.09 mg |
-| Vitamin K1 | 14.5 µg |
-| Vitamin C | 1.8 mg |
-| Vitamin B1 | 0.73 mg |
-| Vitamin B2 | 0.22 mg |
-| Vitamin B3 | 2.89 mg |
-| Vitamin B6 | 0.17 mg |
+| Energy | 364 kcal |
+| Protein | 23.12 g |
+| Fat | 3.89 g |
+| Saturated fat | 0.408 g |
+| Carbohydrate | below 39.43 g |
+| Sugars | 3.14 g |
+| Fibre | 22.2 g |
+| Salt | below 0.0125 g |
+| Calcium | 46 mg |
+| Iron | 4.73 mg |
+| Magnesium | 63 mg |
+| Potassium | 852 mg |
+| Zinc | 3.49 mg |
+| Selenium | 10.7 µg |
+| Vitamin A | below 14.8 µg |
+| Vitamin B1 (thiamin) | 0.719 mg |
+| Vitamin B2 (riboflavin) | 0.244 mg |
+| Vitamin B3 (niacin) | 3.608 mg |
+| Vitamin B6 | 0.14 mg |
+| Folate (vitamin B11) | 15 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 1.8 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.12 mg |
+| Vitamin K1 | 15.9 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20515. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172428. A nutrient that is not listed is not known.
 
 ## Recipes (6)
 

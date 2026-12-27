@@ -35,13 +35,14 @@ Cheese, processed, plain (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 297 kcal |
 | Protein | 17.8 g |
 | Fat | 23 g |
 | Saturated fat | 14.32 g |
 | Carbohydrate | 5 g |
 | Sugars | 5 g |
 | Fibre | 0 g |
-| Sodium | 1000 mg |
+| Salt | below 2.5 g |
 | Calcium | 610 mg |
 | Iron | 0.5 mg |
 | Magnesium | 27 mg |
@@ -50,17 +51,21 @@ Cheese, processed, plain (as-sold; same food).
 | Iodine | 27 µg |
 | Selenium | 5 µg |
 | Vitamin A | 286 µg |
+| Vitamin B1 (thiamin) | 0.06 mg |
+| Vitamin B2 (riboflavin) | 0.25 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 15 µg |
+| Vitamin B12 | 1.2 µg |
+| Vitamin C | trace |
 | Vitamin E | 0.55 mg |
 | Vitamin K1 | 1.6 µg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.06 mg |
-| Vitamin B2 | 0.25 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.07 mg |
-| Folate (B9) | 15 µg |
-| Vitamin B12 | 1.2 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-527. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/process-cheese](https://www.britannica.com/topic/process-cheese)
 
 ## Recipes (7)
 

@@ -36,12 +36,13 @@ Shrimps, dried (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 245 kcal |
 | Protein | 55.8 g |
 | Fat | 2.4 g |
 | Saturated fat | 0.4 g |
 | Carbohydrate | trace |
 | Sugars | trace |
-| Sodium | 4330 mg |
+| Salt | below 10.825 g |
 | Calcium | 1200 mg |
 | Iron | 21.3 mg |
 | Magnesium | 290 mg |
@@ -49,12 +50,12 @@ Shrimps, dried (as-sold; same food).
 | Zinc | 3.7 mg |
 | Iodine | 400 µg |
 | Selenium | 170 µg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.07 mg |
-| Vitamin B3 | 2.8 mg |
-| Folate (B9) | 70 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.07 mg |
+| Vitamin B3 (niacin) | 2.8 mg |
+| Folate (vitamin B11) | 70 µg |
 | Vitamin B12 | 5 µg |
+| Vitamin C | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-249. A nutrient that is not listed is not known.
 

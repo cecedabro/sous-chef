@@ -6,10 +6,6 @@
 
 Species of plant, caper. Latin: *Capparis spinosa*. [Wikipedia](https://en.wikipedia.org/wiki/Caper) · [Nederlands](https://nl.wikipedia.org/wiki/Kappertjesplant) · [Wikidata Q156251](https://www.wikidata.org/wiki/Q156251)
 
-## What it weighs
-
-decilitre: about 60 g, piece: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Capers, canned".
-
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -47,6 +43,17 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Sofrito](../mixes/w-sofrito.md)
 
+## Choosing and keeping
+
+Capers are typically stored in cans or jars with their pickling liquid. These can usually be kept at room temperature until opening, after which point they should be stored in the refrigerator. They can keep for a while there.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Caper), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[caper berry](../ingredients/caper-berry.md)**: "Caper berries can be substituted with pickled unripe nasturtium seeds, which have a very similar texture and flavour." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Caper))
+- **[nasturtium](../ingredients/nasturtium.md)**: "Caper berries can be substituted with pickled unripe nasturtium seeds, which have a very similar texture and flavour." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Caper))
+
 ## Cuisines that use it most
 
 - [italian](../cuisines/italian.md): in 4 of 136 recipes
@@ -70,18 +77,22 @@ Capers, pickled in vinegar (tinned; same food).
 | Potassium | 40 mg |
 | Zinc | 0.32 mg |
 | Vitamin A | 6.92 µg |
+| Vitamin B1 (thiamin) | 0.018 mg |
+| Vitamin B2 (riboflavin) | 0.14 mg |
+| Vitamin B3 (niacin) | 0.65 mg |
+| Vitamin B6 | 0.023 mg |
+| Folate (vitamin B11) | 23 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4.3 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.88 mg |
 | Vitamin K1 | 24.6 µg |
-| Vitamin C | 4.3 mg |
-| Vitamin B1 | 0.018 mg |
-| Vitamin B2 | 0.14 mg |
-| Vitamin B3 | 0.65 mg |
-| Vitamin B6 | 0.023 mg |
-| Folate (B9) | 23 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11040. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica plant/European-caperbush](https://www.britannica.com/plant/European-caperbush) · [GBIF 6370689](https://www.gbif.org/species/6370689) · [NCBI taxonomy 65558](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=65558) · [World Flora Online wfo-0000029724](https://www.worldfloraonline.org/taxon/wfo-0000029724)
 
 ## Recipes (22)
 

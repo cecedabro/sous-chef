@@ -8,7 +8,7 @@ Spice obtained from the inner bark of several tree species from the genus Cinnam
 
 ## What it weighs
 
-teaspoon: about 4 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cinnamon, ground".
+teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cinnamon, ground"); decilitre: about 52.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, cinnamon, ground").
 
 ## Diet
 
@@ -54,6 +54,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Advieh](../mixes/w-advieh.md), [Awaze](../mixes/w-awaze.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md), [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md), [Chermoula](../mixes/w-chermoula.md), [Chili Mix](../mixes/c-chili-mix.md), [Cinnamon sugar](../mixes/w-cinnamon-sugar.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Dhana jiru](../mixes/w-dhana-jiru.md), [Garam masala](../mixes/w-garam-masala.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Homemade Five-Spice Powder](../mixes/h-homemade-five-spice-powder.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Húng lìu](../mixes/w-hung-liu.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Kala masala](../mixes/w-kala-masala.md), [Meat Masala](../mixes/m-meat-masala.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mitmita](../mixes/w-mitmita.md), [Mixed spice](../mixes/w-mixed-spice.md), [Mole (sauce)](../mixes/w-mole-sauce.md), [Mulling spices](../mixes/w-mulling-spices.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Powder-douce](../mixes/w-powder-douce.md), [Powder-forte](../mixes/w-powder-forte.md), [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md), [Quatre épices](../mixes/w-quatre-epices.md), [Qâlat daqqa](../mixes/w-qalat-daqqa.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Recado rojo](../mixes/w-recado-rojo.md), [Rib Rub](../mixes/r-rib-rub.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Sweetened Mulling Spice Mix](../mixes/s-sweetened-mulling-spice-mix.md), [Thuna paha](../mixes/w-thuna-paha.md), [Xawaash](../mixes/w-xawaash.md)
 
+## Choosing and keeping
+
+Cinnamon can be purchased in either the whole "stick" form or ground to a fine powder. Both keep very well when stored in an airtight container away from moisture, though the ground form loses flavor more quickly. Still, purchasing ground cinnamon is typically worth it since whole cinnamon is challenging to grind.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cinnamon), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 9 of 26 recipes
@@ -67,6 +73,7 @@ Cinnamon, ground (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 246 kcal |
 | Protein | 4 g |
 | Fat | 1.2 g |
 | Saturated fat | 0.3 g |
@@ -82,17 +89,27 @@ Cinnamon, ground (as-sold; same food).
 | Iodine | 0.5 µg |
 | Selenium | 3 µg |
 | Vitamin A | 18 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.04 mg |
+| Vitamin B3 (niacin) | 1.3 mg |
+| Vitamin B6 | 0.16 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 2.3 mg |
-| Vitamin C | 4 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.04 mg |
-| Vitamin B3 | 1.3 mg |
-| Vitamin B6 | 0.16 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.156. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cinnamon, powder"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_9862](http://aims.fao.org/aos/agrovoc/c_9862) · [FoodOn 03301175](http://purl.obolibrary.org/obo/FOODON_03301175)
 
 ## Recipes (306)
 

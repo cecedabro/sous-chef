@@ -15,27 +15,38 @@ Species of fish. Latin: *Osmerus eperlanus*. [Wikipedia](https://en.wikipedia.or
 
 ## Nutrition per 100 g
 
-Pond smelt, raw (raw; the closest food in the table).
+Smelt, dried (Alaska Native) (dried; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 17.5 g |
-| Fat | 1.7 g |
-| Saturated fat | 0.39 g |
-| Carbohydrate | trace |
+| Energy | 386 kcal |
+| Protein | 56.19 g |
+| Fat | 17.9 g |
+| Saturated fat | 3.59 g |
+| Carbohydrate | below 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.39 g |
-| Magnesium | 24 mg |
-| Potassium | 357 mg |
-| Iodine | 67 µg |
-| Vitamin C | 0 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 1.45 mg |
-| Folate (B9) | 37 µg |
-| Vitamin B12 | 3.44 µg |
+| Salt | below 1.05 g |
+| Calcium | 1600 mg |
+| Iron | 5.4 mg |
+| Magnesium | 89 mg |
+| Potassium | 1000 mg |
+| Zinc | 6.7 mg |
+| Selenium | 194 µg |
+| Vitamin A | below 139 µg |
+| Vitamin B1 (thiamin) | 0.073 mg |
+| Vitamin B2 (riboflavin) | 0.262 mg |
+| Vitamin B3 (niacin) | 5.97 mg |
+| Vitamin B6 | 0.176 mg |
+| Vitamin B12 | 19.1 µg |
+| Vitamin E | 4.51 mg |
+| Vitamin K1 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26083. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 167654. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 2410854](https://www.gbif.org/species/2410854) · [NCBI taxonomy 29151](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=29151)
 
 ## Recipes (1)
 

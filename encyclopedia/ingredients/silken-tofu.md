@@ -2,6 +2,10 @@
 
 *zijden tofoe*, plant protein and pulse. Family: silken tofu → tofu.
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tofu").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -30,6 +34,7 @@ Tofu, silky, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 54.3 kcal |
 | Protein | 4.57 g |
 | Fat | 2.9 g |
 | Saturated fat | 0.47 g |
@@ -44,15 +49,15 @@ Tofu, silky, prepacked (as-sold; same food).
 | Zinc | 0.47 mg |
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
+| Vitamin B1 (thiamin) | 0.036 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.048 mg |
+| Folate (vitamin B11) | 24.2 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.41 mg |
 | Vitamin K1 | 5.48 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.036 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.048 mg |
-| Folate (B9) | 24.2 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20906. A nutrient that is not listed is not known.
 

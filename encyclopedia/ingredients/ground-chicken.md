@@ -2,6 +2,10 @@
 
 *kipgehakt*, meat. Family: ground chicken → chicken.
 
+## What it weighs
+
+piece: about 990 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chicken, with skin, raw").
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -25,6 +29,7 @@ Chicken, minced meat, 8 % fat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 145 kcal |
 | Protein | 18 g |
 | Fat | 8.1 g |
 | Saturated fat | 2.2 g |
@@ -40,15 +45,15 @@ Chicken, minced meat, 8 % fat, raw (raw; same food).
 | Iodine | 0.5 µg |
 | Selenium | 13 µg |
 | Vitamin A | 21 µg |
+| Vitamin B1 (thiamin) | 0.2 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 5.1 mg |
+| Vitamin B6 | 0.35 mg |
+| Folate (vitamin B11) | 12 µg |
+| Vitamin B12 | 0.3 µg |
+| Vitamin C | 2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.1 mg |
-| Vitamin C | 2 mg |
-| Vitamin B1 | 0.2 mg |
-| Vitamin B2 | 0.2 mg |
-| Vitamin B3 | 5.1 mg |
-| Vitamin B6 | 0.35 mg |
-| Folate (B9) | 12 µg |
-| Vitamin B12 | 0.3 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.366. A nutrient that is not listed is not known.
 

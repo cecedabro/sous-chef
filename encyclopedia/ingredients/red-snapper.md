@@ -33,6 +33,7 @@ Snapper, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 94.1 kcal |
 | Protein | 20.5 g |
 | Fat | 1.34 g |
 | Saturated fat | 0.29 g |
@@ -46,18 +47,24 @@ Snapper, raw (raw; same food).
 | Potassium | 417 mg |
 | Zinc | 0.36 mg |
 | Vitamin A | 32 µg |
+| Vitamin B1 (thiamin) | 0.046 mg |
+| Vitamin B2 (riboflavin) | 0.003 mg |
+| Vitamin B3 (niacin) | 0.28 mg |
+| Vitamin B6 | 0.4 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 3 µg |
+| Vitamin C | 1.6 mg |
 | Vitamin D | 10.2 µg |
 | Vitamin E | 0.96 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 1.6 mg |
-| Vitamin B1 | 0.046 mg |
-| Vitamin B2 | 0.003 mg |
-| Vitamin B3 | 0.28 mg |
-| Vitamin B6 | 0.4 mg |
-| Folate (B9) | 5 µg |
-| Vitamin B12 | 3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26146. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 4.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Snapper, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

@@ -8,7 +8,7 @@ Liquid consisting mainly of acetic acid and water. [Wikipedia](https://en.wikipe
 
 ## What it weighs
 
-teaspoon: about 5 g, decilitre: about 100 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %".
+teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %"); tablespoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %").
 
 ## Diet
 
@@ -54,6 +54,7 @@ Vinegar (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 22.5 kcal |
 | Protein | 0.04 g |
 | Fat | 0.1 g |
 | Saturated fat | 0 g |
@@ -69,18 +70,28 @@ Vinegar (as-sold; same food).
 | Iodine | below 5 µg |
 | Selenium | 0.1 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.5 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0.5 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11018. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Vinegar"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/vinegar](https://www.britannica.com/topic/vinegar)
 
 ## Recipes (83)
 

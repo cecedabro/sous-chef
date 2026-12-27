@@ -6,6 +6,10 @@
 
 Species of fungus. Latin: *Auricularia auricula-judae*. [Wikipedia](https://en.wikipedia.org/wiki/Auricularia_auricula-judae) · [Nederlands](https://nl.wikipedia.org/wiki/Echt_judasoor) · [Wikidata Q321342](https://www.wikidata.org/wiki/Q321342)
 
+## What it weighs
+
+decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece large: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece medium: about 18 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); slice: about 6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece small: about 10 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -27,6 +31,10 @@ Cloud ear fungus, dried (dried; same food).
 | Salt | 0.088 g |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20202. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 5249271](https://www.gbif.org/species/5249271) · [NCBI taxonomy 29892](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=29892)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

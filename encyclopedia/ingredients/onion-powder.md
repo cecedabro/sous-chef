@@ -6,6 +6,10 @@
 
 Dehydrated, ground onion commonly used as a seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Onion_powder) · [Wikidata Q7093931](https://www.wikidata.org/wiki/Q7093931)
 
+## What it weighs
+
+decilitre: about 48.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, onion powder").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -50,7 +54,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Spices, onion powder (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 341 kcal |
+| Protein | 10.41 g |
+| Fat | 1.04 g |
+| Saturated fat | 0.219 g |
+| Carbohydrate | below 63.92 g |
+| Sugars | 6.63 g |
+| Fibre | 15.2 g |
+| Salt | below 0.1825 g |
+| Calcium | 384 mg |
+| Iron | 3.9 mg |
+| Magnesium | 113 mg |
+| Potassium | 985 mg |
+| Zinc | 4.05 mg |
+| Selenium | 14.3 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.457 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 0.321 mg |
+| Vitamin B6 | 0.718 mg |
+| Folate (vitamin B11) | 64 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 23.4 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.27 mg |
+| Vitamin K1 | 4.1 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171327. A nutrient that is not listed is not known.
 
 ## Recipes (25)
 

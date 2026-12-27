@@ -10,5 +10,9 @@ Flavored Scandinavian spirit. [Wikipedia](https://en.wikipedia.org/wiki/Akvavit)
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/aquavit](https://www.britannica.com/topic/aquavit)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

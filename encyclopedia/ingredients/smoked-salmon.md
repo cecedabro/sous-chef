@@ -47,6 +47,7 @@ Salmon, smoked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 184 kcal |
 | Protein | 22.2 g |
 | Fat | 10.5 g |
 | Saturated fat | 1.81 g |
@@ -62,18 +63,25 @@ Salmon, smoked (as-sold; same food).
 | Iodine | 40 µg |
 | Selenium | below 10 µg |
 | Vitamin A | 15.3 µg |
+| Vitamin B1 (thiamin) | 0.18 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 9.2 mg |
+| Vitamin B6 | 0.52 mg |
+| Folate (vitamin B11) | 10 µg |
+| Vitamin B12 | 3.35 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 5.45 µg |
 | Vitamin E | 2.85 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.18 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 9.2 mg |
-| Vitamin B6 | 0.52 mg |
-| Folate (B9) | 10 µg |
-| Vitamin B12 | 3.35 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26037. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.0 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Salmon, smoked (aquaculture)"
+- 7.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Salmon, smoked (packaging fixed)"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (7)
 

@@ -8,7 +8,7 @@ Dairy product. [Wikipedia](https://en.wikipedia.org/wiki/Whipped_cream) · [Nede
 
 ## What it weighs
 
-decilitre: about 100 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cream, whipping, 37 % fat".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cream, whipping, 37 % fat"); tablespoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cream, whipping, 37 % fat").
 
 ## Diet
 
@@ -57,28 +57,29 @@ Cream, fresh, whipping (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 381 kcal |
 | Protein | 2 g |
 | Fat | 40.3 g |
 | Saturated fat | 25.23 g |
 | Carbohydrate | 2.7 g |
 | Sugars | 2.7 g |
 | Fibre | 0 g |
-| Sodium | 25 mg |
+| Salt | below 0.0625 g |
 | Calcium | 58 mg |
 | Iron | trace |
 | Magnesium | 6 mg |
 | Potassium | 86 mg |
 | Zinc | 0.2 mg |
 | Vitamin A | 440 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.17 mg |
+| Vitamin B3 (niacin) | trace |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 0.2 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0.3 µg |
 | Vitamin E | 1.32 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.17 mg |
-| Vitamin B3 | trace |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 7 µg |
-| Vitamin B12 | 0.2 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-333. A nutrient that is not listed is not known.
 

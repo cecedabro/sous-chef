@@ -37,9 +37,55 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[espresso](../ingredients/espresso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[instant coffee](../ingredients/instant-coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Choosing and keeping
+
+To evaluate the general quality of chocolate, you can judge it by a few factors. Higher quality chocolates are generally snappy in texture, even in melt, and smooth and shiny with no discoloration. As a general rule, elite cocoa makers (e.g. Hershey, Nestle) make good-but-not-excellent chocolate, and elite chocolate makers (e.g. Scharffen Berger, Ghiradelli) make good-but-not-excellent cocoa. You'll also want to make sure the characteristics of the chocolate (e.g. cacao, fat, milk, sugar contents) match your application—differences exist between brands.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chocolate), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Chocolate, plain (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 510 kcal |
+| Protein | 5 g |
+| Fat | 28 g |
+| Saturated fat | 16.8 g |
+| Carbohydrate | 63.5 g |
+| Sugars | 62.6 g |
+| Salt | below 0.015 g |
+| Calcium | 33 mg |
+| Iron | 2.3 mg |
+| Magnesium | 89 mg |
+| Potassium | 300 mg |
+| Zinc | 1.3 mg |
+| Iodine | 3 µg |
+| Selenium | 4 µg |
+| Vitamin A | 18 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Vitamin B6 | 0.03 mg |
+| Folate (vitamin B11) | 12 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.44 mg |
+| Vitamin K1 | 2.3 µg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-491. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 14.8 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Chocolate plain"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_1582](http://aims.fao.org/aos/agrovoc/c_1582) · [Britannica topic/chocolate](https://www.britannica.com/topic/chocolate) · [FoodOn 03307240](http://purl.obolibrary.org/obo/FOODON_03307240)
 
 ## Recipes (22)
 

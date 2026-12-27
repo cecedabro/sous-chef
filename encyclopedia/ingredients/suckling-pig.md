@@ -13,36 +13,36 @@ Piglet fed on its mother's milk. [Wikipedia](https://en.wikipedia.org/wiki/Suckl
 
 ## Nutrition per 100 g
 
-Pork, meat, cooked (average) (cooked; borrowed from pork).
+Pork, lean, average, raw (raw; borrowed from pork).
 
 | What | Amount |
 |---|---|
-| Protein | 29.4 g |
-| Fat | 9.89 g |
-| Saturated fat | 3.69 g |
-| Carbohydrate | 0.22 g |
+| Energy | 116 kcal |
+| Protein | 22.2 g |
+| Fat | 3.1 g |
+| Saturated fat | 1.04 g |
+| Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.12 g |
-| Calcium | 9.97 mg |
-| Iron | 0.85 mg |
-| Magnesium | 28.4 mg |
-| Potassium | 385 mg |
-| Zinc | 2.44 mg |
-| Iodine | 6.41 µg |
-| Selenium | 16.2 µg |
-| Vitamin D | 0.5 µg |
-| Vitamin E | 0.11 mg |
-| Vitamin K1 | below 0.34 µg |
-| Vitamin C | 0.25 mg |
-| Vitamin B1 | 0.78 mg |
-| Vitamin B2 | 0.14 mg |
-| Vitamin B3 | 6.73 mg |
-| Vitamin B6 | 0.36 mg |
-| Folate (B9) | 7.14 µg |
-| Vitamin B12 | 0.57 µg |
+| Salt | below 0.1425 g |
+| Calcium | 6 mg |
+| Iron | 0.75 mg |
+| Magnesium | 25 mg |
+| Potassium | 387 mg |
+| Zinc | 2.1 mg |
+| Selenium | 18 µg |
+| Vitamin A | trace |
+| Vitamin B1 (thiamin) | 0.71 mg |
+| Vitamin B2 (riboflavin) | 0.19 mg |
+| Vitamin B3 (niacin) | 8.7 mg |
+| Vitamin B6 | 0.38 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 0.5 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.4 µg |
+| Vitamin E | 0.29 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28205. A nutrient that is not listed is not known.
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-608. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

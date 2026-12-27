@@ -8,7 +8,7 @@ Fruit. Latin: *Vaccinium sect. Cyanococcus*. [Wikipedia](https://en.wikipedia.or
 
 ## What it weighs
 
-decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Blueberries, raw".
+decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Blueberries, raw").
 
 ## Diet
 
@@ -32,6 +32,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[whey powder](../ingredients/whey-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
+## Choosing and keeping
+
+Blueberries must be ripe when purchased, as they do not continue to ripen after harvesting. They should be completely blue (deep-purple blue to blue-black) with no tinge of red; reddish berries aren't ripe but can be used in cooking. Fresh blueberries should be firm, dry, plump, and smooth-skinned, with no overly soft spots. Soft, watery fruit means the berries are overripe; dehydrated, wrinkled fruit means the berries have been stored too long.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Blueberry), CC BY-SA 4.0.
+
+## Season
+
+Blueberries become available halfway through spring, with a peak in the summer. The North American blueberry harvest (responsible for most of the world's supply) runs from mid-April through early October, with peak harvest from mid-May to August. Fresh blueberries are available for nearly eight months of the year from producers across the United States and Canada, and they are typically available frozen throughout the year.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Blueberry), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 3 of 492 recipes
@@ -42,6 +54,7 @@ Blueberry, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 57.7 kcal |
 | Protein | 0.87 g |
 | Fat | 0.33 g |
 | Saturated fat | 0.028 g |
@@ -57,17 +70,23 @@ Blueberry, raw (raw; same food).
 | Iodine | 0.5 µg |
 | Selenium | trace |
 | Vitamin A | 2.67 µg |
+| Vitamin B1 (thiamin) | 0.037 mg |
+| Vitamin B2 (riboflavin) | 0.041 mg |
+| Vitamin B3 (niacin) | 0.42 mg |
+| Vitamin B6 | 0.052 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 9.7 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.57 mg |
 | Vitamin K1 | 19.3 µg |
-| Vitamin C | 9.7 mg |
-| Vitamin B1 | 0.037 mg |
-| Vitamin B2 | 0.041 mg |
-| Vitamin B3 | 0.42 mg |
-| Vitamin B6 | 0.052 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13028. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Blueberry, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (6)
 

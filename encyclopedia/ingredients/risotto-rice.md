@@ -8,7 +8,7 @@ Rice used to prepare a risotto dish. [Wikidata Q67438406](https://www.wikidata.o
 
 ## What it weighs
 
-decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Rice, arborio, risotto rice, uncooked".
+decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rice, arborio, risotto rice, uncooked").
 
 ## Diet
 
@@ -42,6 +42,7 @@ Rice, arborio, risotto rice, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 378 kcal |
 | Protein | 6.4 g |
 | Fat | 1 g |
 | Saturated fat | 0.2 g |
@@ -57,15 +58,15 @@ Rice, arborio, risotto rice, uncooked (raw; same food).
 | Iodine | 2 µg |
 | Selenium | 5 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 1.6 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 13 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 1.6 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 13 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.384. A nutrient that is not listed is not known.
 

@@ -18,6 +18,10 @@ Unleavened flatbread in Jewish cuisine; an element of the Passover festival. [Wi
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/matzo](https://www.britannica.com/topic/matzo)
+
 ## Recipes (2)
 
 - [No-Bake Matsa Cake](../../catalogue/recipes/n/no-bake-matsa-cake.md)

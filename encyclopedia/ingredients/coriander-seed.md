@@ -8,7 +8,7 @@ Dried fruit of coriander, used as a spice. [Wikidata Q20856764](https://www.wiki
 
 ## What it weighs
 
-teaspoon: about 2 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Coriander seeds".
+teaspoon: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Coriander seeds"); decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, coriander seed").
 
 ## Diet
 
@@ -54,6 +54,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Advieh](../mixes/w-advieh.md), [Ajika](../mixes/w-ajika.md), [Awaze](../mixes/w-awaze.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Berbere](../mixes/w-berbere.md), [Chaat masala](../mixes/w-chaat-masala.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Curry powder](../mixes/w-curry-powder.md), [Dhana jiru](../mixes/w-dhana-jiru.md), [Firecracker Rub](../mixes/f-firecracker-rub.md), [Harissa](../mixes/w-harissa.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Kala masala](../mixes/w-kala-masala.md), [Khmeli suneli](../mixes/w-khmeli-suneli.md), [Meat Masala](../mixes/m-meat-masala.md), [Merkén](../mixes/w-merken.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mixed spice](../mixes/w-mixed-spice.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Prime Rib Seasoning](../mixes/p-prime-rib-seasoning.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Seasoned Pepper](../mixes/s-seasoned-pepper.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sofrito](../mixes/w-sofrito.md), [Steak Rub](../mixes/s-steak-rub.md), [Svan salt](../mixes/w-svan-salt.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Thuna paha](../mixes/w-thuna-paha.md), [Xawaash](../mixes/w-xawaash.md), [Zhug](../mixes/w-zhug.md)
 
+## Choosing and keeping
+
+If the spice is bought whole in a non-dried form, it can be dried in the sun. Most commonly, however, it is bought in its dried form, either whole or ground. Store coriander in a tightly sealed container away from sunlight and heat. For maximum flavour, grind only right before use, use within 6 months, and keep for no more than 1 year.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Coriander), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 11 of 26 recipes
@@ -67,6 +73,7 @@ Coriander seeds (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 346 kcal |
 | Protein | 12.4 g |
 | Fat | 17.8 g |
 | Saturated fat | 1 g |
@@ -81,15 +88,21 @@ Coriander seeds (as-sold; same food).
 | Zinc | 4.7 mg |
 | Selenium | 26 µg |
 | Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 21 mg |
-| Vitamin B1 | 0.24 mg |
-| Vitamin B2 | 0.29 mg |
-| Vitamin B3 | 2.1 mg |
-| Folate (B9) | 0 µg |
+| Vitamin B1 (thiamin) | 0.24 mg |
+| Vitamin B2 (riboflavin) | 0.29 mg |
+| Vitamin B3 (niacin) | 2.1 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 21 mg |
+| Vitamin D | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.194. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Coriander, seed"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (152)
 

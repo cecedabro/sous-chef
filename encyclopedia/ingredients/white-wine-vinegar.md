@@ -2,6 +2,14 @@
 
 *wittewijnazijn*, sauce and condiment. Family: white wine vinegar → vinegar.
 
+## What it is
+
+Acetic acid solution made from white wine. [Wikidata Q28416697](https://www.wikidata.org/wiki/Q28416697)
+
+## What it weighs
+
+teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %"); tablespoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -27,6 +35,7 @@ Vinegar, red wine (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
+| Energy | 20.6 kcal |
 | Protein | 0.25 g |
 | Fat | 0 g |
 | Carbohydrate | trace |
@@ -40,15 +49,15 @@ Vinegar, red wine (as-sold; the closest food in the table).
 | Zinc | 0.08 mg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.75 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.015 mg |
+| Folate (vitamin B11) | below 5 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | below 0.08 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.015 mg |
-| Folate (B9) | below 5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11220. A nutrient that is not listed is not known.
 

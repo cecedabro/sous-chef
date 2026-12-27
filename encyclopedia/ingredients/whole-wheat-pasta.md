@@ -2,6 +2,10 @@
 
 *volkorenpasta*, grain, pasta and bread. Family: whole wheat pasta → pasta.
 
+## What it weighs
+
+decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pasta, plain, uncooked").
+
 ## Safety
 
 - allergen: contains gluten
@@ -13,36 +17,35 @@
 
 ## Nutrition per 100 g
 
-Pasta, plain, uncooked (raw; borrowed from pasta).
+Pasta, whole-wheat, dry (Includes foods for USDA's Food Distribution Program) (dried; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 11.9 g |
-| Fat | 1.3 g |
-| Saturated fat | 0.1 g |
-| Carbohydrate | 69.8 g |
-| Sugars | 0.5 g |
-| Fibre | 4 g |
-| Salt | 0 g |
-| Calcium | 25 mg |
-| Iron | 1 mg |
-| Magnesium | 52 mg |
-| Potassium | 208 mg |
-| Zinc | 1.4 mg |
-| Iodine | 0.6 µg |
-| Selenium | 6 µg |
-| Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.22 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 2.8 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 16 µg |
+| Energy | 352 kcal |
+| Protein | 13.87 g |
+| Fat | 2.93 g |
+| Saturated fat | 0.428 g |
+| Carbohydrate | below 64.17 g |
+| Sugars | 2.74 g |
+| Fibre | 9.2 g |
+| Salt | below 0.015 g |
+| Calcium | 29 mg |
+| Iron | 3.62 mg |
+| Magnesium | 128 mg |
+| Potassium | 434 mg |
+| Zinc | 2.97 mg |
+| Selenium | 77.6 µg |
+| Vitamin B1 (thiamin) | 0.407 mg |
+| Vitamin B2 (riboflavin) | 0.218 mg |
+| Vitamin B3 (niacin) | 8.691 mg |
+| Vitamin B6 | 0.283 mg |
+| Folate (vitamin B11) | 69 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.46 mg |
+| Vitamin K1 | 1.4 µg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.016. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169738. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

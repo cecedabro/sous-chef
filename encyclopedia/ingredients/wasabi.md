@@ -8,7 +8,7 @@ Species of edible plant. Latin: *Eutrema japonicum*. [Wikipedia](https://en.wiki
 
 ## What it weighs
 
-piece: about 170 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Wasabi, root, raw".
+piece: about 170 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wasabi, root, raw").
 
 ## Diet
 
@@ -31,12 +31,17 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[tuna](../ingredients/tuna.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
+## Instead of it
+
+- **[horseradish](../ingredients/horseradish.md)**: "Horseradish is often colored green and used as a substitute for wasabi." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Horseradish))
+
 ## Nutrition per 100 g
 
 Wasabi, root, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 103 kcal |
 | Protein | 4.8 g |
 | Fat | 0.6 g |
 | Saturated fat | 0.1 g |
@@ -50,16 +55,20 @@ Wasabi, root, raw (raw; same food).
 | Zinc | 1.6 mg |
 | Iodine | 1 µg |
 | Vitamin A | 3 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 42 mg |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 0.7 mg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 0.7 mg |
 | Vitamin B6 | 0.27 mg |
-| Folate (B9) | 18 µg |
+| Folate (vitamin B11) | 18 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 42 mg |
+| Vitamin D | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.192. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 5375216](https://www.gbif.org/species/5375216) · [NCBI taxonomy 75806](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=75806) · [World Flora Online wfo-0000683668](https://www.worldfloraonline.org/taxon/wfo-0000683668)
 
 ## Recipes (3)
 

@@ -2,9 +2,13 @@
 
 *amandelmeel*, grain, pasta and bread. 
 
+## What it is
+
+Ground almonds. [Wikipedia](https://en.wikipedia.org/wiki/Almond_meal) · [Wikidata Q4733897](https://www.wikidata.org/wiki/Q4733897)
+
 ## What it weighs
 
-decilitre: about 50 g, tablespoon: about 5 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Almond flour".
+decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Almond flour"); tablespoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Almond flour").
 
 ## Diet
 
@@ -41,6 +45,7 @@ Almond flour (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 603 kcal |
 | Protein | 22.4 g |
 | Fat | 53.1 g |
 | Saturated fat | 4.2 g |
@@ -56,15 +61,15 @@ Almond flour (as-sold; same food).
 | Iodine | 0 µg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.21 mg |
+| Vitamin B2 (riboflavin) | 0.78 mg |
+| Vitamin B3 (niacin) | 3.1 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 34 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 25.5 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.21 mg |
-| Vitamin B2 | 0.78 mg |
-| Vitamin B3 | 3.1 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 34 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.420. A nutrient that is not listed is not known.
 

@@ -10,12 +10,24 @@ Type of food. [Wikipedia](https://en.wikipedia.org/wiki/Cheese_curd) · [Wikidat
 
 - allergen: contains milk
 
+## Choosing and keeping
+
+The curds may be stored at room temperature for a day. If storing for several days, the curds should be kept in the fridge. As noted, their squeak will disappear by several days post-manufacture. They are best eaten as fresh as possible.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cheese_Curds), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[colby](../ingredients/colby.md)**: "Colby and Monterey Jack can also work." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cheese_Curds))
+- **[monterey jack](../ingredients/monterey-jack.md)**: "Colby and Monterey Jack can also work." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cheese_Curds))
+
 ## Nutrition per 100 g
 
 Cheese (average) (as-sold; borrowed from cheese).
 
 | What | Amount |
 |---|---|
+| Energy | 324 kcal |
 | Protein | 21.1 g |
 | Fat | 26.3 g |
 | Saturated fat | 18 g |
@@ -30,14 +42,14 @@ Cheese (average) (as-sold; borrowed from cheese).
 | Zinc | 2.63 mg |
 | Iodine | 24 µg |
 | Selenium | 7.44 µg |
+| Vitamin B1 (thiamin) | 0.032 mg |
+| Vitamin B2 (riboflavin) | 0.43 mg |
+| Vitamin B3 (niacin) | 1.56 mg |
+| Vitamin B6 | 0.14 mg |
+| Folate (vitamin B11) | 53.7 µg |
+| Vitamin B12 | 1.32 µg |
 | Vitamin D | 0.35 µg |
 | Vitamin E | 0.55 mg |
-| Vitamin B1 | 0.032 mg |
-| Vitamin B2 | 0.43 mg |
-| Vitamin B3 | 1.56 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (B9) | 53.7 µg |
-| Vitamin B12 | 1.32 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12999. A nutrient that is not listed is not known.
 

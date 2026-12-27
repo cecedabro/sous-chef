@@ -21,6 +21,7 @@ Beef, flank steak, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 133 kcal |
 | Protein | 20.4 g |
 | Fat | 5.67 g |
 | Saturated fat | 2.2 g |
@@ -35,17 +36,23 @@ Beef, flank steak, raw (raw; same food).
 | Zinc | 6.8 mg |
 | Selenium | 11 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.066 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 4.17 mg |
+| Vitamin B6 | 0.26 mg |
+| Folate (vitamin B11) | 11 µg |
+| Vitamin B12 | 3.12 µg |
+| Vitamin C | 0 mg |
 | Vitamin E | 0.31 mg |
 | Vitamin K1 | 1.2 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.066 mg |
-| Vitamin B2 | 0.1 mg |
-| Vitamin B3 | 4.17 mg |
-| Vitamin B6 | 0.26 mg |
-| Folate (B9) | 11 µg |
-| Vitamin B12 | 3.12 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6212. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 28.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beef, flank steak, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (4)
 

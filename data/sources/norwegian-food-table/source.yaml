@@ -9,6 +9,10 @@ gives: Nutrition of 2,121 foods per 100 g, and what a piece, a clove, a slice or
 limits: >
   Foods as sold in Norway. A missing amount means not known, never zero. A piece is a typical one; yours differs. We do not use its "portion",
   because that is what one person eats and not the weight of a thing. The file is the original from the public API, only compressed with gzip.
+version: "2026"
+fetch:
+  - {file: foods.json.gz, url: "https://www.matvaretabellen.no/api/en/foods.json", gzip: true}
+  - {file: nutrients.json, url: "https://www.matvaretabellen.no/api/en/nutrients.json"}
 files:
   foods.json.gz: 593c7253cf0e2f303e345c3f3f4a4be3ee08b8eb9cc3f812fac374e6803ebc43
   nutrients.json: 15a95f0ebd0682daa293685203dad9aaa28b07df4e9b943ca03269161fbefd91

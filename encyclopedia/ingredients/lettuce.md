@@ -8,7 +8,7 @@ Species of plant in the family Asteraceae. Latin: *Lactuca sativa*. [Wikipedia](
 
 ## What it weighs
 
-decilitre: about 25 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Lettuce leaves, Norwegian, raw".
+decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lettuce leaves, Norwegian, raw"); decilitre shredded: about 15.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, green leaf, raw").
 
 ## Diet
 
@@ -58,6 +58,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [cabbage](../ingredients/cabbage.md) + [cucumber](../ingredients/cucumber.md) + [lettuce](../ingredients/lettuce.md): 3 recipes
 - [cabbage](../ingredients/cabbage.md) + [lettuce](../ingredients/lettuce.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
+## Choosing and keeping
+
+When selecting lettuces of any variety, look for crisp leaves that have no sign of wilting, drying, yellowing, bruising, rot, or insect damage. Head lettuce should be dense and seem heavy. Boxed greens should be examined to check for excess moisture or poor quality leaves at the bottom.
+
+Lettuce should be stored, unwashed and uncut, in the refrigerator. They should be wrapped in plastic or damp towels to prevent wilting, but excess moisture will speed rot. Head lettuce generally keeps better than leaf lettuce, which is more vulnerable to damage. The cooler the temperature, the longer the shelf life, but freezing will damage lettuce leaves and is not recommended.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lettuce), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 3 of 52 recipes
@@ -69,6 +77,7 @@ Lettuce, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 14.7 kcal |
 | Protein | 1.35 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.022 g |
@@ -84,17 +93,28 @@ Lettuce, raw (raw; same food).
 | Iodine | 1.22 µg |
 | Selenium | 2.33 µg |
 | Vitamin A | 303 µg |
+| Vitamin B1 (thiamin) | 0.064 mg |
+| Vitamin B2 (riboflavin) | 0.073 mg |
+| Vitamin B3 (niacin) | 0.35 mg |
+| Vitamin B6 | 0.091 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 5.53 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.18 mg |
 | Vitamin K1 | 123 µg |
-| Vitamin C | 5.53 mg |
-| Vitamin B1 | 0.064 mg |
-| Vitamin B2 | 0.073 mg |
-| Vitamin B3 | 0.35 mg |
-| Vitamin B6 | 0.091 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20031. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Lettuce"
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Lettuce, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/lettuce](https://www.britannica.com/plant/lettuce) · [GBIF 7403263](https://www.gbif.org/species/7403263) · [NCBI taxonomy 4236](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4236) · [Plants For A Future Lactuca sativa](https://pfaf.org/user/Plant.aspx?LatinName=Lactuca%20sativa) · [World Flora Online wfo-0000128816](https://www.worldfloraonline.org/taxon/wfo-0000128816)
 
 ## Recipes (33)
 

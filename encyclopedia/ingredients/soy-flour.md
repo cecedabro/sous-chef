@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-tablespoon: about 9 g, decilitre: about 45 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Soy flour".
+tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Soy flour"); decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Soy flour").
 
 ## Diet
 
@@ -35,6 +35,7 @@ Soy flour (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 450 kcal |
 | Protein | 34.3 g |
 | Fat | 22.4 g |
 | Saturated fat | 2.7 g |
@@ -50,15 +51,15 @@ Soy flour (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 7 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.38 mg |
+| Vitamin B2 (riboflavin) | 0.26 mg |
+| Vitamin B3 (niacin) | 1.9 mg |
+| Vitamin B6 | 0.4 mg |
+| Folate (vitamin B11) | 245 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 4.3 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.38 mg |
-| Vitamin B2 | 0.26 mg |
-| Vitamin B3 | 1.9 mg |
-| Vitamin B6 | 0.4 mg |
-| Folate (B9) | 245 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.087. A nutrient that is not listed is not known.
 

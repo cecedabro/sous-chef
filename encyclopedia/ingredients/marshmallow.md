@@ -8,7 +8,7 @@ Sugar-based confection. [Wikipedia](https://en.wikipedia.org/wiki/Marshmallow) �
 
 ## What it weighs
 
-piece: about 7 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Marshmallows".
+piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Marshmallows").
 
 ## Taste
 
@@ -36,12 +36,19 @@ piece: about 7 g. Source: [Norwegian table](../../data/sources/norwegian-food-ta
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
+## Choosing and keeping
+
+Marshmallows can have a long shelf life when properly stored. Exposure to the environment can cause marshmallows to dry out and become stale or melt together into a sticky clump. These marshmallows are still edible, but to preserve their original texture they should be kept in airtight packaging. If you find yourself with hardened stale marshmallows, try putting them in a ziplock bag with some slices of bread to gently soften.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Marshmallow), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Marshmallow (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 336 kcal |
 | Protein | 3.31 g |
 | Fat | 0.081 g |
 | Saturated fat | 1.3e-05 g |
@@ -55,18 +62,28 @@ Marshmallow (as-sold; same food).
 | Potassium | 5 mg |
 | Zinc | 0.04 mg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.001 mg |
+| Vitamin B2 (riboflavin) | 0.001 mg |
+| Vitamin B3 (niacin) | 0.078 mg |
+| Vitamin B6 | 0.003 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.001 mg |
-| Vitamin B2 | 0.001 mg |
-| Vitamin B3 | 0.078 mg |
-| Vitamin B6 | 0.003 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31050. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Candies, marshmallows"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/marshmallow](https://www.britannica.com/topic/marshmallow)
 
 ## Recipes (15)
 

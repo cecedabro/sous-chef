@@ -6,6 +6,10 @@
 
 Any fat that is solid at room temperature and used to make crumbly pastry and other food products. [Wikipedia](https://en.wikipedia.org/wiki/Shortening) · [Wikidata Q1194601](https://www.wikidata.org/wiki/Q1194601)
 
+## What it weighs
+
+decilitre: about 86.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Shortening, household, soybean (partially hydrogenated)-cottonseed (partially hydrogenated)").
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -31,13 +35,51 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[rice milk](../ingredients/rice-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[truffle](../ingredients/truffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Instead of it
+
+- **[lard](../ingredients/lard.md)**: "Lard can often be substituted for butter and shortening." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Lard))
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 19 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Shortening, household, soybean (partially hydrogenated)-cottonseed (partially hydrogenated) (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 884 kcal |
+| Protein | 0 g |
+| Fat | 100 g |
+| Saturated fat | 25 g |
+| Carbohydrate | below 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | below 0 g |
+| Calcium | 0 mg |
+| Iron | 0 mg |
+| Magnesium | 0 mg |
+| Potassium | 0 mg |
+| Zinc | 0 mg |
+| Selenium | 0 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 6.13 mg |
+| Vitamin K1 | 43 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171011. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/shortening](https://www.britannica.com/topic/shortening)
 
 ## Recipes (61)
 

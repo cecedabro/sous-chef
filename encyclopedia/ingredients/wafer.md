@@ -23,7 +23,41 @@ Thin, crispy type of biscuit. [Wikipedia](https://en.wikipedia.org/wiki/Wafer) �
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Wafers plain (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 400 kcal |
+| Protein | 8.8 g |
+| Fat | 4.9 g |
+| Saturated fat | 2.9 g |
+| Carbohydrate | 75.8 g |
+| Sugars | 1.6 g |
+| Fibre | 6.7 g |
+| Salt | 0.9 g |
+| Calcium | 24 mg |
+| Iron | 1 mg |
+| Magnesium | 30 mg |
+| Potassium | 230 mg |
+| Zinc | 0.9 mg |
+| Iodine | 2 µg |
+| Selenium | 4 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.23 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.75 mg |
+| Vitamin B6 | 0.08 mg |
+| Folate (vitamin B11) | 18.4 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.7 mg |
+
+Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 1633. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/wafer](https://www.britannica.com/topic/wafer)
 
 ## Recipes (1)
 

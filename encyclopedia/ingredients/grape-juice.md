@@ -8,7 +8,7 @@ Juice made from grapes. [Wikipedia](https://en.wikipedia.org/wiki/Grape_juice) �
 
 ## What it weighs
 
-decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Grape juice".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Grape juice").
 
 ## Diet
 
@@ -26,6 +26,7 @@ Grape juice (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 66 kcal |
 | Protein | 0.3 g |
 | Fat | 0.1 g |
 | Saturated fat | 0 g |
@@ -41,17 +42,27 @@ Grape juice (as-sold; same food).
 | Iodine | 0.1 µg |
 | Selenium | 1 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.728. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.4 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Juice, grape"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_25533](http://aims.fao.org/aos/agrovoc/c_25533)
 
 ## Recipes (1)
 

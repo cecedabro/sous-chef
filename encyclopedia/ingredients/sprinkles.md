@@ -19,6 +19,7 @@ Rainbow sprinkles (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 389 kcal |
 | Protein | 1.16 g |
 | Fat | 0.15 g |
 | Saturated fat | 0.01 g |

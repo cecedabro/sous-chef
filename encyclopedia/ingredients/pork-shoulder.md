@@ -2,6 +2,10 @@
 
 *varkensschouder*, meat. Family: pork shoulder → pork.
 
+## What it is
+
+Body part of pigs. [Wikidata Q2255700](https://www.wikidata.org/wiki/Q2255700)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -39,6 +43,7 @@ Pork, shoulder, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 178 kcal |
 | Protein | 18.9 g |
 | Fat | 11.2 g |
 | Saturated fat | 4.41 g |
@@ -54,18 +59,24 @@ Pork, shoulder, raw (raw; same food).
 | Iodine | 1 µg |
 | Selenium | 9.25 µg |
 | Vitamin A | 3.5 µg |
+| Vitamin B1 (thiamin) | 0.84 mg |
+| Vitamin B2 (riboflavin) | 0.24 mg |
+| Vitamin B3 (niacin) | 4.18 mg |
+| Vitamin B6 | 0.42 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 0.49 µg |
+| Vitamin C | 0.7 mg |
 | Vitamin D | 1.25 µg |
 | Vitamin E | 0.2 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0.7 mg |
-| Vitamin B1 | 0.84 mg |
-| Vitamin B2 | 0.24 mg |
-| Vitamin B3 | 4.18 mg |
-| Vitamin B6 | 0.42 mg |
-| Folate (B9) | 5 µg |
-| Vitamin B12 | 0.49 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28001. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pork, shoulder, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (7)
 

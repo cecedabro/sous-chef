@@ -14,5 +14,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[AGROVOC c_7501](http://aims.fao.org/aos/agrovoc/c_7501)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

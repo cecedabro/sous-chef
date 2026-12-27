@@ -47,6 +47,7 @@ Wheat flour, self-raising (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 350 kcal |
 | Protein | 9.12 g |
 | Fat | 1 g |
 | Saturated fat | 0.5 g |
@@ -55,6 +56,16 @@ Wheat flour, self-raising (as-sold; same food).
 | Fibre | 2.5 g |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9437. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Wheat flour, self-raising"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/self-rising-flour](https://www.britannica.com/topic/self-rising-flour)
 
 ## Recipes (46)
 

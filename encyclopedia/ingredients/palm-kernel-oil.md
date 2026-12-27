@@ -14,5 +14,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[AGROVOC c_5515](http://aims.fao.org/aos/agrovoc/c_5515) · [Britannica topic/palm-kernel-oil](https://www.britannica.com/topic/palm-kernel-oil)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

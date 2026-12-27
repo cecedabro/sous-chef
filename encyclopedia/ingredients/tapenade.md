@@ -16,6 +16,7 @@ Tapenade (puree of capers, black olives, anchovy and herbs) (as-sold; same food)
 
 | What | Amount |
 |---|---|
+| Energy | 229 kcal |
 | Protein | 1.93 g |
 | Fat | 21.9 g |
 | Saturated fat | 5.44 g |
@@ -31,17 +32,23 @@ Tapenade (puree of capers, black olives, anchovy and herbs) (as-sold; same food)
 | Iodine | 4.5 µg |
 | Selenium | 2.2 µg |
 | Vitamin A | 13.5 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.09 mg |
+| Vitamin B3 (niacin) | 1.1 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1.05 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 4.49 mg |
-| Vitamin C | 1.05 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0.09 mg |
-| Vitamin B3 | 1.1 mg |
-| Vitamin B6 | 0.02 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11043. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tapenade (a puree of capers, pitted black olives, anchovy and herbs, with olive oil and lemon juice"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

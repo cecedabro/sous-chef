@@ -18,12 +18,13 @@ Mint sauce (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 101 kcal |
 | Protein | 1.6 g |
 | Fat | trace |
 | Saturated fat | trace |
 | Carbohydrate | 21.5 g |
 | Sugars | 21.5 g |
-| Sodium | 480 mg |
+| Salt | below 1.2 g |
 | Calcium | 120 mg |
 | Iron | 7.4 mg |
 | Magnesium | 46 mg |
@@ -32,15 +33,15 @@ Mint sauce (as-sold; same food).
 | Iodine | trace |
 | Selenium | trace |
 | Vitamin A | trace |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | trace |
+| Vitamin B6 | trace |
+| Folate (vitamin B11) | trace |
+| Vitamin B12 | 0 µg |
+| Vitamin C | trace |
 | Vitamin D | 0 µg |
 | Vitamin E | trace |
-| Vitamin C | trace |
-| Vitamin B1 | trace |
-| Vitamin B2 | trace |
-| Vitamin B3 | trace |
-| Vitamin B6 | trace |
-| Folate (B9) | trace |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-707. A nutrient that is not listed is not known.
 

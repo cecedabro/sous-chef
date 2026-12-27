@@ -17,6 +17,7 @@ Pork, ham escalope, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 129 kcal |
 | Protein | 21.5 g |
 | Fat | 4.76 g |
 | Saturated fat | 1.97 g |
@@ -31,18 +32,24 @@ Pork, ham escalope, raw (raw; same food).
 | Zinc | 1.66 mg |
 | Selenium | below 40 µg |
 | Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | 0.82 mg |
+| Vitamin B2 (riboflavin) | 0.18 mg |
+| Vitamin B3 (niacin) | 6.39 mg |
+| Vitamin B6 | 0.51 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0.28 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.3 µg |
 | Vitamin E | 0.16 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.82 mg |
-| Vitamin B2 | 0.18 mg |
-| Vitamin B3 | 6.39 mg |
-| Vitamin B6 | 0.51 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0.28 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28460. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pork, ham escalope, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

@@ -6,6 +6,10 @@
 
 Type of bread made with various proportions of flour from rye grain. [Wikipedia](https://en.wikipedia.org/wiki/Rye_bread) · [Nederlands](https://nl.wikipedia.org/wiki/Roggebrood) · [Wikidata Q3893120](https://www.wikidata.org/wiki/Q3893120)
 
+## What it weighs
+
+slice: about 29 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bread, wheat").
+
 ## Diet
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -29,35 +33,47 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Nutrition per 100 g
 
-Bread (average) (as-sold; borrowed from bread).
+Bread, rye (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 8.18 g |
-| Fat | 1.36 g |
-| Saturated fat | 0.34 g |
-| Carbohydrate | 55 g |
-| Sugars | 2.38 g |
-| Fibre | 3.86 g |
-| Salt | 1.25 g |
-| Calcium | 26.4 mg |
-| Iron | 1.25 mg |
-| Magnesium | 27 mg |
-| Potassium | 163 mg |
-| Zinc | 0.71 mg |
-| Iodine | 3.18 µg |
-| Selenium | 9.82 µg |
-| Vitamin A | 0.36 µg |
-| Vitamin D | 0.25 µg |
-| Vitamin E | 0.25 mg |
-| Vitamin K1 | 0.51 µg |
-| Vitamin C | 0.3 mg |
-| Vitamin B1 | 0.094 mg |
-| Vitamin B2 | 0.0089 mg |
-| Vitamin B3 | 0.57 mg |
-| Vitamin B6 | 0.017 mg |
+| Energy | 259 kcal |
+| Protein | 8.5 g |
+| Fat | 3.3 g |
+| Saturated fat | 0.626 g |
+| Carbohydrate | below 42.5 g |
+| Sugars | 3.85 g |
+| Fibre | 5.8 g |
+| Salt | below 1.5075 g |
+| Calcium | 73 mg |
+| Iron | 2.83 mg |
+| Magnesium | 40 mg |
+| Potassium | 166 mg |
+| Zinc | 1.14 mg |
+| Selenium | 30.9 µg |
+| Vitamin A | below 0.8 µg |
+| Vitamin B1 (thiamin) | 0.434 mg |
+| Vitamin B2 (riboflavin) | 0.335 mg |
+| Vitamin B3 (niacin) | 3.805 mg |
+| Vitamin B6 | 0.075 mg |
+| Folate (vitamin B11) | 110 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.4 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.33 mg |
+| Vitamin K1 | 1.2 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7000. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172684. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.1 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Bread, rye"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/rye-bread](https://www.britannica.com/topic/rye-bread)
 
 ## Recipes (3)
 

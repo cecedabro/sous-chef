@@ -9,6 +9,9 @@ gives: Scores from 0 to 100 for sweet, sour, bitter, umami, salt and fat of 627 
 limits: >
   Not in it: pure salt and sugar, garlic, herbs and most spices. One brand and one way of preparing per food.
   Reference foods were scored on their main taste only. Scores cannot be averaged by weight, see docs/07-sandbox.md.
+version: "4"
+fetch:
+  by hand: DANS asks you to agree to the terms on its page first, so a script may not do it. Version 4 is from 2020.
 files:
   database.csv: 2970765b4f90667650d4c92a795c323b7d0a2a5fc91a6c92be7738dafce924ae
   codebook.csv: cc955d5b5632bc45b2e6a86fb70a8d67b6b031aafe6268a4d4fe89c6abc410ad

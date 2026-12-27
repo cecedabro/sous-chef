@@ -8,7 +8,7 @@ A sort of clarified butter. [Wikipedia](https://en.wikipedia.org/wiki/Ghee) · [
 
 ## What it weighs
 
-tablespoon: about 10 g, decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Ghee".
+tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ghee"); decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ghee").
 
 ## Diet
 
@@ -59,6 +59,7 @@ Butter oil or concentrated butter (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 900 kcal |
 | Protein | 0.28 g |
 | Fat | 99.9 g |
 | Saturated fat | 61.9 g |
@@ -72,18 +73,28 @@ Butter oil or concentrated butter (as-sold; same food).
 | Potassium | 0.002 mg |
 | Zinc | 0.01 mg |
 | Vitamin A | 840 µg |
+| Vitamin B1 (thiamin) | 0.001 mg |
+| Vitamin B2 (riboflavin) | 0.005 mg |
+| Vitamin B3 (niacin) | 0.003 mg |
+| Vitamin B6 | 0.001 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0.01 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 1.8 µg |
 | Vitamin E | 2.8 mg |
 | Vitamin K1 | 8.6 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.001 mg |
-| Vitamin B2 | 0.005 mg |
-| Vitamin B3 | 0.003 mg |
-| Vitamin B6 | 0.001 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0.01 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 16401. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 7.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Butter oil or concentrated butter"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/ghee](https://www.britannica.com/topic/ghee)
 
 ## Recipes (65)
 

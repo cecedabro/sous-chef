@@ -8,7 +8,7 @@ Spice used in the kitchen. [Wikipedia](https://en.wikipedia.org/wiki/Cardamom) �
 
 ## What it weighs
 
-teaspoon: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cardamom, ground".
+teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cardamom, ground"); decilitre ground: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, cardamom").
 
 ## Diet
 
@@ -54,6 +54,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Advieh](../mixes/w-advieh.md), [Awaze](../mixes/w-awaze.md), [Baharat](../mixes/w-baharat.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Garam masala](../mixes/w-garam-masala.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Meat Masala](../mixes/m-meat-masala.md), [Mitmita](../mixes/w-mitmita.md), [Mixed spice](../mixes/w-mixed-spice.md), [Mulling spices](../mixes/w-mulling-spices.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Thuna paha](../mixes/w-thuna-paha.md), [Xawaash](../mixes/w-xawaash.md), [Zhug](../mixes/w-zhug.md)
 
+## Choosing and keeping
+
+Whole pods or seeds are preferred, as the aroma and flavor are preserved for longer—grind as close to use as possible. If purchasing seeds, they should be dark in color and just a little sticky. As with all spices, keep cardamom in an airtight container at ambient temperature, away from light, heat, and moisture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cardamom), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 32 of 179 recipes
@@ -65,6 +71,7 @@ Cardamom, ground (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 321 kcal |
 | Protein | 10.8 g |
 | Fat | 6.7 g |
 | Saturated fat | 0.7 g |
@@ -79,15 +86,25 @@ Cardamom, ground (as-sold; same food).
 | Zinc | 7.5 mg |
 | Iodine | 0.5 µg |
 | Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 21 mg |
-| Vitamin B1 | 0.2 mg |
-| Vitamin B2 | 0.18 mg |
-| Vitamin B3 | 1.1 mg |
+| Vitamin B1 (thiamin) | 0.2 mg |
+| Vitamin B2 (riboflavin) | 0.18 mg |
+| Vitamin B3 (niacin) | 1.1 mg |
 | Vitamin B6 | 0.23 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 21 mg |
+| Vitamin D | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.157. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cardamom, powder"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/cardamom](https://www.britannica.com/topic/cardamom)
 
 ## Recipes (71)
 

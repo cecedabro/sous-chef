@@ -25,13 +25,14 @@ Onions, fried in sunflower oil (cooked; the closest food in the table).
 
 | What | Amount |
 |---|---|
+| Energy | 95 kcal |
 | Protein | 1.2 g |
 | Fat | 5.3 g |
 | Saturated fat | 0.62 g |
 | Carbohydrate | 11.2 g |
 | Sugars | 8.6 g |
 | Fibre | 3 g |
-| Sodium | 4 mg |
+| Salt | below 0.01 g |
 | Calcium | 41 mg |
 | Iron | 0.42 mg |
 | Magnesium | 11 mg |
@@ -40,15 +41,15 @@ Onions, fried in sunflower oil (cooked; the closest food in the table).
 | Iodine | 2 µg |
 | Selenium | trace |
 | Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 3 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 2.85 mg |
-| Vitamin C | 3 mg |
-| Vitamin B1 | 0.12 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 0.4 mg |
-| Vitamin B6 | 0.1 mg |
-| Folate (B9) | 7 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-501. A nutrient that is not listed is not known.
 

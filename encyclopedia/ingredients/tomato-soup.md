@@ -24,13 +24,14 @@ Soup, tomato, carton, chilled (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 37 kcal |
 | Protein | 0.9 g |
 | Fat | 1.9 g |
 | Saturated fat | 0.86 g |
 | Carbohydrate | 4.3 g |
 | Sugars | 3.3 g |
 | Fibre | 1.4 g |
-| Sodium | 198 mg |
+| Salt | below 0.495 g |
 | Calcium | 17 mg |
 | Iron | 0.31 mg |
 | Magnesium | 9 mg |
@@ -39,15 +40,15 @@ Soup, tomato, carton, chilled (as-sold; same food).
 | Iodine | trace |
 | Selenium | trace |
 | Vitamin A | 72 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.6 mg |
+| Vitamin B6 | 0.06 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | trace |
+| Vitamin C | trace |
 | Vitamin D | trace |
 | Vitamin E | 1.1 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 0.6 mg |
-| Vitamin B6 | 0.06 mg |
-| Folate (B9) | 4 µg |
-| Vitamin B12 | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-636. A nutrient that is not listed is not known.
 

@@ -6,6 +6,10 @@
 
 Flavoring sauce used as a marinade, basting or topping for meat. [Wikipedia](https://en.wikipedia.org/wiki/Barbecue_sauce) · [Nederlands](https://nl.wikipedia.org/wiki/Barbecuesaus) · [Wikidata Q807791](https://www.wikidata.org/wiki/Q807791)
 
+## What it weighs
+
+decilitre: about 113 g ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), "Barbecue sauce").
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -45,6 +49,7 @@ Barbecue sauce, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 136 kcal |
 | Protein | 0.56 g |
 | Fat | 0.6 g |
 | Saturated fat | 0.1 g |
@@ -60,18 +65,24 @@ Barbecue sauce, prepacked (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 7.26 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 0.53 mg |
+| Vitamin B6 | 0.043 mg |
+| Folate (vitamin B11) | 9.28 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 1.17 mg |
 | Vitamin K1 | 1.62 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 0.53 mg |
-| Vitamin B6 | 0.043 mg |
-| Folate (B9) | 9.28 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11100. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Barbecue sauce, prepacked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (15)
 

@@ -6,6 +6,10 @@
 
 Variety of onion that is not pungent, due to low sulfur content and high water content when compared to other onion varieties. [Wikipedia](https://en.wikipedia.org/wiki/Sweet_onion) · [Wikidata Q3496785](https://www.wikidata.org/wiki/Q3496785)
 
+## What it weighs
+
+piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Onion, Norwegian, raw"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Onion, Norwegian, raw"); decilitre chopped: about 67.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Onions, raw"); decilitre sliced: about 48.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Onions, raw"); piece large: about 150 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Onions, raw"); piece small: about 70 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Onions, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -16,36 +20,34 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Onion, raw (raw; the closest food in the table).
+Onions, sweet, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.1 g |
-| Fat | 0.62 g |
-| Saturated fat | 0.2 g |
-| Carbohydrate | 6.25 g |
-| Sugars | 4.8 g |
-| Fibre | 1.7 g |
-| Salt | 0.098 g |
-| Calcium | 25 mg |
-| Iron | 0.00019 mg |
+| Energy | 32 kcal |
+| Protein | 0.8 g |
+| Fat | 0.08 g |
+| Carbohydrate | below 6.65 g |
+| Sugars | 5.02 g |
+| Fibre | 0.9 g |
+| Salt | below 0.02 g |
+| Calcium | 20 mg |
+| Iron | 0.26 mg |
 | Magnesium | 9 mg |
-| Potassium | 190 mg |
-| Zinc | 0.23 mg |
-| Iodine | below 10 µg |
-| Selenium | 2.3 µg |
-| Vitamin A | 2.08 µg |
+| Potassium | 119 mg |
+| Zinc | 0.13 mg |
+| Selenium | 0.5 µg |
+| Vitamin B1 (thiamin) | 0.041 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.133 mg |
+| Vitamin B6 | 0.13 mg |
+| Folate (vitamin B11) | 23 µg |
+| Vitamin C | 4.8 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.02 mg |
-| Vitamin K1 | 0.35 µg |
-| Vitamin C | 3.9 mg |
-| Vitamin B1 | below 0.05 mg |
-| Vitamin B2 | below 0.05 mg |
-| Vitamin B3 | below 0.05 mg |
-| Vitamin B6 | 0.1 mg |
-| Vitamin B12 | 0 µg |
+| Vitamin K1 | 0.3 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20034. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170008. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

@@ -40,6 +40,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Curry paste](../mixes/w-curry-paste.md), [Kroeung](../mixes/w-kroeung.md), [Powder-douce](../mixes/w-powder-douce.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Sambal](../mixes/w-sambal.md)
 
+## Choosing and keeping
+
+When selecting fresh galangal, look for firm roots with taut skin. Avoid wrinkled or shriveled roots, as well as anything moldy. A little bit of dirt is okay. Store the roots in the fridge for approximately one week. If you want to freeze it for longer storage, peel and cut it into slices first.
+
+Dried galangal should be stored in an airtight container at room temperature away from light, heat, and moisture. The powder will lose its flavor more rapidly than dried slices.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Galangal), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indonesian](../cuisines/indonesian.md): in 3 of 26 recipes

@@ -21,6 +21,7 @@ Reindeer, meat, smoked (smoked; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 125 kcal |
 | Protein | 24.7 g |
 | Fat | 3 g |
 | Saturated fat | 1.2 g |
@@ -36,17 +37,21 @@ Reindeer, meat, smoked (smoked; same food).
 | Iodine | 6 µg |
 | Selenium | 22 µg |
 | Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.32 mg |
+| Vitamin B2 (riboflavin) | 0.79 mg |
+| Vitamin B3 (niacin) | 8.4 mg |
+| Vitamin B6 | 0.44 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 3.4 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.7 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.32 mg |
-| Vitamin B2 | 0.79 mg |
-| Vitamin B3 | 8.4 mg |
-| Vitamin B6 | 0.44 mg |
-| Folate (B9) | 5 µg |
-| Vitamin B12 | 3.4 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.260. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/reindeer](https://www.britannica.com/animal/reindeer) · [GBIF 5220114](https://www.gbif.org/species/5220114) · [NCBI taxonomy 9870](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9870)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

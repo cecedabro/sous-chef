@@ -1,3 +1,13 @@
-{% extends 'base.html' %}{% block title %}Me{% endblock %}{% block main %}<h1>Me</h1><p class="soft">Stays in your own kitchen database. It is never in git.</p><form method="post"><h2>I must not have</h2><div class="grid">{% for a in allergens %}<label class="row"><input type="checkbox" name="allergy" value="{{ a }}"{{ ' checked' if a in mine }}> {{ a }}</label>{% endfor %}</div><p class="warn">This list is our own draft and not complete. Always read the label.</p>
+{% extends 'base.html' %}{% from 'parts.html' import pic with context %}{% block title %}Me{% endblock %}
+{% block main %}
+<h1>Me</h1><p class="soft">This stays in your own kitchen database, on your own server.</p>
+<form method="post">
+<h2>Pictures</h2><div class="look-pick">{% for id, name in looks.items() %}<label><input type="radio" name="look" value="{{ id }}"{{ ' checked' if id == look }}><span class="pic">{% if sample[id] %}<img src="{{ sample[id] }}" alt="">{% endif %}</span><b>{{ name }}</b></label>{% endfor %}</div>
+<p class="soft">Made with AI from our own descriptions. A picture that is not ready yet is shown as a small drawing.</p>
+<h2>I must not have</h2><div class="boxes">{% for a in allergens %}<label class="row"><input type="checkbox" name="allergy" value="{{ a }}"{{ ' checked' if a in mine }}> {{ a }}</label>{% endfor %}</div><p class="warn">This list is our own draft and not complete. Always read the label.</p>
 <h2>Somebody at the table is</h2><label class="row"><input type="checkbox" name="vulnerable" value="1"{{ ' checked' if weak }}> pregnant, very young, old or ill (stricter safety rules)</label>
-{% if no %}<h2>You see less of</h2><p>{% for x in no %}{{ kinds[x] }}{{ ', ' if not loop.last }}{% endfor %}</p><label class="row"><input type="checkbox" name="all_nudges" value="1"> show them all again</label>{% endif %}<p><button class="main">Save</button></p></form>{% endblock %}
+<h2>Compare my week with</h2>{% for id, name in references.items() %}<label class="row"><input type="radio" name="reference" value="{{ id }}"{{ ' checked' if id == reference }}> {{ name }}</label>{% endfor %}
+{% if no %}<h2>You see less of</h2><p>{% for x in no %}{{ kinds[x] }}{{ ', ' if not loop.last }}{% endfor %}</p><label class="row"><input type="checkbox" name="all_nudges" value="1"> show them all again</label>{% endif %}
+<p style="margin-top:22px"><button class="main">Save</button></p>
+</form>
+{% endblock %}

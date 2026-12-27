@@ -42,13 +42,14 @@ Sausages, pork, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 309 kcal |
 | Protein | 11.9 g |
 | Fat | 25 g |
 | Saturated fat | 9.15 g |
 | Carbohydrate | 9.6 g |
 | Sugars | 2.8 g |
 | Fibre | 2.8 g |
-| Sodium | 470 mg |
+| Salt | below 1.175 g |
 | Calcium | 103 mg |
 | Iron | 0.9 mg |
 | Magnesium | 13 mg |
@@ -57,17 +58,28 @@ Sausages, pork, raw (raw; same food).
 | Iodine | 7 µg |
 | Selenium | 5 µg |
 | Vitamin A | trace |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 2.5 mg |
+| Vitamin B6 | 0.12 mg |
+| Folate (vitamin B11) | 13 µg |
+| Vitamin B12 | 1 µg |
+| Vitamin C | 7 mg |
 | Vitamin D | 0.9 µg |
 | Vitamin E | 0.93 mg |
-| Vitamin C | 7 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 2.5 mg |
-| Vitamin B6 | 0.12 mg |
-| Folate (B9) | 13 µg |
-| Vitamin B12 | 1 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 19-510. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.5 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Sausage, pork (braadworst)"
+- 7.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Dry sausage"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_6824](http://aims.fao.org/aos/agrovoc/c_6824) · [Britannica topic/sausage](https://www.britannica.com/topic/sausage)
 
 ## Recipes (11)
 

@@ -8,7 +8,7 @@ Species of plant, fennel (for the herb use Q104005460). Latin: *Foeniculum vulga
 
 ## What it weighs
 
-decilitre: about 45 g, piece: about 140 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Fennel, raw".
+decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Fennel, raw"); piece: about 140 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Fennel, raw"); decilitre sliced: about 36.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Fennel, bulb, raw").
 
 ## Diet
 
@@ -40,12 +40,27 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Húng lìu](../mixes/w-hung-liu.md)
 
+## Choosing and keeping
+
+When selecting fresh fennel, either for bulbs, stalks, or leaves, look for vibrant color without browning. The leaves should be fresh with no wilting. Bulbs should be firm, with no cracking.
+
+Store fresh fennel in a perforated plastic bag in the fridge. It will last for several days. Discard if you see any sliminess. Dried seeds should be stored in an airtight container away from light, heat, and moisture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fennel), CC BY-SA 4.0.
+
+## Season
+
+Peak fennel season is fall through late winter and early spring.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fennel), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Fennel, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 18.2 kcal |
 | Protein | 1 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -61,17 +76,27 @@ Fennel, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.67 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.05 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2.57 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | below 0.08 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 2.57 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.05 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20028. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Fennel, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_3004](http://aims.fao.org/aos/agrovoc/c_3004) · [Britannica plant/fennel](https://www.britannica.com/plant/fennel) · [GBIF 3034922](https://www.gbif.org/species/3034922) · [NCBI taxonomy 2849586](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2849586) · [Plants For A Future Foeniculum vulgare](https://pfaf.org/user/Plant.aspx?LatinName=Foeniculum%20vulgare) · [World Flora Online wfo-0000691487](https://www.worldfloraonline.org/taxon/wfo-0000691487)
 
 ## Recipes (5)
 

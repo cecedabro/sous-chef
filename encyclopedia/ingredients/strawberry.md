@@ -8,7 +8,7 @@ Hybrid species in the rose family. Latin: *Fragaria × ananassa*. [Wikipedia](ht
 
 ## What it weighs
 
-decilitre: about 60 g, piece (small): about 10 g, piece (large): about 30 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Strawberries, raw".
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Strawberries, raw"); piece (small): about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Strawberries, raw"); piece (large): about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Strawberries, raw"); decilitre halves: about 64.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Strawberries, raw"); decilitre sliced: about 70.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Strawberries, raw"); decilitre whole: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Strawberries, raw").
 
 ## Diet
 
@@ -54,6 +54,7 @@ Strawberry, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 35.1 kcal |
 | Protein | 0.63 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -69,17 +70,27 @@ Strawberry, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 0.21 mg |
+| Vitamin B6 | 0.04 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 54 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.3 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 54 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 0.21 mg |
-| Vitamin B6 | 0.04 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13014. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 3.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Strawberries"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/Fragaria-ananassa](https://www.britannica.com/plant/Fragaria-ananassa) · [GBIF 3029912](https://www.gbif.org/species/3029912) · [Plants For A Future Fragaria x ananassa](https://pfaf.org/user/Plant.aspx?LatinName=Fragaria%20x%20ananassa) · [World Flora Online wfo-0001005541](https://www.worldfloraonline.org/taxon/wfo-0001005541)
 
 ## Recipes (25)
 

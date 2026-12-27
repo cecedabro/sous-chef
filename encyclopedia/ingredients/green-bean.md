@@ -59,6 +59,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [green bean](../ingredients/green-bean.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 6 recipes
 - [carrot](../ingredients/carrot.md) + [cilantro](../ingredients/cilantro.md) + [green bean](../ingredients/green-bean.md): 5 recipes
 
+## Choosing and keeping
+
+Green beans can be purchased fresh, frozen, or canned. The fresh vegetables can be purchased in sealed packages or from loose bins, and in varying levels of preparation. When purchasing fresh green beans, it's often best to buy from loose bins so that you can select the highest quality ones yourself. When selecting, look for green beans with a good green color (assuming a green variety is desired), with no sliminess, browning, bruising, wrinkling, or mushiness. The texture should be crisp and firm, and the pods should snap when bent. Generally, you don't want to choose pods that have large, bulging seeds, since these will be older and tougher.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Green_Bean), CC BY-SA 4.0.
+
+## Season
+
+Fresh green beans are available all year, with a peak season of late spring to early fall.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Green_Bean), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [ethiopian](../cuisines/ethiopian.md): in 4 of 36 recipes
@@ -69,6 +81,7 @@ French bean, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 31.9 kcal |
 | Protein | 1.83 g |
 | Fat | 0.22 g |
 | Saturated fat | 0.05 g |
@@ -84,17 +97,24 @@ French bean, raw (raw; same food).
 | Iodine | 0.81 µg |
 | Selenium | 0.98 µg |
 | Vitamin A | 31.6 µg |
+| Vitamin B1 (thiamin) | 0.082 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 0.73 mg |
+| Vitamin B6 | 0.14 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 12.2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.41 mg |
 | Vitamin K1 | 14.4 µg |
-| Vitamin C | 12.2 mg |
-| Vitamin B1 | 0.082 mg |
-| Vitamin B2 | 0.1 mg |
-| Vitamin B3 | 0.73 mg |
-| Vitamin B6 | 0.14 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20061. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.5 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Beans french"
+- 1.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "French bean, cooked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (25)
 

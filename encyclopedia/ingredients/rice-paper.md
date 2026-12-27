@@ -27,6 +27,7 @@ Rice paper (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 326 kcal |
 | Protein | 5.4 g |
 | Fat | 1.6 g |
 | Saturated fat | 0.3 g |
@@ -42,17 +43,21 @@ Rice paper (as-sold; same food).
 | Iodine | 1 µg |
 | Selenium | 3 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 1.1 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.2 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 1.1 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 4 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.550. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica technology/rice-paper](https://www.britannica.com/technology/rice-paper)
 
 ## Recipes (1)
 

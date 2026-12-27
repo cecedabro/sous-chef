@@ -8,6 +8,7 @@ Apricot nectar (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 58.6 kcal |
 | Protein | 0.21 g |
 | Fat | 0.03 g |
 | Saturated fat | 0.005 g |
@@ -23,18 +24,24 @@ Apricot nectar (as-sold; same food).
 | Iodine | 0.2 µg |
 | Selenium | below 2.2 µg |
 | Vitamin A | 65.5 µg |
+| Vitamin B1 (thiamin) | 0.009 mg |
+| Vitamin B2 (riboflavin) | 0.014 mg |
+| Vitamin B3 (niacin) | 0.26 mg |
+| Vitamin B6 | 0.022 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 17.6 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.31 mg |
 | Vitamin K1 | 1.2 µg |
-| Vitamin C | 17.6 mg |
-| Vitamin B1 | 0.009 mg |
-| Vitamin B2 | 0.014 mg |
-| Vitamin B3 | 0.26 mg |
-| Vitamin B6 | 0.022 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 2043. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Apricot nectar"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -16,23 +16,28 @@ Seaweed, Irish moss, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 8 kcal |
 | Protein | 1.5 g |
 | Fat | 0.2 g |
 | Saturated fat | trace |
 | Carbohydrate | trace |
 | Sugars | trace |
-| Sodium | 67 mg |
+| Salt | below 0.1675 g |
 | Calcium | 72 mg |
 | Iron | 8.9 mg |
 | Potassium | 63 mg |
 | Zinc | 1.9 mg |
-| Vitamin D | 0 µg |
-| Vitamin B1 | 0.01 mg |
-| Vitamin B2 | 0.47 mg |
-| Vitamin B3 | 0.6 mg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0.47 mg |
+| Vitamin B3 (niacin) | 0.6 mg |
 | Vitamin B12 | trace |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-338. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica science/Irish-moss](https://www.britannica.com/science/Irish-moss) · [GBIF 5279115](https://www.gbif.org/species/5279115) · [NCBI taxonomy 2769](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2769)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

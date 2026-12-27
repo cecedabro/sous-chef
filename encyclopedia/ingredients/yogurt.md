@@ -8,7 +8,7 @@ Food produced by bacterial fermentation of milk. [Wikipedia](https://en.wikipedi
 
 ## What it weighs
 
-tablespoon: about 18 g, decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Yoghurt, whole milk, plain".
+tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Yoghurt, whole milk, plain"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Yoghurt, whole milk, plain").
 
 ## Diet
 
@@ -67,6 +67,7 @@ Yogurt or fermented milk, plain (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 50.1 kcal |
 | Protein | 3.83 g |
 | Fat | 1.68 g |
 | Saturated fat | 1.08 g |
@@ -82,17 +83,27 @@ Yogurt or fermented milk, plain (as-sold; same food).
 | Iodine | 38 µg |
 | Selenium | 2.16 µg |
 | Vitamin A | 19 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.22 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.05 mg |
+| Vitamin B12 | 0.15 µg |
+| Vitamin C | below 2 mg |
 | Vitamin D | trace |
 | Vitamin E | below 0.1 mg |
 | Vitamin K1 | 0.27 µg |
-| Vitamin C | below 2 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.22 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.05 mg |
-| Vitamin B12 | 0.15 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19593. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Yogurt, fermented milk or dairy specialty, plain"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/yogurt](https://www.britannica.com/topic/yogurt)
 
 ## Recipes (79)
 

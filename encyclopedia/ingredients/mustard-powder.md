@@ -57,20 +57,21 @@ Mustard powder (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 452 kcal |
 | Protein | 28.9 g |
 | Fat | 28.7 g |
 | Saturated fat | 1.5 g |
 | Carbohydrate | 20.7 g |
-| Sodium | 5 mg |
+| Salt | below 0.0125 g |
 | Calcium | 330 mg |
 | Iron | 9.5 mg |
 | Magnesium | 260 mg |
 | Potassium | 940 mg |
 | Zinc | 6.5 mg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Folate (B9) | 0 µg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-362. A nutrient that is not listed is not known.
 

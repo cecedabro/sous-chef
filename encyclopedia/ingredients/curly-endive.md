@@ -31,6 +31,7 @@ Curly endive, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 26 kcal |
 | Protein | 1.7 g |
 | Fat | 0.3 g |
 | Saturated fat | 0.073 g |
@@ -46,17 +47,27 @@ Curly endive, raw (raw; same food).
 | Iodine | 0.4 µg |
 | Selenium | 1 µg |
 | Vitamin A | 286 µg |
+| Vitamin B1 (thiamin) | 0.06 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
+| Vitamin B6 | 0.11 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 24 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 2.26 mg |
 | Vitamin K1 | 298 µg |
-| Vitamin C | 24 mg |
-| Vitamin B1 | 0.06 mg |
-| Vitamin B2 | 0.1 mg |
-| Vitamin B3 | 0.5 mg |
-| Vitamin B6 | 0.11 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20012. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Curly endive, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_10596](http://aims.fao.org/aos/agrovoc/c_10596)
 
 ## Recipes (3)
 

@@ -8,7 +8,7 @@ Tomato based food. [Wikipedia](https://en.wikipedia.org/wiki/Tomato_purée) · [
 
 ## What it weighs
 
-tablespoon: about 18 g, decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tomato purée".
+tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato purée"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato purée").
 
 ## Diet
 
@@ -64,6 +64,7 @@ Tomato purée (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 84 kcal |
 | Protein | 4.8 g |
 | Fat | 0.2 g |
 | Saturated fat | 0 g |
@@ -79,17 +80,23 @@ Tomato purée (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 1 µg |
 | Vitamin A | 291 µg |
+| Vitamin B1 (thiamin) | 0.98 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 3.6 mg |
+| Vitamin B6 | 0.28 mg |
+| Folate (vitamin B11) | 39 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 45 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 5.2 mg |
-| Vitamin C | 45 mg |
-| Vitamin B1 | 0.98 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 3.6 mg |
-| Vitamin B6 | 0.28 mg |
-| Folate (B9) | 39 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.080. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tomato puree, canned"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (23)
 

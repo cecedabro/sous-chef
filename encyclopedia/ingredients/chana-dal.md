@@ -2,6 +2,10 @@
 
 *chana dal*, plant protein and pulse. 
 
+## What it weighs
+
+decilitre: about 84.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -35,7 +39,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Chickpeas (garbanzo beans, bengal gram), mature seeds, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 378 kcal |
+| Protein | 20.47 g |
+| Fat | 6.04 g |
+| Saturated fat | 0.603 g |
+| Carbohydrate | below 50.75 g |
+| Sugars | 10.7 g |
+| Fibre | 12.2 g |
+| Salt | below 0.06 g |
+| Calcium | 57 mg |
+| Iron | 4.31 mg |
+| Magnesium | 79 mg |
+| Potassium | 718 mg |
+| Zinc | 2.76 mg |
+| Selenium | 0 µg |
+| Vitamin A | below 6.7 µg |
+| Vitamin B1 (thiamin) | 0.477 mg |
+| Vitamin B2 (riboflavin) | 0.212 mg |
+| Vitamin B3 (niacin) | 1.541 mg |
+| Vitamin B6 | 0.535 mg |
+| Folate (vitamin B11) | 557 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.82 mg |
+| Vitamin K1 | 9 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 173756. A nutrient that is not listed is not known.
 
 ## Recipes (8)
 

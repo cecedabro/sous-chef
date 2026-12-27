@@ -24,7 +24,37 @@ Plant milk made from rice. [Wikipedia](https://en.wikipedia.org/wiki/Rice_milk) 
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Beverages, rice milk, unsweetened (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 47 kcal |
+| Protein | 0.28 g |
+| Fat | 0.97 g |
+| Saturated fat | 0 g |
+| Carbohydrate | below 8.87 g |
+| Sugars | 5.28 g |
+| Fibre | 0.3 g |
+| Salt | below 0.0975 g |
+| Calcium | 118 mg |
+| Iron | 0.2 mg |
+| Magnesium | 11 mg |
+| Potassium | 27 mg |
+| Zinc | 0.13 mg |
+| Selenium | 2.2 µg |
+| Vitamin A | below 63 µg |
+| Vitamin B1 (thiamin) | 0.027 mg |
+| Vitamin B2 (riboflavin) | 0.142 mg |
+| Vitamin B3 (niacin) | 0.39 mg |
+| Vitamin B6 | 0.039 mg |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | 0.63 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 1 µg |
+| Vitamin E | 0.47 mg |
+| Vitamin K1 | 0.2 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171942. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

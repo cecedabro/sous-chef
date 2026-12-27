@@ -6,6 +6,10 @@
 
 Coarse, purified wheat middlings of durum wheat. [Wikipedia](https://en.wikipedia.org/wiki/Semolina) · [Nederlands](https://nl.wikipedia.org/wiki/Griesmeel) · [Wikidata Q381350](https://www.wikidata.org/wiki/Q381350)
 
+## What it weighs
+
+decilitre: about 70.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Semolina, enriched").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -42,13 +46,14 @@ Semolina, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 349 kcal |
 | Protein | 10.6 g |
 | Fat | 1.6 g |
 | Saturated fat | 0.23 g |
 | Carbohydrate | 77.9 g |
 | Sugars | 0.6 g |
 | Fibre | 2.9 g |
-| Sodium | 1 mg |
+| Salt | below 0.0025 g |
 | Calcium | 22 mg |
 | Iron | 1.29 mg |
 | Magnesium | 34 mg |
@@ -57,17 +62,27 @@ Semolina, raw (raw; same food).
 | Iodine | trace |
 | Selenium | 6 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 1.8 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 29 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.43 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 1.8 mg |
-| Vitamin B6 | 0.1 mg |
-| Folate (B9) | 29 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-903. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Durum wheat semolina, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/semolina](https://www.britannica.com/topic/semolina)
 
 ## Recipes (26)
 

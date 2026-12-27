@@ -2,9 +2,9 @@
 
 *groene olijf*, vegetable. Family: green olive → olive.
 
-## What it weighs
+## What it is
 
-piece (small): about 3 g, decilitre: about 50 g, piece (large): about 7 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Olives, green, pickled".
+Olive picked when it has obtained full size, while unripe. [Wikidata Q26879770](https://www.wikidata.org/wiki/Q26879770)
 
 ## Diet
 
@@ -23,36 +23,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Olive, green, in brine (tinned; same food).
+Olive, green, in brine, drained (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.13 g |
-| Fat | 16.6 g |
-| Saturated fat | 2.25 g |
-| Carbohydrate | 0.61 g |
+| Energy | 154 kcal |
+| Protein | 1.3 g |
+| Fat | 15.7 g |
+| Saturated fat | 2.3 g |
+| Carbohydrate | trace |
 | Sugars | trace |
 | Fibre | 3.6 g |
-| Salt | 2.94 g |
-| Calcium | 77.8 mg |
-| Iron | 0.3 mg |
-| Magnesium | 14.6 mg |
-| Potassium | 27.3 mg |
-| Zinc | below 0.5 mg |
-| Iodine | below 2.5 µg |
-| Selenium | below 2 µg |
-| Vitamin A | 1.25 µg |
-| Vitamin D | below 0.25 µg |
-| Vitamin E | 3.3 mg |
-| Vitamin K1 | 23.6 µg |
-| Vitamin C | 2.29 mg |
-| Vitamin B1 | below 0.02 mg |
-| Vitamin B2 | below 0.02 mg |
-| Vitamin B3 | below 0.2 mg |
-| Vitamin B6 | below 0.04 mg |
+| Salt | 3.2 g |
+| Calcium | 58 mg |
+| Iron | 0.2 mg |
+| Magnesium | 24 mg |
+| Potassium | 31 mg |
+| Zinc | 0.1 mg |
+| Iodine | 2 µg |
+| Selenium | 0 µg |
+| Vitamin A | 4 µg |
+| Vitamin B1 (thiamin) | below 0.02 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (vitamin B11) | below 5 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
+| Vitamin D | below 0.3 µg |
+| Vitamin E | 4.39 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13033. A nutrient that is not listed is not known.
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 492. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

@@ -2,6 +2,10 @@
 
 *kalkoen*, meat. 
 
+## What it is
+
+Species of bird. Latin: *Meleagris gallopavo domesticus*. [Wikipedia](https://en.wikipedia.org/wiki/Domestic_turkey) · [Wikidata Q848706](https://www.wikidata.org/wiki/Q848706)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -36,6 +40,7 @@ Turkey, meat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 108 kcal |
 | Protein | 22.6 g |
 | Fat | 1.93 g |
 | Saturated fat | 0.46 g |
@@ -51,18 +56,28 @@ Turkey, meat, raw (raw; same food).
 | Iodine | 1.5 µg |
 | Selenium | 9.9 µg |
 | Vitamin A | 9 µg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.19 mg |
+| Vitamin B3 (niacin) | 8.1 mg |
+| Vitamin B6 | 0.65 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 1.24 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.2 µg |
 | Vitamin E | 0.09 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.05 mg |
-| Vitamin B2 | 0.19 mg |
-| Vitamin B3 | 8.1 mg |
-| Vitamin B6 | 0.65 mg |
-| Folate (B9) | 7 µg |
-| Vitamin B12 | 1.24 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36301. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 4.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Turkey, meat, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_8016](http://aims.fao.org/aos/agrovoc/c_8016)
 
 ## Recipes (9)
 

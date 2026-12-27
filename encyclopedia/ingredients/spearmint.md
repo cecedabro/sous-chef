@@ -6,6 +6,10 @@
 
 Species of mint. Latin: *Mentha spicata*. [Wikipedia](https://en.wikipedia.org/wiki/Spearmint) · [Nederlands](https://nl.wikipedia.org/wiki/Aarmunt) · [Wikidata Q160114](https://www.wikidata.org/wiki/Q160114)
 
+## What it weighs
+
+decilitre: about 10.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spearmint, dried").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -16,34 +20,36 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Mint, fresh (raw; borrowed from mint).
+Spearmint, dried (dried; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 3.52 g |
-| Fat | 0.84 g |
-| Saturated fat | 0.22 g |
-| Carbohydrate | 5.3 g |
-| Sugars | 5.3 g |
-| Fibre | 7.4 g |
-| Salt | 0.076 g |
-| Calcium | 221 mg |
-| Iron | 8.48 mg |
-| Magnesium | 71.5 mg |
-| Potassium | 514 mg |
-| Zinc | 1.1 mg |
-| Selenium | 0.5 µg |
-| Vitamin A | 61.7 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 5 mg |
-| Vitamin C | 22.6 mg |
-| Vitamin B1 | 0.08 mg |
-| Vitamin B2 | 0.22 mg |
-| Vitamin B3 | 1.33 mg |
-| Vitamin B6 | 0.14 mg |
+| Energy | 285 kcal |
+| Protein | 19.93 g |
+| Fat | 6.03 g |
+| Saturated fat | 1.577 g |
+| Carbohydrate | below 22.24 g |
+| Fibre | 29.8 g |
+| Salt | below 0.86 g |
+| Calcium | 1488 mg |
+| Iron | 87.47 mg |
+| Magnesium | 602 mg |
+| Potassium | 1924 mg |
+| Zinc | 2.41 mg |
+| Vitamin B1 (thiamin) | 0.288 mg |
+| Vitamin B2 (riboflavin) | 1.421 mg |
+| Vitamin B3 (niacin) | 6.561 mg |
+| Vitamin B6 | 2.579 mg |
+| Folate (vitamin B11) | 530 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11027. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172239. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica plant/spearmint](https://www.britannica.com/plant/spearmint) · [GBIF 2927175](https://www.gbif.org/species/2927175) · [NCBI taxonomy 29719](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=29719) · [World Flora Online wfo-0000241390](https://www.worldfloraonline.org/taxon/wfo-0000241390)
 
 ## Recipes (2)
 

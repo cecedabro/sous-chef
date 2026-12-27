@@ -2,6 +2,10 @@
 
 *griekse yoghurt*, dairy and egg. Family: greek yogurt → yogurt.
 
+## What it weighs
+
+tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Yoghurt, whole milk, plain"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Yoghurt, whole milk, plain").
+
 ## Diet
 
 vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -26,6 +30,7 @@ Yogurt, Greek-style, plain (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 103 kcal |
 | Protein | 3.02 g |
 | Fat | 8.16 g |
 | Saturated fat | 5.26 g |
@@ -40,16 +45,22 @@ Yogurt, Greek-style, plain (as-sold; same food).
 | Zinc | below 0.5 mg |
 | Iodine | 20.7 µg |
 | Selenium | below 2 µg |
-| Vitamin D | trace |
-| Vitamin E | below 0.1 mg |
-| Vitamin C | below 2 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.18 mg |
-| Vitamin B3 | below 0.1 mg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.18 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
 | Vitamin B6 | 0.03 mg |
 | Vitamin B12 | 0.13 µg |
+| Vitamin C | below 2 mg |
+| Vitamin D | trace |
+| Vitamin E | below 0.1 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19860. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Yogurt, Greek-style, plain"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

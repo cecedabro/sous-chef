@@ -10,5 +10,9 @@ Natural gum obtained from Acacia sensu lato tree sap. [Wikipedia](https://en.wik
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica technology/gum-arabic](https://www.britannica.com/technology/gum-arabic) · [E number E414](https://en.wikipedia.org/wiki/E_number)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

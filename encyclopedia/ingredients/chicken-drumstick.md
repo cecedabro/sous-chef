@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-piece: about 70 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Chicken, drumstick, with skin, raw".
+piece: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chicken, drumstick, with skin, raw").
 
 ## Safety
 
@@ -17,6 +17,7 @@ Chicken, drumstick, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 155 kcal |
 | Protein | 18.1 g |
 | Fat | 9.2 g |
 | Saturated fat | 2.46 g |
@@ -30,18 +31,24 @@ Chicken, drumstick, raw (raw; same food).
 | Potassium | 211 mg |
 | Zinc | 1.86 mg |
 | Vitamin A | 14 µg |
+| Vitamin B1 (thiamin) | 0.083 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 4.84 mg |
+| Vitamin B6 | 0.35 mg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 0.53 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.1 µg |
 | Vitamin E | 0.19 mg |
 | Vitamin K1 | 2.5 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.083 mg |
-| Vitamin B2 | 0.2 mg |
-| Vitamin B3 | 4.84 mg |
-| Vitamin B6 | 0.35 mg |
-| Folate (B9) | 3 µg |
-| Vitamin B12 | 0.53 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36022. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Chicken, drumstick, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

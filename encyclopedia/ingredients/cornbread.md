@@ -6,6 +6,10 @@
 
 American bread made from cornmeal. [Wikipedia](https://en.wikipedia.org/wiki/Cornbread) · [Nederlands](https://nl.wikipedia.org/wiki/Maïsbrood) · [Wikidata Q1108866](https://www.wikidata.org/wiki/Q1108866)
 
+## What it weighs
+
+piece: about 65 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bread, cornbread, prepared from recipe, made with low fat (2%) milk").
+
 ## Safety
 
 - allergen: may contain egg
@@ -46,7 +50,34 @@ American bread made from cornmeal. [Wikipedia](https://en.wikipedia.org/wiki/Cor
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Bread, cornbread, prepared from recipe, made with low fat (2%) milk (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 266 kcal |
+| Protein | 6.7 g |
+| Fat | 7.1 g |
+| Saturated fat | 1.555 g |
+| Salt | below 1.645 g |
+| Calcium | 249 mg |
+| Iron | 2.5 mg |
+| Magnesium | 25 mg |
+| Potassium | 147 mg |
+| Zinc | 0.6 mg |
+| Selenium | 10.1 µg |
+| Vitamin B1 (thiamin) | 0.291 mg |
+| Vitamin B2 (riboflavin) | 0.294 mg |
+| Vitamin B3 (niacin) | 2.254 mg |
+| Vitamin B6 | 0.113 mg |
+| Folate (vitamin B11) | 77 µg |
+| Vitamin B12 | 0.15 µg |
+| Vitamin C | 0.3 mg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174910. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/cornbread](https://www.britannica.com/topic/cornbread) · [FoodOn 03302343](http://purl.obolibrary.org/obo/FOODON_03302343)
 
 ## Recipes (10)
 

@@ -14,5 +14,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica plant/bachelors-button](https://www.britannica.com/plant/bachelors-button) · [GBIF 3089561](https://www.gbif.org/species/3089561) · [NCBI taxonomy 41522](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=41522) · [World Flora Online wfo-0000008997](https://www.worldfloraonline.org/taxon/wfo-0000008997)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

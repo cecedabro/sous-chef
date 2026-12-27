@@ -30,6 +30,14 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[shimeji](../ingredients/shimeji.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 
+## Choosing and keeping
+
+Given the different varieties, the cook will need to decide which grade of mirin is suitable for their purpose. Lower grades, such as mirin-like condiments, may be adequate for some dishes, while other preparations may need higher-grade mirins.
+
+The best place to look for mirin is grocery stores catering to east Asian (and especially Japanese) cuisines, though unsalted, alcoholic varieties may be harder to source, depending on the regulations in a given region. Check the ingredient list to help confirm which variety of mirin it is.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mirin), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [japanese](../cuisines/japanese.md): in 6 of 38 recipes

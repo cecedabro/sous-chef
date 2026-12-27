@@ -12,6 +12,7 @@ Appenzeller, cheese (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 383 kcal |
 | Protein | 24.3 g |
 | Fat | 31.7 g |
 | Saturated fat | 19 g |
@@ -26,15 +27,15 @@ Appenzeller, cheese (as-sold; same food).
 | Zinc | 4 mg |
 | Iodine | 8 µg |
 | Vitamin A | 381 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.36 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 15 µg |
+| Vitamin B12 | 1.1 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.5 µg |
 | Vitamin E | 1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.36 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.07 mg |
-| Folate (B9) | 15 µg |
-| Vitamin B12 | 1.1 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 01.344. A nutrient that is not listed is not known.
 

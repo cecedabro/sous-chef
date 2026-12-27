@@ -8,7 +8,7 @@ Thai condiment made with chilies, rice wine vinegar and some sweetening ingredie
 
 ## What it weighs
 
-tablespoon: about 17 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Chili sauce, sweet".
+tablespoon: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chili sauce, sweet").
 
 ## Nutrition per 100 g
 
@@ -16,6 +16,7 @@ Chili sauce, sweet (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 205 kcal |
 | Protein | 0.8 g |
 | Fat | 2.9 g |
 | Saturated fat | 0.3 g |
@@ -31,15 +32,15 @@ Chili sauce, sweet (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 0 µg |
 | Vitamin A | 39 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
+| Vitamin B6 | 0.14 mg |
+| Folate (vitamin B11) | 13 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.2 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 0.5 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (B9) | 13 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.177. A nutrient that is not listed is not known.
 

@@ -16,6 +16,7 @@ Burrata, from cow's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 259 kcal |
 | Protein | 10.8 g |
 | Fat | 23.4 g |
 | Saturated fat | 15.4 g |
@@ -31,14 +32,14 @@ Burrata, from cow's milk (as-sold; same food).
 | Iodine | 36.5 µg |
 | Selenium | 7.6 µg |
 | Vitamin A | 239 µg |
+| Vitamin B1 (thiamin) | below 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | below 0.2 mg |
+| Vitamin B6 | below 0.04 mg |
+| Vitamin B12 | 0.39 µg |
 | Vitamin D | below 0.6 µg |
 | Vitamin E | 0.48 mg |
 | Vitamin K1 | 3.4 µg |
-| Vitamin B1 | below 0.02 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | below 0.2 mg |
-| Vitamin B6 | below 0.04 mg |
-| Vitamin B12 | 0.39 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12072. A nutrient that is not listed is not known.
 

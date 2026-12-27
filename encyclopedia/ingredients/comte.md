@@ -20,6 +20,7 @@ Comté cheese, from cow's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 413 kcal |
 | Protein | 27.8 g |
 | Fat | 33.8 g |
 | Saturated fat | 21.7 g |
@@ -34,12 +35,18 @@ Comté cheese, from cow's milk (as-sold; same food).
 | Zinc | 3.84 mg |
 | Iodine | 24.4 µg |
 | Selenium | 7.02 µg |
-| Vitamin E | 0.8 mg |
-| Vitamin B2 | 0.38 mg |
-| Folate (B9) | 5 µg |
+| Vitamin B2 (riboflavin) | 0.38 mg |
+| Folate (vitamin B11) | 5 µg |
 | Vitamin B12 | 2.59 µg |
+| Vitamin E | 0.8 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12110. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Comté cheese, from cow's milk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

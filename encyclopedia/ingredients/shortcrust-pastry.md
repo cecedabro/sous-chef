@@ -2,6 +2,10 @@
 
 *kruimeldeeg*, grain, pasta and bread. 
 
+## What it is
+
+Base used for a tart, quiche or pie. [Wikipedia](https://en.wikipedia.org/wiki/Shortcrust_pastry) · [Nederlands](https://nl.wikipedia.org/wiki/Korstdeeg) · [Wikidata Q1959325](https://www.wikidata.org/wiki/Q1959325)
+
 ## Diet
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -36,13 +40,14 @@ Pastry, shortcrust, retail, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 453 kcal |
 | Protein | 5.7 g |
 | Fat | 31.4 g |
 | Saturated fat | 11.68 g |
 | Carbohydrate | 39.4 g |
 | Sugars | 0.9 g |
 | Fibre | 3.4 g |
-| Sodium | 224 mg |
+| Salt | below 0.56 g |
 | Calcium | 80 mg |
 | Iron | 0.99 mg |
 | Magnesium | 10 mg |
@@ -51,15 +56,15 @@ Pastry, shortcrust, retail, uncooked (raw; same food).
 | Iodine | trace |
 | Selenium | 3 µg |
 | Vitamin A | trace |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.8 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 3.26 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 0.8 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-851. A nutrient that is not listed is not known.
 

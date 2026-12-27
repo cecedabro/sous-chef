@@ -33,6 +33,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 3034241](https://www.gbif.org/species/3034241) · [NCBI taxonomy 52570](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=52570) · [World Flora Online wfo-0000411397](https://www.worldfloraonline.org/taxon/wfo-0000411397)
+
 ## Recipes (1)
 
 - [Papri Chaat (Crispy Indian Snack with Potato)](../../catalogue/recipes/p/papri-chaat-crispy-indian-snack-with-potato.md)

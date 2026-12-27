@@ -8,7 +8,7 @@ Type of plant species with edible, often red, berry fruit. Latin: *Solanum lycop
 
 ## What it weighs
 
-piece: about 95 g, slice: about 13 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tomato, imported, raw".
+piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato, imported, raw"); slice: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato, imported, raw"); decilitre chopped: about 76.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomatoes, red, ripe, raw, year round average").
 
 ## Diet
 
@@ -64,6 +64,7 @@ Tomato, raw (average) (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 19.2 kcal |
 | Protein | 0.6 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -79,14 +80,24 @@ Tomato, raw (average) (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 72.9 µg |
+| Vitamin B2 (riboflavin) | 0.0065 mg |
+| Vitamin B3 (niacin) | 0.51 mg |
+| Vitamin B6 | 0.073 mg |
+| Vitamin C | 20.1 mg |
 | Vitamin E | 0.52 mg |
 | Vitamin K1 | 1.34 µg |
-| Vitamin C | 20.1 mg |
-| Vitamin B2 | 0.0065 mg |
-| Vitamin B3 | 0.51 mg |
-| Vitamin B6 | 0.073 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20385. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Tomato"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[GBIF 2930137](https://www.gbif.org/species/2930137) · [NCBI taxonomy 4081](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4081) · [World Flora Online wfo-0001029216](https://www.worldfloraonline.org/taxon/wfo-0001029216)
 
 ## Recipes (303)
 

@@ -31,6 +31,7 @@ Dry-cured ham, from Parma (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 248 kcal |
 | Protein | 27.2 g |
 | Fat | 15.4 g |
 | Saturated fat | 5.42 g |
@@ -43,6 +44,12 @@ Dry-cured ham, from Parma (as-sold; same food).
 | Vitamin C | 13 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28844. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 13.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Parma dry-cured ham"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

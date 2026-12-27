@@ -10,5 +10,9 @@ C4-organic acid with different stereoisomers. [Wikipedia](https://en.wikipedia.o
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica science/tartaric-acid](https://www.britannica.com/science/tartaric-acid) · [E number E334](https://en.wikipedia.org/wiki/E_number)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

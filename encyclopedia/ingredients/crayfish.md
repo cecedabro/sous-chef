@@ -41,6 +41,18 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 3 of our own recipes
 - **[oregano](../ingredients/oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
+## Choosing and keeping
+
+Crawfish are available live or cooked and frozen. When purchasing live, the crawfish should be lively and moving—discard any that do not move when nudged, and be on the lookout for off odors or damage. The live crawfish can be stored in the fridge, wrapped in a damp towel, for a day or two. Once cooked, crawfish meat should be separated from the shells and stored in the fridge for a few days.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Crawfish), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[shrimp paste](../ingredients/shrimp-paste.md)**: "For example, shrimp paste, bonito flakes, or Maldives fish (cured tuna) may function as a reasonable substitute." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Ground_Crayfish))
+- **[bonito flakes](../ingredients/bonito-flakes.md)**: "For example, shrimp paste, bonito flakes, or Maldives fish (cured tuna) may function as a reasonable substitute." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Ground_Crayfish))
+- **[tuna](../ingredients/tuna.md)**: "For example, shrimp paste, bonito flakes, or Maldives fish (cured tuna) may function as a reasonable substitute." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Ground_Crayfish))
+
 ## Cuisines that use it most
 
 - [nigerian](../cuisines/nigerian.md): in 33 of 152 recipes
@@ -51,6 +63,7 @@ Crayfish, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 68.3 kcal |
 | Protein | 14.8 g |
 | Fat | 0.64 g |
 | Saturated fat | 0.11 g |
@@ -66,18 +79,22 @@ Crayfish, raw (raw; same food).
 | Iodine | 68 µg |
 | Selenium | 70 µg |
 | Vitamin A | 11 µg |
+| Vitamin B1 (thiamin) | 0.056 mg |
+| Vitamin B2 (riboflavin) | 0.056 mg |
+| Vitamin B3 (niacin) | 2.1 mg |
+| Vitamin B6 | 0.48 mg |
+| Folate (vitamin B11) | 26 µg |
+| Vitamin B12 | 2.2 µg |
+| Vitamin C | 1.7 mg |
 | Vitamin D | 0.25 µg |
 | Vitamin E | 1.5 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 1.7 mg |
-| Vitamin B1 | 0.056 mg |
-| Vitamin B2 | 0.056 mg |
-| Vitamin B3 | 2.1 mg |
-| Vitamin B6 | 0.48 mg |
-| Folate (B9) | 26 µg |
-| Vitamin B12 | 2.2 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10030. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/crayfish](https://www.britannica.com/animal/crayfish)
 
 ## Recipes (47)
 

@@ -7,7 +7,7 @@ COPY requirements.txt ./
 RUN pip install -r requirements.txt
 
 COPY . .
-RUN python tools/build_knowledge.py && useradd --uid 10001 --no-create-home --shell /usr/sbin/nologin app && install -d -o 10001 -g 10001 /data
+RUN python -m pipeline build && useradd --uid 10001 --no-create-home --shell /usr/sbin/nologin app && install -d -o 10001 -g 10001 /data
 
 # SOUS_CHEF_HOSTS: the names it may answer to, with spaces between them. Without it only localhost works.
 ENV SOUS_CHEF_BIND=0.0.0.0 SOUS_CHEF_PRIVATE=/data

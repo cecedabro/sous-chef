@@ -8,7 +8,7 @@ Small round seeds of various mustard plants. [Wikipedia](https://en.wikipedia.or
 
 ## What it weighs
 
-teaspoon: about 5 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Mustard seeds".
+teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Mustard seeds").
 
 ## Diet
 
@@ -68,6 +68,7 @@ Mustard seeds (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 518 kcal |
 | Protein | 26.1 g |
 | Fat | 36.2 g |
 | Saturated fat | 2 g |
@@ -82,17 +83,27 @@ Mustard seeds (as-sold; same food).
 | Zinc | 6.1 mg |
 | Selenium | 208 µg |
 | Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.81 mg |
+| Vitamin B2 (riboflavin) | 0.26 mg |
+| Vitamin B3 (niacin) | 4.7 mg |
+| Vitamin B6 | 0.4 mg |
+| Folate (vitamin B11) | 162 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 7 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 5.1 mg |
-| Vitamin C | 7 mg |
-| Vitamin B1 | 0.81 mg |
-| Vitamin B2 | 0.26 mg |
-| Vitamin B3 | 4.7 mg |
-| Vitamin B6 | 0.4 mg |
-| Folate (B9) | 162 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.170. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.8 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Mustard seed"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_fd07a050](http://aims.fao.org/aos/agrovoc/c_fd07a050)
 
 ## Recipes (42)
 

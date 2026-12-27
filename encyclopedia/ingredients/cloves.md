@@ -8,7 +8,7 @@ Species of plant. Latin: *Syzygium aromaticum*. [Wikipedia](https://en.wikipedia
 
 ## What it weighs
 
-teaspoon: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cloves, ground".
+teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cloves, ground"); decilitre: about 42.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, cloves, ground").
 
 ## Diet
 
@@ -54,6 +54,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Advieh](../mixes/w-advieh.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md), [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md), [Chermoula](../mixes/w-chermoula.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Curry paste](../mixes/w-curry-paste.md), [Epis](../mixes/w-epis.md), [Five-spice powder](../mixes/w-five-spice-powder.md), [Garam masala](../mixes/w-garam-masala.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Homemade Five-Spice Powder](../mixes/h-homemade-five-spice-powder.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Húng lìu](../mixes/w-hung-liu.md), [Kala masala](../mixes/w-kala-masala.md), [Meat Masala](../mixes/m-meat-masala.md), [Mitmita](../mixes/w-mitmita.md), [Mixed spice](../mixes/w-mixed-spice.md), [Mulling Spice with Anise](../mixes/m-mulling-spice-with-anise.md), [Mulling spices](../mixes/w-mulling-spices.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Powder-douce](../mixes/w-powder-douce.md), [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md), [Quatre épices](../mixes/w-quatre-epices.md), [Qâlat daqqa](../mixes/w-qalat-daqqa.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Recado rojo](../mixes/w-recado-rojo.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Sweetened Mulling Spice Mix](../mixes/s-sweetened-mulling-spice-mix.md), [Thuna paha](../mixes/w-thuna-paha.md), [Xawaash](../mixes/w-xawaash.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md)
 
+## Choosing and keeping
+
+Cloves are available both whole and ground. High-quality whole cloves can be ascertained by pressing a nail or other sharp item into the stem to see if the essential oil comes out. Though whole spices last longer and can be ground at home, you won't want to grind cloves in anything that has plastic parts—the oil is corrosive and lingering, and this will ruin the equipment.
+
+Like all spices, store cloves at room temperature in an airtight container, sequestered from light, heat, and moisture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Clove), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 16 of 179 recipes
@@ -65,6 +73,7 @@ Cloves (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 335 kcal |
 | Protein | 5.97 g |
 | Fat | 13 g |
 | Saturated fat | 3.95 g |
@@ -78,17 +87,27 @@ Cloves (as-sold; same food).
 | Potassium | 1020 mg |
 | Zinc | 2.32 mg |
 | Vitamin A | 3.75 µg |
+| Vitamin B1 (thiamin) | 0.16 mg |
+| Vitamin B2 (riboflavin) | 0.22 mg |
+| Vitamin B3 (niacin) | 1.56 mg |
+| Vitamin B6 | 0.39 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 8.82 mg |
 | Vitamin K1 | 142 µg |
-| Vitamin C | 0.2 mg |
-| Vitamin B1 | 0.16 mg |
-| Vitamin B2 | 0.22 mg |
-| Vitamin B3 | 1.56 mg |
-| Vitamin B6 | 0.39 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11052. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cloves"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_14762](http://aims.fao.org/aos/agrovoc/c_14762) · [Britannica plant/clove-tree](https://www.britannica.com/plant/clove-tree) · [GBIF 3183002](https://www.gbif.org/species/3183002) · [NCBI taxonomy 219868](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=219868) · [World Flora Online wfo-0000318267](https://www.worldfloraonline.org/taxon/wfo-0000318267)
 
 ## Recipes (108)
 

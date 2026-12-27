@@ -14,6 +14,10 @@ Class of marine invertebrates. Latin: *Echinoidea*. [Wikipedia](https://en.wikip
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica animal/echinoid](https://www.britannica.com/animal/echinoid) · [GBIF 221](https://www.gbif.org/species/221) · [NCBI taxonomy 7625](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=7625)
+
 ## Recipes (1)
 
 - [Bouillabaisse](../../catalogue/recipes/b/bouillabaisse.md)

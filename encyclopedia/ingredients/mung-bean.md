@@ -8,7 +8,7 @@ Species of plant. Latin: *Vigna radiata*. [Wikipedia](https://en.wikipedia.org/w
 
 ## What it weighs
 
-decilitre: about 80 g, tablespoon: about 12 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Beans, mung, uncooked".
+decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Beans, mung, uncooked"); tablespoon: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Beans, mung, uncooked").
 
 ## Diet
 
@@ -23,6 +23,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 
+## Choosing and keeping
+
+Mung beans can be purchased fresh, dried, and dried before splitting into dal. It may also be available powdered.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mung_Bean), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 3 of 179 recipes
@@ -33,6 +39,7 @@ Beans, mung, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 295 kcal |
 | Protein | 23.9 g |
 | Fat | 1.1 g |
 | Saturated fat | 0.3 g |
@@ -48,17 +55,27 @@ Beans, mung, uncooked (raw; same food).
 | Iodine | 7 µg |
 | Selenium | 16 µg |
 | Vitamin A | 4 µg |
+| Vitamin B1 (thiamin) | 0.36 mg |
+| Vitamin B2 (riboflavin) | 0.26 mg |
+| Vitamin B3 (niacin) | 2.1 mg |
+| Vitamin B6 | 0.38 mg |
+| Folate (vitamin B11) | 140 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.5 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.36 mg |
-| Vitamin B2 | 0.26 mg |
-| Vitamin B3 | 2.1 mg |
-| Vitamin B6 | 0.38 mg |
-| Folate (B9) | 140 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.089. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beans, mung, mature, seeds, dry"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/mung-bean](https://www.britannica.com/plant/mung-bean) · [GBIF 2982380](https://www.gbif.org/species/2982380) · [NCBI taxonomy 157791](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=157791) · [World Flora Online wfo-0000183493](https://www.worldfloraonline.org/taxon/wfo-0000183493)
 
 ## Recipes (5)
 

@@ -2,9 +2,9 @@
 
 *ananas in blik*, fruit. 
 
-## What it weighs
+## What it is
 
-ring: about 40 g, decilitre: about 105 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pineapple, canned, in syrup".
+Canned food. [Wikidata Q112875918](https://www.wikidata.org/wiki/Q112875918)
 
 ## Diet
 
@@ -31,6 +31,7 @@ Pineapple, canned, in syrup (tinned; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 69 kcal |
 | Protein | 0.5 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -46,15 +47,15 @@ Pineapple, canned, in syrup (tinned; same food).
 | Iodine | 1 µg |
 | Selenium | 0 µg |
 | Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 13 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 13 mg |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.07 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.519. A nutrient that is not listed is not known.
 

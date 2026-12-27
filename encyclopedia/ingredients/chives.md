@@ -8,7 +8,7 @@ Edible species of plant. Latin: *Allium schoenoprasum*. [Wikipedia](https://en.w
 
 ## What it weighs
 
-tablespoon: about 3 g, decilitre: about 18 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Chives, raw".
+tablespoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chives, raw"); decilitre: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chives, raw"); decilitre chopped: about 20.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Chives, raw").
 
 ## Diet
 
@@ -40,12 +40,19 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Fines herbes](../mixes/w-fines-herbes.md), [Homemade Fines Herbes](../mixes/h-homemade-fines-herbes.md)
 
+## Choosing and keeping
+
+When selecting fresh chives, look for bright green and unblemished stems. They shouldn't be wilted or slimy. Store them in the fridge in an airtight container for up to a few days. Dried chives are also available, but they are much less vibrant.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chive), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Chives, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 26 kcal |
 | Protein | 2.7 g |
 | Fat | 0.4 g |
 | Saturated fat | 0 g |
@@ -61,17 +68,21 @@ Chives, raw (raw; same food).
 | Iodine | 0.3 µg |
 | Selenium | 0 µg |
 | Vitamin A | 618 µg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 0.6 mg |
+| Vitamin B6 | 0.18 mg |
+| Folate (vitamin B11) | 55 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 23 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 3.7 mg |
-| Vitamin C | 23 mg |
-| Vitamin B1 | 0.05 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 0.6 mg |
-| Vitamin B6 | 0.18 mg |
-| Folate (B9) | 55 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.034. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica plant/chive](https://www.britannica.com/plant/chive) · [GBIF 2855860](https://www.gbif.org/species/2855860) · [NCBI taxonomy 74900](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=74900) · [Plants For A Future Allium schoenoprasum](https://pfaf.org/user/Plant.aspx?LatinName=Allium%20schoenoprasum) · [World Flora Online wfo-0000757278](https://www.worldfloraonline.org/taxon/wfo-0000757278)
 
 ## Recipes (26)
 

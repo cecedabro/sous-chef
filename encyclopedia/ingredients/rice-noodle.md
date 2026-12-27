@@ -31,6 +31,7 @@ Noodles, rice, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 361 kcal |
 | Protein | 6 g |
 | Fat | 0.6 g |
 | Saturated fat | 0.2 g |
@@ -46,17 +47,23 @@ Noodles, rice, uncooked (raw; same food).
 | Iodine | 3 µg |
 | Selenium | 15 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.02 mg |
-| Folate (B9) | 3 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.331. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Rice noodle, dried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

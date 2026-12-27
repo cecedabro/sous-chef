@@ -4,30 +4,38 @@ First version, 2026-12-26. Started like this, only your own computer can open it
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-.venv/bin/python tools/build_knowledge.py        # only the first time, and after a change in the data
+.venv/bin/python -m pipeline build        # only the first time, and after a change in the data
 .venv/bin/python -m app                          # then open http://127.0.0.1:8017
 ```
 
 | Page | What it does |
 |---|---|
-| Kitchen | What you have, low or gone, on drawn shelves. A date only if you type it. Every change can be undone. One small push a day, with the reason |
-| Cook | Type "ik wil mijn zalm opmaken" or a dish. Recipes with least missing first, and first what must be used. Plain code, no AI |
-| Recipe | The original text, what you have and miss, safety, nutrition with how much of it was counted, timers, "I cooked this" |
+| Kitchen | What you have, low or gone, on shelves. What must be used first on top. Every change can be undone. One small push a day, with the reason |
+| Cook | Type "ik wil mijn zalm opmaken" or a dish, or choose a cuisine or diet. Least missing first, and first what must be used. Plain code, no AI |
+| Recipe | The original text, with Celsius and centimetres behind Fahrenheit and inches. What you have and miss, safety, nutrition with how much of it was counted, timers, "I cooked this" |
+| Shop | The shopping list, in the order of a shop. What is missing for a dish goes on it with one button; what you bought goes into the kitchen |
 | Exact steps | Five recipes as exact steps. For bread: the dough in baker's percentages, and a time plan back from "ready at" |
-| Learn | The encyclopedia: ingredients, spice mixes, wild plants, cuisines, methods. Every link opens inside the app |
-| Week | Nutrients from the meals you logged, against the [EU label amounts](../knowledge/daily-intake.yaml) |
-| Me | What you must not have, and stricter safety when somebody is pregnant, very young, old or ill |
+| Learn | 1,726 ingredients with what goes with them, how to choose and keep them, what can replace them, nutrition, taste, weights and footprint. Also spice mixes, cuisines, methods, wild plants and articles |
+| Sources | Where everything comes from. Each ingredient page ends with every claim on it, with the record it came from |
+| Week | What you ate next to the [Dutch food advice](../knowledge/guidelines.yaml), and nutrients next to the [EU label amounts](../knowledge/daily-intake.yaml) or [EFSA's numbers](../knowledge/reference-intakes.yaml) for men or women |
+| Me | The look of the pictures (three styles), what you must not have, and stricter safety when somebody is pregnant, very young, old or ill |
 
 ## How it is built
 
 | File | Job |
 |---|---|
-| `app/kitchen.py` | Personal data in `private/kitchen.db` (never in git). A list of events; the newest one counts |
+| `app/web.py` | Puts the app together and keeps other websites out |
+| `app/pages/` | One file per part of the app: `kitchen`, `cook`, `shopping`, `learn`, `week`, `sources`, `settings` |
+| `app/context.py` | What every page needs: the knowledge, your kitchen, and the way to show a page |
+| `app/templates/` | The pages. `parts.html` has what they share: a picture, a dish on a card. No thinking here |
+| `app/static/app.css` | One stylesheet; the first part has the colours of each look |
+| `app/looks.py`, `app/static/art/` | The pictures, see [art/](../art/README.md). No picture yet: `static/drawings.js` draws one |
+| `app/kitchen.py` | Personal data in `private/kitchen.db` (never in git). The stock is a list of events; the newest one counts |
 | `app/find.py` | Searches the catalogue with the stock. Cheddar counts as cheese, cheese does not count as cheddar |
 | `app/helper.py` | The AI on a short lead, see below |
-| `app/nudges.py`, `app/goals.py` | The daily push, the week in nutrients |
-| `app/web.py`, `app/templates/` | The pages. No thinking here |
-| `engine/amounts.py`, `engine/baking.py` | "2 onions" to grams, dough percentages and the time plan |
+| `app/nudges.py`, `app/goals.py` | The daily push, the week next to the advice |
+| `engine/dossier.py` | Everything about one ingredient, each part with its source |
+| `engine/amounts.py`, `engine/units.py`, `engine/baking.py` | "2 onions" to grams, 350 °F to 175 °C, dough percentages and the time plan |
 
 ## The AI on a short lead
 
@@ -57,7 +65,8 @@ It needs no internet. `/healthz` answers `ok` and tells nothing else.
 
 ## Limits
 
-- 44% of the recognised recipe lines has a weight we can prove. The rest counts as unknown, never as zero, so nutrition is on the low side. The page shows how much was counted.
+- Not every recipe line has a weight we can prove. The rest counts as unknown, never as zero, so nutrition is on the low side. The page shows how much was counted.
+- In the week, food counts with its weight in the recipe. Dried beans weigh more on your plate than in the pack, so there it is "at least".
 - Most recipes do not say how many people they serve. You fill that in when you log it.
 - The time plan of a bread knows no time for steps where the recipe gives none, such as shaping. The page names them.
 - No login. Everybody who can reach it can read and change it, so never put it on the internet like this.

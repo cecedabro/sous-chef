@@ -6,6 +6,10 @@
 
 Species of plant. Latin: *Trigonella foenum-graecum*. [Wikipedia](https://en.wikipedia.org/wiki/Fenugreek) · [Nederlands](https://nl.wikipedia.org/wiki/Fenegriek) · [Wikidata Q133205](https://www.wikidata.org/wiki/Q133205)
 
+## What it weighs
+
+decilitre: about 75.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, fenugreek seed").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -49,6 +53,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Awaze](../mixes/w-awaze.md), [Berbere](../mixes/w-berbere.md), [Curry powder](../mixes/w-curry-powder.md), [Hawaij](../mixes/w-hawaij.md), [Masala dabba](../mixes/w-masala-dabba.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Panch phoron](../mixes/w-panch-phoron.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Vadouvan](../mixes/w-vadouvan.md)
 
+## Choosing and keeping
+
+Fresh fenugreek leaves are perishable and should be stored in the fridge for a few days like other leafy greens. Dried fenugreek leaves keep well at room temperature. Fenugreek seeds keep for a very long time (months to years) at room temperature if kept in an airtight container away from light, heat, and moisture. Ground fenugreek seed has a shorter shelf life than whole—storage in the fridge can help.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fenugreek), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 7 of 179 recipes
@@ -62,22 +72,32 @@ Fenugreek seeds (as-sold; same food).
 | Protein | 23.8 g |
 | Fat | 7.4 g |
 | Saturated fat | 1.1 g |
-| Sodium | 43 mg |
+| Salt | below 0.1075 g |
 | Calcium | 130 mg |
 | Iron | 23.3 mg |
 | Magnesium | 170 mg |
 | Potassium | 650 mg |
 | Zinc | 6.9 mg |
 | Vitamin A | 17 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.33 mg |
-| Vitamin B2 | 0.35 mg |
-| Vitamin B3 | 1.3 mg |
-| Folate (B9) | 71 µg |
+| Vitamin B1 (thiamin) | 0.33 mg |
+| Vitamin B2 (riboflavin) | 0.35 mg |
+| Vitamin B3 (niacin) | 1.3 mg |
+| Folate (vitamin B11) | 71 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | trace |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-828. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Fenugreek, seed"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/fenugreek](https://www.britannica.com/plant/fenugreek) · [GBIF 5360475](https://www.gbif.org/species/5360475) · [NCBI taxonomy 78534](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=78534) · [World Flora Online wfo-0000212944](https://www.worldfloraonline.org/taxon/wfo-0000212944)
 
 ## Recipes (14)
 

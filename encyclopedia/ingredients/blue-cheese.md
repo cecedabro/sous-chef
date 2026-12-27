@@ -6,6 +6,10 @@
 
 Cheese made with cultures of the mold Penicillium roqueforti. [Wikipedia](https://en.wikipedia.org/wiki/Blue_cheese) · [Nederlands](https://nl.wikipedia.org/wiki/Blauwschimmelkaas) · [Wikidata Q746471](https://www.wikidata.org/wiki/Q746471)
 
+## What it weighs
+
+decilitre crumbled: about 57.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, blue").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -20,12 +24,21 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 - **[iceberg lettuce](../ingredients/iceberg-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Choosing and keeping
+
+Before purchasing gorgonzola, decide whether you prefer a milder or sharper flavor. For the former, look for a paler color, which may be labeled as "dolce". For the latter, aim for a darker color or "picante" labeling. No matter what, the cheese should never be brown, which means it's gone bad and should be avoided.
+
+Store gorgonzola in the fridge for up to a couple weeks—note that it will continue to age and become stronger in flavor during this time. Make sure to keep it well wrapped to prevent it from drying out.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Gorgonzola_Cheese), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Blue cheese, from cow's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 361 kcal |
 | Protein | 16.8 g |
 | Fat | 32.5 g |
 | Saturated fat | 22.5 g |
@@ -41,18 +54,28 @@ Blue cheese, from cow's milk (as-sold; same food).
 | Iodine | 48 µg |
 | Selenium | 16.1 µg |
 | Vitamin A | 226 µg |
+| Vitamin B1 (thiamin) | below 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.43 mg |
+| Vitamin B3 (niacin) | 1.5 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 47 µg |
+| Vitamin B12 | 0.74 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | below 0.2 µg |
 | Vitamin E | below 0.1 mg |
 | Vitamin K1 | 2.4 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | below 0.05 mg |
-| Vitamin B2 | 0.43 mg |
-| Vitamin B3 | 1.5 mg |
-| Vitamin B6 | 0.07 mg |
-| Folate (B9) | 47 µg |
-| Vitamin B12 | 0.74 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12520. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Blue cheese, from cow's milk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/blue-cheese](https://www.britannica.com/topic/blue-cheese)
 
 ## Recipes (4)
 

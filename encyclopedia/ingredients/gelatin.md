@@ -8,7 +8,7 @@ Mixture of peptides and proteins derived from connective tissues of animals. [Wi
 
 ## What it weighs
 
-piece: about 2 g, tablespoon: about 8 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Gelatin".
+piece: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Gelatin"); tablespoon: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Gelatin").
 
 ## Diet
 
@@ -29,12 +29,21 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[mango juice](../ingredients/mango-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Choosing and keeping
+
+The kind of gelatin you select will depend on a variety of factors, such as dietary restrictions, desired properties, and budget. For example, bovine gelatin is kosher and halal but less commonly available. Fish gelatin is kosher and halal, but it is weaker and can sometimes have a fishy odor. High-bloom gelatins are more expensive but often clearer and milder in flavor than low-bloom gelatins.
+
+Store all dry gelatin in an airtight container away from light, heat, and moisture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Gelatin), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Gelatin (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 343 kcal |
 | Protein | 85.6 g |
 | Fat | 0.1 g |
 | Saturated fat | 0.1 g |
@@ -50,17 +59,27 @@ Gelatin (as-sold; same food).
 | Iodine | 5 µg |
 | Selenium | 1 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.23 mg |
+| Vitamin B3 (niacin) | 0.09 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 30 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.23 mg |
-| Vitamin B3 | 0.09 mg |
-| Vitamin B6 | 0.01 mg |
-| Folate (B9) | 30 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 12.110. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Gelatine, dried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_3209](http://aims.fao.org/aos/agrovoc/c_3209) · [Britannica topic/gelatin](https://www.britannica.com/topic/gelatin) · [E number E428](https://en.wikipedia.org/wiki/E_number)
 
 ## Recipes (9)
 

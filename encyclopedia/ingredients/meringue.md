@@ -8,7 +8,7 @@ Sugar confectionery made from whipped egg whites and sugar. [Wikipedia](https://
 
 ## What it weighs
 
-piece: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Meringue".
+piece: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Meringue").
 
 ## Diet
 
@@ -31,6 +31,7 @@ Meringue (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 396 kcal |
 | Protein | 4.82 g |
 | Fat | 0.52 g |
 | Saturated fat | below 0.005 g |
@@ -46,17 +47,27 @@ Meringue (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 3 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | 0.24 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 0.1 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | trace |
-| Vitamin B2 | 0.24 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.01 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 0.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 24520. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Meringue"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/meringue](https://www.britannica.com/topic/meringue)
 
 ## Recipes (2)
 

@@ -19,6 +19,7 @@ Mango, dried (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 268 kcal |
 | Protein | 3.1 g |
 | Fat | 0 g |
 | Saturated fat | 0.2 g |
@@ -34,15 +35,15 @@ Mango, dried (as-sold; same food).
 | Iodine | 0 µg |
 | Selenium | 14 µg |
 | Vitamin A | 206 µg |
+| Vitamin B1 (thiamin) | 0.08 mg |
+| Vitamin B2 (riboflavin) | 0.27 mg |
+| Vitamin B3 (niacin) | 2.4 mg |
+| Vitamin B6 | 0.08 mg |
+| Folate (vitamin B11) | 280 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 28 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 3.8 mg |
-| Vitamin C | 28 mg |
-| Vitamin B1 | 0.08 mg |
-| Vitamin B2 | 0.27 mg |
-| Vitamin B3 | 2.4 mg |
-| Vitamin B6 | 0.08 mg |
-| Folate (B9) | 280 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.226. A nutrient that is not listed is not known.
 

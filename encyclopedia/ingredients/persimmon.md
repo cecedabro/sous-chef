@@ -16,6 +16,7 @@ Persimmon, flesh and skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 66 kcal |
 | Protein | 0.88 g |
 | Fat | below 0.3 g |
 | Saturated fat | below 0.01 g |
@@ -31,17 +32,27 @@ Persimmon, flesh and skin, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 15 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | below 0.01 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 3.41 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.12 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 3.41 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | below 0.01 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13066. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Persimmon, pulp, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_11934](http://aims.fao.org/aos/agrovoc/c_11934) · [Britannica plant/persimmon](https://www.britannica.com/plant/persimmon)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

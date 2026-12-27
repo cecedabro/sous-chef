@@ -25,6 +25,10 @@ Food additive and thickener. [Wikipedia](https://en.wikipedia.org/wiki/Xanthan_g
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[E number E415](https://en.wikipedia.org/wiki/E_number)
+
 ## Recipes (4)
 
 - [Cabbage Fufu](../../catalogue/recipes/c/cabbage-fufu.md)

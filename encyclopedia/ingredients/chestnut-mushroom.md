@@ -2,6 +2,10 @@
 
 *kastanjechampignon*, vegetable. Family: chestnut mushroom → mushroom.
 
+## What it weighs
+
+decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece large: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece medium: about 18 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); slice: about 6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece small: about 10 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -31,6 +35,7 @@ Mushroom, all types, raw (raw; borrowed from mushroom).
 
 | What | Amount |
 |---|---|
+| Energy | 24.3 kcal |
 | Protein | 2.42 g |
 | Fat | 0.34 g |
 | Saturated fat | 0.05 g |
@@ -46,15 +51,15 @@ Mushroom, all types, raw (raw; borrowed from mushroom).
 | Iodine | 1.88 µg |
 | Selenium | below 2.78 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.081 mg |
+| Vitamin B2 (riboflavin) | 0.4 mg |
+| Vitamin B3 (niacin) | 3.61 mg |
+| Vitamin B6 | 0.1 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2.1 mg |
 | Vitamin D | 0.2 µg |
 | Vitamin E | 0.01 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 2.1 mg |
-| Vitamin B1 | 0.081 mg |
-| Vitamin B2 | 0.4 mg |
-| Vitamin B3 | 3.61 mg |
-| Vitamin B6 | 0.1 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20010. A nutrient that is not listed is not known.
 

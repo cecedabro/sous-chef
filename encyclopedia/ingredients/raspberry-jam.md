@@ -8,7 +8,7 @@ Jam made from raspberries. [Wikipedia](https://en.wikipedia.org/wiki/Raspberry_j
 
 ## What it weighs
 
-tablespoon: about 16 g, decilitre: about 115 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Raspberry jam".
+tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Raspberry jam"); decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Raspberry jam").
 
 ## Diet
 
@@ -28,6 +28,7 @@ Jam, raspberry (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 232 kcal |
 | Protein | 0.56 g |
 | Fat | 0.17 g |
 | Saturated fat | 0.071 g |
@@ -43,14 +44,20 @@ Jam, raspberry (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
-| Vitamin K1 | 2 µg |
-| Vitamin C | 2.93 mg |
-| Vitamin B1 | 0.019 mg |
-| Vitamin B2 | 0.012 mg |
-| Vitamin B3 | below 0.1 mg |
+| Vitamin B1 (thiamin) | 0.019 mg |
+| Vitamin B2 (riboflavin) | 0.012 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
 | Vitamin B6 | 0.029 mg |
+| Vitamin C | 2.93 mg |
+| Vitamin K1 | 2 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31062. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Jam, raspberry"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (8)
 

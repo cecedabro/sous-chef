@@ -23,6 +23,7 @@ Arctic char, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 103 kcal |
 | Protein | 19.8 g |
 | Fat | 2.7 g |
 | Saturated fat | 2.2 g |
@@ -36,14 +37,24 @@ Arctic char, raw (raw; same food).
 | Potassium | 370 mg |
 | Zinc | 0.67 mg |
 | Selenium | 16 µg |
+| Vitamin B1 (thiamin) | 0.16 mg |
+| Vitamin B2 (riboflavin) | 0.09 mg |
+| Vitamin B6 | 0.37 mg |
+| Vitamin C | 0 mg |
 | Vitamin D | 9 µg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.16 mg |
-| Vitamin B2 | 0.09 mg |
-| Vitamin B6 | 0.37 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26171. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Arctic char, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/Arctic-char](https://www.britannica.com/animal/Arctic-char) · [GBIF 4284021](https://www.gbif.org/species/4284021) · [NCBI taxonomy 8036](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8036)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

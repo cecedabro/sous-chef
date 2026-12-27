@@ -17,6 +17,7 @@ CREATE TABLE IF NOT EXISTS event (id INTEGER PRIMARY KEY, at TEXT NOT NULL, batc
 CREATE TABLE IF NOT EXISTS meal (id INTEGER PRIMARY KEY, day TEXT NOT NULL, recipe TEXT NOT NULL, title TEXT NOT NULL, eaten REAL NOT NULL, servings REAL, rating INTEGER, note TEXT, batch INTEGER);
 CREATE TABLE IF NOT EXISTS meal_item (meal INTEGER NOT NULL REFERENCES meal(id) ON DELETE CASCADE, ingredient TEXT NOT NULL, grams REAL);
 CREATE TABLE IF NOT EXISTS idea (id INTEGER PRIMARY KEY, at TEXT NOT NULL, question TEXT NOT NULL, data TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS shopping (id INTEGER PRIMARY KEY, at TEXT NOT NULL, ingredient TEXT, text TEXT NOT NULL, recipe TEXT);
 CREATE TABLE IF NOT EXISTS setting (key TEXT PRIMARY KEY, value TEXT NOT NULL);'''
 
 @dataclass(frozen=True)
@@ -69,6 +70,17 @@ class Kitchen:
         with self.db: return self.db.execute('INSERT INTO idea (at, question, data) VALUES (?,?,?)', (dt.datetime.now().isoformat(timespec='seconds'), question, json.dumps(data))).lastrowid
     def idea(self, n):
         r = self.db.execute('SELECT data FROM idea WHERE id = ?', (n,)).fetchone(); return json.loads(r[0]) if r else None
+
+    def shopping(self):
+        """What is on the list: [dict(id, ingredient or None, text, recipe or None)]"""
+        return [dict(zip(('id', 'ingredient', 'text', 'recipe'), r)) for r in self.db.execute('SELECT id, ingredient, text, recipe FROM shopping ORDER BY id')]
+    def want(self, ingredient, text, recipe=None):
+        """Put something on the list. False when it was there already."""
+        if any(x['ingredient'] == ingredient if ingredient else x['text'].lower() == text.lower() for x in self.shopping()): return False
+        with self.db: self.db.execute('INSERT INTO shopping (at, ingredient, text, recipe) VALUES (?,?,?,?)', (dt.datetime.now().isoformat(timespec='seconds'), ingredient, text, recipe))
+        return True
+    def unwant(self, n):
+        with self.db: self.db.execute('DELETE FROM shopping WHERE id = ?', (n,))
 
     def get(self, key, default=None):
         r = self.db.execute('SELECT value FROM setting WHERE key = ?', (key,)).fetchone(); return json.loads(r[0]) if r else default

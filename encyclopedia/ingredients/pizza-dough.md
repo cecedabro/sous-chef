@@ -31,6 +31,7 @@ Pizza dough, prepacked, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 240 kcal |
 | Protein | 7.05 g |
 | Fat | 3.45 g |
 | Saturated fat | 0.25 g |
@@ -40,6 +41,12 @@ Pizza dough, prepacked, raw (raw; same food).
 | Salt | 1.31 g |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 37001. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pizza base, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (4)
 

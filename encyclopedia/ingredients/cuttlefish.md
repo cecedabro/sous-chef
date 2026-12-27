@@ -22,6 +22,7 @@ Cuttlefish, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 76.3 kcal |
 | Protein | 16.2 g |
 | Fat | 1.05 g |
 | Saturated fat | 0.37 g |
@@ -37,17 +38,21 @@ Cuttlefish, raw (raw; same food).
 | Iodine | 21 µg |
 | Selenium | 65 µg |
 | Vitamin A | 25 µg |
+| Vitamin B1 (thiamin) | 0.057 mg |
+| Vitamin B2 (riboflavin) | 0.37 mg |
+| Vitamin B3 (niacin) | 2.1 mg |
+| Vitamin B6 | 0.33 mg |
+| Folate (vitamin B11) | 14 µg |
+| Vitamin B12 | 2.5 µg |
+| Vitamin C | 5.3 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 2.4 mg |
-| Vitamin C | 5.3 mg |
-| Vitamin B1 | 0.057 mg |
-| Vitamin B2 | 0.37 mg |
-| Vitamin B3 | 2.1 mg |
-| Vitamin B6 | 0.33 mg |
-| Folate (B9) | 14 µg |
-| Vitamin B12 | 2.5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10016. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 6832](https://www.gbif.org/species/6832) · [NCBI taxonomy 6608](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6608)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

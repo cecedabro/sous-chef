@@ -33,12 +33,19 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[beetroot](../ingredients/beetroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
+## Choosing and keeping
+
+Due in part to its high fat content, fresh herring is even more perishable than other fish, so it is not always commonly available. It should have the same markers of quality as other fresh fish, with a fresh smell. Cook as soon as possible.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Herring), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Atlantic herring, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 176 kcal |
 | Protein | 17.7 g |
 | Fat | 11.7 g |
 | Saturated fat | 2.82 g |
@@ -54,18 +61,28 @@ Atlantic herring, raw (raw; same food).
 | Iodine | 54.1 µg |
 | Selenium | 31.2 µg |
 | Vitamin A | 38.1 µg |
+| Vitamin B1 (thiamin) | 0.035 mg |
+| Vitamin B2 (riboflavin) | 0.24 mg |
+| Vitamin B3 (niacin) | 3.95 mg |
+| Vitamin B6 | 0.38 mg |
+| Folate (vitamin B11) | 9.4 µg |
+| Vitamin B12 | 11.5 µg |
+| Vitamin C | 0.75 mg |
 | Vitamin D | 10.7 µg |
 | Vitamin E | 1.21 mg |
 | Vitamin K1 | 0.45 µg |
-| Vitamin C | 0.75 mg |
-| Vitamin B1 | 0.035 mg |
-| Vitamin B2 | 0.24 mg |
-| Vitamin B3 | 3.95 mg |
-| Vitamin B6 | 0.38 mg |
-| Folate (B9) | 9.4 µg |
-| Vitamin B12 | 11.5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26011. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Atlantic herring, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/herring](https://www.britannica.com/animal/herring)
 
 ## Recipes (2)
 

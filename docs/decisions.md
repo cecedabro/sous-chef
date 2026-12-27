@@ -64,12 +64,18 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 57 | 2026-12-26 | The app opens on one computer only and refuses other websites. Phone or hosting is a separate decision (made in 60) | It holds personal data and has no login | Proposed |
 | 58 | 2026-12-26 | The week in nutrients uses the EU label amounts, counts only logged meals, and advises from five meals | One official number for everybody; with fewer meals it is a guess | Proposed |
 | 59 | 2026-12-26 | A weight comes from the recipe or the Norwegian table, otherwise it is unknown | A guessed weight makes a wrong nutrition look exact | Proposed |
-| 60 | 2026-12-27 | The app runs on his home server, on the home network only, without a login | "Deploy the app on the homelab on the local network only" | Agreed; that it has no login: proposed |
+| 60 | 2026-12-27 | The app runs on his home server, on the home network only, without a login | "Deploy the app on the homelab on the local network only" | Agreed, also without a login: "it doesn't need a login now" |
+| 61 | 2026-12-27 | The data can be updated by script, without AI: `python3 -m pipeline update` | "I want it to all run from code and scripts" | Agreed, built |
+| 62 | 2026-12-27 | Nutrition order is now France, Norway, Britain, Switzerland, Sweden, and America last. Links by name are made by script, with a check on the numbers | More ingredients filled; his wish for Europe first stays | Proposed, replaces 53 |
+| 63 | 2026-12-27 | Every claim has a line with its source, record and how it was linked (view `claim`), shown on every ingredient page | "traceable with lineage in claims" | Agreed, built |
+| 64 | 2026-12-27 | Three looks for the pictures: drawing (standard), Dutch master, and old print | Drawing and Dutch master are his wish; old print is my choice, close to the woodblock print and realistic styles he liked | First two agreed, third proposed |
+| 65 | 2026-12-27 | The week is compared with the advice of the Dutch Health Council in grams of food, not only with nutrients | Food groups are what the advice is about, and easier to act on | Proposed |
+| 66 | 2026-12-27 | Footprint numbers are shown but never ranked or compared | RIVM asks this for its own numbers | Proposed |
+| 67 | 2026-12-27 | A shopping list, filled from a recipe or from what is low | The missing step between "what can I cook" and cooking | Proposed |
 
 ## Still open
 
 - How to show a very full fridge: group similar items, or let a shelf scroll.
-- Pictures for all ingredients: a few base shapes (jar, can, bottle, bag, tray, tub) with other colours cover the packed items; fruit and vegetables need their own.
 
 - Ten dishes he loves, as links or names (for step 3).
 - Which cookbooks, and in what form (for step 6).

@@ -16,5 +16,9 @@ Species of plant. Latin: *Cardamine pratensis*. [Wikipedia](https://en.wikipedia
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica plant/mayflower-plant](https://www.britannica.com/plant/mayflower-plant) · [GBIF 7972010](https://www.gbif.org/species/7972010) · [NCBI taxonomy 50465](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=50465) · [World Flora Online wfo-0000587355](https://www.worldfloraonline.org/taxon/wfo-0000587355)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -2,6 +2,10 @@
 
 *kippenkarkas*, meat. Family: chicken carcass → chicken.
 
+## What it weighs
+
+piece: about 990 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chicken, with skin, raw").
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -18,6 +22,7 @@ Chicken, meat and skin, raw (raw; borrowed from chicken).
 
 | What | Amount |
 |---|---|
+| Energy | 173 kcal |
 | Protein | 21.5 g |
 | Fat | 9.54 g |
 | Saturated fat | 2.46 g |
@@ -33,16 +38,16 @@ Chicken, meat and skin, raw (raw; borrowed from chicken).
 | Iodine | 3.18 µg |
 | Selenium | 10 µg |
 | Vitamin A | 26 µg |
+| Vitamin B1 (thiamin) | 0.17 mg |
+| Vitamin B2 (riboflavin) | 0.82 mg |
+| Vitamin B3 (niacin) | 6.68 mg |
+| Vitamin B6 | 0.71 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 2.21 µg |
+| Vitamin C | 1.6 mg |
 | Vitamin D | 0.2 µg |
 | Vitamin E | 0.44 mg |
 | Vitamin K1 | 1.5 µg |
-| Vitamin C | 1.6 mg |
-| Vitamin B1 | 0.17 mg |
-| Vitamin B2 | 0.82 mg |
-| Vitamin B3 | 6.68 mg |
-| Vitamin B6 | 0.71 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 2.21 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36016. A nutrient that is not listed is not known.
 

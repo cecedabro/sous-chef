@@ -22,7 +22,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Coconut, dried (coco flakes) (dried; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 653 kcal |
+| Protein | 7.6 g |
+| Fat | 61.3 g |
+| Saturated fat | 53.3 g |
+| Carbohydrate | 5.3 g |
+| Sugars | 5.3 g |
+| Fibre | 24.7 g |
+| Salt | 0 g |
+| Calcium | 11 mg |
+| Iron | 2.8 mg |
+| Magnesium | 100 mg |
+| Potassium | 710 mg |
+| Zinc | 1.5 mg |
+| Iodine | 6 µg |
+| Selenium | 6.9 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0.6 mg |
+| Vitamin B6 | 0.09 mg |
+| Folate (vitamin B11) | 20.6 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.08 mg |
+
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 742. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

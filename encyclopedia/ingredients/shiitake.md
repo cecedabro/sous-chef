@@ -8,7 +8,7 @@ Species of fungus. Latin: *Lentinula edodes*. [Wikipedia](https://en.wikipedia.o
 
 ## What it weighs
 
-piece: about 8 g, decilitre: about 30 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Mushroom, shiitake, raw".
+piece: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Mushroom, shiitake, raw"); decilitre: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Mushroom, shiitake, raw").
 
 ## Diet
 
@@ -41,6 +41,7 @@ Mushroom, shiitake, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 27 kcal |
 | Protein | 1.8 g |
 | Fat | 0.3 g |
 | Saturated fat | 0 g |
@@ -55,17 +56,21 @@ Mushroom, shiitake, raw (raw; same food).
 | Zinc | 0.8 mg |
 | Selenium | 0 µg |
 | Vitamin A | 4 µg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 2.6 mg |
+| Vitamin B6 | 0.29 mg |
+| Folate (vitamin B11) | 25 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2 mg |
 | Vitamin D | 0.1 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 2 mg |
-| Vitamin B1 | 0.05 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 2.6 mg |
-| Vitamin B6 | 0.29 mg |
-| Folate (B9) | 25 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.127. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica science/shiitake-mushroom](https://www.britannica.com/science/shiitake-mushroom) · [GBIF 2537743](https://www.gbif.org/species/2537743) · [NCBI taxonomy 5353](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5353)
 
 ## Recipes (9)
 

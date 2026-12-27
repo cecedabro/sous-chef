@@ -38,12 +38,19 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[whole wheat bread](../ingredients/whole-wheat-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[pork loin](../ingredients/pork-loin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
+## Choosing and keeping
+
+Preserves have a fairly long shelf life in general due to their high sugar content and acidity, though they will eventually succumb to mold. To prevent this, preserves are very commonly canned, which extends their lifetime to years provided the seal stays intact. As with most foods, it's a good idea to keep them away from light and heat to optimally preserve their flavor.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fruit_Preserves), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Jam or marmalade, miscellaneaous fruits, sugar content unknown, (average) (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 235 kcal |
 | Protein | 0.36 g |
 | Fat | 0.27 g |
 | Saturated fat | 0.068 g |
@@ -57,12 +64,18 @@ Jam or marmalade, miscellaneaous fruits, sugar content unknown, (average) (as-so
 | Potassium | 88.8 mg |
 | Zinc | 0.068 mg |
 | Vitamin A | 3.2 µg |
-| Vitamin C | 15.2 mg |
-| Vitamin B2 | 0.0074 mg |
-| Vitamin B3 | 0.062 mg |
+| Vitamin B2 (riboflavin) | 0.0074 mg |
+| Vitamin B3 (niacin) | 0.062 mg |
 | Vitamin B6 | 0.018 mg |
+| Vitamin C | 15.2 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30999. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Jam"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (24)
 

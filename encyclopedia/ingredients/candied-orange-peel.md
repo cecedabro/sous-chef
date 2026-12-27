@@ -23,6 +23,7 @@ Candied orange peel (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 307 kcal |
 | Protein | 0.59 g |
 | Fat | 0.083 g |
 | Saturated fat | 0.033 g |
@@ -35,14 +36,14 @@ Candied orange peel (as-sold; same food).
 | Potassium | 24 mg |
 | Zinc | 0.1 mg |
 | Vitamin A | 10 µg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin C | 3 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 3 mg |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31021. A nutrient that is not listed is not known.
 

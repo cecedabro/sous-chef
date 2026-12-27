@@ -14,5 +14,9 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica science/rennet](https://www.britannica.com/science/rennet)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

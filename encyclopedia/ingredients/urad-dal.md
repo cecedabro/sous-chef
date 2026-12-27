@@ -6,6 +6,10 @@
 
 Species of plant. Latin: *Vigna mungo*. [Wikipedia](https://en.wikipedia.org/wiki/Vigna_mungo) · [Wikidata Q369447](https://www.wikidata.org/wiki/Q369447)
 
+## What it weighs
+
+decilitre: about 87.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mungo beans, mature seeds, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -39,31 +43,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Black gram, urad gram, whole, dried, raw (dried; the closest food in the table).
+Mungo beans, mature seeds, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 24.9 g |
-| Fat | 1.4 g |
-| Saturated fat | 0.2 g |
-| Carbohydrate | 40.8 g |
-| Sugars | 1.3 g |
-| Sodium | 40 mg |
-| Calcium | 150 mg |
-| Iron | 6.3 mg |
-| Magnesium | 160 mg |
-| Potassium | 800 mg |
-| Zinc | 2.8 mg |
-| Vitamin A | 6 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.42 mg |
-| Vitamin B2 | 0.37 mg |
-| Vitamin B3 | 2 mg |
-| Folate (B9) | 132 µg |
+| Energy | 341 kcal |
+| Protein | 25.21 g |
+| Fat | 1.64 g |
+| Saturated fat | 0.114 g |
+| Carbohydrate | below 40.69 g |
+| Fibre | 18.3 g |
+| Salt | below 0.095 g |
+| Calcium | 138 mg |
+| Iron | 7.57 mg |
+| Magnesium | 267 mg |
+| Potassium | 983 mg |
+| Zinc | 3.35 mg |
+| Selenium | 8.2 µg |
+| Vitamin B1 (thiamin) | 0.273 mg |
+| Vitamin B2 (riboflavin) | 0.254 mg |
+| Vitamin B3 (niacin) | 1.447 mg |
+| Vitamin B6 | 0.281 mg |
+| Folate (vitamin B11) | 216 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-056. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174259. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 2982533](https://www.gbif.org/species/2982533) · [NCBI taxonomy 3915](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3915) · [World Flora Online wfo-0000188854](https://www.worldfloraonline.org/taxon/wfo-0000188854)
 
 ## Recipes (9)
 

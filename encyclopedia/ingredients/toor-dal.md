@@ -6,6 +6,10 @@
 
 Species of plant. Latin: *Cajanus cajan*. [Wikipedia](https://en.wikipedia.org/wiki/Pigeon_pea) · [Nederlands](https://nl.wikipedia.org/wiki/Wandoe) · [Wikidata Q632559](https://www.wikidata.org/wiki/Q632559)
 
+## What it weighs
+
+decilitre: about 86.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pigeon peas (red gram), mature seeds, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -38,7 +42,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Pigeon peas (red gram), mature seeds, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 343 kcal |
+| Protein | 21.7 g |
+| Fat | 1.49 g |
+| Saturated fat | 0.33 g |
+| Carbohydrate | below 47.78 g |
+| Fibre | 15 g |
+| Salt | below 0.0425 g |
+| Calcium | 130 mg |
+| Iron | 5.23 mg |
+| Magnesium | 183 mg |
+| Potassium | 1392 mg |
+| Zinc | 2.76 mg |
+| Selenium | 8.2 µg |
+| Vitamin B1 (thiamin) | 0.643 mg |
+| Vitamin B2 (riboflavin) | 0.187 mg |
+| Vitamin B3 (niacin) | 2.965 mg |
+| Vitamin B6 | 0.283 mg |
+| Folate (vitamin B11) | 456 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172436. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[AGROVOC c_1185](http://aims.fao.org/aos/agrovoc/c_1185) · [GBIF 2960383](https://www.gbif.org/species/2960383) · [NCBI taxonomy 3821](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3821) · [Plants For A Future Cajanus cajan](https://pfaf.org/user/Plant.aspx?LatinName=Cajanus%20cajan) · [World Flora Online wfo-0000203743](https://www.worldfloraonline.org/taxon/wfo-0000203743)
 
 ## Recipes (8)
 

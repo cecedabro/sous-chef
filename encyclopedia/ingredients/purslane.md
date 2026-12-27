@@ -6,6 +6,10 @@
 
 Species of flowering plant. Latin: *Portulaca oleracea*. [Wikipedia](https://en.wikipedia.org/wiki/Portulaca_oleracea) · [Nederlands](https://nl.wikipedia.org/wiki/Postelein) · [Wikidata Q158015](https://www.wikidata.org/wiki/Q158015)
 
+## What it weighs
+
+decilitre: about 18.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Purslane, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -35,15 +39,19 @@ Purslane, leaf, raw (raw; same food).
 | Potassium | 494 mg |
 | Zinc | 0.17 mg |
 | Iodine | 0.4 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 21 mg |
-| Vitamin B1 | 0.047 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 0.48 mg |
+| Vitamin B1 (thiamin) | 0.047 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 0.48 mg |
 | Vitamin B6 | 0.073 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 21 mg |
+| Vitamin D | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20127. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica plant/pigweed](https://www.britannica.com/plant/pigweed) · [GBIF 3084719](https://www.gbif.org/species/3084719) · [NCBI taxonomy 46147](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=46147) · [Plants For A Future Portulaca oleracea](https://pfaf.org/user/Plant.aspx?LatinName=Portulaca%20oleracea) · [World Flora Online wfo-0000484425](https://www.worldfloraonline.org/taxon/wfo-0000484425)
 
 ## Recipes (1)
 

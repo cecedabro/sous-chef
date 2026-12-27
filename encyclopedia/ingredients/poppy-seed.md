@@ -8,7 +8,7 @@ Edible oilseed obtained from poppy. [Wikipedia](https://en.wikipedia.org/wiki/Po
 
 ## What it weighs
 
-teaspoon: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Poppy seeds".
+teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Poppy seeds"); decilitre: about 56.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, poppy seed").
 
 ## Diet
 
@@ -35,6 +35,7 @@ Poppy seeds (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 497 kcal |
 | Protein | 18 g |
 | Fat | 41.6 g |
 | Saturated fat | 4.5 g |
@@ -49,17 +50,27 @@ Poppy seeds (as-sold; same food).
 | Zinc | 7.9 mg |
 | Selenium | 14 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.85 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 0.9 mg |
+| Vitamin B6 | 0.25 mg |
+| Folate (vitamin B11) | 82 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.8 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.85 mg |
-| Vitamin B2 | 0.1 mg |
-| Vitamin B3 | 0.9 mg |
-| Vitamin B6 | 0.25 mg |
-| Folate (B9) | 82 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.173. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Poppy, seed"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_25498](http://aims.fao.org/aos/agrovoc/c_25498) · [Britannica topic/poppy-seed](https://www.britannica.com/topic/poppy-seed)
 
 ## Recipes (9)
 

@@ -16,12 +16,13 @@ Cheese, processed, smoked (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
+| Energy | 303 kcal |
 | Protein | 20.5 g |
 | Fat | 24.5 g |
 | Saturated fat | 15.1 g |
 | Carbohydrate | 0.2 g |
 | Sugars | 0.2 g |
-| Sodium | 1270 mg |
+| Salt | below 3.175 g |
 | Calcium | 680 mg |
 | Iron | 0.3 mg |
 | Magnesium | 27 mg |
@@ -30,15 +31,15 @@ Cheese, processed, smoked (as-sold; the closest food in the table).
 | Iodine | 29 µg |
 | Selenium | 10 µg |
 | Vitamin A | 259 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.27 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 18 µg |
+| Vitamin B12 | 0.9 µg |
+| Vitamin C | trace |
 | Vitamin D | 0.2 µg |
 | Vitamin E | 0.22 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.27 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.07 mg |
-| Folate (B9) | 18 µg |
-| Vitamin B12 | 0.9 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-173. A nutrient that is not listed is not known.
 

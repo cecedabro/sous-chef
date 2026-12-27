@@ -39,6 +39,7 @@ Cheese, fresh, from goat's milk, (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
+| Energy | 194 kcal |
 | Protein | 12 g |
 | Fat | 15.2 g |
 | Saturated fat | 10.7 g |
@@ -54,16 +55,26 @@ Cheese, fresh, from goat's milk, (as-sold; the closest food in the table).
 | Iodine | 29.5 µg |
 | Selenium | 5.95 µg |
 | Vitamin A | 128 µg |
+| Vitamin B1 (thiamin) | below 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.4 mg |
+| Vitamin B3 (niacin) | 0.59 mg |
+| Vitamin B6 | 0.046 mg |
+| Folate (vitamin B11) | 47 µg |
+| Vitamin C | below 1 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 0.37 mg |
-| Vitamin C | below 1 mg |
-| Vitamin B1 | below 0.04 mg |
-| Vitamin B2 | 0.4 mg |
-| Vitamin B3 | 0.59 mg |
-| Vitamin B6 | 0.046 mg |
-| Folate (B9) | 47 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12805. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 7.0 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Cheese goat fresh"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_32463](http://aims.fao.org/aos/agrovoc/c_32463) · [FoodOn 03303655](http://purl.obolibrary.org/obo/FOODON_03303655)
 
 ## Recipes (4)
 

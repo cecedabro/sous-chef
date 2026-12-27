@@ -39,13 +39,14 @@ Chilli sauce (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 40 kcal |
 | Protein | 1.3 g |
 | Fat | 0.8 g |
 | Saturated fat | trace |
 | Carbohydrate | 7.3 g |
 | Sugars | 6.9 g |
 | Fibre | 2.2 g |
-| Sodium | 1250 mg |
+| Salt | below 3.125 g |
 | Calcium | 17 mg |
 | Iron | 2.8 mg |
 | Magnesium | 15 mg |
@@ -54,15 +55,15 @@ Chilli sauce (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | trace |
 | Vitamin A | 95 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0.09 mg |
+| Vitamin B3 (niacin) | 0.6 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 10 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 8 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.97 mg |
-| Vitamin C | 8 mg |
-| Vitamin B1 | 0.01 mg |
-| Vitamin B2 | 0.09 mg |
-| Vitamin B3 | 0.6 mg |
-| Vitamin B6 | 0.1 mg |
-| Folate (B9) | 10 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-719. A nutrient that is not listed is not known.
 

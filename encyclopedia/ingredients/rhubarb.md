@@ -8,7 +8,7 @@ Fleshy, edible stalks of plants from the genus Rheum. Latin: *Rheum rhabarbarum*
 
 ## What it weighs
 
-piece: about 100 g, decilitre: about 50 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Rhubarb, raw".
+piece: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rhubarb, raw"); decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rhubarb, raw"); decilitre diced: about 51.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Rhubarb, raw"); stalk: about 51 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Rhubarb, raw").
 
 ## Diet
 
@@ -24,6 +24,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[tapioca pearls](../ingredients/tapioca-pearls.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+Hothouse, or strawberry, rhubarb appears in markets as early as January and continues to be stocked through April. Field-grown, or cherry, rhubarb begins to arrive in markets in March and can continue to arrive through the summer (depending on the area where it is grown). Spring stalks are the juiciest and most-tender.
+
+Fresh stalks are flat, not curled or limp. When stalks that have been pulled-not cut-from the field are available; choose them. Pulled stalks dry out less rapidly. Size is no indicator of tenderness. Deep red stalks are sweeter and richer.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Rhubarb), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [british](../cuisines/british.md): in 3 of 82 recipes
@@ -35,6 +43,7 @@ Rhubarb, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 20 kcal |
 | Protein | 0.9 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.1 g |
@@ -50,17 +59,21 @@ Rhubarb, raw (raw; same food).
 | Iodine | 0.3 µg |
 | Selenium | 0 µg |
 | Vitamin A | 10 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.3 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 8 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.3 mg |
-| Vitamin C | 8 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 0.3 mg |
-| Vitamin B6 | 0.02 mg |
-| Folate (B9) | 7 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.053. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 2888867](https://www.gbif.org/species/2888867) · [NCBI taxonomy 3621](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3621) · [World Flora Online wfo-0000404478](https://www.worldfloraonline.org/taxon/wfo-0000404478)
 
 ## Recipes (9)
 

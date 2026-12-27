@@ -1,0 +1,15 @@
+id: swedish-food-table
+name: Swedish Food Composition Database (Livsmedelsdatabasen)
+makers: Livsmedelsverket, the Swedish Food Agency
+url: https://www.livsmedelsverket.se/en/food-and-content/naringsamnen/livsmedelsdatabasen
+licence: CC BY 4.0
+retrieved: 2026-12-27
+kind: measured
+gives: Nutrition of about 2,600 foods per 100 g, many Swedish dishes among them
+limits: >
+  Foods as sold in Sweden; milk and margarine there have vitamin D added. Many dishes are calculated from a recipe, not measured.
+  This first copy has energy in one unit only; the next time the script runs it has both kcal and kJ.
+fetch:
+  - {file: foods.json.gz, step: sweden}
+files:
+  foods.json.gz: 86952224b3234017c252245d68197b1510aabac6ce903b461cceeb8956856b93

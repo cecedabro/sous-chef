@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-piece: about 7 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pepper, chili, red, raw".
+piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pepper, chili, red, raw"); decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
 
 ## Diet
 
@@ -62,6 +62,7 @@ Pepper, chili, red, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 35 kcal |
 | Protein | 1.9 g |
 | Fat | 0.4 g |
 | Saturated fat | 0 g |
@@ -77,15 +78,15 @@ Pepper, chili, red, raw (raw; same food).
 | Iodine | 0.5 µg |
 | Selenium | 1 µg |
 | Vitamin A | 89 µg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 1.2 mg |
+| Vitamin B6 | 0.5 mg |
+| Folate (vitamin B11) | 23 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 144 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.7 mg |
-| Vitamin C | 144 mg |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 1.2 mg |
-| Vitamin B6 | 0.5 mg |
-| Folate (B9) | 23 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.115. A nutrient that is not listed is not known.
 

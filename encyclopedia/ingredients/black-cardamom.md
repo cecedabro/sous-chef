@@ -31,13 +31,53 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Buknu](../mixes/w-buknu.md)
 
+## Choosing and keeping
+
+Black cardamom should only be purchased whole, especially given that the smoky flavors are primarily found in the pod and not the seeds. Like all spices, store in an airtight container away from any light, heat, or moisture. Once the pods are opened, it is best to use them as soon as possible—you can grind the seeds, but use the powder quickly.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Black_Cardamom), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 3 of 179 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Cardamom black (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 292 kcal |
+| Protein | 6.7 g |
+| Fat | 2.8 g |
+| Saturated fat | 0.5 g |
+| Carbohydrate | 48 g |
+| Sugars | 2.3 g |
+| Fibre | 23.5 g |
+| Salt | 0 g |
+| Calcium | 312 mg |
+| Iron | 7.9 mg |
+| Magnesium | 286 mg |
+| Potassium | 1331 mg |
+| Zinc | 4.8 mg |
+| Iodine | 3 µg |
+| Selenium | 4 µg |
+| Vitamin A | 6.5 µg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.13 mg |
+| Vitamin B3 (niacin) | 0.52 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.4 mg |
+
+Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 7195. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 5301632](https://www.gbif.org/species/5301632) · [NCBI taxonomy 1008370](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1008370) · [World Flora Online wfo-0000339263](https://www.worldfloraonline.org/taxon/wfo-0000339263)
 
 ## Recipes (4)
 

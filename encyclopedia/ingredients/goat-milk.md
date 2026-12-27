@@ -6,6 +6,10 @@
 
 Liquid food produced by female goats. [Wikipedia](https://en.wikipedia.org/wiki/Goat_milk) · [Nederlands](https://nl.wikipedia.org/wiki/Geitenmelk) · [Wikidata Q1418287](https://www.wikidata.org/wiki/Q1418287)
 
+## What it weighs
+
+decilitre: about 103 g ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), "Goat milk").
+
 ## Diet
 
 vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -24,6 +28,7 @@ Goat milk, whole, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 57.4 kcal |
 | Protein | 3.22 g |
 | Fat | 3.2 g |
 | Saturated fat | 2.16 g |
@@ -37,16 +42,26 @@ Goat milk, whole, raw (raw; same food).
 | Zinc | 0.33 mg |
 | Iodine | 25 µg |
 | Selenium | below 4 µg |
+| Vitamin B1 (thiamin) | 0.041 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.025 mg |
+| Folate (vitamin B11) | 6.83 µg |
+| Vitamin C | below 0.2 mg |
 | Vitamin D | below 0.2 µg |
 | Vitamin E | 0.056 mg |
-| Vitamin C | below 0.2 mg |
-| Vitamin B1 | 0.041 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.025 mg |
-| Folate (B9) | 6.83 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19202. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Goat milk, whole, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[FoodOn 02021057](http://purl.obolibrary.org/obo/FOODON_02021057)
 
 ## Recipes (1)
 

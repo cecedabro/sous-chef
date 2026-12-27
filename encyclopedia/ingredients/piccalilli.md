@@ -16,24 +16,25 @@ Piccalilli (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 84 kcal |
 | Protein | 1 g |
 | Fat | 0.5 g |
 | Saturated fat | 0.1 g |
 | Carbohydrate | 17.6 g |
 | Sugars | 14.8 g |
-| Sodium | 740 mg |
+| Salt | below 1.85 g |
 | Calcium | 16 mg |
 | Iron | 0.6 mg |
 | Magnesium | 6 mg |
 | Potassium | 40 mg |
 | Zinc | 0.1 mg |
-| Vitamin D | 0 µg |
-| Vitamin C | trace |
-| Vitamin B1 | trace |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 0.1 mg |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
 | Vitamin B6 | 0.01 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | trace |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-702. A nutrient that is not listed is not known.
 

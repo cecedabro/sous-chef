@@ -22,6 +22,7 @@ Norway lobster, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 89.8 kcal |
 | Protein | 19.1 g |
 | Fat | 0.79 g |
 | Saturated fat | 0.27 g |
@@ -36,18 +37,28 @@ Norway lobster, raw (raw; same food).
 | Zinc | 3.4 mg |
 | Iodine | 141 µg |
 | Selenium | 55 µg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 2 mg |
+| Vitamin B6 | 0.21 mg |
+| Folate (vitamin B11) | 17 µg |
+| Vitamin B12 | 0.9 µg |
+| Vitamin C | 3 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.5 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 3 mg |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 2 mg |
-| Vitamin B6 | 0.21 mg |
-| Folate (B9) | 17 µg |
-| Vitamin B12 | 0.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10024. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 39.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Norway lobster, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/scampi](https://www.britannica.com/animal/scampi) · [GBIF 2226962](https://www.gbif.org/species/2226962) · [NCBI taxonomy 6829](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6829)
 
 ## Recipes (1)
 

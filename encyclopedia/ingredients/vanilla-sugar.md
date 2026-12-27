@@ -8,7 +8,7 @@ Ingredient used in desserts. [Wikipedia](https://en.wikipedia.org/wiki/Vanilla_s
 
 ## What it weighs
 
-teaspoon: about 5 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Vanilla sugar".
+teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vanilla sugar").
 
 ## Diet
 
@@ -40,6 +40,7 @@ Sugar, vanilla flavoured (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 397 kcal |
 | Protein | 0.1 g |
 | Fat | 0.33 g |
 | Saturated fat | 0.053 g |
@@ -50,6 +51,12 @@ Sugar, vanilla flavoured (as-sold; same food).
 | Potassium | 2 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31044. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sugar, vanilla flavoured"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (16)
 

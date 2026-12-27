@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Rice, white, short-grain, for porridge, uncooked".
+decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rice, white, short-grain, for porridge, uncooked").
 
 ## Goes with
 
@@ -24,6 +24,7 @@ Rice, white, short-grain, for porridge, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 357 kcal |
 | Protein | 6.4 g |
 | Fat | 0.8 g |
 | Saturated fat | 0.1 g |
@@ -39,15 +40,15 @@ Rice, white, short-grain, for porridge, uncooked (raw; same food).
 | Iodine | 2 µg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.2 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 1.3 mg |
+| Vitamin B6 | 0.21 mg |
+| Folate (vitamin B11) | 9 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.2 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 1.3 mg |
-| Vitamin B6 | 0.21 mg |
-| Folate (B9) | 9 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.023. A nutrient that is not listed is not known.
 

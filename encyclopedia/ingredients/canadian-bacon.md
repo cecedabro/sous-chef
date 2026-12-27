@@ -22,6 +22,7 @@ Bacon, back (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 118 kcal |
 | Protein | 23.1 g |
 | Fat | 2.6 g |
 | Saturated fat | 1.07 g |
@@ -37,18 +38,24 @@ Bacon, back (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 10.5 µg |
+| Vitamin B1 (thiamin) | 0.6 mg |
+| Vitamin B2 (riboflavin) | 0.082 mg |
+| Vitamin B3 (niacin) | 6.53 mg |
+| Vitamin B6 | 0.34 mg |
+| Folate (vitamin B11) | 49.1 µg |
+| Vitamin B12 | 0.38 µg |
+| Vitamin C | 6.55 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.45 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 6.55 mg |
-| Vitamin B1 | 0.6 mg |
-| Vitamin B2 | 0.082 mg |
-| Vitamin B3 | 6.53 mg |
-| Vitamin B6 | 0.34 mg |
-| Folate (B9) | 49.1 µg |
-| Vitamin B12 | 0.38 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28727. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 8.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Bacon, back"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

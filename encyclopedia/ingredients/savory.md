@@ -43,6 +43,7 @@ Savory, dried (dried; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 264 kcal |
 | Protein | 6.73 g |
 | Fat | 5.91 g |
 | Saturated fat | 3.26 g |
@@ -54,14 +55,24 @@ Savory, dried (dried; same food).
 | Magnesium | 377 mg |
 | Potassium | 1050 mg |
 | Zinc | 4.3 mg |
-| Vitamin D | 0 µg |
-| Vitamin C | 50 mg |
-| Vitamin B1 | 0.37 mg |
-| Vitamin B3 | 4.08 mg |
+| Vitamin B1 (thiamin) | 0.37 mg |
+| Vitamin B3 (niacin) | 4.08 mg |
 | Vitamin B6 | 1.81 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 50 mg |
+| Vitamin D | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11062. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Savory, dried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[GBIF 2926882](https://www.gbif.org/species/2926882) · [NCBI taxonomy 49986](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=49986) · [World Flora Online wfo-4000034152](https://www.worldfloraonline.org/taxon/wfo-4000034152)
 
 ## Recipes (9)
 

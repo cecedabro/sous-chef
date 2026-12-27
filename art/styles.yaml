@@ -1,0 +1,17 @@
+# The three looks. {item} is the description from what-to-draw.txt. Same seed for all, so a set looks alike.
+# Models: Z-Image Turbo (Tongyi-MAI) and FLUX.2 Klein (Black Forest Labs), both Apache 2.0, on our own computer.
+seed: 7
+size: Square                      # 1024 x 1024, shrunk to 400 x 400 for the app
+styles:
+  flat:
+    name: Drawing
+    model: flux2-klein
+    around: "{item}, alone, centred, large, filling most of the picture. Flat vector illustration for a cooking app: simple rounded shapes, few clean colours, one soft darker tone for shadow, a small highlight, no outlines, plain warm off-white background, nothing else in the picture, no text."
+  dutch:
+    name: Dutch master
+    model: z-image-turbo
+    around: "{item}, alone, centred, large, filling most of the picture, resting on a dark wooden table, seen from slightly above. 17th-century Dutch oil painting on panel with visible brushstrokes and warm glazes, one soft light from the left, plain very dark brown background, nothing else in the picture, no text."
+  print:
+    name: Old print
+    model: flux2-klein
+    around: "{item}, alone, centred, large, filling most of the picture. Antique hand-coloured botanical engraving from an 18th-century book, fine ink lines, soft watercolour, plain cream paper background, nothing else in the picture, no text."

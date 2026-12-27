@@ -24,7 +24,32 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Wonton wrappers (includes egg roll wrappers) (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 291 kcal |
+| Protein | 9.8 g |
+| Fat | 1.5 g |
+| Saturated fat | 0.263 g |
+| Carbohydrate | below 56.1 g |
+| Fibre | 1.8 g |
+| Salt | below 1.43 g |
+| Calcium | 47 mg |
+| Iron | 3.36 mg |
+| Magnesium | 20 mg |
+| Potassium | 82 mg |
+| Zinc | 0.71 mg |
+| Selenium | 28.2 µg |
+| Vitamin B1 (thiamin) | 0.519 mg |
+| Vitamin B2 (riboflavin) | 0.378 mg |
+| Vitamin B3 (niacin) | 5.424 mg |
+| Vitamin B6 | 0.03 mg |
+| Folate (vitamin B11) | 86 µg |
+| Vitamin B12 | 0.02 µg |
+| Vitamin C | 0 mg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172802. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

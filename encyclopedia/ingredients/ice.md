@@ -43,7 +43,41 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Water, distilled (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 0 kcal |
+| Protein | 0 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | below 0 g |
+| Calcium | 0 mg |
+| Iron | 0 mg |
+| Magnesium | 0 mg |
+| Potassium | 0 mg |
+| Zinc | 0 mg |
+| Iodine | 0 µg |
+| Selenium | 0 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-377. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica science/ice](https://www.britannica.com/science/ice)
 
 ## Recipes (41)
 

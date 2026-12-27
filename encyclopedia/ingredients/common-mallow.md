@@ -20,5 +20,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[AGROVOC c_b705dd14](http://aims.fao.org/aos/agrovoc/c_b705dd14) · [GBIF 3152374](https://www.gbif.org/species/3152374) · [NCBI taxonomy 145754](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=145754) · [Plants For A Future Malva sylvestris](https://pfaf.org/user/Plant.aspx?LatinName=Malva%20sylvestris) · [World Flora Online wfo-0000449636](https://www.worldfloraonline.org/taxon/wfo-0000449636)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

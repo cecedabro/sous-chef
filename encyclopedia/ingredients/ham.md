@@ -43,6 +43,18 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[apricot jam](../ingredients/apricot-jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Choosing and keeping
+
+When selecting a wet-cured ham, avoid those with significant added water, since this tends to compromise flavor and texture. When planning to cook ham, aim for about ½–1 lb (225–450 g) per person of bone-in ham and half as much of boneless. Wet-cured hams should generally be stored for up to a week in the fridge; freezing is not a recommended storage option.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ham), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[pork](../ingredients/pork.md)**: "If you can't get your hands on ham, other cured pork products (e.g." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Ham))
+- **[bacon](../ingredients/bacon.md)**: "bacon, cured dried sausages, etc) may make an acceptable substitute, depending on the variety and intended use." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Ham))
+- **[sausage](../ingredients/sausage.md)**: "bacon, cured dried sausages, etc) may make an acceptable substitute, depending on the variety and intended use." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Ham))
+
 ## Cuisines that use it most
 
 - [italian](../cuisines/italian.md): in 5 of 136 recipes
@@ -53,6 +65,7 @@ Cooked ham, superior quality (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 113 kcal |
 | Protein | 21 g |
 | Fat | 2.83 g |
 | Saturated fat | 1.1 g |
@@ -68,18 +81,29 @@ Cooked ham, superior quality (as-sold; same food).
 | Iodine | below 5 µg |
 | Selenium | 10.4 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.54 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 5.73 mg |
+| Vitamin B6 | 0.3 mg |
+| Folate (vitamin B11) | 16 µg |
+| Vitamin B12 | 0.31 µg |
+| Vitamin C | 18.1 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 0.25 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 18.1 mg |
-| Vitamin B1 | 0.54 mg |
-| Vitamin B2 | 0.2 mg |
-| Vitamin B3 | 5.73 mg |
-| Vitamin B6 | 0.3 mg |
-| Folate (B9) | 16 µg |
-| Vitamin B12 | 0.31 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28900. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.5 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Ham lean"
+- 7.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cooked ham, superior quality"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/ham-meat](https://www.britannica.com/topic/ham-meat)
 
 ## Recipes (26)
 

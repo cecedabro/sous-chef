@@ -6,6 +6,10 @@
 
 Domesticated bird kept by humans primarily as a food source. Latin: *Gallus gallus domesticus*. [Wikipedia](https://en.wikipedia.org/wiki/Chicken) · [Nederlands](https://nl.wikipedia.org/wiki/Kip_%28vogel%29) · [Wikidata Q780](https://www.wikidata.org/wiki/Q780)
 
+## What it weighs
+
+piece: about 990 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chicken, with skin, raw").
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -35,6 +39,12 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 - **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+The best source for chicken is a reputable butcher or market, and ideally one who can tell you how the chicken was raised, slaughtered, and processed. Whole plucked and cleaned chickens are common and cheapest per-pound, but packages of specific cuts are also widely available.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chicken), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indonesian](../cuisines/indonesian.md): in 5 of 26 recipes
@@ -49,6 +59,7 @@ Chicken, meat and skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 173 kcal |
 | Protein | 21.5 g |
 | Fat | 9.54 g |
 | Saturated fat | 2.46 g |
@@ -64,18 +75,29 @@ Chicken, meat and skin, raw (raw; same food).
 | Iodine | 3.18 µg |
 | Selenium | 10 µg |
 | Vitamin A | 26 µg |
+| Vitamin B1 (thiamin) | 0.17 mg |
+| Vitamin B2 (riboflavin) | 0.82 mg |
+| Vitamin B3 (niacin) | 6.68 mg |
+| Vitamin B6 | 0.71 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 2.21 µg |
+| Vitamin C | 1.6 mg |
 | Vitamin D | 0.2 µg |
 | Vitamin E | 0.44 mg |
 | Vitamin K1 | 1.5 µg |
-| Vitamin C | 1.6 mg |
-| Vitamin B1 | 0.17 mg |
-| Vitamin B2 | 0.82 mg |
-| Vitamin B3 | 6.68 mg |
-| Vitamin B6 | 0.71 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 2.21 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36016. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 3.9 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Chicken fillet"
+- 4.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Chicken, meat and skin, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_1540](http://aims.fao.org/aos/agrovoc/c_1540) · [Britannica animal/chicken](https://www.britannica.com/animal/chicken) · [GBIF 9457155](https://www.gbif.org/species/9457155)
 
 ## Recipes (126)
 

@@ -2,6 +2,10 @@
 
 *rietazijn*, sauce and condiment. Family: cane vinegar → vinegar.
 
+## What it weighs
+
+teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %"); tablespoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %").
+
 ## Goes with
 
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -12,6 +16,7 @@ Vinegar (as-sold; borrowed from vinegar).
 
 | What | Amount |
 |---|---|
+| Energy | 22.5 kcal |
 | Protein | 0.04 g |
 | Fat | 0.1 g |
 | Saturated fat | 0 g |
@@ -27,16 +32,16 @@ Vinegar (as-sold; borrowed from vinegar).
 | Iodine | below 5 µg |
 | Selenium | 0.1 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.5 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0.5 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11018. A nutrient that is not listed is not known.
 

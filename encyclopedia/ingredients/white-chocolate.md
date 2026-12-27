@@ -46,6 +46,7 @@ White chocolate, bar (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 563 kcal |
 | Protein | 6.16 g |
 | Fat | 34.2 g |
 | Saturated fat | 21.3 g |
@@ -61,17 +62,23 @@ White chocolate, bar (as-sold; same food).
 | Iodine | 0.8 µg |
 | Selenium | 3 µg |
 | Vitamin A | 12.8 µg |
+| Vitamin B1 (thiamin) | 0.08 mg |
+| Vitamin B2 (riboflavin) | 0.49 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 10 µg |
+| Vitamin B12 | trace |
+| Vitamin C | 0 mg |
 | Vitamin D | trace |
 | Vitamin E | 1.14 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.08 mg |
-| Vitamin B2 | 0.49 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.07 mg |
-| Folate (B9) | 10 µg |
-| Vitamin B12 | trace |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31010. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 11.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "White chocolate bar"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (8)
 

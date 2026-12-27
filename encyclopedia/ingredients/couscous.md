@@ -8,7 +8,7 @@ Algerian and Moroccan dish of steamed granul of rolled semolina. [Wikipedia](htt
 
 ## What it weighs
 
-decilitre: about 75 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Couscous, uncooked".
+decilitre: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Couscous, uncooked").
 
 ## Diet
 
@@ -28,12 +28,19 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[lamb](../ingredients/lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Choosing and keeping
+
+Make sure to choose the correct kind of couscous for your dish. It should be stored in an airtight container at room temperature, where it will last months to years if kept dry.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Couscous), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Couscous, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 391 kcal |
 | Protein | 12 g |
 | Fat | 2.1 g |
 | Saturated fat | 0.3 g |
@@ -49,17 +56,27 @@ Couscous, uncooked (raw; same food).
 | Iodine | 2 µg |
 | Selenium | 5 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.28 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 2.6 mg |
+| Vitamin B6 | 0.15 mg |
+| Folate (vitamin B11) | 28 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.28 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 2.6 mg |
-| Vitamin B6 | 0.15 mg |
-| Folate (B9) | 28 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.225. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Couscous (durum wheat semolina pre-cooked with steam), raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/couscous](https://www.britannica.com/topic/couscous)
 
 ## Recipes (2)
 

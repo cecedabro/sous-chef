@@ -8,7 +8,7 @@ Food paste used in the preparation of a curry. [Wikipedia](https://en.wikipedia.
 
 ## What it weighs
 
-tablespoon: about 18 g, decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Curry paste".
+tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Curry paste"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Curry paste").
 
 ## Diet
 
@@ -39,6 +39,7 @@ Curry paste (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 269 kcal |
 | Protein | 4.7 g |
 | Fat | 21.3 g |
 | Saturated fat | 2 g |
@@ -52,12 +53,12 @@ Curry paste (as-sold; same food).
 | Potassium | 520 mg |
 | Zinc | 0.8 mg |
 | Iodine | 0.5 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.13 mg |
-| Vitamin B3 | 1.8 mg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.13 mg |
+| Vitamin B3 (niacin) | 1.8 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.131. A nutrient that is not listed is not known.
 

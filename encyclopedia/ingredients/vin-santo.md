@@ -17,6 +17,7 @@ Wine (average) (as-sold; borrowed from wine).
 
 | What | Amount |
 |---|---|
+| Energy | 76.7 kcal |
 | Protein | 0.16 g |
 | Fat | below 0.3 g |
 | Saturated fat | 0 g |
@@ -32,15 +33,15 @@ Wine (average) (as-sold; borrowed from wine).
 | Iodine | 1.59 µg |
 | Selenium | 1.31 µg |
 | Vitamin A | 0.94 µg |
+| Vitamin B1 (thiamin) | 0.015 mg |
+| Vitamin B2 (riboflavin) | 0.016 mg |
+| Vitamin B3 (niacin) | 0.098 mg |
+| Vitamin B6 | 0.036 mg |
+| Vitamin B12 | trace |
+| Vitamin C | below 1.27 mg |
 | Vitamin D | below 0.061 µg |
 | Vitamin E | below 0.061 mg |
 | Vitamin K1 | below 0.14 µg |
-| Vitamin C | below 1.27 mg |
-| Vitamin B1 | 0.015 mg |
-| Vitamin B2 | 0.016 mg |
-| Vitamin B3 | 0.098 mg |
-| Vitamin B6 | 0.036 mg |
-| Vitamin B12 | trace |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 5210. A nutrient that is not listed is not known.
 

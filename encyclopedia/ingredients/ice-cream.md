@@ -30,38 +30,49 @@ Frozen dessert made from frozen milk or cream, sugar, and a flavour. [Wikipedia]
 - **[peanut butter](../ingredients/peanut-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 
+## Choosing and keeping
+
+The hallmarks of a high quality ice cream are a balanced flavor and texture. As churned desserts, they should be smooth, with no large ice or other crystals. The texture should be reasonably dense, firm, and almost chewy. Often, lower-quality ice creams weigh less than higher-quality ones at the same volume due to the higher amount of overrun. Higher-quality ice creams may also contain a greater proportion of ingredients like cream and egg yolk and fewer commercial stabilizers and texturizers as a result. However, the kind of ice cream you buy does of course come down to personal preference.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ice_Cream), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
-Ice cream, dairy, vanilla (as-sold; the closest food in the table).
+Ice cream 15% fat (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 3.8 g |
-| Fat | 9.2 g |
-| Saturated fat | 5.8 g |
-| Carbohydrate | 20 g |
-| Sugars | 19.7 g |
+| Energy | 222 kcal |
+| Protein | 3.7 g |
+| Fat | 14.4 g |
+| Saturated fat | 9.2 g |
+| Carbohydrate | 19.6 g |
+| Sugars | 15.1 g |
 | Fibre | 0 g |
-| Salt | 0.1 g |
-| Calcium | 121 mg |
+| Salt | 0.2 g |
+| Calcium | 112 mg |
 | Iron | 0.1 mg |
 | Magnesium | 14 mg |
-| Potassium | 201 mg |
-| Zinc | 0.4 mg |
-| Iodine | 22 µg |
-| Selenium | 2 µg |
-| Vitamin A | 79 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.4 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.24 mg |
-| Vitamin B3 | 0.1 mg |
+| Potassium | 158 mg |
+| Zinc | 0.5 mg |
+| Iodine | 18.6 µg |
+| Selenium | 0.2 µg |
+| Vitamin A | 92.3 µg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
 | Vitamin B6 | 0.07 mg |
-| Folate (B9) | 9 µg |
-| Vitamin B12 | 0.3 µg |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | 0.4 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.12 µg |
+| Vitamin E | 0.3 mg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 01.018. A nutrient that is not listed is not known.
+Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 1696. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/ice-cream](https://www.britannica.com/topic/ice-cream) · [FoodOn 00004500](http://purl.obolibrary.org/obo/FOODON_00004500)
 
 ## Recipes (15)
 

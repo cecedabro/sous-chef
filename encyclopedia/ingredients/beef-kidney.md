@@ -21,6 +21,7 @@ Kidney, beef, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 95.7 kcal |
 | Protein | 17.1 g |
 | Fat | 2.65 g |
 | Saturated fat | 0.5 g |
@@ -36,18 +37,24 @@ Kidney, beef, raw (raw; same food).
 | Iodine | 8.73 µg |
 | Selenium | 118 µg |
 | Vitamin A | 419 µg |
+| Vitamin B1 (thiamin) | 0.36 mg |
+| Vitamin B2 (riboflavin) | 2.84 mg |
+| Vitamin B3 (niacin) | 7.91 mg |
+| Vitamin B6 | 0.36 mg |
+| Folate (vitamin B11) | 98 µg |
+| Vitamin B12 | 21.1 µg |
+| Vitamin C | 9.4 mg |
 | Vitamin D | 1.1 µg |
 | Vitamin E | 0.22 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 9.4 mg |
-| Vitamin B1 | 0.36 mg |
-| Vitamin B2 | 2.84 mg |
-| Vitamin B3 | 7.91 mg |
-| Vitamin B6 | 0.36 mg |
-| Folate (B9) | 98 µg |
-| Vitamin B12 | 21.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40402. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 22.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Kidney, beef, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

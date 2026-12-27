@@ -21,6 +21,10 @@ Species of plant. Latin: *Ocimum gratissimum*. [Wikipedia](https://en.wikipedia.
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 2927094](https://www.gbif.org/species/2927094) · [NCBI taxonomy 204144](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=204144) · [World Flora Online wfo-0000253342](https://www.worldfloraonline.org/taxon/wfo-0000253342)
+
 ## Recipes (5)
 
 - [Banga Rice](../../catalogue/recipes/b/banga-rice.md)

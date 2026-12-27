@@ -2,6 +2,10 @@
 
 *cassavemeel*, grain, pasta and bread. 
 
+## What it is
+
+Food ingredient from cassava root. [Wikidata Q10261845](https://www.wikidata.org/wiki/Q10261845)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -16,13 +20,14 @@ Flour, gari (cassava flour) (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
+| Energy | 361 kcal |
 | Protein | 0.7 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.04 g |
 | Carbohydrate | 95.1 g |
 | Sugars | trace |
 | Fibre | 4.6 g |
-| Sodium | 4 mg |
+| Salt | below 0.01 g |
 | Calcium | 41 mg |
 | Iron | 2.02 mg |
 | Magnesium | 42 mg |
@@ -31,15 +36,15 @@ Flour, gari (cassava flour) (as-sold; the closest food in the table).
 | Iodine | trace |
 | Selenium | 3 µg |
 | Vitamin A | trace |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | 1 mg |
+| Vitamin B6 | 0.03 mg |
+| Folate (vitamin B11) | 38 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.03 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B2 | trace |
-| Vitamin B3 | 1 mg |
-| Vitamin B6 | 0.03 mg |
-| Folate (B9) | 38 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-899. A nutrient that is not listed is not known.
 

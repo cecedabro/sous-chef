@@ -2,12 +2,17 @@
 
 *paellarijst*, grain, pasta and bread. Family: paella rice → rice.
 
+## What it weighs
+
+decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Rice, white, long-grain, regular, raw, unenriched").
+
 ## Nutrition per 100 g
 
 Rice, white, raw (raw; borrowed from rice).
 
 | What | Amount |
 |---|---|
+| Energy | 350 kcal |
 | Protein | 7.02 g |
 | Fat | 0.79 g |
 | Saturated fat | 0.16 g |
@@ -23,15 +28,15 @@ Rice, white, raw (raw; borrowed from rice).
 | Iodine | 6.54 µg |
 | Selenium | 9.42 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.24 mg |
+| Vitamin B2 (riboflavin) | 0.048 mg |
+| Vitamin B3 (niacin) | 2.44 mg |
+| Vitamin B6 | 0.16 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.11 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.24 mg |
-| Vitamin B2 | 0.048 mg |
-| Vitamin B3 | 2.44 mg |
-| Vitamin B6 | 0.16 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9100. A nutrient that is not listed is not known.
 

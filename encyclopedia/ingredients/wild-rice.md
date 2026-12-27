@@ -6,6 +6,10 @@
 
 Genus of plants, the wild rices. Latin: *Zizania*. [Wikipedia](https://en.wikipedia.org/wiki/Wild_rice) · [Nederlands](https://nl.wikipedia.org/wiki/Wilde_rijst) · [Wikidata Q831681](https://www.wikidata.org/wiki/Q831681)
 
+## What it weighs
+
+decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rice, wild rice, uncooked").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -16,6 +20,7 @@ Rice, wild, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 344 kcal |
 | Protein | 11.1 g |
 | Fat | 0.94 g |
 | Saturated fat | 0.15 g |
@@ -31,17 +36,27 @@ Rice, wild, raw (raw; same food).
 | Iodine | below 10 µg |
 | Selenium | below 5 µg |
 | Vitamin A | 2.08 µg |
+| Vitamin B1 (thiamin) | 0.41 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 3.5 mg |
+| Vitamin B6 | 0.24 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | below 0.1 mg |
 | Vitamin K1 | 1.9 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.41 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 3.5 mg |
-| Vitamin B6 | 0.24 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9108. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Wild rice, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/wild-rice](https://www.britannica.com/plant/wild-rice) · [GBIF 2703227](https://www.gbif.org/species/2703227) · [NCBI taxonomy 15949](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=15949) · [World Flora Online wfo-4000041239](https://www.worldfloraonline.org/taxon/wfo-4000041239)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

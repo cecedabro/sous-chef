@@ -25,9 +25,25 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[bay leaf](../ingredients/bay-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[bratwurst](../ingredients/bratwurst.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
+## Choosing and keeping
+
+Though sometimes available fresh, juniper berries are most commonly found dried when purchased commercially. An oily appearance is a sign of good quality. Avoid pre-ground berries. Like all spices, store at minimum in an airtight container away from light, heat, and moisture. Freshly foraged berries are the best, but the whole dried berries will keep well enough for six months.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Juniper_Berry), CC BY-SA 4.0.
+
+## Season
+
+Each berry takes 1–3 years total to ripen, and harvesting usually takes place in late summer through early fall. From there, the berries are usually dried.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Juniper_Berry), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
+
+## The same in other databases
+
+[AGROVOC c_25481](http://aims.fao.org/aos/agrovoc/c_25481) · [Britannica plant/juniper-berry](https://www.britannica.com/plant/juniper-berry) · [FoodOn 00003797](http://purl.obolibrary.org/obo/FOODON_00003797)
 
 ## Recipes (4)
 

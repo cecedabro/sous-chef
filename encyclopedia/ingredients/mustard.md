@@ -8,7 +8,7 @@ Condiment made from various varieties of mustard seeds. [Wikipedia](https://en.w
 
 ## What it weighs
 
-tablespoon: about 16 g, decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Mustard".
+tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Mustard"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Mustard").
 
 ## Diet
 
@@ -60,6 +60,12 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 [Curry powder](../mixes/w-curry-powder.md), [Masala dabba](../mixes/w-masala-dabba.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md)
 
+## Choosing and keeping
+
+If you want to ensure maximum pungency and flavor when buying prepared mustard, look for an expiration date far in the future. After being opened or freshly prepared, mustard should be stored, covered, in the fridge. That said, mustard doesn't typically spoil, *per se*. It can turn brown and lose its flavor, and sometimes go rancid or otherwise oxidize, but it is very stable. If liquid separates out, just stir it back in.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mustard), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 7 of 492 recipes
@@ -70,6 +76,7 @@ Mustard (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 151 kcal |
 | Protein | 6.92 g |
 | Fat | 11.2 g |
 | Saturated fat | 1.1 g |
@@ -84,15 +91,25 @@ Mustard (as-sold; same food).
 | Zinc | 1.12 mg |
 | Iodine | 10.7 µg |
 | Selenium | 21 µg |
-| Vitamin D | 0 µg |
-| Vitamin B1 | 0.076 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 0.8 mg |
+| Vitamin B1 (thiamin) | 0.076 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 0.8 mg |
 | Vitamin B6 | 0.071 mg |
-| Folate (B9) | 13 µg |
+| Folate (vitamin B11) | 13 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin D | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11013. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Mustard"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/mustard](https://www.britannica.com/topic/mustard)
 
 ## Recipes (34)
 

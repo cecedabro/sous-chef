@@ -36,6 +36,7 @@ Olive (average) (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 165 kcal |
 | Protein | 1.29 g |
 | Fat | 16.6 g |
 | Saturated fat | 2.29 g |
@@ -51,17 +52,27 @@ Olive (average) (as-sold; same food).
 | Iodine | 5.84 µg |
 | Selenium | below 7.64 µg |
 | Vitamin A | 3.75 µg |
+| Vitamin B1 (thiamin) | 0.012 mg |
+| Vitamin B2 (riboflavin) | 0.011 mg |
+| Vitamin B3 (niacin) | 0.096 mg |
+| Vitamin B6 | 0.021 mg |
+| Vitamin B12 | 0.011 µg |
+| Vitamin C | 7.07 mg |
 | Vitamin D | below 0.26 µg |
 | Vitamin E | 3.63 mg |
 | Vitamin K1 | 20.9 µg |
-| Vitamin C | 7.07 mg |
-| Vitamin B1 | 0.012 mg |
-| Vitamin B2 | 0.011 mg |
-| Vitamin B3 | 0.096 mg |
-| Vitamin B6 | 0.021 mg |
-| Vitamin B12 | 0.011 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13184. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.0 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Olives in brine"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_12926](http://aims.fao.org/aos/agrovoc/c_12926) · [Britannica plant/olive-fruit](https://www.britannica.com/plant/olive-fruit)
 
 ## Recipes (6)
 

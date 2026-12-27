@@ -8,7 +8,7 @@ Italian PDO cheese. [Wikipedia](https://en.wikipedia.org/wiki/Grana_Padano) · [
 
 ## What it weighs
 
-tablespoon: about 6 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cheese, hard, Grana padano".
+tablespoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, hard, Grana padano").
 
 ## Diet
 
@@ -24,6 +24,7 @@ Grana Padano cheese, from cow's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 399 kcal |
 | Protein | 33.9 g |
 | Fat | 28.5 g |
 | Saturated fat | 17 g |
@@ -39,16 +40,22 @@ Grana Padano cheese, from cow's milk (as-sold; same food).
 | Iodine | 80.9 µg |
 | Selenium | 23.1 µg |
 | Vitamin A | 237 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.28 mg |
+| Vitamin B3 (niacin) | below 0.2 mg |
+| Vitamin B6 | 0.11 mg |
+| Vitamin B12 | 0.96 µg |
 | Vitamin D | below 0.6 µg |
 | Vitamin E | 0.58 mg |
 | Vitamin K1 | 1.5 µg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.28 mg |
-| Vitamin B3 | below 0.2 mg |
-| Vitamin B6 | 0.11 mg |
-| Vitamin B12 | 0.96 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12123. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Grana Padano cheese, from cow's milk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

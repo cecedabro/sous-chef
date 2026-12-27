@@ -22,6 +22,7 @@ Duck egg, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 181 kcal |
 | Protein | 12.8 g |
 | Fat | 13.8 g |
 | Saturated fat | 3.68 g |
@@ -35,18 +36,28 @@ Duck egg, raw (raw; same food).
 | Potassium | 222 mg |
 | Zinc | 1.41 mg |
 | Vitamin A | 193 µg |
+| Vitamin B1 (thiamin) | 0.16 mg |
+| Vitamin B2 (riboflavin) | 0.4 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.25 mg |
+| Folate (vitamin B11) | 80 µg |
+| Vitamin B12 | 5.4 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 1.7 µg |
 | Vitamin E | 1.34 mg |
 | Vitamin K1 | 0.4 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.16 mg |
-| Vitamin B2 | 0.4 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.25 mg |
-| Folate (B9) | 80 µg |
-| Vitamin B12 | 5.4 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 22060. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Duck egg, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[FoodOn 00004428](http://purl.obolibrary.org/obo/FOODON_00004428)
 
 ## Recipes (1)
 

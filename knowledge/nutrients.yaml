@@ -1,0 +1,644 @@
+# Every nutrient the app knows: one name here, and what each food table calls it. The order is the order on the page.
+# A table without a name here does not have it, or counts it in another way; then we leave it out instead of mixing two things.
+#   carbohydrate: the USDA counts fibre as carbohydrate. We take their number minus fibre and mark it "calculated".
+#   vitamin-a: retinol equivalents. The USDA uses another unit (RAE). We calculate it from retinol and the carotenes and mark it.
+#   salt: sodium x 2.5, the rule on EU food labels, where a table only gives sodium. Also marked "calculated".
+#   vitamin-e, sweden and usda: alpha-tocopherol. Folate is what the table measured in total.
+# After a change: python3 -m pipeline build
+
+energy-kj:
+  en: Energy
+  nl: Energie
+  unit: kJ
+  group: energy
+  called:
+    ciqual: energy-regulation-eu-no-1169-2011-kj
+    norwegian-food-table: energy
+    cofid: KJ
+    swedish-food-table: "ENERC:kJ"
+    swiss-food-table: "Energy, kilojoules (kJ)"
+    usda-sr-legacy: "1062"
+
+energy-kcal:
+  en: Energy
+  nl: Energie
+  unit: kcal
+  group: energy
+  called:
+    ciqual: energy-regulation-eu-no-1169-2011-kcal
+    norwegian-food-table: calories
+    cofid: KCALS
+    swedish-food-table: "ENERC:kcal"
+    swiss-food-table: "Energy, kilocalories (kcal)"
+    usda-sr-legacy: "1008"
+
+water:
+  en: Water
+  nl: Water
+  unit: g
+  group: main
+  called:
+    ciqual: water
+    norwegian-food-table: Vann
+    cofid: WATER
+    swedish-food-table: WATER
+    swiss-food-table: "Water (g)"
+    usda-sr-legacy: "1051"
+
+protein:
+  en: Protein
+  nl: Eiwit
+  unit: g
+  group: main
+  called:
+    ciqual: protein
+    norwegian-food-table: Protein
+    cofid: PROT
+    swedish-food-table: PROT
+    swiss-food-table: "Protein (g)"
+    usda-sr-legacy: "1003"
+
+carbohydrate:
+  en: Carbohydrate
+  nl: Koolhydraten
+  unit: g
+  group: main
+  called:
+    ciqual: carbohydrate
+    norwegian-food-table: Karbo
+    cofid: CHO
+    swedish-food-table: CHO
+    swiss-food-table: "Carbohydrates, available (g)"
+
+sugars:
+  en: Sugars
+  nl: Suikers
+  unit: g
+  group: main
+  called:
+    ciqual: sugars
+    norwegian-food-table: "Mono+Di"
+    cofid: TOTSUG
+    swedish-food-table: SUGAR
+    swiss-food-table: "Sugars (g)"
+    usda-sr-legacy: "2000"
+
+starch:
+  en: Starch
+  nl: Zetmeel
+  unit: g
+  group: main
+  called:
+    ciqual: starch
+    norwegian-food-table: Stivel
+    cofid: STAR
+    swiss-food-table: "Starch (g)"
+
+fibre:
+  en: Fibre
+  nl: Vezels
+  unit: g
+  group: main
+  called:
+    ciqual: fibres
+    norwegian-food-table: Fiber
+    cofid: AOACFIB
+    swedish-food-table: FIBT
+    swiss-food-table: "Dietary fibres (g)"
+    usda-sr-legacy: "1079"
+
+fat:
+  en: Fat
+  nl: Vet
+  unit: g
+  group: main
+  called:
+    ciqual: fat
+    norwegian-food-table: Fett
+    cofid: FAT
+    swedish-food-table: FAT
+    swiss-food-table: "Fat, total (g)"
+    usda-sr-legacy: "1004"
+
+salt:
+  en: Salt
+  nl: Zout
+  unit: g
+  group: main
+  called:
+    ciqual: salt
+    norwegian-food-table: NaCl
+    swedish-food-table: NACL
+    swiss-food-table: "Salt (NaCl) (g)"
+
+alcohol:
+  en: Alcohol
+  nl: Alcohol
+  unit: g
+  group: main
+  called:
+    ciqual: alcohol
+    norwegian-food-table: Alko
+    cofid: ALCO
+    swedish-food-table: ALC
+    swiss-food-table: "Alcohol (g)"
+    usda-sr-legacy: "1018"
+
+fat-saturated:
+  en: Saturated fat
+  nl: Verzadigd vet
+  unit: g
+  group: fat
+  called:
+    ciqual: fa-saturated
+    norwegian-food-table: Mettet
+    cofid: SATFOD
+    swedish-food-table: FASAT
+    swiss-food-table: "Fatty acids, saturated (g)"
+    usda-sr-legacy: "1258"
+
+fat-mono:
+  en: Monounsaturated fat
+  nl: Enkelvoudig onverzadigd vet
+  unit: g
+  group: fat
+  called:
+    ciqual: fa-mono
+    norwegian-food-table: Enumet
+    cofid: MONOFOD
+    swedish-food-table: FAMS
+    swiss-food-table: "Fatty acids, monounsaturated (g)"
+    usda-sr-legacy: "1292"
+
+fat-poly:
+  en: Polyunsaturated fat
+  nl: Meervoudig onverzadigd vet
+  unit: g
+  group: fat
+  called:
+    ciqual: fa-poly
+    norwegian-food-table: Flerum
+    cofid: POLYFOD
+    swedish-food-table: FAPU
+    swiss-food-table: "Fatty acids, polyunsaturated (g)"
+    usda-sr-legacy: "1293"
+
+linoleic-acid:
+  en: "Linoleic acid (omega 6)"
+  nl: "Linolzuur (omega 6)"
+  unit: g
+  group: fat
+  called:
+    ciqual: fa-18-2-9c-12c-n-6
+    norwegian-food-table: "C18:2n-6Linolsyre"
+    swiss-food-table: "Linoleic acid (g)"
+    usda-sr-legacy: "1316"
+
+alpha-linolenic-acid:
+  en: "Alpha-linolenic acid (omega 3)"
+  nl: "Alfa-linoleenzuur (omega 3)"
+  unit: g
+  group: fat
+  called:
+    ciqual: fa-18-3-c9-c12-c15-n-3
+    norwegian-food-table: "C18:3n-3AlfaLinolensyre"
+    swiss-food-table: "Alpha-linolenic acid (g)"
+    usda-sr-legacy: "1404"
+
+epa:
+  en: "EPA (omega 3 from fish)"
+  nl: "EPA (omega 3 uit vis)"
+  unit: g
+  group: fat
+  called:
+    ciqual: fa-20-5-5c-8c-11c-14c-17c-n-3-epa
+    norwegian-food-table: "C20:5n-3Eikosapentaensyre"
+    swedish-food-table: "F20:5"
+    swiss-food-table: "Eicosapentaenoic acid EPA (g)"
+    usda-sr-legacy: "1278"
+
+dha:
+  en: "DHA (omega 3 from fish)"
+  nl: "DHA (omega 3 uit vis)"
+  unit: g
+  group: fat
+  called:
+    ciqual: fa-22-6-4c-7c-10c-13c-16c-19c-n-3-dha
+    norwegian-food-table: "C22:6n-3Dokosaheksaensyre"
+    swedish-food-table: "F22:6"
+    swiss-food-table: "Docosahexaenoic acid (DHA) (g)"
+    usda-sr-legacy: "1272"
+
+cholesterol:
+  en: Cholesterol
+  nl: Cholesterol
+  unit: mg
+  group: fat
+  called:
+    ciqual: cholesterol
+    norwegian-food-table: Kolest
+    cofid: CHOL
+    swedish-food-table: CHORL
+    swiss-food-table: "Cholesterol (mg)"
+    usda-sr-legacy: "1253"
+
+glucose:
+  en: Glucose
+  nl: Glucose
+  unit: g
+  group: sugar
+  called:
+    ciqual: glucose
+    usda-sr-legacy: "1011"
+
+fructose:
+  en: Fructose
+  nl: Fructose
+  unit: g
+  group: sugar
+  called:
+    ciqual: fructose
+    usda-sr-legacy: "1012"
+
+galactose:
+  en: Galactose
+  nl: Galactose
+  unit: g
+  group: sugar
+  called:
+    ciqual: galactose
+    usda-sr-legacy: "1075"
+
+sucrose:
+  en: "Sucrose (table sugar)"
+  nl: "Sucrose (tafelsuiker)"
+  unit: g
+  group: sugar
+  called:
+    ciqual: sucrose
+    swedish-food-table: SUCS
+    usda-sr-legacy: "1010"
+
+lactose:
+  en: "Lactose (milk sugar)"
+  nl: "Lactose (melksuiker)"
+  unit: g
+  group: sugar
+  called:
+    ciqual: lactose
+    usda-sr-legacy: "1013"
+
+maltose:
+  en: Maltose
+  nl: Maltose
+  unit: g
+  group: sugar
+  called:
+    ciqual: maltose
+    usda-sr-legacy: "1014"
+
+polyols:
+  en: Polyols
+  nl: Polyolen
+  unit: g
+  group: sugar
+  called:
+    ciqual: polyols
+
+sodium:
+  en: Sodium
+  nl: Natrium
+  unit: mg
+  group: mineral
+  called:
+    ciqual: sodium
+    norwegian-food-table: Na
+    cofid: NA
+    swedish-food-table: NA
+    swiss-food-table: "Sodium (Na) (mg)"
+    usda-sr-legacy: "1093"
+
+potassium:
+  en: Potassium
+  nl: Kalium
+  unit: mg
+  group: mineral
+  called:
+    ciqual: potassium
+    norwegian-food-table: K
+    cofid: K
+    swedish-food-table: K
+    swiss-food-table: "Potassium (K) (mg)"
+    usda-sr-legacy: "1092"
+
+calcium:
+  en: Calcium
+  nl: Calcium
+  unit: mg
+  group: mineral
+  called:
+    ciqual: calcium
+    norwegian-food-table: Ca
+    cofid: CA
+    swedish-food-table: CA
+    swiss-food-table: "Calcium (Ca) (mg)"
+    usda-sr-legacy: "1087"
+
+magnesium:
+  en: Magnesium
+  nl: Magnesium
+  unit: mg
+  group: mineral
+  called:
+    ciqual: magnesium
+    norwegian-food-table: Mg
+    cofid: MG
+    swedish-food-table: MG
+    swiss-food-table: "Magnesium (Mg) (mg)"
+    usda-sr-legacy: "1090"
+
+phosphorus:
+  en: Phosphorus
+  nl: Fosfor
+  unit: mg
+  group: mineral
+  called:
+    ciqual: phosphorus
+    norwegian-food-table: P
+    cofid: P
+    swedish-food-table: P
+    swiss-food-table: "Phosphorus (P) (mg)"
+    usda-sr-legacy: "1091"
+
+iron:
+  en: Iron
+  nl: IJzer
+  unit: mg
+  group: mineral
+  called:
+    ciqual: iron
+    norwegian-food-table: Fe
+    cofid: FE
+    swedish-food-table: FE
+    swiss-food-table: "Iron (Fe) (mg)"
+    usda-sr-legacy: "1089"
+
+zinc:
+  en: Zinc
+  nl: Zink
+  unit: mg
+  group: mineral
+  called:
+    ciqual: zinc
+    norwegian-food-table: Zn
+    cofid: ZN
+    swedish-food-table: ZN
+    swiss-food-table: "Zinc (Zn) (mg)"
+    usda-sr-legacy: "1095"
+
+copper:
+  en: Copper
+  nl: Koper
+  unit: mg
+  group: mineral
+  called:
+    ciqual: copper
+    norwegian-food-table: Cu
+    cofid: CU
+    usda-sr-legacy: "1098"
+
+manganese:
+  en: Manganese
+  nl: Mangaan
+  unit: mg
+  group: mineral
+  called:
+    ciqual: manganese
+    cofid: MN
+    usda-sr-legacy: "1101"
+
+selenium:
+  en: Selenium
+  nl: Seleen
+  unit: µg
+  group: mineral
+  called:
+    ciqual: selenium
+    norwegian-food-table: Se
+    cofid: SE
+    swedish-food-table: SE
+    swiss-food-table: "Selenium (Se) (µg)"
+    usda-sr-legacy: "1103"
+
+iodine:
+  en: Iodine
+  nl: Jodium
+  unit: µg
+  group: mineral
+  called:
+    ciqual: iodine
+    norwegian-food-table: I
+    cofid: I
+    swedish-food-table: ID
+    swiss-food-table: "Iodide (I) (µg)"
+
+chloride:
+  en: Chloride
+  nl: Chloride
+  unit: mg
+  group: mineral
+  called:
+    ciqual: chloride
+    cofid: CL
+    swiss-food-table: "Chloride (Cl) (mg)"
+
+vitamin-a:
+  en: Vitamin A
+  nl: Vitamine A
+  unit: µg
+  group: vitamin
+  called:
+    ciqual: vitamin-a-activity-retinol-equivalent
+    norwegian-food-table: Vit A RE
+    cofid: RETEQU
+    swedish-food-table: VITA
+    swiss-food-table: "Vitamin A activity, RE (µg)"
+
+retinol:
+  en: Retinol
+  nl: Retinol
+  unit: µg
+  group: vitamin
+  called:
+    ciqual: retinol
+    norwegian-food-table: Retinol
+    cofid: RET
+    swedish-food-table: RETOL
+    swiss-food-table: "Retinol (µg)"
+    usda-sr-legacy: "1105"
+
+beta-carotene:
+  en: Beta-carotene
+  nl: Bètacaroteen
+  unit: µg
+  group: vitamin
+  called:
+    ciqual: beta-carotene
+    norwegian-food-table: B-karo
+    swedish-food-table: CARTBTOT
+    swiss-food-table: "Beta-carotene (µg)"
+    usda-sr-legacy: "1107"
+
+vitamin-b1:
+  en: "Vitamin B1 (thiamin)"
+  nl: "Vitamine B1 (thiamine)"
+  unit: mg
+  group: vitamin
+  called:
+    ciqual: vitamin-b1-or-thiamin
+    norwegian-food-table: Vit B1
+    cofid: THIA
+    swedish-food-table: THIACLHCL
+    swiss-food-table: "Vitamin B1 (thiamine) (mg)"
+    usda-sr-legacy: "1165"
+
+vitamin-b2:
+  en: "Vitamin B2 (riboflavin)"
+  nl: "Vitamine B2 (riboflavine)"
+  unit: mg
+  group: vitamin
+  called:
+    ciqual: vitamin-b2-or-riboflavin
+    norwegian-food-table: Vit B2
+    cofid: RIBO
+    swedish-food-table: RIBF
+    swiss-food-table: "Vitamin B2 (riboflavin) (mg)"
+    usda-sr-legacy: "1166"
+
+vitamin-b3:
+  en: "Vitamin B3 (niacin)"
+  nl: "Vitamine B3 (niacine)"
+  unit: mg
+  group: vitamin
+  called:
+    ciqual: vitamin-b3-or-niacin
+    norwegian-food-table: Niacin
+    cofid: NIAC
+    swedish-food-table: NIA
+    swiss-food-table: "Niacin (mg)"
+    usda-sr-legacy: "1167"
+
+vitamin-b5:
+  en: "Vitamin B5 (pantothenic acid)"
+  nl: "Vitamine B5 (pantotheenzuur)"
+  unit: mg
+  group: vitamin
+  called:
+    ciqual: vitamin-b5-or-pantothenic-acid
+    cofid: PANTO
+    swiss-food-table: "Pantothenic acid (mg)"
+    usda-sr-legacy: "1170"
+
+vitamin-b6:
+  en: Vitamin B6
+  nl: Vitamine B6
+  unit: mg
+  group: vitamin
+  called:
+    ciqual: vitamin-b6
+    norwegian-food-table: Vit B6
+    cofid: VITB6
+    swedish-food-table: VITB6
+    swiss-food-table: "Vitamin B6 (pyridoxine) (mg)"
+    usda-sr-legacy: "1175"
+
+folate:
+  en: "Folate (vitamin B11)"
+  nl: "Foliumzuur (vitamine B11)"
+  unit: µg
+  group: vitamin
+  called:
+    ciqual: vitamin-b9-or-total-folates
+    norwegian-food-table: Folat
+    cofid: FOLT
+    swedish-food-table: FOL
+    swiss-food-table: "Folate (µg)"
+    usda-sr-legacy: "1177"
+
+vitamin-b12:
+  en: Vitamin B12
+  nl: Vitamine B12
+  unit: µg
+  group: vitamin
+  called:
+    ciqual: vitamin-b12
+    norwegian-food-table: Vit B12
+    cofid: VITB12
+    swedish-food-table: VITB12
+    swiss-food-table: "Vitamin B12 (cobalamin) (µg)"
+    usda-sr-legacy: "1178"
+
+vitamin-c:
+  en: Vitamin C
+  nl: Vitamine C
+  unit: mg
+  group: vitamin
+  called:
+    ciqual: vitamin-c
+    norwegian-food-table: Vit C
+    cofid: VITC
+    swedish-food-table: VITC
+    swiss-food-table: "Vitamin C (ascorbic acid) (mg)"
+    usda-sr-legacy: "1162"
+
+vitamin-d:
+  en: Vitamin D
+  nl: Vitamine D
+  unit: µg
+  group: vitamin
+  called:
+    ciqual: vitamin-d
+    norwegian-food-table: Vit D
+    cofid: VITD
+    swedish-food-table: VITD
+    swiss-food-table: "Vitamin D (calciferol) (µg)"
+    usda-sr-legacy: "1114"
+
+vitamin-e:
+  en: Vitamin E
+  nl: Vitamine E
+  unit: mg
+  group: vitamin
+  called:
+    ciqual: vitamin-e
+    norwegian-food-table: Vit E
+    cofid: VITE
+    swedish-food-table: VITE
+    swiss-food-table: "Vitamin E (α-tocopherol) (mg)"
+    usda-sr-legacy: "1109"
+
+vitamin-k1:
+  en: Vitamin K1
+  nl: Vitamine K1
+  unit: µg
+  group: vitamin
+  called:
+    ciqual: vitamin-k1
+    cofid: VITK1
+    usda-sr-legacy: "1185"
+
+vitamin-k2:
+  en: Vitamin K2
+  nl: Vitamine K2
+  unit: µg
+  group: vitamin
+  called:
+    ciqual: vitamin-k2
+
+caffeine:
+  en: Caffeine
+  nl: Cafeïne
+  unit: mg
+  group: other
+  called:
+    usda-sr-legacy: "1057"

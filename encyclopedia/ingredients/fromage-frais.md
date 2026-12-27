@@ -26,13 +26,14 @@ Fromage frais, virtually fat free, natural (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 49 kcal |
 | Protein | 7.7 g |
 | Fat | 0.1 g |
 | Saturated fat | 0.1 g |
 | Carbohydrate | 4.6 g |
 | Sugars | 4.4 g |
 | Fibre | 0 g |
-| Sodium | 37 mg |
+| Salt | below 0.0925 g |
 | Calcium | 127 mg |
 | Iron | 0.06 mg |
 | Magnesium | 12 mg |
@@ -41,15 +42,15 @@ Fromage frais, virtually fat free, natural (as-sold; same food).
 | Iodine | 23 µg |
 | Selenium | 3 µg |
 | Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 15 µg |
+| Vitamin B12 | 1 µg |
+| Vitamin C | trace |
 | Vitamin D | trace |
 | Vitamin E | trace |
-| Vitamin C | trace |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B2 | 0.2 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.01 mg |
-| Folate (B9) | 15 µg |
-| Vitamin B12 | 1 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-528. A nutrient that is not listed is not known.
 

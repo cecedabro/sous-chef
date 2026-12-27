@@ -31,6 +31,7 @@ Sesame seed (as-sold; borrowed from sesame seed).
 
 | What | Amount |
 |---|---|
+| Energy | 606 kcal |
 | Protein | 17.7 g |
 | Fat | 49.7 g |
 | Saturated fat | 6.96 g |
@@ -46,15 +47,15 @@ Sesame seed (as-sold; borrowed from sesame seed).
 | Iodine | below 5 µg |
 | Selenium | 26.5 µg |
 | Vitamin A | 0.42 µg |
+| Vitamin B1 (thiamin) | 0.79 mg |
+| Vitamin B2 (riboflavin) | 0.25 mg |
+| Vitamin B3 (niacin) | 4.52 mg |
+| Vitamin B6 | 0.79 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.25 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.79 mg |
-| Vitamin B2 | 0.25 mg |
-| Vitamin B3 | 4.52 mg |
-| Vitamin B6 | 0.79 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15010. A nutrient that is not listed is not known.
 

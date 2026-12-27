@@ -21,6 +21,7 @@ Pork, crackling, cooked (cooked; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 550 kcal |
 | Protein | 36.2 g |
 | Fat | 45 g |
 | Saturated fat | 15.3 g |

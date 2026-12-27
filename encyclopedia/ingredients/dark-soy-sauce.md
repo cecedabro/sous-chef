@@ -2,6 +2,14 @@
 
 *donkere sojasaus*, sauce and condiment. Family: dark soy sauce → soy sauce.
 
+## What it is
+
+Chinese dark-coloured soy sauce used mainly for adding colour and flavour to dishes. [Wikipedia](https://en.wikipedia.org/wiki/Dark_soy_sauce) · [Wikidata Q8484030](https://www.wikidata.org/wiki/Q8484030)
+
+## What it weighs
+
+decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Soy sauce"); tablespoon: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Soy sauce").
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -44,26 +52,27 @@ Soy sauce, light and dark varieties (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 79 kcal |
 | Protein | 3 g |
 | Fat | trace |
 | Saturated fat | 0 g |
 | Carbohydrate | 17.9 g |
 | Sugars | 16.4 g |
 | Fibre | trace |
-| Sodium | 5500 mg |
+| Salt | below 13.75 g |
 | Calcium | 17 mg |
 | Iron | 2.4 mg |
 | Magnesium | 37 mg |
 | Potassium | 180 mg |
 | Zinc | 0.2 mg |
 | Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.05 mg |
-| Vitamin B2 | 0.13 mg |
-| Vitamin B3 | 3.4 mg |
-| Folate (B9) | 11 µg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.13 mg |
+| Vitamin B3 (niacin) | 3.4 mg |
+| Folate (vitamin B11) | 11 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-721. A nutrient that is not listed is not known.
 

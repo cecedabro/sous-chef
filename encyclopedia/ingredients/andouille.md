@@ -36,6 +36,7 @@ Smoked sausage, raw (raw; borrowed from smoked sausage).
 
 | What | Amount |
 |---|---|
+| Energy | 336 kcal |
 | Protein | 15.6 g |
 | Fat | 30.4 g |
 | Sugars | 0 g |

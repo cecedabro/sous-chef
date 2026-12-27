@@ -25,13 +25,14 @@ Baked beans, canned in tomato sauce (tinned; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 81 kcal |
 | Protein | 5 g |
 | Fat | 0.5 g |
 | Saturated fat | 0.09 g |
 | Carbohydrate | 15 g |
 | Sugars | 4.8 g |
 | Fibre | 4.9 g |
-| Sodium | 261 mg |
+| Salt | below 0.6525 g |
 | Calcium | 42 mg |
 | Iron | 1.42 mg |
 | Magnesium | 30 mg |
@@ -40,15 +41,15 @@ Baked beans, canned in tomato sauce (tinned; same food).
 | Iodine | trace |
 | Selenium | 3 µg |
 | Vitamin A | 4 µg |
+| Vitamin B1 (thiamin) | 0.21 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.7 mg |
+| Vitamin B6 | 0.13 mg |
+| Folate (vitamin B11) | 29 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | trace |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.35 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.21 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 0.7 mg |
-| Vitamin B6 | 0.13 mg |
-| Folate (B9) | 29 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-532. A nutrient that is not listed is not known.
 

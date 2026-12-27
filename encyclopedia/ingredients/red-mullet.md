@@ -23,11 +23,12 @@ Mullet, Red, flesh only, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 109 kcal |
 | Protein | 18.7 g |
 | Fat | 3.8 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Sodium | 91 mg |
+| Salt | below 0.2275 g |
 | Calcium | 66 mg |
 | Iron | 0.3 mg |
 | Magnesium | 30 mg |
@@ -36,15 +37,15 @@ Mullet, Red, flesh only, raw (raw; same food).
 | Iodine | 11 µg |
 | Selenium | 46 µg |
 | Vitamin A | trace |
+| Vitamin B1 (thiamin) | 0.08 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 3.6 mg |
+| Vitamin B6 | 0.42 mg |
+| Folate (vitamin B11) | 11 µg |
+| Vitamin B12 | 2 µg |
+| Vitamin C | trace |
 | Vitamin D | 0.8 µg |
 | Vitamin E | 0.51 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.08 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 3.6 mg |
-| Vitamin B6 | 0.42 mg |
-| Folate (B9) | 11 µg |
-| Vitamin B12 | 2 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-098. A nutrient that is not listed is not known.
 

@@ -8,7 +8,7 @@ Liquid fat extracted by pressing olives. [Wikipedia](https://en.wikipedia.org/wi
 
 ## What it weighs
 
-tablespoon: about 10 g, decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Oil, olive".
+tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, olive"); decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, olive").
 
 ## Diet
 
@@ -59,6 +59,7 @@ Olive oil, extra virgin (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 899 kcal |
 | Protein | 0.25 g |
 | Fat | 99.9 g |
 | Saturated fat | 15.2 g |
@@ -74,17 +75,28 @@ Olive oil, extra virgin (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 17.5 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 22.3 mg |
 | Vitamin K1 | 58.1 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17270. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Olive oil"
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Olive oil, extra virgin"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_25491](http://aims.fao.org/aos/agrovoc/c_25491) · [Britannica topic/olive-oil](https://www.britannica.com/topic/olive-oil)
 
 ## Recipes (573)
 

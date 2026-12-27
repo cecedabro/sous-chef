@@ -21,13 +21,14 @@ Haddock, flesh only, smoked, raw (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 83 kcal |
 | Protein | 19.7 g |
 | Fat | 0.5 g |
 | Saturated fat | 0.08 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Sodium | 420 mg |
+| Salt | below 1.05 g |
 | Calcium | 22 mg |
 | Iron | 0.15 mg |
 | Magnesium | 23 mg |
@@ -36,17 +37,23 @@ Haddock, flesh only, smoked, raw (as-sold; same food).
 | Iodine | 196 µg |
 | Selenium | 38 µg |
 | Vitamin A | trace |
+| Vitamin B1 (thiamin) | 0.1 mg |
+| Vitamin B2 (riboflavin) | 0.13 mg |
+| Vitamin B3 (niacin) | 5.7 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 2.1 µg |
+| Vitamin C | trace |
 | Vitamin D | trace |
 | Vitamin E | 0.7 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.1 mg |
-| Vitamin B2 | 0.13 mg |
-| Vitamin B3 | 5.7 mg |
-| Vitamin B6 | 0.2 mg |
-| Folate (B9) | 7 µg |
-| Vitamin B12 | 2.1 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-492. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 12.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Haddock, smoked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

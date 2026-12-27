@@ -8,7 +8,7 @@ Type of breakfast cereal. [Wikipedia](https://en.wikipedia.org/wiki/Corn_flakes)
 
 ## What it weighs
 
-decilitre: about 14 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Corn flakes, Kelloggs".
+decilitre: about 14 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Corn flakes, Kelloggs").
 
 ## Safety
 
@@ -27,12 +27,24 @@ decilitre: about 14 g. Source: [Norwegian table](../../data/sources/norwegian-fo
 - **[hash browns](../ingredients/hash-browns.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
+## Choosing and keeping
+
+To maintain their crisp texture, store cornflakes in a sealed, airtight container.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Corn_Flakes), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[cracker](../ingredients/cracker.md)**: "If cornflakes are being used as a breading or coating, cracker crumbs or breadcrumbs may be used as an acceptable substitute" ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Corn_Flakes))
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: "If cornflakes are being used as a breading or coating, cracker crumbs or breadcrumbs may be used as an acceptable substitute" ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Corn_Flakes))
+
 ## Nutrition per 100 g
 
 Corn flakes, Kelloggs (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 381 kcal |
 | Protein | 7.1 g |
 | Fat | 1 g |
 | Saturated fat | 0.2 g |
@@ -48,17 +60,21 @@ Corn flakes, Kelloggs (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 0 µg |
 | Vitamin A | 7 µg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.05 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 0.4 mg |
-| Vitamin B6 | 0.07 mg |
-| Folate (B9) | 4 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.033. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[AGROVOC c_10115](http://aims.fao.org/aos/agrovoc/c_10115) · [Britannica topic/cornflake](https://www.britannica.com/topic/cornflake)
 
 ## Recipes (3)
 

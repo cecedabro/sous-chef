@@ -21,6 +21,7 @@ Wild boar, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 150 kcal |
 | Protein | 21.5 g |
 | Fat | 7.14 g |
 | Saturated fat | 2.62 g |
@@ -35,17 +36,21 @@ Wild boar, raw (raw; same food).
 | Zinc | 2.93 mg |
 | Iodine | 2 µg |
 | Selenium | 6.9 µg |
+| Vitamin B1 (thiamin) | 0.74 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 6.2 mg |
+| Vitamin B6 | 0.38 mg |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | 0.85 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.36 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.74 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 6.2 mg |
-| Vitamin B6 | 0.38 mg |
-| Folate (B9) | 2 µg |
-| Vitamin B12 | 0.85 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 14002. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[AGROVOC c_14709](http://aims.fao.org/aos/agrovoc/c_14709) · [Britannica animal/boar-mammal](https://www.britannica.com/animal/boar-mammal) · [GBIF 7705930](https://www.gbif.org/species/7705930) · [NCBI taxonomy 9823](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9823)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

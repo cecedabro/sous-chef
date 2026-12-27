@@ -12,6 +12,7 @@ Gouda cheese, with cumin seed, from cow's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 378 kcal |
 | Protein | 24.1 g |
 | Fat | 31 g |
 | Saturated fat | 20.9 g |

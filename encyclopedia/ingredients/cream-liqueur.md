@@ -20,13 +20,14 @@ Liqueurs, cream (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 305 kcal |
 | Protein | 3 g |
 | Fat | 13 g |
 | Saturated fat | 8.2 g |
 | Carbohydrate | 21.8 g |
 | Sugars | 21.8 g |
 | Fibre | 0 g |
-| Sodium | 89 mg |
+| Salt | below 0.2225 g |
 | Calcium | 18 mg |
 | Iron | 0.1 mg |
 | Magnesium | 2 mg |
@@ -34,11 +35,11 @@ Liqueurs, cream (as-sold; same food).
 | Zinc | 0.2 mg |
 | Selenium | trace |
 | Vitamin A | 205 µg |
+| Folate (vitamin B11) | trace |
+| Vitamin B12 | trace |
+| Vitamin C | 0 mg |
 | Vitamin D | trace |
 | Vitamin E | 0.57 mg |
-| Vitamin C | 0 mg |
-| Folate (B9) | trace |
-| Vitamin B12 | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-768. A nutrient that is not listed is not known.
 

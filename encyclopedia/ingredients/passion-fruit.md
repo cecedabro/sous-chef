@@ -8,7 +8,7 @@ Species of plant. Latin: *Passiflora edulis*. [Wikipedia](https://en.wikipedia.o
 
 ## What it weighs
 
-piece: about 18 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Passion fruit, raw".
+piece: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Passion fruit, raw").
 
 ## Diet
 
@@ -23,12 +23,19 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[papaya](../ingredients/papaya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+Choose large, heavy, firm fruit. When ripe, it has wrinkled, dimpled, and often deep purple skin. Some fruit, particularly that of Hawaii, is yellow when ripe. Skin is old-looking, but does not mean the fruit is rotten. Mold does not affect quality and can be wiped off. Fruit color is green when they are immature, changing to shades of purple, red or yellow as they ripen. Leave at room temperature to ripen. The skin will wrinkle, but the fruit will not soften much. Once ripe, store in the refrigerator up to 1 week.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Passion_Fruit), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Passion fruit, flesh without skin, with seeds, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 102 kcal |
 | Protein | 2.13 g |
 | Fat | 3 g |
 | Saturated fat | 0.54 g |
@@ -44,17 +51,27 @@ Passion fruit, flesh without skin, with seeds, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 84.2 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | 0.053 mg |
+| Vitamin B3 (niacin) | 1.37 mg |
+| Vitamin B6 | 0.17 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 25.6 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.5 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 25.6 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | 0.053 mg |
-| Vitamin B3 | 1.37 mg |
-| Vitamin B6 | 0.17 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13016. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Passion fruit, pulp and pips, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/purple-granadilla](https://www.britannica.com/plant/purple-granadilla) · [GBIF 2874190](https://www.gbif.org/species/2874190) · [NCBI taxonomy 78168](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=78168) · [World Flora Online wfo-0000479905](https://www.worldfloraonline.org/taxon/wfo-0000479905)
 
 ## Recipes (1)
 

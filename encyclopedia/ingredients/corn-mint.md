@@ -16,5 +16,9 @@ Species of plant. Latin: *Mentha arvensis*. [Wikipedia](https://en.wikipedia.org
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[AGROVOC c_4743](http://aims.fao.org/aos/agrovoc/c_4743) · [GBIF 2927192](https://www.gbif.org/species/2927192) · [NCBI taxonomy 292239](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=292239) · [World Flora Online wfo-0000240349](https://www.worldfloraonline.org/taxon/wfo-0000240349)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -8,7 +8,7 @@ Spread made primarily from ground dry roasted peanuts. [Wikipedia](https://en.wi
 
 ## What it weighs
 
-tablespoon: about 17 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Peanut butter".
+tablespoon: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Peanut butter"); decilitre: about 108.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peanut Butter, smooth (Includes foods for USDA's Food Distribution Program)").
 
 ## Diet
 
@@ -63,6 +63,7 @@ Peanut butter or peanut paste (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 643 kcal |
 | Protein | 22.2 g |
 | Fat | 51.4 g |
 | Saturated fat | 10.1 g |
@@ -78,17 +79,28 @@ Peanut butter or peanut paste (as-sold; same food).
 | Iodine | 1.25 µg |
 | Selenium | 7.2 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.15 mg |
+| Vitamin B2 (riboflavin) | 0.19 mg |
+| Vitamin B3 (niacin) | 13.1 mg |
+| Vitamin B6 | 0.44 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 9.1 mg |
 | Vitamin K1 | 0.3 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.15 mg |
-| Vitamin B2 | 0.19 mg |
-| Vitamin B3 | 13.1 mg |
-| Vitamin B6 | 0.44 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15202. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 3.5 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Peanut butter"
+- 4.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Peanut butter or peanut paste"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/peanut-butter](https://www.britannica.com/topic/peanut-butter)
 
 ## Recipes (44)
 

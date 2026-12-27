@@ -16,5 +16,9 @@ Subclass of crustaceans. Latin: *Cirripedia*. [Wikipedia](https://en.wikipedia.o
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica animal/cirripede](https://www.britannica.com/animal/cirripede) · [NCBI taxonomy 6675](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6675)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

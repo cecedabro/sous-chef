@@ -2,9 +2,13 @@
 
 *koffieroom*, dairy and egg. Family: single cream → cream.
 
+## What it is
+
+Cream with 18%-30% fat. [Wikidata Q56598220](https://www.wikidata.org/wiki/Q56598220)
+
 ## What it weighs
 
-decilitre: about 100 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cream, coffee, 10 % fat".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cream, coffee, 10 % fat"); tablespoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cream, coffee, 10 % fat").
 
 ## Diet
 
@@ -32,28 +36,29 @@ Cream, fresh, single (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 193 kcal |
 | Protein | 3.3 g |
 | Fat | 19.1 g |
 | Saturated fat | 12.15 g |
 | Carbohydrate | 2.2 g |
 | Sugars | 2.2 g |
 | Fibre | 0 g |
-| Sodium | 29 mg |
+| Salt | below 0.0725 g |
 | Calcium | 89 mg |
 | Iron | trace |
 | Magnesium | 8 mg |
 | Potassium | 104 mg |
 | Zinc | 0.3 mg |
 | Vitamin A | 319 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.19 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.03 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 0.4 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0.3 µg |
 | Vitamin E | 0.47 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.19 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.03 mg |
-| Folate (B9) | 5 µg |
-| Vitamin B12 | 0.4 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-332. A nutrient that is not listed is not known.
 

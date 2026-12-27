@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-tablespoon: about 16 g, decilitre: about 115 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Apricot jam".
+tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apricot jam"); decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apricot jam").
 
 ## Diet
 
@@ -23,6 +23,7 @@ Jam, apricot (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 246 kcal |
 | Protein | 0.25 g |
 | Fat | 0.3 g |
 | Saturated fat | 0.029 g |
@@ -38,16 +39,22 @@ Jam, apricot (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 6.84 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.022 mg |
+| Vitamin C | 6.42 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.7 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 6.42 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.022 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31037. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Jam, apricot"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (4)
 

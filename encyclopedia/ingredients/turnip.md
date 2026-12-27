@@ -8,7 +8,7 @@ Root vegetable. [Wikipedia](https://en.wikipedia.org/wiki/Turnip) · [Nederlands
 
 ## What it weighs
 
-piece: about 40 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Turnip, Norwegian, raw".
+piece: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Turnip, Norwegian, raw"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Turnip, Norwegian, raw"); decilitre cubes: about 54.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Turnips, raw"); piece large: about 183 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Turnips, raw"); piece medium: about 122 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Turnips, raw"); slice: about 15 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Turnips, raw"); piece small: about 61 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Turnips, raw").
 
 ## Diet
 
@@ -48,6 +48,7 @@ Turnip, peeled, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 25.6 kcal |
 | Protein | 0.9 g |
 | Fat | 0.1 g |
 | Saturated fat | 0.011 g |
@@ -63,17 +64,27 @@ Turnip, peeled, raw (raw; same food).
 | Iodine | 3 µg |
 | Selenium | 1.25 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Vitamin B6 | 0.09 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 21 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.03 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 21 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 0.4 mg |
-| Vitamin B6 | 0.09 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20064. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Turnip, peeled, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/turnip](https://www.britannica.com/plant/turnip)
 
 ## Recipes (14)
 

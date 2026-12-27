@@ -2,6 +2,10 @@
 
 *plantaardige slagroom*, dairy and egg. 
 
+## What it weighs
+
+decilitre: about 31.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Dessert topping, semi solid, frozen").
+
 ## Safety
 
 - allergen: may contain milk
@@ -25,7 +29,37 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Dessert topping, semi solid, frozen (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 318 kcal |
+| Protein | 1.25 g |
+| Fat | 25.31 g |
+| Saturated fat | 21.783 g |
+| Carbohydrate | below 23.05 g |
+| Sugars | 23.05 g |
+| Fibre | 0 g |
+| Salt | below 0.0625 g |
+| Calcium | 6 mg |
+| Iron | 0.12 mg |
+| Magnesium | 2 mg |
+| Potassium | 18 mg |
+| Zinc | 0.03 mg |
+| Selenium | 2.1 µg |
+| Vitamin A | below 14.3 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.96 mg |
+| Vitamin K1 | 6.3 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170868. A nutrient that is not listed is not known.
 
 ## Recipes (6)
 

@@ -2,6 +2,10 @@
 
 *fijne havermout*, grain, pasta and bread. Family: quick oats → rolled oats.
 
+## What it weighs
+
+tablespoon: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oatmeal"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oatmeal").
+
 ## Safety
 
 - allergen: may contain gluten
@@ -20,6 +24,7 @@ Oat flakes (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 369 kcal |
 | Protein | 10.6 g |
 | Fat | 7.82 g |
 | Saturated fat | 1.37 g |
@@ -35,17 +40,23 @@ Oat flakes (as-sold; same food).
 | Iodine | 0.5 µg |
 | Selenium | below 3.35 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.2 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 1.13 mg |
+| Vitamin B6 | 0.1 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.42 mg |
 | Vitamin K1 | 2 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.2 mg |
-| Vitamin B2 | 0.16 mg |
-| Vitamin B3 | 1.13 mg |
-| Vitamin B6 | 0.1 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 32140. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Oat flakes, pre-cooked, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (5)
 

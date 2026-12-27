@@ -8,7 +8,7 @@ Oil pressed from the seed of Helianthus annuus. [Wikipedia](https://en.wikipedia
 
 ## What it weighs
 
-tablespoon: about 10 g, decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Oil, sunflower".
+tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, sunflower"); decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, sunflower").
 
 ## Diet
 
@@ -43,6 +43,7 @@ Sunflower oil (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 900 kcal |
 | Protein | 0.25 g |
 | Fat | 100 g |
 | Saturated fat | 11.1 g |
@@ -58,17 +59,28 @@ Sunflower oil (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 57.3 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17440. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.8 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Sunflower oil"
+- 2.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sunflower oil"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_25506](http://aims.fao.org/aos/agrovoc/c_25506) · [Britannica topic/sunflower-oil](https://www.britannica.com/topic/sunflower-oil)
 
 ## Recipes (15)
 

@@ -17,6 +17,7 @@ Lamb, neck, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 195 kcal |
 | Protein | 18 g |
 | Fat | 13.7 g |
 | Saturated fat | 5.79 g |
@@ -27,11 +28,17 @@ Lamb, neck, raw (raw; same food).
 | Iron | 1.14 mg |
 | Zinc | 3.82 mg |
 | Selenium | 7.41 µg |
-| Vitamin B3 | 4.27 mg |
+| Vitamin B3 (niacin) | 4.27 mg |
 | Vitamin B6 | 0.16 mg |
 | Vitamin B12 | 2.18 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 21514. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 41.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Lamb, neck, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -26,6 +26,7 @@ Harissa (hot spicy sauce), prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 76.4 kcal |
 | Protein | 2.72 g |
 | Fat | 2.9 g |
 | Saturated fat | 0.47 g |
@@ -40,15 +41,25 @@ Harissa (hot spicy sauce), prepacked (as-sold; same food).
 | Zinc | below 1 mg |
 | Iodine | 43.5 µg |
 | Selenium | below 5 µg |
-| Vitamin E | 6.1 mg |
-| Vitamin C | 31.9 mg |
-| Vitamin B1 | below 0.05 mg |
-| Vitamin B2 | 0.21 mg |
-| Vitamin B3 | below 0.05 mg |
+| Vitamin B1 (thiamin) | below 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.21 mg |
+| Vitamin B3 (niacin) | below 0.05 mg |
 | Vitamin B6 | 0.26 mg |
-| Folate (B9) | 28 µg |
+| Folate (vitamin B11) | 28 µg |
+| Vitamin C | 31.9 mg |
+| Vitamin E | 6.1 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11112. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Harissa (hot spicy sauce), prepacked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[FoodOn 00002484](http://purl.obolibrary.org/obo/FOODON_00002484)
 
 ## Recipes (1)
 

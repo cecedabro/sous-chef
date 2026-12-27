@@ -2,6 +2,10 @@
 
 *gerookt paprikapoeder*, spice. Family: smoked paprika → paprika.
 
+## What it weighs
+
+decilitre: about 46.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, paprika").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -43,6 +47,7 @@ Paprika, powder (dried; the closest food in the table).
 
 | What | Amount |
 |---|---|
+| Energy | 318 kcal |
 | Protein | 14.1 g |
 | Fat | 12.9 g |
 | Saturated fat | 2.14 g |
@@ -55,15 +60,15 @@ Paprika, powder (dried; the closest food in the table).
 | Magnesium | 178 mg |
 | Potassium | 2280 mg |
 | Zinc | 4.33 mg |
+| Vitamin B1 (thiamin) | 0.33 mg |
+| Vitamin B2 (riboflavin) | 1.23 mg |
+| Vitamin B3 (niacin) | 10.1 mg |
+| Vitamin B6 | 2.14 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.9 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 29.1 mg |
 | Vitamin K1 | 80.3 µg |
-| Vitamin C | 0.9 mg |
-| Vitamin B1 | 0.33 mg |
-| Vitamin B2 | 1.23 mg |
-| Vitamin B3 | 10.1 mg |
-| Vitamin B6 | 2.14 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11049. A nutrient that is not listed is not known.
 

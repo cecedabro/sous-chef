@@ -21,6 +21,7 @@ Wine, sweet (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 148 kcal |
 | Protein | 0.2 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -36,18 +37,28 @@ Wine, sweet (as-sold; same food).
 | Iodine | 1 µg |
 | Selenium | 0.035 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.018 mg |
+| Vitamin B2 (riboflavin) | 0.018 mg |
+| Vitamin B3 (niacin) | 0.21 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.018 mg |
-| Vitamin B2 | 0.018 mg |
-| Vitamin B3 | 0.21 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1006. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Wine, white, sweet"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/dessert-wine](https://www.britannica.com/topic/dessert-wine)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -37,6 +37,7 @@ Squid, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 77 kcal |
 | Protein | 14.4 g |
 | Fat | 1.19 g |
 | Saturated fat | 0.28 g |
@@ -52,18 +53,28 @@ Squid, raw (raw; same food).
 | Iodine | 12.8 µg |
 | Selenium | 23.8 µg |
 | Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | below 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.032 mg |
+| Vitamin B3 (niacin) | 1.57 mg |
+| Vitamin B6 | 0.096 mg |
+| Folate (vitamin B11) | 11 µg |
+| Vitamin B12 | 3.15 µg |
+| Vitamin C | 4.7 mg |
 | Vitamin D | 0.36 µg |
 | Vitamin E | 1.39 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 4.7 mg |
-| Vitamin B1 | below 0.04 mg |
-| Vitamin B2 | 0.032 mg |
-| Vitamin B3 | 1.57 mg |
-| Vitamin B6 | 0.096 mg |
-| Folate (B9) | 11 µg |
-| Vitamin B12 | 3.15 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10001. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Squid, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[NCBI taxonomy 551290](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=551290)
 
 ## Recipes (3)
 

@@ -6,10 +6,6 @@
 
 Species of plant. Latin: *Castanea sativa*. [Wikipedia](https://en.wikipedia.org/wiki/Sweet_chestnut) · [Nederlands](https://nl.wikipedia.org/wiki/Tamme_kastanje) · [Wikidata Q22699](https://www.wikidata.org/wiki/Q22699)
 
-## What it weighs
-
-decilitre: about 70 g, piece: about 8 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Chestnuts, roasted".
-
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -34,12 +30,25 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[parsley](../ingredients/parsley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+If choosing whole, fresh, in-shell chestnuts, select firm, glossy nuts with no blemishes. These should be stored in a sealed container in the fridge to delay drying and spoilage. Canned or jarred nuts will keep for a very long time at room temperature but must be refrigerated after opening. Dried chestnuts and chestnut flour should be kept in an airtight container away from light, heat, and moisture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chestnut), CC BY-SA 4.0.
+
+## Season
+
+Fresh chestnuts are highly seasonal and only available during autumn and early winter of the northern hemisphere. During the remainder of the year, they must be purchased in one of their preserved forms.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chestnut), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Chestnut, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 189 kcal |
 | Protein | 2.02 g |
 | Fat | 1.76 g |
 | Saturated fat | 0.33 g |
@@ -55,16 +64,26 @@ Chestnut, raw (raw; same food).
 | Iodine | 0.1 µg |
 | Selenium | 0.9 µg |
 | Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.5 mg |
-| Vitamin C | 41.6 mg |
-| Vitamin B1 | 0.19 mg |
-| Vitamin B2 | 0.092 mg |
-| Vitamin B3 | 1.14 mg |
+| Vitamin B1 (thiamin) | 0.19 mg |
+| Vitamin B2 (riboflavin) | 0.092 mg |
+| Vitamin B3 (niacin) | 1.14 mg |
 | Vitamin B6 | 0.36 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 41.6 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.5 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15024. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Chestnut, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/European-chestnut](https://www.britannica.com/plant/European-chestnut) · [GBIF 5333294](https://www.gbif.org/species/5333294) · [NCBI taxonomy 21020](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=21020) · [Plants For A Future Castanea_sativa](https://pfaf.org/user/Plant.aspx?LatinName=Castanea_sativa) · [World Flora Online wfo-0000812271](https://www.worldfloraonline.org/taxon/wfo-0000812271)
 
 ## Recipes (1)
 

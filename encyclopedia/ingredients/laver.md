@@ -8,30 +8,43 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Laverbread (as-sold; same food).
+Seaweed, laver, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 3.2 g |
-| Fat | 3.7 g |
-| Carbohydrate | 1.6 g |
-| Sugars | trace |
-| Sodium | 560 mg |
-| Calcium | 20 mg |
-| Iron | 3.5 mg |
-| Magnesium | 31 mg |
-| Potassium | 220 mg |
-| Zinc | 0.8 mg |
+| Energy | 35 kcal |
+| Protein | 5.81 g |
+| Fat | 0.28 g |
+| Saturated fat | 0.061 g |
+| Carbohydrate | below 4.81 g |
+| Sugars | 0.49 g |
+| Fibre | 0.3 g |
+| Salt | below 0.12 g |
+| Calcium | 70 mg |
+| Iron | 1.8 mg |
+| Magnesium | 2 mg |
+| Potassium | 356 mg |
+| Zinc | 1.05 mg |
+| Selenium | 0.7 µg |
+| Vitamin A | below 520.2 µg |
+| Vitamin B1 (thiamin) | 0.098 mg |
+| Vitamin B2 (riboflavin) | 0.446 mg |
+| Vitamin B3 (niacin) | 1.47 mg |
+| Vitamin B6 | 0.159 mg |
+| Folate (vitamin B11) | 146 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 39 mg |
 | Vitamin D | 0 µg |
-| Vitamin E | 1.1 mg |
-| Vitamin C | 5 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.1 mg |
-| Vitamin B3 | 0.6 mg |
-| Folate (B9) | 47 µg |
-| Vitamin B12 | trace |
+| Vitamin E | 1 mg |
+| Vitamin K1 | 4 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 15-190. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168458. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 11.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Laver (Porphyra sp.), dried or dehydrated"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-decilitre: about 80 g, piece: about 20 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Figs, dried".
+decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Figs, dried"); piece: about 20 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Figs, dried").
 
 ## Goes with
 
@@ -24,6 +24,7 @@ Figs, dried (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 255 kcal |
 | Protein | 3.1 g |
 | Fat | 1.2 g |
 | Saturated fat | 0.1 g |
@@ -39,17 +40,24 @@ Figs, dried (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 0 µg |
 | Vitamin A | 9 µg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.04 mg |
+| Vitamin B3 (niacin) | 0.9 mg |
+| Vitamin B6 | 0.35 mg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.3 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.04 mg |
-| Vitamin B3 | 0.9 mg |
-| Vitamin B6 | 0.35 mg |
-| Folate (B9) | 3 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.535. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.1 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Figs, dried"
+- 1.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Fig, dried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

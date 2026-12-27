@@ -8,7 +8,7 @@ Vegetable in the species Brassica oleracea commonly called cauliflower. Latin: *
 
 ## What it weighs
 
-floret: about 30 g, piece: about 480 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cauliflower, raw".
+floret: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cauliflower, raw"); piece: about 480 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cauliflower, raw"); decilitre chopped: about 45.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cauliflower, raw").
 
 ## Diet
 
@@ -47,6 +47,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [cauliflower](../ingredients/cauliflower.md) + [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md): 4 recipes
 - [cauliflower](../ingredients/cauliflower.md) + [parsley](../ingredients/parsley.md) + [potato](../ingredients/potato.md): 4 recipes
 
+## Choosing and keeping
+
+When selecting cauliflower, look for heads that are firm and dense, with no sliminess. Small brown speckles are acceptable if not widespread, as they can be trimmed off. The buds at the tips of the florets should be tightly closed with no dryness or signs of blooming. The leaves should be green and fresh, again with no sliminess. Store cauliflower in the fridge, wrapped in plastic, where it will keep well for about 3 weeks.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cauliflower), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [ethiopian](../cuisines/ethiopian.md): in 3 of 36 recipes
@@ -58,6 +64,7 @@ Cauliflower, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 24.9 kcal |
 | Protein | 1.81 g |
 | Fat | 0.7 g |
 | Saturated fat | 0.24 g |
@@ -73,17 +80,28 @@ Cauliflower, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0.031 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 0.26 mg |
+| Vitamin B6 | 0.22 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 48.2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | below 0.08 mg |
 | Vitamin K1 | 3.31 µg |
-| Vitamin C | 48.2 mg |
-| Vitamin B1 | 0.031 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 0.26 mg |
-| Vitamin B6 | 0.22 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20016. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Cauliflower"
+- 0.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cauliflower, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[FoodOn 03411094](http://purl.obolibrary.org/obo/FOODON_03411094) · [GBIF 3042854](https://www.gbif.org/species/3042854) · [NCBI taxonomy 3715](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3715) · [World Flora Online wfo-0000571367](https://www.worldfloraonline.org/taxon/wfo-0000571367)
 
 ## Recipes (15)
 

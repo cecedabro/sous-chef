@@ -8,7 +8,7 @@ Species of plant. Latin: *Citrus maxima*. [Wikipedia](https://en.wikipedia.org/w
 
 ## What it weighs
 
-piece: about 495 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pomelo, raw".
+piece: about 495 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pomelo, raw").
 
 ## Diet
 
@@ -20,6 +20,7 @@ Pomelo, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 33 kcal |
 | Protein | 0.6 g |
 | Fat | 0.2 g |
 | Saturated fat | 0 g |
@@ -34,17 +35,21 @@ Pomelo, raw (raw; same food).
 | Zinc | 0.1 mg |
 | Iodine | 0.1 µg |
 | Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 26 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 45 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 45 mg |
-| Vitamin B1 | 0.05 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 26 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.771. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 3190160](https://www.gbif.org/species/3190160) · [NCBI taxonomy 37334](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=37334) · [World Flora Online wfo-0000608138](https://www.worldfloraonline.org/taxon/wfo-0000608138)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

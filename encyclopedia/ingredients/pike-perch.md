@@ -19,6 +19,7 @@ Pike-perch, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 87.2 kcal |
 | Protein | 18.3 g |
 | Fat | 1.08 g |
 | Saturated fat | 0.3 g |
@@ -33,15 +34,19 @@ Pike-perch, raw (raw; same food).
 | Zinc | 0.4 mg |
 | Iodine | 21.5 µg |
 | Selenium | 20 µg |
+| Vitamin B1 (thiamin) | 0.16 mg |
+| Vitamin B2 (riboflavin) | 0.25 mg |
+| Vitamin B3 (niacin) | 2.31 mg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0.7 µg |
 | Vitamin E | 1.35 mg |
 | Vitamin K1 | 0.13 µg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.16 mg |
-| Vitamin B2 | 0.25 mg |
-| Vitamin B3 | 2.31 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 27024. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/zander](https://www.britannica.com/animal/zander) · [GBIF 2382155](https://www.gbif.org/species/2382155) · [NCBI taxonomy 283035](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=283035)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

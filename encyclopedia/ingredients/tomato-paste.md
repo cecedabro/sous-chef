@@ -48,37 +48,47 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Nutrition per 100 g
 
-Tomato paste, concentrated, canned (tinned; same food).
+Tomato paste (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 4.4 g |
-| Fat | 0.53 g |
-| Saturated fat | 0.1 g |
-| Carbohydrate | 17.1 g |
-| Sugars | 13.3 g |
-| Fibre | 4.2 g |
-| Salt | 0.27 g |
-| Calcium | 45.6 mg |
-| Iron | 1.2 mg |
-| Magnesium | 63.3 mg |
-| Potassium | 1010 mg |
-| Zinc | below 0.1 mg |
-| Iodine | 4.4 µg |
-| Selenium | 0.4 µg |
-| Vitamin A | 65.3 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 5.7 mg |
-| Vitamin K1 | 11.4 µg |
-| Vitamin C | 2.6 mg |
-| Vitamin B1 | 0.08 mg |
-| Vitamin B2 | 0.1 mg |
-| Vitamin B3 | 2.2 mg |
-| Vitamin B6 | 0.09 mg |
-| Folate (B9) | 58 µg |
+| Energy | 77 kcal |
+| Protein | 4.5 g |
+| Fat | 0.2 g |
+| Saturated fat | 0 g |
+| Carbohydrate | 12.9 g |
+| Sugars | 12.4 g |
+| Fibre | 2.8 g |
+| Salt | 0.6 g |
+| Calcium | 48 mg |
+| Iron | 1.6 mg |
+| Magnesium | 48 mg |
+| Potassium | 1150 mg |
+| Zinc | 0.7 mg |
+| Iodine | 4 µg |
+| Selenium | 1 µg |
+| Vitamin A | 76 µg |
+| Vitamin B1 (thiamin) | 0.22 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 3.5 mg |
+| Vitamin B6 | 0.44 mg |
+| Folate (vitamin B11) | 54 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 38 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 5.37 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20068. A nutrient that is not listed is not known.
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 636. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tomato paste, concentrated, canned"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/tomato-paste](https://www.britannica.com/topic/tomato-paste)
 
 ## Recipes (136)
 

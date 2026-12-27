@@ -20,6 +20,7 @@ flageolet bean, fresh, frozen, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 153 kcal |
 | Protein | 9.32 g |
 | Fat | 0.52 g |
 | Saturated fat | 0.1 g |
@@ -29,6 +30,12 @@ flageolet bean, fresh, frozen, raw (raw; same food).
 | Salt | 0.78 g |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20537. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "flageolet bean, frozen"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

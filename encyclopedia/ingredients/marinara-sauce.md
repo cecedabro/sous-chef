@@ -37,35 +37,37 @@ Tomato sauce with herbs. [Wikipedia](https://en.wikipedia.org/wiki/Marinara_sauc
 
 ## Nutrition per 100 g
 
-Tomato sauce, homemade (as-sold; borrowed from tomato sauce).
+Sauce, pasta, spaghetti/marinara, ready-to-serve (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 2.2 g |
-| Fat | 5.5 g |
-| Saturated fat | 1.8 g |
-| Carbohydrate | 8.6 g |
-| Sugars | 4 g |
-| Sodium | 340 mg |
-| Calcium | 19 mg |
-| Iron | 0.6 mg |
-| Magnesium | 10 mg |
-| Potassium | 280 mg |
-| Zinc | 0.3 mg |
-| Iodine | 5 µg |
-| Selenium | 1 µg |
-| Vitamin A | 204 µg |
-| Vitamin D | 0.3 µg |
-| Vitamin E | 1.47 mg |
-| Vitamin C | 8 mg |
-| Vitamin B1 | 0.11 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 1.2 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (B9) | 9 µg |
+| Energy | 50 kcal |
+| Protein | 1.39 g |
+| Fat | 1.61 g |
+| Saturated fat | 0.218 g |
+| Carbohydrate | below 5.63 g |
+| Sugars | 4.91 g |
+| Fibre | 1.8 g |
+| Salt | below 1.0925 g |
+| Calcium | 26 mg |
+| Iron | 0.73 mg |
+| Magnesium | 18 mg |
+| Potassium | 320 mg |
+| Zinc | 0.2 mg |
+| Selenium | 1.4 µg |
+| Vitamin A | below 61.7 µg |
+| Vitamin B1 (thiamin) | 0.024 mg |
+| Vitamin B2 (riboflavin) | 0.061 mg |
+| Vitamin B3 (niacin) | 3.917 mg |
+| Vitamin B6 | 0.173 mg |
+| Folate (vitamin B11) | 13 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 2 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 2.4 mg |
+| Vitamin K1 | 13.9 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 50-1173. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171192. A nutrient that is not listed is not known.
 
 ## Recipes (13)
 

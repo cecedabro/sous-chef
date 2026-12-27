@@ -12,13 +12,14 @@ Tonic water (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 22 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
 | Carbohydrate | 5.9 g |
 | Sugars | 5.9 g |
 | Fibre | 0 g |
-| Sodium | 4 mg |
+| Salt | below 0.01 g |
 | Calcium | 1 mg |
 | Iron | trace |
 | Magnesium | 0 mg |
@@ -27,15 +28,15 @@ Tonic water (as-sold; same food).
 | Iodine | trace |
 | Selenium | trace |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-736. A nutrient that is not listed is not known.
 

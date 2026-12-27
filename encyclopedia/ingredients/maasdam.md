@@ -20,6 +20,7 @@ Firm cheese, Maasdam-type, from cow's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 359 kcal |
 | Protein | 25.5 g |
 | Fat | 28.4 g |
 | Saturated fat | 19.5 g |
@@ -35,17 +36,23 @@ Firm cheese, Maasdam-type, from cow's milk (as-sold; same food).
 | Iodine | 20 µg |
 | Selenium | 8 µg |
 | Vitamin A | 248 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.28 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 20 µg |
+| Vitamin B12 | 1.9 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.2 µg |
 | Vitamin E | 0.5 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.28 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.07 mg |
-| Folate (B9) | 20 µg |
-| Vitamin B12 | 1.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12741. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Firm cheese, around 27% fat, Maasdam-type cheese"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

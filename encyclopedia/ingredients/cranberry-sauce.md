@@ -16,7 +16,41 @@ Sauce or relish made from cranberries. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Cranberry sauce, canned, sweetened (tinned; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 159 kcal |
+| Protein | 0.9 g |
+| Fat | 0.15 g |
+| Saturated fat | 0.007 g |
+| Carbohydrate | below 39.3 g |
+| Sugars | 31.75 g |
+| Fibre | 1.1 g |
+| Salt | below 0.0125 g |
+| Calcium | 3 mg |
+| Iron | 0.41 mg |
+| Magnesium | 2 mg |
+| Potassium | 28 mg |
+| Zinc | 0.03 mg |
+| Selenium | 0.4 µg |
+| Vitamin A | below 3.3 µg |
+| Vitamin B1 (thiamin) | 0.015 mg |
+| Vitamin B2 (riboflavin) | 0.021 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.014 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.93 mg |
+| Vitamin K1 | 1.4 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 173961. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[FoodOn 03301244](http://purl.obolibrary.org/obo/FOODON_03301244)
 
 ## Recipes (2)
 

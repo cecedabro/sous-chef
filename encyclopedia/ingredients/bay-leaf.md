@@ -6,6 +6,10 @@
 
 Aromatic leaf of Laurus nobilis. [Wikipedia](https://en.wikipedia.org/wiki/Bay_leaf) · [Wikidata Q2370943](https://www.wikidata.org/wiki/Q2370943)
 
+## What it weighs
+
+decilitre crumbled: about 12.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, bay leaf").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -50,6 +54,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Bouquet garni](../mixes/w-bouquet-garni.md), [Garam masala](../mixes/w-garam-masala.md), [Herbes de Provence](../mixes/w-herbes-de-provence.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Khmeli suneli](../mixes/w-khmeli-suneli.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Sofrito](../mixes/w-sofrito.md)
 
+## Choosing and keeping
+
+Unlike some other herbs, the bay leaf is not negatively affected by drying—in fact, this reduces its slight bitterness—and it is most available in this form. They should be kept in an airtight container away from light and heat, where the will keep for about a year. To extend their shelf life, they can also be store in the freezer. Expired bay leaves will lose their aromatic characteristics.
+
+If you do get your hands on fresh bay leaves, they can be kept in the freezer. In the United States, fresh bay leaves are usually California bay leaves, so make sure that's the variety you want if purchasing.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bay_Leaf), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [spanish](../cuisines/spanish.md): in 6 of 26 recipes
@@ -58,33 +70,43 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Bay, leaves (dried; same food).
+Spices, bay leaf (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 313 kcal |
 | Protein | 7.61 g |
 | Fat | 8.36 g |
 | Saturated fat | 2.28 g |
-| Carbohydrate | 48.6 g |
-| Sugars | 48.6 g |
+| Carbohydrate | below 48.67 g |
 | Fibre | 26.3 g |
-| Salt | 0.058 g |
+| Salt | below 0.0575 g |
 | Calcium | 834 mg |
 | Iron | 43 mg |
 | Magnesium | 120 mg |
 | Potassium | 529 mg |
 | Zinc | 3.7 mg |
-| Vitamin A | 309 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 1.79 mg |
-| Vitamin C | 46.5 mg |
-| Vitamin B1 | 0.009 mg |
-| Vitamin B2 | 0.42 mg |
-| Vitamin B3 | 2.01 mg |
+| Selenium | 2.8 µg |
+| Vitamin B1 (thiamin) | 0.009 mg |
+| Vitamin B2 (riboflavin) | 0.421 mg |
+| Vitamin B3 (niacin) | 2.005 mg |
 | Vitamin B6 | 1.74 mg |
+| Folate (vitamin B11) | 180 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 46.5 mg |
+| Vitamin D | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11053. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170917. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Bay, leaves"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/bay-leaf](https://www.britannica.com/topic/bay-leaf)
 
 ## Recipes (152)
 

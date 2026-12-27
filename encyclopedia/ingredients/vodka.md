@@ -31,6 +31,7 @@ Vodka (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 250 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -45,18 +46,28 @@ Vodka (as-sold; same food).
 | Zinc | 0.04 mg |
 | Iodine | 1 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.0055 mg |
+| Vitamin B2 (riboflavin) | 0.0055 mg |
+| Vitamin B3 (niacin) | 0.013 mg |
+| Vitamin B6 | 0.001 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.0055 mg |
-| Vitamin B2 | 0.0055 mg |
-| Vitamin B3 | 0.013 mg |
-| Vitamin B6 | 0.001 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1008. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Vodka"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/vodka](https://www.britannica.com/topic/vodka)
 
 ## Recipes (8)
 

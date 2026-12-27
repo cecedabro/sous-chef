@@ -2,6 +2,10 @@
 
 *gierstmeel*, grain, pasta and bread. 
 
+## What it weighs
+
+decilitre: about 50.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Millet flour").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -27,6 +31,7 @@ Millet flour (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 350 kcal |
 | Protein | 10.2 g |
 | Fat | 4.1 g |
 | Saturated fat | 0.76 g |
@@ -41,16 +46,22 @@ Millet flour (as-sold; same food).
 | Zinc | 3.1 mg |
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
+| Vitamin B1 (thiamin) | 0.45 mg |
+| Vitamin B2 (riboflavin) | 0.043 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.25 mg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.11 mg |
 | Vitamin K1 | 2.93 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.45 mg |
-| Vitamin B2 | 0.043 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.25 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9555. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Millet flour"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (4)
 

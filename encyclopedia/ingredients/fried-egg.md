@@ -20,35 +20,47 @@ Fresh eggs fried whole with minimal accompaniment. [Wikipedia](https://en.wikipe
 
 ## Nutrition per 100 g
 
-Egg, fried, without added fat (cooked; same food).
+Egg fried (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 14.6 g |
-| Fat | 10.4 g |
-| Saturated fat | 3.25 g |
-| Carbohydrate | 1.4 g |
-| Sugars | 0.35 g |
+| Energy | 190 kcal |
+| Protein | 13.2 g |
+| Fat | 15.3 g |
+| Saturated fat | 6 g |
+| Carbohydrate | 0 g |
+| Sugars | 0.3 g |
 | Fibre | 0 g |
-| Salt | 0.42 g |
-| Calcium | 53.1 mg |
+| Salt | 0.4 g |
+| Calcium | 53 mg |
 | Iron | 2 mg |
-| Magnesium | 14 mg |
-| Potassium | 155 mg |
+| Magnesium | 13 mg |
+| Potassium | 154 mg |
 | Zinc | 1.4 mg |
-| Iodine | 40 µg |
-| Selenium | 25.9 µg |
-| Vitamin A | 112 µg |
-| Vitamin D | 2.3 µg |
-| Vitamin E | 2.32 mg |
-| Vitamin C | below 2 mg |
-| Vitamin B1 | 0.06 mg |
-| Vitamin B2 | 0.41 mg |
-| Vitamin B3 | below 0.2 mg |
-| Vitamin B6 | 0.08 mg |
-| Vitamin B12 | 1.4 µg |
+| Iodine | 40.5 µg |
+| Selenium | 21.8 µg |
+| Vitamin A | 132.3 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.44 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0.09 mg |
+| Folate (vitamin B11) | 73.3 µg |
+| Vitamin B12 | 1.74 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 1.97 µg |
+| Vitamin E | 6.4 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 22505. A nutrient that is not listed is not known.
+Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 1233. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Egg, fried without added fat"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[FoodOn 03542978](http://purl.obolibrary.org/obo/FOODON_03542978)
 
 ## Recipes (4)
 

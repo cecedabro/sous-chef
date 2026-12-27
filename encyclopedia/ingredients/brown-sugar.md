@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-tablespoon: about 10 g, decilitre: about 70 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sugar, brown".
+tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, brown"); decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, brown"); decilitre unpacked: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sugars, brown"); decilitre packed: about 93 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sugars, brown").
 
 ## Diet
 
@@ -36,6 +36,17 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 [Barbecue Rub](../mixes/b-barbecue-rub.md), [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md), [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md), [Chop Rub](../mixes/c-chop-rub.md), [Dry Rub](../mixes/d-dry-rub.md), [Firecracker Rub](../mixes/f-firecracker-rub.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Rib Rub](../mixes/r-rib-rub.md), [Sesame Ginger Marinade](../mixes/s-sesame-ginger-marinade.md), [Spice Rub](../mixes/s-spice-rub.md)
 
+## Choosing and keeping
+
+Because brown sugar varies in molasses content and crystal size depending on the manufacturer, select the kind of brown sugar most appropriate for your dish. It should be stored at room temperature in an airtight container to prevent it from drying out. If it does dry out and become hard to scoop, you can soften it in the microwave or oven and knead in a little water if desired.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Brown_Sugar), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[sugar](../ingredients/sugar.md)**: "Brown sugar can be used in the same ways as white granulated sugar, and it can be exactly substituted by weight." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Brown_Sugar))
+- **[jaggery](../ingredients/jaggery.md)**: "Soft varieties of jaggery may be used instead of modern brown sugar." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Jaggery))
+
 ## Cuisines that use it most
 
 - [british](../cuisines/british.md): in 8 of 82 recipes
@@ -48,6 +59,7 @@ Sugar, brown (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 393 kcal |
 | Protein | 0.12 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -63,17 +75,23 @@ Sugar, brown (as-sold; same food).
 | Iodine | 0.3 µg |
 | Selenium | 1.1 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0.11 mg |
+| Vitamin B6 | 0.041 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0.11 mg |
-| Vitamin B6 | 0.041 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31017. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sugar, brown"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (203)
 

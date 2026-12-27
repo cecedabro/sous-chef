@@ -6,6 +6,10 @@
 
 Species of plant. Latin: *Coriandrum sativum*. [Wikipedia](https://en.wikipedia.org/wiki/Coriander) · [Nederlands](https://nl.wikipedia.org/wiki/Koriander) · [Wikidata Q41611](https://www.wikidata.org/wiki/Q41611)
 
+## What it weighs
+
+decilitre: about 6.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Coriander (cilantro) leaves, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -50,6 +54,16 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Chana masala](../mixes/w-chana-masala.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Sofrito](../mixes/w-sofrito.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tatbila](../mixes/w-tatbila.md)
 
+## Choosing and keeping
+
+Cilantro does not dry well, so it is best to purchase it fresh. Look for bunches that are bright green and unwilted, with no slimy parts. It is best stored in the refrigerator or in a glass of water for up to a few days, after which it will start to wilt and degrade. To freeze cilantro, either blanch and drain the leaves or store them in oil. Make sure to wash cilantro before use to remove any residual grit.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cilantro), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[parsley](../ingredients/parsley.md)**: "If you're looking for a garnish, flat-leaf parsley looks very similar and can be used pretty much identically." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cilantro))
+
 ## Cuisines that use it most
 
 - [ethiopian](../cuisines/ethiopian.md): in 26 of 36 recipes
@@ -64,6 +78,7 @@ Coriander, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 22.3 kcal |
 | Protein | 2.13 g |
 | Fat | 0.52 g |
 | Saturated fat | 0.014 g |
@@ -77,17 +92,27 @@ Coriander, fresh (raw; same food).
 | Potassium | 521 mg |
 | Zinc | 0.5 mg |
 | Vitamin A | 328 µg |
+| Vitamin B1 (thiamin) | 0.067 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 1.11 mg |
+| Vitamin B6 | 0.15 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 27 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 2.5 mg |
 | Vitamin K1 | 310 µg |
-| Vitamin C | 27 mg |
-| Vitamin B1 | 0.067 mg |
-| Vitamin B2 | 0.16 mg |
-| Vitamin B3 | 1.11 mg |
-| Vitamin B6 | 0.15 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11094. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Coriander, fresh"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_10097](http://aims.fao.org/aos/agrovoc/c_10097) · [Britannica plant/coriander](https://www.britannica.com/plant/coriander) · [GBIF 3034871](https://www.gbif.org/species/3034871) · [NCBI taxonomy 4047](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4047) · [World Flora Online wfo-0000621274](https://www.worldfloraonline.org/taxon/wfo-0000621274)
 
 ## Recipes (223)
 

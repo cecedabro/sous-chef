@@ -21,37 +21,37 @@ Dark and light turkey meat along with fat processed together. [Wikipedia](https:
 
 ## Nutrition per 100 g
 
-Turkey, meat, raw (raw; borrowed from turkey).
+Turkey, Ground, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 22.6 g |
-| Fat | 1.93 g |
-| Saturated fat | 0.46 g |
-| Carbohydrate | 0 g |
+| Energy | 148 kcal |
+| Protein | 19.66 g |
+| Fat | 7.66 g |
+| Saturated fat | 2.024 g |
+| Carbohydrate | below 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.3 g |
-| Calcium | 11 mg |
-| Iron | 0.86 mg |
-| Magnesium | 27 mg |
-| Potassium | 235 mg |
-| Zinc | 1.84 mg |
-| Iodine | 1.5 µg |
-| Selenium | 9.9 µg |
-| Vitamin A | 9 µg |
-| Vitamin D | 0.2 µg |
+| Salt | below 0.145 g |
+| Calcium | 19 mg |
+| Iron | 1.09 mg |
+| Magnesium | 23 mg |
+| Potassium | 237 mg |
+| Zinc | 2.35 mg |
+| Selenium | 21.9 µg |
+| Vitamin A | below 20 µg |
+| Vitamin B1 (thiamin) | 0.066 mg |
+| Vitamin B2 (riboflavin) | 0.156 mg |
+| Vitamin B3 (niacin) | 6.733 mg |
+| Vitamin B6 | 0.564 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 1 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.4 µg |
 | Vitamin E | 0.09 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.05 mg |
-| Vitamin B2 | 0.19 mg |
-| Vitamin B3 | 8.1 mg |
-| Vitamin B6 | 0.65 mg |
-| Folate (B9) | 7 µg |
-| Vitamin B12 | 1.24 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36301. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171505. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

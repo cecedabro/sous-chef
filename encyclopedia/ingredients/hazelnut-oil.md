@@ -6,6 +6,10 @@
 
 An oil from the kernels of the hazelnut bush. [Wikidata Q1112606](https://www.wikidata.org/wiki/Q1112606)
 
+## What it weighs
+
+decilitre: about 92 g ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), "Hazelnut oil").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -27,6 +31,7 @@ Hazelnut oil (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 900 kcal |
 | Protein | 0 g |
 | Fat | 100 g |
 | Saturated fat | 8.34 g |
@@ -42,16 +47,22 @@ Hazelnut oil (as-sold; same food).
 | Iodine | 0 µg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 28.6 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
 | Vitamin B6 | 0 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 28.6 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17210. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Hazelnut oil"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

@@ -33,6 +33,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[cumin](../ingredients/cumin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 
+## Choosing and keeping
+
+If you have the time and equipment to break it down, purchasing jaggery in a block is perfectly acceptable. However, pre-ground jaggery is sometimes available and is more convenient in some applications.
+
+Store jaggery in an airtight container away from light, heat, and moisture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Jaggery), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[cane sugar](../ingredients/cane-sugar.md)**: "If you can't get jaggery specifically, other unrefined sugars may be used as a substitute." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Jaggery))
+
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 7 of 179 recipes
@@ -40,6 +52,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
+
+## The same in other databases
+
+[Britannica topic/jaggery](https://www.britannica.com/topic/jaggery)
 
 ## Recipes (10)
 

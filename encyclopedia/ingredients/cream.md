@@ -6,6 +6,10 @@
 
 Fatty dairy product. [Wikipedia](https://en.wikipedia.org/wiki/Cream) · [Nederlands](https://nl.wikipedia.org/wiki/Room_%28product%29) · [Wikidata Q13228](https://www.wikidata.org/wiki/Q13228)
 
+## What it weighs
+
+decilitre: about 101 g ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), "Cream (average)").
+
 ## Diet
 
 vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -41,6 +45,17 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 - **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[cashew](../ingredients/cashew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
+## Choosing and keeping
+
+Cream grading aside, if you want to know exactly how much fat is in your cream, take a look at the nutritional information—these will help you predict its properties. Cream is perishable and must be stored in the fridge. Pasteurized cream lasts a week or two, and ultrapasteurized cream lasts for several. Do not freeze cream. Additionally, keep it in a sealed container away from light to prevent the development of off odors and flavors.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cream), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[shortening](../ingredients/shortening.md)**: "Creams with a high fat content can be easily diluted with milk to substitute for a lower-fat cream." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cream))
+- **[milk](../ingredients/milk.md)**: "Creams with a high fat content can be easily diluted with milk to substitute for a lower-fat cream." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cream))
+
 ## Cuisines that use it most
 
 - [french](../cuisines/french.md): in 3 of 77 recipes
@@ -52,6 +67,7 @@ Cream 30% fat, liquid, UHT (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 293 kcal |
 | Protein | 2.2 g |
 | Fat | 30 g |
 | Saturated fat | 18.6 g |
@@ -67,16 +83,20 @@ Cream 30% fat, liquid, UHT (as-sold; same food).
 | Iodine | below 2.5 µg |
 | Selenium | 2.14 µg |
 | Vitamin A | 293 µg |
-| Vitamin D | trace |
-| Vitamin E | 0.49 mg |
-| Vitamin C | 2.44 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | below 0.2 mg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | below 0.2 mg |
 | Vitamin B6 | 0.02 mg |
 | Vitamin B12 | 0.28 µg |
+| Vitamin C | 2.44 mg |
+| Vitamin D | trace |
+| Vitamin E | 0.49 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19417. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/cream-dairy-product](https://www.britannica.com/topic/cream-dairy-product)
 
 ## Recipes (52)
 

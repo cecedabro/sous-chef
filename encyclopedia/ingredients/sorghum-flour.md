@@ -2,6 +2,10 @@
 
 *sorghummeel*, grain, pasta and bread. 
 
+## What it weighs
+
+decilitre: about 51.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sorghum flour, whole-grain").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -23,7 +27,34 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Sorghum flour, whole-grain (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 359 kcal |
+| Protein | 8.43 g |
+| Fat | 3.34 g |
+| Saturated fat | 0.528 g |
+| Carbohydrate | below 70.04 g |
+| Sugars | 1.94 g |
+| Fibre | 6.6 g |
+| Salt | below 0.0075 g |
+| Calcium | 12 mg |
+| Iron | 3.14 mg |
+| Magnesium | 123 mg |
+| Potassium | 324 mg |
+| Zinc | 1.63 mg |
+| Selenium | 12.2 µg |
+| Vitamin B1 (thiamin) | 0.329 mg |
+| Vitamin B2 (riboflavin) | 0.061 mg |
+| Vitamin B3 (niacin) | 4.496 mg |
+| Vitamin B6 | 0.325 mg |
+| Folate (vitamin B11) | 25 µg |
+| Vitamin C | 0.8 mg |
+| Vitamin E | 0.5 mg |
+| Vitamin K1 | 6.4 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168943. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

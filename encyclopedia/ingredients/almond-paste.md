@@ -16,6 +16,7 @@ Marzipan or almond paste, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 432 kcal |
 | Protein | 5.8 g |
 | Fat | 13.5 g |
 | Saturated fat | 1.05 g |
@@ -31,17 +32,23 @@ Marzipan or almond paste, prepacked (as-sold; same food).
 | Iodine | 0.5 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0.029 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.34 mg |
+| Vitamin B6 | 0.019 mg |
+| Folate (vitamin B11) | 13.5 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 5.52 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.029 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 0.34 mg |
-| Vitamin B6 | 0.019 mg |
-| Folate (B9) | 13.5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15201. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Almond paste or marzipan, prepacked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -6,6 +6,10 @@
 
 Edible tuber. [Wikipedia](https://en.wikipedia.org/wiki/Yam_%28vegetable%29) · [Nederlands](https://nl.wikipedia.org/wiki/Yam) · [Wikidata Q8047551](https://www.wikidata.org/wiki/Q8047551)
 
+## What it weighs
+
+decilitre cubes: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Yam, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -28,6 +32,7 @@ Yam, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 111 kcal |
 | Protein | 1.25 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.038 g |
@@ -39,15 +44,25 @@ Yam, raw (raw; same food).
 | Magnesium | 21 mg |
 | Potassium | 816 mg |
 | Zinc | 0.24 mg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.11 mg |
-| Vitamin B2 | 0.032 mg |
-| Vitamin B3 | 0.55 mg |
+| Vitamin B1 (thiamin) | 0.11 mg |
+| Vitamin B2 (riboflavin) | 0.032 mg |
+| Vitamin B3 (niacin) | 0.55 mg |
 | Vitamin B6 | 0.29 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 53672. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Yam or Indian potato, peeled, boiled/cooked in water"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/yam](https://www.britannica.com/plant/yam)
 
 ## Recipes (13)
 

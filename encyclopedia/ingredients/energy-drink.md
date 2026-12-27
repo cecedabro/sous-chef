@@ -12,13 +12,14 @@ Energy drink, carbonated (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 42 kcal |
 | Protein | trace |
 | Fat | 0 g |
 | Saturated fat | 0 g |
 | Carbohydrate | 11.1 g |
 | Sugars | 11.1 g |
 | Fibre | 0 g |
-| Sodium | 60 mg |
+| Salt | below 0.15 g |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 

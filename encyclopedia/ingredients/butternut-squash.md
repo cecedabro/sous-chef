@@ -18,12 +18,25 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[parmesan](../ingredients/parmesan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[apple](../ingredients/apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Choosing and keeping
+
+The size of a butternut squash is deceptive—since the wide base is full of seeds, look for butternuts with a longer neck and therefore more solid flesh. You'll want the squash to be firm, dense, and heavy, with no soft areas or rotting. The squash keep very well even on the countertop, and they can last several months in a cool dark cellar or cupboard. After being peeled and cut, the squash will keep for a few days in the fridge or much longer in the freezer.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Butternut_Squash), CC BY-SA 4.0.
+
+## Season
+
+As a winter squash, the butternut squash is available from early fall through winter.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Butternut_Squash), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Squash, butternut, flesh without skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 30.5 kcal |
 | Protein | 1 g |
 | Fat | 0.1 g |
 | Saturated fat | 0.021 g |
@@ -37,17 +50,23 @@ Squash, butternut, flesh without skin, raw (raw; same food).
 | Potassium | 352 mg |
 | Zinc | 0.15 mg |
 | Vitamin A | 352 µg |
+| Vitamin B1 (thiamin) | 0.1 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 1.2 mg |
+| Vitamin B6 | 0.15 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 21 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.44 mg |
 | Vitamin K1 | 1.1 µg |
-| Vitamin C | 21 mg |
-| Vitamin B1 | 0.1 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 1.2 mg |
-| Vitamin B6 | 0.15 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20138. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Squash, butternut, pulp, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

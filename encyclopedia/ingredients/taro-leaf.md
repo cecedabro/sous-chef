@@ -2,6 +2,10 @@
 
 *taroblad*, vegetable. 
 
+## What it weighs
+
+decilitre: about 11.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Taro leaves, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -12,25 +16,26 @@ Taro leaves, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 35 kcal |
 | Protein | 4.4 g |
 | Fat | 0.9 g |
 | Saturated fat | 0.2 g |
 | Carbohydrate | 2.6 g |
 | Sugars | 2.2 g |
-| Sodium | 3 mg |
+| Salt | below 0.0075 g |
 | Calcium | 110 mg |
 | Iron | 2.3 mg |
 | Magnesium | 45 mg |
 | Potassium | 650 mg |
 | Zinc | 0.9 mg |
 | Vitamin A | 1160 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 52 mg |
-| Vitamin B1 | 0.21 mg |
-| Vitamin B2 | 0.46 mg |
-| Vitamin B3 | 1.5 mg |
-| Folate (B9) | 39 µg |
+| Vitamin B1 (thiamin) | 0.21 mg |
+| Vitamin B2 (riboflavin) | 0.46 mg |
+| Vitamin B3 (niacin) | 1.5 mg |
+| Folate (vitamin B11) | 39 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 52 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-380. A nutrient that is not listed is not known.
 

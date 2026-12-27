@@ -2,6 +2,10 @@
 
 *tamarindepasta*, sauce and condiment. 
 
+## What it is
+
+Runny paste made by diluting tamarind pulp with water. [Wikidata Q67207722](https://www.wikidata.org/wiki/Q67207722)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -49,6 +53,7 @@ Tamarind pulp, flesh only (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
+| Energy | 273 kcal |
 | Protein | 3.2 g |
 | Fat | 0.3 g |
 | Carbohydrate | 64.5 g |
@@ -57,12 +62,12 @@ Tamarind pulp, flesh only (as-sold; the closest food in the table).
 | Iron | 4.2 mg |
 | Potassium | 100 mg |
 | Vitamin A | 10 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 5 mg |
-| Vitamin B1 | 0.29 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 1.4 mg |
+| Vitamin B1 (thiamin) | 0.29 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 1.4 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 5 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-856. A nutrient that is not listed is not known.
 

@@ -50,6 +50,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [chile powder](../ingredients/chile-powder.md) + [garam masala](../ingredients/garam-masala.md) + [green chili pepper](../ingredients/green-chili-pepper.md): 8 recipes
 - [chile powder](../ingredients/chile-powder.md) + [garam masala](../ingredients/garam-masala.md) + [tomato](../ingredients/tomato.md): 8 recipes
 
+## Choosing and keeping
+
+Garam masala blends may be available at your local grocery store or market. However, you can also easily prepare your own blend and store at home. This ensures freshness and means you have control over the quality and quantities of the individual spices.
+
+Like all ground spices, garam masala will lose its aroma and flavor over time. However, it is shelf-stable at room temperature—store it in an airtight container away from light, heat, and moisture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Garam_Masala), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 24 of 179 recipes
@@ -60,23 +68,24 @@ Garam masala (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 379 kcal |
 | Protein | 15.6 g |
 | Fat | 15.1 g |
 | Carbohydrate | 45.2 g |
-| Sodium | 97 mg |
+| Salt | below 0.2425 g |
 | Calcium | 760 mg |
 | Iron | 32.6 mg |
 | Magnesium | 330 mg |
 | Potassium | 1450 mg |
 | Zinc | 3.8 mg |
 | Vitamin A | 57 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.35 mg |
-| Vitamin B2 | 0.33 mg |
-| Vitamin B3 | 2.5 mg |
-| Folate (B9) | 0 µg |
+| Vitamin B1 (thiamin) | 0.35 mg |
+| Vitamin B2 (riboflavin) | 0.33 mg |
+| Vitamin B3 (niacin) | 2.5 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-829. A nutrient that is not listed is not known.
 

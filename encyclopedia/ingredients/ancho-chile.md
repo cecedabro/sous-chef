@@ -2,6 +2,10 @@
 
 *anchopeper*, vegetable. Family: ancho chile → chili pepper.
 
+## What it weighs
+
+piece: about 17 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, ancho, dried"); decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -30,34 +34,33 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Chili pepper, raw (raw; borrowed from chili pepper).
+Peppers, ancho, dried (dried; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.87 g |
-| Fat | 0.44 g |
-| Saturated fat | 0.042 g |
-| Carbohydrate | 5.75 g |
-| Sugars | 4.01 g |
-| Fibre | 1.5 g |
-| Salt | 0.023 g |
-| Calcium | 14 mg |
-| Iron | 1.03 mg |
-| Magnesium | 23 mg |
-| Potassium | 322 mg |
-| Zinc | 0.26 mg |
-| Vitamin A | 44.5 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.69 mg |
-| Vitamin K1 | 14 µg |
-| Vitamin C | 144 mg |
-| Vitamin B1 | 0.072 mg |
-| Vitamin B2 | 0.086 mg |
-| Vitamin B3 | 1.24 mg |
-| Vitamin B6 | 0.51 mg |
+| Energy | 281 kcal |
+| Protein | 11.86 g |
+| Fat | 8.2 g |
+| Saturated fat | 0.82 g |
+| Carbohydrate | below 29.82 g |
+| Fibre | 21.6 g |
+| Salt | below 0.1075 g |
+| Calcium | 61 mg |
+| Iron | 10.93 mg |
+| Magnesium | 113 mg |
+| Potassium | 2411 mg |
+| Zinc | 1.42 mg |
+| Selenium | 2.9 µg |
+| Vitamin B1 (thiamin) | 0.179 mg |
+| Vitamin B2 (riboflavin) | 2.255 mg |
+| Vitamin B3 (niacin) | 6.403 mg |
+| Vitamin B6 | 3.535 mg |
+| Folate (vitamin B11) | 69 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 2 mg |
+| Vitamin D | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169396. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

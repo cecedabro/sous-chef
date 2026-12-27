@@ -6,6 +6,10 @@
 
 Juice of sweet cherries, consumed as a beverage or used as an ingredient. [Wikipedia](https://en.wikipedia.org/wiki/Cherry_juice) · [Wikidata Q62030277](https://www.wikidata.org/wiki/Q62030277)
 
+## What it weighs
+
+decilitre: about 113.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cherry juice, tart").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -16,7 +20,27 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Cherry juice, tart (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 59 kcal |
+| Protein | 0.31 g |
+| Fat | 0.54 g |
+| Sugars | 12.21 g |
+| Salt | below 0.01 g |
+| Calcium | 13 mg |
+| Iron | 0.42 mg |
+| Magnesium | 11 mg |
+| Potassium | 161 mg |
+| Zinc | 0.03 mg |
+| Vitamin B1 (thiamin) | 0.06 mg |
+| Vitamin B6 | 0.037 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 167807. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

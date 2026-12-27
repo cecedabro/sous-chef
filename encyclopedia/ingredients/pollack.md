@@ -23,6 +23,7 @@ Pollack, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 75.5 kcal |
 | Protein | 17.7 g |
 | Fat | 0.51 g |
 | Saturated fat | 0.069 g |
@@ -37,18 +38,29 @@ Pollack, raw (raw; same food).
 | Zinc | 0.4 mg |
 | Iodine | 80 µg |
 | Selenium | 35 µg |
+| Vitamin B1 (thiamin) | 0.085 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 1.65 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 3 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.78 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.085 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 1.65 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 3 µg |
-| Vitamin B12 | 3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26129. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.2 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Pollack, fillet"
+- 12.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pollack, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_6065](http://aims.fao.org/aos/agrovoc/c_6065) · [GBIF 2415872](https://www.gbif.org/species/2415872) · [NCBI taxonomy 185739](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=185739)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

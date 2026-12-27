@@ -8,7 +8,7 @@ Elongated, edible fruit produced by several kinds of large herbaceous flowering 
 
 ## What it weighs
 
-piece: about 120 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Banana, raw".
+piece: about 120 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Banana, raw"); decilitre mashed: about 95.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bananas, raw"); decilitre sliced: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bananas, raw").
 
 ## Diet
 
@@ -51,12 +51,27 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - [banana](../ingredients/banana.md) + [cinnamon](../ingredients/cinnamon.md) + [vanilla extract](../ingredients/vanilla-extract.md): 3 recipes
 
+## Choosing and keeping
+
+In general, bananas should be purchased when underripe and allowed to ripen at room temperature until they reach the desired stage.
+
+When stored at room temperature, bananas will progress through the ripening process, eventually turning completely brown. To store bananas long-term, they may be frozen either in the peel or peeled in an airtight bag/container. Note that when frozen, the banana peel will turn dark brown but the inside will remain unaffected. Avoid refrigerating bananas.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Banana), CC BY-SA 4.0.
+
+## Season
+
+Bananas are a typical non-seasonal fruit, which means they are available fresh all year. They are usually grown in tropical countries.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Banana), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Banana, flesh without skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 87.6 kcal |
 | Protein | 1.06 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -72,17 +87,28 @@ Banana, flesh without skin, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 2.38 µg |
+| Vitamin B1 (thiamin) | 0.054 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 0.39 mg |
+| Vitamin B6 | 0.18 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 7.16 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | below 0.08 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 7.16 mg |
-| Vitamin B1 | 0.054 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 0.39 mg |
-| Vitamin B6 | 0.18 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13005. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Banana"
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Banana, pulp, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/banana-plant](https://www.britannica.com/plant/banana-plant)
 
 ## Recipes (59)
 

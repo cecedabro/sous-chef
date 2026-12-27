@@ -8,7 +8,7 @@ Meal (coarse flour) ground from dried corn. [Wikipedia](https://en.wikipedia.org
 
 ## What it weighs
 
-decilitre: about 65 g, tablespoon: about 12 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cornmeal".
+decilitre: about 65 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cornmeal"); tablespoon: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cornmeal").
 
 ## Diet
 
@@ -35,6 +35,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[pizza dough](../ingredients/pizza-dough.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[green tomato](../ingredients/green-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
+## Choosing and keeping
+
+Cornmeal is quite shelf-stable at room temperature, especially if it has been degerminated to reduce the fat content and is stored in an airtight container. However, if you want to prolong the shelf life to years, it's best to store it in the freezer.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cornmeal), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 19 of 492 recipes
@@ -45,6 +51,7 @@ Maize/corn flour (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 362 kcal |
 | Protein | 5.59 g |
 | Fat | 1.39 g |
 | Saturated fat | 0.17 g |
@@ -60,17 +67,23 @@ Maize/corn flour (as-sold; same food).
 | Iodine | 0.6 µg |
 | Selenium | 6.2 µg |
 | Vitamin A | 8.08 µg |
+| Vitamin B1 (thiamin) | 0.074 mg |
+| Vitamin B2 (riboflavin) | 0.058 mg |
+| Vitamin B3 (niacin) | 2.66 mg |
+| Vitamin B6 | 0.097 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.15 mg |
 | Vitamin K1 | 0.3 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.074 mg |
-| Vitamin B2 | 0.058 mg |
-| Vitamin B3 | 2.66 mg |
-| Vitamin B6 | 0.097 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9545. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Maize/corn flour"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (52)
 

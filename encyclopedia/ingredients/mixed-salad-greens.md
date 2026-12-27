@@ -24,12 +24,13 @@ Salad, green (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 13 kcal |
 | Protein | 1 g |
 | Fat | 0.4 g |
 | Saturated fat | 0.04 g |
 | Carbohydrate | 1.6 g |
 | Sugars | 1.6 g |
-| Sodium | 8 mg |
+| Salt | below 0.02 g |
 | Calcium | 19 mg |
 | Iron | 0.29 mg |
 | Magnesium | 9 mg |
@@ -38,15 +39,15 @@ Salad, green (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | trace |
 | Vitamin A | 20 µg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.3 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 32 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 35 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.42 mg |
-| Vitamin C | 35 mg |
-| Vitamin B1 | 0.05 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 0.3 mg |
-| Vitamin B6 | 0.1 mg |
-| Folate (B9) | 32 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 15-648. A nutrient that is not listed is not known.
 

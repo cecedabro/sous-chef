@@ -29,6 +29,7 @@ Pork fat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 810 kcal |
 | Protein | 2.92 g |
 | Fat | 88.7 g |
 | Saturated fat | 32.2 g |
@@ -43,17 +44,23 @@ Pork fat, raw (raw; same food).
 | Zinc | 0.37 mg |
 | Iodine | 0.5 µg |
 | Vitamin A | 5 µg |
+| Vitamin B1 (thiamin) | 0.084 mg |
+| Vitamin B2 (riboflavin) | 0.051 mg |
+| Vitamin B3 (niacin) | 0.99 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0.18 µg |
 | Vitamin D | 3.1 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin B1 | 0.084 mg |
-| Vitamin B2 | 0.051 mg |
-| Vitamin B3 | 0.99 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | 0.18 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 16530. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pork fat, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

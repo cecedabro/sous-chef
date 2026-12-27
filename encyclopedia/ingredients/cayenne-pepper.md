@@ -6,6 +6,10 @@
 
 Hot chili pepper used to flavor dishes. Latin: *Capsicum annuum var. acuminatum*. [Wikipedia](https://en.wikipedia.org/wiki/Cayenne_pepper) · [Nederlands](https://nl.wikipedia.org/wiki/Cayennepeper) · [Wikidata Q6598](https://www.wikidata.org/wiki/Q6598)
 
+## What it weighs
+
+decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, pepper, red or cayenne").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -39,6 +43,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Balsamic Marinade](../mixes/b-balsamic-marinade.md), [Barbecue Chicken Rub](../mixes/b-barbecue-chicken-rub.md), [Barbecue Rub](../mixes/b-barbecue-rub.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md), [Dry Rub](../mixes/d-dry-rub.md), [Firecracker Rub](../mixes/f-firecracker-rub.md), [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md), [Poultry Shake](../mixes/p-poultry-shake.md), [Rib Rub](../mixes/r-rib-rub.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md), [Spice Rub](../mixes/s-spice-rub.md), [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md), [Steak Rub](../mixes/s-steak-rub.md), [Tandoori masala](../mixes/w-tandoori-masala.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md)
 
+## Choosing and keeping
+
+Cayenne may be used fresh, but it is very commonly available dried and ground. The fresh version should be firm and waxy, and it keeps for a couple days in the fridge. The dried form should be kept in an airtight container away from light, heat, and moisture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cayenne_Pepper), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [ethiopian](../cuisines/ethiopian.md): in 16 of 36 recipes
@@ -51,6 +61,7 @@ Cayenne pepper, powder (dried; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 376 kcal |
 | Protein | 12 g |
 | Fat | 17.3 g |
 | Saturated fat | 3.26 g |
@@ -63,17 +74,27 @@ Cayenne pepper, powder (dried; same food).
 | Magnesium | 152 mg |
 | Potassium | 2010 mg |
 | Zinc | 2.48 mg |
+| Vitamin B1 (thiamin) | 0.33 mg |
+| Vitamin B2 (riboflavin) | 0.92 mg |
+| Vitamin B3 (niacin) | 8.7 mg |
+| Vitamin B6 | 2.45 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 76.4 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 29.8 mg |
 | Vitamin K1 | 80.3 µg |
-| Vitamin C | 76.4 mg |
-| Vitamin B1 | 0.33 mg |
-| Vitamin B2 | 0.92 mg |
-| Vitamin B3 | 8.7 mg |
-| Vitamin B6 | 2.45 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11088. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cayenne pepper"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/cayenne-pepper](https://www.britannica.com/topic/cayenne-pepper) · [GBIF 3799280](https://www.gbif.org/species/3799280) · [World Flora Online wfo-0001019989](https://www.worldfloraonline.org/taxon/wfo-0001019989)
 
 ## Recipes (222)
 

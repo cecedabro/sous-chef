@@ -8,7 +8,7 @@ Species of plant in the carrot family. Latin: *Carum carvi*. [Wikipedia](https:/
 
 ## What it weighs
 
-teaspoon: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Caraway seeds".
+teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Caraway seeds"); decilitre: about 42.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, caraway seed").
 
 ## Diet
 
@@ -49,12 +49,27 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Duqqa](../mixes/w-duqqa.md), [Harissa](../mixes/w-harissa.md), [Hawaij](../mixes/w-hawaij.md), [Za'atar](../mixes/w-za-atar.md), [Zhug](../mixes/w-zhug.md)
 
+## Choosing and keeping
+
+The young leaves should be stored in the fridge after picking and washed before use. The roots can be stored like potatoes in a cool, dry place and peeled before use. They seeds should be stored dry in an airtight container away from light, heat, and moisture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Caraway), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[cumin](../ingredients/cumin.md)**: "Caraway can sometimes be substituted by other spices in the same family like cumin, coriander, aniseed, fennel seed, and dill seed." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Caraway))
+- **[coriander seed](../ingredients/coriander-seed.md)**: "Caraway can sometimes be substituted by other spices in the same family like cumin, coriander, aniseed, fennel seed, and dill seed." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Caraway))
+- **[anise](../ingredients/anise.md)**: "Caraway can sometimes be substituted by other spices in the same family like cumin, coriander, aniseed, fennel seed, and dill seed." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Caraway))
+- **[fennel seed](../ingredients/fennel-seed.md)**: "Caraway can sometimes be substituted by other spices in the same family like cumin, coriander, aniseed, fennel seed, and dill seed." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Caraway))
+- **[dill seed](../ingredients/dill-seed.md)**: "Caraway can sometimes be substituted by other spices in the same family like cumin, coriander, aniseed, fennel seed, and dill seed." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Caraway))
+
 ## Nutrition per 100 g
 
 Caraway seeds (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 334 kcal |
 | Protein | 19.8 g |
 | Fat | 14.6 g |
 | Saturated fat | 0.6 g |
@@ -70,17 +85,27 @@ Caraway seeds (as-sold; same food).
 | Iodine | 0.5 µg |
 | Selenium | 12 µg |
 | Vitamin A | 34 µg |
+| Vitamin B1 (thiamin) | 0.38 mg |
+| Vitamin B2 (riboflavin) | 0.38 mg |
+| Vitamin B3 (niacin) | 3.6 mg |
+| Vitamin B6 | 0.36 mg |
+| Folate (vitamin B11) | 10 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 21 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 2.5 mg |
-| Vitamin C | 21 mg |
-| Vitamin B1 | 0.38 mg |
-| Vitamin B2 | 0.38 mg |
-| Vitamin B3 | 3.6 mg |
-| Vitamin B6 | 0.36 mg |
-| Folate (B9) | 10 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.159. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Caraway, seed"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_1347](http://aims.fao.org/aos/agrovoc/c_1347) · [Britannica plant/caraway](https://www.britannica.com/plant/caraway) · [GBIF 3034714](https://www.gbif.org/species/3034714) · [NCBI taxonomy 48032](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=48032) · [Plants For A Future Carum carvi](https://pfaf.org/user/Plant.aspx?LatinName=Carum%20carvi) · [World Flora Online wfo-0000588460](https://www.worldfloraonline.org/taxon/wfo-0000588460)
 
 ## Recipes (15)
 

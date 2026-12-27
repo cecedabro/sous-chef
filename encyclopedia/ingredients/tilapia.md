@@ -32,6 +32,7 @@ Tilapia, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 91.6 kcal |
 | Protein | 18.1 g |
 | Fat | 2.13 g |
 | Saturated fat | 0.56 g |
@@ -47,18 +48,24 @@ Tilapia, raw (raw; same food).
 | Iodine | 6.38 µg |
 | Selenium | 17.8 µg |
 | Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | below 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.051 mg |
+| Vitamin B3 (niacin) | 3.28 mg |
+| Vitamin B6 | 0.23 mg |
+| Folate (vitamin B11) | 24 µg |
+| Vitamin B12 | 1.07 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 19.6 µg |
 | Vitamin E | 0.93 mg |
 | Vitamin K1 | 1.3 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | below 0.04 mg |
-| Vitamin B2 | 0.051 mg |
-| Vitamin B3 | 3.28 mg |
-| Vitamin B6 | 0.23 mg |
-| Folate (B9) | 24 µg |
-| Vitamin B12 | 1.07 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 27019. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 18.5 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Tilapia"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (5)
 

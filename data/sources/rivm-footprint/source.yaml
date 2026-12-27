@@ -1,0 +1,16 @@
+id: rivm-footprint
+name: Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)
+makers: RIVM, with Mérieux NutriSciences | Blonk
+url: https://www.rivm.nl/voedsel-en-voeding/duurzaam-voedsel/database-milieubelasting-voedingsmiddelen
+licence: CC BY 4.0
+retrieved: 2026-12-27
+version: "2024-09-23"
+kind: calculated
+gives: Greenhouse gases, land and irrigation water per kilo for about 375 foods as eaten in the Netherlands
+limits: >
+  RIVM says the numbers may NOT be used to compare single foods with each other, such as an apple with a pear: there was no critical review under ISO 14040.
+  We use the numbers up to the supermarket, so without cooking at home. Pesticides are not counted. Lamb was taken out by RIVM.
+fetch:
+  - {file: rivm-milieubelasting-2024-09-23.xlsx, page: "https://www.rivm.nl/voedsel-en-voeding/duurzaam-voedsel/database-milieubelasting-voedingsmiddelen", find: 'https://www\.rivm\.nl/sites/default/files/[^"]+tabblad-per-voedingsmiddelengroep\.xlsx'}
+files:
+  rivm-milieubelasting-2024-09-23.xlsx: b36bb8b124d23b160de5c20aa142049a16b023193860b75fb98c72ee705cd7ea

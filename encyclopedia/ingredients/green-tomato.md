@@ -2,6 +2,10 @@
 
 *groene tomaat*, vegetable. Family: green tomato → tomato.
 
+## What it weighs
+
+decilitre: about 76.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomatoes, green, raw"); piece large: about 182 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomatoes, green, raw"); piece medium: about 123 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomatoes, green, raw"); piece small: about 91 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomatoes, green, raw"); piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato, imported, raw"); slice: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato, imported, raw"); decilitre chopped: about 76.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomatoes, red, ripe, raw, year round average").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -20,6 +24,7 @@ Tomato, green, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 24.8 kcal |
 | Protein | 1.2 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.028 g |
@@ -33,17 +38,23 @@ Tomato, green, raw (raw; same food).
 | Potassium | 204 mg |
 | Zinc | 0.07 mg |
 | Vitamin A | 28.8 µg |
+| Vitamin B1 (thiamin) | 0.06 mg |
+| Vitamin B2 (riboflavin) | 0.04 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
+| Vitamin B6 | 0.081 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 23.4 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.38 mg |
 | Vitamin K1 | 10.1 µg |
-| Vitamin C | 23.4 mg |
-| Vitamin B1 | 0.06 mg |
-| Vitamin B2 | 0.04 mg |
-| Vitamin B3 | 0.5 mg |
-| Vitamin B6 | 0.081 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20119. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tomato, green, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

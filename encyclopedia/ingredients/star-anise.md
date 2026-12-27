@@ -53,6 +53,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 2889756](https://www.gbif.org/species/2889756) · [NCBI taxonomy 124778](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=124778) · [Plants For A Future Illicium verum](https://pfaf.org/user/Plant.aspx?LatinName=Illicium%20verum) · [World Flora Online wfo-0000730107](https://www.worldfloraonline.org/taxon/wfo-0000730107)
+
 ## Recipes (11)
 
 - [Homemade Five-Spice Powder](../../catalogue/recipes/h/homemade-five-spice-powder.md)

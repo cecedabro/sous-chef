@@ -20,6 +20,7 @@ Cheese, Manchego (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 391 kcal |
 | Protein | 28.8 g |
 | Fat | 30.4 g |
 | Saturated fat | 18.9 g |
@@ -34,14 +35,14 @@ Cheese, Manchego (as-sold; same food).
 | Zinc | 4 mg |
 | Iodine | 34 µg |
 | Selenium | 2 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.3 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 21 µg |
+| Vitamin B12 | 1.5 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.3 µg |
 | Vitamin E | 0.6 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.3 mg |
-| Vitamin B6 | 0.2 mg |
-| Folate (B9) | 21 µg |
-| Vitamin B12 | 1.5 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 01.300. A nutrient that is not listed is not known.
 

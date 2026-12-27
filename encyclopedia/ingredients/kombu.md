@@ -31,33 +31,43 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Kombu or Japanese kelp (Saccharina japonica), dried or dehydrated (dried; same food).
+Seaweed, kelp, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 7.89 g |
-| Fat | 2.56 g |
-| Saturated fat | 0.72 g |
-| Carbohydrate | 24.9 g |
-| Fibre | 34.1 g |
-| Salt | 6.12 g |
-| Calcium | 811 mg |
-| Iron | 13 mg |
-| Magnesium | 1030 mg |
-| Potassium | 10400 mg |
-| Zinc | 1.21 mg |
-| Iodine | 233000 µg |
-| Selenium | 134 µg |
-| Vitamin A | 133 µg |
+| Energy | 43 kcal |
+| Protein | 1.68 g |
+| Fat | 0.56 g |
+| Saturated fat | 0.247 g |
+| Carbohydrate | below 8.27 g |
+| Sugars | 0.6 g |
+| Fibre | 1.3 g |
+| Salt | below 0.5825 g |
+| Calcium | 168 mg |
+| Iron | 2.85 mg |
+| Magnesium | 121 mg |
+| Potassium | 89 mg |
+| Zinc | 1.23 mg |
+| Selenium | 0.7 µg |
+| Vitamin A | below 11.7 µg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 0.47 mg |
+| Vitamin B6 | 0.002 mg |
+| Folate (vitamin B11) | 180 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 3 mg |
 | Vitamin D | 0 µg |
-| Vitamin C | 14.8 mg |
-| Vitamin B1 | 0.21 mg |
-| Vitamin B2 | 0.42 mg |
-| Vitamin B3 | 1.5 mg |
-| Vitamin B6 | 0.08 mg |
-| Folate (B9) | 124 µg |
+| Vitamin E | 0.87 mg |
+| Vitamin K1 | 66 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20990. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168457. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 11.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Kombu or Japanese kelp (Laminaria japonica), dried or dehydrated"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

@@ -6,6 +6,10 @@
 
 Genus of plants. Latin: *Cymbopogon*. [Wikipedia](https://en.wikipedia.org/wiki/Cymbopogon) · [Nederlands](https://nl.wikipedia.org/wiki/Citroengras_%28geslacht%29) · [Wikidata Q5727732](https://www.wikidata.org/wiki/Q5727732)
 
+## What it weighs
+
+decilitre: about 28.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lemon grass (citronella), raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -50,6 +54,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Curry paste](../mixes/w-curry-paste.md), [Kroeung](../mixes/w-kroeung.md), [Seeni sambol](../mixes/w-seeni-sambol.md)
 
+## Choosing and keeping
+
+Lemongrass stalks are sold at local markets, farmers markets, and grocery stores, depending on your location. In areas where lemongrass is not native, it can often be found fresh in specialty Asian grocery stores. The leaves may be trimmed from the stalks to varying degrees. Generally, you want to look for fresh stalks that are plump, firm, green, with no drying or browning. Frozen lemongrass is the next-best option after fresh; if lemongrass stalks are not available either fresh or frozen, try looking for bottled lemongrass paste.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lemongrass), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [thai](../cuisines/thai.md): in 8 of 36 recipes
@@ -57,7 +67,36 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Lemon grass (citronella), raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 99 kcal |
+| Protein | 1.82 g |
+| Fat | 0.49 g |
+| Saturated fat | 0.119 g |
+| Salt | below 0.015 g |
+| Calcium | 65 mg |
+| Iron | 8.17 mg |
+| Magnesium | 60 mg |
+| Potassium | 723 mg |
+| Zinc | 2.23 mg |
+| Selenium | 0.7 µg |
+| Vitamin A | below 0.5 µg |
+| Vitamin B1 (thiamin) | 0.065 mg |
+| Vitamin B2 (riboflavin) | 0.135 mg |
+| Vitamin B3 (niacin) | 1.101 mg |
+| Vitamin B6 | 0.08 mg |
+| Folate (vitamin B11) | 75 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2.6 mg |
+| Vitamin D | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168573. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica plant/oil-grass](https://www.britannica.com/plant/oil-grass) · [GBIF 2705264](https://www.gbif.org/species/2705264) · [NCBI taxonomy 66013](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=66013) · [World Flora Online wfo-4000010376](https://www.worldfloraonline.org/taxon/wfo-4000010376)
 
 ## Recipes (16)
 

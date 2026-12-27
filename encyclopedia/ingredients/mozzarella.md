@@ -49,6 +49,12 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 - **[pesto](../ingredients/pesto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
+## Choosing and keeping
+
+As a fresh cheese, mozzarella should be stored in the fridge. Fresh mozzarella has a particularly short shelf life, while low-moisture varieties will keep more longer.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mozzarella_Cheese), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [italian](../cuisines/italian.md): in 20 of 136 recipes
@@ -60,13 +66,14 @@ Cheese, Mozzarella, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 257 kcal |
 | Protein | 18.6 g |
 | Fat | 20.3 g |
 | Saturated fat | 13.75 g |
 | Carbohydrate | trace |
 | Sugars | trace |
 | Fibre | 0 g |
-| Sodium | 395 mg |
+| Salt | below 0.9875 g |
 | Calcium | 362 mg |
 | Iron | trace |
 | Magnesium | 15 mg |
@@ -75,17 +82,28 @@ Cheese, Mozzarella, fresh (raw; same food).
 | Iodine | 18 µg |
 | Selenium | 6 µg |
 | Vitamin A | 283 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.4 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 20 µg |
+| Vitamin B12 | 1.7 µg |
+| Vitamin C | trace |
 | Vitamin D | 0.2 µg |
 | Vitamin E | 0.31 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.4 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.1 mg |
-| Folate (B9) | 20 µg |
-| Vitamin B12 | 1.7 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-360. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Cheese Mozzarella"
+- 4.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Mozzarella cheese, from cow's milk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_df8c2b51](http://aims.fao.org/aos/agrovoc/c_df8c2b51) · [Britannica topic/mozzarella](https://www.britannica.com/topic/mozzarella)
 
 ## Recipes (51)
 

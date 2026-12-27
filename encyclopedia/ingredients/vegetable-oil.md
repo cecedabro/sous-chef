@@ -6,6 +6,10 @@
 
 Oil extracted from seeds, or less often, from other parts of fruits. [Wikipedia](https://en.wikipedia.org/wiki/Vegetable_oil) · [Nederlands](https://nl.wikipedia.org/wiki/Plantaardige_olie) · [Wikidata Q4739805](https://www.wikidata.org/wiki/Q4739805)
 
+## What it weighs
+
+decilitre: about 92 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Oil, soybean, salad or cooking").
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -43,6 +47,12 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 [Aromat](../mixes/w-aromat.md), [Buknu](../mixes/w-buknu.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Chermoula](../mixes/w-chermoula.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md), [Harissa](../mixes/w-harissa.md), [Lemon pepper](../mixes/w-lemon-pepper.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Persillade](../mixes/w-persillade.md), [Sofrito](../mixes/w-sofrito.md), [Spice rub](../mixes/w-spice-rub.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tempering (spices)](../mixes/w-tempering-spices.md), [Vadouvan](../mixes/w-vadouvan.md)
 
+## Choosing and keeping
+
+Vegetable oils are meant to be neutral and all-purpose, so select accordingly. Like all fats and oils, store vegetable oils at cool room temperature and ideally away from light to delay rancidity.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Vegetable_Oil), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [chinese](../cuisines/chinese.md): in 13 of 29 recipes
@@ -56,6 +66,7 @@ Vegetable oil (average) (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 899 kcal |
 | Protein | 0.18 g |
 | Fat | 99.9 g |
 | Saturated fat | 12.9 g |
@@ -71,17 +82,21 @@ Vegetable oil (average) (as-sold; same food).
 | Iodine | 8.84 µg |
 | Selenium | below 18.8 µg |
 | Vitamin A | 8.54 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.11 µg |
 | Vitamin E | 35.2 mg |
 | Vitamin K1 | 36.8 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17001. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/vegetable-oil](https://www.britannica.com/topic/vegetable-oil)
 
 ## Recipes (658)
 

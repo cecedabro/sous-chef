@@ -40,6 +40,7 @@ Milk powder, whole (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 508 kcal |
 | Protein | 26.6 g |
 | Fat | 26.2 g |
 | Saturated fat | 16.4 g |
@@ -55,17 +56,27 @@ Milk powder, whole (as-sold; same food).
 | Iodine | 41 µg |
 | Selenium | 14 µg |
 | Vitamin A | 267 µg |
+| Vitamin B1 (thiamin) | 0.28 mg |
+| Vitamin B2 (riboflavin) | 1.4 mg |
+| Vitamin B3 (niacin) | 0.67 mg |
+| Vitamin B6 | 0.36 mg |
+| Folate (vitamin B11) | 44.1 µg |
+| Vitamin B12 | 3.12 µg |
+| Vitamin C | 7.55 mg |
 | Vitamin D | 0.72 µg |
 | Vitamin E | 0.68 mg |
-| Vitamin C | 7.55 mg |
-| Vitamin B1 | 0.28 mg |
-| Vitamin B2 | 1.4 mg |
-| Vitamin B3 | 0.67 mg |
-| Vitamin B6 | 0.36 mg |
-| Folate (B9) | 44.1 µg |
-| Vitamin B12 | 3.12 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19021. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 12.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Milk, powder, whole, non rehydrated"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/dried-milk](https://www.britannica.com/topic/dried-milk)
 
 ## Recipes (7)
 

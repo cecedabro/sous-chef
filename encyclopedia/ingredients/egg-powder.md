@@ -20,6 +20,7 @@ Egg, powder (dried; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 587 kcal |
 | Protein | 48.4 g |
 | Fat | 43 g |
 | Saturated fat | 13.5 g |
@@ -35,18 +36,28 @@ Egg, powder (dried; same food).
 | Iodine | 21 µg |
 | Selenium | 87.4 µg |
 | Vitamin A | 150 µg |
+| Vitamin B1 (thiamin) | 0.18 mg |
+| Vitamin B2 (riboflavin) | 1.98 mg |
+| Vitamin B3 (niacin) | 0.34 mg |
+| Vitamin B6 | 0.49 mg |
+| Folate (vitamin B11) | 119 µg |
+| Vitamin B12 | 3.39 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 3.1 µg |
 | Vitamin E | 2.7 mg |
 | Vitamin K1 | 1.2 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.18 mg |
-| Vitamin B2 | 1.98 mg |
-| Vitamin B3 | 0.34 mg |
-| Vitamin B6 | 0.49 mg |
-| Folate (B9) | 119 µg |
-| Vitamin B12 | 3.39 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 22013. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Egg, powder"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/dried-egg](https://www.britannica.com/topic/dried-egg)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -21,6 +21,7 @@ Pheasant, meat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 126 kcal |
 | Protein | 23.2 g |
 | Fat | 3.73 g |
 | Saturated fat | 1.27 g |
@@ -35,16 +36,26 @@ Pheasant, meat, raw (raw; same food).
 | Zinc | 1.02 mg |
 | Iodine | 5 µg |
 | Selenium | 14 µg |
-| Vitamin K1 | 0 µg |
-| Vitamin C | 5.83 mg |
-| Vitamin B1 | 0.075 mg |
-| Vitamin B2 | 0.16 mg |
-| Vitamin B3 | 6.36 mg |
+| Vitamin B1 (thiamin) | 0.075 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 6.36 mg |
 | Vitamin B6 | 0.72 mg |
-| Folate (B9) | 6.5 µg |
+| Folate (vitamin B11) | 6.5 µg |
 | Vitamin B12 | 0.82 µg |
+| Vitamin C | 5.83 mg |
+| Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36401. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 7.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pheasant, meat, roasted/baked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/pheasant](https://www.britannica.com/animal/pheasant)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -1,0 +1,16 @@
+id: agribalyse
+name: Agribalyse 3.1, synthesis
+makers: ADEME and INRAE, France
+url: https://data.ademe.fr/datasets/agribalyse-31-synthese
+licence: Licence Ouverte (Open Licence, Etalab)
+retrieved: 2026-12-27
+version: "3.1"
+kind: calculated
+gives: Greenhouse gases per kilo for 2,451 foods, with the same food codes as the French nutrition table
+limits: >
+  For France: other farms, other transport. Counted up to the plate, so with cooking; do not put it next to the RIVM numbers. Many foods share one average model.
+  Version 4 exists but has no licence on it yet, so we stay on 3.1.
+fetch:
+  - {file: agribalyse-3.1-synthese.csv.gz, url: "https://data.ademe.fr/data-fair/api/v1/datasets/agribalyse-31-synthese/raw", gzip: true}
+files:
+  agribalyse-3.1-synthese.csv.gz: 7da304593469e0f41338215c24561f73afd551983265ad11ef88331ad0c0f7cc

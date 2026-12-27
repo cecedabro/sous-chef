@@ -16,5 +16,9 @@ Species of plant. Latin: *Galium verum*. [Wikipedia](https://en.wikipedia.org/wi
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica plant/ladys-bedstraw](https://www.britannica.com/plant/ladys-bedstraw) · [GBIF 2914401](https://www.gbif.org/species/2914401) · [NCBI taxonomy 462873](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=462873) · [Plants For A Future Galium verum](https://pfaf.org/user/Plant.aspx?LatinName=Galium%20verum) · [World Flora Online wfo-0000970562](https://www.worldfloraonline.org/taxon/wfo-0000970562)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

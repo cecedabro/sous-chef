@@ -10,5 +10,9 @@ Alginic acid's sodium salt. [Wikipedia](https://en.wikipedia.org/wiki/Sodium_alg
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[E number E401](https://en.wikipedia.org/wiki/E_number)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

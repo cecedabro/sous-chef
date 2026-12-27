@@ -6,6 +6,10 @@
 
 Type of cheese that is somewhat hard and often sharp. [Wikipedia](https://en.wikipedia.org/wiki/Cheddar) · [Nederlands](https://nl.wikipedia.org/wiki/Cheddar_%28kaas%29) · [Wikidata Q217525](https://www.wikidata.org/wiki/Q217525)
 
+## What it weighs
+
+decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, hard, Cheddar").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -41,6 +45,16 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 - **[pimiento](../ingredients/pimiento.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[enchilada sauce](../ingredients/enchilada-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Choosing and keeping
+
+Cheddar cheese should always be stored in the fridge in paper or plastic to keep it fresh and prevent it from drying out. Because it is such a hard, dense cheese, mold can simply be cut off a block of cheddar as long as you leave a 1-inch (2.5 cm) border, leaving the rest of the cheese to be eaten.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cheddar_Cheese), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[cheese](../ingredients/cheese.md)**: "Mild, well-melting cheeses can substitute for mild cheddar, while other well-aged cheeses (e.g." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cheddar_Cheese))
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 23 of 492 recipes
@@ -51,6 +65,7 @@ Cheddar cheese, from cow's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 399 kcal |
 | Protein | 24.7 g |
 | Fat | 32.6 g |
 | Saturated fat | 20.1 g |
@@ -66,17 +81,27 @@ Cheddar cheese, from cow's milk (as-sold; same food).
 | Iodine | 37.7 µg |
 | Selenium | 14.1 µg |
 | Vitamin A | 401 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.4 mg |
+| Vitamin B3 (niacin) | below 0.2 mg |
+| Vitamin B6 | 0.05 mg |
+| Vitamin B12 | 1.3 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | below 0.6 µg |
 | Vitamin E | 1.27 mg |
 | Vitamin K1 | 2.8 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.4 mg |
-| Vitamin B3 | below 0.2 mg |
-| Vitamin B6 | 0.05 mg |
-| Vitamin B12 | 1.3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12726. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cheddar cheese, from cow's milk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_203707f0](http://aims.fao.org/aos/agrovoc/c_203707f0) · [Britannica topic/cheddar-cheese](https://www.britannica.com/topic/cheddar-cheese) · [FoodOn 03302458](http://purl.obolibrary.org/obo/FOODON_03302458)
 
 ## Recipes (58)
 

@@ -6,42 +6,47 @@
 
 Cheese in a particular form. [Wikipedia](https://en.wikipedia.org/wiki/String_cheese) · [Wikidata Q5761746](https://www.wikidata.org/wiki/Q5761746)
 
+## What it weighs
+
+decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, mozzarella, low moisture, part-skim"); decilitre shredded: about 47.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, mozzarella, low moisture, part-skim").
+
 ## Safety
 
 - allergen: contains milk
 
 ## Nutrition per 100 g
 
-Cheese, Mozzarella, fresh (raw; borrowed from mozzarella).
+Cheese, mozzarella, low moisture, part-skim (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 18.6 g |
-| Fat | 20.3 g |
-| Saturated fat | 13.75 g |
-| Carbohydrate | trace |
-| Sugars | trace |
+| Energy | 295 kcal |
+| Protein | 23.75 g |
+| Fat | 19.78 g |
+| Saturated fat | 11.295 g |
+| Carbohydrate | below 5.58 g |
+| Sugars | 1.9 g |
 | Fibre | 0 g |
-| Sodium | 395 mg |
-| Calcium | 362 mg |
-| Iron | trace |
-| Magnesium | 15 mg |
-| Potassium | 51 mg |
-| Zinc | 2.7 mg |
-| Iodine | 18 µg |
-| Selenium | 6 µg |
-| Vitamin A | 283 µg |
-| Vitamin D | 0.2 µg |
-| Vitamin E | 0.31 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.4 mg |
-| Vitamin B3 | 0.1 mg |
+| Salt | below 1.665 g |
+| Calcium | 697 mg |
+| Iron | 0.22 mg |
+| Magnesium | 27 mg |
+| Potassium | 188 mg |
+| Zinc | 3.62 mg |
+| Selenium | 27.6 µg |
+| Vitamin A | below 231.5 µg |
+| Vitamin B1 (thiamin) | 0.024 mg |
+| Vitamin B2 (riboflavin) | 0.353 mg |
+| Vitamin B3 (niacin) | 0.111 mg |
 | Vitamin B6 | 0.1 mg |
-| Folate (B9) | 20 µg |
-| Vitamin B12 | 1.7 µg |
+| Folate (vitamin B11) | 27 µg |
+| Vitamin B12 | 1.68 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.4 µg |
+| Vitamin E | 0.5 mg |
+| Vitamin K1 | 1.3 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-360. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171244. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

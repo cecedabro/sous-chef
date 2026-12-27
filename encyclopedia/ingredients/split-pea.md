@@ -36,6 +36,7 @@ Split pea, dried (dried; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 347 kcal |
 | Protein | 23.8 g |
 | Fat | 1.16 g |
 | Saturated fat | 0.16 g |
@@ -51,17 +52,23 @@ Split pea, dried (dried; same food).
 | Iodine | 1.25 µg |
 | Selenium | 6.2 µg |
 | Vitamin A | 7.42 µg |
+| Vitamin B1 (thiamin) | 0.73 mg |
+| Vitamin B2 (riboflavin) | 0.22 mg |
+| Vitamin B3 (niacin) | 2.89 mg |
+| Vitamin B6 | 0.17 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1.8 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.09 mg |
 | Vitamin K1 | 14.5 µg |
-| Vitamin C | 1.8 mg |
-| Vitamin B1 | 0.73 mg |
-| Vitamin B2 | 0.22 mg |
-| Vitamin B3 | 2.89 mg |
-| Vitamin B6 | 0.17 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20515. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Split pea, cooked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (5)
 

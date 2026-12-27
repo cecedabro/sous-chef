@@ -6,6 +6,10 @@
 
 Type of fermented dairy drink. [Wikipedia](https://en.wikipedia.org/wiki/Buttermilk) · [Nederlands](https://nl.wikipedia.org/wiki/Karnemelk) · [Wikidata Q106612](https://www.wikidata.org/wiki/Q106612)
 
+## What it weighs
+
+decilitre: about 102 g ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), "Buttermilk").
+
 ## Diet
 
 vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -45,13 +49,58 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 
+## Choosing and keeping
+
+Buttermilk should be stored in the fridge. It has a relatively long shelf life, but it will go bad.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Buttermilk), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 18 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Buttermilk (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 34 kcal |
+| Protein | 3.4 g |
+| Fat | 0.5 g |
+| Saturated fat | 0.3 g |
+| Carbohydrate | 4 g |
+| Sugars | 4 g |
+| Fibre | 0 g |
+| Salt | 0.1 g |
+| Calcium | 110 mg |
+| Iron | 0.1 mg |
+| Magnesium | 16 mg |
+| Potassium | 150 mg |
+| Zinc | 0.5 mg |
+| Iodine | 7.3 µg |
+| Vitamin A | 10 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 0.2 µg |
+| Vitamin C | 0.6 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.02 mg |
+
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 529. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.1 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Buttermilk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/buttermilk](https://www.britannica.com/topic/buttermilk)
 
 ## Recipes (42)
 

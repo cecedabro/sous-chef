@@ -23,6 +23,10 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/cane-sugar](https://www.britannica.com/topic/cane-sugar)
+
 ## Recipes (3)
 
 - [Whole Wheat Bread (Vegan)](../../catalogue/recipes/w/whole-wheat-bread-vegan.md)

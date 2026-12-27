@@ -2,6 +2,10 @@
 
 *sultana*, fruit. Family: sultana → raisin.
 
+## What it weighs
+
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Raisins").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -38,26 +42,27 @@ Sultanas (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 275 kcal |
 | Protein | 2.7 g |
 | Fat | 0.4 g |
 | Carbohydrate | 69.4 g |
 | Sugars | 69.4 g |
-| Sodium | 19 mg |
+| Salt | below 0.0475 g |
 | Calcium | 64 mg |
 | Iron | 2.2 mg |
 | Magnesium | 31 mg |
 | Potassium | 1060 mg |
 | Zinc | 0.3 mg |
 | Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 0.8 mg |
+| Vitamin B6 | 0.25 mg |
+| Folate (vitamin B11) | 27 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | trace |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.7 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 0.8 mg |
-| Vitamin B6 | 0.25 mg |
-| Folate (B9) | 27 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-263. A nutrient that is not listed is not known.
 

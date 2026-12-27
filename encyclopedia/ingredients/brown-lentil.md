@@ -2,6 +2,10 @@
 
 *bruine linze*, plant protein and pulse. Family: brown lentil → lentil.
 
+## What it weighs
+
+decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lentils, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -17,26 +21,27 @@ Lentils, green and brown, whole, dried, raw (dried; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 297 kcal |
 | Protein | 24.3 g |
 | Fat | 1.9 g |
 | Saturated fat | 0.2 g |
 | Carbohydrate | 48.8 g |
 | Sugars | 1.2 g |
-| Sodium | 12 mg |
+| Salt | below 0.03 g |
 | Calcium | 71 mg |
 | Iron | 11.1 mg |
 | Magnesium | 110 mg |
 | Potassium | 940 mg |
 | Zinc | 3.9 mg |
 | Selenium | 105 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.41 mg |
-| Vitamin B2 | 0.27 mg |
-| Vitamin B3 | 2.2 mg |
+| Vitamin B1 (thiamin) | 0.41 mg |
+| Vitamin B2 (riboflavin) | 0.27 mg |
+| Vitamin B3 (niacin) | 2.2 mg |
 | Vitamin B6 | 0.93 mg |
-| Folate (B9) | 110 µg |
+| Folate (vitamin B11) | 110 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | trace |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-089. A nutrient that is not listed is not known.
 

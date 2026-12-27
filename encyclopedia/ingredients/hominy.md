@@ -21,9 +21,49 @@ Corn-based food. [Wikipedia](https://en.wikipedia.org/wiki/Hominy) · [Wikidata 
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
+## Choosing and keeping
+
+Whole hominy is usually sold either dried or canned in liquid. The canned hominy may be used as-is, while the dried hominy needs to be soaked and simmered like pulses do. Both canned and dried varieties have a very long shelf life.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Hominy), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Hominy, canned, white (tinned; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 72 kcal |
+| Protein | 1.48 g |
+| Fat | 0.88 g |
+| Saturated fat | 0.123 g |
+| Carbohydrate | below 11.76 g |
+| Sugars | 1.51 g |
+| Fibre | 2.5 g |
+| Salt | below 0.6675 g |
+| Calcium | 10 mg |
+| Iron | 0.62 mg |
+| Magnesium | 16 mg |
+| Potassium | 9 mg |
+| Zinc | 1.05 mg |
+| Selenium | 3 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.003 mg |
+| Vitamin B2 (riboflavin) | 0.006 mg |
+| Vitamin B3 (niacin) | 0.033 mg |
+| Vitamin B6 | 0.005 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.3 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.05 mg |
+| Vitamin K1 | 0.2 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169701. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/hominy](https://www.britannica.com/topic/hominy)
 
 ## Recipes (2)
 

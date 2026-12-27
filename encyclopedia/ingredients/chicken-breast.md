@@ -2,6 +2,14 @@
 
 *kipfilet*, meat. Family: chicken breast → chicken.
 
+## What it is
+
+[Wikipedia](https://en.wikipedia.org/wiki/Chicken_breast) · [Nederlands](https://nl.wikipedia.org/wiki/Kipfilet) · [Wikidata Q2607161](https://www.wikidata.org/wiki/Q2607161)
+
+## What it weighs
+
+piece: about 272 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw").
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -49,6 +57,7 @@ Chicken, breast, without skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 110 kcal |
 | Protein | 23.4 g |
 | Fat | 1.5 g |
 | Saturated fat | 0.44 g |
@@ -64,18 +73,24 @@ Chicken, breast, without skin, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 10.5 µg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.052 mg |
+| Vitamin B3 (niacin) | 10.7 mg |
+| Vitamin B6 | 0.41 mg |
+| Folate (vitamin B11) | 14.6 µg |
+| Vitamin B12 | 0.17 µg |
+| Vitamin C | 4.89 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.36 mg |
 | Vitamin K1 | 1.3 µg |
-| Vitamin C | 4.89 mg |
-| Vitamin B1 | 0.12 mg |
-| Vitamin B2 | 0.052 mg |
-| Vitamin B3 | 10.7 mg |
-| Vitamin B6 | 0.41 mg |
-| Folate (B9) | 14.6 µg |
-| Vitamin B12 | 0.17 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36017. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Chicken, breast, without skin, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (76)
 

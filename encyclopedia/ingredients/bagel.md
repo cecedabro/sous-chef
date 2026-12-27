@@ -16,18 +16,23 @@ Bagels, plain (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 273 kcal |
 | Protein | 10 g |
 | Fat | 1.8 g |
 | Carbohydrate | 57.8 g |
 | Sugars | 4.8 g |
 | Fibre | 3 g |
-| Sodium | 400 mg |
+| Salt | below 1 g |
 | Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-970. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/bagel](https://www.britannica.com/topic/bagel)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

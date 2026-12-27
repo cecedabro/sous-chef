@@ -8,7 +8,7 @@ Spiced and dried pork sausage from the Iberian Peninsula. [Wikipedia](https://en
 
 ## What it weighs
 
-slice: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sausage, chorizo".
+slice: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sausage, chorizo").
 
 ## Diet
 
@@ -34,6 +34,12 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[cotija](../ingredients/cotija.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[pork trotter](../ingredients/pork-trotter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+Make sure to purchase the correct variety of chorizo called for by your recipe. Both fresh and cured chorizos should be stored in the fridge. Cured chorizo will have a longer lifespan if kept away from moisture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chorizo), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 3 of 492 recipes
@@ -44,6 +50,7 @@ Sausage, chorizo (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 360 kcal |
 | Protein | 20.7 g |
 | Fat | 29.1 g |
 | Saturated fat | 11.3 g |
@@ -59,15 +66,15 @@ Sausage, chorizo (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 11 µg |
 | Vitamin A | 18 µg |
+| Vitamin B1 (thiamin) | 0.21 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 5.5 mg |
+| Vitamin B6 | 0.17 mg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 0.9 µg |
+| Vitamin C | 9 mg |
 | Vitamin D | 0.6 µg |
 | Vitamin E | 0.4 mg |
-| Vitamin C | 9 mg |
-| Vitamin B1 | 0.21 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 5.5 mg |
-| Vitamin B6 | 0.17 mg |
-| Folate (B9) | 3 µg |
-| Vitamin B12 | 0.9 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.363. A nutrient that is not listed is not known.
 

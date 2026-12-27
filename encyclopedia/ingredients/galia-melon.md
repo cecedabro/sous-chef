@@ -8,7 +8,7 @@ Hybrid melon. [Wikipedia](https://en.wikipedia.org/wiki/Galia_melon) · [Nederla
 
 ## What it weighs
 
-piece: about 360 g, slice: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Melon, galia, raw".
+piece: about 360 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Melon, galia, raw"); slice: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Melon, galia, raw").
 
 ## Diet
 
@@ -20,6 +20,7 @@ Melon, galia, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 32 kcal |
 | Protein | 0.5 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -35,15 +36,15 @@ Melon, galia, raw (raw; same food).
 | Iodine | 0 µg |
 | Selenium | 0 µg |
 | Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Vitamin B6 | 0.05 mg |
+| Folate (vitamin B11) | 25 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 16 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 16 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 0.4 mg |
-| Vitamin B6 | 0.05 mg |
-| Folate (B9) | 25 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.770. A nutrient that is not listed is not known.
 

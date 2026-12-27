@@ -43,6 +43,7 @@ Baker's yeast, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 115 kcal |
 | Protein | 8.4 g |
 | Fat | 1.9 g |
 | Saturated fat | 0.24 g |
@@ -58,18 +59,22 @@ Baker's yeast, fresh (raw; same food).
 | Iodine | 0.6 µg |
 | Selenium | 1 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 1.88 mg |
+| Vitamin B2 (riboflavin) | 1.13 mg |
+| Vitamin B3 (niacin) | 12.3 mg |
+| Vitamin B6 | 0.43 mg |
+| Folate (vitamin B11) | 785 µg |
+| Vitamin B12 | 0.01 µg |
+| Vitamin C | 0.1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0.1 mg |
-| Vitamin B1 | 1.88 mg |
-| Vitamin B2 | 1.13 mg |
-| Vitamin B3 | 12.3 mg |
-| Vitamin B6 | 0.43 mg |
-| Folate (B9) | 785 µg |
-| Vitamin B12 | 0.01 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11010. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica science/yeast-fungus](https://www.britannica.com/science/yeast-fungus)
 
 ## Recipes (38)
 

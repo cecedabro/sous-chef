@@ -18,6 +18,7 @@ Crab, raw (raw; borrowed from crab).
 
 | What | Amount |
 |---|---|
+| Energy | 104 kcal |
 | Protein | 19.5 g |
 | Fat | 2.86 g |
 | Saturated fat | 0.46 g |
@@ -33,16 +34,16 @@ Crab, raw (raw; borrowed from crab).
 | Iodine | 60 µg |
 | Selenium | 82 µg |
 | Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | 0.097 mg |
+| Vitamin B2 (riboflavin) | 0.17 mg |
+| Vitamin B3 (niacin) | 2.4 mg |
+| Vitamin B6 | 0.21 mg |
+| Folate (vitamin B11) | 25.9 µg |
+| Vitamin B12 | 9.55 µg |
+| Vitamin C | 2.5 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 2.4 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 2.5 mg |
-| Vitamin B1 | 0.097 mg |
-| Vitamin B2 | 0.17 mg |
-| Vitamin B3 | 2.4 mg |
-| Vitamin B6 | 0.21 mg |
-| Folate (B9) | 25.9 µg |
-| Vitamin B12 | 9.55 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10039. A nutrient that is not listed is not known.
 

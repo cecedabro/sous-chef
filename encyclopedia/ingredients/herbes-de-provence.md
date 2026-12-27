@@ -20,6 +20,7 @@ Herbes de Provence, dried (dried; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 283 kcal |
 | Protein | 11.5 g |
 | Fat | 7.2 g |
 | Saturated fat | 1.88 g |
@@ -33,16 +34,22 @@ Herbes de Provence, dried (dried; same food).
 | Zinc | 5.47 mg |
 | Iodine | 15 µg |
 | Selenium | 4.4 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 1.69 mg |
-| Vitamin C | 54 mg |
-| Vitamin B1 | 0.33 mg |
-| Vitamin B2 | 0.34 mg |
-| Vitamin B3 | 6.03 mg |
+| Vitamin B1 (thiamin) | 0.33 mg |
+| Vitamin B2 (riboflavin) | 0.34 mg |
+| Vitamin B3 (niacin) | 6.03 mg |
 | Vitamin B6 | 1.58 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 54 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.69 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11060. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Provence herbs, dried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

@@ -6,6 +6,10 @@
 
 Salt-cured fish-eggs of the Acipenseridae family. [Wikipedia](https://en.wikipedia.org/wiki/Caviar) · [Nederlands](https://nl.wikipedia.org/wiki/Kaviaar) · [Wikidata Q186385](https://www.wikidata.org/wiki/Q186385)
 
+## What it weighs
+
+decilitre: about 108.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Fish, caviar, black and red, granular").
+
 ## Safety
 
 - pregnant, very young, old or ill: not raw, or smoked and not heated through ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
@@ -25,9 +29,49 @@ Salt-cured fish-eggs of the Acipenseridae family. [Wikipedia](https://en.wikiped
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+The best way to assess caviar quality is by smell and taste. You want the flavor to be clean with a fresh aroma. The eggs should be whole, with a shiny moist appearance, and burst between your teeth when you bite down. Fresh caviar should be stored at or just below 32°F (0°C), since the salt will prevent it from freezing at this temperature—keeping it on ice in the refrigerator for 1–2 weeks is a good approach. Pasteurized caviar is shelf-stable until opening, after which is should be treated the same way as fresh. In general, you should purchase caviar in small quantities and consume as soon as possible.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Caviar), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Fish, caviar, black and red, granular (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 264 kcal |
+| Protein | 24.6 g |
+| Fat | 17.9 g |
+| Saturated fat | 4.06 g |
+| Carbohydrate | below 4 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | below 3.75 g |
+| Calcium | 275 mg |
+| Iron | 11.88 mg |
+| Magnesium | 300 mg |
+| Potassium | 181 mg |
+| Zinc | 0.95 mg |
+| Selenium | 65.5 µg |
+| Vitamin A | below 271 µg |
+| Vitamin B1 (thiamin) | 0.19 mg |
+| Vitamin B2 (riboflavin) | 0.62 mg |
+| Vitamin B3 (niacin) | 0.12 mg |
+| Vitamin B6 | 0.32 mg |
+| Folate (vitamin B11) | 50 µg |
+| Vitamin B12 | 20 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 2.9 µg |
+| Vitamin E | 1.89 mg |
+| Vitamin K1 | 0.6 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174188. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/caviar](https://www.britannica.com/topic/caviar)
 
 ## Recipes (1)
 

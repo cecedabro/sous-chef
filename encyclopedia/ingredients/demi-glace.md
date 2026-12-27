@@ -10,5 +10,9 @@ Sauce. [Wikipedia](https://en.wikipedia.org/wiki/Demi-glace) · [Wikidata Q68026
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/demi-glace](https://www.britannica.com/topic/demi-glace)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

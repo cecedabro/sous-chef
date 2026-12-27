@@ -8,7 +8,7 @@ Species of flowering plant in the celery family Apiaceae cultivated as an herb. 
 
 ## What it weighs
 
-decilitre: about 12 g, teaspoon: about 1 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Parsley, herb, Norwegian, raw".
+decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Parsley, herb, Norwegian, raw"); teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Parsley, dried"); decilitre chopped: about 25.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Parsley, fresh").
 
 ## Diet
 
@@ -68,6 +68,7 @@ Parsley, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 42.5 kcal |
 | Protein | 2.97 g |
 | Fat | 0.63 g |
 | Saturated fat | 0.1 g |
@@ -83,17 +84,27 @@ Parsley, fresh (raw; same food).
 | Iodine | below 5 µg |
 | Selenium | 0.66 µg |
 | Vitamin A | 422 µg |
+| Vitamin B1 (thiamin) | 0.086 mg |
+| Vitamin B2 (riboflavin) | 0.098 mg |
+| Vitamin B3 (niacin) | 1.31 mg |
+| Vitamin B6 | 0.09 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 133 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.75 mg |
 | Vitamin K1 | 1640 µg |
-| Vitamin C | 133 mg |
-| Vitamin B1 | 0.086 mg |
-| Vitamin B2 | 0.098 mg |
-| Vitamin B3 | 1.31 mg |
-| Vitamin B6 | 0.09 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11014. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Parsley, fresh"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/parsley](https://www.britannica.com/plant/parsley) · [GBIF 7828157](https://www.gbif.org/species/7828157) · [NCBI taxonomy 4043](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4043) · [World Flora Online wfo-0000745326](https://www.worldfloraonline.org/taxon/wfo-0000745326)
 
 ## Recipes (306)
 

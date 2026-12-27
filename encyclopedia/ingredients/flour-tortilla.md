@@ -44,6 +44,10 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[salsa verde](../ingredients/salsa-verde.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
+## Instead of it
+
+- **[corn flour](../ingredients/corn-flour.md)**: "However, you probably don't want to use basic corn flour as a replacement for masa harina in tortillas, for example, since it will affect the texture and nutrient availability." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Corn_Flour))
+
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 7 of 52 recipes
@@ -55,6 +59,7 @@ Wheat tortilla wrap, to be filled (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 320 kcal |
 | Protein | 8.01 g |
 | Fat | 7.48 g |
 | Saturated fat | 1.39 g |
@@ -70,13 +75,13 @@ Wheat tortilla wrap, to be filled (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 10.7 µg |
+| Vitamin B1 (thiamin) | 0.11 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 0.17 mg |
+| Vitamin B6 | 0.027 mg |
+| Folate (vitamin B11) | 39.4 µg |
 | Vitamin E | below 0.08 mg |
 | Vitamin K1 | 4.78 µg |
-| Vitamin B1 | 0.11 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 0.17 mg |
-| Vitamin B6 | 0.027 mg |
-| Folate (B9) | 39.4 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7815. A nutrient that is not listed is not known.
 

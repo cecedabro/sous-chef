@@ -24,19 +24,24 @@ Scottish semi-sweet biscuit. [Wikipedia](https://en.wikipedia.org/wiki/Digestive
 - **[milk chocolate](../ingredients/milk-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
+## Instead of it
+
+- **[graham cracker](../ingredients/graham-cracker.md)**: "If you can't get your hands on digestives, graham crackers make a reasonable substitute, especially if using them only for crumbs." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Digestive_Biscuit))
+
 ## Nutrition per 100 g
 
 Biscuits, digestive, plain (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 463 kcal |
 | Protein | 6.2 g |
 | Fat | 21.3 g |
 | Saturated fat | 7.71 g |
 | Carbohydrate | 65.6 g |
 | Sugars | 17.5 g |
 | Fibre | 3.8 g |
-| Sodium | 561 mg |
+| Salt | below 1.4025 g |
 | Calcium | 95 mg |
 | Iron | 1.8 mg |
 | Magnesium | 31 mg |
@@ -45,16 +50,16 @@ Biscuits, digestive, plain (as-sold; same food).
 | Iodine | trace |
 | Selenium | 4 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 1.9 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 11 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 5.32 mg |
 | Vitamin K1 | 1.51 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.12 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 1.9 mg |
-| Vitamin B6 | 0.07 mg |
-| Folate (B9) | 11 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-799. A nutrient that is not listed is not known.
 

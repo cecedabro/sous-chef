@@ -29,6 +29,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 7905147](https://www.gbif.org/species/7905147) · [NCBI taxonomy 179837](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=179837) · [World Flora Online wfo-0000267286](https://www.worldfloraonline.org/taxon/wfo-0000267286)
+
 ## Recipes (1)
 
 - [Euneo-juk (Korean Sweetfish Porridge)](../../catalogue/recipes/e/euneo-juk-korean-sweetfish-porridge.md)

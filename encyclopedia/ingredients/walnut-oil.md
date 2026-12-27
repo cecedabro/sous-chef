@@ -8,7 +8,7 @@ Oil extracted from English walnuts. [Wikipedia](https://en.wikipedia.org/wiki/Wa
 
 ## What it weighs
 
-teaspoon: about 5 g, tablespoon: about 10 g, decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Oil, walnut".
+teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, walnut"); tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, walnut"); decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, walnut").
 
 ## Diet
 
@@ -36,6 +36,7 @@ Walnut oil (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 900 kcal |
 | Protein | 0 g |
 | Fat | 100 g |
 | Saturated fat | 10 g |
@@ -51,15 +52,15 @@ Walnut oil (as-sold; same food).
 | Iodine | 0.8 µg |
 | Selenium | below 5 µg |
 | Vitamin A | 0.00033 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.81 mg |
 | Vitamin K1 | 15 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17220. A nutrient that is not listed is not known.
 

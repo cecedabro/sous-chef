@@ -16,5 +16,9 @@ Mexican sauces containing a fruit, chili pepper, nuts, and such spices as black 
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/mole-sauce](https://www.britannica.com/topic/mole-sauce)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

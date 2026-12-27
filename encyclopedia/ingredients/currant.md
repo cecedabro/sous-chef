@@ -2,6 +2,14 @@
 
 *krent*, fruit. 
 
+## What it is
+
+Type of berry, includes redcurrants and blackcurrants. [Wikidata Q3241599](https://www.wikidata.org/wiki/Q3241599)
+
+## What it weighs
+
+decilitre: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Currants, zante, dried").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -52,25 +60,26 @@ Currants (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 267 kcal |
 | Protein | 2.3 g |
 | Fat | 0.4 g |
 | Carbohydrate | 67.8 g |
 | Sugars | 67.8 g |
-| Sodium | 14 mg |
+| Salt | below 0.035 g |
 | Calcium | 93 mg |
 | Iron | 1.3 mg |
 | Magnesium | 30 mg |
 | Potassium | 720 mg |
 | Zinc | 0.3 mg |
 | Vitamin A | 1 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.16 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 0.9 mg |
+| Vitamin B1 (thiamin) | 0.16 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 0.9 mg |
 | Vitamin B6 | 0.23 mg |
-| Folate (B9) | 4 µg |
+| Folate (vitamin B11) | 4 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | trace |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-074. A nutrient that is not listed is not known.
 

@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-slice: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Ham, turkey, smoked".
+slice: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ham, turkey, smoked").
 
 ## Safety
 
@@ -22,6 +22,7 @@ Ham, turkey, smoked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 88 kcal |
 | Protein | 20.9 g |
 | Fat | 0.5 g |
 | Saturated fat | 0.2 g |
@@ -37,15 +38,15 @@ Ham, turkey, smoked (as-sold; same food).
 | Iodine | 0.5 µg |
 | Selenium | 0 µg |
 | Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 8.3 mg |
+| Vitamin B6 | 0.39 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 1.4 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.3 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.1 mg |
-| Vitamin B3 | 8.3 mg |
-| Vitamin B6 | 0.39 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 1.4 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.323. A nutrient that is not listed is not known.
 

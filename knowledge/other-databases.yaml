@@ -1,0 +1,9 @@
+# Databases that Wikidata knows the number of. $1 is the number. Read by pipeline/wikidata.py and pipeline/build.py.
+P685:  {name: NCBI taxonomy,        url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=$1", about: every species with a known genome}
+P846:  {name: GBIF,                 url: "https://www.gbif.org/species/$1", about: where a species has been seen in the world}
+P7715: {name: World Flora Online,   url: "https://www.worldfloraonline.org/taxon/$1", about: the official list of plant names}
+P4301: {name: Plants For A Future,  url: "https://pfaf.org/user/Plant.aspx?LatinName=$1", about: which parts of a plant are eaten and the known dangers}
+P1417: {name: Britannica,           url: "https://www.britannica.com/$1", about: encyclopedia article}
+P6767: {name: FoodOn,               url: "http://purl.obolibrary.org/obo/FOODON_$1", about: food vocabulary for food safety and research}
+P8061: {name: AGROVOC,              url: "http://aims.fao.org/aos/agrovoc/$1", about: farming and food vocabulary of the United Nations (FAO)}
+P628:  {name: E number,             url: "https://en.wikipedia.org/wiki/E_number", about: number of a food additive in the EU}

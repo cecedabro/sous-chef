@@ -2,6 +2,14 @@
 
 *kippenvleugel*, meat. Family: chicken wing → chicken.
 
+## What it is
+
+Section of a chicken. [Wikidata Q7196602](https://www.wikidata.org/wiki/Q7196602)
+
+## What it weighs
+
+piece: about 990 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chicken, with skin, raw").
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -34,6 +42,7 @@ Chicken, wing, meat and skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 181 kcal |
 | Protein | 20.4 g |
 | Fat | 11 g |
 | Saturated fat | 3.04 g |
@@ -49,18 +58,24 @@ Chicken, wing, meat and skin, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 39.6 µg |
+| Vitamin B1 (thiamin) | 0.017 mg |
+| Vitamin B2 (riboflavin) | 0.054 mg |
+| Vitamin B3 (niacin) | 9.62 mg |
+| Vitamin B6 | 0.36 mg |
+| Folate (vitamin B11) | 39.7 µg |
+| Vitamin B12 | 1.73 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.78 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.017 mg |
-| Vitamin B2 | 0.054 mg |
-| Vitamin B3 | 9.62 mg |
-| Vitamin B6 | 0.36 mg |
-| Folate (B9) | 39.7 µg |
-| Vitamin B12 | 1.73 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36023. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Chicken, wing, meat and skin, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (18)
 

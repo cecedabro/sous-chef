@@ -8,7 +8,7 @@ Semi-solid oily spread often used as a butter substitute. [Wikipedia](https://en
 
 ## What it weighs
 
-decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Margarine, hard".
+decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Margarine, hard").
 
 ## Safety
 
@@ -49,6 +49,16 @@ decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-fo
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
+## Choosing and keeping
+
+Make sure to select the variety of margarine most suitable for your application. Margarine with sufficient salt and preservatives can be kept long-term without refrigeration. Otherwise, it needs to be stored in the fridge. Make sure to keep it away from light and moisture for the longest shelf life.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Margarine), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[butter](../ingredients/butter.md)**: "In cases where butter flavor is paramount, it's best to use it instead of margarine (dietary restrictions aside)." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Margarine))
+
 ## Cuisines that use it most
 
 - [british](../cuisines/british.md): in 7 of 82 recipes
@@ -59,6 +69,7 @@ Margarine, hard (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 666 kcal |
 | Protein | 0.5 g |
 | Fat | 73.5 g |
 | Saturated fat | 29.1 g |
@@ -74,17 +85,21 @@ Margarine, hard (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 0 µg |
 | Vitamin A | 928 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 10 µg |
 | Vitamin E | 13.7 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 08.238. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/margarine](https://www.britannica.com/topic/margarine) · [FoodOn 03301672](http://purl.obolibrary.org/obo/FOODON_03301672)
 
 ## Recipes (135)
 

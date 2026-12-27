@@ -14,5 +14,9 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/absinthe](https://www.britannica.com/topic/absinthe)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

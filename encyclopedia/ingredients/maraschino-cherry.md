@@ -31,13 +31,49 @@ Preserved, sweetened cherry. [Wikipedia](https://en.wikipedia.org/wiki/Maraschin
 - **[lemon lime soda](../ingredients/lemon-lime-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[chocolate syrup](../ingredients/chocolate-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Choosing and keeping
+
+The high sugar content of maraschino cherries makes them keep very well. Once opened, they should be kept in the fridge. Freezing may negatively affect their texture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Maraschino_Cherry), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Maraschino cherries, canned, drained (tinned; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 165 kcal |
+| Protein | 0.22 g |
+| Fat | 0.21 g |
+| Saturated fat | 0.039 g |
+| Carbohydrate | below 38.77 g |
+| Sugars | 38.77 g |
+| Fibre | 3.2 g |
+| Salt | below 0.01 g |
+| Calcium | 54 mg |
+| Iron | 0.43 mg |
+| Magnesium | 4 mg |
+| Potassium | 21 mg |
+| Zinc | 0.26 mg |
+| Selenium | 0.2 µg |
+| Vitamin A | below 4.5 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0.004 mg |
+| Vitamin B6 | 0.005 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.05 mg |
+| Vitamin K1 | 1.5 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 167766. A nutrient that is not listed is not known.
 
 ## Recipes (13)
 

@@ -8,7 +8,7 @@ Legume cultivated for use of the underground seedpods as a grain crop, and also 
 
 ## What it weighs
 
-decilitre: about 60 g, piece: about 1 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Peanuts, raw".
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Peanuts, raw"); piece: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Peanuts, raw").
 
 ## Diet
 
@@ -76,6 +76,7 @@ Peanuts, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 594 kcal |
 | Protein | 25.8 g |
 | Fat | 49.2 g |
 | Saturated fat | 6.8 g |
@@ -91,17 +92,28 @@ Peanuts, raw (raw; same food).
 | Iodine | 2 µg |
 | Selenium | 3 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.64 mg |
+| Vitamin B2 (riboflavin) | 0.14 mg |
+| Vitamin B3 (niacin) | 12.1 mg |
+| Vitamin B6 | 0.35 mg |
+| Folate (vitamin B11) | 75 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 8.3 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.64 mg |
-| Vitamin B2 | 0.14 mg |
-| Vitamin B3 | 12.1 mg |
-| Vitamin B6 | 0.35 mg |
-| Folate (B9) | 75 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.557. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.5 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Peanuts, unsalted"
+- 4.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Peanut"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/peanut](https://www.britannica.com/plant/peanut) · [GBIF 5353770](https://www.gbif.org/species/5353770) · [NCBI taxonomy 3818](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3818) · [Plants For A Future Arachis hypogaea](https://pfaf.org/user/Plant.aspx?LatinName=Arachis%20hypogaea) · [World Flora Online wfo-0000174378](https://www.worldfloraonline.org/taxon/wfo-0000174378)
 
 ## Recipes (30)
 

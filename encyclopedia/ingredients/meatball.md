@@ -28,7 +28,37 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Meatballs, frozen, Italian style (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 286 kcal |
+| Protein | 14.4 g |
+| Fat | 22.21 g |
+| Saturated fat | 7.627 g |
+| Carbohydrate | below 5.76 g |
+| Sugars | 3.47 g |
+| Fibre | 2.3 g |
+| Salt | below 1.665 g |
+| Calcium | 80 mg |
+| Iron | 1.77 mg |
+| Magnesium | 31 mg |
+| Potassium | 296 mg |
+| Zinc | 1.66 mg |
+| Selenium | 15.3 µg |
+| Vitamin A | below 22 µg |
+| Vitamin B1 (thiamin) | 0.136 mg |
+| Vitamin B2 (riboflavin) | 0.23 mg |
+| Vitamin B3 (niacin) | 3.108 mg |
+| Vitamin B6 | 0.202 mg |
+| Folate (vitamin B11) | 36 µg |
+| Vitamin B12 | 1 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.1 µg |
+| Vitamin E | 0.42 mg |
+| Vitamin K1 | 8.2 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171638. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

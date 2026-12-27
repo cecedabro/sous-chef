@@ -24,6 +24,7 @@ Sweet and sour sauce, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 153 kcal |
 | Protein | 0.3 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.2 g |
@@ -34,6 +35,12 @@ Sweet and sour sauce, prepacked (as-sold; same food).
 | Iodine | 1.2 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11163. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sweet and sour sauce, prepacked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

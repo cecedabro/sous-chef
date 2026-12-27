@@ -52,21 +52,22 @@ Fenugreek leaves, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 35 kcal |
 | Protein | 4.6 g |
 | Fat | 0.2 g |
 | Carbohydrate | 4.8 g |
-| Sodium | 76 mg |
+| Salt | below 0.19 g |
 | Calcium | 140 mg |
 | Iron | 8.8 mg |
 | Magnesium | 59 mg |
 | Potassium | 31 mg |
 | Vitamin A | 893 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 91 mg |
-| Vitamin B1 | 0.12 mg |
-| Vitamin B2 | 0.28 mg |
-| Vitamin B3 | 1.4 mg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.28 mg |
+| Vitamin B3 (niacin) | 1.4 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 91 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-243. A nutrient that is not listed is not known.
 

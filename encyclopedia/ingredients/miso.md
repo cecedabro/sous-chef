@@ -6,6 +6,10 @@
 
 Fermented soybean paste. [Wikipedia](https://en.wikipedia.org/wiki/Miso) · [Nederlands](https://nl.wikipedia.org/wiki/Miso) · [Wikidata Q235169](https://www.wikidata.org/wiki/Q235169)
 
+## What it weighs
+
+decilitre: about 114.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Miso").
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -35,6 +39,12 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 [Dashi](../mixes/w-dashi.md)
 
+## Choosing and keeping
+
+Specialized miso shops exist, selling a wide range of varieties; however, markets that sell East Asian grocery products and health foods will generally sell a more limited number of varieties in refrigerated tubs. For the best flavor and keeping quality, look for unpasteurized miso containing the base grains, salt, koji, and perhaps seaweed. Avoid added sugars and flavorings.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Miso), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [japanese](../cuisines/japanese.md): in 4 of 38 recipes
@@ -45,6 +55,7 @@ Miso (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 188 kcal |
 | Protein | 11.7 g |
 | Fat | 6.01 g |
 | Saturated fat | 1.14 g |
@@ -58,18 +69,24 @@ Miso (as-sold; same food).
 | Potassium | 210 mg |
 | Zinc | 2.56 mg |
 | Vitamin A | 4.33 µg |
+| Vitamin B1 (thiamin) | 0.098 mg |
+| Vitamin B2 (riboflavin) | 0.23 mg |
+| Vitamin B3 (niacin) | 0.91 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 19 µg |
+| Vitamin B12 | 0.08 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.01 mg |
 | Vitamin K1 | 29.3 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.098 mg |
-| Vitamin B2 | 0.23 mg |
-| Vitamin B3 | 0.91 mg |
-| Vitamin B6 | 0.2 mg |
-| Folate (B9) | 19 µg |
-| Vitamin B12 | 0.08 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20916. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Miso"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (7)
 

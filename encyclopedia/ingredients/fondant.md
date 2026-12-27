@@ -12,13 +12,14 @@ Icing, fondant, homemade (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 343 kcal |
 | Protein | 1.3 g |
 | Fat | trace |
 | Saturated fat | trace |
 | Carbohydrate | 90.1 g |
 | Sugars | 88.9 g |
 | Fibre | trace |
-| Sodium | 30 mg |
+| Salt | below 0.075 g |
 | Calcium | 9 mg |
 | Iron | 0.18 mg |
 | Magnesium | 3 mg |
@@ -27,15 +28,15 @@ Icing, fondant, homemade (as-sold; same food).
 | Iodine | trace |
 | Selenium | 1 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | trace |
+| Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | trace |
+| Vitamin C | 1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | trace |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | trace |
-| Vitamin B6 | 0.01 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-804. A nutrient that is not listed is not known.
 

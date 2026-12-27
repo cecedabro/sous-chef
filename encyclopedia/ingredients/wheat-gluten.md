@@ -28,7 +28,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Vital wheat gluten (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 370 kcal |
+| Protein | 75.16 g |
+| Fat | 1.85 g |
+| Saturated fat | 0.272 g |
+| Carbohydrate | below 13.19 g |
+| Sugars | 0 g |
+| Fibre | 0.6 g |
+| Salt | below 0.0725 g |
+| Calcium | 142 mg |
+| Iron | 5.2 mg |
+| Magnesium | 25 mg |
+| Potassium | 100 mg |
+| Zinc | 0.85 mg |
+| Selenium | 39.7 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168147. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

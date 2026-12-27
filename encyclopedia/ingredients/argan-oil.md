@@ -16,6 +16,7 @@ Argan oil (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 889 kcal |
 | Protein | 0 g |
 | Fat | 98.7 g |
 | Saturated fat | 17.6 g |

@@ -25,19 +25,43 @@ Italian bacon. [Wikipedia](https://en.wikipedia.org/wiki/Pancetta) · [Nederland
 
 ## Nutrition per 100 g
 
-Pork belly, cured, plain, raw (raw; the closest food in the table).
+Pancetta (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 15.7 g |
-| Fat | 24.7 g |
-| Saturated fat | 9.69 g |
-| Carbohydrate | 0.76 g |
-| Sugars | 0.71 g |
-| Fibre | 0.29 g |
-| Salt | 1.93 g |
+| Energy | 349 kcal |
+| Protein | 20.2 g |
+| Fat | 28.8 g |
+| Saturated fat | 12.4 g |
+| Carbohydrate | 2.49 g |
+| Sugars | 0.43 g |
+| Fibre | 0 g |
+| Salt | 4.14 g |
+| Calcium | 6.2 mg |
+| Iron | 0.71 mg |
+| Magnesium | 18 mg |
+| Potassium | 370 mg |
+| Zinc | 2.5 mg |
+| Iodine | below 20 µg |
+| Selenium | below 20 µg |
+| Vitamin B1 (thiamin) | 0.51 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 4.54 mg |
+| Vitamin B6 | 0.27 mg |
+| Folate (vitamin B11) | 18.3 µg |
+| Vitamin B12 | 0.93 µg |
+| Vitamin C | 14.3 mg |
+| Vitamin D | 0.66 µg |
+| Vitamin E | 0.94 mg |
+| Vitamin K1 | below 0.8 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28507. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28858. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 13.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pancetta, dried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (5)
 

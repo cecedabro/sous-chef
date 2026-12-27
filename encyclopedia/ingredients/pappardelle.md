@@ -6,6 +6,10 @@
 
 Type of pasta. [Wikipedia](https://en.wikipedia.org/wiki/Pappardelle) · [Nederlands](https://nl.wikipedia.org/wiki/Pappardelle) · [Wikidata Q20041](https://www.wikidata.org/wiki/Q20041)
 
+## What it weighs
+
+decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pasta, plain, uncooked").
+
 ## Safety
 
 - allergen: contains gluten
@@ -17,6 +21,7 @@ Pasta, plain, uncooked (raw; borrowed from pasta).
 
 | What | Amount |
 |---|---|
+| Energy | 347 kcal |
 | Protein | 11.9 g |
 | Fat | 1.3 g |
 | Saturated fat | 0.1 g |
@@ -32,15 +37,15 @@ Pasta, plain, uncooked (raw; borrowed from pasta).
 | Iodine | 0.6 µg |
 | Selenium | 6 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.22 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 2.8 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 16 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.22 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 2.8 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 16 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.016. A nutrient that is not listed is not known.
 

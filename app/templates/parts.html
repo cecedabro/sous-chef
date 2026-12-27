@@ -1,0 +1,22 @@
+{# Small parts that many pages use. Import them "with context": they need `picture`, `names` and `k`. #}
+
+{% macro pic(i, level='have', frozen=False, lazy=True) %}
+{# The picture of an ingredient in the look you chose, or a drawn one (drawings.js) when there is none #}
+<span class="pic">{% if picture(i) %}<img src="{{ picture(i) }}" alt="" width="400" height="400"{% if lazy %} loading="lazy"{% endif %}>{% else %}<span data-draw="{{ i }}" data-name="{{ names[i] }}" data-group="{{ k.group[i] }}" data-level="{{ level }}"{% if frozen %} data-frozen="1"{% endif %}></span>{% endif %}</span>
+{% endmacro %}
+
+{% macro tile(i, below='') %}
+<a class="tile" href="/learn/ingredients/{{ i }}">{{ pic(i) }}<b>{{ names[i] }}</b><small>{{ below }}</small></a>
+{% endmacro %}
+
+{% macro dish(r, title) %}
+{# A dish on a card. The words under the title come from the caller. #}
+<a class="dish" href="/recipe/{{ r }}"><div class="faces">{% for i in faces(r) %}{{ pic(i) }}{% endfor %}</div><div><b class="display">{{ title }}</b>{{ caller() }}</div></a>
+{% endmacro %}
+
+{% macro out(url, text) %}<a href="{{ url }}" target="_blank" rel="noreferrer noopener">{{ text }}</a>{% endmacro %}
+
+{% macro finding(f) %}
+{# One answer of the engine, with its reason #}
+<p><b class="{{ {'problem': 'missing', 'advice': 'low', 'unknown': 'low'}.get(f.status, 'have') }}">{{ {'ok': 'Good', 'problem': 'Stop', 'advice': 'Advice', 'unknown': 'Unknown'}[f.status] }}</b> {{ f.text }}<br><span class="soft">{{ f.because|cite }}</span></p>
+{% endmacro %}

@@ -17,6 +17,7 @@ Kidney, pork, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 99.5 kcal |
 | Protein | 16.5 g |
 | Fat | 3.25 g |
 | Saturated fat | 1.04 g |
@@ -31,18 +32,24 @@ Kidney, pork, raw (raw; same food).
 | Zinc | 2.75 mg |
 | Iodine | 6.35 µg |
 | Selenium | 187 µg |
+| Vitamin B1 (thiamin) | 0.34 mg |
+| Vitamin B2 (riboflavin) | 1.7 mg |
+| Vitamin B3 (niacin) | 8.21 mg |
+| Vitamin B6 | 0.44 mg |
+| Folate (vitamin B11) | 42 µg |
+| Vitamin B12 | 8.49 µg |
+| Vitamin C | 13.3 mg |
 | Vitamin D | 1 µg |
 | Vitamin E | 0.2 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 13.3 mg |
-| Vitamin B1 | 0.34 mg |
-| Vitamin B2 | 1.7 mg |
-| Vitamin B3 | 8.21 mg |
-| Vitamin B6 | 0.44 mg |
-| Folate (B9) | 42 µg |
-| Vitamin B12 | 8.49 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40404. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Kidney, pork, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

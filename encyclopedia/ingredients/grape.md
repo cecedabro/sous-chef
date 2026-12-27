@@ -8,7 +8,7 @@ Edible berry of a flowering plant in the family Vitaceae. [Wikipedia](https://en
 
 ## What it weighs
 
-decilitre: about 70 g, piece: about 5 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Grapes, raw".
+decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Grapes, raw"); piece: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Grapes, raw").
 
 ## Diet
 
@@ -37,12 +37,25 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[apple](../ingredients/apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
+## Choosing and keeping
+
+When choosing grapes, look for those that are plump and well-attached to their stems, without wrinkling or brown spots. The stems should be bendable, and you should be able to shake the bunch without grapes falling off. Store fresh grapes in the fridge, waiting to wash until right before use.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Grape), CC BY-SA 4.0.
+
+## Season
+
+Depending on the variety, grapes ripen from summer to fall, though some varieties can extend into the spring and winter.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Grape), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Grape, raw (average) (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 71 kcal |
 | Protein | 0.7 g |
 | Fat | 0.25 g |
 | Saturated fat | 0.025 g |
@@ -58,15 +71,15 @@ Grape, raw (average) (raw; same food).
 | Iodine | 7.45 µg |
 | Selenium | below 15.4 µg |
 | Vitamin A | 0.99 µg |
+| Vitamin B1 (thiamin) | 0.042 mg |
+| Vitamin B2 (riboflavin) | 0.009 mg |
+| Vitamin B3 (niacin) | 0.07 mg |
+| Vitamin B6 | 0.05 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 3.03 mg |
 | Vitamin D | below 0.18 µg |
 | Vitamin E | 0.33 mg |
 | Vitamin K1 | 5.44 µg |
-| Vitamin C | 3.03 mg |
-| Vitamin B1 | 0.042 mg |
-| Vitamin B2 | 0.009 mg |
-| Vitamin B3 | 0.07 mg |
-| Vitamin B6 | 0.05 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13395. A nutrient that is not listed is not known.
 

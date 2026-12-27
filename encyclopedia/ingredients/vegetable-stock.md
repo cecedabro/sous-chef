@@ -52,6 +52,7 @@ Broth or stock, vegetables, dehydrated and reconstituted (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 4.78 kcal |
 | Protein | 0.34 g |
 | Fat | 0.16 g |
 | Saturated fat | 0.14 g |
@@ -64,15 +65,21 @@ Broth or stock, vegetables, dehydrated and reconstituted (as-sold; same food).
 | Magnesium | 2 mg |
 | Potassium | 8 mg |
 | Vitamin A | 0.17 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.11 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 0.1 mg |
+| Vitamin B1 (thiamin) | 0.11 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
 | Vitamin B6 | 0 mg |
-| Folate (B9) | 1 µg |
+| Folate (vitamin B11) | 1 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25948. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Broth, stock or bouillon, vegetables, reconstituted with water at consumer"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (56)
 

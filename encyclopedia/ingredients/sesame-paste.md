@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-tablespoon: about 16 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sesame paste, tahini".
+tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sesame paste, tahini"); decilitre: about 108.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Seeds, sesame butter, paste").
 
 ## Diet
 
@@ -20,6 +20,7 @@ Tahini (sesame paste) (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 631 kcal |
 | Protein | 17.7 g |
 | Fat | 53.4 g |
 | Saturated fat | 7.48 g |
@@ -33,17 +34,23 @@ Tahini (sesame paste) (as-sold; same food).
 | Potassium | 437 mg |
 | Zinc | 4.62 mg |
 | Vitamin A | 3.33 µg |
+| Vitamin B1 (thiamin) | 1.41 mg |
+| Vitamin B2 (riboflavin) | 0.3 mg |
+| Vitamin B3 (niacin) | 5.55 mg |
+| Vitamin B6 | 0.15 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4.2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.25 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 4.2 mg |
-| Vitamin B1 | 1.41 mg |
-| Vitamin B2 | 0.3 mg |
-| Vitamin B3 | 5.55 mg |
-| Vitamin B6 | 0.15 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15203. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tahini (sesame paste)"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

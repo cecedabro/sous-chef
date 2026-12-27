@@ -16,5 +16,9 @@ Species of plant. Latin: *Claytonia perfoliata*. [Wikipedia](https://en.wikipedi
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 3084748](https://www.gbif.org/species/3084748) · [NCBI taxonomy 46146](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=46146) · [Plants For A Future Claytonia perfoliata](https://pfaf.org/user/Plant.aspx?LatinName=Claytonia%20perfoliata) · [World Flora Online wfo-0000609088](https://www.worldfloraonline.org/taxon/wfo-0000609088)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

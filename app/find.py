@@ -55,6 +55,10 @@ class Finder:
         if not mine: return ()
         return tuple((self.k.names[l.options[0]], a) for l in self.lines[recipe] if l.options for a, level in self.k.allergens(l.options[0]) if a in mine and level == 'contains')
 
+    def fits(self, recipe, diet):
+        """vegan or vegetarian, as far as we can see: every line understood, and every ingredient known to fit. One doubt = no."""
+        return all(l.sure and l.options and self.k.diet(l.options[0]).get(diet) == 'yes' for l in self.lines[recipe] if not FREE & set(l.options))
+
     def find(self, stock, want=(), text='', mine=(), soon=(), limit=24, most_missing=None):
         """Best first: has what you ask for, least missing, uses what must go soon, best quality."""
         home, out = self.home(stock), []; asked = [w for w in re.findall(r'\w+', text.lower())]

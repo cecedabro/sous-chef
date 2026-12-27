@@ -8,7 +8,7 @@ Species of fungus. Latin: *Pleurotus ostreatus*. [Wikipedia](https://en.wikipedi
 
 ## What it weighs
 
-piece: about 7 g, decilitre: about 30 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Mushroom, oyster, raw".
+piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Mushroom, oyster, raw"); decilitre: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Mushroom, oyster, raw"); piece large: about 148 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, oyster, raw"); piece small: about 15 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, oyster, raw"); decilitre sliced: about 36.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, oyster, raw").
 
 ## Diet
 
@@ -30,6 +30,7 @@ Oyster mushroom, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 26.8 kcal |
 | Protein | 3.31 g |
 | Fat | 0.41 g |
 | Saturated fat | 0.062 g |
@@ -43,17 +44,21 @@ Oyster mushroom, raw (raw; same food).
 | Potassium | 420 mg |
 | Zinc | 0.77 mg |
 | Vitamin A | 2.42 µg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.35 mg |
+| Vitamin B3 (niacin) | 4.96 mg |
+| Vitamin B6 | 0.11 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4 mg |
 | Vitamin D | 0.7 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 4 mg |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B2 | 0.35 mg |
-| Vitamin B3 | 4.96 mg |
-| Vitamin B6 | 0.11 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20114. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 2526530](https://www.gbif.org/species/2526530) · [NCBI taxonomy 5322](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5322)
 
 ## Recipes (1)
 

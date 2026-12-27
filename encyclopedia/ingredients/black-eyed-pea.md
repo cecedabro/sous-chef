@@ -8,7 +8,7 @@ Subspecies of cowpea plant. Latin: *Vigna unguiculata subsp. unguiculata*. [Wiki
 
 ## What it weighs
 
-decilitre: about 75 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cowpeas, blackeyes beans, uncooked".
+decilitre: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cowpeas, blackeyes beans, uncooked").
 
 ## Diet
 
@@ -29,12 +29,25 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[okra](../ingredients/okra.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
+## Choosing and keeping
+
+Cowpeas are available fresh, dried, or canned. Fresh cowpeas can be stored in the fridge for several days in a perforated container. They can also be blanched and frozen. Dried and canned peas can be stored for extended periods of time at room temperature.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cowpea), CC BY-SA 4.0.
+
+## Season
+
+The fresh cowpeas are harvested from summer to mid-fall, which is when they will be available to purchase. When dried or canned, they are typically available year-round.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cowpea), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Cowpeas, blackeyes beans, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 324 kcal |
 | Protein | 23.5 g |
 | Fat | 1.3 g |
 | Saturated fat | 0.3 g |
@@ -49,17 +62,21 @@ Cowpeas, blackeyes beans, uncooked (raw; same food).
 | Zinc | 3.4 mg |
 | Selenium | 9 µg |
 | Vitamin A | 5 µg |
+| Vitamin B1 (thiamin) | 0.85 mg |
+| Vitamin B2 (riboflavin) | 0.23 mg |
+| Vitamin B3 (niacin) | 2.1 mg |
+| Vitamin B6 | 0.36 mg |
+| Folate (vitamin B11) | 633 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.4 mg |
-| Vitamin C | 2 mg |
-| Vitamin B1 | 0.85 mg |
-| Vitamin B2 | 0.23 mg |
-| Vitamin B3 | 2.1 mg |
-| Vitamin B6 | 0.36 mg |
-| Folate (B9) | 633 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.191. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 7225149](https://www.gbif.org/species/7225149) · [NCBI taxonomy 3920](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3920) · [World Flora Online wfo-0000189643](https://www.worldfloraonline.org/taxon/wfo-0000189643)
 
 ## Recipes (7)
 

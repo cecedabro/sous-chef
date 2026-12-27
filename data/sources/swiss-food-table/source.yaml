@@ -1,0 +1,16 @@
+id: swiss-food-table
+name: Swiss Food Composition Database 7.1
+makers: Federal Food Safety and Veterinary Office (FSVO), Switzerland
+url: https://naehrwertdaten.ch/en/downloads/
+licence: Free to use, also commercially, when the source is named
+retrieved: 2026-12-27
+version: "7.1"
+kind: measured
+gives: Nutrition of about 1,200 foods per 100 g, and the density of drinks and other liquids
+limits: >
+  Foods as sold in Switzerland. Many values are calculated or estimated from other tables, the file says which. "n.d." means not known, never zero.
+  We only use foods per 100 g, not the branded foods.
+fetch:
+  - {file: swiss-food-composition-database.xlsx, page: "https://naehrwertdaten.ch/en/downloads/", find: 'https://naehrwertdaten\.ch/wp-content/uploads/[^"]+Swiss_food_composition_database[^"]*\.xlsx'}
+files:
+  swiss-food-composition-database.xlsx: 323bae2eecd639d2c3b3bf3797d30b1426ccb0253fb62810f522778b38089196

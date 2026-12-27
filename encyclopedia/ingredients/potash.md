@@ -23,6 +23,10 @@ Salt mixtures that contain potassium in water-soluble form, mainly: halite, sylv
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica science/potash](https://www.britannica.com/science/potash)
+
 ## Recipes (9)
 
 - [Tuwon Dawa (Nigerian Sorghum Swallow)](../../catalogue/recipes/t/tuwon-dawa-nigerian-sorghum-swallow.md)

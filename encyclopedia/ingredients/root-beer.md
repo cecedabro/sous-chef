@@ -10,5 +10,9 @@ Carbonated beverage, originally made using the root of a sassafras plant. [Wikip
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/root-beer](https://www.britannica.com/topic/root-beer)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -16,6 +16,7 @@ Squash, spaghetti, flesh without skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 32.3 kcal |
 | Protein | 0.64 g |
 | Fat | 0.57 g |
 | Saturated fat | 0.12 g |
@@ -29,17 +30,23 @@ Squash, spaghetti, flesh without skin, raw (raw; same food).
 | Potassium | 108 mg |
 | Zinc | 0.19 mg |
 | Vitamin A | 5.33 µg |
+| Vitamin B1 (thiamin) | 0.037 mg |
+| Vitamin B2 (riboflavin) | 0.018 mg |
+| Vitamin B3 (niacin) | 0.95 mg |
+| Vitamin B6 | 0.1 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2.1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.13 mg |
 | Vitamin K1 | 0.9 µg |
-| Vitamin C | 2.1 mg |
-| Vitamin B1 | 0.037 mg |
-| Vitamin B2 | 0.018 mg |
-| Vitamin B3 | 0.95 mg |
-| Vitamin B6 | 0.1 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20145. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Squash, spaghetti, pulp, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

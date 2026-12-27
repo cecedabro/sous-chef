@@ -2,6 +2,10 @@
 
 *amandelschaafsel*, nut and seed. Family: sliced almond → almond.
 
+## What it weighs
+
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Almonds"); piece: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Almonds").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -32,12 +36,13 @@ Almonds, flaked and ground (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 612 kcal |
 | Protein | 21.1 g |
 | Fat | 55.8 g |
 | Saturated fat | 4.43 g |
 | Carbohydrate | 6.9 g |
 | Sugars | 4.2 g |
-| Sodium | 14 mg |
+| Salt | below 0.035 g |
 | Calcium | 240 mg |
 | Iron | 3 mg |
 | Magnesium | 270 mg |
@@ -46,15 +51,15 @@ Almonds, flaked and ground (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 2 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.21 mg |
+| Vitamin B2 (riboflavin) | 0.75 mg |
+| Vitamin B3 (niacin) | 3.1 mg |
+| Vitamin B6 | 0.15 mg |
+| Folate (vitamin B11) | 48 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 23.96 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.21 mg |
-| Vitamin B2 | 0.75 mg |
-| Vitamin B3 | 3.1 mg |
-| Vitamin B6 | 0.15 mg |
-| Folate (B9) | 48 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-870. A nutrient that is not listed is not known.
 

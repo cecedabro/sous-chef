@@ -6,6 +6,10 @@
 
 Species of plant. Latin: *Lens culinaris*. [Wikipedia](https://en.wikipedia.org/wiki/Lentil) · [Nederlands](https://nl.wikipedia.org/wiki/Linze) · [Wikidata Q131226](https://www.wikidata.org/wiki/Q131226)
 
+## What it weighs
+
+decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lentils, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -26,36 +30,55 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[barley](../ingredients/barley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
+## Choosing and keeping
+
+Dried lentils are the most commonly available form. Store these at room temperature away from light, heat, and moisture. Cooked lentils will keep on the order of a week in the fridge and months in the freezer.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lentil), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
-Lentil, dried (average) (dried; same food).
+Lentils, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 25.1 g |
-| Fat | 1.8 g |
-| Saturated fat | 0.24 g |
-| Carbohydrate | 44.5 g |
-| Sugars | 1.1 g |
-| Fibre | 16.3 g |
-| Salt | below 0.13 g |
-| Calcium | 63.7 mg |
-| Iron | 6.31 mg |
-| Magnesium | 96.8 mg |
-| Potassium | 937 mg |
-| Zinc | 3.4 mg |
-| Iodine | below 20 µg |
-| Selenium | 10.5 µg |
-| Vitamin A | 3.05 µg |
-| Vitamin D | below 0.25 µg |
-| Vitamin K1 | 11.9 µg |
-| Vitamin C | 1.61 mg |
-| Vitamin B1 | 0.29 mg |
-| Vitamin B2 | 0.046 mg |
-| Vitamin B3 | 1.98 mg |
-| Vitamin B6 | 0.35 mg |
+| Energy | 352 kcal |
+| Protein | 24.63 g |
+| Fat | 1.06 g |
+| Saturated fat | 0.154 g |
+| Carbohydrate | below 52.65 g |
+| Sugars | 2.03 g |
+| Fibre | 10.7 g |
+| Salt | below 0.015 g |
+| Calcium | 35 mg |
+| Iron | 6.51 mg |
+| Magnesium | 47 mg |
+| Potassium | 677 mg |
+| Zinc | 3.27 mg |
+| Selenium | 0.1 µg |
+| Vitamin A | below 3.8 µg |
+| Vitamin B1 (thiamin) | 0.873 mg |
+| Vitamin B2 (riboflavin) | 0.211 mg |
+| Vitamin B3 (niacin) | 2.605 mg |
+| Vitamin B6 | 0.54 mg |
+| Folate (vitamin B11) | 479 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4.5 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.49 mg |
+| Vitamin K1 | 5 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20359. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172420. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.7 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Lentils"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/lentil-plant](https://www.britannica.com/plant/lentil-plant) · [GBIF 5350010](https://www.gbif.org/species/5350010) · [NCBI taxonomy 3864](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3864) · [World Flora Online wfo-0000212711](https://www.worldfloraonline.org/taxon/wfo-0000212711)
 
 ## Recipes (6)
 

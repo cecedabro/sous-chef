@@ -38,12 +38,13 @@ Yeast extract (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 180 kcal |
 | Protein | 40.7 g |
 | Fat | 0.4 g |
 | Carbohydrate | 3.5 g |
 | Sugars | 1.6 g |
 | Fibre | 0 g |
-| Sodium | 4300 mg |
+| Salt | below 10.75 g |
 | Calcium | 70 mg |
 | Iron | 2.9 mg |
 | Magnesium | 160 mg |
@@ -51,14 +52,14 @@ Yeast extract (as-sold; same food).
 | Zinc | 2.7 mg |
 | Iodine | 49 µg |
 | Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 4.1 mg |
-| Vitamin B2 | 11.9 mg |
-| Vitamin B3 | 64 mg |
+| Vitamin B1 (thiamin) | 4.1 mg |
+| Vitamin B2 (riboflavin) | 11.9 mg |
+| Vitamin B3 (niacin) | 64 mg |
 | Vitamin B6 | 1.6 mg |
-| Folate (B9) | 2620 µg |
+| Folate (vitamin B11) | 2620 µg |
 | Vitamin B12 | 14.5 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-517. A nutrient that is not listed is not known.
 

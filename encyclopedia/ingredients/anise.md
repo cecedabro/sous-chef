@@ -8,7 +8,7 @@ Species of plant. Latin: *Pimpinella anisum*. [Wikipedia](https://en.wikipedia.o
 
 ## What it weighs
 
-teaspoon: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Anise seeds".
+teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Anise seeds"); decilitre whole: about 42.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, anise seed").
 
 ## Diet
 
@@ -33,12 +33,19 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Baharat](../mixes/w-baharat.md), [Hawaij](../mixes/w-hawaij.md), [Ras el hanout](../mixes/w-ras-el-hanout.md)
 
+## Choosing and keeping
+
+When selecting the seeds, note that they will have a short length of stem remaining. However, avoid seeds that have excessive stems. Store them away from air in a dark, cool place to keep them fresh and prevent loss of flavor.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Anise), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Anise seeds (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 385 kcal |
 | Protein | 17.6 g |
 | Fat | 15.9 g |
 | Saturated fat | 0.6 g |
@@ -53,16 +60,20 @@ Anise seeds (as-sold; same food).
 | Zinc | 5.3 mg |
 | Selenium | 5 µg |
 | Vitamin A | 32 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 21 mg |
-| Vitamin B1 | 0.34 mg |
-| Vitamin B2 | 0.29 mg |
-| Vitamin B3 | 3.1 mg |
+| Vitamin B1 (thiamin) | 0.34 mg |
+| Vitamin B2 (riboflavin) | 0.29 mg |
+| Vitamin B3 (niacin) | 3.1 mg |
 | Vitamin B6 | 0.65 mg |
-| Folate (B9) | 10 µg |
+| Folate (vitamin B11) | 10 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 21 mg |
+| Vitamin D | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.195. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[AGROVOC c_5885](http://aims.fao.org/aos/agrovoc/c_5885) · [Britannica plant/anise](https://www.britannica.com/plant/anise) · [GBIF 5371877](https://www.gbif.org/species/5371877) · [NCBI taxonomy 271192](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=271192) · [Plants For A Future Pimpinella anisum](https://pfaf.org/user/Plant.aspx?LatinName=Pimpinella%20anisum) · [World Flora Online wfo-0000390925](https://www.worldfloraonline.org/taxon/wfo-0000390925)
 
 ## Recipes (9)
 

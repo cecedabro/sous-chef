@@ -1,3 +1,9 @@
-{% extends 'base.html' %}{% block title %}{{ d.title }}{% endblock %}{% block main %}<span class="tag ai">AI idea, not a tested recipe</span><h1>{{ d.title }}</h1><p class="text">{{ d.why }}</p>{% if d.based_on %}<p>Starts from <a href="/recipe/{{ d.based_on }}">{{ d.base_title }}</a>.</p>{% endif %}
-<div class="two"><section><h2>What the app checked</h2>{% for f in d.checks %}<p><b class="{{ 'missing' if f.status == 'problem' else 'low' if f.status in ('advice', 'unknown') else 'have' }}">{{ {'ok': 'Good', 'problem': 'Stop', 'advice': 'Advice', 'unknown': 'Unknown'}[f.status] }}</b> {{ f.text }}<br><span class="soft">{{ f.because|cite }}</span></p>{% else %}<p>Our rules have nothing to say about it.</p>{% endfor %}{% if d.removed %}<p class="soft">{{ d.removed }} time or temperature had no source, so the app took it out.</p>{% endif %}<h2>Ingredients</h2><ul class="lines">{% for i in d.ingredients %}<li><a href="/learn/ingredients/{{ i }}">{{ names[i] }}</a></li>{% endfor %}</ul></section>
-<section><h2>Steps</h2><ol class="steps">{% for s in d.steps %}<li>{{ s.text }}<br><span class="soft">{% for u in s.uses %}{{ u.amount ~ ' ' if u.amount }}{{ names.get(u.item) or title.get(u.item, u.item) }}{{ ', ' if not loop.last }}{% endfor %}{% if s.done_when %}. Done when: {{ s.done_when }}{% endif %}</span></li>{% endfor %}</ol></section></div>{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import tile, finding with context %}{% block title %}{{ d.title }}{% endblock %}
+{% block main %}
+<span class="tag ai">AI idea, not a tested recipe</span><h1>{{ d.title }}</h1><p class="text">{{ d.why }}</p>
+{% if d.based_on %}<p>Starts from <a href="/recipe/{{ d.based_on }}">{{ d.base_title }}</a>.</p>{% endif %}
+<div class="strip">{% for i in d.ingredients %}{{ tile(i) }}{% endfor %}</div>
+<div class="two"><section><h2>What the app checked</h2>{% for f in d.checks %}{{ finding(f) }}{% else %}<p>Our rules have nothing to say about it.</p>{% endfor %}
+{% if d.removed %}<p class="soft">{{ d.removed }} time or temperature had no source, so the app took it out.</p>{% endif %}</section>
+<section><h2>Steps</h2><ol class="steps">{% for s in d.steps %}<li>{{ s.text }}<br><span class="soft">{% for u in s.uses %}{{ u.amount ~ ' ' if u.amount }}{{ names.get(u.item) or title.get(u.item, u.item) }}{{ ', ' if not loop.last }}{% endfor %}{% if s.done_when %}. Done when: {{ s.done_when }}{% endif %}</span></li>{% endfor %}</ol></section></div>
+{% endblock %}

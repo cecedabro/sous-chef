@@ -2,38 +2,47 @@
 
 *raapstelen*, vegetable. 
 
+## What it weighs
+
+decilitre chopped: about 23.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Turnip greens, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
 ## Nutrition per 100 g
 
-Turnip tops, boiled in unsalted water (cooked; same food).
+Turnip greens, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 2.7 g |
-| Fat | trace |
-| Carbohydrate | 0.2 g |
-| Sugars | 0.1 g |
-| Sodium | 7 mg |
-| Calcium | 98 mg |
-| Iron | 3.1 mg |
-| Magnesium | 10 mg |
-| Potassium | 78 mg |
-| Zinc | 0.4 mg |
-| Vitamin A | 1000 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 2.87 mg |
-| Vitamin C | 40 mg |
-| Vitamin B1 | 0.06 mg |
-| Vitamin B2 | 0.2 mg |
-| Vitamin B3 | 0.5 mg |
-| Vitamin B6 | 0.18 mg |
-| Folate (B9) | 120 µg |
+| Energy | 32 kcal |
+| Protein | 1.5 g |
+| Fat | 0.3 g |
+| Saturated fat | 0.07 g |
+| Carbohydrate | below 3.93 g |
+| Sugars | 0.81 g |
+| Fibre | 3.2 g |
+| Salt | below 0.1 g |
+| Calcium | 190 mg |
+| Iron | 1.1 mg |
+| Magnesium | 31 mg |
+| Potassium | 296 mg |
+| Zinc | 0.19 mg |
+| Selenium | 1.2 µg |
+| Vitamin A | below 1158.7 µg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 0.6 mg |
+| Vitamin B6 | 0.263 mg |
+| Folate (vitamin B11) | 194 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 60 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 2.86 mg |
+| Vitamin K1 | 251 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-392. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170061. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

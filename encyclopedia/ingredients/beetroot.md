@@ -8,7 +8,7 @@ Taproot of the beet plant, used as a vegetable. [Wikidata Q99548274](https://www
 
 ## What it weighs
 
-piece: about 120 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Beetroot, Norwegian, raw".
+piece: about 120 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Beetroot, Norwegian, raw"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Beetroot, Norwegian, raw").
 
 ## Diet
 
@@ -40,12 +40,27 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Mirepoix](../mixes/w-mirepoix.md)
 
+## Choosing and keeping
+
+Whatever size of beets you choose, look for smooth, hard, uniformly round beets that are free of cuts and bruises. If applicable, remove the beet greens and use immediately. Store beets with their tops chopped off in individual plastic bags in the coolest part of the refrigerator—these should last up to one week. Once cooked, beets can be frozen with their peels removed.
+
+Wash and scrub the beets before cooking. Beets peel best after cooking, and they will stain many things they come into contact with—wear gloves if you wish to avoid stained hands.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Beet), CC BY-SA 4.0.
+
+## Season
+
+Beetroot has a long season that starts in the summer and lasts through the winter.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Beet), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Beetroot, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 40.2 kcal |
 | Protein | 1.61 g |
 | Fat | 0.17 g |
 | Saturated fat | 0.027 g |
@@ -61,17 +76,27 @@ Beetroot, raw (raw; same food).
 | Iodine | 0.45 µg |
 | Selenium | 0.2 µg |
 | Vitamin A | 1.67 µg |
+| Vitamin B1 (thiamin) | 0.031 mg |
+| Vitamin B2 (riboflavin) | 0.04 mg |
+| Vitamin B3 (niacin) | 0.33 mg |
+| Vitamin B6 | 0.067 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4.9 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.04 mg |
 | Vitamin K1 | 0.2 µg |
-| Vitamin C | 4.9 mg |
-| Vitamin B1 | 0.031 mg |
-| Vitamin B2 | 0.04 mg |
-| Vitamin B3 | 0.33 mg |
-| Vitamin B6 | 0.067 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20091. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beetroot, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_867](http://aims.fao.org/aos/agrovoc/c_867)
 
 ## Recipes (8)
 

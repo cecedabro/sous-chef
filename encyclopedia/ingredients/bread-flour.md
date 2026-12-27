@@ -2,6 +2,14 @@
 
 *patentbloem*, grain, pasta and bread. Family: bread flour → flour.
 
+## What it is
+
+Flour typically for bread. [Wikidata Q3066934](https://www.wikidata.org/wiki/Q3066934)
+
+## What it weighs
+
+tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wheat flour, organic"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wheat flour, organic").
+
 ## Safety
 
 - allergen: contains gluten
@@ -34,13 +42,14 @@ Flour, wheat, bread/strong, white (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 353 kcal |
 | Protein | 11.3 g |
 | Fat | 1.2 g |
 | Saturated fat | 0.31 g |
 | Carbohydrate | 79.2 g |
 | Sugars | 0.5 g |
 | Fibre | 3.3 g |
-| Sodium | 2 mg |
+| Salt | below 0.005 g |
 | Calcium | 134 mg |
 | Iron | 1.92 mg |
 | Magnesium | 26 mg |
@@ -49,15 +58,15 @@ Flour, wheat, bread/strong, white (as-sold; same food).
 | Iodine | trace |
 | Selenium | 9 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.3 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 1.8 mg |
+| Vitamin B6 | 0.15 mg |
+| Folate (vitamin B11) | 16 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.43 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.3 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 1.8 mg |
-| Vitamin B6 | 0.15 mg |
-| Folate (B9) | 16 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-887. A nutrient that is not listed is not known.
 

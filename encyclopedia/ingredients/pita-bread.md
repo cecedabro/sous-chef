@@ -8,7 +8,7 @@ Soft, slightly leavened flatbread baked from wheat flour. [Wikipedia](https://en
 
 ## What it weighs
 
-piece: about 75 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pita bread, white, industrially made".
+piece: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pita bread, white, industrially made"); slice: about 29 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bread, wheat").
 
 ## Diet
 
@@ -47,6 +47,7 @@ Bread, pita (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 249 kcal |
 | Protein | 7.48 g |
 | Fat | 1.5 g |
 | Saturated fat | 0.2 g |
@@ -61,14 +62,24 @@ Bread, pita (as-sold; same food).
 | Zinc | below 1 mg |
 | Iodine | below 10 µg |
 | Selenium | below 5 µg |
-| Vitamin E | below 0.1 mg |
-| Vitamin B1 | 0.11 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 2.6 mg |
+| Vitamin B1 (thiamin) | 0.11 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 2.6 mg |
 | Vitamin B6 | 0.05 mg |
-| Folate (B9) | 21 µg |
+| Folate (vitamin B11) | 21 µg |
+| Vitamin E | below 0.1 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7180. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pita bread"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/pita-bread](https://www.britannica.com/topic/pita-bread) · [FoodOn 00003060](http://purl.obolibrary.org/obo/FOODON_00003060)
 
 ## Recipes (7)
 

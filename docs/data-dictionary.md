@@ -1,0 +1,162 @@
+# Every table and column
+
+*Made by `python3 -m pipeline report`. Do not edit.*
+
+The database is `data/knowledge.db`. Open it with any SQLite program, or ask it something:
+
+```bash
+sqlite3 data/knowledge.db "SELECT what, says, source_id, url FROM claim WHERE ingredient_id = 'leek'"
+```
+
+## source
+
+14 rows. Columns: `id`, `name`, `makers`, `url`, `licence`, `kind`, `gives`, `limits`, `retrieved`, `version`.
+
+## ingredient
+
+1,726 rows. Columns: `id`, `name_en`, `name_nl`, `grp`, `storage`, `status`.
+
+## alias
+
+SAME THING, other name. One name, one language, one ingredient.
+
+5,726 rows. Columns: `name`, `lang`, `ingredient_id`.
+
+## relation
+
+How two ingredients relate. The direction matters. kind_of    : cheddar -> cheese. Cheddar satisfies "cheese"; "cheese" does not satisfy "cheddar". made_from  : lemon juice -> lemon. A hint to show ("you have lemons"), never an automatic match.
+
+780 rows. Columns: `from_id`, `to_id`, `type`.
+
+## substitute
+
+A swap is not a match: it changes the dish, so it says how.
+
+112 rows. Columns: `from_id`, `to_id`, `effect`, `source_id`, `url`.
+
+## guide
+
+What the open cookbook says about choosing, keeping, season and use. Their words, never ours.
+
+1,252 rows. Columns: `ingredient_id`, `topic`, `text`, `file`, `url`, `revision`, `source_id`.
+
+## allergen
+
+No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "no row" mean "no".
+
+745 rows. Columns: `ingredient_id`, `allergen`, `level`, `source_id`.
+
+## recipe
+
+3,699 rows. Columns: `id`, `title`, `file`, `category`, `servings`, `time`, `quality`, `source_id`, `source_url`.
+
+## recipe_cuisine
+
+2,096 rows. Columns: `recipe_id`, `cuisine`.
+
+## recipe_line
+
+32,194 rows. Columns: `recipe_id`, `pos`, `text`, `match`.
+
+## recipe_line_ingredient
+
+More than one row for a line means "or": butter OR margarine.
+
+33,044 rows. Columns: `recipe_id`, `pos`, `ingredient_id`.
+
+## pairing
+
+What goes together, with the evidence kept apart per source.
+
+36,911 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`.
+
+## recipe_method
+
+Which cooking methods a recipe names. Found by word, see knowledge/methods.yaml.
+
+16,498 rows. Columns: `recipe_id`, `method`.
+
+## taste_food
+
+Taste, measured by a panel: 0 to 100. A missing row means NOT MEASURED, never zero.
+
+627 rows. Columns: `code`, `name_en`, `name_nl`, `product`, `grp`, `preparation`, `source_id`.
+
+## taste_score
+
+3,643 rows. Columns: `code`, `sense`, `score`, `sd`, `panellists`.
+
+## taste_link
+
+Which tasted food is which ingredient, and in what state (raw, boiled, fried, tinned, as-sold ...).
+
+195 rows. Columns: `ingredient_id`, `state`, `code`.
+
+## nutrient
+
+Nutrition per 100 g. A missing row means NOT KNOWN, never zero. "trace" and "below" are kept as the source says it.
+
+54 rows. Columns: `id`, `name`, `name_nl`, `unit`, `grp`, `pos`.
+
+## nutrition_food
+
+20,106 rows. Columns: `code`, `name_en`, `grp`, `source_id`, `url`.
+
+## nutrition_value
+
+761,606 rows. Columns: `code`, `nutrient`, `amount`, `note`.
+
+## nutrition_link
+
+3,470 rows. Columns: `ingredient_id`, `state`, `code`, `match`, `how`.
+
+## portion
+
+What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
+
+878 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
+
+## identity
+
+What it is, outside our own list. The number links to Wikidata, which links to everything else.
+
+1,311 rows. Columns: `ingredient_id`, `wikidata`, `label`, `description`, `latin`, `article_en`, `article_nl`, `dutch_name`, `source_id`.
+
+## diet
+
+Vegan or vegetarian, by the source. No row = unknown.
+
+2,108 rows. Columns: `ingredient_id`, `diet`, `answer`, `source_id`.
+
+## mix
+
+Spice mixtures, marinades and flavour bases. A share only when the source gives amounts we can compare; otherwise the source only names the ingredient.
+
+144 rows. Columns: `id`, `title`, `kind`, `file`, `source_id`.
+
+## mix_ingredient
+
+1,172 rows. Columns: `mix_id`, `ingredient_id`, `share`.
+
+## footprint_food
+
+What a kilo of it costs the planet. NOT for comparing one food with another: RIVM says so itself.
+
+2,827 rows. Columns: `code`, `name_en`, `name_nl`, `co2`, `land`, `water`, `stage`, `source_id`.
+
+## footprint_link
+
+636 rows. Columns: `ingredient_id`, `code`, `how`.
+
+## external_id
+
+The same thing in other databases, by way of Wikidata: species, plant registers, food vocabularies.
+
+1,887 rows. Columns: `ingredient_id`, `scheme`, `name`, `value`, `url`, `source_id`.
+
+## claim
+
+LINEAGE. Every single thing we claim about an ingredient, with who says it and where to look it up.
+
+12,594 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+

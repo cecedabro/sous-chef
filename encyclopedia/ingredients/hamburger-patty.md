@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-piece: about 125 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Beef patties, raw".
+piece: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Beef patties, raw").
 
 ## Safety
 
@@ -32,6 +32,7 @@ Beef patties, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 198 kcal |
 | Protein | 13.6 g |
 | Fat | 14 g |
 | Saturated fat | 6.7 g |
@@ -47,15 +48,15 @@ Beef patties, raw (raw; same food).
 | Iodine | 4 µg |
 | Selenium | 5 µg |
 | Vitamin A | 6 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.09 mg |
+| Vitamin B3 (niacin) | 2.9 mg |
+| Vitamin B6 | 0.13 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 0.6 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.2 µg |
 | Vitamin E | 0.3 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.09 mg |
-| Vitamin B3 | 2.9 mg |
-| Vitamin B6 | 0.13 mg |
-| Folate (B9) | 5 µg |
-| Vitamin B12 | 0.6 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.136. A nutrient that is not listed is not known.
 

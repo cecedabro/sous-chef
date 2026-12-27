@@ -8,7 +8,7 @@ Latin: *Petroselinum crispum subsp. tuberosum*. [Nederlands](https://nl.wikipedi
 
 ## What it weighs
 
-piece: about 90 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Parsley root, Norwegian, raw".
+piece: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Parsley root, Norwegian, raw"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Parsley root, Norwegian, raw").
 
 ## Diet
 
@@ -30,6 +30,7 @@ Parsley root, Norwegian, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 46 kcal |
 | Protein | 1.7 g |
 | Fat | 0.3 g |
 | Saturated fat | 0.1 g |
@@ -45,17 +46,21 @@ Parsley root, Norwegian, raw (raw; same food).
 | Iodine | 0.4 µg |
 | Selenium | 0 µg |
 | Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.04 mg |
+| Vitamin B3 (niacin) | 1.8 mg |
+| Vitamin B6 | 0.23 mg |
+| Folate (vitamin B11) | 59 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 52 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.1 mg |
-| Vitamin C | 52 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.04 mg |
-| Vitamin B3 | 1.8 mg |
-| Vitamin B6 | 0.23 mg |
-| Folate (B9) | 59 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.051. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 3633586](https://www.gbif.org/species/3633586) · [NCBI taxonomy 732957](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=732957) · [World Flora Online wfo-0001365031](https://www.worldfloraonline.org/taxon/wfo-0001365031)
 
 ## Recipes (2)
 

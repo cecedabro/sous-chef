@@ -21,6 +21,7 @@ Ostrich, meat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 159 kcal |
 | Protein | 20.2 g |
 | Fat | 8.7 g |
 | Carbohydrate | 0 g |
@@ -33,16 +34,20 @@ Ostrich, meat, raw (raw; same food).
 | Potassium | 291 mg |
 | Zinc | 3.51 mg |
 | Vitamin A | 0 µg |
-| Vitamin E | 0.24 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.18 mg |
-| Vitamin B2 | 0.27 mg |
-| Vitamin B3 | 4.38 mg |
+| Vitamin B1 (thiamin) | 0.18 mg |
+| Vitamin B2 (riboflavin) | 0.27 mg |
+| Vitamin B3 (niacin) | 4.38 mg |
 | Vitamin B6 | 0.48 mg |
-| Folate (B9) | 7 µg |
+| Folate (vitamin B11) | 7 µg |
 | Vitamin B12 | 4.61 µg |
+| Vitamin C | 0 mg |
+| Vitamin E | 0.24 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36800. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 2495148](https://www.gbif.org/species/2495148) · [NCBI taxonomy 8800](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8800)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

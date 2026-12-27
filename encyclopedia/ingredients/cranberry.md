@@ -8,7 +8,7 @@ Fruit, subgenus of plant. Latin: *Vaccinium subg. Oxycoccus*. [Wikipedia](https:
 
 ## What it weighs
 
-decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cranberries, raw".
+decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cranberries, raw"); decilitre chopped: about 46.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cranberries, raw"); decilitre whole: about 42.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cranberries, raw").
 
 ## Diet
 
@@ -20,6 +20,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[orange](../ingredients/orange.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[dried apple](../ingredients/dried-apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[white chocolate](../ingredients/white-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## Choosing and keeping
+
+Ripe cranberries will bounce if they are in good condition. Shriveled berries or those with brown spots should be avoided. Store fresh cranberries in the refrigerator, where they can last for several weeks. As with all berries, if one starts getting soft and decaying, the others will quickly soften and decay also. Be sure to sort out the soft ones if you plan to store them for more than a few days. Cooked cranberries can last up to a month in a covered container in the refrigerator. Washed cranberries may be frozen for up to 1 year in airtight containers. Dried cranberries have a very long shelf life of several months at room temperature.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cranberry), CC BY-SA 4.0.
+
+## Season
+
+Cranberries are, for the most part, only grown in the northern hemisphere. The primary harvesting season is October through December, and they are available in various preserved forms throughout the rest of the year.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cranberry), CC BY-SA 4.0.
 
 ## Nutrition per 100 g
 
@@ -42,17 +54,23 @@ Cranberry, raw (raw; same food).
 | Iodine | 0.15 µg |
 | Selenium | 0 µg |
 | Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.012 mg |
+| Vitamin B2 (riboflavin) | 0.015 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
+| Vitamin B6 | 0.057 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 14.2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.2 mg |
 | Vitamin K1 | 5.1 µg |
-| Vitamin C | 14.2 mg |
-| Vitamin B1 | 0.012 mg |
-| Vitamin B2 | 0.015 mg |
-| Vitamin B3 | 0.5 mg |
-| Vitamin B6 | 0.057 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13113. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cranberry, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

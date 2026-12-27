@@ -40,6 +40,7 @@ Pork, filet mignon, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 123 kcal |
 | Protein | 21.2 g |
 | Fat | 4.09 g |
 | Saturated fat | 1.69 g |
@@ -54,18 +55,25 @@ Pork, filet mignon, raw (raw; same food).
 | Zinc | 1.68 mg |
 | Selenium | below 0.4 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.95 mg |
+| Vitamin B2 (riboflavin) | 0.21 mg |
+| Vitamin B3 (niacin) | 6.6 mg |
+| Vitamin B6 | 0.5 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0.31 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.3 µg |
 | Vitamin E | 0.22 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.95 mg |
-| Vitamin B2 | 0.21 mg |
-| Vitamin B3 | 6.6 mg |
-| Vitamin B6 | 0.5 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0.31 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28204. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 7.5 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Pork tenderloin prepared"
+- 6.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pork filet mignon, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (5)
 

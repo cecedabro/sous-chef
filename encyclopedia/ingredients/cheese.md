@@ -30,6 +30,12 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 - **[stock](../ingredients/stock.md)**: 3 of our 60 recipes with cheese have it, 3.6 times as often as by chance
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 
+## Choosing and keeping
+
+Each variety of cheese will have its own individual criteria for selection. Storage-wise, the shelf life of cheeses is highly variable—low-moisture and long-aged cheeses keep on the order of weeks, while soft and fresh cheeses may only keep for a few days. No matter what, cheese should be stored in the fridge, well-wrapped to prevent moisture loss.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cheese), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [british](../cuisines/british.md): in 3 of 82 recipes
@@ -40,6 +46,7 @@ Cheese (average) (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 324 kcal |
 | Protein | 21.1 g |
 | Fat | 26.3 g |
 | Saturated fat | 18 g |
@@ -54,16 +61,26 @@ Cheese (average) (as-sold; same food).
 | Zinc | 2.63 mg |
 | Iodine | 24 µg |
 | Selenium | 7.44 µg |
+| Vitamin B1 (thiamin) | 0.032 mg |
+| Vitamin B2 (riboflavin) | 0.43 mg |
+| Vitamin B3 (niacin) | 1.56 mg |
+| Vitamin B6 | 0.14 mg |
+| Folate (vitamin B11) | 53.7 µg |
+| Vitamin B12 | 1.32 µg |
 | Vitamin D | 0.35 µg |
 | Vitamin E | 0.55 mg |
-| Vitamin B1 | 0.032 mg |
-| Vitamin B2 | 0.43 mg |
-| Vitamin B3 | 1.56 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (B9) | 53.7 µg |
-| Vitamin B12 | 1.32 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12999. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 7.7 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Cheese 20+"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_1507](http://aims.fao.org/aos/agrovoc/c_1507) · [Britannica topic/cheese](https://www.britannica.com/topic/cheese) · [FoodOn 00001013](http://purl.obolibrary.org/obo/FOODON_00001013)
 
 ## Recipes (60)
 

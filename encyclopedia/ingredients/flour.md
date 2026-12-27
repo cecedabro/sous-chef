@@ -8,7 +8,7 @@ Powder which is made by grinding cereal grains. [Wikipedia](https://en.wikipedia
 
 ## What it weighs
 
-tablespoon: about 9 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Wheat flour, organic".
+tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wheat flour, organic"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wheat flour, organic").
 
 ## Diet
 
@@ -45,6 +45,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 
+## Choosing and keeping
+
+When selecting flour, some individuals may care about how it was ground. Commercially available flours are often either roller-milled or stone-ground. Some prefer stone-ground flour, with the argument that this method keeps the flour cooler and better preserves flavor.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Flour), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[almond flour](../ingredients/almond-flour.md)**: "For example, almond flour and hazelnut flour are reasonably similar and can be substituted with little difference aside from flavor." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Flour))
+- **[ground hazelnut](../ingredients/ground-hazelnut.md)**: "For example, almond flour and hazelnut flour are reasonably similar and can be substituted with little difference aside from flavor." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Flour))
+- **[all-purpose gluten-free flour](../ingredients/all-purpose-gluten-free-flour.md)**: "The claim here is that an equal volume of the gluten-free blend can be substituted for the wheat flour in any recipe that contains it." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Gluten-Free_Flour))
+
 ## Cuisines that use it most
 
 - [austrian](../cuisines/austrian.md): in 21 of 32 recipes
@@ -56,6 +68,7 @@ Wheat flour, type 55 (for bread) (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 350 kcal |
 | Protein | 9.03 g |
 | Fat | 1 g |
 | Saturated fat | 0.19 g |
@@ -71,17 +84,28 @@ Wheat flour, type 55 (for bread) (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.083 µg |
+| Vitamin B1 (thiamin) | 0.15 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.054 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.4 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.15 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.054 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9436. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.8 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Flour wheat, white"
+- 0.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Wheat flour, type 55 (for bread)"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/all-purpose-flour](https://www.britannica.com/topic/all-purpose-flour)
 
 ## Recipes (723)
 

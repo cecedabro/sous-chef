@@ -8,7 +8,7 @@ Dairy product. [Wikipedia](https://en.wikipedia.org/wiki/Quark_%28dairy_product%
 
 ## What it weighs
 
-tablespoon: about 18 g, decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Quark, 1 % fat".
+tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Quark, 1 % fat"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Quark, 1 % fat").
 
 ## Diet
 
@@ -43,6 +43,7 @@ Quark, plain, 2-3% fat (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 75.7 kcal |
 | Protein | 7.28 g |
 | Fat | 3.23 g |
 | Saturated fat | 2.07 g |
@@ -58,17 +59,23 @@ Quark, plain, 2-3% fat (as-sold; same food).
 | Iodine | 27.7 µg |
 | Selenium | 5.4 µg |
 | Vitamin A | 28.2 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.25 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.04 mg |
+| Vitamin B12 | 0.25 µg |
+| Vitamin C | below 2 mg |
 | Vitamin D | trace |
 | Vitamin E | 0.54 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | below 2 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.25 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.04 mg |
-| Vitamin B12 | 0.25 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19646. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Fresh cream cheese, plain, around 3% fat"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (5)
 

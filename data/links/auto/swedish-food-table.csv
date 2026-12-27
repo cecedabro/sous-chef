@@ -1,0 +1,355 @@
+# Made by python3 -m pipeline build, by comparing names. Do not edit: put corrections in ../never.csv or in the file by hand.
+ingredient,state,food_code,food
+alaska-pollock,raw,4615,Alaska pollock raw
+alfalfa,as-sold,376,Alfalfa sprouts
+almond-flour,as-sold,6087,Almond flour
+almond-paste,as-sold,7180,Almond paste
+apple,cooked,1742,Stewed apples
+apple,tinned,629,Apple canned
+apricot,as-sold,552,Apricot
+arctic-char,raw,1244,Arctic char raw
+aronia,as-sold,7050,Black chokeberry
+avocado,as-sold,320,Avocado
+baking-powder,as-sold,1981,Baking powder
+banana,as-sold,553,Banana
+banana,dried,600,Banana dried
+banana-chips,as-sold,3522,Banana chips
+basil,as-sold,379,Basil fresh
+basmati-rice,dried,2475,Rice Basmati dry
+bean-sprout,as-sold,329,Mung bean sprouts
+beef-brisket,raw,947,Beef brisket raw
+beef-chuck,raw,953,Beef chuck raw trimmed
+beef-kidney,raw,1446,Beef kidney raw
+beef-liver,raw,1445,Beef liver raw
+beef-shank,raw,955,Beef shank raw
+beef-tallow,as-sold,1,Beef tallow
+beef-tongue,raw,1443,Veal tongue raw
+beetroot,as-sold,294,Beetroot
+bell-pepper,cooked,6442,Bell pepper grilled
+bilberry,as-sold,555,Bilberries (European blueberries)
+black-cardamom,as-sold,7195,Cardamom black
+black-pudding,as-sold,1430,Black pudding 10% fat
+black-pudding,cooked,5968,Black pudding cooked
+blackberry,as-sold,554,Blackberries
+blackcurrant,as-sold,586,Black currant
+blackcurrant,cooked,1740,Stewed blackcurrants
+blue-cheese,as-sold,102,Blue cheese 43% fat
+blueberry,dried,601,Blueberries dried
+bok-choy,as-sold,7192,Pak choi
+bolognese-sauce,as-sold,5756,Bolognese sauce
+brazil-nut,as-sold,1568,Brazil nuts
+bread-roll,as-sold,194,Hot dog bun
+breakfast-sausage,raw,7015,Sausage 73% meat uncooked
+broccoli,as-sold,325,Broccoli
+brown-bean,dried,875,Brown beans dried
+brown-sugar,as-sold,1893,Brown sugar
+brussels-sprout,as-sold,327,Brussels sprouts
+brussels-sprout,cooked,5863,Brussel sprouts boiled
+buckwheat-flour,as-sold,1930,Buckwheat flour
+bulgur,as-sold,829,Bulgur
+bulgur,cooked,830,Bulgur cooked
+butter,as-sold,29,Butter 80% fat
+butterhead-lettuce,raw,3938,"Lettuce, butterhead, raw"
+calf-liver,raw,1441,Veal liver raw
+canned-tuna,tinned,1278,Tuna in water canned drained
+cape-gooseberry,as-sold,567,Physalis
+carambola,as-sold,2570,Carambola (star fruit)
+carrot,as-sold,289,Carrot
+carrot-juice,as-sold,301,Carrot juice
+cauliflower,as-sold,322,Cauliflower
+celeriac,as-sold,292,Celeriac
+celeriac,cooked,5864,Celeriac boiled
+celery,as-sold,321,Celery
+chard,as-sold,348,Swiss chard
+cheese-sauce,as-sold,1988,Cheese sauce
+cherimoya,as-sold,558,Cherimoya
+cherry,as-sold,571,Sweet cherries
+chestnut,as-sold,1563,Chestnuts
+chia-seed,as-sold,6157,Chia seeds
+chicken-gizzard,raw,1454,Chicken gizzard raw
+chicken-heart,raw,1452,Chicken heart raw
+chicken-liver,raw,1453,Chicken liver raw
+chili-pepper,raw,380,Chili pepper raw
+chives,as-sold,378,Chives
+chocolate-hazelnut-spread,as-sold,1860,Chocolate hazelnut spread
+cilantro,as-sold,7193,Coriander leaves
+cinnamon,as-sold,2306,Cinnamon
+cloudberry,as-sold,525,Cloudberries
+cloves,as-sold,7196,Cloves ground
+cocoa-butter,as-sold,7031,Cocoa butter
+cocoa-powder,as-sold,1886,Cocoa powder 20-22% fat
+coconut,as-sold,1565,Coconut
+coconut-milk,as-sold,1590,Coconut milk
+coconut-oil,as-sold,6165,Coconut oil
+coconut-water,as-sold,1591,Coconut water
+cod,raw,1246,Cod raw
+coffee,as-sold,1957,Coffee brewed
+cola,as-sold,1829,Cola
+coriander-seed,as-sold,7197,Coriander seeds
+corn-oil,as-sold,34,Corn oil
+corn-salad,as-sold,4052,Corn salad
+corned-beef,tinned,1012,Corned beef canned
+cornstarch,as-sold,1945,Corn starch
+cottage-cheese,as-sold,70,Cottage cheese plain 4% fat
+couscous,as-sold,831,Couscous
+couscous,cooked,832,Couscous cooked
+crab,cooked,1397,Crab boiled
+crab,tinned,1398,Crab canned
+cranberry,as-sold,584,Cranberries
+crayfish,tinned,6168,Crayfish canned
+creme-fraiche,as-sold,1719,Crème fraiche 34% fat
+croissant,as-sold,229,Croissant
+croutons,as-sold,3247,"Croutons, plain"
+cucumber,as-sold,339,Cucumber
+cumin,dried,7199,Cumin seeds dried
+curly-endive,as-sold,334,Curly endive
+daikon,as-sold,295,White radish
+date,dried,603,Dates dried
+desiccated-coconut,dried,1564,Shredded coconut dried
+dill,as-sold,377,Dill fresh
+dried-apple,dried,611,Apple dried
+dried-apricot,dried,599,Apricot dried
+dried-broad-bean,dried,874,Broad beans dried
+dried-cranberry,dried,4049,Cranberries dried
+dried-fig,dried,604,Figs dried
+dried-fish,dried,1267,Fish dried
+dried-mango,dried,6994,Mango dried
+dried-pear,dried,609,Pear dried
+durum-flour,as-sold,6542,Wheat flour durum
+eel,raw,1248,Eel raw
+egg,raw,1225,Egg raw
+egg-noodle,dried,870,Egg noodles dried
+egg-white,raw,1227,Egg white raw
+egg-yolk,raw,1226,Egg yolk raw
+elderberry,as-sold,562,Elderberries
+endive,as-sold,335,Endive
+fennel,as-sold,336,Fennel
+fig,as-sold,561,Fig
+flaxseed-oil,as-sold,3433,Flaxseed oil
+flounder,raw,1242,Flounder raw
+flour,as-sold,1941,Wheat flour
+freshwater-bream,raw,1200,Common bream raw
+fried-egg,as-sold,1233,Egg fried
+fructose,as-sold,1898,Fructose
+galia-melon,as-sold,2185,Galia melon
+garden-cress,as-sold,366,Garden cress
+garlic,as-sold,371,Garlic
+ginger,as-sold,2269,Ginger fresh
+gingerbread,as-sold,1624,Gingerbread
+glass-noodle,dried,819,Glass noodles dried
+glucose-powder,as-sold,1897,Glucose
+glucose-syrup,as-sold,6997,Glucose syrup
+golden-syrup,as-sold,1894,Golden syrup
+goose,raw,1158,Goose raw
+gooseberry,as-sold,566,Gooseberries
+grape,as-sold,587,Grapes
+grape-leaf,as-sold,7029,Grape leaves
+grapefruit,as-sold,521,Grapefruit
+grapeseed-oil,as-sold,33,Grapeseed oil
+green-bean,as-sold,331,Green beans
+green-bell-pepper,as-sold,350,Bell pepper green
+guacamole,as-sold,5759,Guacamole
+guava,as-sold,522,Guava
+haddock,raw,1237,Haddock raw
+hake,raw,1238,Hake raw
+ham-hock,raw,975,Pork knuckle raw
+hamburger-bun,as-sold,3818,Hamburger bun
+hard-boiled-egg,cooked,2205,Egg boiled
+hazelnut,as-sold,1558,Hazelnuts
+heavy-cream,as-sold,1715,Whipping cream 40% fat
+herring,raw,1241,Herring raw
+hoki,raw,4586,Hoki raw
+honey,as-sold,1896,Honey
+honeydew,as-sold,546,Honeydew melon
+horse-meat,raw,933,Horse meat raw
+horseradish,as-sold,291,Horseradish
+ice-cream,as-sold,1696,Ice cream 15% fat
+iceberg-lettuce,as-sold,340,Iceberg lettuce
+jasmine-rice,dried,2477,Rice Jasmine dry
+jerusalem-artichoke,as-sold,287,Jerusalem artichoke
+kale,as-sold,337,Kale
+ketchup,as-sold,1969,Tomato ketchup
+kidney-bean,dried,877,Kidney beans dried
+kohlrabi,as-sold,343,Kohlrabi
+kumquat,as-sold,568,Kumquat
+ladyfinger,as-sold,7175,Ladyfingers
+lamb-chop,raw,921,Lamb chops raw
+lamb-kidney,raw,1437,Lamb kidney raw
+lamb-liver,raw,1436,Lamb liver raw
+lamb-shank,raw,922,Lamb shank raw
+langoustine,cooked,1403,Norway lobster boiled
+leek,as-sold,354,Leek
+lemon,as-sold,559,Lemon
+lemon-juice,as-sold,645,Lemon juice freshly-squeezed
+lemon-zest,as-sold,602,Lemon zest
+lentil,dried,884,Lentils dried
+lettuce,as-sold,4946,Leaf lettuce
+lime,as-sold,572,Lime
+liquorice-candy,as-sold,7000,Liquorice candies
+lobster,cooked,1393,Lobster boiled
+lobster,tinned,1396,Lobster canned or boiled
+long-grain-rice,dried,2481,Rice long-grain dried uncooked
+lychee,as-sold,2569,Lychee
+macadamia,as-sold,7024,Macadamia nuts
+mackerel,raw,1260,Mackerel raw
+mango,as-sold,574,Mango
+margarine,as-sold,7165,Liquid margarine 70% fat
+marmalade,as-sold,1793,Orange marmalade
+mayonnaise,as-sold,50,Mayonnaise 80% fat
+meringue,as-sold,1626,Meringue
+mineral-water,as-sold,1951,Mineral water
+mint,as-sold,7194,Mint leaves
+mixed-fruit,as-sold,638,Fruit salad
+mixed-fruit,dried,612,Fruit dried
+mixed-nuts,as-sold,3140,Mixed nuts
+monkfish,raw,1282,Anglerfish raw
+mozzarella,as-sold,2255,Mozzarella cheese 18% fat
+mulberry,as-sold,7019,Mulberry
+mung-bean,dried,886,Mung beans dried
+mushroom,as-sold,333,Button mushroom
+napa-cabbage,as-sold,358,Napa cabbage
+nectarine,as-sold,576,Nectarine
+nutmeg,as-sold,6666,Nutmeg ground
+nutritional-yeast,as-sold,6998,Nutritional yeast
+oat-bran,as-sold,704,Oat bran
+olive-oil,as-sold,35,Olive oil
+onion,as-sold,344,Onion yellow
+orange,as-sold,551,Orange
+orange-zest,as-sold,598,Orange zest
+ostrich,raw,1176,Ostrich fillet raw
+oyster,as-sold,1386,Oyster
+oyster-mushroom,as-sold,7035,Oyster mushroom
+paneer,as-sold,7200,Paneer
+pangasius,raw,4226,Pangasius raw
+papaya,as-sold,577,Papaya
+papaya,dried,613,Papaya dried
+parsley,as-sold,352,Leaf parsley
+parsley-root,as-sold,296,Root parsley
+parsnip,as-sold,290,Parsnip
+passion-fruit,as-sold,579,Passion fruit
+pasta,dried,845,Pasta dried uncooked
+peach,as-sold,580,Peach
+peach,dried,608,Peach dried
+peanut,cooked,1561,Peanuts roasted
+peanut,dried,1560,Peanuts dried
+peanut-butter,as-sold,1559,Peanut butter
+peanut-sauce,as-sold,2073,Peanut sauce
+pear,as-sold,583,Pear
+perch,raw,1253,Perch raw
+pheasant,raw,1156,Pheasant raw
+pig-s-blood,raw,1423,Pork blood raw
+pike,raw,1262,Pike raw
+pike-perch,raw,1263,Pike-perch raw
+pine-nut,as-sold,3071,Pine nuts
+pineapple,as-sold,550,Pineapple
+pizza-base,cooked,6695,Pizza base cooked
+plaice,raw,1258,Plaice raw
+plum,as-sold,582,Plum
+polenta,as-sold,6872,Polenta
+pomegranate,as-sold,520,Pomegranate
+poppy-seed,as-sold,6160,Poppy seeds
+pork-belly,smoked,1011,Pork belly smoked
+pork-kidney,raw,1450,Pork kidney raw
+pork-liver,cooked,6008,Pork liver cooked
+pork-liver,raw,1449,Pork liver raw
+pork-neck,raw,978,Pork collar raw
+pork-shoulder,raw,969,Pork shoulder raw
+pork-tenderloin,cooked,6005,Pork tenderloin cooked
+pork-tenderloin,raw,970,Pork tenderloin raw
+pork-trotter,raw,973,Pork trotters raw
+potato,cooked,236,New potatoes unsalted boiled
+potato,raw,4512,New potatoes raw
+potato-chips,as-sold,1588,Potato crisps 25% fat
+potato-flour,as-sold,1946,Potato flour
+prickly-pear,as-sold,564,Prickly pear
+prune,dried,605,Prunes dried
+psyllium-husk,as-sold,6154,Psyllium husk
+pumpkin,as-sold,353,Pumpkin
+pumpkin-seed,as-sold,1571,Pumpkin seeds
+quark,as-sold,75,Quark 1% fat
+quince,as-sold,569,Quince
+quinoa,raw,7025,Quinoa uncooked
+quinoa-flour,as-sold,7026,Quinoa flour
+radish,as-sold,293,Radish
+raisin,as-sold,610,Raisins
+rapeseed-oil,as-sold,2189,Rapeseed oil
+raspberry,as-sold,523,Raspberries
+raspberry-jam,as-sold,1804,Raspberry jam
+red-bell-pepper,as-sold,351,Bell pepper red
+red-cabbage,as-sold,355,Red cabbage
+red-cabbage,cooked,453,Red cabbage cooked
+red-cabbage,tinned,500,Red cabbage canned
+red-currant,as-sold,585,Red currant
+red-onion,as-sold,4947,Onion red
+remoulade,as-sold,25,Rémoulade
+rhubarb,cooked,1729,Stewed rhubarb
+rice-noodle,dried,4447,Rice noodles dry
+romaine-lettuce,as-sold,2559,Romaine lettuce
+rutabaga,as-sold,288,Swede
+rutabaga,cooked,5862,Swede boiled
+safflower-oil,as-sold,37,Safflower oil
+saithe,raw,1202,Saithe raw
+salad-dressing,as-sold,26,Vinaigrette 45% fat
+savoy-cabbage,as-sold,357,Savoy cabbage
+sea-bass,cooked,4617,Sea bass grilled
+sea-bass,raw,4613,Sea bass raw
+sea-buckthorn,as-sold,4456,Sea Buckthorn
+semolina,as-sold,828,Semolina
+sesame-oil,as-sold,38,Sesame oil
+shiitake,as-sold,7034,Shiitake mushroom
+shortcrust-pastry,cooked,752,Pie crust baked
+shrimp,cooked,1395,Shrimp boiled
+single-cream,as-sold,1714,Coffee cream 12% fat
+sirloin,raw,946,Beef sirloin raw
+smoked-eel,smoked,1293,Eel fillet smoked
+smoked-fish,smoked,1340,Fish smoked
+smoked-mackerel,smoked,1289,Mackerel fillet smoked
+smoked-turkey,smoked,1191,Turkey smoked
+sour-cherry,as-sold,570,Sour cherries
+soy-sauce,as-sold,909,Soy sauce
+soybean,dried,887,Soy beans dried
+soybean-oil,as-sold,39,Soybean oil
+sparkling-water,as-sold,1949,Soda water
+spinach,raw,4941,Spinach raw
+squash,as-sold,362,Squash
+squid,raw,1384,Squid raw
+strawberry,as-sold,526,Strawberries
+strawberry-jam,as-sold,1801,Strawberry jam
+sugar,as-sold,1892,Sugar
+sunflower-oil,as-sold,40,Sunflower oil
+sunflower-seed,as-sold,1574,Sunflower seeds
+sushi-rice,cooked,6782,Sushi rice boiled
+sweet-and-sour-sauce,as-sold,1974,Sweet and sour sauce
+sweet-chili-sauce,as-sold,2007,Sweet chili sauce
+sweet-potato,cooked,3771,Sweet potato baked
+sweet-soy-sauce,as-sold,910,Soy sauce sweet
+sweetbread,raw,1439,Veal sweetbread raw
+teff-flour,as-sold,6869,Teff flour
+tempeh,as-sold,7027,Tempeh
+teriyaki-sauce,as-sold,2012,Teriyaki sauce
+tilapia,raw,2468,Tilapia raw
+tomato,as-sold,364,Tomato
+turbot,raw,1251,Turbot raw
+turkey,cooked,1178,Turkey boiled
+turkey,raw,1162,Turkey fillet raw
+turmeric,dried,7198,Turmeric dried
+turnip,as-sold,297,Turnip
+tzatziki,as-sold,2144,Tzatziki
+veal-shank,raw,940,Veal shank raw
+vegetable-oil,as-sold,3418,Cooking oil
+wafer,as-sold,1633,Wafers plain
+walnut,as-sold,1576,Walnuts
+water-chestnut,as-sold,4042,Water chestnut
+watercress,as-sold,367,Watercress
+watermelon,as-sold,549,Watermelon
+wax-bean,as-sold,368,Wax beans
+wheat-bran,as-sold,709,Wheat bran
+whey,as-sold,152,Whey liquid
+white-bean,dried,879,White beans dried
+white-cabbage,as-sold,370,White cabbage
+white-chocolate,as-sold,2051,White chocolate
+white-currant,as-sold,4589,White currant
+wild-boar,raw,5049,Wild boar fillet raw
+wild-rice,dried,817,Wild rice dried
+yellow-bell-pepper,as-sold,381,Bell pepper yellow
+yogurt,as-sold,6113,Yoghurt plain 10% fat

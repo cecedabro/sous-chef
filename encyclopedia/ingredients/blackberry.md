@@ -8,7 +8,7 @@ Species of plant. Latin: *Rubus fruticosus*. [Wikipedia](https://en.wikipedia.or
 
 ## What it weighs
 
-piece: about 6 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Blackberries, raw".
+piece: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Blackberries, raw"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Blackberries, raw").
 
 ## Diet
 
@@ -31,12 +31,27 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[blackcurrant](../ingredients/blackcurrant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[whipped cream](../ingredients/whipped-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+It’s best to buy fresh berries when they are in-season, as they are cheaper, riper, and more flavorful. Blackberries should be dry, firm, well-shaped, dark purple to black, and shiny—they will not ripen further after picking. Avoid purchasing berries with juice stains, which may be a sign that the berries are crushed and possibly moldy. Soft, watery fruit that means the berries are overripe; dehydrated, wrinkled fruit means the berries have been stored too long.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Blackberry), CC BY-SA 4.0.
+
+## Season
+
+Blackberries reach their peak in the summer, specifically July to August. In warmer climates, the season may start earlier and end later. For instance, the Californian blackberry season starts in May and ends in October.
+
+Superstition in the UK holds that blackberries should not be picked after September 15, as the devil has claimed them and left his mark on the leaves. There is some value behind this legend, since wetter and cooler weather often allows the fruit to become infected by various molds including *Botrytis*. These molds can give the berries an unpleasant flavor and toxicity.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Blackberry), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Blackberry, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 46 kcal |
 | Protein | 1.13 g |
 | Fat | 0.7 g |
 | Saturated fat | 0.07 g |
@@ -52,17 +67,27 @@ Blackberry, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 13 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.33 mg |
+| Vitamin B6 | 0.015 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 10.1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.28 mg |
 | Vitamin K1 | 14.1 µg |
-| Vitamin C | 10.1 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 0.33 mg |
-| Vitamin B6 | 0.015 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13029. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Blackberry, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[GBIF 2989764](https://www.gbif.org/species/2989764)
 
 ## Recipes (4)
 

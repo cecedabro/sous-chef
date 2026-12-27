@@ -25,12 +25,13 @@ Lamb, rack of, raw, lean and fat (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 283 kcal |
 | Protein | 17.3 g |
 | Fat | 23.8 g |
 | Saturated fat | 11.5 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Sodium | 61 mg |
+| Salt | below 0.1525 g |
 | Calcium | 12 mg |
 | Iron | 1 mg |
 | Magnesium | 18 mg |
@@ -39,15 +40,15 @@ Lamb, rack of, raw, lean and fat (raw; same food).
 | Iodine | 8 µg |
 | Selenium | 3 µg |
 | Vitamin A | 13 µg |
+| Vitamin B1 (thiamin) | 0.16 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 5.4 mg |
+| Vitamin B6 | 0.37 mg |
+| Folate (vitamin B11) | 12 µg |
+| Vitamin B12 | 2 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.3 µg |
 | Vitamin E | 0.06 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.16 mg |
-| Vitamin B2 | 0.16 mg |
-| Vitamin B3 | 5.4 mg |
-| Vitamin B6 | 0.37 mg |
-| Folate (B9) | 12 µg |
-| Vitamin B12 | 2 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-166. A nutrient that is not listed is not known.
 

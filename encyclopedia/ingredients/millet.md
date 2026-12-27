@@ -6,6 +6,10 @@
 
 Group of small-seeded grasses. [Wikipedia](https://en.wikipedia.org/wiki/Millet) · [Nederlands](https://nl.wikipedia.org/wiki/Gierst) · [Wikidata Q259438](https://www.wikidata.org/wiki/Q259438)
 
+## What it weighs
+
+decilitre: about 84.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Millet, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -23,36 +27,53 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[buckwheat flour](../ingredients/buckwheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pumpkin seed](../ingredients/pumpkin-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+Millet may be sold as whole grains, cracked grains, or meal/flour. The whole millet grains store extremely well, with excellent pest resistance. Once ground, the flour goes rancid relatively quickly due to oils present in the whole-grain flour. Storing millet flour in the fridge extends its lifetime.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Millet), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
-Millet, cooked, no added salt (cooked; same food).
+Millet, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 3.51 g |
-| Fat | 1 g |
-| Saturated fat | 0.17 g |
-| Carbohydrate | 22.4 g |
-| Sugars | 0.13 g |
-| Fibre | 1.3 g |
-| Salt | 0.005 g |
-| Calcium | 3 mg |
-| Iron | 0.63 mg |
-| Magnesium | 44 mg |
-| Potassium | 62 mg |
-| Zinc | 0.91 mg |
-| Vitamin A | 0.17 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.02 mg |
-| Vitamin K1 | 0.3 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.11 mg |
-| Vitamin B2 | 0.082 mg |
-| Vitamin B3 | 1.33 mg |
-| Vitamin B6 | 0.11 mg |
+| Energy | 378 kcal |
+| Protein | 11.02 g |
+| Fat | 4.22 g |
+| Saturated fat | 0.723 g |
+| Carbohydrate | below 64.35 g |
+| Fibre | 8.5 g |
+| Salt | below 0.0125 g |
+| Calcium | 8 mg |
+| Iron | 3.01 mg |
+| Magnesium | 114 mg |
+| Potassium | 195 mg |
+| Zinc | 1.68 mg |
+| Selenium | 2.7 µg |
+| Vitamin B1 (thiamin) | 0.421 mg |
+| Vitamin B2 (riboflavin) | 0.29 mg |
+| Vitamin B3 (niacin) | 4.72 mg |
+| Vitamin B6 | 0.384 mg |
+| Folate (vitamin B11) | 85 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.05 mg |
+| Vitamin K1 | 0.9 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9331. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169702. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Millet, cooked, unsalted"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/millet-plant](https://www.britannica.com/plant/millet-plant)
 
 ## Recipes (2)
 

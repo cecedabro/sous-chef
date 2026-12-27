@@ -20,6 +20,7 @@ Asiago cheese, from cow's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 356 kcal |
 | Protein | 32.1 g |
 | Fat | 25.6 g |
 | Saturated fat | 15.9 g |
@@ -32,16 +33,22 @@ Asiago cheese, from cow's milk (as-sold; same food).
 | Potassium | 97 mg |
 | Zinc | 2.2 mg |
 | Vitamin A | 188 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.35 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.09 mg |
+| Folate (vitamin B11) | 40 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.19 µg |
 | Vitamin E | 0.48 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.35 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.09 mg |
-| Folate (B9) | 40 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12761. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Asiago cheese, from cow's milk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

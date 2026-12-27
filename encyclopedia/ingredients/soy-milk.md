@@ -6,6 +6,10 @@
 
 Beverage made from soybeans. [Wikipedia](https://en.wikipedia.org/wiki/Soy_milk) · [Nederlands](https://nl.wikipedia.org/wiki/Sojamelk) · [Wikidata Q192199](https://www.wikidata.org/wiki/Q192199)
 
+## What it weighs
+
+decilitre: about 102.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Soymilk, original and vanilla, unfortified").
+
 ## Safety
 
 - allergen: contains soy
@@ -34,7 +38,41 @@ Beverage made from soybeans. [Wikipedia](https://en.wikipedia.org/wiki/Soy_milk)
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Soymilk, original and vanilla, unfortified (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 54 kcal |
+| Protein | 3.27 g |
+| Fat | 1.75 g |
+| Saturated fat | 0.205 g |
+| Carbohydrate | below 5.68 g |
+| Sugars | 3.99 g |
+| Fibre | 0.6 g |
+| Salt | below 0.1275 g |
+| Calcium | 25 mg |
+| Iron | 0.64 mg |
+| Magnesium | 25 mg |
+| Potassium | 118 mg |
+| Zinc | 0.12 mg |
+| Selenium | 4.8 µg |
+| Vitamin A | below 0.3 µg |
+| Vitamin B1 (thiamin) | 0.06 mg |
+| Vitamin B2 (riboflavin) | 0.069 mg |
+| Vitamin B3 (niacin) | 0.513 mg |
+| Vitamin B6 | 0.077 mg |
+| Folate (vitamin B11) | 18 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.11 mg |
+| Vitamin K1 | 3 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172446. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/soybean-milk](https://www.britannica.com/topic/soybean-milk) · [FoodOn 03305289](http://purl.obolibrary.org/obo/FOODON_03305289)
 
 ## Recipes (13)
 

@@ -8,7 +8,7 @@ Species of plant. Latin: *Piper nigrum*. [Wikipedia](https://en.wikipedia.org/wi
 
 ## What it weighs
 
-teaspoon: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pepper, black".
+teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pepper, black"); decilitre ground: about 46.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, pepper, black"); decilitre whole: about 58.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, pepper, black").
 
 ## Diet
 
@@ -57,6 +57,7 @@ Pepper, black (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 277 kcal |
 | Protein | 10.4 g |
 | Fat | 3.3 g |
 | Saturated fat | 1.4 g |
@@ -72,17 +73,27 @@ Pepper, black (as-sold; same food).
 | Iodine | 0.5 µg |
 | Selenium | 5 µg |
 | Vitamin A | 51 µg |
+| Vitamin B1 (thiamin) | 0.11 mg |
+| Vitamin B2 (riboflavin) | 0.18 mg |
+| Vitamin B3 (niacin) | 1.1 mg |
+| Vitamin B6 | 0.29 mg |
+| Folate (vitamin B11) | 17 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.11 mg |
-| Vitamin B2 | 0.18 mg |
-| Vitamin B3 | 1.1 mg |
-| Vitamin B6 | 0.29 mg |
-| Folate (B9) | 17 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 12.111. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Black pepper, powder"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/black-pepper-plant](https://www.britannica.com/plant/black-pepper-plant) · [GBIF 3086357](https://www.gbif.org/species/3086357) · [NCBI taxonomy 13216](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=13216) · [World Flora Online wfo-0000486494](https://www.worldfloraonline.org/taxon/wfo-0000486494)
 
 ## Recipes (1131)
 

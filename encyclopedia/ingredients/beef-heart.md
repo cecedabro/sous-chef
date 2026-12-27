@@ -21,6 +21,7 @@ Heart, beef, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 103 kcal |
 | Protein | 18.5 g |
 | Fat | 2.95 g |
 | Saturated fat | 0.74 g |
@@ -36,18 +37,24 @@ Heart, beef, raw (raw; same food).
 | Iodine | 1.9 µg |
 | Selenium | 23.5 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.24 mg |
+| Vitamin B2 (riboflavin) | 0.91 mg |
+| Vitamin B3 (niacin) | 6.78 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 8.44 µg |
+| Vitamin C | 2 mg |
 | Vitamin D | 0.93 µg |
 | Vitamin E | 0.22 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 2 mg |
-| Vitamin B1 | 0.24 mg |
-| Vitamin B2 | 0.91 mg |
-| Vitamin B3 | 6.78 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 3 µg |
-| Vitamin B12 | 8.44 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40052. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 22.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Heart, beef, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

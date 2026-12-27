@@ -22,6 +22,7 @@ Beef, short ribs, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 287 kcal |
 | Protein | 18.4 g |
 | Fat | 23.7 g |
 | Saturated fat | 10.6 g |
@@ -35,15 +36,21 @@ Beef, short ribs, raw (raw; same food).
 | Potassium | 232 mg |
 | Zinc | 3.08 mg |
 | Selenium | 6.68 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.071 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 3.72 mg |
+| Vitamin B1 (thiamin) | 0.071 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 3.72 mg |
 | Vitamin B6 | 0.25 mg |
-| Folate (B9) | 5 µg |
+| Folate (vitamin B11) | 5 µg |
 | Vitamin B12 | 2.57 µg |
+| Vitamin C | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6122. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 29.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beef, short ribs, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

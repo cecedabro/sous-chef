@@ -8,7 +8,7 @@ Genus of plants. Latin: *Sambucus*. [Wikipedia](https://en.wikipedia.org/wiki/Sa
 
 ## What it weighs
 
-decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Elderberries, raw".
+decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Elderberries, raw").
 
 ## Diet
 
@@ -44,16 +44,26 @@ Elderberry, berries, raw (raw; same food).
 | Zinc | 0.11 mg |
 | Iodine | 2.5 µg |
 | Selenium | 0.6 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 1 mg |
-| Vitamin C | 36 mg |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 0.5 mg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
 | Vitamin B6 | 0.23 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 36 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13126. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Elderberry, berries, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/elder-plant](https://www.britannica.com/plant/elder-plant) · [GBIF 2888721](https://www.gbif.org/species/2888721) · [NCBI taxonomy 4201](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4201) · [World Flora Online wfo-4000033909](https://www.worldfloraonline.org/taxon/wfo-4000033909)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

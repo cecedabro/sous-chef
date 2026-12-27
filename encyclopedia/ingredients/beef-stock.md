@@ -6,6 +6,10 @@
 
 Broth made from cooking beef and beef bones. [Wikidata Q96362190](https://www.wikidata.org/wiki/Q96362190)
 
+## What it weighs
+
+decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Soup, stock, beef, home-prepared").
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -58,6 +62,7 @@ Broth or stock, beef, dehydrated and reconstituted (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 6.14 kcal |
 | Protein | 0.85 g |
 | Fat | 0.15 g |
 | Saturated fat | 0.057 g |
@@ -72,18 +77,24 @@ Broth or stock, beef, dehydrated and reconstituted (as-sold; same food).
 | Zinc | 0.048 mg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.0029 mg |
+| Vitamin B2 (riboflavin) | 0.017 mg |
+| Vitamin B3 (niacin) | 0.63 mg |
+| Vitamin B6 | 0.0088 mg |
+| Folate (vitamin B11) | 1.75 µg |
+| Vitamin B12 | 0.065 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.01 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.0029 mg |
-| Vitamin B2 | 0.017 mg |
-| Vitamin B3 | 0.63 mg |
-| Vitamin B6 | 0.0088 mg |
-| Folate (B9) | 1.75 µg |
-| Vitamin B12 | 0.065 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25930. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Broth, stock or bouillon, beef, reconstituted with water at consumer"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (53)
 

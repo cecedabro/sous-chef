@@ -23,6 +23,7 @@ Plaice, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 91 kcal |
 | Protein | 16.8 g |
 | Fat | 2.6 g |
 | Saturated fat | 0.5 g |
@@ -38,17 +39,23 @@ Plaice, raw (raw; same food).
 | Iodine | 14 µg |
 | Selenium | 30 µg |
 | Vitamin A | 12 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 3.1 mg |
+| Vitamin B6 | 0.21 mg |
+| Folate (vitamin B11) | 10 µg |
+| Vitamin B12 | 1.2 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 6 µg |
 | Vitamin E | 1.2 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.1 mg |
-| Vitamin B3 | 3.1 mg |
-| Vitamin B6 | 0.21 mg |
-| Folate (B9) | 10 µg |
-| Vitamin B12 | 1.2 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.005. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 4.7 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Plaice, fillet"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

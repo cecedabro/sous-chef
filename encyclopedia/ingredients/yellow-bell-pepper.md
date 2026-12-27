@@ -2,6 +2,10 @@
 
 *gele paprika*, vegetable. Family: yellow bell pepper → bell pepper.
 
+## What it weighs
+
+decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw"); decilitre sliced: about 38.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw"); decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw"); piece small: about 74 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -20,6 +24,7 @@ Sweet pepper, yellow, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 29.4 kcal |
 | Protein | 0.94 g |
 | Fat | 0.3 g |
 | Saturated fat | 0.11 g |
@@ -35,17 +40,23 @@ Sweet pepper, yellow, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 53.5 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 0.28 mg |
+| Vitamin B6 | 0.079 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 121 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.76 mg |
 | Vitamin K1 | 1.18 µg |
-| Vitamin C | 121 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 0.28 mg |
-| Vitamin B6 | 0.079 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20168. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sweet pepper, yellow, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (5)
 

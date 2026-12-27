@@ -23,6 +23,7 @@ Turbot, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 85.5 kcal |
 | Protein | 17.9 g |
 | Fat | 1.55 g |
 | Saturated fat | 0.19 g |
@@ -35,16 +36,26 @@ Turbot, raw (raw; same food).
 | Magnesium | 23 mg |
 | Potassium | 415 mg |
 | Iodine | 35 µg |
-| Vitamin K1 | 0 µg |
-| Vitamin C | 1.7 mg |
-| Vitamin B1 | 0.043 mg |
-| Vitamin B2 | 0.085 mg |
-| Vitamin B3 | 3.6 mg |
+| Vitamin B1 (thiamin) | 0.043 mg |
+| Vitamin B2 (riboflavin) | 0.085 mg |
+| Vitamin B3 (niacin) | 3.6 mg |
 | Vitamin B6 | 0.15 mg |
-| Folate (B9) | 16 µg |
+| Folate (vitamin B11) | 16 µg |
 | Vitamin B12 | 1.05 µg |
+| Vitamin C | 1.7 mg |
+| Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26174. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 12.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Turbot, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[GBIF 2409418](https://www.gbif.org/species/2409418) · [NCBI taxonomy 52904](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=52904)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

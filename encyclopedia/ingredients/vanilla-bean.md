@@ -2,6 +2,10 @@
 
 *vanillestokje*, spice. 
 
+## What it is
+
+Seed pod of Vanilla planifolia. [Wikidata Q12008959](https://www.wikidata.org/wiki/Q12008959)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -31,12 +35,12 @@ Vanilla, pod (dried; same food).
 |---|---|
 | Salt | 0 g |
 | Iron | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
 | Vitamin B6 | 0 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11057. A nutrient that is not listed is not known.
 

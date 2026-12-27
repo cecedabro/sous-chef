@@ -33,6 +33,7 @@ Guacamole, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 191 kcal |
 | Protein | 1.82 g |
 | Fat | 17.2 g |
 | Saturated fat | 3.73 g |
@@ -48,16 +49,26 @@ Guacamole, prepacked (as-sold; same food).
 | Iodine | 20 µg |
 | Selenium | below 5 µg |
 | Vitamin A | 9.33 µg |
+| Vitamin B1 (thiamin) | 0.094 mg |
+| Vitamin B2 (riboflavin) | 0.089 mg |
+| Vitamin B3 (niacin) | 1.45 mg |
+| Vitamin B6 | 0.36 mg |
+| Folate (vitamin B11) | 60.3 µg |
+| Vitamin C | 359 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 2.4 mg |
-| Vitamin C | 359 mg |
-| Vitamin B1 | 0.094 mg |
-| Vitamin B2 | 0.089 mg |
-| Vitamin B3 | 1.45 mg |
-| Vitamin B6 | 0.36 mg |
-| Folate (B9) | 60.3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25620. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Guacamole, prepacked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/guacamole](https://www.britannica.com/topic/guacamole)
 
 ## Recipes (4)
 

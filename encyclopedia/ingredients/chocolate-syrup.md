@@ -8,7 +8,7 @@ Chocolate-flavored condiment. [Wikipedia](https://en.wikipedia.org/wiki/Chocolat
 
 ## What it weighs
 
-tablespoon: about 17 g, decilitre: about 130 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sauce, chocolate, industrially made".
+tablespoon: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sauce, chocolate, industrially made"); decilitre: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sauce, chocolate, industrially made").
 
 ## Diet
 
@@ -41,6 +41,7 @@ Chocolate sauce, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 308 kcal |
 | Protein | 2.16 g |
 | Fat | 5.1 g |
 | Saturated fat | 2.37 g |
@@ -56,17 +57,23 @@ Chocolate sauce, prepacked (as-sold; same food).
 | Iodine | below 2.5 µg |
 | Selenium | below 2 µg |
 | Vitamin A | 9.25 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 2.35 mg |
+| Vitamin B6 | 0.07 mg |
+| Vitamin B12 | below 0.1 µg |
+| Vitamin C | below 2 mg |
 | Vitamin D | trace |
 | Vitamin E | below 0.1 mg |
 | Vitamin K1 | 1 µg |
-| Vitamin C | below 2 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 2.35 mg |
-| Vitamin B6 | 0.07 mg |
-| Vitamin B12 | below 0.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11300. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Chocolate sauce"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (8)
 

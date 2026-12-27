@@ -8,7 +8,7 @@ Variety of long-grain rice. [Wikipedia](https://en.wikipedia.org/wiki/Basmati) Â
 
 ## What it weighs
 
-decilitre: about 80 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Rice, Basmati, uncooked".
+decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rice, Basmati, uncooked").
 
 ## Diet
 
@@ -51,6 +51,7 @@ Rice, basmati, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 351 kcal |
 | Protein | 7.08 g |
 | Fat | 0.63 g |
 | Saturated fat | 0.18 g |
@@ -60,6 +61,12 @@ Rice, basmati, raw (raw; same food).
 | Salt | 0.032 g |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9119. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Basmati rice, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (18)
 

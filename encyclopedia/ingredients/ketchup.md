@@ -8,7 +8,7 @@ Table condiment usually made of tomatoes. [Wikipedia](https://en.wikipedia.org/w
 
 ## What it weighs
 
-decilitre: about 110 g, tablespoon: about 20 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tomato ketchup".
+decilitre: about 110 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato ketchup"); tablespoon: about 20 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato ketchup").
 
 ## Diet
 
@@ -62,6 +62,12 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - [carrot](../ingredients/carrot.md) + [ketchup](../ingredients/ketchup.md) + [worcestershire sauce](../ingredients/worcestershire-sauce.md): 3 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [ketchup](../ingredients/ketchup.md) + [worcestershire sauce](../ingredients/worcestershire-sauce.md): 3 recipes
 
+## Choosing and keeping
+
+Commercial tomato ketchup is very stable, keeping in the fridge for many months after opening. It typically does not go rancid or moldy, but it does lose quality over time.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ketchup), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 15 of 492 recipes
@@ -72,6 +78,7 @@ Ketchup, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 108 kcal |
 | Protein | 1.23 g |
 | Fat | 0.16 g |
 | Saturated fat | 0.035 g |
@@ -87,18 +94,29 @@ Ketchup, prepacked (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | below 10 µg |
 | Vitamin A | 46.7 µg |
+| Vitamin B1 (thiamin) | 0.24 mg |
+| Vitamin B2 (riboflavin) | 0.078 mg |
+| Vitamin B3 (niacin) | 1.27 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 6.67 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 10.2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.48 mg |
 | Vitamin K1 | 2.8 µg |
-| Vitamin C | 10.2 mg |
-| Vitamin B1 | 0.24 mg |
-| Vitamin B2 | 0.078 mg |
-| Vitamin B3 | 1.27 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 6.67 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11008. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.1 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Ketchup tomato"
+- 1.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Ketchup"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_11963](http://aims.fao.org/aos/agrovoc/c_11963) · [Britannica topic/ketchup](https://www.britannica.com/topic/ketchup)
 
 ## Recipes (47)
 

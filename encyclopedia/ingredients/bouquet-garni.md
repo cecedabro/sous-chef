@@ -39,6 +39,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/bouquet-garni](https://www.britannica.com/topic/bouquet-garni)
+
 ## Recipes (7)
 
 - [Espagnole Sauce (Escoffier)](../../catalogue/recipes/e/espagnole-sauce-escoffier.md)

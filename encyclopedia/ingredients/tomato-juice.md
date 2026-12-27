@@ -8,7 +8,7 @@ Beverage made from tomatoes. [Wikipedia](https://en.wikipedia.org/wiki/Tomato_ju
 
 ## What it weighs
 
-decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tomato juice".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato juice").
 
 ## Diet
 
@@ -41,6 +41,7 @@ Tomato juice (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 14 kcal |
 | Protein | 0.8 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -56,15 +57,15 @@ Tomato juice (as-sold; same food).
 | Iodine | 1 µg |
 | Selenium | 1 µg |
 | Vitamin A | 32 µg |
+| Vitamin B1 (thiamin) | 0.1 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 0.6 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 20 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 8 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.3 mg |
-| Vitamin C | 8 mg |
-| Vitamin B1 | 0.1 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 0.6 mg |
-| Vitamin B6 | 0.07 mg |
-| Folate (B9) | 20 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.071. A nutrient that is not listed is not known.
 

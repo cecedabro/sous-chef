@@ -6,6 +6,10 @@
 
 Soft, mild-tasting cheese with a high fat content. [Wikipedia](https://en.wikipedia.org/wiki/Cream_cheese) · [Nederlands](https://nl.wikipedia.org/wiki/Roomkaas) · [Wikidata Q426337](https://www.wikidata.org/wiki/Q426337)
 
+## What it weighs
+
+decilitre: about 98 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, cream").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -49,6 +53,12 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 - **[milk chocolate](../ingredients/milk-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
+## Choosing and keeping
+
+Make sure to select the variety of cream cheese called for by your recipe, as slight differences can impact the result. As a fresh cheese, cream cheese is perishable and should be stored in the fridge for a few weeks. Discard if you see any pink or greenish-grey mold spots. Because it will absorb odors, make sure to keep it well wrapped.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cream_Cheese), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 14 of 492 recipes
@@ -59,6 +69,7 @@ Cream cheese, plain (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 278 kcal |
 | Protein | 6 g |
 | Fat | 27 g |
 | Saturated fat | 17.1 g |
@@ -74,17 +85,21 @@ Cream cheese, plain (as-sold; same food).
 | Iodine | 26 µg |
 | Selenium | 8 µg |
 | Vitamin A | 270 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.19 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0.03 mg |
+| Folate (vitamin B11) | 15 µg |
+| Vitamin B12 | 0.3 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.7 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.19 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0.03 mg |
-| Folate (B9) | 15 µg |
-| Vitamin B12 | 0.3 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 01.150. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[AGROVOC c_10155](http://aims.fao.org/aos/agrovoc/c_10155) · [Britannica topic/cream-cheese](https://www.britannica.com/topic/cream-cheese)
 
 ## Recipes (57)
 

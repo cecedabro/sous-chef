@@ -16,5 +16,9 @@ Subspecies of beet. Latin: *Beta vulgaris subsp. maritima*. [Wikipedia](https://
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 7657202](https://www.gbif.org/species/7657202) · [NCBI taxonomy 350892](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=350892)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

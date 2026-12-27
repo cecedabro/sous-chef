@@ -2,9 +2,13 @@
 
 *slagroom geklopt*, dairy and egg. 
 
+## What it is
+
+Dairy product. [Wikipedia](https://en.wikipedia.org/wiki/Whipped_cream) · [Nederlands](https://nl.wikipedia.org/wiki/Slagroom) · [Wikidata Q625957](https://www.wikidata.org/wiki/Q625957)
+
 ## What it weighs
 
-tablespoon: about 3 g, decilitre: about 25 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cream, whipped, canned".
+tablespoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cream, whipped, canned"); decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cream, whipped, canned").
 
 ## Diet
 
@@ -41,12 +45,19 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 - **[almond](../ingredients/almond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[blackberry](../ingredients/blackberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+Whipped cream must be stored in the fridge in order to keep its structure. If it has been significantly stabilized, the whipped cream can be kept at room temperature for a longer period without negative effects.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Whipped_Cream), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Cream, whipped, canned (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 325 kcal |
 | Protein | 2 g |
 | Fat | 33 g |
 | Saturated fat | 20.9 g |
@@ -62,17 +73,23 @@ Cream, whipped, canned (as-sold; same food).
 | Iodine | 12 µg |
 | Selenium | 1 µg |
 | Vitamin A | 164 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.14 mg |
+| Vitamin B3 (niacin) | 0.01 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 0.2 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.8 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.14 mg |
-| Vitamin B3 | 0.01 mg |
-| Vitamin B6 | 0.02 mg |
-| Folate (B9) | 4 µg |
-| Vitamin B12 | 0.2 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 01.225. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.1 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Cream, whipped"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (22)
 

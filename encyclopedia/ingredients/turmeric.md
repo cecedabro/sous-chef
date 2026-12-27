@@ -8,7 +8,7 @@ Plant used as spice. Latin: *Curcuma longa*. [Wikipedia](https://en.wikipedia.or
 
 ## What it weighs
 
-teaspoon: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Turmeric, ground".
+teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Turmeric, ground"); decilitre: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, turmeric, ground").
 
 ## Diet
 
@@ -66,6 +66,7 @@ Turmeric, ground (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 291 kcal |
 | Protein | 9.7 g |
 | Fat | 3.3 g |
 | Saturated fat | 1.8 g |
@@ -81,17 +82,27 @@ Turmeric, ground (as-sold; same food).
 | Iodine | 0.5 µg |
 | Selenium | 6 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.06 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 1.4 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 20 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 4.4 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.06 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 1.4 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 20 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.153. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Turmeric, powder"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_2034](http://aims.fao.org/aos/agrovoc/c_2034) · [Britannica plant/turmeric](https://www.britannica.com/plant/turmeric) · [GBIF 2757624](https://www.gbif.org/species/2757624) · [NCBI taxonomy 136217](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=136217) · [World Flora Online wfo-0000365771](https://www.worldfloraonline.org/taxon/wfo-0000365771)
 
 ## Recipes (137)
 

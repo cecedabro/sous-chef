@@ -6,6 +6,10 @@
 
 Cultivar of the onion with purplish-red skin and white flesh tinged with red. [Wikipedia](https://en.wikipedia.org/wiki/Red_onion) · [Wikidata Q622350](https://www.wikidata.org/wiki/Q622350)
 
+## What it weighs
+
+decilitre chopped: about 67.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Onions, raw"); decilitre sliced: about 48.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Onions, raw"); piece large: about 150 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Onions, raw"); piece small: about 70 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Onions, raw"); piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Onion, Norwegian, raw"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Onion, Norwegian, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -50,6 +54,7 @@ Red onion, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 35 kcal |
 | Protein | 1.31 g |
 | Fat | 0.4 g |
 | Saturated fat | 0.14 g |
@@ -65,13 +70,13 @@ Red onion, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0.029 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 0.18 mg |
+| Vitamin B6 | 0.049 mg |
+| Vitamin C | 4.09 mg |
 | Vitamin E | 0.12 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 4.09 mg |
-| Vitamin B1 | 0.029 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 0.18 mg |
-| Vitamin B6 | 0.049 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20238. A nutrient that is not listed is not known.
 

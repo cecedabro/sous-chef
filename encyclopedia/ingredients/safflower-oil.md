@@ -6,6 +6,10 @@
 
 Vegetable oil made of the seeds of the safflower plant. [Nederlands](https://nl.wikipedia.org/wiki/Saffloerolie) · [Wikidata Q441113](https://www.wikidata.org/wiki/Q441113)
 
+## What it weighs
+
+decilitre: about 92 g ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), "Safflower oil").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -21,12 +25,13 @@ Oil, safflower (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 899 kcal |
 | Protein | trace |
 | Fat | 99.9 g |
 | Saturated fat | 9.7 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Sodium | trace |
+| Salt | below 0 g |
 | Calcium | trace |
 | Iron | trace |
 | Magnesium | trace |
@@ -35,18 +40,22 @@ Oil, safflower (as-sold; same food).
 | Iodine | trace |
 | Selenium | trace |
 | Vitamin A | trace |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | trace |
+| Vitamin B6 | trace |
+| Folate (vitamin B11) | trace |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 40.68 mg |
 | Vitamin K1 | 3.4 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | trace |
-| Vitamin B2 | trace |
-| Vitamin B3 | trace |
-| Vitamin B6 | trace |
-| Folate (B9) | trace |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-042. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[AGROVOC c_25502](http://aims.fao.org/aos/agrovoc/c_25502) · [Britannica topic/safflower-oil](https://www.britannica.com/topic/safflower-oil)
 
 ## Recipes (3)
 

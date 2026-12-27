@@ -8,7 +8,7 @@ Species of flowering plant. Latin: *Origanum vulgare*. [Wikipedia](https://en.wi
 
 ## What it weighs
 
-teaspoon: about 1 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Oregano, dried".
+teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oregano, dried"); decilitre ground: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, oregano, dried").
 
 ## Diet
 
@@ -66,7 +66,7 @@ Oregano, fresh (raw; same food).
 | Saturated fat | 0.23 g |
 | Sugars | 0.8 g |
 | Fibre | 8.6 g |
-| Sodium | 5 mg |
+| Salt | below 0.0125 g |
 | Calcium | 323 mg |
 | Iron | 7.43 mg |
 | Magnesium | 55 mg |
@@ -74,16 +74,26 @@ Oregano, fresh (raw; same food).
 | Zinc | 0.5 mg |
 | Selenium | 1 µg |
 | Vitamin A | 34 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 45 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 0.9 mg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 0.9 mg |
 | Vitamin B6 | 0.21 mg |
-| Folate (B9) | 48 µg |
+| Folate (vitamin B11) | 48 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 45 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-891. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Oregano, dried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/oregano](https://www.britannica.com/plant/oregano) · [GBIF 2926612](https://www.gbif.org/species/2926612) · [NCBI taxonomy 39352](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39352) · [Plants For A Future Origanum vulgare](https://pfaf.org/user/Plant.aspx?LatinName=Origanum%20vulgare) · [World Flora Online wfo-0000260765](https://www.worldfloraonline.org/taxon/wfo-0000260765)
 
 ## Recipes (101)
 

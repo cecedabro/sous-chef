@@ -8,7 +8,7 @@ Milk with lactose removed. [Wikipedia](https://en.wikipedia.org/wiki/Lactose-fre
 
 ## What it weighs
 
-decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Milk, whole, 3,5 % fat, lactose free".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Milk, whole, 3,5 % fat, lactose free").
 
 ## Safety
 
@@ -20,6 +20,7 @@ Milk, whole, 3,5 % fat, lactose free (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 60 kcal |
 | Protein | 4 g |
 | Fat | 3.5 g |
 | Saturated fat | 2.2 g |
@@ -34,15 +35,15 @@ Milk, whole, 3,5 % fat, lactose free (as-sold; same food).
 | Zinc | 0.3 mg |
 | Iodine | 14 µg |
 | Selenium | 2 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.03 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 0.5 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.03 mg |
-| Folate (B9) | 5 µg |
-| Vitamin B12 | 0.5 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 01.272. A nutrient that is not listed is not known.
 

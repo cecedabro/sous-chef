@@ -17,6 +17,7 @@ Liver, duck, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 131 kcal |
 | Protein | 18.7 g |
 | Fat | 4.64 g |
 | Saturated fat | 1.44 g |
@@ -29,15 +30,21 @@ Liver, duck, raw (raw; same food).
 | Potassium | 230 mg |
 | Zinc | 3.07 mg |
 | Selenium | 124 µg |
-| Vitamin C | 4.5 mg |
-| Vitamin B1 | 0.56 mg |
-| Vitamin B2 | 0.89 mg |
-| Vitamin B3 | 6.5 mg |
+| Vitamin B1 (thiamin) | 0.56 mg |
+| Vitamin B2 (riboflavin) | 0.89 mg |
+| Vitamin B3 (niacin) | 6.5 mg |
 | Vitamin B6 | 0.76 mg |
-| Folate (B9) | 738 µg |
+| Folate (vitamin B11) | 738 µg |
 | Vitamin B12 | 54 µg |
+| Vitamin C | 4.5 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40121. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 24.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Liver, duck, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

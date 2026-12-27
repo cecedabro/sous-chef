@@ -8,7 +8,7 @@ Flour prepared from dried and ground barley. [Wikipedia](https://en.wikipedia.or
 
 ## What it weighs
 
-decilitre: about 60 g, tablespoon: about 9 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Barley flour".
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Barley flour"); tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Barley flour").
 
 ## Diet
 
@@ -34,6 +34,7 @@ Barley flour (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 337 kcal |
 | Protein | 10.5 g |
 | Fat | 1.6 g |
 | Saturated fat | 0.34 g |
@@ -49,17 +50,27 @@ Barley flour (as-sold; same food).
 | Iodine | 5 µg |
 | Selenium | 1 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.37 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 6.27 mg |
+| Vitamin B6 | 0.4 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.57 mg |
 | Vitamin K1 | 2.2 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.37 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 6.27 mg |
-| Vitamin B6 | 0.4 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9550. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Barley flour"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_03961d6f](http://aims.fao.org/aos/agrovoc/c_03961d6f)
 
 ## Recipes (2)
 

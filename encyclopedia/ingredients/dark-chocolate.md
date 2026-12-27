@@ -54,6 +54,7 @@ Dark chocolate, 70% cocoa, bar (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 591 kcal |
 | Protein | 10.4 g |
 | Fat | 46.3 g |
 | Saturated fat | 28.7 g |
@@ -69,18 +70,24 @@ Dark chocolate, 70% cocoa, bar (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 10.7 µg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 0.49 mg |
+| Vitamin B6 | below 0.01 mg |
+| Folate (vitamin B11) | 52 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | 2.16 µg |
 | Vitamin E | 0.67 mg |
 | Vitamin K1 | 7.39 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 0.49 mg |
-| Vitamin B6 | below 0.01 mg |
-| Folate (B9) | 52 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31074. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 19.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Dark chocolate bar, more than 70% cocoa"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (21)
 

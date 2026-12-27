@@ -2,6 +2,10 @@
 
 *gerookte tofoe*, plant protein and pulse. Family: smoked tofu → tofu.
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tofu").
+
 ## Safety
 
 - allergen: contains soy
@@ -12,6 +16,7 @@ Tofu, smoked, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 164 kcal |
 | Protein | 14.9 g |
 | Fat | 9.5 g |
 | Saturated fat | 1.53 g |
@@ -25,18 +30,24 @@ Tofu, smoked, prepacked (as-sold; same food).
 | Potassium | 190 mg |
 | Zinc | 1.4 mg |
 | Selenium | below 20 µg |
+| Vitamin B1 (thiamin) | 0.026 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 0.11 mg |
+| Vitamin B6 | 0.044 mg |
+| Folate (vitamin B11) | 16.4 µg |
+| Vitamin B12 | 0.019 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 0.61 mg |
 | Vitamin K1 | 13 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.026 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 0.11 mg |
-| Vitamin B6 | 0.044 mg |
-| Folate (B9) | 16.4 µg |
-| Vitamin B12 | 0.019 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20912. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tofu, smoked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

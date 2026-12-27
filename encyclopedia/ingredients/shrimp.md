@@ -6,6 +6,10 @@
 
 Decapod crustaceans. [Wikipedia](https://en.wikipedia.org/wiki/Shrimp) · [Wikidata Q1517781](https://www.wikidata.org/wiki/Q1517781)
 
+## What it weighs
+
+decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shrimps, in brine, drained").
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -62,6 +66,7 @@ Shrimp or prawn, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 99 kcal |
 | Protein | 19.7 g |
 | Fat | 0.84 g |
 | Saturated fat | 0.22 g |
@@ -76,17 +81,23 @@ Shrimp or prawn, raw (raw; same food).
 | Zinc | 2.81 mg |
 | Iodine | 120 µg |
 | Selenium | 34 µg |
+| Vitamin B1 (thiamin) | 0.035 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 3.2 mg |
+| Vitamin B6 | 0.15 mg |
+| Folate (vitamin B11) | 19 µg |
+| Vitamin B12 | 1 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | below 0.2 µg |
 | Vitamin E | 1.7 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.035 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 3.2 mg |
-| Vitamin B6 | 0.15 mg |
-| Folate (B9) | 19 µg |
-| Vitamin B12 | 1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10021. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 20.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Shrimp or prawn, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (46)
 

@@ -38,6 +38,7 @@ Maize/corn tortilla wrap, to be filled (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 316 kcal |
 | Protein | 6.08 g |
 | Fat | 5.57 g |
 | Saturated fat | 1.13 g |
@@ -52,16 +53,22 @@ Maize/corn tortilla wrap, to be filled (as-sold; same food).
 | Zinc | 0.63 mg |
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
+| Vitamin B1 (thiamin) | 0.086 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.042 mg |
+| Folate (vitamin B11) | 24.5 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin E | 1.04 mg |
 | Vitamin K1 | 4.49 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.086 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.042 mg |
-| Folate (B9) | 24.5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7813. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Corn tortilla wrap, to be filled"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (12)
 

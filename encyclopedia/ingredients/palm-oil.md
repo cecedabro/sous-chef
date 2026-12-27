@@ -8,7 +8,7 @@ Edible and biocombustible vegetable oil from fruit of oil palms. [Wikipedia](htt
 
 ## What it weighs
 
-tablespoon: about 10 g, decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Oil, palm".
+tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, palm"); decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, palm").
 
 ## Diet
 
@@ -40,6 +40,7 @@ Palm oil, refined (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 900 kcal |
 | Protein | 0 g |
 | Fat | 100 g |
 | Saturated fat | 49.3 g |
@@ -51,17 +52,27 @@ Palm oil, refined (as-sold; same food).
 | Iron | 0.01 mg |
 | Magnesium | 0 mg |
 | Potassium | 0 mg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 15.9 mg |
 | Vitamin K1 | 8 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 16150. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Palm oil, refined"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_5514](http://aims.fao.org/aos/agrovoc/c_5514) · [Britannica topic/palm-oil](https://www.britannica.com/topic/palm-oil)
 
 ## Recipes (71)
 

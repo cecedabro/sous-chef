@@ -32,6 +32,18 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[condensed milk](../ingredients/condensed-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 
+## Choosing and keeping
+
+The syrup is stable at room temperature for a very long time, kept tightly sealed. It has a low likelihood of crystallizing.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Golden_Syrup), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[invert sugar](../ingredients/invert-sugar.md)**: "The best substitutes are other invert sugar syrups and syrups containing monosaccharides like corn/glucose syrup or honey." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Golden_Syrup))
+- **[glucose syrup](../ingredients/glucose-syrup.md)**: "The best substitutes are other invert sugar syrups and syrups containing monosaccharides like corn/glucose syrup or honey." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Golden_Syrup))
+- **[honey](../ingredients/honey.md)**: "The best substitutes are other invert sugar syrups and syrups containing monosaccharides like corn/glucose syrup or honey." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Golden_Syrup))
+
 ## Cuisines that use it most
 
 - [british](../cuisines/british.md): in 3 of 82 recipes
@@ -42,13 +54,14 @@ Syrup, golden (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 298 kcal |
 | Protein | 0.3 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
 | Carbohydrate | 79 g |
 | Sugars | 79 g |
 | Fibre | 0 g |
-| Sodium | 270 mg |
+| Salt | below 0.675 g |
 | Calcium | 16 mg |
 | Iron | 0.4 mg |
 | Magnesium | 3 mg |
@@ -57,15 +70,15 @@ Syrup, golden (as-sold; same food).
 | Iodine | trace |
 | Selenium | trace |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | trace |
+| Vitamin B6 | trace |
+| Folate (vitamin B11) | trace |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | trace |
-| Vitamin B2 | trace |
-| Vitamin B3 | trace |
-| Vitamin B6 | trace |
-| Folate (B9) | trace |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-065. A nutrient that is not listed is not known.
 

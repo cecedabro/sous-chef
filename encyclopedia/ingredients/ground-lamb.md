@@ -28,13 +28,14 @@ Lamb, mince, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 196 kcal |
 | Protein | 19.1 g |
 | Fat | 13.3 g |
 | Saturated fat | 6.2 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Sodium | 69 mg |
+| Salt | below 0.1725 g |
 | Calcium | 17 mg |
 | Iron | 1.6 mg |
 | Magnesium | 21 mg |
@@ -43,15 +44,15 @@ Lamb, mince, raw (raw; same food).
 | Iodine | 6 µg |
 | Selenium | 2 µg |
 | Vitamin A | 5 µg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.18 mg |
+| Vitamin B3 (niacin) | 4.8 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | 2 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.8 µg |
 | Vitamin E | 0.18 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.12 mg |
-| Vitamin B2 | 0.18 mg |
-| Vitamin B3 | 4.8 mg |
-| Vitamin B6 | 0.2 mg |
-| Folate (B9) | 2 µg |
-| Vitamin B12 | 2 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-481. A nutrient that is not listed is not known.
 

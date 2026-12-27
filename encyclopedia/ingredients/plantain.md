@@ -41,6 +41,7 @@ Plantain banana, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 132 kcal |
 | Protein | 1.3 g |
 | Fat | 0.37 g |
 | Saturated fat | 0.14 g |
@@ -54,17 +55,23 @@ Plantain banana, raw (raw; same food).
 | Zinc | 0.14 mg |
 | Iodine | 2.5 µg |
 | Vitamin A | 38.1 µg |
+| Vitamin B1 (thiamin) | 0.052 mg |
+| Vitamin B2 (riboflavin) | 0.054 mg |
+| Vitamin B3 (niacin) | 0.69 mg |
+| Vitamin B6 | 0.3 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 18.4 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.14 mg |
 | Vitamin K1 | 0.7 µg |
-| Vitamin C | 18.4 mg |
-| Vitamin B1 | 0.052 mg |
-| Vitamin B2 | 0.054 mg |
-| Vitamin B3 | 0.69 mg |
-| Vitamin B6 | 0.3 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 53100. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Plantain banana, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (24)
 

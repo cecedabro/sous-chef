@@ -16,5 +16,9 @@ Species of plant. Latin: *Trifolium pratense*. [Wikipedia](https://en.wikipedia.
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica plant/red-clover](https://www.britannica.com/plant/red-clover) · [GBIF 8324121](https://www.gbif.org/species/8324121) · [NCBI taxonomy 57577](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=57577) · [Plants For A Future Trifolium pratense](https://pfaf.org/user/Plant.aspx?LatinName=Trifolium%20pratense) · [World Flora Online wfo-0000213053](https://www.worldfloraonline.org/taxon/wfo-0000213053)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

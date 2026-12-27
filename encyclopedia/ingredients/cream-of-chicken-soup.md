@@ -33,13 +33,14 @@ Soup, chicken, cream of, canned (tinned; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 58 kcal |
 | Protein | 1.7 g |
 | Fat | 3.8 g |
 | Saturated fat | 0.6 g |
 | Carbohydrate | 4.5 g |
 | Sugars | 1.1 g |
 | Fibre | trace |
-| Sodium | 240 mg |
+| Salt | below 0.6 g |
 | Calcium | 27 mg |
 | Iron | 0.4 mg |
 | Magnesium | 5 mg |
@@ -48,15 +49,15 @@ Soup, chicken, cream of, canned (tinned; same food).
 | Iodine | 2 µg |
 | Selenium | trace |
 | Vitamin A | 42 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | trace |
+| Vitamin C | 0 mg |
 | Vitamin D | trace |
 | Vitamin E | 0.55 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.01 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.01 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-695. A nutrient that is not listed is not known.
 

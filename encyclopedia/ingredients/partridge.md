@@ -21,12 +21,13 @@ Partridge, meat only, roasted (cooked; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 212 kcal |
 | Protein | 36.7 g |
 | Fat | 7.2 g |
 | Saturated fat | 1.9 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Sodium | 100 mg |
+| Salt | below 0.25 g |
 | Calcium | 46 mg |
 | Iron | 7.7 mg |
 | Magnesium | 36 mg |
@@ -34,6 +35,10 @@ Partridge, meat only, roasted (cooked; same food).
 | Vitamin C | 0 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-381. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/partridge](https://www.britannica.com/animal/partridge)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

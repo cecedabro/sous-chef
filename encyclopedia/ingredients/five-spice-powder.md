@@ -31,6 +31,10 @@ Spice mixture used in Chinese cuisine. [Wikipedia](https://en.wikipedia.org/wiki
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/Chinese-five-spice-powder](https://www.britannica.com/topic/Chinese-five-spice-powder)
+
 ## Recipes (6)
 
 - [Fusion Spice Cookie (Gluten-Free)](../../catalogue/recipes/f/fusion-spice-cookie-gluten-free.md)

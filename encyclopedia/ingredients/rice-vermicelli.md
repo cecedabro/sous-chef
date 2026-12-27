@@ -27,6 +27,7 @@ Rice vermicelli, dry, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 365 kcal |
 | Protein | 7.44 g |
 | Fat | 1 g |
 | Saturated fat | 0.3 g |
@@ -42,14 +43,20 @@ Rice vermicelli, dry, raw (raw; same food).
 | Iodine | below 10 µg |
 | Selenium | below 5 µg |
 | Vitamin A | 2.08 µg |
-| Vitamin E | below 0.1 mg |
-| Vitamin B1 | below 0.05 mg |
-| Vitamin B2 | below 0.05 mg |
-| Vitamin B3 | below 0.05 mg |
+| Vitamin B1 (thiamin) | below 0.05 mg |
+| Vitamin B2 (riboflavin) | below 0.05 mg |
+| Vitamin B3 (niacin) | below 0.05 mg |
 | Vitamin B6 | below 0.05 mg |
-| Folate (B9) | 10 µg |
+| Folate (vitamin B11) | 10 µg |
+| Vitamin E | below 0.1 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9900. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Rice noodle, dried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

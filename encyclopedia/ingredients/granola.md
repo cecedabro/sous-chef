@@ -17,6 +17,7 @@ Granola, home-made (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 466 kcal |
 | Protein | 12.7 g |
 | Fat | 26 g |
 | Saturated fat | 2.9 g |
@@ -32,15 +33,15 @@ Granola, home-made (as-sold; same food).
 | Iodine | 0.7 µg |
 | Selenium | 6 µg |
 | Vitamin A | 5 µg |
+| Vitamin B1 (thiamin) | 0.39 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 1.4 mg |
+| Vitamin B6 | 0.17 mg |
+| Folate (vitamin B11) | 51 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0.1 µg |
 | Vitamin E | 5.7 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.39 mg |
-| Vitamin B2 | 0.2 mg |
-| Vitamin B3 | 1.4 mg |
-| Vitamin B6 | 0.17 mg |
-| Folate (B9) | 51 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.483. A nutrient that is not listed is not known.
 

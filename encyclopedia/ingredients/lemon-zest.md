@@ -2,6 +2,14 @@
 
 *citroenrasp*, fruit. 
 
+## What it is
+
+Outermost, coloured layer of peel of a lemon. [Wikipedia](https://en.wikipedia.org/wiki/Lemon_zest) · [Wikidata Q206454](https://www.wikidata.org/wiki/Q206454)
+
+## What it weighs
+
+decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lemon peel, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -61,17 +69,23 @@ Lemon zest, raw (raw; same food).
 | Zinc | 0.25 mg |
 | Selenium | 7 µg |
 | Vitamin A | 0.58 µg |
+| Vitamin B1 (thiamin) | 0.06 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Vitamin B6 | 0.17 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 129 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.25 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 129 mg |
-| Vitamin B1 | 0.06 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 0.4 mg |
-| Vitamin B6 | 0.17 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13125. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Lemon zest, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (87)
 

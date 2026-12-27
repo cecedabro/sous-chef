@@ -6,6 +6,10 @@
 
 North American salad vinaigrette-type dressing. [Wikipedia](https://en.wikipedia.org/wiki/Italian_dressing) · [Wikidata Q1675036](https://www.wikidata.org/wiki/Q1675036)
 
+## What it weighs
+
+decilitre: about 99.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Salad dressing, italian dressing, commercial, regular").
+
 ## Safety
 
 - allergen: may contain egg
@@ -24,36 +28,37 @@ North American salad vinaigrette-type dressing. [Wikipedia](https://en.wikipedia
 
 ## Nutrition per 100 g
 
-Salad dressing, prepacked (as-sold; borrowed from salad dressing).
+Salad dressing, italian dressing, commercial, regular (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 0.61 g |
-| Fat | 30.5 g |
-| Saturated fat | 2.53 g |
-| Carbohydrate | 6.17 g |
-| Sugars | 4.17 g |
-| Fibre | 0.56 g |
-| Salt | 2.33 g |
-| Calcium | 28 mg |
-| Iron | 0.19 mg |
-| Magnesium | 5.1 mg |
-| Potassium | 56 mg |
-| Zinc | 0.12 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
-| Vitamin A | 11.5 µg |
-| Vitamin D | below 0.5 µg |
-| Vitamin E | 7.05 mg |
-| Vitamin K1 | 99.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.022 mg |
-| Vitamin B2 | 0.012 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.13 mg |
-| Folate (B9) | below 5 µg |
+| Energy | 240 kcal |
+| Protein | 0.41 g |
+| Fat | 21.12 g |
+| Saturated fat | 2.948 g |
+| Carbohydrate | below 12.12 g |
+| Sugars | 10.77 g |
+| Fibre | 0 g |
+| Salt | below 2.4825 g |
+| Calcium | 13 mg |
+| Iron | 0.26 mg |
+| Magnesium | 5 mg |
+| Potassium | 84 mg |
+| Zinc | 0.07 mg |
+| Selenium | 2 µg |
+| Vitamin A | below 3.7 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0.131 mg |
+| Vitamin B6 | 0.064 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.4 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 2.19 mg |
+| Vitamin K1 | 56 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11187. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171019. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

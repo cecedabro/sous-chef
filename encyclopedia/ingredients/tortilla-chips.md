@@ -8,7 +8,7 @@ Snack food made from fried or baked corn tortilla wedges. [Wikipedia](https://en
 
 ## What it weighs
 
-piece: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tortilla chips".
+piece: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tortilla chips").
 
 ## Goes with
 
@@ -36,6 +36,7 @@ Tortilla chips (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 475 kcal |
 | Protein | 7.4 g |
 | Fat | 22.5 g |
 | Saturated fat | 2 g |
@@ -51,17 +52,21 @@ Tortilla chips (as-sold; same food).
 | Iodine | 3 µg |
 | Selenium | 3 µg |
 | Vitamin A | 22 µg |
+| Vitamin B1 (thiamin) | 0.5 mg |
+| Vitamin B2 (riboflavin) | 0.09 mg |
+| Vitamin B3 (niacin) | 1.1 mg |
+| Vitamin B6 | 0.37 mg |
+| Folate (vitamin B11) | 19 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 7 mg |
-| Vitamin C | 2 mg |
-| Vitamin B1 | 0.5 mg |
-| Vitamin B2 | 0.09 mg |
-| Vitamin B3 | 1.1 mg |
-| Vitamin B6 | 0.37 mg |
-| Folate (B9) | 19 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 12.017. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[FoodOn 03310710](http://purl.obolibrary.org/obo/FOODON_03310710)
 
 ## Recipes (7)
 

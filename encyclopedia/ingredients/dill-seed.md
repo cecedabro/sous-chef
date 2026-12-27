@@ -6,6 +6,10 @@
 
 Seeds of Anethum graveolens. [Wikidata Q139678670](https://www.wikidata.org/wiki/Q139678670)
 
+## What it weighs
+
+decilitre: about 42.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, dill seed").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -33,20 +37,20 @@ Dill seeds (as-sold; same food).
 | Protein | 16 g |
 | Fat | 14.5 g |
 | Saturated fat | 0.7 g |
-| Sodium | 20 mg |
+| Salt | below 0.05 g |
 | Calcium | 1520 mg |
 | Iron | 16.3 mg |
 | Magnesium | 260 mg |
 | Potassium | 1190 mg |
 | Zinc | 4.5 mg |
 | Vitamin A | 5 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.42 mg |
-| Vitamin B2 | 0.28 mg |
-| Vitamin B3 | 2.8 mg |
-| Folate (B9) | 0 µg |
+| Vitamin B1 (thiamin) | 0.42 mg |
+| Vitamin B2 (riboflavin) | 0.28 mg |
+| Vitamin B3 (niacin) | 2.8 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-826. A nutrient that is not listed is not known.
 

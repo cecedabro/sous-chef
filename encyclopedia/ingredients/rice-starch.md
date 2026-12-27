@@ -12,6 +12,7 @@ Rice starch (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 343 kcal |
 | Protein | 0.6 g |
 | Fat | 0 g |
 | Carbohydrate | 85 g |

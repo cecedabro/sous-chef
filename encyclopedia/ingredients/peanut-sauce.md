@@ -20,7 +20,43 @@ Family of Indonesian seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Peanut
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Peanut sauce (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 281 kcal |
+| Protein | 6.3 g |
+| Fat | 24.2 g |
+| Saturated fat | 8.3 g |
+| Carbohydrate | 8.5 g |
+| Sugars | 6 g |
+| Fibre | 3.5 g |
+| Salt | 1.3 g |
+| Calcium | 33 mg |
+| Iron | 1 mg |
+| Magnesium | 56 mg |
+| Potassium | 216 mg |
+| Zinc | 0.9 mg |
+| Iodine | 43.2 µg |
+| Selenium | 4.4 µg |
+| Vitamin A | 0.3 µg |
+| Vitamin B1 (thiamin) | 0.32 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 3.9 mg |
+| Vitamin B6 | 0.09 mg |
+| Folate (vitamin B11) | 19.2 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2.5 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 2.7 mg |
+
+Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 2073. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Peanut sauce"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

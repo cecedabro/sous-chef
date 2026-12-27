@@ -6,6 +6,10 @@
 
 Small, usually round or oblong individual loaf of bread served as a meal accompaniment. [Wikipedia](https://en.wikipedia.org/wiki/Bread_roll) · [Nederlands](https://nl.wikipedia.org/wiki/Broodje) · [Wikidata Q23004](https://www.wikidata.org/wiki/Q23004)
 
+## What it weighs
+
+slice: about 29 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bread, wheat").
+
 ## Diet
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -26,36 +30,41 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Nutrition per 100 g
 
-Hot dog bun (as-sold; the closest food in the table).
+Bread roll (semi white) (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 7.8 g |
-| Fat | 7.8 g |
-| Saturated fat | 0.7 g |
-| Carbohydrate | 48.7 g |
-| Sugars | 6.4 g |
-| Fibre | 3 g |
-| Salt | 0.4 g |
-| Calcium | 13 mg |
-| Iron | 0.8 mg |
-| Magnesium | 24 mg |
-| Potassium | 141 mg |
-| Zinc | 0.9 mg |
-| Iodine | 0.1 µg |
-| Selenium | 1 µg |
+| Energy | 215 kcal |
+| Protein | 8.6 g |
+| Fat | 1 g |
+| Saturated fat | 0.2 g |
+| Carbohydrate | 41.4 g |
+| Sugars | 0.4 g |
+| Fibre | 3.1 g |
+| Salt | 1.9 g |
+| Calcium | 16 mg |
+| Iron | 1.3 mg |
+| Magnesium | 31 mg |
+| Potassium | 130 mg |
+| Zinc | 1 mg |
+| Iodine | 1.1 µg |
+| Selenium | 2.7 µg |
 | Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 1.8 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.2 mg |
-| Vitamin B2 | 0.07 mg |
-| Vitamin B3 | 1.3 mg |
-| Vitamin B6 | 0.08 mg |
-| Folate (B9) | 37 µg |
+| Vitamin B1 (thiamin) | 0.15 mg |
+| Vitamin B2 (riboflavin) | 0.07 mg |
+| Vitamin B3 (niacin) | 0.77 mg |
+| Vitamin B6 | 0.12 mg |
+| Folate (vitamin B11) | 25.9 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.26 mg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.063. A nutrient that is not listed is not known.
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 842. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/roll-food](https://www.britannica.com/topic/roll-food)
 
 ## Recipes (2)
 

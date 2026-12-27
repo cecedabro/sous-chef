@@ -17,6 +17,7 @@ Liver, pork, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 124 kcal |
 | Protein | 20.6 g |
 | Fat | 4.2 g |
 | Saturated fat | 1.66 g |
@@ -32,18 +33,24 @@ Liver, pork, raw (raw; same food).
 | Iodine | 6.7 µg |
 | Selenium | 43.5 µg |
 | Vitamin A | 6500 µg |
+| Vitamin B1 (thiamin) | 0.28 mg |
+| Vitamin B2 (riboflavin) | 3.01 mg |
+| Vitamin B3 (niacin) | 15.3 mg |
+| Vitamin B6 | 0.69 mg |
+| Folate (vitamin B11) | 212 µg |
+| Vitamin B12 | 26 µg |
+| Vitamin C | 25.3 mg |
 | Vitamin D | 1.05 µg |
 | Vitamin E | 0.4 mg |
 | Vitamin K1 | 10.5 µg |
-| Vitamin C | 25.3 mg |
-| Vitamin B1 | 0.28 mg |
-| Vitamin B2 | 3.01 mg |
-| Vitamin B3 | 15.3 mg |
-| Vitamin B6 | 0.69 mg |
-| Folate (B9) | 212 µg |
-| Vitamin B12 | 26 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40119. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Liver, pork, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

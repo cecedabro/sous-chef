@@ -6,6 +6,10 @@
 
 Cracker confectionery usually sweetened with honey. [Wikipedia](https://en.wikipedia.org/wiki/Graham_cracker) · [Wikidata Q5593383](https://www.wikidata.org/wiki/Q5593383)
 
+## What it weighs
+
+decilitre crushed: about 35.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cookies, graham crackers, plain or honey (includes cinnamon)").
+
 ## Safety
 
 - allergen: contains gluten
@@ -20,9 +24,53 @@ Cracker confectionery usually sweetened with honey. [Wikipedia](https://en.wikip
 - **[jelly powder](../ingredients/jelly-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[coconut flakes](../ingredients/coconut-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+Store graham crackers at room temperature, tightly wrapped in airtight packaging. If exposed to the air, they will absorb moisture and go stale, losing their crisp texture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Graham_Cracker), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[digestive biscuit](../ingredients/digestive-biscuit.md)**: "Digestive biscuits, for example, are a good substitute." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Graham_Cracker))
+
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Cookies, graham crackers, plain or honey (includes cinnamon) (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 430 kcal |
+| Protein | 6.69 g |
+| Fat | 10.6 g |
+| Saturated fat | 1.633 g |
+| Carbohydrate | below 74.26 g |
+| Sugars | 24.85 g |
+| Fibre | 3.4 g |
+| Salt | below 1.29 g |
+| Calcium | 77 mg |
+| Iron | 3.78 mg |
+| Magnesium | 40 mg |
+| Potassium | 170 mg |
+| Zinc | 0.96 mg |
+| Selenium | 6.3 µg |
+| Vitamin A | below 0.2 µg |
+| Vitamin B1 (thiamin) | 0.265 mg |
+| Vitamin B2 (riboflavin) | 0.317 mg |
+| Vitamin B3 (niacin) | 4.439 mg |
+| Vitamin B6 | 0.156 mg |
+| Folate (vitamin B11) | 91 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.51 mg |
+| Vitamin K1 | 14.3 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174957. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/graham-cracker](https://www.britannica.com/topic/graham-cracker)
 
 ## Recipes (7)
 

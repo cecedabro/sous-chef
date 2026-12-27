@@ -25,9 +25,23 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[chia seed](../ingredients/chia-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[arrowroot](../ingredients/arrowroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 
+## Choosing and keeping
+
+Make sure to purchase food-grade guar gum, since non-food grades exist. Keep guar gum in an airtight container away from light, heat, and moisture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Guar_Gum), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[xanthan gum](../ingredients/xanthan-gum.md)**: "In some cases, xanthan gum may act as a substitute for guar gum." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Guar_Gum))
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
+
+## The same in other databases
+
+[E number E412](https://en.wikipedia.org/wiki/E_number)
 
 ## Recipes (1)
 

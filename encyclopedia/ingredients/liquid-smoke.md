@@ -26,6 +26,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[celery salt](../ingredients/celery-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[textured vegetable protein](../ingredients/textured-vegetable-protein.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Choosing and keeping
+
+When purchasing commercial liquid smoke, look preferentially for those whose ingredients are just smoke and water. Store at room temperature, and avoid shaking it—any unpleasant particulates remaining in the liquid tend to settle over time, and shaking will re-distribute them throughout.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Liquid_Smoke), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.

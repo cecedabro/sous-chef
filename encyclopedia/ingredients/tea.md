@@ -8,7 +8,7 @@ Brewed drink made from tea leaves. [Wikipedia](https://en.wikipedia.org/wiki/Tea
 
 ## What it weighs
 
-decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tea, black, infusion".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tea, black, infusion").
 
 ## Diet
 
@@ -42,6 +42,7 @@ Tea, black, infusion (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 0 kcal |
 | Protein | 0.1 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -57,17 +58,27 @@ Tea, black, infusion (as-sold; same food).
 | Iodine | 0.7 µg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 3 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 13.010. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 12.0 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Tea"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/tea-beverage](https://www.britannica.com/topic/tea-beverage)
 
 ## Recipes (7)
 

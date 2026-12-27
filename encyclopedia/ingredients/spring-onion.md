@@ -8,7 +8,7 @@ One of various Allium species. [Wikipedia](https://en.wikipedia.org/wiki/Scallio
 
 ## What it weighs
 
-decilitre: about 40 g, piece: about 19 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Scallion, spring onion, raw".
+decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Scallion, spring onion, raw"); piece: about 19 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Scallion, spring onion, raw").
 
 ## Diet
 
@@ -54,6 +54,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Epis](../mixes/w-epis.md), [Mirepoix](../mixes/w-mirepoix.md), [Sofrito](../mixes/w-sofrito.md), [Teriyaki](../mixes/w-teriyaki.md)
 
+## Choosing and keeping
+
+When choosing scallions, make sure they are bright green with no wilting, browning, or sliminess. The bottoms of the stalks should be thin and firm. For the most part, scallions are best stored in the fridge for up to a couple weeks. To prolong their life, remove any rubber bands or ties, and wrap them in a damp towel or place them with their roots in a cup of water within the fridge.*'*' Discard when you notice wilting and sliminess.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Green_Onion), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [chinese](../cuisines/chinese.md): in 13 of 29 recipes
@@ -67,6 +73,7 @@ Scallion, spring onion, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 23 kcal |
 | Protein | 1.8 g |
 | Fat | 0.2 g |
 | Saturated fat | 0 g |
@@ -82,15 +89,15 @@ Scallion, spring onion, raw (raw; same food).
 | Iodine | 2 µg |
 | Selenium | 1 µg |
 | Vitamin A | 99 µg |
+| Vitamin B1 (thiamin) | 0.06 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
+| Vitamin B6 | 0.06 mg |
+| Folate (vitamin B11) | 64 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 19 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.6 mg |
-| Vitamin C | 19 mg |
-| Vitamin B1 | 0.06 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 0.5 mg |
-| Vitamin B6 | 0.06 mg |
-| Folate (B9) | 64 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.113. A nutrient that is not listed is not known.
 

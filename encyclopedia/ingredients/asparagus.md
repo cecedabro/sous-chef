@@ -8,7 +8,7 @@ Species of edible plant. Latin: *Asparagus officinalis*. [Wikipedia](https://en.
 
 ## What it weighs
 
-piece: about 16 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Asparagus, raw".
+piece: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Asparagus, raw"); decilitre: about 56.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Asparagus, raw").
 
 ## Diet
 
@@ -23,38 +23,52 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 - **[risotto rice](../ingredients/risotto-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+When selecting asparagus, look for closed tips and crisp spears, with no dryness If green, they should be bright in color. Unfortunately, asparagus doesn't store particularly well, with its sugars turning to starch and its tender texture becoming fibrous. It can be kept for a short time in the fridge, set in a glass of water covered with plastic or damp towels.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Asparagus), CC BY-SA 4.0.
+
+## Season
+
+Asparagus has a very specific growing season that starts in May and traditionally ends on the 24th of June. Out of season asparagus is grown in regions close to the equator or in greenhouses. If fresh asparagus isn't available, canned, jarred, or frozen asparagus usually is.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Asparagus), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
-Asparagus, raw (raw; same food).
+Asparagus, green, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 2.2 g |
-| Fat | 0.1 g |
-| Saturated fat | 0 g |
-| Carbohydrate | 2 g |
-| Sugars | 1.9 g |
-| Fibre | 2 g |
-| Salt | 0 g |
-| Calcium | 24 mg |
-| Iron | 2.1 mg |
-| Magnesium | 14 mg |
-| Potassium | 202 mg |
-| Zinc | 0.5 mg |
-| Iodine | 0.2 µg |
-| Selenium | 1 µg |
-| Vitamin A | 73 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 1.1 mg |
-| Vitamin C | 6 mg |
-| Vitamin B1 | 0.14 mg |
-| Vitamin B2 | 0.14 mg |
-| Vitamin B3 | 1 mg |
-| Vitamin B6 | 0.09 mg |
-| Folate (B9) | 52 µg |
+| Energy | 24.7 kcal |
+| Protein | 2.46 g |
+| Fat | 0.27 g |
+| Saturated fat | 0.069 g |
+| Carbohydrate | 2.03 g |
+| Sugars | 1.5 g |
+| Fibre | 2.15 g |
+| Salt | 0.014 g |
+| Calcium | 22.4 mg |
+| Iron | 1 mg |
+| Magnesium | 12.2 mg |
+| Potassium | 267 mg |
+| Vitamin B6 | 0.15 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 15.5 mg |
+| Vitamin D | 0 µg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.012. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20279. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Asparagus, green, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_26366](http://aims.fao.org/aos/agrovoc/c_26366) · [GBIF 2768885](https://www.gbif.org/species/2768885) · [NCBI taxonomy 4686](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4686) · [Plants For A Future Asparagus officinalis](https://pfaf.org/user/Plant.aspx?LatinName=Asparagus%20officinalis) · [World Flora Online wfo-0000634022](https://www.worldfloraonline.org/taxon/wfo-0000634022)
 
 ## Recipes (7)
 

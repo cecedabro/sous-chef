@@ -2,6 +2,14 @@
 
 *kippendij*, meat. Family: chicken thigh → chicken.
 
+## What it is
+
+Section of chicken leg. [Wikidata Q102354615](https://www.wikidata.org/wiki/Q102354615)
+
+## What it weighs
+
+piece: about 990 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chicken, with skin, raw").
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -32,35 +40,37 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Nutrition per 100 g
 
-Chicken high leg, meat, raw (raw; the closest food in the table).
+Chicken, thigh (leg without drumstick), with skin, roasted (cooked; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 19.7 g |
-| Fat | 4.12 g |
-| Saturated fat | 1.1 g |
+| Energy | 203 kcal |
+| Protein | 20.9 g |
+| Fat | 13.2 g |
+| Saturated fat | 4 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.24 g |
-| Calcium | 7 mg |
-| Iron | 0.81 mg |
-| Magnesium | 23 mg |
-| Potassium | 242 mg |
-| Zinc | 1.58 mg |
-| Vitamin A | 7 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.18 mg |
-| Vitamin K1 | 2.9 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.088 mg |
-| Vitamin B2 | 0.2 mg |
-| Vitamin B3 | 5.56 mg |
-| Vitamin B6 | 0.45 mg |
-| Folate (B9) | 4 µg |
-| Vitamin B12 | 0.61 µg |
+| Salt | 0.2 g |
+| Calcium | 10 mg |
+| Iron | 0.8 mg |
+| Magnesium | 22 mg |
+| Potassium | 214 mg |
+| Zinc | 1.6 mg |
+| Iodine | 3 µg |
+| Selenium | 15 µg |
+| Vitamin A | 26 µg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 4.5 mg |
+| Vitamin B6 | 0.22 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 0.2 µg |
+| Vitamin C | 3 mg |
+| Vitamin D | 0.3 µg |
+| Vitamin E | 1.4 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36019. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.393. A nutrient that is not listed is not known.
 
 ## Recipes (10)
 

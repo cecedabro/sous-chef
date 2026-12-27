@@ -21,6 +21,7 @@ Beef, rib steak, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 231 kcal |
 | Protein | 19.4 g |
 | Fat | 17.1 g |
 | Saturated fat | 8.07 g |
@@ -36,18 +37,24 @@ Beef, rib steak, raw (raw; same food).
 | Iodine | 3.55 µg |
 | Selenium | 8.13 µg |
 | Vitamin A | 4 µg |
+| Vitamin B1 (thiamin) | 0.099 mg |
+| Vitamin B2 (riboflavin) | 0.24 mg |
+| Vitamin B3 (niacin) | 3.91 mg |
+| Vitamin B6 | 0.29 mg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 1.85 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.1 µg |
 | Vitamin E | 0.66 mg |
 | Vitamin K1 | 1.5 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.099 mg |
-| Vitamin B2 | 0.24 mg |
-| Vitamin B3 | 3.91 mg |
-| Vitamin B6 | 0.29 mg |
-| Folate (B9) | 3 µg |
-| Vitamin B12 | 1.85 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6103. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 29.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beef, rib steak, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

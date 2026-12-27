@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-tablespoon: about 18 g, decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pesto, red, industrially made".
+tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pesto, red, industrially made"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pesto, red, industrially made").
 
 ## Safety
 
@@ -21,6 +21,7 @@ Pesto, red, industrially made (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 333 kcal |
 | Protein | 4.4 g |
 | Fat | 31.9 g |
 | Saturated fat | 4.1 g |
@@ -36,15 +37,15 @@ Pesto, red, industrially made (as-sold; same food).
 | Iodine | 5 µg |
 | Selenium | 1 µg |
 | Vitamin A | 152 µg |
+| Vitamin B1 (thiamin) | 0.27 mg |
+| Vitamin B2 (riboflavin) | 0.07 mg |
+| Vitamin B3 (niacin) | 1.4 mg |
+| Vitamin B6 | 0.12 mg |
+| Folate (vitamin B11) | 25 µg |
+| Vitamin B12 | 0.1 µg |
+| Vitamin C | 17 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 17.8 mg |
-| Vitamin C | 17 mg |
-| Vitamin B1 | 0.27 mg |
-| Vitamin B2 | 0.07 mg |
-| Vitamin B3 | 1.4 mg |
-| Vitamin B6 | 0.12 mg |
-| Folate (B9) | 25 µg |
-| Vitamin B12 | 0.1 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.269. A nutrient that is not listed is not known.
 

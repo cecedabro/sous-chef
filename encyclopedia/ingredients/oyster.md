@@ -35,6 +35,7 @@ Oyster, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 67.2 kcal |
 | Protein | 8.64 g |
 | Fat | 1.91 g |
 | Saturated fat | 0.34 g |
@@ -49,18 +50,28 @@ Oyster, raw (raw; same food).
 | Zinc | 22.5 mg |
 | Iodine | 101 µg |
 | Selenium | 23.5 µg |
+| Vitamin B1 (thiamin) | 0.037 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 1.95 mg |
+| Vitamin B6 | 0.095 mg |
+| Folate (vitamin B11) | 12.5 µg |
+| Vitamin B12 | 28.6 µg |
+| Vitamin C | 5.13 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 1.21 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 5.13 mg |
-| Vitamin B1 | 0.037 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 1.95 mg |
-| Vitamin B6 | 0.095 mg |
-| Folate (B9) | 12.5 µg |
-| Vitamin B12 | 28.6 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10011. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Oyster, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/oyster](https://www.britannica.com/animal/oyster)
 
 ## Recipes (9)
 

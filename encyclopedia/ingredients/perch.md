@@ -23,6 +23,7 @@ Perch, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 85 kcal |
 | Protein | 19.8 g |
 | Fat | 0.6 g |
 | Saturated fat | 0.1 g |
@@ -38,17 +39,21 @@ Perch, raw (raw; same food).
 | Iodine | 12 µg |
 | Selenium | 44 µg |
 | Vitamin A | 15 µg |
+| Vitamin B1 (thiamin) | 0.15 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 5.3 mg |
+| Vitamin B6 | 0.47 mg |
+| Folate (vitamin B11) | 12 µg |
+| Vitamin B12 | 3.5 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 21.4 µg |
 | Vitamin E | 0.7 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.15 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 5.3 mg |
-| Vitamin B6 | 0.47 mg |
-| Folate (B9) | 12 µg |
-| Vitamin B12 | 3.5 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.048. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/perch](https://www.britannica.com/animal/perch) · [GBIF 2334781](https://www.gbif.org/species/2334781) · [NCBI taxonomy 8166](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8166)
 
 ## Recipes (1)
 

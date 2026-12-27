@@ -8,7 +8,7 @@ Processed tomatoes sealed in a can. [Wikipedia](https://en.wikipedia.org/wiki/Ca
 
 ## What it weighs
 
-decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tomato, canned".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato, canned").
 
 ## Diet
 
@@ -62,6 +62,7 @@ Tomato, canned (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 21 kcal |
 | Protein | 0.8 g |
 | Fat | 0.2 g |
 | Saturated fat | 0 g |
@@ -77,15 +78,15 @@ Tomato, canned (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 0 µg |
 | Vitamin A | 56 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0.8 mg |
+| Vitamin B6 | 0.12 mg |
+| Folate (vitamin B11) | 26 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 13 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.4 mg |
-| Vitamin C | 13 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0.8 mg |
-| Vitamin B6 | 0.12 mg |
-| Folate (B9) | 26 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.070. A nutrient that is not listed is not known.
 

@@ -30,6 +30,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/sambal](https://www.britannica.com/topic/sambal)
+
 ## Recipes (6)
 
 - [Vietnamese Fish Dipping Sauce (Nước mắm pha)](../../catalogue/recipes/v/vietnamese-fish-dipping-sauce-nuoc-mam-pha.md)

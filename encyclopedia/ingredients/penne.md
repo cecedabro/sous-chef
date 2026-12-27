@@ -6,6 +6,10 @@
 
 Type of pasta. [Wikipedia](https://en.wikipedia.org/wiki/Penne) · [Nederlands](https://nl.wikipedia.org/wiki/Penne_%28pasta%29) · [Wikidata Q1063736](https://www.wikidata.org/wiki/Q1063736)
 
+## What it weighs
+
+decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pasta, plain, uncooked").
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -32,6 +36,7 @@ Pasta, dry, regular, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|
+| Energy | 364 kcal |
 | Protein | 12 g |
 | Fat | 1.6 g |
 | Saturated fat | 0.33 g |
@@ -46,16 +51,16 @@ Pasta, dry, regular, raw (raw; the closest food in the table).
 | Zinc | 1.41 mg |
 | Iodine | 1.2 µg |
 | Selenium | 20.1 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 1.7 mg |
+| Vitamin B6 | 0.14 mg |
+| Folate (vitamin B11) | 18 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.067 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 1.7 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (B9) | 18 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9810. A nutrient that is not listed is not known.
 

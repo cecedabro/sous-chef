@@ -38,13 +38,14 @@ Apple sauce, homemade (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 79 kcal |
 | Protein | 0.3 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.05 g |
 | Carbohydrate | 20.2 g |
 | Sugars | 20.2 g |
 | Fibre | 1.4 g |
-| Sodium | 2 mg |
+| Salt | below 0.005 g |
 | Calcium | 5 mg |
 | Iron | 0.11 mg |
 | Magnesium | 3 mg |
@@ -53,17 +54,23 @@ Apple sauce, homemade (as-sold; same food).
 | Iodine | 3 µg |
 | Selenium | trace |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 9 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 9 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-851. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.8 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Apple sauce"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (7)
 

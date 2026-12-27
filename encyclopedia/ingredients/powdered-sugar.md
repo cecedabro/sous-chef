@@ -6,6 +6,10 @@
 
 Very finely ground sugar, usually contains a small amount of anti-caking agent such as starch. [Wikipedia](https://en.wikipedia.org/wiki/Powdered_sugar) · [Nederlands](https://nl.wikipedia.org/wiki/Poedersuiker) · [Wikidata Q151070](https://www.wikidata.org/wiki/Q151070)
 
+## What it weighs
+
+decilitre: about 50.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sugars, powdered").
+
 ## Diet
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -49,13 +53,14 @@ Sugar, icing (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 393 kcal |
 | Protein | trace |
 | Fat | 0 g |
 | Saturated fat | 0 g |
 | Carbohydrate | 104.9 g |
 | Sugars | 103.8 g |
 | Fibre | 0 g |
-| Sodium | 12 mg |
+| Salt | below 0.03 g |
 | Calcium | 2 mg |
 | Iron | 0.5 mg |
 | Magnesium | trace |
@@ -64,17 +69,21 @@ Sugar, icing (as-sold; same food).
 | Iodine | trace |
 | Selenium | trace |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-062. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/powdered-sugar](https://www.britannica.com/topic/powdered-sugar)
 
 ## Recipes (117)
 

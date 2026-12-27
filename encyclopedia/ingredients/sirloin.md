@@ -33,6 +33,7 @@ Beef, striploin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 118 kcal |
 | Protein | 22.5 g |
 | Fat | 3.1 g |
 | Saturated fat | 1.4 g |
@@ -48,15 +49,15 @@ Beef, striploin, raw (raw; same food).
 | Iodine | 2 µg |
 | Selenium | 6 µg |
 | Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 5.8 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 0.9 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.2 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 5.8 mg |
-| Vitamin B6 | 0.2 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 0.9 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.066. A nutrient that is not listed is not known.
 

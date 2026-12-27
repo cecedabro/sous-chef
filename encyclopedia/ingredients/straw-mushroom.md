@@ -6,6 +6,10 @@
 
 Species of fungus. Latin: *Volvariella volvacea*. [Wikipedia](https://en.wikipedia.org/wiki/Volvariella_volvacea) · [Nederlands](https://nl.wikipedia.org/wiki/Tropische_beurszwam) · [Wikidata Q641656](https://www.wikidata.org/wiki/Q641656)
 
+## What it weighs
+
+decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece large: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece medium: about 18 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); slice: about 6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece small: about 10 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -31,36 +35,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Mushroom, all types, raw (raw; borrowed from mushroom).
+Mushrooms, straw, canned, drained solids (tinned; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 2.42 g |
-| Fat | 0.34 g |
-| Saturated fat | 0.05 g |
-| Carbohydrate | 2.25 g |
-| Sugars | 1.74 g |
-| Fibre | 1.63 g |
-| Salt | 0.012 g |
-| Calcium | 7.78 mg |
-| Iron | 0.5 mg |
-| Magnesium | 10.9 mg |
-| Potassium | 318 mg |
-| Zinc | 0.65 mg |
-| Iodine | 1.88 µg |
-| Selenium | below 2.78 µg |
-| Vitamin A | 0 µg |
-| Vitamin D | 0.2 µg |
-| Vitamin E | 0.01 mg |
-| Vitamin K1 | 0 µg |
-| Vitamin C | 2.1 mg |
-| Vitamin B1 | 0.081 mg |
-| Vitamin B2 | 0.4 mg |
-| Vitamin B3 | 3.61 mg |
-| Vitamin B6 | 0.1 mg |
+| Energy | 32 kcal |
+| Protein | 3.83 g |
+| Fat | 0.68 g |
+| Saturated fat | 0.089 g |
+| Carbohydrate | below 2.14 g |
+| Fibre | 2.5 g |
+| Salt | below 0.96 g |
+| Calcium | 10 mg |
+| Iron | 1.43 mg |
+| Magnesium | 7 mg |
+| Potassium | 78 mg |
+| Zinc | 0.67 mg |
+| Selenium | 15.2 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.013 mg |
+| Vitamin B2 (riboflavin) | 0.07 mg |
+| Vitamin B3 (niacin) | 0.224 mg |
+| Vitamin B6 | 0.014 mg |
+| Folate (vitamin B11) | 38 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20010. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168582. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 5241445](https://www.gbif.org/species/5241445) · [NCBI taxonomy 36659](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=36659)
 
 ## Recipes (1)
 

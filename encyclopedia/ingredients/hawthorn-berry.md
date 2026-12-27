@@ -16,5 +16,9 @@ Species of plant. Latin: *Crataegus monogyna*. [Wikipedia](https://en.wikipedia.
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 9220780](https://www.gbif.org/species/9220780) · [NCBI taxonomy 140997](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=140997) · [World Flora Online wfo-0001009785](https://www.worldfloraonline.org/taxon/wfo-0001009785)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

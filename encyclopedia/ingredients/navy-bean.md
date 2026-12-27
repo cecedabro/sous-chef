@@ -2,6 +2,10 @@
 
 *witte boon klein*, plant protein and pulse. Family: navy bean → white bean.
 
+## What it weighs
+
+decilitre: about 87.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, navy, mature seeds, raw").
+
 ## Safety
 
 - dried: soak 6 hours, new water, boil 30 minutes ([EFSA](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa))
@@ -24,35 +28,42 @@
 
 ## Nutrition per 100 g
 
-Haricot bean, dried (dried; same food).
+Beans, navy, mature seeds, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 23.4 g |
-| Fat | 0.85 g |
-| Saturated fat | 0.22 g |
-| Carbohydrate | 43.9 g |
-| Fibre | 15.2 g |
-| Salt | 0.04 g |
-| Calcium | 240 mg |
-| Iron | 10.4 mg |
-| Magnesium | 190 mg |
-| Potassium | 1800 mg |
-| Zinc | 3.67 mg |
-| Iodine | 1.2 µg |
-| Selenium | 11.9 µg |
-| Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.21 mg |
-| Vitamin K1 | 5.6 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.44 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 0.48 mg |
-| Vitamin B6 | 0.32 mg |
+| Energy | 337 kcal |
+| Protein | 22.33 g |
+| Fat | 1.5 g |
+| Saturated fat | 0.17 g |
+| Carbohydrate | below 45.45 g |
+| Sugars | 3.88 g |
+| Fibre | 15.3 g |
+| Salt | below 0.0125 g |
+| Calcium | 147 mg |
+| Iron | 5.49 mg |
+| Magnesium | 175 mg |
+| Potassium | 1185 mg |
+| Zinc | 3.65 mg |
+| Selenium | 11 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.775 mg |
+| Vitamin B2 (riboflavin) | 0.164 mg |
+| Vitamin B3 (niacin) | 2.188 mg |
+| Vitamin B6 | 0.428 mg |
+| Folate (vitamin B11) | 364 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.02 mg |
+| Vitamin K1 | 2.5 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20501. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 173745. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Haricot bean, dry"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

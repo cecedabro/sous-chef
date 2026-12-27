@@ -8,7 +8,7 @@ Japanese citrus-based condiment. [Wikipedia](https://en.wikipedia.org/wiki/Ponzu
 
 ## What it weighs
 
-teaspoon: about 5 g, decilitre: about 100 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Ponzu sauce, home-made".
+teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ponzu sauce, home-made"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ponzu sauce, home-made"); tablespoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ponzu sauce, home-made").
 
 ## Safety
 
@@ -22,6 +22,7 @@ Ponzu sauce, home-made (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 99 kcal |
 | Protein | 2 g |
 | Fat | 0.1 g |
 | Saturated fat | 0 g |
@@ -37,15 +38,15 @@ Ponzu sauce, home-made (as-sold; same food).
 | Iodine | 0.3 µg |
 | Selenium | 1 µg |
 | Vitamin A | 10 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 1.9 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 8 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 9 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 9 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 1.9 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 8 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.204. A nutrient that is not listed is not known.
 

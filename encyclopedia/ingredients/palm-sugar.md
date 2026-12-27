@@ -37,6 +37,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica plant/sugar-palm](https://www.britannica.com/plant/sugar-palm)
+
 ## Recipes (12)
 
 - [Klepon (Indonesian Sweet Boiled Rice Cake)](../../catalogue/recipes/k/klepon-indonesian-sweet-boiled-rice-cake.md)

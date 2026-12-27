@@ -38,41 +38,53 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+The first step to fish selection is to understand responsible and sustainable fishery. Many species of fish worldwide are over-fished or poorly managed, which can have negative environmental impacts. Check a reputable source such as the Monterey Bay Aquarium's Seafood Watch service to make sure you are choosing fish from a well-managed fishery. Your fishmonger should also be able to tell you detailed information about the fish, including where it is sourced from, how it was caught, how it has been processed/stored, and when it was delivered, if applicable. When available, try replacing unsustainable fish with similar but more sustainable varieties.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fish), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [nigerian](../cuisines/nigerian.md): in 8 of 152 recipes
 
 ## Nutrition per 100 g
 
-Fish, cooked (average) (cooked; same food).
+Fish (average), raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 22.5 g |
-| Fat | 5.62 g |
-| Saturated fat | 1.18 g |
-| Carbohydrate | 0.32 g |
-| Sugars | trace |
+| Energy | 124 kcal |
+| Protein | 19.1 g |
+| Fat | 5.3 g |
+| Saturated fat | 0.8 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.25 g |
-| Calcium | 27.5 mg |
-| Iron | 0.6 mg |
-| Magnesium | 29.9 mg |
-| Potassium | 356 mg |
-| Zinc | 0.63 mg |
-| Iodine | 57.7 µg |
-| Selenium | 30.9 µg |
-| Vitamin A | 13 µg |
-| Vitamin D | 3.67 µg |
-| Vitamin C | 0.79 mg |
-| Vitamin B1 | 0.11 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 4.32 mg |
-| Vitamin B6 | 0.32 mg |
-| Folate (B9) | 16.1 µg |
-| Vitamin B12 | 3.9 µg |
+| Salt | 0.2 g |
+| Calcium | 17 mg |
+| Iron | 0.5 mg |
+| Magnesium | 25 mg |
+| Potassium | 410 mg |
+| Zinc | 0.4 mg |
+| Iodine | 65 µg |
+| Selenium | 33 µg |
+| Vitamin A | 7 µg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 4.92 mg |
+| Vitamin B6 | 0.36 mg |
+| Folate (vitamin B11) | 11.2 µg |
+| Vitamin B12 | 3.38 µg |
+| Vitamin C | 0.6 mg |
+| Vitamin D | 4.7 µg |
+| Vitamin E | 1.12 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26140. A nutrient that is not listed is not known.
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 1098. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/fish](https://www.britannica.com/animal/fish)
 
 ## Recipes (37)
 

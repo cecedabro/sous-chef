@@ -18,5 +18,9 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[FoodOn 00003258](http://purl.obolibrary.org/obo/FOODON_00003258)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

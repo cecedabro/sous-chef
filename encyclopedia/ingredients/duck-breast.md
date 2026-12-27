@@ -17,6 +17,7 @@ Duck, breast fillet, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 337 kcal |
 | Protein | 17.9 g |
 | Fat | 29.4 g |
 | Saturated fat | 8.95 g |
@@ -27,6 +28,12 @@ Duck, breast fillet, raw (raw; same food).
 | Calcium | 5 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36206. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 14.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Duck, breast fillet"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

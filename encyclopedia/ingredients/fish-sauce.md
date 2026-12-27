@@ -54,6 +54,16 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 [Garum](../mixes/w-garum.md), [Nam phrik](../mixes/w-nam-phrik.md)
 
+## Choosing and keeping
+
+The first step to selecting fish sauce is to make sure you're looking for the right thing, since a few things can be translated to "fish sauce" in English. You'll want to steer clear of any pastes or thick sauces, which are not used in the same way as the translucent fish sauce described here. Country of origin is not usually important, but most fish sauces are made in Southeast Asia. Next, you'll want to choose a high quality brand. Generally, quality fish sauce should contain only water, fish or fish "extract", salt, and sugar.***' It should also contain relatively high amounts of protein, which indicates that it has been less diluted—the recommendation is to select a brand with at least 2 g protein per tablespoon.***'
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fish_Sauce), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[soy sauce](../ingredients/soy-sauce.md)**: "Soy sauce can be tried, though it has a different flavor profile and won't work in a dish where fish sauce contributes most of the flavor." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Fish_Sauce))
+
 ## Cuisines that use it most
 
 - [thai](../cuisines/thai.md): in 15 of 36 recipes
@@ -64,6 +74,7 @@ Nuoc mam sauce or fish sauce, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 81.2 kcal |
 | Protein | 9.3 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -73,6 +84,16 @@ Nuoc mam sauce or fish sauce, prepacked (as-sold; same food).
 | Salt | 22.2 g |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11194. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Nuoc mam sauce or fish sauce, prepacked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/fish-sauce](https://www.britannica.com/topic/fish-sauce)
 
 ## Recipes (30)
 

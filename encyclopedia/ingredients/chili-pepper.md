@@ -6,6 +6,10 @@
 
 Fruit of plants from the genus Capsicum, members of the nightshade family, Solanaceae. [Wikipedia](https://en.wikipedia.org/wiki/Chili_pepper) · [Nederlands](https://nl.wikipedia.org/wiki/Chilipeper) · [Wikidata Q165199](https://www.wikidata.org/wiki/Q165199)
 
+## What it weighs
+
+piece: about 45 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw"); decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -50,6 +54,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Berbere](../mixes/w-berbere.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Chimichurri](../mixes/w-chimichurri.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Doubanjiang](../mixes/w-doubanjiang.md), [Harissa](../mixes/w-harissa.md), [Idli podi](../mixes/w-idli-podi.md), [Kala masala](../mixes/w-kala-masala.md), [Lunumiris](../mixes/w-lunumiris.md), [Meat Masala](../mixes/m-meat-masala.md), [Merkén](../mixes/w-merken.md), [Mitmita](../mixes/w-mitmita.md), [Mole (sauce)](../mixes/w-mole-sauce.md), [Nam phrik](../mixes/w-nam-phrik.md), [Pilpelchuma](../mixes/w-pilpelchuma.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Sambal](../mixes/w-sambal.md), [Shichimi](../mixes/w-shichimi.md), [Sofrito](../mixes/w-sofrito.md), [Tajín seasoning](../mixes/w-tajin-seasoning.md), [Tempering (spices)](../mixes/w-tempering-spices.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md), [Zhug](../mixes/w-zhug.md)
 
+## Choosing and keeping
+
+Select fresh chiles like you would many other fresh vegetables. The flesh and skin should be firm, crisp, and unblemished. Overly soft or wrinkled skin indicates chiles past their prime. High-quality dried chiles should still have some moisture, much like raisins, and should not feel like paper or cardboard.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chiles), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indonesian](../cuisines/indonesian.md): in 4 of 26 recipes
@@ -64,6 +74,7 @@ Chili pepper, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 37.4 kcal |
 | Protein | 1.87 g |
 | Fat | 0.44 g |
 | Saturated fat | 0.042 g |
@@ -77,17 +88,27 @@ Chili pepper, raw (raw; same food).
 | Potassium | 322 mg |
 | Zinc | 0.26 mg |
 | Vitamin A | 44.5 µg |
+| Vitamin B1 (thiamin) | 0.072 mg |
+| Vitamin B2 (riboflavin) | 0.086 mg |
+| Vitamin B3 (niacin) | 1.24 mg |
+| Vitamin B6 | 0.51 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 144 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.69 mg |
 | Vitamin K1 | 14 µg |
-| Vitamin C | 144 mg |
-| Vitamin B1 | 0.072 mg |
-| Vitamin B2 | 0.086 mg |
-| Vitamin B3 | 1.24 mg |
-| Vitamin B6 | 0.51 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Chili pepper, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/chili-pepper](https://www.britannica.com/plant/chili-pepper)
 
 ## Recipes (88)
 

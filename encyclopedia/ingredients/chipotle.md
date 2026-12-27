@@ -2,6 +2,14 @@
 
 *chipotle*, vegetable. Family: chipotle → chili pepper.
 
+## What it is
+
+Smoke-dried jalapeño. [Wikipedia](https://en.wikipedia.org/wiki/Chipotle) · [Nederlands](https://nl.wikipedia.org/wiki/Chipotle) · [Wikidata Q860808](https://www.wikidata.org/wiki/Q860808)
+
+## What it weighs
+
+piece: about 45 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw"); decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -20,6 +28,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Mrs. Dash](../mixes/w-mrs-dash.md)
 
+## Choosing and keeping
+
+As a dried food, chipotles keep well at room temperature when kept away from light, heat, air, and moisture. Under ideal conditions, they can last for a couple years. Canned chiles in adobo can last for days to weeks in the fridge after opening.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chipotle_Pepper), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 5 of 492 recipes
@@ -30,6 +44,7 @@ Chili pepper, raw (raw; borrowed from chili pepper).
 
 | What | Amount |
 |---|---|
+| Energy | 37.4 kcal |
 | Protein | 1.87 g |
 | Fat | 0.44 g |
 | Saturated fat | 0.042 g |
@@ -43,15 +58,15 @@ Chili pepper, raw (raw; borrowed from chili pepper).
 | Potassium | 322 mg |
 | Zinc | 0.26 mg |
 | Vitamin A | 44.5 µg |
+| Vitamin B1 (thiamin) | 0.072 mg |
+| Vitamin B2 (riboflavin) | 0.086 mg |
+| Vitamin B3 (niacin) | 1.24 mg |
+| Vitamin B6 | 0.51 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 144 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.69 mg |
 | Vitamin K1 | 14 µg |
-| Vitamin C | 144 mg |
-| Vitamin B1 | 0.072 mg |
-| Vitamin B2 | 0.086 mg |
-| Vitamin B3 | 1.24 mg |
-| Vitamin B6 | 0.51 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
 

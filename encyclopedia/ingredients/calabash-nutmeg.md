@@ -10,6 +10,10 @@ Species of plant. Latin: *Monodora myristica*. [Wikipedia](https://en.wikipedia.
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 3154077](https://www.gbif.org/species/3154077) · [NCBI taxonomy 296852](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=296852) · [World Flora Online wfo-0000373016](https://www.worldfloraonline.org/taxon/wfo-0000373016)
+
 ## Recipes (1)
 
 - [African Salad II](../../catalogue/recipes/a/african-salad-ii.md)

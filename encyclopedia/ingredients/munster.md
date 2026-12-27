@@ -2,6 +2,10 @@
 
 *munsterkaas*, dairy and egg. Family: munster → cheese.
 
+## What it weighs
+
+decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, muenster"); decilitre shredded: about 47.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, muenster").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -10,12 +14,19 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 - allergen: contains milk
 
+## Choosing and keeping
+
+Like other fresh cheeses, muenster should be stored in the fridge.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Muenster_Cheese), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Munster cheese, from cow's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 324 kcal |
 | Protein | 20.4 g |
 | Fat | 26.8 g |
 | Saturated fat | 18.9 g |
@@ -31,18 +42,24 @@ Munster cheese, from cow's milk (as-sold; same food).
 | Iodine | 30.4 µg |
 | Selenium | 4.32 µg |
 | Vitamin A | 298 µg |
+| Vitamin B1 (thiamin) | 0.013 mg |
+| Vitamin B2 (riboflavin) | 0.32 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.056 mg |
+| Folate (vitamin B11) | 12 µg |
+| Vitamin B12 | 1.47 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.6 µg |
 | Vitamin E | 0.26 mg |
 | Vitamin K1 | 2.5 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.013 mg |
-| Vitamin B2 | 0.32 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.056 mg |
-| Folate (B9) | 12 µg |
-| Vitamin B12 | 1.47 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12039. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Munster cheese, from cow's milk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

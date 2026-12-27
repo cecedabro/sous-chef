@@ -8,7 +8,7 @@ Thickening agent. [Wikipedia](https://en.wikipedia.org/wiki/Potato_starch) · [N
 
 ## What it weighs
 
-decilitre: about 70 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Potato starch".
+decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Potato starch"); tablespoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Potato starch").
 
 ## Diet
 
@@ -40,6 +40,7 @@ Potato starch (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 348 kcal |
 | Protein | 0 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.039 g |
@@ -53,16 +54,22 @@ Potato starch (as-sold; same food).
 | Zinc | 0.16 mg |
 | Iodine | 0.49 µg |
 | Selenium | 0.4 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.0055 mg |
-| Vitamin B2 | 0.005 mg |
-| Vitamin B3 | 0.12 mg |
+| Vitamin B1 (thiamin) | 0.0055 mg |
+| Vitamin B2 (riboflavin) | 0.005 mg |
+| Vitamin B3 (niacin) | 0.12 mg |
 | Vitamin B6 | 0.01 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 4090. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.1 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Potato starch"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (8)
 

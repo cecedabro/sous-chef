@@ -6,6 +6,10 @@
 
 A type of small tomato. Latin: *Solanum lycopersicum var. cerasiforme*. [Wikipedia](https://en.wikipedia.org/wiki/Cherry_tomato) · [Nederlands](https://nl.wikipedia.org/wiki/Kerstomaat) · [Wikidata Q6540634](https://www.wikidata.org/wiki/Q6540634)
 
+## What it weighs
+
+piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato, imported, raw"); slice: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato, imported, raw"); decilitre chopped: about 76.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomatoes, red, ripe, raw, year round average").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -24,6 +28,7 @@ Tomato, cherry, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 31.8 kcal |
 | Protein | 1.31 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -39,17 +44,27 @@ Tomato, cherry, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 113 µg |
+| Vitamin B1 (thiamin) | 0.048 mg |
+| Vitamin B2 (riboflavin) | 0.018 mg |
+| Vitamin B3 (niacin) | 0.92 mg |
+| Vitamin B6 | 0.096 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 21.8 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.4 mg |
 | Vitamin K1 | 2.83 µg |
-| Vitamin C | 21.8 mg |
-| Vitamin B1 | 0.048 mg |
-| Vitamin B2 | 0.018 mg |
-| Vitamin B3 | 0.92 mg |
-| Vitamin B6 | 0.096 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20172. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tomato, cherry, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[GBIF 2930165](https://www.gbif.org/species/2930165) · [NCBI taxonomy 195583](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=195583)
 
 ## Recipes (8)
 

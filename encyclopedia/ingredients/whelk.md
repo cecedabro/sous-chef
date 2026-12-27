@@ -18,6 +18,7 @@ Whelk, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 131 kcal |
 | Protein | 23.8 g |
 | Fat | 0.57 g |
 | Saturated fat | 0.16 g |
@@ -31,18 +32,22 @@ Whelk, raw (raw; same food).
 | Potassium | 347 mg |
 | Zinc | 1.62 mg |
 | Vitamin A | 26 µg |
+| Vitamin B1 (thiamin) | 0.028 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 1.08 mg |
+| Vitamin B6 | 0.34 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 9.07 µg |
+| Vitamin C | 4 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.13 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 4 mg |
-| Vitamin B1 | 0.028 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 1.08 mg |
-| Vitamin B6 | 0.34 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 9.07 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10019. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/northern-whelk](https://www.britannica.com/animal/northern-whelk) · [GBIF 2305073](https://www.gbif.org/species/2305073) · [NCBI taxonomy 37541](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=37541)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

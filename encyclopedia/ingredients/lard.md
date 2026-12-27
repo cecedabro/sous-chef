@@ -6,6 +6,10 @@
 
 Semi-solid white fat product obtained by rendering the fatty tissue of the pig. [Wikipedia](https://en.wikipedia.org/wiki/Lard) · [Nederlands](https://nl.wikipedia.org/wiki/Reuzel) · [Wikidata Q72827](https://www.wikidata.org/wiki/Q72827)
 
+## What it weighs
+
+decilitre: about 86.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lard").
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -34,6 +38,12 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 [Sofrito](../mixes/w-sofrito.md)
 
+## Choosing and keeping
+
+Lard can usually be sourced from a butcher or grocery store. Fresh lard should be kept in the refrigerator, wrapped to avoid rancidity and absorption of odors. It will keep on the order of months, and the main loss of quality comes from rancidity.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lard), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [british](../cuisines/british.md): in 3 of 82 recipes
@@ -44,13 +54,14 @@ Lard (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 891 kcal |
 | Protein | trace |
 | Fat | 99 g |
 | Saturated fat | 40.3 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Sodium | 2 mg |
+| Salt | below 0.005 g |
 | Calcium | 1 mg |
 | Iron | 0.1 mg |
 | Magnesium | 1 mg |
@@ -58,16 +69,20 @@ Lard (as-sold; same food).
 | Iodine | trace |
 | Selenium | trace |
 | Vitamin A | trace |
-| Vitamin E | 1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | trace |
-| Vitamin B2 | trace |
-| Vitamin B3 | trace |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | trace |
 | Vitamin B6 | trace |
-| Folate (B9) | trace |
+| Folate (vitamin B11) | trace |
 | Vitamin B12 | trace |
+| Vitamin C | 0 mg |
+| Vitamin E | 1 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-010. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/lard](https://www.britannica.com/topic/lard)
 
 ## Recipes (19)
 

@@ -12,6 +12,7 @@ Chick pea, dried (dried; borrowed from chickpea).
 
 | What | Amount |
 |---|---|
+| Energy | 350 kcal |
 | Protein | 20.5 g |
 | Fat | 6.04 g |
 | Saturated fat | 0.6 g |
@@ -27,15 +28,15 @@ Chick pea, dried (dried; borrowed from chickpea).
 | Iodine | 0.6 µg |
 | Selenium | 2 µg |
 | Vitamin A | 3.33 µg |
+| Vitamin B1 (thiamin) | 0.48 mg |
+| Vitamin B2 (riboflavin) | 0.21 mg |
+| Vitamin B3 (niacin) | 1.54 mg |
+| Vitamin B6 | 0.54 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 3.1 mg |
 | Vitamin K1 | 9 µg |
-| Vitamin C | 4 mg |
-| Vitamin B1 | 0.48 mg |
-| Vitamin B2 | 0.21 mg |
-| Vitamin B3 | 1.54 mg |
-| Vitamin B6 | 0.54 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20516. A nutrient that is not listed is not known.
 

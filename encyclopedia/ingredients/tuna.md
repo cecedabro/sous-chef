@@ -50,6 +50,7 @@ Tuna, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 155 kcal |
 | Protein | 24 g |
 | Fat | 5.38 g |
 | Saturated fat | 1 g |
@@ -65,17 +66,27 @@ Tuna, raw (raw; same food).
 | Iodine | 26.9 µg |
 | Selenium | 97.1 µg |
 | Vitamin A | 265 µg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 11 mg |
+| Vitamin B6 | 0.54 mg |
+| Folate (vitamin B11) | 13.6 µg |
+| Vitamin B12 | 3.79 µg |
+| Vitamin C | 1.37 mg |
 | Vitamin D | 7.8 µg |
 | Vitamin E | 1.2 mg |
-| Vitamin C | 1.37 mg |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 11 mg |
-| Vitamin B6 | 0.54 mg |
-| Folate (B9) | 13.6 µg |
-| Vitamin B12 | 3.79 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26053. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tuna, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[GBIF 2373932](https://www.gbif.org/species/2373932) · [NCBI taxonomy 8234](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8234)
 
 ## Recipes (7)
 

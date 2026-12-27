@@ -2,6 +2,10 @@
 
 *cornichon*, vegetable. Family: cornichon → pickle.
 
+## What it weighs
+
+slice: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cucumber, pickled").
+
 ## Safety
 
 - allergen: may contain mustard
@@ -12,6 +16,7 @@ Cucumber, pickled (as-sold; borrowed from pickle).
 
 | What | Amount |
 |---|---|
+| Energy | 37 kcal |
 | Protein | 0.7 g |
 | Fat | 0.7 g |
 | Saturated fat | 0.2 g |
@@ -27,15 +32,15 @@ Cucumber, pickled (as-sold; borrowed from pickle).
 | Iodine | 0.2 µg |
 | Selenium | 0 µg |
 | Vitamin A | 30 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.09 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 8 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.2 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.09 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 8 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.076. A nutrient that is not listed is not known.
 

@@ -6,6 +6,10 @@
 
 Potato dish. [Wikipedia](https://en.wikipedia.org/wiki/Mashed_potato) · [Nederlands](https://nl.wikipedia.org/wiki/Aardappelpuree) · [Wikidata Q322787](https://www.wikidata.org/wiki/Q322787)
 
+## What it weighs
+
+decilitre: about 96.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Potatoes, mashed, ready-to-eat").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -26,33 +30,41 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Mashed potatoes (average) (as-sold; the closest food in the table).
+Potatoes, mashed, ready-to-eat (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 2.1 g |
-| Fat | 3.7 g |
-| Saturated fat | 1.84 g |
-| Carbohydrate | 13 g |
-| Sugars | 1.54 g |
-| Fibre | 1.64 g |
-| Salt | 0.37 g |
-| Calcium | 35.4 mg |
-| Iron | 0.26 mg |
-| Magnesium | 15.5 mg |
-| Potassium | 238 mg |
-| Zinc | 0.24 mg |
-| Vitamin A | 25.5 µg |
-| Vitamin D | 0.17 µg |
-| Vitamin C | 5.98 mg |
-| Vitamin B1 | 0.077 mg |
-| Vitamin B2 | 0.065 mg |
-| Vitamin B3 | 0.97 mg |
-| Vitamin B6 | 0.16 mg |
-| Folate (B9) | 6.68 µg |
-| Vitamin B12 | 0.089 µg |
+| Energy | 106 kcal |
+| Protein | 1.97 g |
+| Fat | 5.01 g |
+| Saturated fat | 2.632 g |
+| Carbohydrate | below 11.39 g |
+| Sugars | 1.76 g |
+| Fibre | 1.9 g |
+| Salt | below 0.745 g |
+| Calcium | 34 mg |
+| Iron | 0.27 mg |
+| Magnesium | 14 mg |
+| Potassium | 274 mg |
+| Zinc | 0.3 mg |
+| Selenium | 26.9 µg |
+| Vitamin A | below 55.2 µg |
+| Vitamin B1 (thiamin) | 0.085 mg |
+| Vitamin B2 (riboflavin) | 0.088 mg |
+| Vitamin B3 (niacin) | 1.02 mg |
+| Vitamin B6 | 0.109 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 0.22 µg |
+| Vitamin C | 0.1 mg |
+| Vitamin D | 0.1 µg |
+| Vitamin E | 0.29 mg |
+| Vitamin K1 | 2.4 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 4047. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169768. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/mashed-potato](https://www.britannica.com/topic/mashed-potato)
 
 ## Recipes (5)
 

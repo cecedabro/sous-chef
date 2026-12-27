@@ -2,6 +2,10 @@
 
 *marcona-amandel*, nut and seed. Family: marcona almond → almond.
 
+## What it weighs
+
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Almonds"); piece: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Almonds").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -16,6 +20,7 @@ Almond, with peel, no added salt (as-sold; borrowed from almond).
 
 | What | Amount |
 |---|---|
+| Energy | 615 kcal |
 | Protein | 18.8 g |
 | Fat | 51.3 g |
 | Saturated fat | 4.11 g |
@@ -31,15 +36,15 @@ Almond, with peel, no added salt (as-sold; borrowed from almond).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.61 µg |
+| Vitamin B1 (thiamin) | 0.15 mg |
+| Vitamin B2 (riboflavin) | 0.29 mg |
+| Vitamin B3 (niacin) | 1.97 mg |
+| Vitamin B6 | 0.07 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 22.3 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.15 mg |
-| Vitamin B2 | 0.29 mg |
-| Vitamin B3 | 1.97 mg |
-| Vitamin B6 | 0.07 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15000. A nutrient that is not listed is not known.
 

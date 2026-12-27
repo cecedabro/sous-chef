@@ -42,6 +42,7 @@ Pepperoni (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 453 kcal |
 | Protein | 24.3 g |
 | Fat | 39 g |
 | Saturated fat | 12.6 g |
@@ -57,14 +58,14 @@ Pepperoni (as-sold; same food).
 | Iodine | 0 µg |
 | Selenium | 17 µg |
 | Vitamin A | 12 µg |
+| Vitamin B1 (thiamin) | 0.7 mg |
+| Vitamin B2 (riboflavin) | 0.3 mg |
+| Vitamin B3 (niacin) | 7 mg |
+| Vitamin B6 | 0.42 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 0.8 µg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.9 mg |
-| Vitamin B1 | 0.7 mg |
-| Vitamin B2 | 0.3 mg |
-| Vitamin B3 | 7 mg |
-| Vitamin B6 | 0.42 mg |
-| Folate (B9) | 5 µg |
-| Vitamin B12 | 0.8 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.475. A nutrient that is not listed is not known.
 

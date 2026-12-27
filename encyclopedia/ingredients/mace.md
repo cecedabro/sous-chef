@@ -56,22 +56,26 @@ Mace, ground (dried; same food).
 | Protein | 6.7 g |
 | Fat | 32.4 g |
 | Saturated fat | 9.5 g |
-| Sodium | 80 mg |
+| Salt | below 0.2 g |
 | Calcium | 250 mg |
 | Iron | 13.9 mg |
 | Magnesium | 160 mg |
 | Potassium | 460 mg |
 | Zinc | 2.3 mg |
 | Vitamin A | 80 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.31 mg |
-| Vitamin B2 | 0.45 mg |
-| Vitamin B3 | 1.3 mg |
-| Folate (B9) | 0 µg |
+| Vitamin B1 (thiamin) | 0.31 mg |
+| Vitamin B2 (riboflavin) | 0.45 mg |
+| Vitamin B3 (niacin) | 1.3 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-834. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/mace-spice](https://www.britannica.com/topic/mace-spice)
 
 ## Recipes (18)
 

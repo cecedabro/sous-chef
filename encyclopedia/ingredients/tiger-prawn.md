@@ -8,7 +8,7 @@ Species of crustacean. Latin: *Penaeus monodon*. [Wikipedia](https://en.wikipedi
 
 ## What it weighs
 
-piece: about 17 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "King prawns, raw".
+piece: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "King prawns, raw"); decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shrimps, in brine, drained").
 
 ## Diet
 
@@ -41,6 +41,7 @@ King prawns, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 77 kcal |
 | Protein | 17.6 g |
 | Fat | 0.7 g |
 | Saturated fat | 0.2 g |
@@ -56,17 +57,21 @@ King prawns, raw (raw; same food).
 | Iodine | 5 µg |
 | Selenium | 34 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 11 µg |
+| Vitamin B12 | 1 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.8 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 11 µg |
-| Vitamin B12 | 1 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.340. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 2223418](https://www.gbif.org/species/2223418) · [NCBI taxonomy 6687](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6687)
 
 ## Recipes (3)
 

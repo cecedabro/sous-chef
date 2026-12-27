@@ -25,6 +25,10 @@ Substance added to food to give it the basic taste of sweetness. [Wikipedia](htt
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/sweetener](https://www.britannica.com/topic/sweetener)
+
 ## Recipes (5)
 
 - [Rosehip Tea](../../catalogue/recipes/r/rosehip-tea.md)

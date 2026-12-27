@@ -32,6 +32,7 @@ Nutritional yeast (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 295 kcal |
 | Protein | 46.6 g |
 | Fat | 5.2 g |
 | Saturated fat | 1.1 g |
@@ -47,15 +48,15 @@ Nutritional yeast (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 12 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 30.3 mg |
+| Vitamin B2 (riboflavin) | 11.5 mg |
+| Vitamin B3 (niacin) | 156 mg |
+| Vitamin B6 | 19.3 mg |
+| Folate (vitamin B11) | 3070 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.3 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 30.3 mg |
-| Vitamin B2 | 11.5 mg |
-| Vitamin B3 | 156 mg |
-| Vitamin B6 | 19.3 mg |
-| Folate (B9) | 3070 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.214. A nutrient that is not listed is not known.
 

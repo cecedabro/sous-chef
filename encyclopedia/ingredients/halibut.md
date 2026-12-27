@@ -34,28 +34,33 @@ Halibut, flesh only, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 103 kcal |
 | Protein | 21.5 g |
 | Fat | 1.9 g |
 | Saturated fat | 0.3 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Sodium | 60 mg |
+| Salt | below 0.15 g |
 | Calcium | 29 mg |
 | Iron | 0.5 mg |
 | Magnesium | 25 mg |
 | Potassium | 410 mg |
 | Zinc | 0.4 mg |
 | Iodine | 40 µg |
-| Vitamin E | 0.85 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.07 mg |
-| Vitamin B3 | 5.8 mg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.07 mg |
+| Vitamin B3 (niacin) | 5.8 mg |
 | Vitamin B6 | 0.38 mg |
-| Folate (B9) | 9 µg |
+| Folate (vitamin B11) | 9 µg |
 | Vitamin B12 | 1 µg |
+| Vitamin C | trace |
+| Vitamin E | 0.85 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-073. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/halibut](https://www.britannica.com/animal/halibut)
 
 ## Recipes (3)
 

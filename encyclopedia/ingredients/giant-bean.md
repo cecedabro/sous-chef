@@ -2,41 +2,47 @@
 
 *gigantesboon*, plant protein and pulse. Family: giant bean → white bean.
 
+## What it weighs
+
+decilitre: about 85.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, white, mature seeds, raw").
+
 ## Safety
 
 - dried: soak 6 hours, new water, boil 30 minutes ([EFSA](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa))
 
 ## Nutrition per 100 g
 
-Haricot bean, dried (dried; borrowed from white bean).
+Beans, white, mature seeds, raw (raw; borrowed from white bean).
 
 | What | Amount |
 |---|---|
-| Protein | 23.4 g |
+| Energy | 333 kcal |
+| Protein | 23.36 g |
 | Fat | 0.85 g |
-| Saturated fat | 0.22 g |
-| Carbohydrate | 43.9 g |
+| Saturated fat | 0.219 g |
+| Carbohydrate | below 45.07 g |
+| Sugars | 2.11 g |
 | Fibre | 15.2 g |
-| Salt | 0.04 g |
+| Salt | below 0.04 g |
 | Calcium | 240 mg |
-| Iron | 10.4 mg |
+| Iron | 10.44 mg |
 | Magnesium | 190 mg |
-| Potassium | 1800 mg |
+| Potassium | 1795 mg |
 | Zinc | 3.67 mg |
-| Iodine | 1.2 µg |
-| Selenium | 11.9 µg |
-| Vitamin A | 0 µg |
+| Selenium | 12.8 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.437 mg |
+| Vitamin B2 (riboflavin) | 0.146 mg |
+| Vitamin B3 (niacin) | 0.479 mg |
+| Vitamin B6 | 0.318 mg |
+| Folate (vitamin B11) | 388 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.21 mg |
 | Vitamin K1 | 5.6 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.44 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 0.48 mg |
-| Vitamin B6 | 0.32 mg |
-| Vitamin B12 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20501. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 175202. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

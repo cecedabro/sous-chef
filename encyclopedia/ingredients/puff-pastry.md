@@ -8,7 +8,7 @@ Light, flaky pastry. [Wikipedia](https://en.wikipedia.org/wiki/Puff_pastry) · [
 
 ## What it weighs
 
-piece: about 85 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Puff pastry".
+piece: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Puff pastry").
 
 ## Diet
 
@@ -48,6 +48,7 @@ Puff pastry (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 397 kcal |
 | Protein | 5.3 g |
 | Fat | 26.2 g |
 | Saturated fat | 12.6 g |
@@ -63,17 +64,21 @@ Puff pastry (as-sold; same food).
 | Iodine | 0 µg |
 | Selenium | 2 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.7 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 2 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 0.7 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.130. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/puff-pastry](https://www.britannica.com/topic/puff-pastry)
 
 ## Recipes (15)
 

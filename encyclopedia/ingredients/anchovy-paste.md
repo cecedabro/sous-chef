@@ -22,6 +22,12 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[croutons](../ingredients/croutons.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[tarragon vinegar](../ingredients/tarragon-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
+## Choosing and keeping
+
+Anchovy paste has a relatively long shelf life of 1–2 years when properly stored in the fridge. Make sure it is completely sealed, and discard it if it develops off or unusual odors.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Anchovy_Paste), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.

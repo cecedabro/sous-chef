@@ -40,12 +40,19 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [carrot](../ingredients/carrot.md) + [cumin](../ingredients/cumin.md) + [zucchini](../ingredients/zucchini.md): 4 recipes
 - [carrot](../ingredients/carrot.md) + [turmeric](../ingredients/turmeric.md) + [zucchini](../ingredients/zucchini.md): 4 recipes
 
+## Season
+
+The zucchini season starts in early summer and end at the start of autumn. Out of season, courgettes are grown in greenhouses.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Zucchini), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Courgette or zucchini, flesh and skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 16.7 kcal |
 | Protein | 1.21 g |
 | Fat | 0.32 g |
 | Saturated fat | 0.084 g |
@@ -61,17 +68,23 @@ Courgette or zucchini, flesh and skin, raw (raw; same food).
 | Iodine | 1.64 µg |
 | Selenium | 0.76 µg |
 | Vitamin A | 10 µg |
+| Vitamin B1 (thiamin) | 0.045 mg |
+| Vitamin B2 (riboflavin) | 0.094 mg |
+| Vitamin B3 (niacin) | 0.45 mg |
+| Vitamin B6 | 0.16 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 17.9 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.12 mg |
 | Vitamin K1 | 4.3 µg |
-| Vitamin C | 17.9 mg |
-| Vitamin B1 | 0.045 mg |
-| Vitamin B2 | 0.094 mg |
-| Vitamin B3 | 0.45 mg |
-| Vitamin B6 | 0.16 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20020. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Courgette or zucchini, pulp and peel, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (21)
 

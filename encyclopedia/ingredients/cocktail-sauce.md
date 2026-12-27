@@ -12,6 +12,7 @@ Cocktail style sauce, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 572 kcal |
 | Protein | 1.33 g |
 | Fat | 58.7 g |
 | Saturated fat | 5 g |

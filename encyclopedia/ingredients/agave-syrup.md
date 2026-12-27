@@ -8,7 +8,7 @@ Sweetener. [Wikipedia](https://en.wikipedia.org/wiki/Agave_syrup) · [Wikidata Q
 
 ## What it weighs
 
-tablespoon: about 16 g, decilitre: about 140 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Agave syrup".
+tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Agave syrup"); decilitre: about 140 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Agave syrup").
 
 ## Diet
 
@@ -44,6 +44,12 @@ Agave syrup (as-sold; same food).
 | Salt | 0.0072 g |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31089. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Syrup, agave"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

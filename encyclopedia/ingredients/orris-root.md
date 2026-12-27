@@ -14,5 +14,9 @@ Term for the roots of certain iris plants, commonly used as a fixative and base 
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/orrisroot](https://www.britannica.com/topic/orrisroot)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

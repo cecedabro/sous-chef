@@ -29,6 +29,7 @@ Quail egg, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 154 kcal |
 | Protein | 13.1 g |
 | Fat | 11.1 g |
 | Saturated fat | 3.56 g |
@@ -42,18 +43,22 @@ Quail egg, raw (raw; same food).
 | Potassium | 132 mg |
 | Zinc | 1.47 mg |
 | Vitamin A | 156 µg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.79 mg |
+| Vitamin B3 (niacin) | 0.15 mg |
+| Vitamin B6 | 0.15 mg |
+| Folate (vitamin B11) | 66 µg |
+| Vitamin B12 | 1.58 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 1.4 µg |
 | Vitamin E | 1.08 mg |
 | Vitamin K1 | 0.3 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B2 | 0.79 mg |
-| Vitamin B3 | 0.15 mg |
-| Vitamin B6 | 0.15 mg |
-| Folate (B9) | 66 µg |
-| Vitamin B12 | 1.58 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 22050. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[FoodOn 02020722](http://purl.obolibrary.org/obo/FOODON_02020722)
 
 ## Recipes (3)
 

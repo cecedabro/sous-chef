@@ -8,7 +8,7 @@ Species of grass cultivated as a food crop. Latin: *Zea mays*. [Wikipedia](https
 
 ## What it weighs
 
-decilitre: about 70 g, tablespoon: about 13 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sweet corn, frozen".
+decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sweet corn, frozen").
 
 ## Diet
 
@@ -51,6 +51,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Recado rojo](../mixes/w-recado-rojo.md)
 
+## Choosing and keeping
+
+When selecting fresh corn, look for green husks with no browning, sliminess, or mold. The silk will have some browning at the top, but it should not be excessive or decaying. The kernels should be plump and juicy. Avoid husked corn if you can. The corn can be stored for a few days in the fridge, but its sweetness will decrease as you let it sit, and it's best fresh. Frozen and canned sweetcorn is also available.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Corn), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 16 of 492 recipes
@@ -62,6 +68,7 @@ Sweet corn, frozen (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 87 kcal |
 | Protein | 3.3 g |
 | Fat | 1.9 g |
 | Saturated fat | 0.2 g |
@@ -77,17 +84,28 @@ Sweet corn, frozen (raw; same food).
 | Iodine | 0 µg |
 | Selenium | 0 µg |
 | Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 1.5 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 40 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 4 mg |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 1.5 mg |
-| Vitamin B6 | 0.1 mg |
-| Folate (B9) | 40 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.745. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.9 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Sweetcorn"
+- 1.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sweet corn, on the cob, cooked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_8504](http://aims.fao.org/aos/agrovoc/c_8504) · [Britannica plant/corn-plant](https://www.britannica.com/plant/corn-plant) · [GBIF 5290052](https://www.gbif.org/species/5290052) · [NCBI taxonomy 4577](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4577) · [Plants For A Future Zea mays](https://pfaf.org/user/Plant.aspx?LatinName=Zea%20mays) · [World Flora Online wfo-0000907754](https://www.worldfloraonline.org/taxon/wfo-0000907754)
 
 ## Recipes (49)
 

@@ -1,6 +1,29 @@
-{% extends 'base.html' %}{% block title %}Your week{% endblock %}{% block main %}<h1>Your week</h1>
-{% if w.meals %}<p>{{ w.meals }} meal{{ 's' if w.meals != 1 }} logged on {{ w.days }} of the last 7 days. The numbers count {{ w.counted }} of {{ w.lines }} ingredient lines.</p><p class="soft">What you ate but did not log is not in here. So a low bar can simply mean: not logged.</p>
-{% if low %}<h2>Good to eat more of</h2>{% for r, foods in low %}<p><b>{{ r.name }}</b>: {% for i in foods[:6] %}<a href="/cook?q={{ names[i]|urlencode }}">{{ names[i] }}</a>{{ ', ' if not loop.last }}{% endfor %}</p>{% endfor %}{% elif w.meals < enough %}<p class="soft">Advice starts at {{ enough }} logged meals. With fewer it would be a guess.</p>{% endif %}
-<h2>Against the EU label amounts, for a whole week</h2><table class="week">{% for r in w.rows %}<tr><td>{{ r.name }}{% if r.limit %} <span class="soft">(less is fine)</span>{% endif %}</td><td><div class="bar{{ ' limit' if r.limit }}"><i style="width:{{ [r.percent, 100]|min }}%"></i></div></td><td>{{ '%.0f'|format(r.percent) }}%</td><td class="soft best">{{ r.best|join(', ') }}</td></tr>{% endfor %}</table>
-<p class="soft">Amounts: <a href="{{ source.url }}" target="_blank" rel="noreferrer noopener">{{ source.source }}</a>. One number for all adults, made for food labels. Not medical advice.</p>{% else %}<p>Nothing logged in the last 7 days. Open a recipe and press "I cooked this".</p>{% endif %}
-{% if meals %}<h2>Cooked</h2><ul class="lines">{% for m in meals %}<li><span>{% if m.recipe in known %}<a href="/recipe/{{ m.recipe }}">{{ m.title }}</a>{% else %}{{ m.title }}{% endif %} <span class="soft">{{ m.day }}{{ ', portions not known, so not counted' if not m.servings }}</span></span><form method="post" action="/rate"><input type="hidden" name="meal" value="{{ m.id }}"><select name="rating" aria-label="How was it">{% for n in range(1, 6) %}<option value="{{ n }}"{{ ' selected' if m.rating == n }}>{{ n }} of 5</option>{% endfor %}</select> <button>{{ 'Change' if m.rating else 'Rate' }}</button></form></li>{% endfor %}</ul>{% endif %}{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import pic, out with context %}{% block title %}Your week{% endblock %}
+{% block main %}
+<h1>Your week</h1>
+{% if w.meals %}
+<p>{{ w.meals }} meal{{ 's' if w.meals != 1 }} logged on {{ w.days }} of the last 7 days. The numbers count {{ w.counted }} of {{ w.lines }} ingredient lines.</p>
+<p class="soft">What you ate but did not log is not in here. So a low bar can simply mean: not logged.</p>
+
+<h2>Next to the Dutch advice</h2>
+<table class="facts">{% for g in plate %}{% set s = guidelines.sources[g.source] %}
+<tr><td style="width:26%"><b>{{ g.name }}</b><br><span class="soft">{{ g.said }}</span></td>
+<td>{% if g.grams %}<div class="level{{ '' if g.more else ' over' if g.had > g.grams else ' limit' }}" role="img" aria-label="{{ g.percent|round|int }}%"><i style="width:{{ [g.percent, 100]|min }}%"></i></div>{% endif %}<span class="soft best">{% for i in g.foods %}{{ names[i] }}{{ ', ' if not loop.last }}{% endfor %}</span></td>
+<td class="n">{{ g.had|number }} g{% if g.grams %}<br><span class="soft">{{ 'of' if g.more else 'max' }} {{ g.grams|number }} g</span>{% endif %}</td></tr>{% endfor %}</table>
+<p class="soft">Weights as in the recipe, so dried beans count for less than they are on your plate. From the Health Council of the Netherlands: {{ out(guidelines.sources['gr-2025'].url, 'advice 2025') }} and {{ out(guidelines.sources['gr-2015'].url, 'advice 2015') }}.</p>
+
+{% if low %}<h2>Good to eat more of</h2>{% for r, foods in low %}<p><b>{{ r.name }}</b> <span class="soft">{{ r.percent|round|int }}%</span></p><div class="chips">{% for i in foods[:6] %}<a class="chip" href="/cook?q={{ names[i]|urlencode }}">{% if picture(i) %}<img src="{{ picture(i) }}" alt="">{% endif %}{{ names[i] }}</a>{% endfor %}</div>{% endfor %}
+{% elif w.meals < enough %}<p class="soft">Advice about nutrients starts at {{ enough }} logged meals. With fewer it would be a guess.</p>{% endif %}
+
+<details{{ ' open' if w.meals >= enough }}><summary>All nutrients, for a whole week</summary>
+<table class="facts">{% for r in w.rows %}<tr><td style="width:30%">{{ r.name }}{% if r.limit %} <span class="soft">(less is fine)</span>{% endif %}</td><td><div class="level{{ ' limit' if r.limit }}" role="img" aria-label="{{ r.percent|round|int }}%"><i style="width:{{ [r.percent, 100]|min }}%"></i></div></td><td class="n">{{ r.percent|round|int }}%</td><td class="soft best">{% for i in r.best %}{{ names[i] }}{{ ', ' if not loop.last }}{% endfor %}</td></tr>{% endfor %}</table>
+<p class="soft">Compared with {{ reference.name }}: {{ out(reference.url, reference.source) }}. You can change this in <a href="/me">Me</a>. Not medical advice.</p></details>
+{% else %}
+<section class="card"><p>Nothing logged in the last 7 days. Open a dish and press "I cooked this". Then you see here how your week looks next to the official advice.</p><p><a class="btn main" href="/cook">Find a dish</a></p></section>
+{% endif %}
+
+{% if meals %}<h2>Cooked</h2><ul class="lines">{% for m in meals %}<li><span>{% if m.recipe in recipes %}<a href="/recipe/{{ m.recipe }}">{{ m.title }}</a>{% else %}{{ m.title }}{% endif %}<br><span class="soft">{{ m.day }}{{ ', portions not known, so not counted' if not m.servings }}</span></span>
+<form class="row" method="post" action="/rate"><input type="hidden" name="meal" value="{{ m.id }}"><select name="rating" aria-label="How was {{ m.title }}">{% for n in range(5, 0, -1) %}<option value="{{ n }}"{{ ' selected' if m.rating == n }}>{{ n }} of 5</option>{% endfor %}</select><button>{{ 'Change' if m.rating else 'Rate' }}</button></form></li>{% endfor %}</ul>{% endif %}
+
+<details><summary>What the advice says, in short</summary><ul>{% for h in guidelines.habits %}<li>{{ h.text }} <span class="proof">{{ out(guidelines.sources[h.source].url, guidelines.sources[h.source].who.split(' (')[0]) }}</span></li>{% endfor %}</ul></details>
+{% endblock %}

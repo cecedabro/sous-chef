@@ -28,6 +28,7 @@ Stockfish, dried fish (dried; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 327 kcal |
 | Protein | 78.5 g |
 | Fat | 1.4 g |
 | Saturated fat | 0.2 g |
@@ -42,15 +43,15 @@ Stockfish, dried fish (dried; same food).
 | Iodine | 155 µg |
 | Selenium | 25 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0.24 mg |
+| Vitamin B3 (niacin) | 7.5 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 10 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.4 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.01 mg |
-| Vitamin B2 | 0.24 mg |
-| Vitamin B3 | 7.5 mg |
-| Vitamin B6 | 0.02 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 10 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.041. A nutrient that is not listed is not known.
 

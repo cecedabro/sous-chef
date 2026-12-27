@@ -36,6 +36,7 @@ Pork, chop, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 164 kcal |
 | Protein | 19.8 g |
 | Fat | 9.3 g |
 | Saturated fat | 3.75 g |
@@ -51,18 +52,24 @@ Pork, chop, raw (raw; same food).
 | Iodine | 3.4 µg |
 | Selenium | below 40 µg |
 | Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.71 mg |
+| Vitamin B2 (riboflavin) | 0.18 mg |
+| Vitamin B3 (niacin) | 4.99 mg |
+| Vitamin B6 | 0.41 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0.35 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.6 µg |
 | Vitamin E | 0.17 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.71 mg |
-| Vitamin B2 | 0.18 mg |
-| Vitamin B3 | 4.99 mg |
-| Vitamin B6 | 0.41 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0.35 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28100. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pork, chop, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (8)
 

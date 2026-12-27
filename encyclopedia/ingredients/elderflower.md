@@ -20,5 +20,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[AGROVOC c_1414422589661](http://aims.fao.org/aos/agrovoc/c_1414422589661) · [Britannica plant/European-elder](https://www.britannica.com/plant/European-elder) · [GBIF 2888728](https://www.gbif.org/species/2888728) · [NCBI taxonomy 4202](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4202) · [World Flora Online wfo-0000439308](https://www.worldfloraonline.org/taxon/wfo-0000439308)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

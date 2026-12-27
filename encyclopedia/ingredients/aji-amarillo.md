@@ -6,12 +6,23 @@
 
 Variety of chili pepper. Latin: *Capsicum baccatum var. pendulum*. [Wikipedia](https://en.wikipedia.org/wiki/Ají_amarillo) · [Wikidata Q42682393](https://www.wikidata.org/wiki/Q42682393)
 
+## What it weighs
+
+piece: about 45 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw"); decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
+
+## Choosing and keeping
+
+They may be purchased fresh, frozen, dried, canned, or as a purée. When fresh, they should be crisp and not soft or discolored. The paste is typically just the boiled and puréed pepper, and it has a longer shelf life than the fresh pepper.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Aji_Amarillo), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Chili pepper, raw (raw; borrowed from chili pepper).
 
 | What | Amount |
 |---|---|
+| Energy | 37.4 kcal |
 | Protein | 1.87 g |
 | Fat | 0.44 g |
 | Saturated fat | 0.042 g |
@@ -25,17 +36,21 @@ Chili pepper, raw (raw; borrowed from chili pepper).
 | Potassium | 322 mg |
 | Zinc | 0.26 mg |
 | Vitamin A | 44.5 µg |
+| Vitamin B1 (thiamin) | 0.072 mg |
+| Vitamin B2 (riboflavin) | 0.086 mg |
+| Vitamin B3 (niacin) | 1.24 mg |
+| Vitamin B6 | 0.51 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 144 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.69 mg |
 | Vitamin K1 | 14 µg |
-| Vitamin C | 144 mg |
-| Vitamin B1 | 0.072 mg |
-| Vitamin B2 | 0.086 mg |
-| Vitamin B3 | 1.24 mg |
-| Vitamin B6 | 0.51 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 6402448](https://www.gbif.org/species/6402448) · [NCBI taxonomy 40320](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=40320) · [World Flora Online wfo-0001020018](https://www.worldfloraonline.org/taxon/wfo-0001020018)
 
 ## Recipes (2)
 

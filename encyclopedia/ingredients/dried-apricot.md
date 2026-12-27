@@ -8,7 +8,7 @@ Dehydrated fruit. [Wikipedia](https://en.wikipedia.org/wiki/Dried_apricot) · [W
 
 ## What it weighs
 
-piece: about 7 g, decilitre: about 50 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Apricots, dried".
+piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apricots, dried"); decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apricots, dried").
 
 ## Diet
 
@@ -39,6 +39,7 @@ Apricot, pitted, dried (dried; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 239 kcal |
 | Protein | 2.88 g |
 | Fat | 0.5 g |
 | Saturated fat | 0.19 g |
@@ -54,17 +55,23 @@ Apricot, pitted, dried (dried; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 3.89 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 1.12 mg |
+| Vitamin B6 | 0.48 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 5.52 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 1.12 mg |
-| Vitamin B6 | 0.48 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13001. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 3.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Apricot, pitted, dried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (6)
 

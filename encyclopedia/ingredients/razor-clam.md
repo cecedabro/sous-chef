@@ -14,6 +14,7 @@ Clam, raw (raw; borrowed from clam).
 
 | What | Amount |
 |---|---|
+| Energy | 80.5 kcal |
 | Protein | 11.5 g |
 | Fat | 2.65 g |
 | Saturated fat | 0.21 g |
@@ -28,16 +29,16 @@ Clam, raw (raw; borrowed from clam).
 | Zinc | 0.96 mg |
 | Iodine | 80 µg |
 | Vitamin A | 53 µg |
+| Vitamin B1 (thiamin) | 0.048 mg |
+| Vitamin B2 (riboflavin) | 0.13 mg |
+| Vitamin B3 (niacin) | 1.08 mg |
+| Vitamin B6 | 0.035 mg |
+| Folate (vitamin B11) | 10.5 µg |
+| Vitamin B12 | 11.3 µg |
+| Vitamin C | 13 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.68 mg |
 | Vitamin K1 | 0.2 µg |
-| Vitamin C | 13 mg |
-| Vitamin B1 | 0.048 mg |
-| Vitamin B2 | 0.13 mg |
-| Vitamin B3 | 1.08 mg |
-| Vitamin B6 | 0.035 mg |
-| Folate (B9) | 10.5 µg |
-| Vitamin B12 | 11.3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10017. A nutrient that is not listed is not known.
 

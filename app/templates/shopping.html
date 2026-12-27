@@ -1,0 +1,14 @@
+{% extends 'base.html' %}{% from 'parts.html' import pic with context %}{% block title %}Shopping list{% endblock %}
+{% block main %}
+<h1>Shopping list</h1>
+<form class="row" method="post" action="/shopping"><div class="grow"><input name="name" data-suggest autocomplete="off" aria-label="What to buy" placeholder="Eggs, prei, washing-up liquid"></div><button class="main">Add</button></form>
+{% if low %}<form class="row" method="post" action="/shopping" style="margin-top:10px"><span class="soft">Running low at home: {% for i in low %}{{ names[i] }}{{ ', ' if not loop.last }}<input type="hidden" name="ingredient" value="{{ i }}">{% endfor %}</span><button>Add these</button></form>{% endif %}
+{% if shelves %}
+<form method="post" action="/shopping/bought">
+{% for shelf, items in shelves %}<h2>{{ shelf }}</h2><ul class="lines">
+{% for x in items %}<li><label class="row" style="flex:1"><input type="checkbox" name="item" value="{{ x.id }}">{% if x.ingredient %}<span style="width:44px">{{ pic(x.ingredient) }}</span>{% endif %}<span>{{ x.text }}{% if x.recipe and x.recipe in titles %}<br><span class="soft">for {{ titles[x.recipe] }}</span>{% endif %}</span></label></li>{% endfor %}
+</ul>{% endfor %}
+<p class="row"><button class="main">Bought: put in my kitchen</button><button name="only_remove" value="1">Take off the list</button></p>
+</form>
+{% else %}<section class="card"><p>Nothing to buy. Open a dish and press "Put the missing on my list".</p><p><a class="btn main" href="/cook">Find a dish</a></p></section>{% endif %}
+{% endblock %}

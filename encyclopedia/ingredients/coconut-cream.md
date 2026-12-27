@@ -6,6 +6,10 @@
 
 Thick coconut milk used as ingredient. [Wikipedia](https://en.wikipedia.org/wiki/Coconut_cream) · [Wikidata Q1139302](https://www.wikidata.org/wiki/Q1139302)
 
+## What it weighs
+
+decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Nuts, coconut cream, raw (liquid expressed from grated meat)").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -17,7 +21,32 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Nuts, coconut cream, raw (liquid expressed from grated meat) (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 330 kcal |
+| Protein | 3.63 g |
+| Fat | 34.68 g |
+| Saturated fat | 30.753 g |
+| Carbohydrate | below 4.45 g |
+| Fibre | 2.2 g |
+| Salt | below 0.01 g |
+| Calcium | 11 mg |
+| Iron | 2.28 mg |
+| Magnesium | 28 mg |
+| Potassium | 325 mg |
+| Zinc | 0.96 mg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0.89 mg |
+| Vitamin B6 | 0.047 mg |
+| Folate (vitamin B11) | 23 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2.8 mg |
+| Vitamin D | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170580. A nutrient that is not listed is not known.
 
 ## Recipes (8)
 

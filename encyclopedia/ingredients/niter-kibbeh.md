@@ -18,6 +18,10 @@ Seasoned clarified butter used in Ethiopian and Eritrean cuisine. [Wikipedia](ht
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/niter-kebbeh](https://www.britannica.com/topic/niter-kebbeh)
+
 ## Recipes (3)
 
 - [Genfo (Ethiopian Porridge)](../../catalogue/recipes/g/genfo-ethiopian-porridge.md)

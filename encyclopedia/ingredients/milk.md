@@ -8,7 +8,7 @@ White liquid produced by the mammary glands of mammals. [Wikipedia](https://en.w
 
 ## What it weighs
 
-decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Milk, unspecified".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Milk, unspecified").
 
 ## Diet
 
@@ -52,6 +52,12 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 - **[cherry pie filling](../ingredients/cherry-pie-filling.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
+## Choosing and keeping
+
+If an English-language recipe calls for "milk" with no other qualifiers, it is typically referring to whole cow's milk. Using a milk other than the one called for by a recipe can result in changes to flavor and texture due to the differing composition.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Milk), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [austrian](../cuisines/austrian.md): in 13 of 32 recipes
@@ -63,6 +69,7 @@ Milk, semi-skimmed (average) (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 47.5 kcal |
 | Protein | 3.46 g |
 | Fat | 1.55 g |
 | Saturated fat | 0.98 g |
@@ -78,17 +85,21 @@ Milk, semi-skimmed (average) (as-sold; same food).
 | Iodine | 23.9 µg |
 | Selenium | 2.45 µg |
 | Vitamin A | 9.88 µg |
+| Vitamin B1 (thiamin) | 0.022 mg |
+| Vitamin B2 (riboflavin) | 0.23 mg |
+| Vitamin B3 (niacin) | 0.096 mg |
+| Vitamin B6 | 0.031 mg |
+| Vitamin B12 | 0.18 µg |
+| Vitamin C | 0.99 mg |
 | Vitamin D | 0.12 µg |
 | Vitamin E | 0.049 mg |
 | Vitamin K1 | 0.11 µg |
-| Vitamin C | 0.99 mg |
-| Vitamin B1 | 0.022 mg |
-| Vitamin B2 | 0.23 mg |
-| Vitamin B3 | 0.096 mg |
-| Vitamin B6 | 0.031 mg |
-| Vitamin B12 | 0.18 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19033. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/milk](https://www.britannica.com/topic/milk)
 
 ## Recipes (410)
 

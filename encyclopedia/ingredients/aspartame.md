@@ -8,6 +8,7 @@ Aspartame, in powder (dried; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 18.6 kcal |
 | Protein | 1 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |

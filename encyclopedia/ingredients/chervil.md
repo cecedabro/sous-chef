@@ -6,6 +6,10 @@
 
 Species of plant, chervil. Latin: *Anthriscus cerefolium*. [Wikipedia](https://en.wikipedia.org/wiki/Chervil) · [Nederlands](https://nl.wikipedia.org/wiki/Echte_kervel) · [Wikidata Q218462](https://www.wikidata.org/wiki/Q218462)
 
+## What it weighs
+
+decilitre: about 12.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, chervil, dried").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -29,12 +33,19 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Bouquet garni](../mixes/w-bouquet-garni.md), [Fines herbes](../mixes/w-fines-herbes.md), [Homemade Fines Herbes](../mixes/h-homemade-fines-herbes.md)
 
+## Choosing and keeping
+
+Chervil does not dry well and should be purchased fresh. Look for well-colored unwilted leaves.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chervil), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Chervil, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 48.3 kcal |
 | Protein | 3.31 g |
 | Fat | 0.55 g |
 | Saturated fat | 0.25 g |
@@ -50,16 +61,26 @@ Chervil, raw (raw; same food).
 | Iodine | 2.8 µg |
 | Selenium | 0.1 µg |
 | Vitamin A | 0 µg |
-| Vitamin D | trace |
-| Vitamin E | 1.45 mg |
-| Vitamin C | 48.5 mg |
-| Vitamin B1 | 0.063 mg |
-| Vitamin B2 | 0.17 mg |
-| Vitamin B3 | 0.75 mg |
+| Vitamin B1 (thiamin) | 0.063 mg |
+| Vitamin B2 (riboflavin) | 0.17 mg |
+| Vitamin B3 (niacin) | 0.75 mg |
 | Vitamin B6 | 0.013 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 48.5 mg |
+| Vitamin D | trace |
+| Vitamin E | 1.45 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11002. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Chervil, fresh"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/chervil](https://www.britannica.com/plant/chervil) · [GBIF 5371746](https://www.gbif.org/species/5371746) · [NCBI taxonomy 40888](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=40888) · [Plants For A Future Anthriscus cerefolium](https://pfaf.org/user/Plant.aspx?LatinName=Anthriscus%20cerefolium) · [World Flora Online wfo-0000538627](https://www.worldfloraonline.org/taxon/wfo-0000538627)
 
 ## Recipes (2)
 

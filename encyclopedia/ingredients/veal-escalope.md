@@ -19,6 +19,7 @@ Veal, escalope, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 114 kcal |
 | Protein | 20.5 g |
 | Fat | 3.28 g |
 | Saturated fat | 0.83 g |
@@ -33,15 +34,21 @@ Veal, escalope, raw (raw; same food).
 | Zinc | 2.56 mg |
 | Iodine | 2.52 µg |
 | Selenium | 7.2 µg |
-| Vitamin E | 0.15 mg |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B2 | 0.28 mg |
-| Vitamin B3 | 5.7 mg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.28 mg |
+| Vitamin B3 (niacin) | 5.7 mg |
 | Vitamin B6 | 0.44 mg |
-| Folate (B9) | 5 µg |
+| Folate (vitamin B11) | 5 µg |
 | Vitamin B12 | 2 µg |
+| Vitamin E | 0.15 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6521. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 23.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Veal, escalope, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

@@ -2,6 +2,10 @@
 
 *demerarasuiker*, baking and sweet. Family: demerara sugar → cane sugar.
 
+## What it weighs
+
+decilitre: about 93.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sugar, turbinado").
+
 ## Diet
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -27,13 +31,14 @@ Sugar, Demerara (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 394 kcal |
 | Protein | 0.5 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
 | Carbohydrate | 104.5 g |
 | Sugars | 104.5 g |
 | Fibre | 0 g |
-| Sodium | 5 mg |
+| Salt | below 0.0125 g |
 | Calcium | 29 mg |
 | Iron | 0.9 mg |
 | Magnesium | 9 mg |
@@ -42,15 +47,15 @@ Sugar, Demerara (as-sold; same food).
 | Iodine | trace |
 | Selenium | trace |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | trace |
+| Vitamin B6 | trace |
+| Folate (vitamin B11) | trace |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | trace |
-| Vitamin B2 | trace |
-| Vitamin B3 | trace |
-| Vitamin B6 | trace |
-| Folate (B9) | trace |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-061. A nutrient that is not listed is not known.
 

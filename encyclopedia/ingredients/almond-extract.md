@@ -2,6 +2,10 @@
 
 *amandelextract*, baking and sweet. 
 
+## What it is
+
+Culinary liquid made from almonds. [Wikidata Q104858254](https://www.wikidata.org/wiki/Q104858254)
+
 ## Safety
 
 - allergen: may contain nut

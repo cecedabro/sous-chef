@@ -8,7 +8,7 @@ Species of plant. Latin: *Prunus amygdalus*. [Wikipedia](https://en.wikipedia.or
 
 ## What it weighs
 
-decilitre: about 60 g, piece: about 1 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Almonds".
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Almonds"); piece: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Almonds").
 
 ## Diet
 
@@ -57,6 +57,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Pistou](../mixes/w-pistou.md)
 
+## Choosing and keeping
+
+Almonds should be stored in an airtight container to prevent rancidity. They have a long shelf life at room temperature but will eventually become stale.  When frozen, they last for two or more years.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Almond), CC BY-SA 4.0.
+
+## Season
+
+Almonds have their peak in mid-summer and stay in season throughout the fall. However, since almonds (like most nuts and seeds) will easily store for a year, their growing season does not significantly impact their availability. Roasted and packaged almonds are available regardless of season, and fresh unprocessed almonds may be hard to find, even in season.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Almond), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 4 of 26 recipes
@@ -68,6 +80,7 @@ Almond, with peel, no added salt (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 615 kcal |
 | Protein | 18.8 g |
 | Fat | 51.3 g |
 | Saturated fat | 4.11 g |
@@ -83,17 +96,27 @@ Almond, with peel, no added salt (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.61 µg |
+| Vitamin B1 (thiamin) | 0.15 mg |
+| Vitamin B2 (riboflavin) | 0.29 mg |
+| Vitamin B3 (niacin) | 1.97 mg |
+| Vitamin B6 | 0.07 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 22.3 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.15 mg |
-| Vitamin B2 | 0.29 mg |
-| Vitamin B3 | 1.97 mg |
-| Vitamin B6 | 0.07 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15000. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Almond, (with peel)"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[GBIF 3020980](https://www.gbif.org/species/3020980) · [World Flora Online wfo-0001015846](https://www.worldfloraonline.org/taxon/wfo-0001015846)
 
 ## Recipes (55)
 

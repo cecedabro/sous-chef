@@ -6,6 +6,10 @@
 
 Thick, creamy sauce often used as a condiment, composed primarily of egg yolks and oil. [Wikipedia](https://en.wikipedia.org/wiki/Mayonnaise) · [Nederlands](https://nl.wikipedia.org/wiki/Mayonaise) · [Wikidata Q167893](https://www.wikidata.org/wiki/Q167893)
 
+## What it weighs
+
+decilitre: about 93.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Salad dressing, mayonnaise, regular").
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -62,6 +66,12 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 [Tatbila](../mixes/w-tatbila.md)
 
+## Choosing and keeping
+
+Though it does contain a high proportion of oil and has a low pH, mayonnaise is still a perishable food. As a result, fresh and opened mayonnaise products should be stored in the refrigerator for safety. Fresh mayonnaise will typically not keep as long as commercial varieties, the latter of which are very stable and can be kept in the fridge on the order of months. If exposed to extreme cold, heat, or agitation, mayonnaise can begin to separate; as a result, avoid freezing it.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mayonnaise), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 22 of 492 recipes
@@ -72,6 +82,7 @@ Mayonnaise (70% fat min.), prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 692 kcal |
 | Protein | 1.33 g |
 | Fat | 74.5 g |
 | Saturated fat | 6.76 g |
@@ -87,18 +98,29 @@ Mayonnaise (70% fat min.), prepacked (as-sold; same food).
 | Iodine | 30 µg |
 | Selenium | below 10 µg |
 | Vitamin A | 11.8 µg |
+| Vitamin B1 (thiamin) | below 0.04 mg |
+| Vitamin B2 (riboflavin) | below 0.04 mg |
+| Vitamin B3 (niacin) | 0.14 mg |
+| Vitamin B6 | 0.031 mg |
+| Folate (vitamin B11) | below 16 µg |
+| Vitamin B12 | 0.39 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 47.9 mg |
 | Vitamin K1 | 75 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | below 0.04 mg |
-| Vitamin B2 | below 0.04 mg |
-| Vitamin B3 | 0.14 mg |
-| Vitamin B6 | 0.031 mg |
-| Folate (B9) | below 16 µg |
-| Vitamin B12 | 0.39 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11054. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 3.0 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Mayonnaise"
+- 2.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Mayonnaise (70% fat and more)"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_12442](http://aims.fao.org/aos/agrovoc/c_12442) · [Britannica topic/mayonnaise](https://www.britannica.com/topic/mayonnaise)
 
 ## Recipes (66)
 

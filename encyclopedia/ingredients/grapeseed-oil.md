@@ -6,6 +6,10 @@
 
 Oil from the seeds of Vitis vinifera. [Wikipedia](https://en.wikipedia.org/wiki/Grape_seed_oil) · [Wikidata Q898982](https://www.wikidata.org/wiki/Q898982)
 
+## What it weighs
+
+decilitre: about 92 g ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), "Grape seed oil").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -24,6 +28,7 @@ Grapeseed oil (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 900 kcal |
 | Protein | 0 g |
 | Fat | 100 g |
 | Saturated fat | 11.4 g |
@@ -39,17 +44,23 @@ Grapeseed oil (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 15.7 mg |
 | Vitamin K1 | 189 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17350. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Grapeseed oil"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

@@ -29,6 +29,12 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[bratwurst](../ingredients/bratwurst.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[beef brisket](../ingredients/beef-brisket.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
+## Choosing and keeping
+
+Beer should always be stored away from light and heat.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Beer), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 5 of 492 recipes
@@ -39,6 +45,7 @@ Beer, regular (4-5° alcohol) (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 39 kcal |
 | Protein | 0.39 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -54,18 +61,28 @@ Beer, regular (4-5° alcohol) (as-sold; same food).
 | Iodine | 1.88 µg |
 | Selenium | below 2.2 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.005 mg |
+| Vitamin B2 (riboflavin) | 0.025 mg |
+| Vitamin B3 (niacin) | 0.74 mg |
+| Vitamin B6 | 0.05 mg |
+| Folate (vitamin B11) | 5.64 µg |
+| Vitamin B12 | 0.02 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.005 mg |
-| Vitamin B2 | 0.025 mg |
-| Vitamin B3 | 0.74 mg |
-| Vitamin B6 | 0.05 mg |
-| Folate (B9) | 5.64 µg |
-| Vitamin B12 | 0.02 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 5001. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beer, regular (4-5° alcohol)"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/beer](https://www.britannica.com/topic/beer)
 
 ## Recipes (11)
 

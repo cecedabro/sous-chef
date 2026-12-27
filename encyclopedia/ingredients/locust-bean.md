@@ -13,6 +13,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[stock cube](../ingredients/stock-cube.md)**: 7 of our 11 recipes with locust bean have it, 27.8 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 11 recipes with locust bean have it, 25.7 times as often as by chance
 
+## Choosing and keeping
+
+Dried iru can be stored at room temperature in an airtight container. To prolong shelf life, you can store it in an airtight container in the freezer.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Iru), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [nigerian](../cuisines/nigerian.md): in 11 of 152 recipes

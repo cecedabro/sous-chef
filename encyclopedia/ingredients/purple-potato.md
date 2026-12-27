@@ -2,12 +2,17 @@
 
 *paarse aardappel*, vegetable. Family: purple potato → potato.
 
+## What it weighs
+
+decilitre diced: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Potatoes, flesh and skin, raw").
+
 ## Nutrition per 100 g
 
 Potato, peeled, raw (raw; borrowed from potato).
 
 | What | Amount |
 |---|---|
+| Energy | 80 kcal |
 | Protein | 2.02 g |
 | Fat | 0.09 g |
 | Saturated fat | 0.026 g |
@@ -23,15 +28,15 @@ Potato, peeled, raw (raw; borrowed from potato).
 | Iodine | 1.74 µg |
 | Selenium | 22.9 µg |
 | Vitamin A | 0.083 µg |
+| Vitamin B1 (thiamin) | 0.08 mg |
+| Vitamin B2 (riboflavin) | 0.032 mg |
+| Vitamin B3 (niacin) | 1.05 mg |
+| Vitamin B6 | 0.3 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 19.7 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.01 mg |
 | Vitamin K1 | 1.9 µg |
-| Vitamin C | 19.7 mg |
-| Vitamin B1 | 0.08 mg |
-| Vitamin B2 | 0.032 mg |
-| Vitamin B3 | 1.05 mg |
-| Vitamin B6 | 0.3 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 4008. A nutrient that is not listed is not known.
 

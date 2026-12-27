@@ -15,5 +15,9 @@ Genus of large reptiles. Latin: *Alligator*. [Wikipedia](https://en.wikipedia.or
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica animal/alligator](https://www.britannica.com/animal/alligator) · [GBIF 2441367](https://www.gbif.org/species/2441367) · [NCBI taxonomy 8495](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8495)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

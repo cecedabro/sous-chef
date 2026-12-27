@@ -19,6 +19,7 @@ Redfish, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 94 kcal |
 | Protein | 17.1 g |
 | Fat | 2.8 g |
 | Saturated fat | 0.5 g |
@@ -34,15 +35,15 @@ Redfish, raw (raw; same food).
 | Iodine | 21 µg |
 | Selenium | 50 µg |
 | Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.1 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 2 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 1 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.4 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.1 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 2 mg |
-| Vitamin B6 | 0.2 mg |
-| Folate (B9) | 5 µg |
-| Vitamin B12 | 1 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.045. A nutrient that is not listed is not known.
 

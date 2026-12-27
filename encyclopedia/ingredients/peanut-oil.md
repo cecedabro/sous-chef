@@ -8,7 +8,7 @@ Mild-tasting vegetable oil derived from peanuts. [Wikipedia](https://en.wikipedi
 
 ## What it weighs
 
-tablespoon: about 10 g, decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Oil, peanut".
+tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, peanut"); decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, peanut").
 
 ## Diet
 
@@ -55,6 +55,7 @@ Peanut oil (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 899 kcal |
 | Protein | 0.25 g |
 | Fat | 99.9 g |
 | Saturated fat | 16.2 g |
@@ -70,17 +71,27 @@ Peanut oil (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 14.2 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17040. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 4.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Peanut oil"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_25477](http://aims.fao.org/aos/agrovoc/c_25477) · [Britannica topic/peanut-oil](https://www.britannica.com/topic/peanut-oil)
 
 ## Recipes (36)
 

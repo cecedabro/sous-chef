@@ -6,6 +6,10 @@
 
 Cabbage, vegetable, and food. [Nederlands](https://nl.wikipedia.org/wiki/Wittekool) · [Wikidata Q113199286](https://www.wikidata.org/wiki/Q113199286)
 
+## What it weighs
+
+piece: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, white, Norwegian, raw"); decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, white, Norwegian, raw"); decilitre chopped: about 37.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); decilitre shredded: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf large: about 33 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf medium: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf: about 15 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -31,6 +35,7 @@ White cabbage, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 35.2 kcal |
 | Protein | 1.38 g |
 | Fat | 0.6 g |
 | Saturated fat | 0.27 g |
@@ -46,17 +51,23 @@ White cabbage, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.17 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 8.88 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | below 0.08 mg |
 | Vitamin K1 | 9.6 µg |
-| Vitamin C | 8.88 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.17 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20116. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "White cabbage, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (12)
 

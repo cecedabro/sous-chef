@@ -26,6 +26,10 @@ Sourdough flatbread. [Wikipedia](https://en.wikipedia.org/wiki/Injera) · [Neder
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/injera](https://www.britannica.com/topic/injera)
+
 ## Recipes (6)
 
 - [Fit-fit (Ethiopian Bread Salad)](../../catalogue/recipes/f/fit-fit-ethiopian-bread-salad.md)

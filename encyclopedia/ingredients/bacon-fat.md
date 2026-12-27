@@ -2,6 +2,10 @@
 
 *spekvet*, oil and fat. 
 
+## What it weighs
+
+decilitre: about 87.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Animal fat, bacon grease").
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -21,7 +25,37 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Animal fat, bacon grease (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 897 kcal |
+| Protein | 0 g |
+| Fat | 99.5 g |
+| Saturated fat | 39.004 g |
+| Carbohydrate | below 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | below 0.375 g |
+| Calcium | 0 mg |
+| Iron | 0 mg |
+| Magnesium | 0 mg |
+| Potassium | 0 mg |
+| Zinc | 0.11 mg |
+| Selenium | 0 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 2.5 µg |
+| Vitamin E | 0.6 mg |
+| Vitamin K1 | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172345. A nutrient that is not listed is not known.
 
 ## Recipes (12)
 

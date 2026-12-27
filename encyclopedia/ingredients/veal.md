@@ -27,29 +27,34 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Nutrition per 100 g
 
-Veal, meat, cooked (average) (cooked; same food).
+Veal fillet, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 29.1 g |
-| Fat | 5.25 g |
-| Saturated fat | 1.87 g |
-| Carbohydrate | 0.011 g |
+| Energy | 95 kcal |
+| Protein | 20.6 g |
+| Fat | 1.4 g |
+| Saturated fat | 0.5 g |
+| Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.19 g |
-| Calcium | 15.7 mg |
-| Iron | 0.99 mg |
-| Magnesium | 26.9 mg |
-| Zinc | 5.01 mg |
-| Selenium | 8.6 µg |
-| Vitamin E | 0.32 mg |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B3 | 6.68 mg |
-| Vitamin B6 | 0.42 mg |
-| Vitamin B12 | 2.11 µg |
+| Salt | 0.24 g |
+| Calcium | 12 mg |
+| Iron | 2 mg |
+| Iodine | 2.4 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6564. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6530. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 17.0 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Veal <5% fat"
+- 23.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Veal fillet, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/veal](https://www.britannica.com/topic/veal)
 
 ## Recipes (7)
 

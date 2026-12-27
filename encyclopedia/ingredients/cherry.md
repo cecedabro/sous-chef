@@ -8,7 +8,7 @@ Fruit of the cherry tree. [Wikipedia](https://en.wikipedia.org/wiki/Cherry) · [
 
 ## What it weighs
 
-piece: about 7 g, decilitre: about 60 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cherries, raw".
+piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cherries, raw"); decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cherries, raw").
 
 ## Diet
 
@@ -29,12 +29,25 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Cinnamon sugar](../mixes/w-cinnamon-sugar.md), [Powder-forte](../mixes/w-powder-forte.md)
 
+## Choosing and keeping
+
+When selecting fresh cherries, look for plump, unblemished fruit. They should be firm and not soft, and the stems should be green. Avoid removing the stems until ready to eat or use. They do not ripen after picking and should be stored in the fridge. They can be pitted and frozen for long-term storage. Cherries are also commonly available dried or jarred in syrup.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cherry), CC BY-SA 4.0.
+
+## Season
+
+In temperate climates, cherries are a summer fruit, typically hitting their peak in June or July in the northern hemisphere.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cherry), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Cherry, flesh and skin, pitted, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 53.7 kcal |
 | Protein | 0.81 g |
 | Fat | below 0.3 g |
 | Saturated fat | below 0.01 g |
@@ -50,17 +63,27 @@ Cherry, flesh and skin, pitted, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 20.2 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | 0.012 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.04 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4.09 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | below 0.08 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 4.09 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | 0.012 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.04 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13008. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cherry, pitted, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/cherry](https://www.britannica.com/plant/cherry)
 
 ## Recipes (4)
 

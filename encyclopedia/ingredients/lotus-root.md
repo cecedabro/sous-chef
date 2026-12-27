@@ -12,6 +12,7 @@ Lotus root, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 65 kcal |
 | Protein | 2.6 g |
 | Fat | 0.1 g |
 | Saturated fat | 0 g |
@@ -26,14 +27,14 @@ Lotus root, raw (raw; same food).
 | Zinc | 0.4 mg |
 | Selenium | 1 µg |
 | Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 44 mg |
-| Vitamin B1 | 0.16 mg |
-| Vitamin B2 | 0.22 mg |
-| Vitamin B3 | 0.4 mg |
+| Vitamin B1 (thiamin) | 0.16 mg |
+| Vitamin B2 (riboflavin) | 0.22 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
 | Vitamin B6 | 0.26 mg |
-| Folate (B9) | 13 µg |
+| Folate (vitamin B11) | 13 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 44 mg |
+| Vitamin D | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.185. A nutrient that is not listed is not known.
 

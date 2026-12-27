@@ -8,7 +8,7 @@ Part of an egg which feeds the developing embryo (for egg yolks from chickens sp
 
 ## What it weighs
 
-decilitre: about 100 g, piece: about 18 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Egg yolk, raw".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Egg yolk, raw"); piece: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Egg yolk, raw"); piece large: about 17 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Egg, yolk, raw, fresh").
 
 ## Diet
 
@@ -49,6 +49,7 @@ Egg yolk, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 307 kcal |
 | Protein | 15.5 g |
 | Fat | 26.7 g |
 | Saturated fat | 9.55 g |
@@ -64,18 +65,28 @@ Egg yolk, raw (raw; same food).
 | Iodine | 175 µg |
 | Selenium | 83.5 µg |
 | Vitamin A | 343 µg |
+| Vitamin B1 (thiamin) | 0.17 mg |
+| Vitamin B2 (riboflavin) | 0.38 mg |
+| Vitamin B3 (niacin) | below 0.16 mg |
+| Vitamin B6 | 0.29 mg |
+| Folate (vitamin B11) | 159 µg |
+| Vitamin B12 | 3.03 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 2 µg |
 | Vitamin E | 2.58 mg |
 | Vitamin K1 | 0.7 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.17 mg |
-| Vitamin B2 | 0.38 mg |
-| Vitamin B3 | below 0.16 mg |
-| Vitamin B6 | 0.29 mg |
-| Folate (B9) | 159 µg |
-| Vitamin B12 | 3.03 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 22002. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Egg yolk, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica science/yolk](https://www.britannica.com/science/yolk) · [FoodOn 03542967](http://purl.obolibrary.org/obo/FOODON_03542967)
 
 ## Recipes (101)
 

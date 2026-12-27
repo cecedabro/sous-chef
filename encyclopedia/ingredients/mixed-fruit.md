@@ -30,6 +30,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[baking soda](../ingredients/baking-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
+## Choosing and keeping
+
+When selecting fruit, it's important to first determine what you will be using the fruit for. For example, if appearance is important (e.g. for a garnish), you are almost always going to want fresh fruit. However, if it's off-season and you will just be cooking the fruit, the frozen or canned fruit may be a better choice and even more flavorful than the fresh but out-of-season ones.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fruit), CC BY-SA 4.0.
+
+## Season
+
+Fruits vary in their seasonality. Some varieties—especially temperate fruits—have a narrow growing season. Others, like coconuts, have a year-round growing season and are always available.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fruit), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [british](../cuisines/british.md): in 4 of 82 recipes
@@ -40,6 +52,7 @@ Fruit salad, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 79.3 kcal |
 | Protein | 0.61 g |
 | Fat | 0.24 g |
 | Saturated fat | 0.031 g |
@@ -55,16 +68,22 @@ Fruit salad, raw (raw; same food).
 | Iodine | 1.18 µg |
 | Selenium | 4.9 µg |
 | Vitamin A | 2.92 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.37 mg |
-| Vitamin C | 22.3 mg |
-| Vitamin B1 | 0.043 mg |
-| Vitamin B2 | 0.032 mg |
-| Vitamin B3 | 0.32 mg |
+| Vitamin B1 (thiamin) | 0.043 mg |
+| Vitamin B2 (riboflavin) | 0.032 mg |
+| Vitamin B3 (niacin) | 0.32 mg |
 | Vitamin B6 | 0.17 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 22.3 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.37 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13134. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Fruit salad, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (10)
 

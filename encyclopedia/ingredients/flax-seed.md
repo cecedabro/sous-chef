@@ -12,36 +12,48 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Flaxseed, seed (dried; same food).
+Linseed (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 19 g |
-| Fat | 40.3 g |
-| Saturated fat | 4.26 g |
-| Carbohydrate | 6.49 g |
-| Sugars | 1.64 g |
-| Fibre | 24.4 g |
+| Energy | 533 kcal |
+| Protein | 21.3 g |
+| Fat | 42.2 g |
+| Saturated fat | 4.6 g |
+| Carbohydrate | 3.6 g |
+| Sugars | 1.4 g |
+| Fibre | 26.9 g |
 | Salt | 0.1 g |
-| Calcium | 223 mg |
-| Iron | 6 mg |
-| Magnesium | 336 mg |
-| Potassium | 840 mg |
-| Zinc | 6.1 mg |
-| Iodine | below 2.5 µg |
-| Selenium | 6.7 µg |
-| Vitamin A | 1.25 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 7.2 mg |
-| Vitamin K1 | 8.1 µg |
-| Vitamin C | below 2 mg |
-| Vitamin B1 | 0.19 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 0.83 mg |
-| Vitamin B6 | 0.31 mg |
+| Calcium | 240 mg |
+| Iron | 6.3 mg |
+| Magnesium | 320 mg |
+| Potassium | 680 mg |
+| Zinc | 4.3 mg |
+| Iodine | 2 µg |
+| Selenium | 13 µg |
+| Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | 0.47 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.17 mg |
+| Folate (vitamin B11) | 71.6 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.31 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15034. A nutrient that is not listed is not known.
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 277. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.9 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Linseeds"
+- 3.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Flaxseed"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_12192](http://aims.fao.org/aos/agrovoc/c_12192) · [Britannica topic/linseed](https://www.britannica.com/topic/linseed)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -6,6 +6,10 @@
 
 Species of plant. Latin: *Solanum melongena*. [Wikipedia](https://en.wikipedia.org/wiki/Eggplant) · [Nederlands](https://nl.wikipedia.org/wiki/Aubergine_%28plant%29) · [Wikidata Q7540](https://www.wikidata.org/wiki/Q7540)
 
+## What it weighs
+
+decilitre cubes: about 34.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Eggplant, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -41,6 +45,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [chile powder](../ingredients/chile-powder.md) + [eggplant](../ingredients/eggplant.md) + [potato](../ingredients/potato.md): 3 recipes
 - [chile powder](../ingredients/chile-powder.md) + [eggplant](../ingredients/eggplant.md) + [turmeric](../ingredients/turmeric.md): 3 recipes
 
+## Choosing and keeping
+
+When selecting eggplants, look for those that are firm and dense-seeming, with taut shiny skin. If a colored variety, the color should be deep. Eggplants can be stored in the fridge for a few days, but they ultimately don't keep for that long.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Eggplant), CC BY-SA 4.0.
+
+## Season
+
+In tropical climates, eggplants are grown all year round, with a peak season in the late summer and fall. In colder regions, they can only be grown in greenhouses or imported.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Eggplant), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 5 of 179 recipes
@@ -52,6 +68,7 @@ Eggplant, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 22.9 kcal |
 | Protein | 0.98 g |
 | Fat | 0.18 g |
 | Saturated fat | 0.034 g |
@@ -67,17 +84,27 @@ Eggplant, raw (raw; same food).
 | Iodine | 0.48 µg |
 | Selenium | 0.4 µg |
 | Vitamin A | 1.17 µg |
+| Vitamin B1 (thiamin) | 0.039 mg |
+| Vitamin B2 (riboflavin) | 0.037 mg |
+| Vitamin B3 (niacin) | 0.65 mg |
+| Vitamin B6 | 0.084 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2.2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.3 mg |
 | Vitamin K1 | 3.5 µg |
-| Vitamin C | 2.2 mg |
-| Vitamin B1 | 0.039 mg |
-| Vitamin B2 | 0.037 mg |
-| Vitamin B3 | 0.65 mg |
-| Vitamin B6 | 0.084 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20053. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Eggplant, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/eggplant](https://www.britannica.com/plant/eggplant) · [GBIF 2930617](https://www.gbif.org/species/2930617) · [NCBI taxonomy 4111](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4111) · [World Flora Online wfo-0001029464](https://www.worldfloraonline.org/taxon/wfo-0001029464)
 
 ## Recipes (34)
 

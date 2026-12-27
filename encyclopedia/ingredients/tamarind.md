@@ -57,17 +57,27 @@ Tamarind, mature fruit, flesh without skin, with seeds, raw (raw; same food).
 | Potassium | 628 mg |
 | Zinc | 0.1 mg |
 | Vitamin A | 1.5 µg |
+| Vitamin B1 (thiamin) | 0.43 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 1.94 mg |
+| Vitamin B6 | 0.066 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 3.5 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
 | Vitamin K1 | 2.8 µg |
-| Vitamin C | 3.5 mg |
-| Vitamin B1 | 0.43 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 1.94 mg |
-| Vitamin B6 | 0.066 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13080. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tamarind, mature fruit, pulp, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/tamarind](https://www.britannica.com/plant/tamarind) · [GBIF 2975768](https://www.gbif.org/species/2975768) · [NCBI taxonomy 58860](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=58860) · [Plants For A Future Tamarindus indica](https://pfaf.org/user/Plant.aspx?LatinName=Tamarindus%20indica) · [World Flora Online wfo-0000170926](https://www.worldfloraonline.org/taxon/wfo-0000170926)
 
 ## Recipes (11)
 

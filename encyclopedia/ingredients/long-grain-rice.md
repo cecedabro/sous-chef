@@ -8,7 +8,7 @@ Type of rice. [Wikipedia](https://en.wikipedia.org/wiki/Long-grain_rice) · [Wik
 
 ## What it weighs
 
-decilitre: about 80 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Rice, white, long-grain, uncooked".
+decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rice, white, long-grain, uncooked").
 
 ## Diet
 
@@ -46,6 +46,7 @@ Rice, white, long-grain, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 343 kcal |
 | Protein | 7.8 g |
 | Fat | 0.7 g |
 | Saturated fat | 0.1 g |
@@ -61,14 +62,14 @@ Rice, white, long-grain, uncooked (raw; same food).
 | Iodine | 2 µg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
+| Vitamin B6 | 0.56 mg |
+| Folate (vitamin B11) | 9 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 0.5 mg |
-| Vitamin B6 | 0.56 mg |
-| Folate (B9) | 9 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.212. A nutrient that is not listed is not known.
 

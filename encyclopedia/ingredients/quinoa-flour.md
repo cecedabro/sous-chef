@@ -12,6 +12,7 @@ Quinoa flour (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 363 kcal |
 | Protein | 12.2 g |
 | Fat | 5.9 g |
 | Saturated fat | 0.5 g |
@@ -27,15 +28,15 @@ Quinoa flour (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 1 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.46 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
+| Vitamin B6 | 0.14 mg |
+| Folate (vitamin B11) | 49 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 4 mg |
-| Vitamin B1 | 0.46 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 0.5 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (B9) | 49 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.527. A nutrient that is not listed is not known.
 

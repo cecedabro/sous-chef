@@ -6,6 +6,10 @@
 
 Perennial herb with an aniseed scent. Latin: *Artemisia dracunculus*. [Wikipedia](https://en.wikipedia.org/wiki/Tarragon) · [Nederlands](https://nl.wikipedia.org/wiki/Dragon_%28plant%29) · [Wikidata Q155814](https://www.wikidata.org/wiki/Q155814)
 
+## What it weighs
+
+decilitre ground: about 32.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, tarragon, dried").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -48,6 +52,16 @@ Tarragon, fresh (raw; same food).
 | Salt | 0.025 g |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11092. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tarragon, fresh"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/tarragon](https://www.britannica.com/plant/tarragon) · [GBIF 3121581](https://www.gbif.org/species/3121581) · [NCBI taxonomy 72341](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=72341) · [Plants For A Future Artemisia dracunculus](https://pfaf.org/user/Plant.aspx?LatinName=Artemisia%20dracunculus) · [World Flora Online wfo-0000078900](https://www.worldfloraonline.org/taxon/wfo-0000078900)
 
 ## Recipes (16)
 

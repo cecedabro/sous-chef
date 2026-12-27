@@ -2,6 +2,10 @@
 
 *tikkapasta*, sauce and condiment. Family: tikka masala paste → curry paste.
 
+## What it weighs
+
+tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Curry paste"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Curry paste").
+
 ## Safety
 
 - allergen: may contain crustacean
@@ -19,6 +23,7 @@ Curry paste (as-sold; borrowed from curry paste).
 
 | What | Amount |
 |---|---|
+| Energy | 269 kcal |
 | Protein | 4.7 g |
 | Fat | 21.3 g |
 | Saturated fat | 2 g |
@@ -32,12 +37,12 @@ Curry paste (as-sold; borrowed from curry paste).
 | Potassium | 520 mg |
 | Zinc | 0.8 mg |
 | Iodine | 0.5 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.13 mg |
-| Vitamin B3 | 1.8 mg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.13 mg |
+| Vitamin B3 (niacin) | 1.8 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.131. A nutrient that is not listed is not known.
 

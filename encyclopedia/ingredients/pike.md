@@ -23,6 +23,7 @@ Northern pike, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 87.7 kcal |
 | Protein | 18.8 g |
 | Fat | 0.94 g |
 | Saturated fat | 0.26 g |
@@ -38,18 +39,22 @@ Northern pike, raw (raw; same food).
 | Iodine | 15.3 µg |
 | Selenium | 12.7 µg |
 | Vitamin A | 21 µg |
+| Vitamin B1 (thiamin) | 0.076 mg |
+| Vitamin B2 (riboflavin) | 0.058 mg |
+| Vitamin B3 (niacin) | 1.83 mg |
+| Vitamin B6 | 0.13 mg |
+| Folate (vitamin B11) | 15 µg |
+| Vitamin B12 | 2 µg |
+| Vitamin C | 3.6 mg |
 | Vitamin D | 4.33 µg |
 | Vitamin E | 0.45 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 3.6 mg |
-| Vitamin B1 | 0.076 mg |
-| Vitamin B2 | 0.058 mg |
-| Vitamin B3 | 1.83 mg |
-| Vitamin B6 | 0.13 mg |
-| Folate (B9) | 15 µg |
-| Vitamin B12 | 2 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 27011. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/northern-pike](https://www.britannica.com/animal/northern-pike) · [GBIF 2346633](https://www.gbif.org/species/2346633) · [NCBI taxonomy 8010](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8010)
 
 ## Recipes (1)
 

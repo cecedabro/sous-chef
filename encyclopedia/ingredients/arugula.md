@@ -6,6 +6,10 @@
 
 Edible annual plant Eruca vesicaria subsp. sativa. Latin: *Eruca vesicaria subsp. sativa*. [Wikipedia](https://en.wikipedia.org/wiki/Eruca_sativa) · [Nederlands](https://nl.wikipedia.org/wiki/Zwaardherik) · [Wikidata Q156884](https://www.wikidata.org/wiki/Q156884)
 
+## What it weighs
+
+leaf: about 2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Arugula, raw"); decilitre: about 8.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Arugula, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -27,12 +31,19 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[endive](../ingredients/endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[ricotta salata](../ingredients/ricotta-salata.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
+## Choosing and keeping
+
+Arugula should be fresh and green, with no limpness or off colors. There should be no sliminess. Store in the fridge, wrapped in a damp cloth.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Arugula), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Roman rocket, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 27.9 kcal |
 | Protein | 2.58 g |
 | Fat | 0.66 g |
 | Saturated fat | 0.086 g |
@@ -46,17 +57,28 @@ Roman rocket, raw (raw; same food).
 | Potassium | 369 mg |
 | Zinc | 0.47 mg |
 | Vitamin A | 119 µg |
+| Vitamin B1 (thiamin) | 0.044 mg |
+| Vitamin B2 (riboflavin) | 0.086 mg |
+| Vitamin B3 (niacin) | 0.31 mg |
+| Vitamin B6 | 0.073 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 15 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.43 mg |
 | Vitamin K1 | 109 µg |
-| Vitamin C | 15 mg |
-| Vitamin B1 | 0.044 mg |
-| Vitamin B2 | 0.086 mg |
-| Vitamin B3 | 0.31 mg |
-| Vitamin B6 | 0.073 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20217. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Rocket raw"
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Roman rocket, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/arugula](https://www.britannica.com/plant/arugula) · [GBIF 5375925](https://www.gbif.org/species/5375925) · [NCBI taxonomy 29727](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=29727) · [Plants For A Future Eruca vesicaria sativa](https://pfaf.org/user/Plant.aspx?LatinName=Eruca%20vesicaria%20sativa) · [World Flora Online wfo-0000677418](https://www.worldfloraonline.org/taxon/wfo-0000677418)
 
 ## Recipes (5)
 

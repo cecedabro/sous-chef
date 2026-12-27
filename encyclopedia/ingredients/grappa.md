@@ -14,6 +14,10 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/grappa](https://www.britannica.com/topic/grappa)
+
 ## Recipes (1)
 
 - [Puerto Rican Chicken Soup (Asopao)](../../catalogue/recipes/p/puerto-rican-chicken-soup-asopao.md)

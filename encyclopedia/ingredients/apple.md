@@ -8,7 +8,7 @@ Edible fruit of the apple tree. [Wikipedia](https://en.wikipedia.org/wiki/Apple)
 
 ## What it weighs
 
-piece (medium): about 125 g, piece (small): about 90 g, piece (large): about 165 g, decilitre: about 105 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Apple, imported, raw".
+piece (medium): about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apple, imported, raw"); piece (small): about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apple, imported, raw"); piece (large): about 165 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apple, imported, raw").
 
 ## Diet
 
@@ -54,6 +54,20 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Cinnamon sugar](../mixes/w-cinnamon-sugar.md), [Mixed spice](../mixes/w-mixed-spice.md), [Mulling spices](../mixes/w-mulling-spices.md)
 
+## Choosing and keeping
+
+Select apples with no breaks in their skin or dented/bruised spots. They should be firm and crisp, with no soft spots or mealiness. Avoid any signs of decay or rot. Summer apples keep poorly and should be used relatively quickly. At home, fall varieties will store well in a cold place for 6 weeks. Air circulation will delay spoilage.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Apple), CC BY-SA 4.0.
+
+## Season
+
+In the northern hemisphere, the apple season starts in July with the early cultivars, which are harvested until August. Later cultivars are harvested until October. Since apples store exceptionally well under refrigeration, they are available out of season without much effort or loss of flavor.
+
+Apples do not flower in tropical climates because they have a chilling requirement.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Apple), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [austrian](../cuisines/austrian.md): in 3 of 32 recipes
@@ -64,6 +78,7 @@ Apple, flesh and skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 54 kcal |
 | Protein | 0.25 g |
 | Fat | 0.25 g |
 | Saturated fat | 0.052 g |
@@ -79,17 +94,27 @@ Apple, flesh and skin, raw (raw; same food).
 | Iodine | 0.37 µg |
 | Selenium | below 10 µg |
 | Vitamin A | 1.78 µg |
+| Vitamin B1 (thiamin) | 0.016 mg |
+| Vitamin B2 (riboflavin) | 0.026 mg |
+| Vitamin B3 (niacin) | 0.081 mg |
+| Vitamin B6 | 0.044 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4.6 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.19 mg |
 | Vitamin K1 | 1.78 µg |
-| Vitamin C | 4.6 mg |
-| Vitamin B1 | 0.016 mg |
-| Vitamin B2 | 0.026 mg |
-| Vitamin B3 | 0.081 mg |
-| Vitamin B6 | 0.044 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13039. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Apple, pulp and peel, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_541](http://aims.fao.org/aos/agrovoc/c_541) · [Britannica plant/apple-fruit-and-tree](https://www.britannica.com/plant/apple-fruit-and-tree) · [FoodOn 00002473](http://purl.obolibrary.org/obo/FOODON_00002473)
 
 ## Recipes (60)
 

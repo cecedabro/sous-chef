@@ -16,6 +16,10 @@ Species of plant. Latin: *Pandanus amaryllifolius*. [Wikipedia](https://en.wikip
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 5327986](https://www.gbif.org/species/5327986) · [NCBI taxonomy 260201](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=260201) · [World Flora Online wfo-0000726629](https://www.worldfloraonline.org/taxon/wfo-0000726629)
+
 ## Recipes (10)
 
 - [Coconut Rice (Indonesian)](../../catalogue/recipes/c/coconut-rice-indonesian.md)

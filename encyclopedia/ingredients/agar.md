@@ -14,33 +14,27 @@ Thickening agent used in microbiology and food. [Wikipedia](https://en.wikipedia
 
 ## Nutrition per 100 g
 
-Agar, dried (dried; same food).
+Agar Agar (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.3 g |
-| Fat | 1.2 g |
-| Saturated fat | 0.3 g |
-| Carbohydrate | trace |
-| Sugars | trace |
-| Sodium | 110 mg |
-| Calcium | 760 mg |
-| Iron | 20.6 mg |
-| Magnesium | 620 mg |
-| Potassium | 110 mg |
-| Zinc | 14.4 mg |
-| Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | trace |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.01 mg |
-| Vitamin B2 | 0.22 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | trace |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
+| Energy | 160 kcal |
+| Protein | 2.4 g |
+| Fat | 0.2 g |
+| Carbohydrate | 0 g |
+| Fibre | 74.1 g |
+| Salt | 0.3 g |
+| Calcium | 660 mg |
+| Iron | 4.5 mg |
+| Magnesium | 100 mg |
+| Potassium | 52 mg |
+| Zinc | 1.5 mg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-146. A nutrient that is not listed is not known.
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 10533. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/agar-seaweed-product](https://www.britannica.com/topic/agar-seaweed-product) · [E number E406](https://en.wikipedia.org/wiki/E_number)
 
 ## Recipes (1)
 

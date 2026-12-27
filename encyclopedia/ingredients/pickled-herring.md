@@ -14,6 +14,7 @@ Herring, pickled, drained (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 137 kcal |
 | Protein | 7.6 g |
 | Fat | 7 g |
 | Saturated fat | 1 g |
@@ -29,15 +30,15 @@ Herring, pickled, drained (as-sold; same food).
 | Iodine | 10 µg |
 | Selenium | 30 µg |
 | Vitamin A | 4 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.18 mg |
+| Vitamin B3 (niacin) | 2.4 mg |
+| Vitamin B6 | 0.31 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 5.3 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 7.1 µg |
 | Vitamin E | 0.4 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.18 mg |
-| Vitamin B3 | 2.4 mg |
-| Vitamin B6 | 0.31 mg |
-| Folate (B9) | 7 µg |
-| Vitamin B12 | 5.3 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.290. A nutrient that is not listed is not known.
 

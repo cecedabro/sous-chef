@@ -16,5 +16,9 @@ Species of plant. Latin: *Sonchus oleraceus*. [Wikipedia](https://en.wikipedia.o
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 8228544](https://www.gbif.org/species/8228544) · [NCBI taxonomy 50207](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=50207) · [World Flora Online wfo-0000069236](https://www.worldfloraonline.org/taxon/wfo-0000069236)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

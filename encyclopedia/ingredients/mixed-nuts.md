@@ -54,12 +54,13 @@ Nuts, mixed (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 581 kcal |
 | Protein | 23.8 g |
 | Fat | 49.1 g |
 | Saturated fat | 7.72 g |
 | Carbohydrate | 11.6 g |
 | Sugars | 5.6 g |
-| Sodium | 5 mg |
+| Salt | below 0.0125 g |
 | Calcium | 94 mg |
 | Iron | 2.93 mg |
 | Magnesium | 222 mg |
@@ -68,17 +69,23 @@ Nuts, mixed (as-sold; same food).
 | Iodine | 16 µg |
 | Selenium | 5 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.89 mg |
+| Vitamin B2 (riboflavin) | 0.22 mg |
+| Vitamin B3 (niacin) | 10 mg |
+| Vitamin B6 | 0.51 mg |
+| Folate (vitamin B11) | 93 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 12.78 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.89 mg |
-| Vitamin B2 | 0.22 mg |
-| Vitamin B3 | 10 mg |
-| Vitamin B6 | 0.51 mg |
-| Folate (B9) | 93 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-880. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 3.1 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Nuts mixed unsalted"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (31)
 

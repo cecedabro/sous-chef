@@ -13,6 +13,7 @@ Trout, smoked, farmed (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 171 kcal |
 | Protein | 22.3 g |
 | Fat | 7.69 g |
 | Saturated fat | 1.36 g |
@@ -28,17 +29,23 @@ Trout, smoked, farmed (as-sold; same food).
 | Iodine | 40 µg |
 | Selenium | 23 µg |
 | Vitamin A | 51 µg |
+| Vitamin B1 (thiamin) | 0.21 mg |
+| Vitamin B2 (riboflavin) | 0.081 mg |
+| Vitamin B3 (niacin) | 7.1 mg |
+| Vitamin B6 | 0.67 mg |
+| Folate (vitamin B11) | 26 µg |
+| Vitamin B12 | 1.7 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 5.2 µg |
 | Vitamin E | 2.3 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.21 mg |
-| Vitamin B2 | 0.081 mg |
-| Vitamin B3 | 7.1 mg |
-| Vitamin B6 | 0.67 mg |
-| Folate (B9) | 26 µg |
-| Vitamin B12 | 1.7 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 27029. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 7.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Trout, farmed, smoked (packaging fixed)"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

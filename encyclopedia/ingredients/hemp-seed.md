@@ -2,6 +2,10 @@
 
 *hennepzaad*, nut and seed. 
 
+## What it weighs
+
+decilitre: about 67.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Seeds, hemp seed, hulled").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -12,6 +16,7 @@ Hemp, seed, hulled (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 617 kcal |
 | Protein | 30.8 g |
 | Fat | 48.8 g |
 | Saturated fat | 4.6 g |
@@ -25,12 +30,12 @@ Hemp, seed, hulled (as-sold; same food).
 | Potassium | 1200 mg |
 | Zinc | 9.9 mg |
 | Vitamin A | 0.58 µg |
-| Vitamin E | 0.8 mg |
-| Vitamin C | 0.5 mg |
-| Vitamin B1 | 1.28 mg |
-| Vitamin B2 | 0.29 mg |
-| Vitamin B3 | 9.2 mg |
+| Vitamin B1 (thiamin) | 1.28 mg |
+| Vitamin B2 (riboflavin) | 0.29 mg |
+| Vitamin B3 (niacin) | 9.2 mg |
 | Vitamin B6 | 0.6 mg |
+| Vitamin C | 0.5 mg |
+| Vitamin E | 0.8 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15063. A nutrient that is not listed is not known.
 

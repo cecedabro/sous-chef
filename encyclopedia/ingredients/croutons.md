@@ -6,6 +6,10 @@
 
 Piece of sautéed or rebaked bread, often cubed and seasoned, added to salads, soups, stews, or eaten as a snack. [Wikipedia](https://en.wikipedia.org/wiki/Crouton) · [Nederlands](https://nl.wikipedia.org/wiki/Crouton) · [Wikidata Q1197400](https://www.wikidata.org/wiki/Q1197400)
 
+## What it weighs
+
+decilitre: about 12.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Croutons, plain").
+
 ## Safety
 
 - allergen: contains gluten
@@ -20,12 +24,19 @@ Piece of sautéed or rebaked bread, often cubed and seasoned, added to salads, s
 - **[anchovy paste](../ingredients/anchovy-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[anchovy](../ingredients/anchovy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
+## Choosing and keeping
+
+Croutons may be purchased from a store or homemade, though the general consensus is that homemade croutons have better flavor. In terms of storage, croutons should be kept in an airtight container at room temperature. Croutons made with butter will go rancid sooner than those made with oil.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Crouton), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Croutons, plain, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 459 kcal |
 | Protein | 9.21 g |
 | Fat | 17.9 g |
 | Saturated fat | 2.66 g |
@@ -40,16 +51,26 @@ Croutons, plain, prepacked (as-sold; same food).
 | Zinc | 0.67 mg |
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
+| Vitamin B1 (thiamin) | 0.099 mg |
+| Vitamin B2 (riboflavin) | 0.056 mg |
+| Vitamin B3 (niacin) | 0.22 mg |
+| Vitamin B6 | 0.054 mg |
+| Folate (vitamin B11) | 37.1 µg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 7.86 mg |
 | Vitamin K1 | 2.04 µg |
-| Vitamin B1 | 0.099 mg |
-| Vitamin B2 | 0.056 mg |
-| Vitamin B3 | 0.22 mg |
-| Vitamin B6 | 0.054 mg |
-| Folate (B9) | 37.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7432. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Croutons, plain, prepacked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/crouton](https://www.britannica.com/topic/crouton)
 
 ## Recipes (10)
 

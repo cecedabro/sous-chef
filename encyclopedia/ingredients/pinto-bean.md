@@ -6,6 +6,10 @@
 
 Variety of common bean with mottled beige and brown seeds. [Wikipedia](https://en.wikipedia.org/wiki/Pinto_bean) · [Nederlands](https://nl.wikipedia.org/wiki/Kievitsboon) · [Wikidata Q323635](https://www.wikidata.org/wiki/Q323635)
 
+## What it weighs
+
+decilitre: about 81.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, pinto, mature seeds, raw (Includes foods for USDA's Food Distribution Program)").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -36,32 +40,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Beans, pinto, dried, raw (dried; same food).
+Beans, pinto, mature seeds, raw (Includes foods for USDA's Food Distribution Program) (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 21.1 g |
-| Fat | 1.6 g |
-| Saturated fat | 0.2 g |
-| Carbohydrate | 57.1 g |
-| Sodium | 10 mg |
-| Calcium | 130 mg |
-| Iron | 5.4 mg |
-| Magnesium | 170 mg |
-| Potassium | 1340 mg |
-| Zinc | 2.5 mg |
-| Selenium | 18 µg |
-| Vitamin A | 1 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 7 mg |
-| Vitamin B1 | 0.68 mg |
-| Vitamin B2 | 0.19 mg |
-| Vitamin B3 | 1.3 mg |
-| Vitamin B6 | 0.45 mg |
-| Folate (B9) | 520 µg |
+| Energy | 347 kcal |
+| Protein | 21.42 g |
+| Fat | 1.23 g |
+| Saturated fat | 0.235 g |
+| Carbohydrate | below 47.05 g |
+| Sugars | 2.11 g |
+| Fibre | 15.5 g |
+| Salt | below 0.03 g |
+| Calcium | 113 mg |
+| Iron | 5.07 mg |
+| Magnesium | 176 mg |
+| Potassium | 1393 mg |
+| Zinc | 2.28 mg |
+| Selenium | 27.9 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.713 mg |
+| Vitamin B2 (riboflavin) | 0.212 mg |
+| Vitamin B3 (niacin) | 1.174 mg |
+| Vitamin B6 | 0.474 mg |
+| Folate (vitamin B11) | 525 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 6.3 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.21 mg |
+| Vitamin K1 | 5.6 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-106. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 175199. A nutrient that is not listed is not known.
 
 ## Recipes (8)
 

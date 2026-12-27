@@ -1,5 +1,35 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{% block title %}Kitchen{% endblock %}</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/static/app.css"></head><body>
-{%- macro pic(i, level='have', frozen=False) %}{% if i in pictures %}<img src="/static/items/{{ i }}.webp" alt="" loading="lazy">{% else %}<span data-draw="{{ i }}" data-name="{{ names[i] }}" data-group="{{ k.group[i] }}" data-level="{{ level }}"{% if frozen %} data-frozen="1"{% endif %}></span>{% endif %}{% endmacro %}
-<nav class="top"><div>{% for u, n in (('/', 'Kitchen'), ('/cook', 'Cook'), ('/learn', 'Learn'), ('/week', 'Week'), ('/me', 'Me')) %}<a href="{{ u }}"{% if here == u or (u == '/learn' and here.startswith(('/learn', '/read'))) or (u == '/cook' and here.startswith(('/recipe', '/exact', '/idea', '/surprise'))) %} class="on" aria-current="page"{% endif %}>{{ n }}</a>{% endfor %}</div></nav>
-<main>{% if said %}<div class="said" role="status"><span>{{ said }}</span>{% if undo and undo.isdigit() %}<form method="post" action="/undo"><input type="hidden" name="batch" value="{{ undo }}"><input type="hidden" name="back" value="{{ here }}"><button class="plain">Undo</button></form>{% endif %}</div>{% endif %}
-{% block main %}{% endblock %}</main><script src="/static/drawings.js"></script><script src="/static/app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{% block title %}Kitchen{% endblock %} · Sous-chef</title>
+<link rel="icon" href="/static/icon.svg"><link rel="manifest" href="/static/app.webmanifest">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body class="look-{{ look }}">
+<a class="skip" href="#main">To the page</a>
+{% set part = 'cook' if here.startswith(('/cook', '/recipe', '/exact', '/idea', '/surprise')) else 'learn' if here.startswith(('/learn', '/read', '/sources')) else here.strip('/') %}
+<header class="bar-top"><div>
+<a class="brand" href="/">Sous-chef</a>
+<nav class="tabs" aria-label="Parts of the app">
+{% for id, name, icon in (
+  ('', 'Kitchen', 'M6 3h12v18H6zM6 10h12M9 6v1.5M9 13v3'),
+  ('cook', 'Cook', 'M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM2 11h20M9 7c0-2 2-2 2-4M14 7c0-2 2-2 2-4'),
+  ('shopping', 'Shop', 'M5 9h14l-1.5 11h-11zM9 9l2-5M15 9l-2-5'),
+  ('learn', 'Learn', 'M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v14'),
+  ('week', 'Week', 'M4 6h16v14H4zM4 11h16M8 3v5M16 3v5')) %}
+<a href="/{{ id }}"{% if part == id %} class="on" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ icon }}"/></svg>{{ name }}{% if id == 'shopping' and to_buy %}<span class="count" aria-label="{{ to_buy }} things to buy">{{ to_buy }}</span>{% endif %}</a>
+{% endfor %}
+</nav>
+<a class="me{{ ' on' if part == 'me' }}" href="/me"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg><span>Me</span></a>
+</div></header>
+<main id="main">
+{% if said %}
+<div class="said" role="status"><span>{{ said }}</span>{% if undo and undo.isdigit() %}<form method="post" action="/undo"><input type="hidden" name="batch" value="{{ undo }}"><input type="hidden" name="back" value="{{ here }}"><button class="plain">Undo</button></form>{% endif %}</div>
+{% endif %}
+{% block main %}{% endblock %}
+</main>
+<footer>Everything here has a source. <a href="/sources">See where it comes from</a></footer>
+<script src="/static/drawings.js"></script><script src="/static/app.js"></script>
+</body>
+</html>

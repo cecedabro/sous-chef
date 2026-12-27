@@ -8,7 +8,7 @@ Tomatoes which have been dried in the sun. [Wikipedia](https://en.wikipedia.org/
 
 ## What it weighs
 
-piece: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Tomatoes, sun-dried".
+piece: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomatoes, sun-dried"); decilitre: about 22.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomatoes, sun-dried").
 
 ## Diet
 
@@ -28,6 +28,7 @@ Tomatoes, sun-dried (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 280 kcal |
 | Protein | 14.1 g |
 | Fat | 3 g |
 | Saturated fat | 0.4 g |
@@ -43,17 +44,23 @@ Tomatoes, sun-dried (as-sold; same food).
 | Iodine | 0.7 µg |
 | Selenium | 6 µg |
 | Vitamin A | 87 µg |
+| Vitamin B1 (thiamin) | 0.53 mg |
+| Vitamin B2 (riboflavin) | 0.49 mg |
+| Vitamin B3 (niacin) | 9.1 mg |
+| Vitamin B6 | 0.33 mg |
+| Folate (vitamin B11) | 68 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 39 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 39 mg |
-| Vitamin B1 | 0.53 mg |
-| Vitamin B2 | 0.49 mg |
-| Vitamin B3 | 9.1 mg |
-| Vitamin B6 | 0.33 mg |
-| Folate (B9) | 68 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.102. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 11.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tomato, dried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (5)
 

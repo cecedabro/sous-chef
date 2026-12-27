@@ -33,6 +33,7 @@ Frankfurter sausage (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 279 kcal |
 | Protein | 13.7 g |
 | Fat | 23.4 g |
 | Saturated fat | 9 g |
@@ -47,16 +48,23 @@ Frankfurter sausage (as-sold; same food).
 | Zinc | 1.4 mg |
 | Iodine | 14 µg |
 | Selenium | 5.48 µg |
+| Vitamin B1 (thiamin) | 0.29 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 2.47 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 1.6 µg |
+| Vitamin B12 | 0.42 µg |
 | Vitamin D | 0.26 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin B1 | 0.29 mg |
-| Vitamin B2 | 0.2 mg |
-| Vitamin B3 | 2.47 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 1.6 µg |
-| Vitamin B12 | 0.42 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30134. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 11.9 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Sausage, frankfurter"
+- 5.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Frankfurter sausage"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

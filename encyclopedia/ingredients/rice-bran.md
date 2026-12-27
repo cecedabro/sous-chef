@@ -16,6 +16,7 @@ Rice bran (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 398 kcal |
 | Protein | 14 g |
 | Fat | 20.9 g |
 | Saturated fat | 4.17 g |
@@ -30,17 +31,23 @@ Rice bran (as-sold; same food).
 | Zinc | 6.04 mg |
 | Selenium | 15.6 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 2.75 mg |
+| Vitamin B2 (riboflavin) | 0.28 mg |
+| Vitamin B3 (niacin) | 34 mg |
+| Vitamin B6 | 4.07 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 4.92 mg |
 | Vitamin K1 | 1.9 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 2.75 mg |
-| Vitamin B2 | 0.28 mg |
-| Vitamin B3 | 34 mg |
-| Vitamin B6 | 4.07 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9643. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Rice bran"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -8,7 +8,7 @@ Fruit juice from grapefruits. [Wikipedia](https://en.wikipedia.org/wiki/Grapefru
 
 ## What it weighs
 
-decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Grapefruit juice".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Grapefruit juice").
 
 ## Diet
 
@@ -43,6 +43,7 @@ Grapefruit juice, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 43.7 kcal |
 | Protein | 0.5 g |
 | Fat | 0.1 g |
 | Saturated fat | 0.014 g |
@@ -57,18 +58,22 @@ Grapefruit juice, fresh (raw; same food).
 | Zinc | 0.05 mg |
 | Iodine | 0.6 µg |
 | Vitamin A | 0.33 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.044 mg |
+| Folate (vitamin B11) | 10 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 38 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.22 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 38 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.044 mg |
-| Folate (B9) | 10 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 2025. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/grapefruit-juice](https://www.britannica.com/topic/grapefruit-juice)
 
 ## Recipes (1)
 

@@ -8,7 +8,7 @@ Genus of plants. Latin: *Pyrus*. [Wikipedia](https://en.wikipedia.org/wiki/Pear)
 
 ## What it weighs
 
-piece (large): about 205 g, piece (small): about 145 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pear, imported, raw".
+piece (large): about 205 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pear, imported, raw"); piece (small): about 145 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pear, imported, raw"); decilitre cubes: about 68 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pears, raw"); piece small: about 148 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pears, raw"); piece medium: about 178 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pears, raw"); piece large: about 230 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pears, raw").
 
 ## Diet
 
@@ -42,6 +42,7 @@ Pear, flesh and skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 56.6 kcal |
 | Protein | 0.36 g |
 | Fat | 0.27 g |
 | Saturated fat | 0.067 g |
@@ -57,17 +58,28 @@ Pear, flesh and skin, raw (raw; same food).
 | Iodine | 0.88 µg |
 | Selenium | below 10 µg |
 | Vitamin A | 1.17 µg |
+| Vitamin B1 (thiamin) | 0.012 mg |
+| Vitamin B2 (riboflavin) | 0.026 mg |
+| Vitamin B3 (niacin) | 0.16 mg |
+| Vitamin B6 | 0.029 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4.3 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.12 mg |
 | Vitamin K1 | 4.4 µg |
-| Vitamin C | 4.3 mg |
-| Vitamin B1 | 0.012 mg |
-| Vitamin B2 | 0.026 mg |
-| Vitamin B3 | 0.16 mg |
-| Vitamin B6 | 0.029 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13037. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.2 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Pear with skin"
+- 0.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pear, pulp and peel, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/pear](https://www.britannica.com/plant/pear) · [GBIF 2986532](https://www.gbif.org/species/2986532) · [NCBI taxonomy 3766](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3766) · [World Flora Online wfo-4000032328](https://www.worldfloraonline.org/taxon/wfo-4000032328)
 
 ## Recipes (8)
 

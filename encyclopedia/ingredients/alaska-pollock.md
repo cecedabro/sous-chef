@@ -23,6 +23,7 @@ Alaska pollock, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 72.6 kcal |
 | Protein | 16.3 g |
 | Fat | 0.61 g |
 | Saturated fat | 0.015 g |
@@ -38,18 +39,28 @@ Alaska pollock, raw (raw; same food).
 | Iodine | 78.2 µg |
 | Selenium | 15.7 µg |
 | Vitamin A | 4 µg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.07 mg |
+| Vitamin B3 (niacin) | 1.1 mg |
+| Vitamin B6 | 0.14 mg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 2.3 µg |
+| Vitamin C | trace |
 | Vitamin D | 1.1 µg |
 | Vitamin E | 0.36 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.07 mg |
-| Vitamin B3 | 1.1 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (B9) | 3 µg |
-| Vitamin B12 | 2.3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26006. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 12.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Alaska pollock, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[GBIF 2415769](https://www.gbif.org/species/2415769) · [NCBI taxonomy 1042646](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1042646)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

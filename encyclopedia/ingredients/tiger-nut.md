@@ -14,30 +14,41 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Ras el hanout](../mixes/w-ras-el-hanout.md)
 
+## Choosing and keeping
+
+Chufa can be properly stored for up to a year in a cool, dark place, when tightly wrapped.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Tiger_Nut), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Tigernuts (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 403 kcal |
 | Protein | 4.3 g |
 | Fat | 23.8 g |
 | Saturated fat | 4 g |
 | Carbohydrate | 45.7 g |
 | Sugars | 16.1 g |
-| Sodium | 1 mg |
+| Salt | below 0.0025 g |
 | Calcium | 48 mg |
 | Iron | 3.2 mg |
 | Potassium | 14 mg |
 | Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 6 mg |
-| Vitamin B1 | 0.23 mg |
-| Vitamin B2 | 0.1 mg |
-| Vitamin B3 | 1.1 mg |
+| Vitamin B1 (thiamin) | 0.23 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 1.1 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 6 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-848. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica plant/nut-sedge](https://www.britannica.com/plant/nut-sedge) · [GBIF 2716226](https://www.gbif.org/species/2716226) · [NCBI taxonomy 1053340](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1053340) · [World Flora Online wfo-0000372964](https://www.worldfloraonline.org/taxon/wfo-0000372964)
 
 ## Recipes (1)
 

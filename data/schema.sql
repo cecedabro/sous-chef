@@ -4,7 +4,9 @@ PRAGMA foreign_keys = ON;
 
 CREATE TABLE source (
   id TEXT PRIMARY KEY, name TEXT NOT NULL, makers TEXT NOT NULL, url TEXT NOT NULL, licence TEXT NOT NULL,
-  kind TEXT NOT NULL CHECK (kind IN ('measured','counted','written')), gives TEXT NOT NULL, limits TEXT NOT NULL);
+  kind TEXT NOT NULL CHECK (kind IN ('measured','calculated','counted','written')), gives TEXT NOT NULL, limits TEXT NOT NULL,
+  retrieved TEXT NOT NULL,                  -- when we got this copy
+  version TEXT);                            -- what the makers call it
 
 CREATE TABLE ingredient (
   id TEXT PRIMARY KEY,                      -- 'spring-onion'; never reused for something else
@@ -33,8 +35,16 @@ CREATE TABLE relation (
 CREATE TABLE substitute (
   from_id TEXT NOT NULL REFERENCES ingredient(id),
   to_id   TEXT NOT NULL REFERENCES ingredient(id),
-  ratio REAL, effect TEXT NOT NULL, source_id TEXT NOT NULL REFERENCES source(id),
+  effect TEXT NOT NULL,                     -- the sentence of the source, word for word
+  source_id TEXT NOT NULL REFERENCES source(id), url TEXT NOT NULL,
   PRIMARY KEY (from_id, to_id));
+
+-- What the open cookbook says about choosing, keeping, season and use. Their words, never ours.
+CREATE TABLE guide (
+  ingredient_id TEXT NOT NULL REFERENCES ingredient(id),
+  topic TEXT NOT NULL CHECK (topic IN ('what-it-is','use','choose-and-keep','season','swap','prepare')),
+  text TEXT NOT NULL, file TEXT NOT NULL, url TEXT NOT NULL, revision TEXT, source_id TEXT NOT NULL REFERENCES source(id),
+  PRIMARY KEY (ingredient_id, topic));
 
 -- No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "no row" mean "no".
 CREATE TABLE allergen (
@@ -90,15 +100,17 @@ CREATE TABLE taste_link (
   PRIMARY KEY (ingredient_id, state, code));
 
 -- Nutrition per 100 g. A missing row means NOT KNOWN, never zero. "trace" and "below" are kept as the source says it.
-CREATE TABLE nutrient (id TEXT PRIMARY KEY, name TEXT NOT NULL, unit TEXT NOT NULL, pos INTEGER NOT NULL);
-CREATE TABLE nutrition_food (code TEXT PRIMARY KEY, name_en TEXT NOT NULL, grp TEXT, source_id TEXT NOT NULL REFERENCES source(id));
+CREATE TABLE nutrient (id TEXT PRIMARY KEY, name TEXT NOT NULL, name_nl TEXT NOT NULL, unit TEXT NOT NULL, grp TEXT NOT NULL, pos INTEGER NOT NULL);         -- from knowledge/nutrients.yaml
+CREATE TABLE nutrition_food (code TEXT PRIMARY KEY, name_en TEXT NOT NULL, grp TEXT, source_id TEXT NOT NULL REFERENCES source(id), url TEXT);        -- url: the page of this one food
 CREATE TABLE nutrition_value (
   code TEXT NOT NULL REFERENCES nutrition_food(code), nutrient TEXT NOT NULL REFERENCES nutrient(id),
-  amount REAL NOT NULL CHECK (amount >= 0), note TEXT CHECK (note IN ('trace','below')),
+  amount REAL NOT NULL CHECK (amount >= 0), note TEXT CHECK (note IN ('trace','below','calculated')),      -- calculated: by us, from the same table (pipeline/tables.py)
   PRIMARY KEY (code, nutrient));
 CREATE TABLE nutrition_link (
   ingredient_id TEXT NOT NULL REFERENCES ingredient(id), state TEXT NOT NULL, code TEXT NOT NULL REFERENCES nutrition_food(code),
-  match TEXT NOT NULL CHECK (match IN ('same','close')), PRIMARY KEY (ingredient_id, state, code));
+  match TEXT NOT NULL CHECK (match IN ('same','close')),
+  how TEXT NOT NULL CHECK (how IN ('hand','name')),         -- hand: data/links/<table>.csv. name: found by pipeline/link.py
+  PRIMARY KEY (ingredient_id, state, code));
 -- What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 CREATE TABLE portion (
   ingredient_id TEXT NOT NULL REFERENCES ingredient(id), unit TEXT NOT NULL, grams REAL NOT NULL CHECK (grams > 0), code TEXT NOT NULL REFERENCES nutrition_food(code),
@@ -117,3 +129,30 @@ CREATE TABLE diet (
 -- Spice mixtures, marinades and flavour bases. A share only when the source gives amounts we can compare; otherwise the source only names the ingredient.
 CREATE TABLE mix (id TEXT PRIMARY KEY, title TEXT NOT NULL, kind TEXT NOT NULL CHECK (kind IN ('recipe','article')), file TEXT NOT NULL, source_id TEXT NOT NULL REFERENCES source(id));
 CREATE TABLE mix_ingredient (mix_id TEXT NOT NULL REFERENCES mix(id), ingredient_id TEXT NOT NULL REFERENCES ingredient(id), share REAL, PRIMARY KEY (mix_id, ingredient_id));
+
+-- What a kilo of it costs the planet. NOT for comparing one food with another: RIVM says so itself.
+CREATE TABLE footprint_food (
+  code TEXT PRIMARY KEY, name_en TEXT NOT NULL, name_nl TEXT, co2 REAL NOT NULL, land REAL, water REAL,
+  stage TEXT NOT NULL CHECK (stage IN ('supermarket','plate')),     -- up to where it was counted; two stages cannot be compared
+  source_id TEXT NOT NULL REFERENCES source(id));
+CREATE TABLE footprint_link (
+  ingredient_id TEXT NOT NULL REFERENCES ingredient(id), code TEXT NOT NULL REFERENCES footprint_food(code),
+  how TEXT NOT NULL CHECK (how IN ('name','code')), PRIMARY KEY (ingredient_id, code));
+
+-- The same thing in other databases, by way of Wikidata: species, plant registers, food vocabularies.
+CREATE TABLE external_id (
+  ingredient_id TEXT NOT NULL REFERENCES ingredient(id), scheme TEXT NOT NULL, name TEXT NOT NULL, value TEXT NOT NULL, url TEXT NOT NULL,
+  source_id TEXT NOT NULL REFERENCES source(id), PRIMARY KEY (ingredient_id, scheme));
+
+-- LINEAGE. Every single thing we claim about an ingredient, with who says it and where to look it up.
+CREATE VIEW claim AS
+  SELECT ingredient_id, 'nutrition, ' || state AS what, name_en AS says, source_id, code AS record, url, match || ', by ' || how AS how FROM nutrition_link JOIN nutrition_food USING (code)
+  UNION ALL SELECT ingredient_id, 'weight of a ' || unit, grams || ' g', source_id, code, url, name_en FROM portion JOIN nutrition_food USING (code)
+  UNION ALL SELECT ingredient_id, 'taste, ' || state, name_en, source_id, code, NULL, 'by hand' FROM taste_link JOIN taste_food USING (code)
+  UNION ALL SELECT ingredient_id, 'what it is', label || coalesce(': ' || description, ''), source_id, wikidata, 'https://www.wikidata.org/wiki/' || wikidata, 'by name' FROM identity
+  UNION ALL SELECT ingredient_id, 'allergen', allergen || ' (' || level || ')', coalesce(source_id, 'our own draft'), NULL, NULL, CASE WHEN source_id IS NULL THEN 'not checked by a person' ELSE 'also in our draft or added by them' END FROM allergen
+  UNION ALL SELECT ingredient_id, diet, answer, source_id, NULL, NULL, 'by name' FROM diet
+  UNION ALL SELECT ingredient_id, 'footprint', co2 || ' kg CO2e per kg, up to the ' || stage, source_id, code, NULL, 'by ' || how FROM footprint_link JOIN footprint_food USING (code)
+  UNION ALL SELECT ingredient_id, topic, substr(text, 1, 120), source_id, file, url, 'the title of the page is our name' FROM guide
+  UNION ALL SELECT from_id, 'can be replaced by ' || to_id, effect, source_id, NULL, url, 'named in the text about swaps' FROM substitute
+  UNION ALL SELECT ingredient_id, 'number in ' || name, value, source_id, value, url, 'by way of Wikidata' FROM external_id;

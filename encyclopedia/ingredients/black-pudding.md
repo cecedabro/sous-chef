@@ -21,12 +21,13 @@ Black pudding, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 277 kcal |
 | Protein | 9.1 g |
 | Fat | 20.6 g |
 | Saturated fat | 7.7 g |
 | Carbohydrate | 14.8 g |
 | Sugars | 0.2 g |
-| Sodium | 830 mg |
+| Salt | below 2.075 g |
 | Calcium | 110 mg |
 | Iron | 10.9 mg |
 | Magnesium | 14 mg |
@@ -34,17 +35,23 @@ Black pudding, raw (raw; same food).
 | Zinc | 0.6 mg |
 | Iodine | 4 µg |
 | Selenium | 5 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.07 mg |
+| Vitamin B3 (niacin) | 1.2 mg |
+| Vitamin B6 | 0.09 mg |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | 1 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.6 µg |
 | Vitamin E | 0.16 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.07 mg |
-| Vitamin B3 | 1.2 mg |
-| Vitamin B6 | 0.09 mg |
-| Folate (B9) | 2 µg |
-| Vitamin B12 | 1 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 19-113. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Black pudding (blood sausage), sautéed/pan-fried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

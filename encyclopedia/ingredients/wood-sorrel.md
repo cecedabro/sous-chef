@@ -16,5 +16,9 @@ Species of plant. Latin: *Oxalis acetosella*. [Wikipedia](https://en.wikipedia.o
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica plant/common-wood-sorrel](https://www.britannica.com/plant/common-wood-sorrel) · [GBIF 8211958](https://www.gbif.org/species/8211958) · [NCBI taxonomy 341461](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=341461) · [Plants For A Future Oxalis acetosella](https://pfaf.org/user/Plant.aspx?LatinName=Oxalis%20acetosella) · [World Flora Online wfo-0000387238](https://www.worldfloraonline.org/taxon/wfo-0000387238)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

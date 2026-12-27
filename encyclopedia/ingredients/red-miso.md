@@ -2,6 +2,10 @@
 
 *rode miso*, sauce and condiment. Family: red miso → miso.
 
+## What it weighs
+
+decilitre: about 114.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Miso").
+
 ## Safety
 
 - allergen: contains soy
@@ -13,6 +17,7 @@ Miso (as-sold; borrowed from miso).
 
 | What | Amount |
 |---|---|
+| Energy | 188 kcal |
 | Protein | 11.7 g |
 | Fat | 6.01 g |
 | Saturated fat | 1.14 g |
@@ -26,16 +31,16 @@ Miso (as-sold; borrowed from miso).
 | Potassium | 210 mg |
 | Zinc | 2.56 mg |
 | Vitamin A | 4.33 µg |
+| Vitamin B1 (thiamin) | 0.098 mg |
+| Vitamin B2 (riboflavin) | 0.23 mg |
+| Vitamin B3 (niacin) | 0.91 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 19 µg |
+| Vitamin B12 | 0.08 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.01 mg |
 | Vitamin K1 | 29.3 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.098 mg |
-| Vitamin B2 | 0.23 mg |
-| Vitamin B3 | 0.91 mg |
-| Vitamin B6 | 0.2 mg |
-| Folate (B9) | 19 µg |
-| Vitamin B12 | 0.08 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20916. A nutrient that is not listed is not known.
 

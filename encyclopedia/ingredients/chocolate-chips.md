@@ -36,6 +36,7 @@ Dark chocolate, 50% cocoa, bar (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
+| Energy | 521 kcal |
 | Protein | 5.98 g |
 | Fat | 29.6 g |
 | Saturated fat | 19 g |
@@ -51,18 +52,22 @@ Dark chocolate, 50% cocoa, bar (as-sold; the closest food in the table).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 12.3 µg |
+| Vitamin B1 (thiamin) | 0.15 mg |
+| Vitamin B2 (riboflavin) | 0.065 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
+| Vitamin B6 | 0.14 mg |
+| Folate (vitamin B11) | 22.3 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.1 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.72 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.1 mg |
-| Vitamin B1 | 0.15 mg |
-| Vitamin B2 | 0.065 mg |
-| Vitamin B3 | 0.5 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (B9) | 22.3 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31005. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[FoodOn 03304096](http://purl.obolibrary.org/obo/FOODON_03304096)
 
 ## Recipes (40)
 

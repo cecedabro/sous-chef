@@ -16,6 +16,7 @@ Speculoos biscuit (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 476 kcal |
 | Protein | 5.63 g |
 | Fat | 18.1 g |
 | Saturated fat | 7.81 g |
@@ -31,17 +32,23 @@ Speculoos biscuit (as-sold; same food).
 | Iodine | below 2.5 µg |
 | Selenium | 2.44 µg |
 | Vitamin A | 9.25 µg |
+| Vitamin B1 (thiamin) | below 0.02 mg |
+| Vitamin B2 (riboflavin) | below 0.02 mg |
+| Vitamin B3 (niacin) | 0.38 mg |
+| Vitamin B6 | below 0.03 mg |
+| Vitamin B12 | 0.39 µg |
+| Vitamin C | 5.72 mg |
 | Vitamin D | trace |
 | Vitamin E | 2.25 mg |
 | Vitamin K1 | 6.7 µg |
-| Vitamin C | 5.72 mg |
-| Vitamin B1 | below 0.02 mg |
-| Vitamin B2 | below 0.02 mg |
-| Vitamin B3 | 0.38 mg |
-| Vitamin B6 | below 0.03 mg |
-| Vitamin B12 | 0.39 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 24009. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 3.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Speculoos biscuit"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

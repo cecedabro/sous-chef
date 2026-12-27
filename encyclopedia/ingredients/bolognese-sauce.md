@@ -20,13 +20,14 @@ Bolognese sauce (with meat), homemade (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 161 kcal |
 | Protein | 11.8 g |
 | Fat | 11.6 g |
 | Saturated fat | 4.2 g |
 | Carbohydrate | 2.8 g |
 | Sugars | 2.6 g |
 | Fibre | 0.7 g |
-| Sodium | 180 mg |
+| Salt | below 0.45 g |
 | Calcium | 16 mg |
 | Iron | 1.13 mg |
 | Magnesium | 16 mg |
@@ -35,15 +36,15 @@ Bolognese sauce (with meat), homemade (as-sold; same food).
 | Iodine | 6 µg |
 | Selenium | 4 µg |
 | Vitamin A | 116 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 3 mg |
+| Vitamin B6 | 0.22 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 0.9 µg |
+| Vitamin C | 3 mg |
 | Vitamin D | 0.4 µg |
 | Vitamin E | 1.97 mg |
-| Vitamin C | 3 mg |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 3 mg |
-| Vitamin B6 | 0.22 mg |
-| Folate (B9) | 7 µg |
-| Vitamin B12 | 0.9 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 19-476. A nutrient that is not listed is not known.
 

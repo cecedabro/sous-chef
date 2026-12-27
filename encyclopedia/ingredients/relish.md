@@ -6,6 +6,10 @@
 
 Cooked, pickled, or chopped vegetable or fruit food item typically used as a condiment. [Wikipedia](https://en.wikipedia.org/wiki/Relish) · [Nederlands](https://nl.wikipedia.org/wiki/Relish) · [Wikidata Q766777](https://www.wikidata.org/wiki/Q766777)
 
+## What it weighs
+
+decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pickle relish, sweet").
+
 ## Goes with
 
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -33,22 +37,27 @@ Relish, corn/cucumber/onion (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 144 kcal |
 | Protein | 1 g |
 | Fat | 0.3 g |
 | Saturated fat | trace |
 | Carbohydrate | 36.6 g |
 | Sugars | 28.9 g |
 | Fibre | 1.5 g |
-| Sodium | 420 mg |
+| Salt | below 1.05 g |
 | Calcium | 13 mg |
 | Iron | 0.3 mg |
 | Magnesium | 9 mg |
 | Potassium | 110 mg |
 | Zinc | 0.2 mg |
-| Vitamin D | 0 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-708. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/relish](https://www.britannica.com/topic/relish)
 
 ## Recipes (3)
 

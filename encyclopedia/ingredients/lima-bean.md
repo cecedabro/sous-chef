@@ -8,7 +8,7 @@ Species of plant. Latin: *Phaseolus lunatus*. [Wikipedia](https://en.wikipedia.o
 
 ## What it weighs
 
-decilitre: about 65 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Lima beans, uncooked".
+decilitre: about 65 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lima beans, uncooked").
 
 ## Diet
 
@@ -40,6 +40,7 @@ Lima bean, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 105 kcal |
 | Protein | 6.84 g |
 | Fat | 0.86 g |
 | Saturated fat | 0.2 g |
@@ -53,17 +54,21 @@ Lima bean, raw (raw; same food).
 | Potassium | 467 mg |
 | Zinc | 0.78 mg |
 | Vitamin A | 10.5 µg |
+| Vitamin B1 (thiamin) | 0.22 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 1.47 mg |
+| Vitamin B6 | 0.2 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 23.4 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.32 mg |
 | Vitamin K1 | 5.6 µg |
-| Vitamin C | 23.4 mg |
-| Vitamin B1 | 0.22 mg |
-| Vitamin B2 | 0.1 mg |
-| Vitamin B3 | 1.47 mg |
-| Vitamin B6 | 0.2 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20529. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica plant/sieva-bean](https://www.britannica.com/plant/sieva-bean) · [GBIF 5350438](https://www.gbif.org/species/5350438) · [NCBI taxonomy 3884](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3884) · [World Flora Online wfo-0000183263](https://www.worldfloraonline.org/taxon/wfo-0000183263)
 
 ## Recipes (5)
 

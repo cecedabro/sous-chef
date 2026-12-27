@@ -49,6 +49,7 @@ Egg, hard-boiled (cooked; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 134 kcal |
 | Protein | 13.5 g |
 | Fat | 8.62 g |
 | Saturated fat | 3.22 g |
@@ -64,18 +65,28 @@ Egg, hard-boiled (cooked; same food).
 | Iodine | 49.7 µg |
 | Selenium | 7.01 µg |
 | Vitamin A | 62.4 µg |
+| Vitamin B1 (thiamin) | 0.066 mg |
+| Vitamin B2 (riboflavin) | 0.51 mg |
+| Vitamin B3 (niacin) | 0.064 mg |
+| Vitamin B6 | 0.12 mg |
+| Folate (vitamin B11) | 44 µg |
+| Vitamin B12 | 1.11 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 1.12 µg |
 | Vitamin E | 1.03 mg |
 | Vitamin K1 | 0.3 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.066 mg |
-| Vitamin B2 | 0.51 mg |
-| Vitamin B3 | 0.064 mg |
-| Vitamin B6 | 0.12 mg |
-| Folate (B9) | 44 µg |
-| Vitamin B12 | 1.11 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 22010. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Egg, hard-boiled"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[FoodOn 03542977](http://purl.obolibrary.org/obo/FOODON_03542977)
 
 ## Recipes (44)
 

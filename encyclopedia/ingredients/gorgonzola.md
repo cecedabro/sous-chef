@@ -6,6 +6,10 @@
 
 Pungent Italian blue cheese made from unskimmed cow's milk. [Wikipedia](https://en.wikipedia.org/wiki/Gorgonzola) · [Nederlands](https://nl.wikipedia.org/wiki/Gorgonzola_%28kaas%29) · [Wikidata Q209044](https://www.wikidata.org/wiki/Q209044)
 
+## What it weighs
+
+decilitre crumbled: about 57.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, blue").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -27,6 +31,7 @@ Gorgonzola cheese, from cow's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 318 kcal |
 | Protein | 19.5 g |
 | Fat | 26.9 g |
 | Saturated fat | 16.4 g |
@@ -42,18 +47,28 @@ Gorgonzola cheese, from cow's milk (as-sold; same food).
 | Iodine | 70 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 300 µg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.32 mg |
+| Vitamin B3 (niacin) | 2.93 mg |
+| Vitamin B6 | 0.13 mg |
+| Folate (vitamin B11) | 41.2 µg |
+| Vitamin B12 | 0.73 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | 0.24 µg |
 | Vitamin E | 0.16 mg |
 | Vitamin K1 | 0.9 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.32 mg |
-| Vitamin B3 | 2.93 mg |
-| Vitamin B6 | 0.13 mg |
-| Folate (B9) | 41.2 µg |
-| Vitamin B12 | 0.73 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12524. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Gorgonzola cheese, from cow's milk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/Gorgonzola-cheese](https://www.britannica.com/topic/Gorgonzola-cheese) · [FoodOn 03303502](http://purl.obolibrary.org/obo/FOODON_03303502)
 
 ## Recipes (1)
 

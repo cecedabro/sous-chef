@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-decilitre: about 100 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Soy sauce, sweet".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Soy sauce, sweet"); tablespoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Soy sauce, sweet").
 
 ## Diet
 
@@ -46,6 +46,7 @@ Soy sauce, sweet (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 190 kcal |
 | Protein | 4.3 g |
 | Fat | 2.1 g |
 | Saturated fat | 0.7 g |
@@ -61,15 +62,15 @@ Soy sauce, sweet (as-sold; same food).
 | Iodine | 7 µg |
 | Selenium | 8 µg |
 | Vitamin A | 5 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 1.5 mg |
+| Vitamin B6 | 0.35 mg |
+| Folate (vitamin B11) | 31 µg |
+| Vitamin B12 | 0.1 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.01 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 1.5 mg |
-| Vitamin B6 | 0.35 mg |
-| Folate (B9) | 31 µg |
-| Vitamin B12 | 0.1 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.217. A nutrient that is not listed is not known.
 

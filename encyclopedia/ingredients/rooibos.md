@@ -14,5 +14,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 5348220](https://www.gbif.org/species/5348220) · [NCBI taxonomy 155124](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=155124) · [Plants For A Future Aspalathus linearis](https://pfaf.org/user/Plant.aspx?LatinName=Aspalathus%20linearis) · [World Flora Online wfo-0000211610](https://www.worldfloraonline.org/taxon/wfo-0000211610)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

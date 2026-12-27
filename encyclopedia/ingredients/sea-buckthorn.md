@@ -8,7 +8,7 @@ Species of plant. Latin: *Hippophae rhamnoides*. [Wikipedia](https://en.wikipedi
 
 ## What it weighs
 
-decilitre: about 50 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sea buckthorn, raw".
+decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sea buckthorn, raw").
 
 ## Diet
 
@@ -26,6 +26,7 @@ Sea buckthorn, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 85 kcal |
 | Protein | 0.7 g |
 | Fat | 5 g |
 | Saturated fat | 1.1 g |
@@ -41,17 +42,21 @@ Sea buckthorn, raw (raw; same food).
 | Iodine | 2 µg |
 | Selenium | 0 µg |
 | Vitamin A | 143 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.21 mg |
+| Vitamin B3 (niacin) | 0.3 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 24 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 131 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 3.1 mg |
-| Vitamin C | 131 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.21 mg |
-| Vitamin B3 | 0.3 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 24 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.624. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica plant/sea-buckthorn](https://www.britannica.com/plant/sea-buckthorn) · [GBIF 3039285](https://www.gbif.org/species/3039285) · [NCBI taxonomy 193516](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=193516) · [Plants For A Future Hippophae rhamnoides](https://pfaf.org/user/Plant.aspx?LatinName=Hippophae%20rhamnoides) · [World Flora Online wfo-0000723743](https://www.worldfloraonline.org/taxon/wfo-0000723743)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -30,6 +30,7 @@ Edamame, soy beans, frozen (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 130 kcal |
 | Protein | 11.2 g |
 | Fat | 7.2 g |
 | Saturated fat | 1 g |
@@ -45,15 +46,15 @@ Edamame, soy beans, frozen (raw; same food).
 | Iodine | 2 µg |
 | Selenium | 2 µg |
 | Vitamin A | 28 µg |
+| Vitamin B1 (thiamin) | 0.15 mg |
+| Vitamin B2 (riboflavin) | 0.27 mg |
+| Vitamin B3 (niacin) | 0.9 mg |
+| Vitamin B6 | 0.14 mg |
+| Folate (vitamin B11) | 303 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 10 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.7 mg |
-| Vitamin C | 10 mg |
-| Vitamin B1 | 0.15 mg |
-| Vitamin B2 | 0.27 mg |
-| Vitamin B3 | 0.9 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (B9) | 303 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.197. A nutrient that is not listed is not known.
 

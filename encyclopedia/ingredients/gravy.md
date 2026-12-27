@@ -22,7 +22,30 @@ Food sauce often made from the juices of meats. [Wikipedia](https://en.wikipedia
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Gravy, unspecified type, dry (dried; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 344 kcal |
+| Protein | 13 g |
+| Fat | 8 g |
+| Saturated fat | 2.86 g |
+| Salt | below 14.325 g |
+| Calcium | 150 mg |
+| Iron | 1 mg |
+| Magnesium | 45 mg |
+| Potassium | 262 mg |
+| Zinc | 1.4 mg |
+| Selenium | 6.1 µg |
+| Vitamin B1 (thiamin) | 0.2 mg |
+| Vitamin B2 (riboflavin) | 0.432 mg |
+| Vitamin B3 (niacin) | 3.7 mg |
+| Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 31 µg |
+| Vitamin B12 | 0.7 µg |
+| Vitamin C | 7 mg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171570. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

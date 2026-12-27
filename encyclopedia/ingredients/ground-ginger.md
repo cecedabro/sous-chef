@@ -2,9 +2,13 @@
 
 *gemberpoeder*, spice. 
 
+## What it is
+
+Dried and ground ginger. [Wikidata Q58183281](https://www.wikidata.org/wiki/Q58183281)
+
 ## What it weighs
 
-teaspoon: about 2 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Ginger, ground".
+teaspoon: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ginger, ground"); decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, ginger, ground").
 
 ## Diet
 
@@ -51,34 +55,43 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Ginger, powder (dried; same food).
+Spices, ginger, ground (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 335 kcal |
 | Protein | 8.98 g |
 | Fat | 4.24 g |
-| Saturated fat | 2.6 g |
-| Carbohydrate | 58.3 g |
+| Saturated fat | 2.599 g |
+| Carbohydrate | below 57.52 g |
 | Sugars | 3.39 g |
 | Fibre | 14.1 g |
-| Salt | 0.068 g |
+| Salt | below 0.0675 g |
 | Calcium | 114 mg |
 | Iron | 19.8 mg |
 | Magnesium | 214 mg |
 | Potassium | 1320 mg |
 | Zinc | 3.64 mg |
-| Vitamin A | 1.5 µg |
+| Selenium | 55.8 µg |
+| Vitamin A | below 3 µg |
+| Vitamin B1 (thiamin) | 0.046 mg |
+| Vitamin B2 (riboflavin) | 0.17 mg |
+| Vitamin B3 (niacin) | 9.62 mg |
+| Vitamin B6 | 0.626 mg |
+| Folate (vitamin B11) | 13 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.7 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0.8 µg |
-| Vitamin C | 0.7 mg |
-| Vitamin B1 | 0.046 mg |
-| Vitamin B2 | 0.17 mg |
-| Vitamin B3 | 9.62 mg |
-| Vitamin B6 | 0.63 mg |
-| Vitamin B12 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11006. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170926. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Ginger, powder"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (60)
 

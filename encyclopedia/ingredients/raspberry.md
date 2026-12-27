@@ -8,7 +8,7 @@ Edible fruit. [Wikipedia](https://en.wikipedia.org/wiki/Raspberry) · [Nederland
 
 ## What it weighs
 
-decilitre: about 50 g, piece: about 5 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Raspberries, raw".
+decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Raspberries, raw"); piece: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Raspberries, raw").
 
 ## Diet
 
@@ -33,6 +33,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[champagne](../ingredients/champagne.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+In general, berries should be dry, firm, well shaped, and eaten within a week after purchase. If you can’t eat them that soon, remember that berries freeze well! It’s best to buy berries that are ‘in-season’ as they’ll cost less and are more ripe and flavorful than ‘out-of-season’ berries.
+
+Stay away from containers of berries with juice stains which may be a sign that the berries are crushed and possibly moldy; soft, watery fruit that means the berries are overripe; dehydrated, wrinkled fruit that means the berries have been stored too long.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Raspberry), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 3 of 492 recipes
@@ -43,6 +51,7 @@ Raspberry, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 47.9 kcal |
 | Protein | 1.19 g |
 | Fat | 0.8 g |
 | Saturated fat | 0.13 g |
@@ -58,17 +67,23 @@ Raspberry, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 8.33 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.35 mg |
+| Vitamin B6 | 0.032 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 18.7 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.88 mg |
 | Vitamin K1 | 5.02 µg |
-| Vitamin C | 18.7 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 0.35 mg |
-| Vitamin B6 | 0.032 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13015. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Raspberry, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (11)
 

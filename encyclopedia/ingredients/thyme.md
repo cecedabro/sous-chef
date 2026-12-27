@@ -8,7 +8,7 @@ Herb with culinary, medicinal and ornamental uses. [Wikipedia](https://en.wikipe
 
 ## What it weighs
 
-teaspoon: about 1 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Thyme, raw".
+teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Thyme, raw"); decilitre: about 16.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Thyme, fresh"); decilitre ground: about 28.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, thyme, dried").
 
 ## Diet
 
@@ -65,6 +65,7 @@ Thyme, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 107 kcal |
 | Protein | 5.56 g |
 | Fat | 1.68 g |
 | Saturated fat | 0.47 g |
@@ -77,16 +78,22 @@ Thyme, fresh (raw; same food).
 | Potassium | 609 mg |
 | Zinc | 1.81 mg |
 | Vitamin A | 238 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 1.7 mg |
-| Vitamin C | 160 mg |
-| Vitamin B1 | 0.048 mg |
-| Vitamin B2 | 0.47 mg |
-| Vitamin B3 | 1.82 mg |
+| Vitamin B1 (thiamin) | 0.048 mg |
+| Vitamin B2 (riboflavin) | 0.47 mg |
+| Vitamin B3 (niacin) | 1.82 mg |
 | Vitamin B6 | 0.35 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 160 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.7 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11070. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Thyme, fresh"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (150)
 

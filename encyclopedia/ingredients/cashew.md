@@ -8,7 +8,7 @@ Species of plant. Latin: *Anacardium occidentale*. [Wikipedia](https://en.wikipe
 
 ## What it weighs
 
-decilitre: about 60 g, piece: about 1 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cashew nuts".
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cashew nuts"); piece: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cashew nuts"); decilitre halves: about 57.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Nuts, cashew nuts, dry roasted, without salt added").
 
 ## Diet
 
@@ -61,40 +61,59 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [cashew](../ingredients/cashew.md) + [garam masala](../ingredients/garam-masala.md) + [green chili pepper](../ingredients/green-chili-pepper.md): 5 recipes
 - [cardamom](../ingredients/cardamom.md) + [cashew](../ingredients/cashew.md) + [cinnamon](../ingredients/cinnamon.md): 4 recipes
 
+## Choosing and keeping
+
+Because they are so high in fat, cashews can spoil by going rancid. As such, they should be kept in an airtight container away from light and heat. They will last even longer when kept in the freezer.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cashew), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 17 of 179 recipes
 
 ## Nutrition per 100 g
 
-Cashew nut, grilled, no added salt (as-sold; same food).
+Nuts, cashew nuts, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 17.4 g |
-| Fat | 48.1 g |
-| Saturated fat | 8.24 g |
-| Carbohydrate | 21.3 g |
-| Sugars | 6.64 g |
-| Fibre | 8.4 g |
-| Salt | 0.015 g |
-| Calcium | 39 mg |
-| Iron | 5.4 mg |
-| Magnesium | 260 mg |
-| Potassium | 610 mg |
-| Zinc | 5 mg |
-| Selenium | below 20 µg |
-| Vitamin A | 0.66 µg |
-| Vitamin D | below 0.25 µg |
-| Vitamin E | 1.33 mg |
-| Vitamin K1 | 34.7 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.4 mg |
-| Vitamin B2 | 0.031 mg |
-| Vitamin B3 | 1.03 mg |
-| Vitamin B6 | 0.11 mg |
+| Energy | 553 kcal |
+| Protein | 18.22 g |
+| Fat | 43.85 g |
+| Saturated fat | 7.783 g |
+| Carbohydrate | below 26.89 g |
+| Sugars | 5.91 g |
+| Fibre | 3.3 g |
+| Salt | below 0.03 g |
+| Calcium | 37 mg |
+| Iron | 6.68 mg |
+| Magnesium | 292 mg |
+| Potassium | 660 mg |
+| Zinc | 5.78 mg |
+| Selenium | 19.9 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.423 mg |
+| Vitamin B2 (riboflavin) | 0.058 mg |
+| Vitamin B3 (niacin) | 1.062 mg |
+| Vitamin B6 | 0.417 mg |
+| Folate (vitamin B11) | 25 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.5 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.9 mg |
+| Vitamin K1 | 34.1 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15054. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170162. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.9 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Cashew nuts, unsalted"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/cashew](https://www.britannica.com/plant/cashew) · [GBIF 5421368](https://www.gbif.org/species/5421368) · [NCBI taxonomy 171929](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=171929) · [Plants For A Future Anacardium occidentale](https://pfaf.org/user/Plant.aspx?LatinName=Anacardium%20occidentale) · [World Flora Online wfo-0000533072](https://www.worldfloraonline.org/taxon/wfo-0000533072)
 
 ## Recipes (24)
 

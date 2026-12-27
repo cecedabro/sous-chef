@@ -6,6 +6,10 @@
 
 Variety of common bean with reddish seeds and kidney shape. [Wikipedia](https://en.wikipedia.org/wiki/Kidney_bean) · [Nederlands](https://nl.wikipedia.org/wiki/Nierboon) · [Wikidata Q18175531](https://www.wikidata.org/wiki/Q18175531)
 
+## What it weighs
+
+decilitre: about 77.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, kidney, red, mature seeds, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -46,35 +50,47 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Red kidney bean, dried (dried; same food).
+Beans, kidney, red, mature seeds, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 22.5 g |
+| Energy | 337 kcal |
+| Protein | 22.53 g |
 | Fat | 1.06 g |
-| Saturated fat | 0.15 g |
-| Carbohydrate | 46.1 g |
+| Saturated fat | 0.154 g |
+| Carbohydrate | below 46.09 g |
 | Sugars | 2.1 g |
 | Fibre | 15.2 g |
-| Salt | 0.03 g |
+| Salt | below 0.03 g |
 | Calcium | 83 mg |
 | Iron | 6.69 mg |
 | Magnesium | 138 mg |
-| Potassium | 1360 mg |
+| Potassium | 1359 mg |
 | Zinc | 2.79 mg |
-| Iodine | 1.9 µg |
-| Vitamin A | 0 µg |
+| Selenium | 3.2 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.608 mg |
+| Vitamin B2 (riboflavin) | 0.215 mg |
+| Vitamin B3 (niacin) | 2.11 mg |
+| Vitamin B6 | 0.397 mg |
+| Folate (vitamin B11) | 394 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4.5 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.21 mg |
 | Vitamin K1 | 5.6 µg |
-| Vitamin C | 4.5 mg |
-| Vitamin B1 | 0.61 mg |
-| Vitamin B2 | 0.22 mg |
-| Vitamin B3 | 2.11 mg |
-| Vitamin B6 | 0.4 mg |
-| Vitamin B12 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20525. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 173744. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Red kidney bean, cooked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/kidney-bean](https://www.britannica.com/plant/kidney-bean)
 
 ## Recipes (18)
 

@@ -6,6 +6,10 @@
 
 French cheese. [Wikipedia](https://en.wikipedia.org/wiki/Roquefort) · [Nederlands](https://nl.wikipedia.org/wiki/Roquefort_%28kaas%29) · [Wikidata Q189221](https://www.wikidata.org/wiki/Q189221)
 
+## What it weighs
+
+decilitre crumbled: about 57.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, blue").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -20,6 +24,7 @@ Roquefort cheese, from ewe's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 384 kcal |
 | Protein | 19.5 g |
 | Fat | 33.9 g |
 | Saturated fat | 24.9 g |
@@ -34,16 +39,26 @@ Roquefort cheese, from ewe's milk (as-sold; same food).
 | Zinc | 1.83 mg |
 | Iodine | 51.2 µg |
 | Selenium | below 10 µg |
-| Vitamin E | 0.12 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.044 mg |
-| Vitamin B2 | 0.67 mg |
-| Vitamin B3 | 0.73 mg |
+| Vitamin B1 (thiamin) | 0.044 mg |
+| Vitamin B2 (riboflavin) | 0.67 mg |
+| Vitamin B3 (niacin) | 0.73 mg |
 | Vitamin B6 | 0.081 mg |
-| Folate (B9) | 29.1 µg |
+| Folate (vitamin B11) | 29.1 µg |
 | Vitamin B12 | 0.57 µg |
+| Vitamin C | 0 mg |
+| Vitamin E | 0.12 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12500. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 7.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Roquefort cheese, from ewe's milk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/Roquefort](https://www.britannica.com/topic/Roquefort) · [FoodOn 00002424](http://purl.obolibrary.org/obo/FOODON_00002424)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

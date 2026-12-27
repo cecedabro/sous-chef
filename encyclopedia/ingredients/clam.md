@@ -34,6 +34,14 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[aioli](../ingredients/aioli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[chorizo](../ingredients/chorizo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 
+## Choosing and keeping
+
+Since clams tend to accumulate toxins, it's best to either purchase from a reputable vendor or to gather them in locations designated as safe by the authorities.
+
+When selecting whole clams, make sure to choose live ones. For hard-shell clams, the shells should be tightly closed or should close when you disturb them. For varieties of clam that never close completely, the tongue/siphon should move when disturbed. Clams that float in water are also dead. Discard and do not cook any dead clams. Live clams in their shells can be stored in the fridge for a day or two if kept in a damp towel or cloth bag. Never store them submerged or in a sealed container, as they will suffocate.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Clam), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 3 of 492 recipes
@@ -44,6 +52,7 @@ Clam, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 80.5 kcal |
 | Protein | 11.5 g |
 | Fat | 2.65 g |
 | Saturated fat | 0.21 g |
@@ -58,18 +67,22 @@ Clam, raw (raw; same food).
 | Zinc | 0.96 mg |
 | Iodine | 80 µg |
 | Vitamin A | 53 µg |
+| Vitamin B1 (thiamin) | 0.048 mg |
+| Vitamin B2 (riboflavin) | 0.13 mg |
+| Vitamin B3 (niacin) | 1.08 mg |
+| Vitamin B6 | 0.035 mg |
+| Folate (vitamin B11) | 10.5 µg |
+| Vitamin B12 | 11.3 µg |
+| Vitamin C | 13 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.68 mg |
 | Vitamin K1 | 0.2 µg |
-| Vitamin C | 13 mg |
-| Vitamin B1 | 0.048 mg |
-| Vitamin B2 | 0.13 mg |
-| Vitamin B3 | 1.08 mg |
-| Vitamin B6 | 0.035 mg |
-| Folate (B9) | 10.5 µg |
-| Vitamin B12 | 11.3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10017. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/clam](https://www.britannica.com/animal/clam)
 
 ## Recipes (7)
 

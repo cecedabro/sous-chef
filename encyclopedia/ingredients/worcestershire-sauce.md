@@ -6,6 +6,10 @@
 
 Sauce. [Wikipedia](https://en.wikipedia.org/wiki/Worcestershire_sauce) · [Nederlands](https://nl.wikipedia.org/wiki/Worcestershiresaus) · [Wikidata Q842618](https://www.wikidata.org/wiki/Q842618)
 
+## What it weighs
+
+decilitre: about 122 g ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), "Worcestershire sauce").
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -58,6 +62,7 @@ Worcestershire sauce (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 120 kcal |
 | Protein | 1.4 g |
 | Fat | 0.1 g |
 | Saturated fat | 0 g |
@@ -73,15 +78,19 @@ Worcestershire sauce (as-sold; same food).
 | Iodine | 1 µg |
 | Selenium | 1 µg |
 | Vitamin A | 1 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 0.4 mg |
-| Folate (B9) | 1 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Folate (vitamin B11) | 1 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.218. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/Worcester-sauce](https://www.britannica.com/topic/Worcester-sauce)
 
 ## Recipes (80)
 

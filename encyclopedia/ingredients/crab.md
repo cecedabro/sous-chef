@@ -36,6 +36,18 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[english muffin](../ingredients/english-muffin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[hollandaise](../ingredients/hollandaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+Crab is typically purchased live or preserved by canning or freezing, since the enzymes in crabs make the meat deteriorate very rapidly. Live crabs should wave their arms around when poked—avoid crabs that don't show signs activity. Keep fresh crab alive until shortly before cooking. Frozen crab meat should be thawed in the refrigerator to preserve the texture, then used quickly; it's liquid can be squeezed out and used in dishes.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Crab), CC BY-SA 4.0.
+
+## Season
+
+Some crabs, like the Dungeness and Jonah crab are available fresh year-round. Blue crabs are available spring through fall, king crabs fall through winter, and stone crabs fall through spring.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Crab), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 4 of 492 recipes
@@ -46,6 +58,7 @@ Crab, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 104 kcal |
 | Protein | 19.5 g |
 | Fat | 2.86 g |
 | Saturated fat | 0.46 g |
@@ -61,18 +74,28 @@ Crab, raw (raw; same food).
 | Iodine | 60 µg |
 | Selenium | 82 µg |
 | Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | 0.097 mg |
+| Vitamin B2 (riboflavin) | 0.17 mg |
+| Vitamin B3 (niacin) | 2.4 mg |
+| Vitamin B6 | 0.21 mg |
+| Folate (vitamin B11) | 25.9 µg |
+| Vitamin B12 | 9.55 µg |
+| Vitamin C | 2.5 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 2.4 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 2.5 mg |
-| Vitamin B1 | 0.097 mg |
-| Vitamin B2 | 0.17 mg |
-| Vitamin B3 | 2.4 mg |
-| Vitamin B6 | 0.21 mg |
-| Folate (B9) | 25.9 µg |
-| Vitamin B12 | 9.55 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10039. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 33.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Crab, boiled/cooked in water"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/crab](https://www.britannica.com/animal/crab)
 
 ## Recipes (13)
 

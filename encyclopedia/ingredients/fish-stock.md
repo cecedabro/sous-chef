@@ -2,6 +2,14 @@
 
 *visbouillon*, stock and soup. Family: fish stock → stock.
 
+## What it is
+
+Food ingredient. [Wikidata Q5454675](https://www.wikidata.org/wiki/Q5454675)
+
+## What it weighs
+
+decilitre: about 98.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Soup, stock, fish, home-prepared").
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -39,6 +47,7 @@ Fish stock, ready to eat, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 53.6 kcal |
 | Protein | 5.1 g |
 | Fat | 2 g |
 | Saturated fat | 1.2 g |

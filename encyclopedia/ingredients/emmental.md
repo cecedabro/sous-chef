@@ -6,6 +6,10 @@
 
 Swiss cheese. [Wikipedia](https://en.wikipedia.org/wiki/Emmental_cheese) · [Nederlands](https://nl.wikipedia.org/wiki/Emmentaler) · [Wikidata Q932214](https://www.wikidata.org/wiki/Q932214)
 
+## What it weighs
+
+decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, swiss"); decilitre shredded: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, swiss").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -26,6 +30,17 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 - **[skim milk](../ingredients/skim-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+If you specifically want Emmental produced in Switzerland, look for the country name stamped on the rind. Emmental must be refrigerated—keep it wrapped in paper or plastic, and it should keep for about 2 months.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Emmental_Cheese), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[gruyère](../ingredients/gruyere.md)**: "If you can't get your hands on Emmental, Gruyère makes a reasonable substitute as another Swiss-type cheese, though the flavor is different." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Emmental_Cheese))
+- **[cheese](../ingredients/cheese.md)**: "If you can't get your hands on Emmental, Gruyère makes a reasonable substitute as another Swiss-type cheese, though the flavor is different." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Emmental_Cheese))
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 3 of 492 recipes
@@ -36,6 +51,7 @@ Emmental cheese, from cow's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 373 kcal |
 | Protein | 27.9 g |
 | Fat | 28.8 g |
 | Saturated fat | 19.7 g |
@@ -51,18 +67,28 @@ Emmental cheese, from cow's milk (as-sold; same food).
 | Iodine | 26 µg |
 | Selenium | below 10 µg |
 | Vitamin A | 232 µg |
+| Vitamin B1 (thiamin) | 0.033 mg |
+| Vitamin B2 (riboflavin) | 0.41 mg |
+| Vitamin B3 (niacin) | 0.095 mg |
+| Vitamin B6 | 0.087 mg |
+| Folate (vitamin B11) | 20 µg |
+| Vitamin B12 | 1.84 µg |
+| Vitamin C | trace |
 | Vitamin D | 0.78 µg |
 | Vitamin E | 0.74 mg |
 | Vitamin K1 | 6.59 µg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.033 mg |
-| Vitamin B2 | 0.41 mg |
-| Vitamin B3 | 0.095 mg |
-| Vitamin B6 | 0.087 mg |
-| Folate (B9) | 20 µg |
-| Vitamin B12 | 1.84 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12115. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Emmental cheese, from cow's milk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/Emmentaler](https://www.britannica.com/topic/Emmentaler)
 
 ## Recipes (8)
 

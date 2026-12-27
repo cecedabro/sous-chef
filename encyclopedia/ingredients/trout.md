@@ -8,7 +8,7 @@ Number of species of freshwater fish. [Wikipedia](https://en.wikipedia.org/wiki/
 
 ## What it weighs
 
-fillet: about 160 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Trout, farmed, raw".
+fillet: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Trout, farmed, raw").
 
 ## Diet
 
@@ -27,6 +27,7 @@ Trout, farmed, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 166 kcal |
 | Protein | 19 g |
 | Fat | 10 g |
 | Saturated fat | 2 g |
@@ -42,17 +43,28 @@ Trout, farmed, raw (raw; same food).
 | Iodine | 7 µg |
 | Selenium | 30 µg |
 | Vitamin A | 32 µg |
+| Vitamin B1 (thiamin) | 0.21 mg |
+| Vitamin B2 (riboflavin) | 0.13 mg |
+| Vitamin B3 (niacin) | 6.9 mg |
+| Vitamin B6 | 0.49 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 4.8 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 6.9 µg |
 | Vitamin E | 1.1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.21 mg |
-| Vitamin B2 | 0.13 mg |
-| Vitamin B3 | 6.9 mg |
-| Vitamin B6 | 0.49 mg |
-| Folate (B9) | 5 µg |
-| Vitamin B12 | 4.8 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.256. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 10.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Trout"
+- 7.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Trout, steamed"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/trout](https://www.britannica.com/animal/trout)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

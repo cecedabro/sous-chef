@@ -29,6 +29,7 @@ Fontina cheese, from cow's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 384 kcal |
 | Protein | 25.6 g |
 | Fat | 31.1 g |
 | Saturated fat | 19.2 g |
@@ -42,18 +43,28 @@ Fontina cheese, from cow's milk (as-sold; same food).
 | Potassium | 64 mg |
 | Zinc | 3.5 mg |
 | Vitamin A | 261 µg |
+| Vitamin B1 (thiamin) | 0.021 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 0.15 mg |
+| Vitamin B6 | 0.083 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 1.68 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.6 µg |
 | Vitamin E | 0.27 mg |
 | Vitamin K1 | 2.6 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.021 mg |
-| Vitamin B2 | 0.2 mg |
-| Vitamin B3 | 0.15 mg |
-| Vitamin B6 | 0.083 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 1.68 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12121. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Fontina cheese, from cow's milk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/Fontina](https://www.britannica.com/topic/Fontina)
 
 ## Recipes (1)
 

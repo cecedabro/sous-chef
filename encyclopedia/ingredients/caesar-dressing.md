@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-tablespoon: about 18 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Caesar dressing".
+tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Caesar dressing").
 
 ## Safety
 
@@ -20,6 +20,7 @@ Caesar dressing (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 513 kcal |
 | Protein | 7.7 g |
 | Fat | 51.4 g |
 | Saturated fat | 8.1 g |
@@ -35,15 +36,15 @@ Caesar dressing (as-sold; same food).
 | Iodine | 31 µg |
 | Selenium | 12 µg |
 | Vitamin A | 100 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
+| Vitamin B6 | 0.21 mg |
+| Folate (vitamin B11) | 20 µg |
+| Vitamin B12 | 2.6 µg |
+| Vitamin C | 3 mg |
 | Vitamin D | 1 µg |
 | Vitamin E | 11.2 mg |
-| Vitamin C | 3 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 0.5 mg |
-| Vitamin B6 | 0.21 mg |
-| Folate (B9) | 20 µg |
-| Vitamin B12 | 2.6 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 08.257. A nutrient that is not listed is not known.
 

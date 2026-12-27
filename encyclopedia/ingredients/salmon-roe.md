@@ -30,6 +30,7 @@ Salmon roe, semi-preserved (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 240 kcal |
 | Protein | 30.8 g |
 | Fat | 10.5 g |
 | Saturated fat | 2.05 g |
@@ -44,16 +45,16 @@ Salmon roe, semi-preserved (as-sold; same food).
 | Zinc | below 0.05 mg |
 | Iodine | 330 µg |
 | Selenium | below 20 µg |
+| Vitamin B1 (thiamin) | 0.35 mg |
+| Vitamin B2 (riboflavin) | 0.5 mg |
+| Vitamin B3 (niacin) | 0.33 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 124 µg |
+| Vitamin B12 | 48.6 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | 27 µg |
 | Vitamin E | 7.52 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.35 mg |
-| Vitamin B2 | 0.5 mg |
-| Vitamin B3 | 0.33 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 124 µg |
-| Vitamin B12 | 48.6 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26275. A nutrient that is not listed is not known.
 

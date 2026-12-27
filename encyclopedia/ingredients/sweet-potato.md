@@ -8,7 +8,7 @@ Species of plant and food. Latin: *Ipomoea batatas*. [Wikipedia](https://en.wiki
 
 ## What it weighs
 
-piece: about 130 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sweet potato, raw".
+piece: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sweet potato, raw"); decilitre cubes: about 56.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)").
 
 ## Diet
 
@@ -39,6 +39,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [orange juice](../ingredients/orange-juice.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
 
+## Season
+
+Sweet potatoes are harvested at the end of summer or the start of autumn. Roots that aren't sold directly are cured by keeping them in a humid place at 30°C (85°F) for five to six days. Uncured sweet potatoes have a starchier texture and less sweet flavor than cured specimens. Uncured sweet potatoes are sold in the first few months after harvest. Cured ones are sold throughout the year, up until the next harvest
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Sweet_Potato), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 7 of 492 recipes
@@ -49,6 +55,7 @@ Sweet potato, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 81.2 kcal |
 | Protein | 1.57 g |
 | Fat | 0.05 g |
 | Saturated fat | 0.018 g |
@@ -64,17 +71,28 @@ Sweet potato, raw (raw; same food).
 | Iodine | 0.2 µg |
 | Selenium | 0.6 µg |
 | Vitamin A | 709 µg |
+| Vitamin B1 (thiamin) | 0.078 mg |
+| Vitamin B2 (riboflavin) | 0.061 mg |
+| Vitamin B3 (niacin) | 0.56 mg |
+| Vitamin B6 | 0.21 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2.4 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.26 mg |
 | Vitamin K1 | 1.8 µg |
-| Vitamin C | 2.4 mg |
-| Vitamin B1 | 0.078 mg |
-| Vitamin B2 | 0.061 mg |
-| Vitamin B3 | 0.56 mg |
-| Vitamin B6 | 0.21 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 4101. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.4 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Sweet potatoes"
+- 0.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sweet potato, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/sweet-potato](https://www.britannica.com/plant/sweet-potato) · [GBIF 2928551](https://www.gbif.org/species/2928551) · [NCBI taxonomy 4120](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4120) · [Plants For A Future Ipomoea batatas](https://pfaf.org/user/Plant.aspx?LatinName=Ipomoea%20batatas) · [World Flora Online wfo-0001297246](https://www.worldfloraonline.org/taxon/wfo-0001297246)
 
 ## Recipes (32)
 

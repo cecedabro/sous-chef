@@ -18,25 +18,25 @@ class Nutrition(unittest.TestCase):
         self.assertEqual(K.nutrition('salmon').values['vitamin-b12'][1:], (3.95, 'µg', None))        # food 26036
         self.assertEqual(K.nutrition('salmon', 'raw').values['protein'][1], 20.5)
     def test_unknown_is_not_zero(self):
-        self.assertIsNone(K.nutrition('stinging-nettle'))
+        self.assertIsNone(K.nutrition('daisy'))
         self.assertEqual(K.db.execute("SELECT count(*) FROM nutrition_value JOIN nutrition_food USING (code) WHERE name_en = 'Lamb, cutlet, raw' AND nutrient = 'chloride'").fetchone()[0], 0)      # "-" in the original
     def test_trace_and_below_are_kept(self):
         v = K.nutrition('salmon').values
-        self.assertEqual((v['sugars'][3], v['fibres'][3]), ('trace', 'below'))
+        self.assertEqual((v['sugars'][3], v['fibre'][3]), ('trace', 'below'))
     def test_borrowed_says_so(self): self.assertIn('borrowed from', K.nutrition('plum-tomato').note)
     def test_a_state_that_we_do_not_have_is_unknown(self): self.assertIsNone(K.nutrition('salmon', 'dried'))
 
     def test_one_table_per_profile(self):
         for i in K.names:
             n = K.nutrition(i)
-            if n: self.assertEqual({'no:': 'norwegian-food-table', 'uk:': 'cofid'}.get(n.code[:3], 'ciqual'), n.source, i)
+            if n: self.assertEqual({'no:': 'norwegian-food-table', 'uk:': 'cofid', 'ch:': 'swiss-food-table', 'se:': 'swedish-food-table', 'us:': 'usda-sr-legacy'}.get(n.code[:3], 'ciqual'), n.source, i)
     def test_norway(self):
         v = dict(K.db.execute("SELECT nutrient, amount FROM nutrition_value WHERE code = 'no:06.042'")); self.assertEqual(K.db.execute("SELECT name_en FROM nutrition_food WHERE code = 'no:06.042'").fetchone()[0], 'Onion, Norwegian, raw')
-        self.assertEqual([(u, g) for u, g, _ in K.portions('onion') if u == 'piece'], [('piece', 160)]); self.assertEqual(K.portions('garlic')[0][:2], ('clove', 3)); self.assertLess(v['protein'], 3)
+        self.assertEqual([(u, g) for u, g, *_ in K.portions('onion') if u == 'piece'], [('piece', 160)]); self.assertEqual(K.portions('garlic')[0][:2], ('clove', 3)); self.assertLess(v['protein'], 3)
     def test_britain(self):
         self.assertEqual(K.db.execute("SELECT count(*) FROM nutrition_food WHERE source_id = 'cofid'").fetchone()[0], 2887)
         self.assertEqual(K.db.execute("SELECT name_en FROM nutrition_food WHERE code = 'uk:13-669-2'").fetchone()[0], 'Watercress, raw')        # one code for two foods in the original
-    def test_weight_not_known_is_empty(self): self.assertEqual(K.portions('saffron'), [])
+    def test_weight_not_known_is_empty(self): self.assertEqual(K.portions('daisy'), [])
 
 class Identity(unittest.TestCase):
     def test_salmon_is_a_fish_and_quark_is_no_particle(self):

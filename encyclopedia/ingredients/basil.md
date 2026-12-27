@@ -8,7 +8,7 @@ Species of plant, herb. Latin: *Ocimum basilicum*. [Wikipedia](https://en.wikipe
 
 ## What it weighs
 
-decilitre: about 5 g, teaspoon: about 1 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Basil, fresh".
+decilitre: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Basil, fresh"); teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Basil, dried"); decilitre chopped: about 17.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Basil, fresh"); decilitre ground: about 28.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, basil, dried").
 
 ## Diet
 
@@ -48,6 +48,20 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Bouquet garni](../mixes/w-bouquet-garni.md), [Herbes de Provence](../mixes/w-herbes-de-provence.md), [Húng lìu](../mixes/w-hung-liu.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Khmeli suneli](../mixes/w-khmeli-suneli.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Pesto](../mixes/w-pesto.md), [Pistou](../mixes/w-pistou.md)
 
+## Choosing and keeping
+
+Basil is best used fresh and can usually be bought either as a potted plant or harvested leaves. The leaves on the potted plant will remain fresh provided the plant itself is well cared for. Harvested leaves wilt when chilled, and they typically keep only for 1 or 2 days—they are best used on the day of purchase or frozen in oil. The leaves can then be used from frozen in recipes where appearance is not important. Overall, be delicate when handling fresh basil to prevent bruising.
+
+Basil can also be bought dried and stored in a jar, which is best kept in a cool dark place. However, fresh basil is far preferable since it loses many of its distinctive flavor characteristics when dried.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Basil), CC BY-SA 4.0.
+
+## Season
+
+Summer is basil season. In September (northern hemisphere) the plant will flower, indicating the end of its season. Basil will not survive frost and thrives on sunlight, but many people manage to grow or keep basil inside during the winter months.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Basil), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [italian](../cuisines/italian.md): in 26 of 136 recipes
@@ -58,6 +72,7 @@ Basil, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 35.2 kcal |
 | Protein | 3.15 g |
 | Fat | 0.64 g |
 | Saturated fat | 0.041 g |
@@ -71,17 +86,27 @@ Basil, fresh (raw; same food).
 | Potassium | 295 mg |
 | Zinc | 0.81 mg |
 | Vitamin A | 262 µg |
+| Vitamin B1 (thiamin) | 0.034 mg |
+| Vitamin B2 (riboflavin) | 0.076 mg |
+| Vitamin B3 (niacin) | 0.9 mg |
+| Vitamin B6 | 0.16 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 18 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.8 mg |
 | Vitamin K1 | 415 µg |
-| Vitamin C | 18 mg |
-| Vitamin B1 | 0.034 mg |
-| Vitamin B2 | 0.076 mg |
-| Vitamin B3 | 0.9 mg |
-| Vitamin B6 | 0.16 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11033. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Basil, fresh"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/basil](https://www.britannica.com/plant/basil) · [GBIF 2927096](https://www.gbif.org/species/2927096) · [NCBI taxonomy 39350](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39350) · [Plants For A Future Ocimum basilicum](https://pfaf.org/user/Plant.aspx?LatinName=Ocimum%20basilicum) · [World Flora Online wfo-0000253230](https://www.worldfloraonline.org/taxon/wfo-0000253230)
 
 ## Recipes (90)
 

@@ -28,7 +28,37 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Minced meat (average of beef, veal, pork, chicken), raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 183 kcal |
+| Protein | 20.1 g |
+| Fat | 11.4 g |
+| Saturated fat | 4.7 g |
+| Carbohydrate | 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 0.1 g |
+| Calcium | 4.1 mg |
+| Iron | 1.5 mg |
+| Magnesium | 19 mg |
+| Potassium | 300 mg |
+| Zinc | 3.6 mg |
+| Iodine | 1.6 µg |
+| Selenium | 9.7 µg |
+| Vitamin A | 6 µg |
+| Vitamin B1 (thiamin) | 0.22 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 5.92 mg |
+| Vitamin B6 | 0.4 mg |
+| Folate (vitamin B11) | 5.6 µg |
+| Vitamin B12 | 2.23 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.4 µg |
+| Vitamin E | 0.35 mg |
+
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 1105. A nutrient that is not listed is not known.
 
 ## Recipes (12)
 

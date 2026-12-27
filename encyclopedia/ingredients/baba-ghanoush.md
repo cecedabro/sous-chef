@@ -14,5 +14,9 @@ Levantine appetizer consisting of finely chopped roasted eggplant, olive oil, le
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica paba-ghannug](https://www.britannica.com/paba-ghannug)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

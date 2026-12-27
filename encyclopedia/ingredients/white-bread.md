@@ -8,7 +8,7 @@ Bread made from light-colored wheat flour. [Wikipedia](https://en.wikipedia.org/
 
 ## What it weighs
 
-slice: about 40 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Bread, white (0-25 %), industrially made".
+slice: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Bread, white (0-25 %), industrially made"); decilitre cubes: about 14.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bread, white, commercially prepared (includes soft bread crumbs)"); slice large: about 30 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bread, white, commercially prepared (includes soft bread crumbs)").
 
 ## Diet
 
@@ -38,6 +38,7 @@ Bread, white (0-25 %), industrially made (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 255 kcal |
 | Protein | 8.5 g |
 | Fat | 3.4 g |
 | Saturated fat | 1 g |
@@ -53,17 +54,21 @@ Bread, white (0-25 %), industrially made (as-sold; same food).
 | Iodine | 0.2 µg |
 | Selenium | 1 µg |
 | Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.21 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 1.1 mg |
+| Vitamin B6 | 0.08 mg |
+| Folate (vitamin B11) | 25 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0.1 µg |
 | Vitamin E | 0.7 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.21 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 1.1 mg |
-| Vitamin B6 | 0.08 mg |
-| Folate (B9) | 25 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.060. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/white-bread](https://www.britannica.com/topic/white-bread)
 
 ## Recipes (17)
 

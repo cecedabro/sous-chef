@@ -8,7 +8,7 @@ Vegetable in the onion family. [Wikipedia](https://en.wikipedia.org/wiki/Leek) �
 
 ## What it weighs
 
-slice: about 2 g, piece: about 210 g, decilitre: about 45 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Leek, raw".
+slice: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Leek, raw"); piece: about 210 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Leek, raw"); decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Leek, raw").
 
 ## Diet
 
@@ -56,6 +56,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Bouquet garni](../mixes/w-bouquet-garni.md), [Mirepoix](../mixes/w-mirepoix.md), [Sofrito](../mixes/w-sofrito.md)
 
+## Choosing and keeping
+
+When selecting leeks, look for those that are stiff and firm, with no dry leaves or wilting. You generally want to aim for leeks that have more of the white bottom, and tighter tops mean more light and edible leek underneath. It is said that smaller leeks are more tender. Leeks will keep well in the fridge for a couple weeks, wrapped in a towel or plastic to prevent wilting. Once cleaned and prepared, they can also be frozen.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Leek), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [french](../cuisines/french.md): in 3 of 77 recipes
@@ -66,6 +72,7 @@ Leek, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 30.4 kcal |
 | Protein | 1.5 g |
 | Fat | 0.3 g |
 | Saturated fat | 0.04 g |
@@ -81,17 +88,28 @@ Leek, raw (raw; same food).
 | Iodine | 0.74 µg |
 | Selenium | 0.75 µg |
 | Vitamin A | 83.3 µg |
+| Vitamin B1 (thiamin) | 0.06 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Vitamin B6 | 0.23 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 12 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.92 mg |
 | Vitamin K1 | 47 µg |
-| Vitamin C | 12 mg |
-| Vitamin B1 | 0.06 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 0.4 mg |
-| Vitamin B6 | 0.23 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20039. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Leek raw"
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Leek, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_12128](http://aims.fao.org/aos/agrovoc/c_12128) · [Britannica plant/leek](https://www.britannica.com/plant/leek) · [GBIF 2856465](https://www.gbif.org/species/2856465)
 
 ## Recipes (32)
 

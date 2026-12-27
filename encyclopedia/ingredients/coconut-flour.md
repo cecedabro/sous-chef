@@ -27,6 +27,7 @@ Coconut flour (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 648 kcal |
 | Protein | 6.5 g |
 | Fat | 61.3 g |
 | Saturated fat | 53.3 g |
@@ -42,15 +43,15 @@ Coconut flour (as-sold; same food).
 | Iodine | 0 µg |
 | Selenium | 8 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0.6 mg |
+| Vitamin B6 | 0.09 mg |
+| Folate (vitamin B11) | 21 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0.6 mg |
-| Vitamin B6 | 0.09 mg |
-| Folate (B9) | 21 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.445. A nutrient that is not listed is not known.
 

@@ -2,6 +2,10 @@
 
 *oranjebloesemwater*, spice. 
 
+## What it is
+
+Clear, perfumed distillation of fresh bitter-orange blossoms. [Wikipedia](https://en.wikipedia.org/wiki/Orange_flower_water) · [Nederlands](https://nl.wikipedia.org/wiki/Oranjebloesemwater) · [Wikidata Q902582](https://www.wikidata.org/wiki/Q902582)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

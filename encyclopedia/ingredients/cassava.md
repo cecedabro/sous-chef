@@ -8,7 +8,7 @@ Species of plant native to South America cultivated for industrial and food uses
 
 ## What it weighs
 
-decilitre: about 60 g, piece: about 410 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cassava, raw".
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cassava, raw"); piece: about 410 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cassava, raw").
 
 ## Diet
 
@@ -25,12 +25,24 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - [cassava](../ingredients/cassava.md) + [cinnamon](../ingredients/cinnamon.md) + [vanilla extract](../ingredients/vanilla-extract.md): 3 recipes
 
+## Choosing and keeping
+
+When buying fresh cassava, look for firm, blemish-free, ideally whole tubers. The flesh should be a nice white color, without widespread discoloration or lines in the flesh—small localized areas can just be cut off. Store whole cassava as you would potatoes, in a cool, dark, dry place. After peeling, you can store in the fridge, covered in water for up to a month if you change the water every two or so days. Freezing is also an option.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cassava), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[cassava flour](../ingredients/cassava-flour.md)**: "Depending on the preparation, fresh cassava can be substituted with cassava flour, which is dried and ground, or tapioca starch, which is refined starch from the cassava tuber." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cassava))
+- **[tapioca starch](../ingredients/tapioca-starch.md)**: "Depending on the preparation, fresh cassava can be substituted with cassava flour, which is dried and ground, or tapioca starch, which is refined starch from the cassava tuber." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cassava))
+
 ## Nutrition per 100 g
 
 Cassava, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 159 kcal |
 | Protein | 1.4 g |
 | Fat | 0.3 g |
 | Saturated fat | 0.1 g |
@@ -46,17 +58,21 @@ Cassava, raw (raw; same food).
 | Iodine | 2 µg |
 | Selenium | 1 µg |
 | Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 0.9 mg |
+| Vitamin B6 | 0.09 mg |
+| Folate (vitamin B11) | 27 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 21 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.2 mg |
-| Vitamin C | 21 mg |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 0.9 mg |
-| Vitamin B6 | 0.09 mg |
-| Folate (B9) | 27 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.122. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[AGROVOC c_9649](http://aims.fao.org/aos/agrovoc/c_9649) · [Britannica plant/cassava](https://www.britannica.com/plant/cassava) · [GBIF 3060998](https://www.gbif.org/species/3060998) · [NCBI taxonomy 3983](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3983) · [Plants For A Future Manihot esculenta](https://pfaf.org/user/Plant.aspx?LatinName=Manihot%20esculenta) · [World Flora Online wfo-0000235507](https://www.worldfloraonline.org/taxon/wfo-0000235507)
 
 ## Recipes (10)
 

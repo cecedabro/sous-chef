@@ -29,6 +29,7 @@ Salty snacks, crackers, mini pretzels or sticks (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 376 kcal |
 | Protein | 11.2 g |
 | Fat | 3.13 g |
 | Saturated fat | 1.4 g |
@@ -43,16 +44,26 @@ Salty snacks, crackers, mini pretzels or sticks (as-sold; same food).
 | Zinc | 0.77 mg |
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
+| Vitamin B1 (thiamin) | 0.18 mg |
+| Vitamin B2 (riboflavin) | 0.013 mg |
+| Vitamin B3 (niacin) | 1.03 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 44 µg |
+| Vitamin B12 | 0.038 µg |
 | Vitamin E | 1.09 mg |
 | Vitamin K1 | 0.88 µg |
-| Vitamin B1 | 0.18 mg |
-| Vitamin B2 | 0.013 mg |
-| Vitamin B3 | 1.03 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 44 µg |
-| Vitamin B12 | 0.038 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 38107. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Salty snacks, mini pretzels or sticks"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/pretzel](https://www.britannica.com/topic/pretzel)
 
 ## Recipes (2)
 

@@ -18,5 +18,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica plant/holy-basil](https://www.britannica.com/plant/holy-basil) · [GBIF 2927100](https://www.gbif.org/species/2927100) · [NCBI taxonomy 204149](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=204149) · [Plants For A Future Ocimum tenuiflorum](https://pfaf.org/user/Plant.aspx?LatinName=Ocimum%20tenuiflorum) · [World Flora Online wfo-0000253537](https://www.worldfloraonline.org/taxon/wfo-0000253537)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

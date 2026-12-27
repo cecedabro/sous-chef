@@ -8,7 +8,7 @@ Very fine sugar. [Wikidata Q3502834](https://www.wikidata.org/wiki/Q3502834)
 
 ## What it weighs
 
-teaspoon: about 5 g, piece: about 2 g, tablespoon: about 13 g, decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sugar, white, caster sugar, cube sugar".
+teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, white, caster sugar, cube sugar"); piece: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, white, caster sugar, cube sugar"); tablespoon: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, white, caster sugar, cube sugar"); decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, white, caster sugar, cube sugar").
 
 ## Diet
 
@@ -51,6 +51,7 @@ Sugar, white (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 399 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -66,17 +67,23 @@ Sugar, white (as-sold; same food).
 | Iodine | 0.3 µg |
 | Selenium | below 10 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.019 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0.019 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31016. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sugar, white"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (72)
 

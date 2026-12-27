@@ -54,12 +54,13 @@ Tomato sauce, homemade (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 89 kcal |
 | Protein | 2.2 g |
 | Fat | 5.5 g |
 | Saturated fat | 1.8 g |
 | Carbohydrate | 8.6 g |
 | Sugars | 4 g |
-| Sodium | 340 mg |
+| Salt | below 0.85 g |
 | Calcium | 19 mg |
 | Iron | 0.6 mg |
 | Magnesium | 10 mg |
@@ -68,17 +69,21 @@ Tomato sauce, homemade (as-sold; same food).
 | Iodine | 5 µg |
 | Selenium | 1 µg |
 | Vitamin A | 204 µg |
+| Vitamin B1 (thiamin) | 0.11 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 1.2 mg |
+| Vitamin B6 | 0.14 mg |
+| Folate (vitamin B11) | 9 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 8 mg |
 | Vitamin D | 0.3 µg |
 | Vitamin E | 1.47 mg |
-| Vitamin C | 8 mg |
-| Vitamin B1 | 0.11 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 1.2 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (B9) | 9 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 50-1173. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/tomato-sauce](https://www.britannica.com/topic/tomato-sauce)
 
 ## Recipes (42)
 

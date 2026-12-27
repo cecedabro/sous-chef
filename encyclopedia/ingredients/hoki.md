@@ -19,12 +19,13 @@ Hoki, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 85 kcal |
 | Protein | 16.9 g |
 | Fat | 1.9 g |
 | Saturated fat | 0.3 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Sodium | 86 mg |
+| Salt | below 0.215 g |
 | Calcium | 15 mg |
 | Iron | 0.7 mg |
 | Magnesium | 29 mg |
@@ -32,11 +33,11 @@ Hoki, raw (raw; same food).
 | Zinc | 0.4 mg |
 | Selenium | 42 µg |
 | Vitamin A | trace |
-| Vitamin D | trace |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 1.6 mg |
 | Vitamin C | trace |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 1.6 mg |
+| Vitamin D | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-078. A nutrient that is not listed is not known.
 

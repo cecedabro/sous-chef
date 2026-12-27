@@ -8,7 +8,7 @@ Species of plant. Latin: *Raphanus sativus*. [Wikipedia](https://en.wikipedia.or
 
 ## What it weighs
 
-piece: about 4 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Radish, Norwegian, raw".
+piece: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Radish, Norwegian, raw"); slice: about 1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Radishes, raw"); piece small: about 2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Radishes, raw").
 
 ## Diet
 
@@ -35,6 +35,7 @@ Radish, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 11 kcal |
 | Protein | 0.94 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -50,17 +51,27 @@ Radish, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.063 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 12.2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | below 0.08 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 12.2 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.063 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20045. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Radish, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/radish](https://www.britannica.com/plant/radish) · [GBIF 7678610](https://www.gbif.org/species/7678610) · [NCBI taxonomy 3726](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3726) · [Plants For A Future Raphanus sativus](https://pfaf.org/user/Plant.aspx?LatinName=Raphanus%20sativus) · [World Flora Online wfo-0000402430](https://www.worldfloraonline.org/taxon/wfo-0000402430)
 
 ## Recipes (3)
 

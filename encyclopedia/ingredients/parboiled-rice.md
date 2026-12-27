@@ -8,7 +8,7 @@ Rice that has been partially boiled in the husk. [Wikipedia](https://en.wikipedi
 
 ## What it weighs
 
-decilitre: about 80 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Rice, white, parboiled, long-grain, uncooked".
+decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rice, white, parboiled, long-grain, uncooked").
 
 ## Diet
 
@@ -26,6 +26,7 @@ Rice, white, parboiled, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 361 kcal |
 | Protein | 7.33 g |
 | Fat | 1.02 g |
 | Saturated fat | 0.25 g |
@@ -40,17 +41,23 @@ Rice, white, parboiled, raw (raw; same food).
 | Zinc | 1.02 mg |
 | Iodine | 5.1 µg |
 | Selenium | 14.3 µg |
+| Vitamin B1 (thiamin) | 0.22 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 5.05 mg |
+| Vitamin B6 | 0.45 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.03 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.22 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 5.05 mg |
-| Vitamin B6 | 0.45 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9101. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Rice, parboiled, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

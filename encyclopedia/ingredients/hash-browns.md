@@ -20,7 +20,37 @@ Dish. [Wikipedia](https://en.wikipedia.org/wiki/Hash_browns) · [Nederlands](htt
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Potatoes, hash brown, home-prepared (cooked; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 265 kcal |
+| Protein | 3 g |
+| Fat | 12.52 g |
+| Saturated fat | 1.883 g |
+| Carbohydrate | below 31.91 g |
+| Sugars | 1.49 g |
+| Fibre | 3.2 g |
+| Salt | below 0.855 g |
+| Calcium | 14 mg |
+| Iron | 0.55 mg |
+| Magnesium | 35 mg |
+| Potassium | 576 mg |
+| Zinc | 0.47 mg |
+| Selenium | 0.5 µg |
+| Vitamin A | below 0.5 µg |
+| Vitamin B1 (thiamin) | 0.172 mg |
+| Vitamin B2 (riboflavin) | 0.033 mg |
+| Vitamin B3 (niacin) | 2.302 mg |
+| Vitamin B6 | 0.472 mg |
+| Folate (vitamin B11) | 16 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 13 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.01 mg |
+| Vitamin K1 | 3.7 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170036. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

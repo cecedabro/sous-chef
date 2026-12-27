@@ -2,6 +2,10 @@
 
 *gedroogde rode peper*, vegetable. 
 
+## What it weighs
+
+decilitre: about 15.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chile, sun-dried"); piece: about 0.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chile, sun-dried").
+
 ## Goes with
 
 - **[turmeric](../ingredients/turmeric.md)**: 3 of our 7 recipes with dried red chili have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
@@ -25,7 +29,37 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Peppers, hot chile, sun-dried (dried; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 324 kcal |
+| Protein | 10.58 g |
+| Fat | 5.81 g |
+| Saturated fat | 0.813 g |
+| Carbohydrate | below 41.16 g |
+| Sugars | 41.06 g |
+| Fibre | 28.7 g |
+| Salt | below 0.2275 g |
+| Calcium | 45 mg |
+| Iron | 6.04 mg |
+| Magnesium | 88 mg |
+| Potassium | 1870 mg |
+| Zinc | 1.02 mg |
+| Selenium | 3.5 µg |
+| Vitamin A | below 2648.8 µg |
+| Vitamin B1 (thiamin) | 0.081 mg |
+| Vitamin B2 (riboflavin) | 1.205 mg |
+| Vitamin B3 (niacin) | 8.669 mg |
+| Vitamin B6 | 0.81 mg |
+| Folate (vitamin B11) | 51 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 31.4 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 3.14 mg |
+| Vitamin K1 | 108.2 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168570. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

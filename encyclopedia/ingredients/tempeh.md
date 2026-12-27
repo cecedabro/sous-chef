@@ -2,6 +2,10 @@
 
 *tempé*, plant protein and pulse. 
 
+## What it weighs
+
+decilitre: about 70.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tempeh").
+
 ## Safety
 
 - allergen: contains soy
@@ -19,6 +23,7 @@ Tempeh (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 157 kcal |
 | Protein | 16.1 g |
 | Fat | 4.7 g |
 | Saturated fat | 0.57 g |
@@ -34,18 +39,24 @@ Tempeh (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.18 mg |
+| Vitamin B3 (niacin) | 1.46 mg |
+| Vitamin B6 | 0.091 mg |
+| Folate (vitamin B11) | 38.5 µg |
+| Vitamin B12 | 0.019 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 1.17 mg |
 | Vitamin K1 | 20.3 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.18 mg |
-| Vitamin B3 | 1.46 mg |
-| Vitamin B6 | 0.091 mg |
-| Folate (B9) | 38.5 µg |
-| Vitamin B12 | 0.019 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20917. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tempeh"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

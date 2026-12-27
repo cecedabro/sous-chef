@@ -2,6 +2,10 @@
 
 *rode rijst*, grain, pasta and bread. Family: red rice → rice.
 
+## What it weighs
+
+decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Rice, white, long-grain, regular, raw, unenriched").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -12,6 +16,7 @@ Rice, red, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 352 kcal |
 | Protein | 7.97 g |
 | Fat | 3 g |
 | Carbohydrate | 70.6 g |
@@ -26,13 +31,19 @@ Rice, red, raw (raw; same food).
 | Iodine | below 10 µg |
 | Selenium | below 5 µg |
 | Vitamin A | 2.08 µg |
-| Vitamin E | 0.7 mg |
-| Vitamin B1 | 0.26 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 1.7 mg |
+| Vitamin B1 (thiamin) | 0.26 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 1.7 mg |
 | Vitamin B6 | 0.12 mg |
+| Vitamin E | 0.7 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9109. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Rice, red, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

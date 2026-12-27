@@ -8,7 +8,7 @@ Unleavened dough. [Wikipedia](https://en.wikipedia.org/wiki/Filo) · [Nederlands
 
 ## What it weighs
 
-piece: about 25 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Filo pastry".
+piece: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Filo pastry").
 
 ## Diet
 
@@ -34,13 +34,14 @@ Pastry, filo, retail, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 278 kcal |
 | Protein | 7.6 g |
 | Fat | 2.9 g |
 | Saturated fat | 0.32 g |
 | Carbohydrate | 58.9 g |
 | Sugars | 2.4 g |
 | Fibre | 3.4 g |
-| Sodium | 350 mg |
+| Salt | below 0.875 g |
 | Calcium | 108 mg |
 | Iron | 1.48 mg |
 | Magnesium | 17 mg |
@@ -49,17 +50,21 @@ Pastry, filo, retail, uncooked (raw; same food).
 | Iodine | trace |
 | Selenium | 5 µg |
 | Vitamin A | trace |
+| Vitamin B1 (thiamin) | 0.2 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 1 mg |
+| Vitamin B6 | 0.06 mg |
+| Folate (vitamin B11) | 11 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | trace |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.3 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.2 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 1 mg |
-| Vitamin B6 | 0.06 mg |
-| Folate (B9) | 11 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-855. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/phyllo](https://www.britannica.com/topic/phyllo)
 
 ## Recipes (8)
 

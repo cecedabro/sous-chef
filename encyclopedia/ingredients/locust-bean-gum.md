@@ -10,5 +10,9 @@ Thickening agent in food. [Wikipedia](https://en.wikipedia.org/wiki/Locust_bean_
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[E number E410](https://en.wikipedia.org/wiki/E_number)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

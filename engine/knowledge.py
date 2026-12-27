@@ -7,7 +7,7 @@ from pathlib import Path
 DB = Path(__file__).resolve().parent.parent/'data/knowledge.db'
 STRONG_LINK = 0.28       # the strongest third of the FlavorGraph links
 STATES = ('raw', 'as-sold', 'dried', 'tinned', 'cooked', 'smoked')          # which one to show first
-TABLES = ('ciqual', 'norwegian-food-table', 'cofid')                        # one profile comes from one table, never mixed. The French one has the most nutrients
+TABLES = ('ciqual', 'norwegian-food-table', 'cofid', 'swiss-food-table', 'swedish-food-table', 'usda-sr-legacy')      # one profile comes from one table, never mixed. The French one has the most nutrients, the American one is the last resort
 MIN_CUISINE = 25        # a cuisine with fewer recipes says too little
 
 @dataclass(frozen=True)
@@ -153,6 +153,10 @@ class Knowledge:
         line = [ingredient]
         for i in line: line += [p for p in self._parents.get(i, []) if p not in line]
         return line
+    def kinds_of(self, ingredient):
+        """fish -> [salmon, cod, …]: what is directly a kind of it, most used first"""
+        return sorted((c for c, parents in self._parents.items() if ingredient in parents), key=lambda c: (-len(self.used_in.get(c, ())), c))
+
     def allergens(self, ingredient):
         """[(allergen, level)], also those of the family: an allergen never disappears"""
         return list(dict.fromkeys(r for i in self.family(ingredient) for r in self.db.execute('SELECT allergen, level FROM allergen WHERE ingredient_id = ? ORDER BY allergen', (i,))))
@@ -174,11 +178,78 @@ class Knowledge:
         return [Taste(*r) for r in self.db.execute(q, (ingredient,))]
 
     def portions(self, ingredient):
-        """[(piece, 160.0, food)]: what one of it weighs, by the Norwegian table. Empty = not known."""
-        return self.db.execute('SELECT unit, grams, name_en FROM portion JOIN nutrition_food USING (code) WHERE ingredient_id = ? ORDER BY portion.rowid', (ingredient,)).fetchall()
+        """[(piece, 160.0, food, table)]: what one of it weighs. Nothing of its own: a spoon or cup of its family (a red onion as an onion). Empty = not known."""
+        out, seen = [], set()
+        for i in self.family(ingredient):
+            for unit, g, food, source in self.db.execute('SELECT unit, grams, name_en, source_id FROM portion JOIN nutrition_food USING (code) WHERE ingredient_id = ? ORDER BY portion.rowid', (i,)):
+                if unit not in seen:
+                    seen.add(unit); out.append((unit, g, food, source))
+        return out
+
+    def rows(self, query, *values):
+        """The rows as dicts, for the pages that show where something comes from"""
+        got = self.db.execute(query, values)
+        names = [c[0] for c in got.description]
+        return [dict(zip(names, r)) for r in got]
+
+    def guides(self, ingredient):
+        """{topic: (text, page)}: what the open cookbook says about choosing, keeping, season and use"""
+        return {t: (text, url) for t, text, url in self.db.execute('SELECT topic, text, url FROM guide WHERE ingredient_id = ?', (ingredient,))}
+
+    def swaps(self, ingredient):
+        """[(what can replace it, the sentence that says so, page)]"""
+        return self.db.execute('SELECT to_id, effect, url FROM substitute WHERE from_id = ? ORDER BY rowid', (ingredient,)).fetchall()
+
+    def replaces(self, ingredient):
+        """What it can stand in for"""
+        return self.db.execute('SELECT from_id, effect, url FROM substitute WHERE to_id = ? ORDER BY rowid', (ingredient,)).fetchall()
+
+    def footprints(self, ingredient):
+        """What a kilo costs the planet. Never for comparing one food with another, see the card of the source."""
+        return self.rows('SELECT f.* FROM footprint_link JOIN footprint_food f USING (code) WHERE ingredient_id = ? ORDER BY stage DESC', ingredient)
+
+    def elsewhere(self, ingredient):
+        """[(database, number, page)]: the same thing in other databases"""
+        return self.db.execute('SELECT name, value, url FROM external_id WHERE ingredient_id = ? ORDER BY name', (ingredient,)).fetchall()
+
+    def claims(self, ingredient):
+        """Everything we say about it, with who says it and where to look it up"""
+        return self.rows('SELECT what, says, source_id AS source, record, url, how FROM claim WHERE ingredient_id = ? ORDER BY source_id, what', ingredient)
+
+    def tables_say(self, ingredient, nutrients):
+        """The same nutrients in every table that has this food: [(state, food, source, url, how, {nutrient: amount})]. They never agree exactly, and that is worth seeing."""
+        out = []
+        for state, food, source, code, url, how in self.db.execute("SELECT state, name_en, source_id, code, url, how FROM nutrition_link JOIN nutrition_food USING (code) WHERE ingredient_id = ?", (ingredient,)):
+            marks = ','.join('?' * len(nutrients))
+            values = dict(self.db.execute(f'SELECT nutrient, amount FROM nutrition_value WHERE code = ? AND nutrient IN ({marks})', (code, *nutrients)))
+            out.append((state, food, source, url, how, values))
+        return sorted(out, key=lambda r: (STATES.index(r[0]), TABLES.index(r[2]), r[1]))
 
     @cached_property
-    def sources(self): return {i: (n, l) for i, n, l in self.db.execute('SELECT id, name, licence FROM source')}
+    def nutrients(self):
+        """{nutrient: (English, Dutch, unit, group)}"""
+        return {i: (en, nl, unit, group) for i, en, nl, unit, group in self.db.execute('SELECT id, name, name_nl, unit, grp FROM nutrient ORDER BY pos')}
+
+    @cached_property
+    def cards(self):
+        """The source cards: who made it, what it gives, what its limits are"""
+        return {r['id']: r for r in self.rows('SELECT * FROM source ORDER BY id')}
+
+    def counts(self):
+        """How much of everything we have, for the page about the data"""
+        one = lambda q: self.db.execute(q).fetchone()[0]
+        return {'ingredients': one('SELECT count(*) FROM ingredient'), 'names in English and Dutch': one('SELECT count(*) FROM alias'), 'recipes': one('SELECT count(*) FROM recipe'),
+                'foods in nutrition tables': one('SELECT count(*) FROM nutrition_food'), 'nutrition values': one('SELECT count(*) FROM nutrition_value'),
+                'claims with a source': one("SELECT count(*) FROM claim WHERE source_id <> 'our own draft'")}
+
+    def claims_by_source(self):
+        return dict(self.db.execute('SELECT source_id, count(*) FROM claim GROUP BY source_id'))
+
+    @cached_property
+    def sources(self):
+        """{source: (name, licence)}"""
+        return {i: (n, l) for i, n, l in self.db.execute('SELECT id, name, licence FROM source')}
+
     def identity(self, ingredient):
         r = self.db.execute('SELECT wikidata, label, description, latin, article_en, article_nl, dutch_name FROM identity WHERE ingredient_id = ?', (ingredient,)).fetchone()
         return Identity(*r) if r else None

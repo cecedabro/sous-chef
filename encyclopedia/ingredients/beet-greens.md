@@ -2,42 +2,47 @@
 
 *bietenblad*, vegetable. 
 
+## What it weighs
+
+decilitre: about 16.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beet greens, raw"); leaf: about 32 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beet greens, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
 
 ## Nutrition per 100 g
 
-Leaf beet, mangold, raw (raw; the closest food in the table).
+Beet greens, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.8 g |
-| Fat | 0.2 g |
-| Saturated fat | 0 g |
-| Carbohydrate | 2.6 g |
-| Sugars | 0.3 g |
-| Fibre | 0.8 g |
-| Salt | 0.5 g |
-| Calcium | 51 mg |
-| Iron | 1.8 mg |
-| Magnesium | 81 mg |
-| Potassium | 379 mg |
-| Zinc | 0.4 mg |
-| Iodine | 1 µg |
-| Selenium | 1 µg |
-| Vitamin A | 607 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 1.9 mg |
-| Vitamin C | 30 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.09 mg |
-| Vitamin B3 | 0.4 mg |
-| Vitamin B6 | 0.1 mg |
-| Folate (B9) | 14 µg |
+| Energy | 22 kcal |
+| Protein | 2.2 g |
+| Fat | 0.13 g |
+| Saturated fat | 0.02 g |
+| Carbohydrate | below 0.63 g |
+| Sugars | 0.5 g |
+| Fibre | 3.7 g |
+| Salt | below 0.565 g |
+| Calcium | 117 mg |
+| Iron | 2.57 mg |
+| Magnesium | 70 mg |
+| Potassium | 762 mg |
+| Zinc | 0.38 mg |
+| Selenium | 0.9 µg |
+| Vitamin A | below 632.6 µg |
+| Vitamin B1 (thiamin) | 0.1 mg |
+| Vitamin B2 (riboflavin) | 0.22 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Vitamin B6 | 0.106 mg |
+| Folate (vitamin B11) | 15 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 30 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.5 mg |
+| Vitamin K1 | 400 µg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.092. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170375. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

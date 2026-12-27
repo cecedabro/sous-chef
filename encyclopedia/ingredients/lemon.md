@@ -8,7 +8,7 @@ Nothospecies of plant. Latin: *Citrus × limon*. [Wikipedia](https://en.wikipedi
 
 ## What it weighs
 
-piece: about 80 g, slice: about 15 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Lemon, raw".
+piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lemon, raw"); slice: about 15 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lemon, raw").
 
 ## Diet
 
@@ -54,6 +54,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Chana masala](../mixes/w-chana-masala.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md)
 
+## Choosing and keeping
+
+Look for lemons that are firm, heavy, and bright yellow, with no soft or browned spots. Left on the tree, they will last for quite a while. Once harvested, they are best kept cool—they will last weeks in the fridge.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lemon), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [british](../cuisines/british.md): in 5 of 82 recipes
@@ -64,6 +70,7 @@ Lemon, flesh without skin, without seeds, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 24.3 kcal |
 | Protein | 0.25 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -79,17 +86,28 @@ Lemon, flesh without skin, without seeds, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0.043 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.023 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 45 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | below 0.08 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 45 mg |
-| Vitamin B1 | 0.043 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.023 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13009. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.4 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Lemon"
+- 0.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Lemon, pulp, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[GBIF 9198046](https://www.gbif.org/species/9198046) · [NCBI taxonomy 2708](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2708) · [World Flora Online wfo-0001133139](https://www.worldfloraonline.org/taxon/wfo-0001133139)
 
 ## Recipes (134)
 

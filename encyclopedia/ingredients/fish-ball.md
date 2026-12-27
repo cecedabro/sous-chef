@@ -8,7 +8,7 @@ Balls made from fish paste which are then boiled or deep-fried. [Wikipedia](http
 
 ## What it weighs
 
-piece: about 25 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Fish balls, industrially made".
+piece: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Fish balls, industrially made").
 
 ## Safety
 
@@ -21,6 +21,7 @@ Fish balls, industrially made (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 59 kcal |
 | Protein | 8.6 g |
 | Fat | 0.4 g |
 | Saturated fat | 0.2 g |
@@ -36,15 +37,15 @@ Fish balls, industrially made (as-sold; same food).
 | Iodine | 267 µg |
 | Selenium | 13 µg |
 | Vitamin A | 2 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 1.7 mg |
+| Vitamin B6 | 0.12 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 0.9 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.8 µg |
 | Vitamin E | 0.2 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 1.7 mg |
-| Vitamin B6 | 0.12 mg |
-| Folate (B9) | 5 µg |
-| Vitamin B12 | 0.9 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.210. A nutrient that is not listed is not known.
 

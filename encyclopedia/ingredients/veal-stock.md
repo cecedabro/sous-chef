@@ -23,6 +23,7 @@ Veal stock, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 40.9 kcal |
 | Protein | 3.15 g |
 | Fat | 2.05 g |
 | Saturated fat | 1 g |

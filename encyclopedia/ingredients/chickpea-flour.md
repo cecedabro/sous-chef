@@ -6,6 +6,10 @@
 
 Pulse flour made from ground chickpeas. [Wikipedia](https://en.wikipedia.org/wiki/Gram_flour) · [Wikidata Q651829](https://www.wikidata.org/wiki/Q651829)
 
+## What it weighs
+
+decilitre: about 38.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Chickpea flour (besan)").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -47,6 +51,7 @@ Chick pea flour (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 359 kcal |
 | Protein | 22.4 g |
 | Fat | 6.69 g |
 | Saturated fat | 0.69 g |
@@ -60,17 +65,23 @@ Chick pea flour (as-sold; same food).
 | Potassium | 846 mg |
 | Zinc | 2.81 mg |
 | Vitamin A | 2.08 µg |
+| Vitamin B1 (thiamin) | 0.49 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 1.76 mg |
+| Vitamin B6 | 0.49 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.83 mg |
 | Vitamin K1 | 9.1 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.49 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 1.76 mg |
-| Vitamin B6 | 0.49 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9580. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Chick pea flour"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (24)
 

@@ -8,7 +8,7 @@ Species of plant (for the food, use Q21546392). Latin: *Allium sativum*. [Wikipe
 
 ## What it weighs
 
-clove: about 3 g, piece: about 45 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Garlic, raw".
+clove: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Garlic, raw"); piece: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Garlic, raw"); decilitre: about 57.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Garlic, raw").
 
 ## Diet
 
@@ -34,6 +34,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Adobo](../mixes/w-adobo.md), [Awaze](../mixes/w-awaze.md), [Berbere](../mixes/w-berbere.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chimichurri](../mixes/w-chimichurri.md), [Curry paste](../mixes/w-curry-paste.md), [Epis](../mixes/w-epis.md), [Firecracker Marinade](../mixes/f-firecracker-marinade.md), [Fred Steak Marinade](../mixes/f-fred-steak-marinade.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md), [Garlic salt](../mixes/w-garlic-salt.md), [Gremolata](../mixes/w-gremolata.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Kroeung](../mixes/w-kroeung.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mirepoix](../mixes/w-mirepoix.md), [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Nam phrik](../mixes/w-nam-phrik.md), [Persillade](../mixes/w-persillade.md), [Pesto](../mixes/w-pesto.md), [Pilpelchuma](../mixes/w-pilpelchuma.md), [Pistou](../mixes/w-pistou.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Sambal](../mixes/w-sambal.md), [Sesame Ginger Marinade](../mixes/s-sesame-ginger-marinade.md), [Sofrito](../mixes/w-sofrito.md), [Spice rub](../mixes/w-spice-rub.md), [Svan salt](../mixes/w-svan-salt.md), [Tamil Spice Mix (Milagai Podi)](../mixes/t-tamil-spice-mix-milagai-podi.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tandoori masala](../mixes/w-tandoori-masala.md), [Tatbila](../mixes/w-tatbila.md), [Vadouvan](../mixes/w-vadouvan.md)
 
+## Choosing and keeping
+
+When selecting heads of garlic, look for those that are firm, plump, and smooth, with well-dried skins. Avoid any that feel wrinkly or squishy or that have sprouts growing from the top. Store the bulbs in a cool, dry, dark place,* such as a dark cupboard or well-ventilated cellar—when ideally stored, garlic can last for months. Avoid the refrigerator, as the ambient moisture will cause the garlic to rot prematurely. Green garlic/*ajetes should be selected and stored like scallions. Pre-peeled cloves of garlic can be purchased at some stores; store these in the fridge. Jars of minced garlic or garlic paste can be purchased and kept at room temperature for a long time until opened.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Garlic), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [ethiopian](../cuisines/ethiopian.md): in 25 of 36 recipes
@@ -48,6 +54,7 @@ Garlic, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 109 kcal |
 | Protein | 5.31 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -63,17 +70,27 @@ Garlic, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0.2 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 1.1 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | below 0.08 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.2 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 1.1 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11000. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Garlic, fresh"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/garlic](https://www.britannica.com/plant/garlic) · [GBIF 2856681](https://www.gbif.org/species/2856681) · [NCBI taxonomy 4682](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4682) · [Plants For A Future Allium sativum](https://pfaf.org/user/Plant.aspx?LatinName=Allium%20sativum) · [World Flora Online wfo-0000757248](https://www.worldfloraonline.org/taxon/wfo-0000757248)
 
 ## Recipes (749)
 

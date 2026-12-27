@@ -6,6 +6,10 @@
 
 Genus of plants. Latin: *Mentha*. [Wikipedia](https://en.wikipedia.org/wiki/Mentha) · [Nederlands](https://nl.wikipedia.org/wiki/Munt_%28geslacht%29) · [Wikidata Q47859](https://www.wikidata.org/wiki/Q47859)
 
+## What it weighs
+
+decilitre: about 38.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spearmint, fresh").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -50,6 +54,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Baharat](../mixes/w-baharat.md), [Duqqa](../mixes/w-duqqa.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Khmeli suneli](../mixes/w-khmeli-suneli.md)
 
+## Choosing and keeping
+
+Mint can be purchased fresh or dried. Fresh mint should be stored in the fridge. Dried mint should be stored in an airtight container away from light, heat, and moisture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mint), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 5 of 26 recipes
@@ -61,6 +71,7 @@ Mint, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 57.6 kcal |
 | Protein | 3.52 g |
 | Fat | 0.84 g |
 | Saturated fat | 0.22 g |
@@ -75,16 +86,26 @@ Mint, fresh (raw; same food).
 | Zinc | 1.1 mg |
 | Selenium | 0.5 µg |
 | Vitamin A | 61.7 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 5 mg |
-| Vitamin C | 22.6 mg |
-| Vitamin B1 | 0.08 mg |
-| Vitamin B2 | 0.22 mg |
-| Vitamin B3 | 1.33 mg |
+| Vitamin B1 (thiamin) | 0.08 mg |
+| Vitamin B2 (riboflavin) | 0.22 mg |
+| Vitamin B3 (niacin) | 1.33 mg |
 | Vitamin B6 | 0.14 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 22.6 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 5 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11027. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Mint, fresh"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[GBIF 2927173](https://www.gbif.org/species/2927173) · [NCBI taxonomy 21819](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=21819) · [World Flora Online wfo-4000023748](https://www.worldfloraonline.org/taxon/wfo-4000023748)
 
 ## Recipes (64)
 

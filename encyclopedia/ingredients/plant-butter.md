@@ -2,6 +2,10 @@
 
 *plantaardige boter*, oil and fat. Family: plant butter → margarine.
 
+## What it weighs
+
+decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Margarine, hard").
+
 ## Safety
 
 - allergen: may contain milk
@@ -21,6 +25,7 @@ Margarine, hard (as-sold; borrowed from margarine).
 
 | What | Amount |
 |---|---|
+| Energy | 666 kcal |
 | Protein | 0.5 g |
 | Fat | 73.5 g |
 | Saturated fat | 29.1 g |
@@ -36,15 +41,15 @@ Margarine, hard (as-sold; borrowed from margarine).
 | Iodine | 2 µg |
 | Selenium | 0 µg |
 | Vitamin A | 928 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 10 µg |
 | Vitamin E | 13.7 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 08.238. A nutrient that is not listed is not known.
 

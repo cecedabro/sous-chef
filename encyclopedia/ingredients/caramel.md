@@ -8,7 +8,7 @@ Confectionery product made by heating sugars. [Wikipedia](https://en.wikipedia.o
 
 ## What it weighs
 
-piece (small): about 5 g, piece (large): about 15 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Caramel".
+piece (small): about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Caramel"); piece (large): about 15 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Caramel").
 
 ## Safety
 
@@ -20,6 +20,7 @@ Caramel (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 376 kcal |
 | Protein | 1.5 g |
 | Fat | 22 g |
 | Saturated fat | 6.6 g |
@@ -35,17 +36,21 @@ Caramel (as-sold; same food).
 | Iodine | 12 µg |
 | Selenium | 1 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 09.013. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/caramel](https://www.britannica.com/topic/caramel)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

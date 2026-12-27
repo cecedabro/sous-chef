@@ -32,12 +32,19 @@ Salt-cured beef product. [Wikipedia](https://en.wikipedia.org/wiki/Corned_beef) 
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[horseradish](../ingredients/horseradish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+Commercially, corned beef is available both "fresh" and canned. The canned version is typically chopped or ground and pressed into a block in the can—it is fully cooked and ready to use, and it has a very long shelf life. The "fresh" version is cured but not cooked, and it must be stored in the fridge before final preparation. Once cooked and/or opened, corned beef will last for a few days in the fridge.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Corned_Beef), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Corned-beef, canned (tinned; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 191 kcal |
 | Protein | 23.2 g |
 | Fat | 10.9 g |
 | Saturated fat | 4.47 g |
@@ -51,18 +58,22 @@ Corned-beef, canned (tinned; same food).
 | Potassium | 244 mg |
 | Zinc | 3.57 mg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.055 mg |
+| Vitamin B2 (riboflavin) | 0.19 mg |
+| Vitamin B3 (niacin) | 3.32 mg |
+| Vitamin B6 | 0.13 mg |
+| Folate (vitamin B11) | 9 µg |
+| Vitamin B12 | 1.62 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.2 µg |
 | Vitamin E | 0.15 mg |
 | Vitamin K1 | 1.6 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.055 mg |
-| Vitamin B2 | 0.19 mg |
-| Vitamin B3 | 3.32 mg |
-| Vitamin B6 | 0.13 mg |
-| Folate (B9) | 9 µg |
-| Vitamin B12 | 1.62 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28505. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/corned-beef](https://www.britannica.com/topic/corned-beef)
 
 ## Recipes (8)
 

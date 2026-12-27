@@ -2,10 +2,6 @@
 
 *slak*, fish. 
 
-## What it weighs
-
-decilitre: about 70 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Snails, canned".
-
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -26,6 +22,7 @@ Snail, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 77.9 kcal |
 | Protein | 16.1 g |
 | Fat | 0.92 g |
 | Saturated fat | 0.19 g |
@@ -40,16 +37,16 @@ Snail, raw (raw; same food).
 | Zinc | 1.17 mg |
 | Iodine | 6 µg |
 | Vitamin A | 30 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 1.7 mg |
+| Vitamin B6 | 0.028 mg |
+| Folate (vitamin B11) | 8.5 µg |
+| Vitamin B12 | 0.92 µg |
+| Vitamin C | 15 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 5 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 15 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 1.7 mg |
-| Vitamin B6 | 0.028 mg |
-| Folate (B9) | 8.5 µg |
-| Vitamin B12 | 0.92 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10008. A nutrient that is not listed is not known.
 

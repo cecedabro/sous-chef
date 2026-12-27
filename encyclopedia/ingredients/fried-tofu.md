@@ -2,6 +2,10 @@
 
 *gefrituurde tofoe*, plant protein and pulse. Family: fried tofu → tofu.
 
+## What it weighs
+
+piece: about 13 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tofu, fried"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tofu").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -22,24 +26,25 @@ Tofu, soya bean, steamed, fried (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 261 kcal |
 | Protein | 23.5 g |
 | Fat | 17.7 g |
 | Carbohydrate | 2 g |
 | Sugars | 0.9 g |
-| Sodium | 12 mg |
+| Salt | below 0.03 g |
 | Iron | 3.5 mg |
 | Magnesium | 67 mg |
 | Potassium | 180 mg |
 | Zinc | 2 mg |
 | Vitamin A | trace |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 0.1 mg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
 | Vitamin B6 | 0.1 mg |
-| Folate (B9) | 27 µg |
+| Folate (vitamin B11) | 27 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-571. A nutrient that is not listed is not known.
 

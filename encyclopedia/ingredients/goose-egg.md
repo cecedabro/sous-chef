@@ -14,6 +14,7 @@ Goose egg, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 180 kcal |
 | Protein | 13.9 g |
 | Fat | 13.3 g |
 | Saturated fat | 3.6 g |
@@ -27,18 +28,24 @@ Goose egg, raw (raw; same food).
 | Potassium | 210 mg |
 | Zinc | 1.33 mg |
 | Vitamin A | 186 µg |
+| Vitamin B1 (thiamin) | 0.15 mg |
+| Vitamin B2 (riboflavin) | 0.38 mg |
+| Vitamin B3 (niacin) | 0.19 mg |
+| Vitamin B6 | 0.24 mg |
+| Folate (vitamin B11) | 76 µg |
+| Vitamin B12 | 5.1 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 1.7 µg |
 | Vitamin E | 1.29 mg |
 | Vitamin K1 | 0.4 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.15 mg |
-| Vitamin B2 | 0.38 mg |
-| Vitamin B3 | 0.19 mg |
-| Vitamin B6 | 0.24 mg |
-| Folate (B9) | 76 µg |
-| Vitamin B12 | 5.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 22070. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Goose egg, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -8,7 +8,7 @@ Species of plant, for the culinary or medicinal herb use Q68315046. Latin: *Salv
 
 ## What it weighs
 
-teaspoon: about 1 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Rosemary, raw".
+teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rosemary, raw"); decilitre: about 14.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Rosemary, fresh").
 
 ## Diet
 
@@ -62,6 +62,7 @@ Rosemary, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 121 kcal |
 | Protein | 3.31 g |
 | Fat | 5.86 g |
 | Saturated fat | 2.84 g |
@@ -73,15 +74,25 @@ Rosemary, fresh (raw; same food).
 | Magnesium | 91 mg |
 | Potassium | 668 mg |
 | Zinc | 0.93 mg |
-| Vitamin D | 0 µg |
-| Vitamin C | 21.8 mg |
-| Vitamin B1 | 0.036 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 0.91 mg |
+| Vitamin B1 (thiamin) | 0.036 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 0.91 mg |
 | Vitamin B6 | 0.34 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 21.8 mg |
+| Vitamin D | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11068. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Rosemary, fresh"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/rosemary](https://www.britannica.com/plant/rosemary) · [GBIF 10902460](https://www.gbif.org/species/10902460) · [NCBI taxonomy 39367](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39367) · [World Flora Online wfo-0000302167](https://www.worldfloraonline.org/taxon/wfo-0000302167)
 
 ## Recipes (97)
 

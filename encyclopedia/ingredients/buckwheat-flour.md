@@ -8,7 +8,7 @@ Type of flour. [Wikipedia](https://en.wikipedia.org/wiki/Buckwheat_flour) · [Wi
 
 ## What it weighs
 
-decilitre: about 65 g, tablespoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Buckwheat flour".
+decilitre: about 65 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Buckwheat flour"); tablespoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Buckwheat flour").
 
 ## Diet
 
@@ -35,6 +35,7 @@ Buckwheat flour (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 348 kcal |
 | Protein | 11.5 g |
 | Fat | 2.19 g |
 | Saturated fat | 0.58 g |
@@ -49,17 +50,23 @@ Buckwheat flour (as-sold; same food).
 | Zinc | 2.3 mg |
 | Selenium | 4.9 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.42 mg |
+| Vitamin B2 (riboflavin) | 0.19 mg |
+| Vitamin B3 (niacin) | 4.75 mg |
+| Vitamin B6 | 0.46 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.32 mg |
 | Vitamin K1 | 7 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.42 mg |
-| Vitamin B2 | 0.19 mg |
-| Vitamin B3 | 4.75 mg |
-| Vitamin B6 | 0.46 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9540. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Buckwheat flour"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

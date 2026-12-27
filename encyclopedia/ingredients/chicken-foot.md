@@ -9,7 +9,37 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Chicken, feet, boiled (cooked; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 215 kcal |
+| Protein | 19.4 g |
+| Fat | 14.6 g |
+| Saturated fat | 3.92 g |
+| Carbohydrate | below 0.2 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | below 0.1675 g |
+| Calcium | 88 mg |
+| Iron | 0.91 mg |
+| Magnesium | 5 mg |
+| Potassium | 31 mg |
+| Zinc | 0.69 mg |
+| Selenium | 3.6 µg |
+| Vitamin A | below 30 µg |
+| Vitamin B1 (thiamin) | 0.06 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 86 µg |
+| Vitamin B12 | 0.47 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.2 µg |
+| Vitamin E | 0.27 mg |
+| Vitamin K1 | 0.2 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171119. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

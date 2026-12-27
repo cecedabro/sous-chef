@@ -18,7 +18,37 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Soup, onion, dry, mix (dried; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 293 kcal |
+| Protein | 7.48 g |
+| Fat | 0.34 g |
+| Saturated fat | 0.089 g |
+| Carbohydrate | below 58.47 g |
+| Sugars | 4.65 g |
+| Fibre | 6.6 g |
+| Salt | below 20.0775 g |
+| Calcium | 143 mg |
+| Iron | 1.25 mg |
+| Magnesium | 60 mg |
+| Potassium | 721 mg |
+| Zinc | 1.12 mg |
+| Selenium | 5 µg |
+| Vitamin A | below 1.5 µg |
+| Vitamin B1 (thiamin) | 0.279 mg |
+| Vitamin B2 (riboflavin) | 0.274 mg |
+| Vitamin B3 (niacin) | 1.472 mg |
+| Vitamin B6 | 0.582 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 3.4 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.13 mg |
+| Vitamin K1 | 1.4 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171165. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

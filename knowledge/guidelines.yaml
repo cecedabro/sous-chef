@@ -1,0 +1,52 @@
+# What to eat in a week, by official advice. Read by app/goals.py and shown on the week page.
+# The numbers are facts from the sources; the words are ours. Checked against the PDF on 2026-12-27.
+# For healthy adults. Not personal advice.
+sources:
+  gr-2025:
+    {who: Health Council of the Netherlands (Gezondheidsraad), title: "Richtlijnen goede voeding: eiwitbronnen en voedingspatronen 2025, nr. 2025/19", date: 2025-12-04, read: 2026-12-27,
+     url: "https://www.gezondheidsraad.nl/site/binaries/site-content/collections/documents/2025/12/04/samenvatting-advies-richtlijnen-goede-voeding-eiwitbronnen-en-voedingspatronen-2025/19-richtlijnen-goede-voeding-eiwitbronnen-en-voedingspatronen-2025-samenvatting.pdf"}
+  gr-2015:
+    {who: Health Council of the Netherlands (Gezondheidsraad), title: "Richtlijnen goede voeding 2015, nr. 2015/24", date: 2015-11-04, read: 2026-12-27,
+     url: "https://www.gezondheidsraad.nl/site/binaries/site-content/collections/documents/2015/11/04/richtlijnen-goede-voeding-2015/201524_Richtlijnen+goede+voeding+2015.pdf"}
+  gr-2026:
+    {who: Health Council of the Netherlands (Gezondheidsraad), title: "Voedingsnormen voor vetten, vetzuren, verteerbare koolhydraten en voedingsvezels, nr. 2026/14", date: 2026-07-07, read: 2026-12-27,
+     url: "https://www.gezondheidsraad.nl/site/binaries/site-content/collections/documents/2026/07/07/samenvatting-advies-voedingsnormen-voor-vetten-vetzuren-verteerbare-koolhydraten-en-voedingsvezels/14-voedingsnormen-voor-vetten-vetzuren-verteerbare-koolhydraten-en-voedingsvezels-samenvatting.pdf"}
+  who-diet:
+    {who: World Health Organization, title: "Healthy diet, fact sheet", date: 2026-01-26, read: 2026-12-27, url: "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"}
+
+# Things we can count from what you cooked. grams: per week. more: true = at least this much; false = no more than this.
+# groups = groups of our ingredient list; also = extra ingredients; not = left out, with everything that is a kind of it.
+food:
+  vegetables:
+    {name: Vegetables, grams: 1400, more: true, said: "at least 200 g a day", source: gr-2015, groups: [vegetable],
+     not: [potato, sweet-potato, cassava, yam, taro, cocoyam, potato-chips, french-fries, hash-browns, mashed-potato, fried-onion, seaweed, purple-potato]}
+  fruit:
+    {name: Fruit, grams: 1400, more: true, said: "at least 200 g a day", source: gr-2015, groups: [fruit],
+     not: [lemon-juice, lime-juice, orange-juice, pineapple-juice, grapefruit-juice, lemon-zest, orange-zest, lime-zest, candied-peel, candied-orange-peel, candied-citron, candied-cherry, maraschino-cherry, guacamole, cherry-pie-filling, apple-syrup, pomegranate-molasses, banana-chips, plantain, kaffir-lime-leaf]}
+  whole-grain:
+    {name: Whole grain, grams: 630, more: true, said: "at least 90 g a day", source: gr-2015, groups: [],
+     also: [whole-wheat-bread, whole-wheat-flour, whole-wheat-pasta, rolled-oats, quick-oats, steel-cut-oats, oat-flour, brown-rice, wild-rice, black-rice, red-rice, rye-bread, bulgur, freekeh, spelt, buckwheat, quinoa, teff, teff-flour, millet, sorghum, amaranth, wheat-berry, crispbread, muesli]}
+  pulses:
+    {name: "Beans, lentils and peas", grams: 250, more: true, said: "250 g a week, cooked", source: gr-2025, groups: [plant protein and pulse],
+     not: [carob-powder, locust-bean, textured-vegetable-protein, seitan, veggie-burger]}
+  nuts:
+    {name: Unsalted nuts, grams: 105, more: true, said: "15 to 30 g a day", source: gr-2025, groups: [],
+     also: [almond, sliced-almond, walnut, hazelnut, ground-hazelnut, cashew, pecan, pistachio, macadamia, brazil-nut, pine-nut, peanut, mixed-nuts, peanut-butter, almond-butter, cashew-butter]}
+  fish:
+    {name: Fish, grams: 100, more: true, said: "100 g a week, sustainable, oily fish by preference", source: gr-2025, groups: [fish], not: [bonito-flakes, squid-ink, seaweed]}
+  red-meat:
+    {name: Red meat, grams: 200, more: false, said: "no more than 200 g a week", source: gr-2025, groups: [], also: [beef, pork, lamb, mutton, goat, veal, venison, ground-beef, ground-pork, ground-lamb, ground-veal, mixed-minced-meat, horse-meat, bison, elk, reindeer, roe-deer, wild-boar, hare]}
+  processed-meat:
+    {name: Processed meat, grams: 0, more: false, said: "as little as possible", source: gr-2025, groups: [], also: [bacon, ham, sausage, salami, chorizo, hot-dog, pancetta, pepperoni, prosciutto, corned-beef, pastrami, mortadella, smoked-sausage, breakfast-sausage, italian-sausage, liver-pate, canned-luncheon-meat, speck, lardons]}
+
+# Advice we cannot count, shown as text.
+habits:
+  - {text: "Eat more from plants and less from animals.", source: gr-2025}
+  - {text: "Vary: other beans, other nuts, other vegetables.", source: gr-2025}
+  - {text: "A few portions of dairy a day, of different kinds.", source: gr-2025}
+  - {text: "Soft margarine, liquid cooking fat and plant oils instead of butter and hard fats.", source: gr-2015}
+  - {text: "Whole grain instead of refined grain.", source: gr-2015}
+  - {text: "Three cups of tea a day; filter your coffee.", source: gr-2015}
+  - {text: "As few drinks with sugar as possible.", source: gr-2015}
+  - {text: "No more than 6 g of salt a day; the WHO says less than 5 g.", source: gr-2015, also: who-diet}
+  - {text: "Fibre: 3 to 3.5 g for each megajoule, about 25 to 29 g on 2,000 kcal.", source: gr-2026}

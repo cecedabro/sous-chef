@@ -10,5 +10,9 @@ A sugar alcohol (polyol) derived from xylose by reduction of the carbonyl group.
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica science/xylitol](https://www.britannica.com/science/xylitol) · [E number E967](https://en.wikipedia.org/wiki/E_number)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

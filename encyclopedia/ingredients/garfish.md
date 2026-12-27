@@ -23,6 +23,7 @@ Garfish, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 145 kcal |
 | Protein | 20 g |
 | Fat | 5.91 g |
 | Saturated fat | 2.01 g |
@@ -37,18 +38,28 @@ Garfish, raw (raw; same food).
 | Zinc | 0.77 mg |
 | Iodine | 20 µg |
 | Selenium | 30.9 µg |
+| Vitamin B1 (thiamin) | 0.012 mg |
+| Vitamin B2 (riboflavin) | 0.063 mg |
+| Vitamin B3 (niacin) | 5.75 mg |
+| Vitamin B6 | 0.9 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 2 µg |
+| Vitamin C | 1.5 mg |
 | Vitamin D | 5 µg |
 | Vitamin E | 1.7 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 1.5 mg |
-| Vitamin B1 | 0.012 mg |
-| Vitamin B2 | 0.063 mg |
-| Vitamin B3 | 5.75 mg |
-| Vitamin B6 | 0.9 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | 2 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26166. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Garfish, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/garfish](https://www.britannica.com/animal/garfish) · [GBIF 2369178](https://www.gbif.org/species/2369178) · [NCBI taxonomy 129037](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=129037)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

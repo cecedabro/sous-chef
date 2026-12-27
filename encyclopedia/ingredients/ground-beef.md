@@ -61,6 +61,7 @@ Beef, minced steak, 15% fat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 215 kcal |
 | Protein | 20.2 g |
 | Fat | 14.8 g |
 | Saturated fat | 6.86 g |
@@ -76,18 +77,29 @@ Beef, minced steak, 15% fat, raw (raw; same food).
 | Iodine | 3.9 µg |
 | Selenium | 6.78 µg |
 | Vitamin A | 4 µg |
+| Vitamin B1 (thiamin) | 0.042 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 4.1 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 1.9 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.1 µg |
 | Vitamin E | 0.17 mg |
 | Vitamin K1 | 1.3 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.042 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 4.1 mg |
-| Vitamin B6 | 0.2 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 1.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6254. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 19.8 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Minced beef"
+- 35.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beef, minced steak, 15% fat, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/ground-beef](https://www.britannica.com/topic/ground-beef)
 
 ## Recipes (82)
 

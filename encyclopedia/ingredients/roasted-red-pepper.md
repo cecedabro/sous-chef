@@ -22,6 +22,7 @@ Sweet pepper, red, roasted (cooked; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 28 kcal |
 | Protein | 0.9 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.1 g |
@@ -37,15 +38,15 @@ Sweet pepper, red, roasted (cooked; same food).
 | Iodine | 3 µg |
 | Selenium | 0 µg |
 | Vitamin A | 96 µg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
+| Vitamin B6 | 0.22 mg |
+| Folate (vitamin B11) | 56 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 103 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1 mg |
-| Vitamin C | 103 mg |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 0.5 mg |
-| Vitamin B6 | 0.22 mg |
-| Folate (B9) | 56 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.275. A nutrient that is not listed is not known.
 

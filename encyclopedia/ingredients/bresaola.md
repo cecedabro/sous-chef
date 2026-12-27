@@ -20,6 +20,7 @@ Bresaola (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 172 kcal |
 | Protein | 32.8 g |
 | Fat | 4.3 g |
 | Saturated fat | 2.05 g |
@@ -31,16 +32,22 @@ Bresaola (as-sold; same food).
 | Iron | 7.1 mg |
 | Potassium | 323 mg |
 | Zinc | 4.1 mg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.6 mg |
+| Vitamin B3 (niacin) | 2.4 mg |
+| Vitamin B6 | 0.53 mg |
+| Folate (vitamin B11) | 19 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.5 µg |
 | Vitamin E | 0.13 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.12 mg |
-| Vitamin B2 | 0.6 mg |
-| Vitamin B3 | 2.4 mg |
-| Vitamin B6 | 0.53 mg |
-| Folate (B9) | 19 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28503. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 13.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Bresaola"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

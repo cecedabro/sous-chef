@@ -40,6 +40,10 @@ Spice mixture in Ethiopia and Eritrea. [Wikipedia](https://en.wikipedia.org/wiki
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/berbere](https://www.britannica.com/topic/berbere)
+
 ## Recipes (22)
 
 - [Fit-fit (Ethiopian Bread Salad)](../../catalogue/recipes/f/fit-fit-ethiopian-bread-salad.md)

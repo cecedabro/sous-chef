@@ -19,6 +19,7 @@ Sturgeon, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 127 kcal |
 | Protein | 17.7 g |
 | Fat | 5.84 g |
 | Saturated fat | 1.34 g |
@@ -32,18 +33,22 @@ Sturgeon, raw (raw; same food).
 | Potassium | 307 mg |
 | Zinc | 0.63 mg |
 | Vitamin A | 210 µg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.07 mg |
+| Vitamin B3 (niacin) | 6.96 mg |
+| Vitamin B6 | 0.32 mg |
+| Folate (vitamin B11) | 15 µg |
+| Vitamin B12 | 1.74 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 10.3 µg |
 | Vitamin E | 0.5 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.07 mg |
-| Vitamin B3 | 6.96 mg |
-| Vitamin B6 | 0.32 mg |
-| Folate (B9) | 15 µg |
-| Vitamin B12 | 1.74 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 27012. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/Acipenseriformes](https://www.britannica.com/animal/Acipenseriformes) · [GBIF 2947](https://www.gbif.org/species/2947) · [NCBI taxonomy 7900](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=7900)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

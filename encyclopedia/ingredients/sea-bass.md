@@ -26,13 +26,14 @@ Bass, sea, flesh only, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 168 kcal |
 | Protein | 20 g |
 | Fat | 9.8 g |
 | Saturated fat | 2.16 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Sodium | 72 mg |
+| Salt | below 0.18 g |
 | Calcium | 14 mg |
 | Iron | 0.27 mg |
 | Magnesium | 30 mg |
@@ -41,17 +42,21 @@ Bass, sea, flesh only, raw (raw; same food).
 | Iodine | 8 µg |
 | Selenium | 29 µg |
 | Vitamin A | 34 µg |
+| Vitamin B1 (thiamin) | 0.39 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 3 mg |
+| Vitamin B6 | 0.37 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 3 µg |
+| Vitamin C | trace |
 | Vitamin D | trace |
 | Vitamin E | 0.48 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.39 mg |
-| Vitamin B2 | 0.2 mg |
-| Vitamin B3 | 3 mg |
-| Vitamin B6 | 0.37 mg |
-| Folate (B9) | 5 µg |
-| Vitamin B12 | 3 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-385. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/sea-bass](https://www.britannica.com/animal/sea-bass)
 
 ## Recipes (1)
 

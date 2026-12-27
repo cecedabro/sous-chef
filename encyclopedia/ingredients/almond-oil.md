@@ -2,6 +2,10 @@
 
 *amandelolie*, oil and fat. 
 
+## What it weighs
+
+decilitre: about 92 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Oil, almond").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -14,12 +18,19 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - **[almond](../ingredients/almond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
+## Choosing and keeping
+
+Like all oils, almond oil should be kept in a cool dark place to prevent rancidity and the development of off flavors.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Almond_Oil), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Almond oil (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 900 kcal |
 | Protein | 0 g |
 | Fat | 100 g |
 | Saturated fat | 8.2 g |
@@ -33,15 +44,15 @@ Almond oil (as-sold; same food).
 | Potassium | 0 mg |
 | Zinc | 0 mg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 39.2 mg |
 | Vitamin K1 | 7 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17030. A nutrient that is not listed is not known.
 

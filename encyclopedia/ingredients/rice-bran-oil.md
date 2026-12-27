@@ -6,6 +6,10 @@
 
 Oil extracted from the hard outer brown layer of rice. [Wikipedia](https://en.wikipedia.org/wiki/Rice_bran_oil) · [Nederlands](https://nl.wikipedia.org/wiki/Rijstolie) · [Wikidata Q175933](https://www.wikidata.org/wiki/Q175933)
 
+## What it weighs
+
+decilitre: about 92 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Oil, rice bran").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -16,6 +20,7 @@ Rice bran oil (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 900 kcal |
 | Protein | 0 g |
 | Fat | 100 g |
 | Saturated fat | 19.7 g |
@@ -29,14 +34,14 @@ Rice bran oil (as-sold; same food).
 | Potassium | 0 mg |
 | Zinc | 0 mg |
 | Vitamin A | 0 µg |
-| Vitamin E | 32.3 mg |
-| Vitamin K1 | 24.7 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
 | Vitamin B6 | 0 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin E | 32.3 mg |
+| Vitamin K1 | 24.7 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17390. A nutrient that is not listed is not known.
 

@@ -2,6 +2,10 @@
 
 *grove mosterd*, sauce and condiment. Family: whole grain mustard → mustard.
 
+## What it weighs
+
+tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Mustard"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Mustard").
+
 ## Safety
 
 - allergen: contains mustard
@@ -27,21 +31,22 @@ Mustard, wholegrain (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 140 kcal |
 | Protein | 8.2 g |
 | Fat | 10.2 g |
 | Saturated fat | 0.6 g |
 | Carbohydrate | 4.2 g |
 | Sugars | 3.9 g |
-| Sodium | 1620 mg |
+| Salt | below 4.05 g |
 | Calcium | 120 mg |
 | Iron | 2.8 mg |
 | Magnesium | 93 mg |
 | Potassium | 220 mg |
 | Zinc | 1.2 mg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Folate (B9) | 0 µg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-365. A nutrient that is not listed is not known.
 

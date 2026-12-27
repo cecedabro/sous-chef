@@ -2,10 +2,6 @@
 
 *fruitcocktail*, fruit. 
 
-## What it weighs
-
-decilitre: about 110 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Fruit cocktail, canned, in syrup".
-
 ## Goes with
 
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
@@ -21,6 +17,7 @@ Fruit cocktail, canned, in syrup (tinned; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 63 kcal |
 | Protein | 0.4 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -36,14 +33,14 @@ Fruit cocktail, canned, in syrup (tinned; same food).
 | Iodine | 0.7 µg |
 | Selenium | 0 µg |
 | Vitamin A | 9 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 4 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 0.4 mg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
 | Vitamin B6 | 0.03 mg |
-| Folate (B9) | 5 µg |
+| Folate (vitamin B11) | 5 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 4 mg |
+| Vitamin D | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.537. A nutrient that is not listed is not known.
 

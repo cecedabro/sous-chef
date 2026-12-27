@@ -8,7 +8,7 @@ Species of plant with edible seeds. Latin: *Pisum sativum*. [Wikipedia](https://
 
 ## What it weighs
 
-decilitre: about 60 g, tablespoon: about 12 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Peas, frozen".
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Peas, frozen"); tablespoon: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Peas, frozen").
 
 ## Diet
 
@@ -71,6 +71,7 @@ Garden peas, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 81.2 kcal |
 | Protein | 5.42 g |
 | Fat | 0.4 g |
 | Saturated fat | 0.071 g |
@@ -86,17 +87,28 @@ Garden peas, raw (raw; same food).
 | Iodine | 1.05 µg |
 | Selenium | 0.74 µg |
 | Vitamin A | 37.4 µg |
+| Vitamin B1 (thiamin) | 0.27 mg |
+| Vitamin B2 (riboflavin) | 0.13 mg |
+| Vitamin B3 (niacin) | 2.09 mg |
+| Vitamin B6 | 0.17 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 40 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.13 mg |
 | Vitamin K1 | 24.8 µg |
-| Vitamin C | 40 mg |
-| Vitamin B1 | 0.27 mg |
-| Vitamin B2 | 0.13 mg |
-| Vitamin B3 | 2.09 mg |
-| Vitamin B6 | 0.17 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20072. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Peas frozen"
+- 0.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Garden peas, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/pea](https://www.britannica.com/plant/pea) · [GBIF 5347845](https://www.gbif.org/species/5347845) · [NCBI taxonomy 3888](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3888) · [World Flora Online wfo-0000212718](https://www.worldfloraonline.org/taxon/wfo-0000212718)
 
 ## Recipes (48)
 

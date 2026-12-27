@@ -8,7 +8,7 @@ Fruit. [Wikipedia](https://en.wikipedia.org/wiki/Prune) · [Wikidata Q6766526](h
 
 ## What it weighs
 
-decilitre: about 75 g, piece: about 8 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Prunes".
+decilitre: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Prunes"); piece: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Prunes").
 
 ## Diet
 
@@ -35,6 +35,7 @@ Prunes (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 168 kcal |
 | Protein | 2.3 g |
 | Fat | 0.3 g |
 | Saturated fat | 0.1 g |
@@ -50,17 +51,27 @@ Prunes (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 0 µg |
 | Vitamin A | 32 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 2.7 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 2.7 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.552. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 3.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Prune"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/prune](https://www.britannica.com/topic/prune)
 
 ## Recipes (2)
 

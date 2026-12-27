@@ -69,12 +69,12 @@ Asafoetida (as-sold; same food).
 | Calcium | 690 mg |
 | Iron | 22.2 mg |
 | Vitamin A | 1 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | trace |
-| Vitamin B2 | 0.04 mg |
-| Vitamin B3 | 0.3 mg |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | 0.04 mg |
+| Vitamin B3 (niacin) | 0.3 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-803. A nutrient that is not listed is not known.
 

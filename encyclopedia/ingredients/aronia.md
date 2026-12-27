@@ -8,7 +8,7 @@ Genus of plants. Latin: *Aronia*. [Wikipedia](https://en.wikipedia.org/wiki/Aron
 
 ## What it weighs
 
-decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Black chokeberries, raw".
+decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Black chokeberries, raw").
 
 ## Diet
 
@@ -20,6 +20,7 @@ Black chokeberries, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 50 kcal |
 | Protein | 0.7 g |
 | Fat | 0.1 g |
 | Saturated fat | 0 g |
@@ -35,17 +36,21 @@ Black chokeberries, raw (raw; same food).
 | Iodine | 2 µg |
 | Selenium | 0 µg |
 | Vitamin A | 188 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.3 mg |
+| Vitamin B6 | 0.03 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 28 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.5 mg |
-| Vitamin C | 28 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 0.3 mg |
-| Vitamin B6 | 0.03 mg |
-| Folate (B9) | 7 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.764. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 2988529](https://www.gbif.org/species/2988529) · [NCBI taxonomy 193297](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=193297) · [World Flora Online wfo-4000003109](https://www.worldfloraonline.org/taxon/wfo-4000003109)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

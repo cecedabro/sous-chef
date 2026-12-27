@@ -2,6 +2,10 @@
 
 *sushirijst*, grain, pasta and bread. Family: sushi rice → rice.
 
+## What it weighs
+
+decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Rice, white, long-grain, regular, raw, unenriched").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -33,6 +37,7 @@ Rice, sushi rice, cooked (cooked; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 153 kcal |
 | Protein | 2.8 g |
 | Fat | 0.4 g |
 | Saturated fat | 0.1 g |
@@ -48,15 +53,15 @@ Rice, sushi rice, cooked (cooked; same food).
 | Iodine | 22 µg |
 | Selenium | 1 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.01 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 2 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.521. A nutrient that is not listed is not known.
 

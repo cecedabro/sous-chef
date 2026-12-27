@@ -35,12 +35,19 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 - **[fresh pasta](../ingredients/fresh-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[lemon curd](../ingredients/lemon-curd.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Choosing and keeping
+
+As a fresh cheese, mascarpone is very perishable. It should be kept in the fridge, covered.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mascarpone_Cheese), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Mascarpone cheese, from cow's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 369 kcal |
 | Protein | 6 g |
 | Fat | 37 g |
 | Saturated fat | 25.9 g |
@@ -56,18 +63,22 @@ Mascarpone cheese, from cow's milk (as-sold; same food).
 | Iodine | 21 µg |
 | Selenium | below 50 µg |
 | Vitamin A | 367 µg |
+| Vitamin B1 (thiamin) | 0.028 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 0.13 mg |
+| Vitamin B6 | 0.028 mg |
+| Folate (vitamin B11) | below 5 µg |
+| Vitamin B12 | 0.48 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 1 mg |
 | Vitamin K1 | 1.17 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.028 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 0.13 mg |
-| Vitamin B6 | 0.028 mg |
-| Folate (B9) | below 5 µg |
-| Vitamin B12 | 0.48 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19584. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/mascarpone](https://www.britannica.com/topic/mascarpone)
 
 ## Recipes (17)
 

@@ -8,7 +8,7 @@ Dry chemical leavening agent. [Wikipedia](https://en.wikipedia.org/wiki/Baking_p
 
 ## What it weighs
 
-teaspoon: about 6 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Baking powder".
+teaspoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Baking powder").
 
 ## Diet
 
@@ -29,6 +29,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[baking soda](../ingredients/baking-soda.md)**: 45 of our 222 recipes with baking powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[dark chocolate](../ingredients/dark-chocolate.md)**: 7 of our 222 recipes with baking powder have it, 5.5 times as often as by chance
 
+## Choosing and keeping
+
+Despite the buffering starch, the acid and base components of baking powder will still slowly react together over time, decreasing its leavening power. As a result, baking powder is only guaranteed to have its full leavening power for up to ½–1 year.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Baking_Powder), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 45 of 492 recipes
@@ -39,6 +45,7 @@ Baking powder (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 172 kcal |
 | Protein | 5.2 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -53,17 +60,21 @@ Baking powder (as-sold; same food).
 | Zinc | 2.8 mg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 12.018. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/baking-powder](https://www.britannica.com/topic/baking-powder)
 
 ## Recipes (222)
 

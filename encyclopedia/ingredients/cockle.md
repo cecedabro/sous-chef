@@ -18,35 +18,24 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Nutrition per 100 g
 
-Cockle, cooked (cooked; same food).
+Cockles, raw (Alaska Native) (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 13.6 g |
-| Fat | 1.1 g |
-| Saturated fat | 0.29 g |
-| Carbohydrate | 5.64 g |
-| Sugars | 0 g |
-| Fibre | 0 g |
-| Salt | 0.96 g |
-| Calcium | 208 mg |
-| Iron | 14 mg |
-| Magnesium | 63.1 mg |
-| Potassium | 139 mg |
-| Zinc | 1.4 mg |
-| Iodine | 163 µg |
-| Selenium | 63 µg |
-| Vitamin D | below 0.6 µg |
-| Vitamin E | 1.91 mg |
-| Vitamin K1 | below 1 µg |
-| Vitamin C | below 2 mg |
-| Vitamin B1 | below 0.02 mg |
-| Vitamin B2 | 0.1 mg |
-| Vitamin B3 | 0.64 mg |
-| Vitamin B6 | 0.04 mg |
-| Vitamin B12 | 38 µg |
+| Energy | 79 kcal |
+| Protein | 13.5 g |
+| Fat | 0.7 g |
+| Calcium | 30 mg |
+| Iron | 16.2 mg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 3.2 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10034. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169803. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 2286583](https://www.gbif.org/species/2286583) · [NCBI taxonomy 55710](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=55710)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

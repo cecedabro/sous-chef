@@ -1,0 +1,3 @@
+# Foods whose name looks like one of our ingredients, but is something else. Read by pipeline/link.py.
+table,food_code,ingredient,why
+cofid,17-117,peppermint,sweets not a herb

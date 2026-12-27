@@ -8,7 +8,7 @@ Taproot of the domesticated carrot plant. [Wikipedia](https://en.wikipedia.org/w
 
 ## What it weighs
 
-piece: about 80 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Carrot, Norwegian, raw".
+piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Carrot, Norwegian, raw"); decilitre chopped: about 54.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carrots, raw"); decilitre grated: about 46.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carrots, raw"); piece medium: about 61 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carrots, raw"); slice: about 3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carrots, raw"); decilitre: about 31.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carrot, dehydrated").
 
 ## Diet
 
@@ -62,6 +62,17 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Bouquet garni](../mixes/w-bouquet-garni.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Mirepoix](../mixes/w-mirepoix.md), [Sofrito](../mixes/w-sofrito.md), [Vegeta (condiment)](../mixes/w-vegeta-condiment.md)
 
+## Choosing and keeping
+
+When choosing carrots, go for those that have a nice color and firm, crisp flesh. If you can see their tops, you want them to look fresh. Keep carrots in a cool place such as a root cellar or refrigerated—they will keep for about one month in the fridge.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Carrot), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[butternut squash](../ingredients/butternut-squash.md)**: "If you're looking for another sweet, orange vegetable, to roast or use in a puréed soup, butternut squash and orange sweet potato work well." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Carrot))
+- **[sweet potato](../ingredients/sweet-potato.md)**: "If you're looking for another sweet, orange vegetable, to roast or use in a puréed soup, butternut squash and orange sweet potato work well." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Carrot))
+
 ## Cuisines that use it most
 
 - [ethiopian](../cuisines/ethiopian.md): in 5 of 36 recipes
@@ -73,6 +84,7 @@ Carrot, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 30.2 kcal |
 | Protein | 0.78 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.15 g |
@@ -88,17 +100,28 @@ Carrot, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 0.83 µg |
 | Vitamin A | 1100 µg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.41 mg |
+| Vitamin B6 | 0.14 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 3.73 mg |
 | Vitamin D | below 0.1 µg |
 | Vitamin E | 0.21 mg |
 | Vitamin K1 | 6.5 µg |
-| Vitamin C | 3.73 mg |
-| Vitamin B1 | 0.05 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 0.41 mg |
-| Vitamin B6 | 0.14 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20009. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.2 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Carrots raw average"
+- 0.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Carrot, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/carrot](https://www.britannica.com/plant/carrot) · [FoodOn 00003408](http://purl.obolibrary.org/obo/FOODON_00003408)
 
 ## Recipes (220)
 

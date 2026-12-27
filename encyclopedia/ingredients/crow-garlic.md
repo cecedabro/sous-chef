@@ -16,5 +16,9 @@ Species of wild onion. Latin: *Allium vineale*. [Wikipedia](https://en.wikipedia
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 2856958](https://www.gbif.org/species/2856958) · [NCBI taxonomy 1053326](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1053326) · [Plants For A Future Allium vineale](https://pfaf.org/user/Plant.aspx?LatinName=Allium%20vineale) · [World Flora Online wfo-0000757711](https://www.worldfloraonline.org/taxon/wfo-0000757711)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

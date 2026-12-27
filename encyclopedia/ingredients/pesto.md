@@ -37,6 +37,7 @@ Pesto sauce, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 370 kcal |
 | Protein | 3.94 g |
 | Fat | 35.4 g |
 | Saturated fat | 4.39 g |
@@ -52,17 +53,23 @@ Pesto sauce, prepacked (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 82.3 µg |
+| Vitamin B1 (thiamin) | 0.047 mg |
+| Vitamin B2 (riboflavin) | 0.097 mg |
+| Vitamin B3 (niacin) | 0.59 mg |
+| Vitamin B6 | 0.073 mg |
+| Folate (vitamin B11) | 25.8 µg |
+| Vitamin C | 92.6 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 17.9 mg |
 | Vitamin K1 | 127 µg |
-| Vitamin C | 92.6 mg |
-| Vitamin B1 | 0.047 mg |
-| Vitamin B2 | 0.097 mg |
-| Vitamin B3 | 0.59 mg |
-| Vitamin B6 | 0.073 mg |
-| Folate (B9) | 25.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11179. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sauce, pesto, prepacked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

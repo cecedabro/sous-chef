@@ -7,6 +7,11 @@ retrieved: 2026-12-25
 kind: counted
 gives: Which ingredients are used together, from about a million recipes
 limits: Says what people combine, not what tastes good. Does not say which cuisine. Its molecule links are not used.
+version: "2019-11-20"
+fetch:
+  - {file: nodes_191120.csv, url: "https://raw.githubusercontent.com/lamypark/FlavorGraph/master/input/nodes_191120.csv"}
+  - {file: edges_191120.csv, url: "https://raw.githubusercontent.com/lamypark/FlavorGraph/master/input/edges_191120.csv"}
+  - {file: LICENSE, url: "https://raw.githubusercontent.com/lamypark/FlavorGraph/master/LICENSE"}
 files:
   nodes_191120.csv: ea59d1858ae3a41de14aeabda32e6274693ea7897eb6ae1a3b7262bac5526d5a
   edges_191120.csv: af2c2324f34fc44493ecf2711787a50f16cc8c61c474dfae64194517a3f51399

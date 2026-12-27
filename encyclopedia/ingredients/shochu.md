@@ -10,5 +10,9 @@ Japanese distilled beverage. [Wikipedia](https://en.wikipedia.org/wiki/Shōchū)
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/shochu](https://www.britannica.com/topic/shochu)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

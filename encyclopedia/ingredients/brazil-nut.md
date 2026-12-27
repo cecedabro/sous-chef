@@ -8,7 +8,7 @@ Species of plant, Brazil nut. Latin: *Bertholletia excelsa*. [Wikipedia](https:/
 
 ## What it weighs
 
-decilitre: about 65 g, piece: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Brazil nuts".
+decilitre: about 65 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Brazil nuts"); piece: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Brazil nuts").
 
 ## Diet
 
@@ -31,6 +31,7 @@ Brazil nut, no added salt (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 701 kcal |
 | Protein | 14.3 g |
 | Fat | 67.1 g |
 | Saturated fat | 16.1 g |
@@ -46,17 +47,27 @@ Brazil nut, no added salt (as-sold; same food).
 | Iodine | 2.53 µg |
 | Selenium | 103 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.62 mg |
+| Vitamin B2 (riboflavin) | 0.035 mg |
+| Vitamin B3 (niacin) | 0.3 mg |
+| Vitamin B6 | 0.1 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.7 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 5.65 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0.7 mg |
-| Vitamin B1 | 0.62 mg |
-| Vitamin B2 | 0.035 mg |
-| Vitamin B3 | 0.3 mg |
-| Vitamin B6 | 0.1 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15008. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 7.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Brazil nut"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/Brazil-nut-tree](https://www.britannica.com/plant/Brazil-nut-tree) · [GBIF 3083180](https://www.gbif.org/species/3083180) · [NCBI taxonomy 3645](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3645) · [World Flora Online wfo-0000775013](https://www.worldfloraonline.org/taxon/wfo-0000775013)
 
 ## Recipes (1)
 

@@ -6,6 +6,10 @@
 
 Culinary liquid made from vanilla pods in ethanol solution. [Wikipedia](https://en.wikipedia.org/wiki/Vanilla_extract) · [Wikidata Q10749869](https://www.wikidata.org/wiki/Q10749869)
 
+## What it weighs
+
+decilitre: about 85.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Vanilla extract").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -57,6 +61,7 @@ Vanilla, alcoholic extract (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 240 kcal |
 | Protein | 0.05 g |
 | Fat | 0 g |
 | Carbohydrate | 2.41 g |
@@ -66,15 +71,21 @@ Vanilla, alcoholic extract (as-sold; same food).
 | Magnesium | 5 mg |
 | Potassium | 98 mg |
 | Zinc | 0.06 mg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.008 mg |
-| Vitamin B2 | 0.071 mg |
-| Vitamin B3 | 0.32 mg |
+| Vitamin B1 (thiamin) | 0.008 mg |
+| Vitamin B2 (riboflavin) | 0.071 mg |
+| Vitamin B3 (niacin) | 0.32 mg |
 | Vitamin B6 | 0.019 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11065. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 4.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Vanilla, alcoholic extract"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (267)
 

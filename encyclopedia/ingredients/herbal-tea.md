@@ -16,13 +16,14 @@ Tea, herbal, infusion (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 1 kcal |
 | Protein | 0 g |
 | Fat | trace |
 | Saturated fat | trace |
 | Carbohydrate | 0.2 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Sodium | trace |
+| Salt | below 0 g |
 | Calcium | 2 mg |
 | Iron | 0.1 mg |
 | Magnesium | 1 mg |
@@ -31,15 +32,15 @@ Tea, herbal, infusion (as-sold; same food).
 | Iodine | trace |
 | Selenium | trace |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | trace |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.01 mg |
-| Vitamin B2 | trace |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-172. A nutrient that is not listed is not known.
 

@@ -21,6 +21,7 @@ Serrano ham (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 262 kcal |
 | Protein | 31.1 g |
 | Fat | 15.1 g |
 | Saturated fat | 4.3 g |
@@ -36,15 +37,15 @@ Serrano ham (as-sold; same food).
 | Iodine | 0 µg |
 | Selenium | 22 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.52 mg |
+| Vitamin B2 (riboflavin) | 0.29 mg |
+| Vitamin B3 (niacin) | 8 mg |
+| Vitamin B6 | 0.46 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0.6 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.6 µg |
 | Vitamin E | 0.4 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.52 mg |
-| Vitamin B2 | 0.29 mg |
-| Vitamin B3 | 8 mg |
-| Vitamin B6 | 0.46 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0.6 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.512. A nutrient that is not listed is not known.
 

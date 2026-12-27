@@ -23,6 +23,7 @@ Saithe, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 82.5 kcal |
 | Protein | 18.8 g |
 | Fat | 0.8 g |
 | Saturated fat | 0.15 g |
@@ -37,18 +38,28 @@ Saithe, raw (raw; same food).
 | Zinc | 0.57 mg |
 | Iodine | 143 µg |
 | Selenium | 120 µg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 2.26 mg |
+| Vitamin B6 | 0.25 mg |
+| Folate (vitamin B11) | 10 µg |
+| Vitamin B12 | 4.38 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 1.77 µg |
 | Vitamin E | 0.88 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 2.26 mg |
-| Vitamin B6 | 0.25 mg |
-| Folate (B9) | 10 µg |
-| Vitamin B12 | 4.38 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26134. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 8.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Saithe, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_6066](http://aims.fao.org/aos/agrovoc/c_6066) · [Britannica animal/pollock-fish](https://www.britannica.com/animal/pollock-fish) · [GBIF 2415861](https://www.gbif.org/species/2415861) · [NCBI taxonomy 8060](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8060)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

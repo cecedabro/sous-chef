@@ -8,7 +8,7 @@ Dutch yellow cheese made from cow's milk. [Wikipedia](https://en.wikipedia.org/w
 
 ## What it weighs
 
-slice: about 10 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cheese, gouda".
+slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, gouda").
 
 ## Diet
 
@@ -32,6 +32,7 @@ Gouda cheese, from cow's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 369 kcal |
 | Protein | 24.7 g |
 | Fat | 30.2 g |
 | Saturated fat | 20.1 g |
@@ -47,18 +48,29 @@ Gouda cheese, from cow's milk (as-sold; same food).
 | Iodine | 29.7 µg |
 | Selenium | 9.02 µg |
 | Vitamin A | 165 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.33 mg |
+| Vitamin B3 (niacin) | 0.063 mg |
+| Vitamin B6 | 0.08 mg |
+| Folate (vitamin B11) | 21 µg |
+| Vitamin B12 | 1.54 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.5 µg |
 | Vitamin E | 0.24 mg |
 | Vitamin K1 | 2.3 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.33 mg |
-| Vitamin B3 | 0.063 mg |
-| Vitamin B6 | 0.08 mg |
-| Folate (B9) | 21 µg |
-| Vitamin B12 | 1.54 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12736. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Cheese Gouda 48+"
+- 6.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Gouda cheese, from cow's milk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/Gouda-cheese](https://www.britannica.com/topic/Gouda-cheese)
 
 ## Recipes (1)
 

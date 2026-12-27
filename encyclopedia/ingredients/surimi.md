@@ -32,12 +32,23 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[old bay seasoning](../ingredients/old-bay-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Choosing and keeping
+
+As it is fully cooked and sometimes pasteurized, imitation crab meat has a much longer life than either fresh or cooked crab meat. It should be stored per the directions on the package—usually, refrigeration is still required.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Imitation_Crab), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[crab](../ingredients/crab.md)**: "Obviously, real crab meat (especially crab leg meat) makes a perfectly fine substitute for imitation crab." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Imitation_Crab))
+
 ## Nutrition per 100 g
 
 Surimi (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 84 kcal |
 | Protein | 10.4 g |
 | Fat | 0.5 g |
 | Saturated fat | 0.1 g |
@@ -53,15 +64,15 @@ Surimi (as-sold; same food).
 | Iodine | 0 µg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 0.1 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 2 µg |
 | Vitamin E | 0.4 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0.01 mg |
-| Folate (B9) | 4 µg |
-| Vitamin B12 | 0.1 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.366. A nutrient that is not listed is not known.
 

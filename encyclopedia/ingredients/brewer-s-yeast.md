@@ -20,6 +20,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica science/Saccharomyces-cerevisiae](https://www.britannica.com/science/Saccharomyces-cerevisiae) · [GBIF 2599166](https://www.gbif.org/species/2599166) · [NCBI taxonomy 4932](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4932)
+
 ## Recipes (1)
 
 - [Popcorn](../../catalogue/recipes/p/popcorn.md)

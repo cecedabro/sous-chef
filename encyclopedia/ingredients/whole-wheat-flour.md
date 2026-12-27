@@ -45,6 +45,7 @@ Wheat flour, type 150 (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 342 kcal |
 | Protein | 11.4 g |
 | Fat | 1.52 g |
 | Saturated fat | 0.22 g |
@@ -57,14 +58,24 @@ Wheat flour, type 150 (as-sold; same food).
 | Magnesium | 85.1 mg |
 | Potassium | 407 mg |
 | Zinc | 2.5 mg |
-| Vitamin E | 1.04 mg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.34 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 3.48 mg |
+| Vitamin B1 (thiamin) | 0.34 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 3.48 mg |
 | Vitamin B6 | 0.26 mg |
+| Vitamin C | below 0.5 mg |
+| Vitamin E | 1.04 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9415. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Wheat flour, type 150"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/whole-wheat-flour](https://www.britannica.com/topic/whole-wheat-flour)
 
 ## Recipes (24)
 

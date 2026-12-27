@@ -10,6 +10,12 @@ Spice mix, used in Pakistani and Indian Cuisine. [Wikipedia](https://en.wikipedi
 
 - **[potato](../ingredients/potato.md)**: 3 of our 3 recipes with chaat masala have it, 16.1 times as often as by chance
 
+## Choosing and keeping
+
+Like all spices, chaat masala is best when stored in an airtight container away from light, heat, and moisture. This will delay loss of flavor.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chaat_Masala), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.

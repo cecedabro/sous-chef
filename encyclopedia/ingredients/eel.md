@@ -22,12 +22,19 @@ Order of fishes. Latin: *Anguilliformes*. [Wikipedia](https://en.wikipedia.org/w
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+Generally speaking, eating eels is not recommended due to their endangered status and poor regulation of their fishing industry. Imported eel, especially, is not a good choice, because it is very difficult to ensure it is sourced sustainably. If you do purchase mature eel, you are likely to find it filleted (fresh or frozen), and rarely you may find whole fresh eel.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Eel), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Eel, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 240 kcal |
 | Protein | 16.1 g |
 | Fat | 18.6 g |
 | Saturated fat | 4.25 g |
@@ -43,18 +50,22 @@ Eel, raw (raw; same food).
 | Iodine | 36.3 µg |
 | Selenium | 28.7 µg |
 | Vitamin A | 1280 µg |
+| Vitamin B1 (thiamin) | 0.17 mg |
+| Vitamin B2 (riboflavin) | 0.24 mg |
+| Vitamin B3 (niacin) | 3.16 mg |
+| Vitamin B6 | 0.21 mg |
+| Folate (vitamin B11) | 13.8 µg |
+| Vitamin B12 | 2.8 µg |
+| Vitamin C | 1.6 mg |
 | Vitamin D | 16 µg |
 | Vitamin E | 6 mg |
 | Vitamin K1 | 1.25 µg |
-| Vitamin C | 1.6 mg |
-| Vitamin B1 | 0.17 mg |
-| Vitamin B2 | 0.24 mg |
-| Vitamin B3 | 3.16 mg |
-| Vitamin B6 | 0.21 mg |
-| Folate (B9) | 13.8 µg |
-| Vitamin B12 | 2.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 27016. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/eel](https://www.britannica.com/animal/eel) · [GBIF 495](https://www.gbif.org/species/495) · [NCBI taxonomy 7933](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=7933)
 
 ## Recipes (3)
 

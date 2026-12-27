@@ -2,6 +2,14 @@
 
 *volle melk*, dairy and egg. Family: whole milk → milk.
 
+## What it is
+
+Milk containing butterfat in its natural proportion. [Wikipedia](https://en.wikipedia.org/wiki/Whole_milk) · [Wikidata Q3374445](https://www.wikidata.org/wiki/Q3374445)
+
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Milk, whole, unspecified").
+
 ## Diet
 
 vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -27,36 +35,38 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Nutrition per 100 g
 
-Milk, whole, UHT (as-sold; same food).
+Milk, whole, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 3.2 g |
-| Fat | 3.9 g |
-| Saturated fat | 2.36 g |
-| Carbohydrate | 4.8 g |
-| Sugars | 4.8 g |
+| Fat | 4.4 g |
 | Fibre | 0 g |
-| Sodium | 55 mg |
-| Calcium | 110 mg |
-| Iron | 0.23 mg |
+| Salt | 0.12 g |
+| Calcium | 120 mg |
+| Iron | 0.048 mg |
 | Magnesium | 11 mg |
-| Potassium | 140 mg |
-| Zinc | 0.4 mg |
-| Iodine | 31 µg |
-| Selenium | 1 µg |
-| Vitamin A | 59 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.08 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.18 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | 0.2 µg |
+| Potassium | 153 mg |
+| Zinc | 0.37 mg |
+| Iodine | 9.5 µg |
+| Selenium | 2.21 µg |
+| Vitamin A | 38.4 µg |
+| Vitamin B1 (thiamin) | 0.038 mg |
+| Vitamin B2 (riboflavin) | 0.17 mg |
+| Vitamin B3 (niacin) | 0.088 mg |
+| Vitamin B6 | 0.045 mg |
+| Folate (vitamin B11) | 5.29 µg |
+| Vitamin B12 | 0.39 µg |
+| Vitamin C | 1.38 mg |
+| Vitamin D | 0.06 µg |
+| Vitamin E | 0.093 mg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-320. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19010. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.5 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Milk, whole"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (30)
 

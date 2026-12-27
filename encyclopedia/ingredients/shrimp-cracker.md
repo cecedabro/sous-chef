@@ -29,6 +29,7 @@ Prawn crackers (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 508 kcal |
 | Protein | 3.1 g |
 | Fat | 26.6 g |
 | Saturated fat | 2.4 g |
@@ -44,16 +45,22 @@ Prawn crackers (as-sold; same food).
 | Iodine | 194 µg |
 | Selenium | below 3 µg |
 | Vitamin A | 3.08 µg |
+| Vitamin B1 (thiamin) | below 0.05 mg |
+| Vitamin B2 (riboflavin) | below 0.05 mg |
+| Vitamin B3 (niacin) | below 0.05 mg |
+| Vitamin B6 | below 0.05 mg |
+| Folate (vitamin B11) | 5.1 µg |
+| Vitamin B12 | 0.22 µg |
 | Vitamin D | below 0.2 µg |
 | Vitamin E | 5.8 mg |
-| Vitamin B1 | below 0.05 mg |
-| Vitamin B2 | below 0.05 mg |
-| Vitamin B3 | below 0.05 mg |
-| Vitamin B6 | below 0.05 mg |
-| Folate (B9) | 5.1 µg |
-| Vitamin B12 | 0.22 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 38104. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Prawn crackers"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

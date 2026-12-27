@@ -22,9 +22,21 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[gruyère](../ingredients/gruyere.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 
+## Choosing and keeping
+
+Generally, inexpensive kirsch will not be of very good quality, and it's best to ask at a dedicated liquor store.
+
+As a distilled spirit, kirsch has quite a long shelf life of several years without much of a loss in quality. Keep at cool room temperature in a dark place.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Kirsch), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
+
+## The same in other databases
+
+[Britannica topic/kirsch](https://www.britannica.com/topic/kirsch)
 
 ## Recipes (5)
 

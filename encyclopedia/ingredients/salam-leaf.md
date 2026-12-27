@@ -14,6 +14,10 @@ Aromatic leaf of Syzygium polyanthum. [Nederlands](https://nl.wikipedia.org/wiki
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[FoodOn 00003806](http://purl.obolibrary.org/obo/FOODON_00003806)
+
 ## Recipes (3)
 
 - [Sayur Asem (Indonesian Tamarind Vegetable Soup)](../../catalogue/recipes/s/sayur-asem-indonesian-tamarind-vegetable-soup.md)

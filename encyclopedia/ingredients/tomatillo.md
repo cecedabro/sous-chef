@@ -6,6 +6,10 @@
 
 Species of plant. Latin: *Physalis philadelphica*. [Wikipedia](https://en.wikipedia.org/wiki/Tomatillo) · [Nederlands](https://nl.wikipedia.org/wiki/Tomatillo) · [Wikidata Q622525](https://www.wikidata.org/wiki/Q622525)
 
+## What it weighs
+
+piece medium: about 34 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomatillos, raw"); decilitre chopped: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomatillos, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -25,9 +29,51 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[guajillo chile](../ingredients/guajillo-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[chipotle](../ingredients/chipotle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 
+## Choosing and keeping
+
+The condition of the husk is often a good indicator when selecting tomatillos. If the husk is dry or shriveled then the fruit is probably not in good condition. Select tomatillos that have an intact, tight-fitting, light brown husk. If you peel back a small part of the husk (rather rude before purchase), the fruit should be firm and free of blemishes.
+
+Canned tomatillos are available at specialty markets and are often used when making sauces. Tomatillos are available year round in supermarkets and specialty markets. Domestically grown tomatillos are available from May through November.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Tomatillo), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Tomatillos, raw (raw; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 32 kcal |
+| Protein | 0.96 g |
+| Fat | 1.02 g |
+| Saturated fat | 0.139 g |
+| Carbohydrate | below 3.94 g |
+| Sugars | 3.93 g |
+| Fibre | 1.9 g |
+| Salt | below 0.0025 g |
+| Calcium | 7 mg |
+| Iron | 0.62 mg |
+| Magnesium | 20 mg |
+| Potassium | 268 mg |
+| Zinc | 0.22 mg |
+| Selenium | 0.5 µg |
+| Vitamin A | below 11.3 µg |
+| Vitamin B1 (thiamin) | 0.044 mg |
+| Vitamin B2 (riboflavin) | 0.035 mg |
+| Vitamin B3 (niacin) | 1.85 mg |
+| Vitamin B6 | 0.056 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 11.7 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.38 mg |
+| Vitamin K1 | 10.1 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168566. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica plant/tomatillo](https://www.britannica.com/plant/tomatillo) · [GBIF 8969026](https://www.gbif.org/species/8969026) · [NCBI taxonomy 304130](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=304130) · [World Flora Online wfo-0001024903](https://www.worldfloraonline.org/taxon/wfo-0001024903)
 
 ## Recipes (3)
 

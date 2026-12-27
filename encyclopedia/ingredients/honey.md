@@ -8,7 +8,7 @@ Sweet food made by bees mostly using nectar from flowers. [Wikipedia](https://en
 
 ## What it weighs
 
-tablespoon: about 22 g, teaspoon: about 11 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Honey".
+tablespoon: about 22 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Honey"); teaspoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Honey"); decilitre: about 143.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Honey").
 
 ## Diet
 
@@ -53,6 +53,12 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chile Lime Marinade](../mixes/c-chile-lime-marinade.md), [Honey Apple Marinade](../mixes/h-honey-apple-marinade.md), [Honey Bourbon Marinade](../mixes/h-honey-bourbon-marinade.md), [Smoky Chipotle Marinade](../mixes/s-smoky-chipotle-marinade.md)
 
+## Choosing and keeping
+
+When choosing honey, make sure to select a variety appropriate for your needs. For things like baking, where delicate and specialty flavors may be lost to heat or dilution, it's best to use baker's honey or a generic clover or wildflower honey. Make sure to taste new honeys before use so you get a good idea of their flavor and textural profile. Be on the lookout for fraudulent or adulterated honeys, which may have things like other invert sugar syrups added.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Honey), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [japanese](../cuisines/japanese.md): in 4 of 38 recipes
@@ -64,6 +70,7 @@ Honey (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 331 kcal |
 | Protein | 0.65 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -79,17 +86,28 @@ Honey (as-sold; same food).
 | Iodine | 0.67 µg |
 | Selenium | below 10 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.038 mg |
+| Vitamin B3 (niacin) | 0.12 mg |
+| Vitamin B6 | 0.024 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0.5 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0.5 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0.038 mg |
-| Vitamin B3 | 0.12 mg |
-| Vitamin B6 | 0.024 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31008. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.4 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Honey"
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Honey"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_3652](http://aims.fao.org/aos/agrovoc/c_3652) · [Britannica topic/honey](https://www.britannica.com/topic/honey)
 
 ## Recipes (138)
 

@@ -8,7 +8,7 @@ Species of plant. Latin: *Pistacia vera*. [Wikipedia](https://en.wikipedia.org/w
 
 ## What it weighs
 
-decilitre: about 50 g, piece: about 1 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pistachio nuts".
+decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pistachio nuts"); piece: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pistachio nuts").
 
 ## Diet
 
@@ -48,35 +48,47 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Pistachio nut, grilled, no added salt (as-sold; same food).
+Nuts, pistachio nuts, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 18.4 g |
-| Fat | 51.6 g |
-| Saturated fat | 6.45 g |
-| Carbohydrate | 14.9 g |
-| Sugars | 7.75 g |
-| Fibre | 10.2 g |
-| Salt | 0.012 g |
-| Calcium | 107 mg |
-| Iron | 4.03 mg |
-| Magnesium | 102 mg |
-| Potassium | 1010 mg |
-| Zinc | 2.34 mg |
-| Selenium | 4.7 µg |
-| Vitamin A | 13 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 2.42 mg |
-| Vitamin K1 | 13.2 µg |
-| Vitamin C | 3 mg |
-| Vitamin B1 | 0.7 mg |
-| Vitamin B2 | 0.23 mg |
-| Vitamin B3 | 1.37 mg |
-| Vitamin B6 | 1.12 mg |
+| Energy | 560 kcal |
+| Protein | 20.16 g |
+| Fat | 45.32 g |
+| Saturated fat | 5.907 g |
+| Carbohydrate | below 16.57 g |
+| Sugars | 7.66 g |
+| Fibre | 10.6 g |
+| Salt | below 0.0025 g |
+| Calcium | 105 mg |
+| Iron | 3.92 mg |
+| Magnesium | 121 mg |
+| Potassium | 1025 mg |
+| Zinc | 2.2 mg |
+| Selenium | 7 µg |
+| Vitamin A | below 51.7 µg |
+| Vitamin B1 (thiamin) | 0.87 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 1.3 mg |
+| Vitamin B6 | 1.7 mg |
+| Folate (vitamin B11) | 51 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 5.6 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 2.86 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15044. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170184. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.2 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Pistachio nuts, unsalted"
+- 7.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pistachio nut, grilled"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/pistachio-plant](https://www.britannica.com/plant/pistachio-plant) · [GBIF 3190585](https://www.gbif.org/species/3190585) · [NCBI taxonomy 55513](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=55513) · [World Flora Online wfo-0000393766](https://www.worldfloraonline.org/taxon/wfo-0000393766)
 
 ## Recipes (18)
 

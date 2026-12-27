@@ -6,6 +6,10 @@
 
 Food additive. [Wikipedia](https://en.wikipedia.org/wiki/Barley_malt_syrup) · [Nederlands](https://nl.wikipedia.org/wiki/Gerstemoutextract) · [Wikidata Q3485291](https://www.wikidata.org/wiki/Q3485291)
 
+## What it weighs
+
+decilitre: about 140.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Syrups, malt").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -23,7 +27,33 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Syrups, malt (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 318 kcal |
+| Protein | 6.2 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | below 71.3 g |
+| Sugars | 71.3 g |
+| Fibre | 0 g |
+| Salt | below 0.0875 g |
+| Calcium | 61 mg |
+| Iron | 0.96 mg |
+| Magnesium | 72 mg |
+| Potassium | 320 mg |
+| Zinc | 0.14 mg |
+| Selenium | 12.3 µg |
+| Vitamin B1 (thiamin) | 0.011 mg |
+| Vitamin B2 (riboflavin) | 0.393 mg |
+| Vitamin B3 (niacin) | 8.12 mg |
+| Vitamin B6 | 0.5 mg |
+| Folate (vitamin B11) | 12 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169660. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

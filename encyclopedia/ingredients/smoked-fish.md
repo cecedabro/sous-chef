@@ -25,7 +25,37 @@ Fish preserved by smoking. [Wikipedia](https://en.wikipedia.org/wiki/Smoked_fish
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Fish smoked (smoked; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 226 kcal |
+| Protein | 21.7 g |
+| Fat | 15.5 g |
+| Saturated fat | 2.3 g |
+| Carbohydrate | 0.1 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | 1.6 g |
+| Calcium | 12 mg |
+| Iron | 0.3 mg |
+| Magnesium | 26 mg |
+| Potassium | 337 mg |
+| Zinc | 0.4 mg |
+| Iodine | 19.8 µg |
+| Selenium | 22 µg |
+| Vitamin A | 14 µg |
+| Vitamin B1 (thiamin) | 0.25 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 8.46 mg |
+| Vitamin B6 | 0.52 mg |
+| Folate (vitamin B11) | 8.8 µg |
+| Vitamin B12 | 5.57 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 8.61 µg |
+| Vitamin E | 4.8 mg |
+
+Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 1340. A nutrient that is not listed is not known.
 
 ## Recipes (9)
 

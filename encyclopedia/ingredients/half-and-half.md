@@ -6,6 +6,10 @@
 
 Name of various beverages and foods made of an equal-parts mixture of two substances, including dairy products, alcoholic beverages, and soft drinks. [Wikipedia](https://en.wikipedia.org/wiki/Half_and_half) · [Wikidata Q5641788](https://www.wikidata.org/wiki/Q5641788)
 
+## What it weighs
+
+decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cream, fluid, half and half").
+
 ## Diet
 
 vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -25,7 +29,37 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Cream, fluid, half and half (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 131 kcal |
+| Protein | 3.13 g |
+| Fat | 11.5 g |
+| Saturated fat | 7.032 g |
+| Carbohydrate | below 4.3 g |
+| Sugars | 4.13 g |
+| Fibre | 0 g |
+| Salt | below 0.1525 g |
+| Calcium | 107 mg |
+| Iron | 0.05 mg |
+| Magnesium | 10 mg |
+| Potassium | 132 mg |
+| Zinc | 0.39 mg |
+| Selenium | 3.2 µg |
+| Vitamin A | below 98.7 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.194 mg |
+| Vitamin B3 (niacin) | 0.109 mg |
+| Vitamin B6 | 0.05 mg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 0.19 µg |
+| Vitamin C | 0.9 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.25 mg |
+| Vitamin K1 | 1.3 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171255. A nutrient that is not listed is not known.
 
 ## Recipes (9)
 

@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-piece: about 18 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Breakfast cereal, wheat, Weetabix".
+piece: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Breakfast cereal, wheat, Weetabix").
 
 ## Safety
 
@@ -16,6 +16,7 @@ Breakfast cereal, wheat, Weetabix (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 358 kcal |
 | Protein | 11.3 g |
 | Fat | 2.5 g |
 | Saturated fat | 0.3 g |
@@ -31,15 +32,15 @@ Breakfast cereal, wheat, Weetabix (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 3 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 7.5 mg |
+| Vitamin B6 | 0.33 mg |
+| Folate (vitamin B11) | 35 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.8 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.01 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 7.5 mg |
-| Vitamin B6 | 0.33 mg |
-| Folate (B9) | 35 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.244. A nutrient that is not listed is not known.
 

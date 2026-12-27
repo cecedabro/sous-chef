@@ -6,6 +6,10 @@
 
 Outer husk of oat grain. [Wikidata Q15818990](https://www.wikidata.org/wiki/Q15818990)
 
+## What it weighs
+
+decilitre: about 39.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Oat bran, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -31,35 +35,42 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Oat bran (as-sold; same food).
+Oat bran, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 16.8 g |
-| Fat | 6.52 g |
-| Saturated fat | 1.16 g |
-| Carbohydrate | 50.6 g |
-| Sugars | 2.23 g |
-| Fibre | 16.7 g |
-| Salt | 0.016 g |
+| Energy | 371 kcal |
+| Protein | 18.5 g |
+| Fat | 7 g |
+| Saturated fat | 1.3 g |
+| Carbohydrate | 50.8 g |
+| Sugars | 1.5 g |
+| Fibre | 15.4 g |
+| Salt | 0 g |
 | Calcium | 58 mg |
-| Iron | 5.41 mg |
-| Magnesium | 235 mg |
-| Potassium | 566 mg |
-| Zinc | 3.11 mg |
-| Selenium | 45.2 µg |
+| Iron | 5.4 mg |
+| Magnesium | 240 mg |
+| Potassium | 570 mg |
+| Zinc | 3.1 mg |
+| Iodine | 0.8 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.85 mg |
+| Vitamin B2 (riboflavin) | 0.22 mg |
+| Vitamin B3 (niacin) | 0.93 mg |
+| Vitamin B6 | 0.36 mg |
+| Folate (vitamin B11) | 52 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.01 mg |
-| Vitamin K1 | 3.2 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 1.17 mg |
-| Vitamin B2 | 0.22 mg |
-| Vitamin B3 | 0.93 mg |
-| Vitamin B6 | 0.17 mg |
-| Vitamin B12 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9640. A nutrient that is not listed is not known.
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 769. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Oat bran"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

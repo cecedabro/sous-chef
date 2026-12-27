@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-piece: about 105 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Lamb, chops, raw".
+piece: about 105 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lamb, chops, raw").
 
 ## Safety
 
@@ -17,6 +17,7 @@ Lamb, cutlet, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 333 kcal |
 | Protein | 15.4 g |
 | Fat | 30.1 g |
 | Saturated fat | 14 g |
@@ -32,18 +33,24 @@ Lamb, cutlet, raw (raw; same food).
 | Iodine | 2.97 µg |
 | Selenium | 2.7 µg |
 | Vitamin A | 45 µg |
+| Vitamin B1 (thiamin) | 0.15 mg |
+| Vitamin B2 (riboflavin) | 0.21 mg |
+| Vitamin B3 (niacin) | 4.3 mg |
+| Vitamin B6 | 0.32 mg |
+| Folate (vitamin B11) | 6.8 µg |
+| Vitamin B12 | 1.2 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0.43 µg |
 | Vitamin E | 0.7 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.15 mg |
-| Vitamin B2 | 0.21 mg |
-| Vitamin B3 | 4.3 mg |
-| Vitamin B6 | 0.32 mg |
-| Folate (B9) | 6.8 µg |
-| Vitamin B12 | 1.2 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 21500. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 41.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Lamb, cutlet, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

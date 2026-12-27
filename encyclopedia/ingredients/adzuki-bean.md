@@ -8,7 +8,7 @@ Species of plant. Latin: *Vigna angularis*. [Wikipedia](https://en.wikipedia.org
 
 ## What it weighs
 
-decilitre: about 85 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Adzuki beans, uncooked".
+decilitre: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Adzuki beans, uncooked").
 
 ## Diet
 
@@ -28,6 +28,7 @@ Adzuki beans, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 310 kcal |
 | Protein | 19.9 g |
 | Fat | 0.5 g |
 | Saturated fat | 0.2 g |
@@ -42,16 +43,20 @@ Adzuki beans, uncooked (raw; same food).
 | Zinc | 5 mg |
 | Selenium | 3 µg |
 | Vitamin A | 2 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.46 mg |
-| Vitamin B2 | 0.22 mg |
-| Vitamin B3 | 2.6 mg |
+| Vitamin B1 (thiamin) | 0.46 mg |
+| Vitamin B2 (riboflavin) | 0.22 mg |
+| Vitamin B3 (niacin) | 2.6 mg |
 | Vitamin B6 | 0.35 mg |
-| Folate (B9) | 622 µg |
+| Folate (vitamin B11) | 622 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.178. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[AGROVOC c_8632](http://aims.fao.org/aos/agrovoc/c_8632) · [Britannica topic/adzuki-bean](https://www.britannica.com/topic/adzuki-bean) · [GBIF 2982508](https://www.gbif.org/species/2982508) · [NCBI taxonomy 3914](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3914) · [World Flora Online wfo-0000187878](https://www.worldfloraonline.org/taxon/wfo-0000187878)
 
 ## Recipes (2)
 

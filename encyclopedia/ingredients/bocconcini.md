@@ -18,36 +18,36 @@
 
 ## Nutrition per 100 g
 
-Cheese, Mozzarella, fresh (raw; borrowed from mozzarella).
+Mozzarella (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 18.6 g |
-| Fat | 20.3 g |
-| Saturated fat | 13.75 g |
-| Carbohydrate | trace |
-| Sugars | trace |
+| Energy | 256 kcal |
+| Protein | 19.5 g |
+| Fat | 19.5 g |
+| Saturated fat | 11.4 g |
+| Carbohydrate | 0.7 g |
+| Sugars | 0.7 g |
 | Fibre | 0 g |
-| Sodium | 395 mg |
-| Calcium | 362 mg |
-| Iron | trace |
-| Magnesium | 15 mg |
-| Potassium | 51 mg |
-| Zinc | 2.7 mg |
-| Iodine | 18 µg |
-| Selenium | 6 µg |
-| Vitamin A | 283 µg |
-| Vitamin D | 0.2 µg |
-| Vitamin E | 0.31 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.4 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.1 mg |
-| Folate (B9) | 20 µg |
-| Vitamin B12 | 1.7 µg |
+| Salt | 0.4 g |
+| Calcium | 340 mg |
+| Iron | 0.1 mg |
+| Magnesium | 10 mg |
+| Potassium | 8 mg |
+| Zinc | 2.6 mg |
+| Iodine | 4.8 µg |
+| Vitamin A | 205 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.27 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 16 µg |
+| Vitamin B12 | 1.4 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.3 µg |
+| Vitamin E | 0.39 mg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-360. A nutrient that is not listed is not known.
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 82. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

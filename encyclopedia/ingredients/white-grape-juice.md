@@ -6,6 +6,10 @@
 
 Grape juice. [Wikidata Q128305959](https://www.wikidata.org/wiki/Q128305959)
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Grape juice").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -23,6 +27,7 @@ Grape juice (as-sold; borrowed from grape juice).
 
 | What | Amount |
 |---|---|
+| Energy | 66 kcal |
 | Protein | 0.3 g |
 | Fat | 0.1 g |
 | Saturated fat | 0 g |
@@ -38,15 +43,15 @@ Grape juice (as-sold; borrowed from grape juice).
 | Iodine | 0.1 µg |
 | Selenium | 1 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.728. A nutrient that is not listed is not known.
 

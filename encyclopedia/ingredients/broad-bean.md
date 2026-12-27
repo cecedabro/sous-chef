@@ -30,12 +30,21 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Doubanjiang](../mixes/w-doubanjiang.md), [Mitmita](../mixes/w-mitmita.md)
 
+## Season
+
+Broad bean plants started under glass or over-wintered in a protected location are ready for harvest in mid-spring. For normal crops the season starts at the end of spring and lasts through the summer. As the season progresses the beans grow larger and tougher and become encased in a thick outer skin, which is usually removed before cooking.
+
+Out of season, green broad beans are usually available jarred, canned, or frozen.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fava_Bean), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Broad beans, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 316 kcal |
 | Protein | 25 g |
 | Fat | 1.7 g |
 | Saturated fat | 0.2 g |
@@ -50,17 +59,27 @@ Broad beans, uncooked (raw; same food).
 | Zinc | 2.8 mg |
 | Selenium | 2 µg |
 | Vitamin A | 70 µg |
+| Vitamin B1 (thiamin) | 0.5 mg |
+| Vitamin B2 (riboflavin) | 0.3 mg |
+| Vitamin B3 (niacin) | 2.5 mg |
+| Vitamin B6 | 0.56 mg |
+| Folate (vitamin B11) | 423 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.3 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.5 mg |
-| Vitamin B2 | 0.3 mg |
-| Vitamin B3 | 2.5 mg |
-| Vitamin B6 | 0.56 mg |
-| Folate (B9) | 423 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.180. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Broad bean, cooked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_10722](http://aims.fao.org/aos/agrovoc/c_10722) · [Britannica plant/broad-bean](https://www.britannica.com/plant/broad-bean) · [GBIF 2974832](https://www.gbif.org/species/2974832) · [NCBI taxonomy 3906](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3906) · [World Flora Online wfo-0000212739](https://www.worldfloraonline.org/taxon/wfo-0000212739)
 
 ## Recipes (5)
 

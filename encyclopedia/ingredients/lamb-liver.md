@@ -17,6 +17,7 @@ Liver, lamb, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 137 kcal |
 | Protein | 21.8 g |
 | Fat | 5.45 g |
 | Saturated fat | 1.45 g |
@@ -32,18 +33,24 @@ Liver, lamb, raw (raw; same food).
 | Iodine | 4 µg |
 | Selenium | 48.7 µg |
 | Vitamin A | 441 µg |
+| Vitamin B1 (thiamin) | 0.34 mg |
+| Vitamin B2 (riboflavin) | 3.63 mg |
+| Vitamin B3 (niacin) | 18 mg |
+| Vitamin B6 | 0.37 mg |
+| Folate (vitamin B11) | 230 µg |
+| Vitamin B12 | 95.8 µg |
+| Vitamin C | 4 mg |
 | Vitamin D | 0.45 µg |
 | Vitamin E | 0.69 mg |
 | Vitamin K1 | 1 µg |
-| Vitamin C | 4 mg |
-| Vitamin B1 | 0.34 mg |
-| Vitamin B2 | 3.63 mg |
-| Vitamin B3 | 18 mg |
-| Vitamin B6 | 0.37 mg |
-| Folate (B9) | 230 µg |
-| Vitamin B12 | 95.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40102. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 21.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Liver, lamb, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

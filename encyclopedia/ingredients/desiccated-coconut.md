@@ -48,12 +48,13 @@ Coconut, desiccated (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 604 kcal |
 | Protein | 5.6 g |
 | Fat | 62 g |
 | Saturated fat | 53.4 g |
 | Carbohydrate | 6.4 g |
 | Sugars | 6.4 g |
-| Sodium | 28 mg |
+| Salt | below 0.07 g |
 | Calcium | 23 mg |
 | Iron | 3.6 mg |
 | Magnesium | 90 mg |
@@ -62,17 +63,23 @@ Coconut, desiccated (as-sold; same food).
 | Iodine | 3 µg |
 | Selenium | 12 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | 0.9 mg |
+| Vitamin B6 | 0.09 mg |
+| Folate (vitamin B11) | 9 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.26 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | 0.9 mg |
-| Vitamin B6 | 0.09 mg |
-| Folate (B9) | 9 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-873. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Coconut, kernel, dried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (33)
 

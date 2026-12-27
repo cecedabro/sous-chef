@@ -6,6 +6,10 @@
 
 Rice with the brownish hull not polished off as in white rice. [Wikipedia](https://en.wikipedia.org/wiki/Brown_rice) · [Nederlands](https://nl.wikipedia.org/wiki/Zilvervliesrijst) · [Wikidata Q1066624](https://www.wikidata.org/wiki/Q1066624)
 
+## What it weighs
+
+decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Rice, white, long-grain, regular, raw, unenriched").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -34,6 +38,7 @@ Rice, wholegrain, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 350 kcal |
 | Protein | 7.02 g |
 | Fat | 2.8 g |
 | Saturated fat | 0.56 g |
@@ -49,17 +54,28 @@ Rice, wholegrain, raw (raw; same food).
 | Iodine | below 10 µg |
 | Selenium | below 5 µg |
 | Vitamin A | 2.08 µg |
+| Vitamin B1 (thiamin) | 0.26 mg |
+| Vitamin B2 (riboflavin) | 0.05 mg |
+| Vitamin B3 (niacin) | below 0.05 mg |
+| Vitamin B6 | 0.09 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.2 mg |
 | Vitamin K1 | 1.9 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.26 mg |
-| Vitamin B2 | 0.05 mg |
-| Vitamin B3 | below 0.05 mg |
-| Vitamin B6 | 0.09 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9102. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.8 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Rice, brown"
+- 2.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Rice, brown, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_03eafe35](http://aims.fao.org/aos/agrovoc/c_03eafe35) · [Britannica plant/brown-rice](https://www.britannica.com/plant/brown-rice)
 
 ## Recipes (13)
 

@@ -21,6 +21,7 @@ Tongue, beef, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 195 kcal |
 | Protein | 16.8 g |
 | Fat | 13.8 g |
 | Saturated fat | 4.69 g |
@@ -36,18 +37,24 @@ Tongue, beef, raw (raw; same food).
 | Iodine | 2.15 µg |
 | Selenium | 11.9 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.34 mg |
+| Vitamin B3 (niacin) | 4.2 mg |
+| Vitamin B6 | 0.17 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 5.1 µg |
+| Vitamin C | 3.1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 3.1 mg |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B2 | 0.34 mg |
-| Vitamin B3 | 4.2 mg |
-| Vitamin B6 | 0.17 mg |
-| Folate (B9) | 7 µg |
-| Vitamin B12 | 5.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40202. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 22.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tongue, beef, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

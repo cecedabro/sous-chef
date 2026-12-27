@@ -16,6 +16,7 @@ Snow pea, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 43 kcal |
 | Protein | 2.8 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.039 g |
@@ -29,17 +30,27 @@ Snow pea, raw (raw; same food).
 | Potassium | 200 mg |
 | Zinc | 0.27 mg |
 | Vitamin A | 52.5 µg |
+| Vitamin B1 (thiamin) | 0.15 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 0.6 mg |
+| Vitamin B6 | 0.16 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 60 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.39 mg |
 | Vitamin K1 | 25 µg |
-| Vitamin C | 60 mg |
-| Vitamin B1 | 0.15 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 0.6 mg |
-| Vitamin B6 | 0.16 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20173. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Snow pea, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[GBIF 11380879](https://www.gbif.org/species/11380879) · [NCBI taxonomy 257612](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=257612) · [World Flora Online wfo-0001448541](https://www.worldfloraonline.org/taxon/wfo-0001448541)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

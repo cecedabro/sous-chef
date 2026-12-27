@@ -20,6 +20,7 @@ Cheese, Halloumi (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 290 kcal |
 | Protein | 22.3 g |
 | Fat | 21.9 g |
 | Saturated fat | 14.9 g |
@@ -35,15 +36,15 @@ Cheese, Halloumi (as-sold; same food).
 | Iodine | 34 µg |
 | Selenium | 10 µg |
 | Vitamin A | 192 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.25 mg |
+| Vitamin B3 (niacin) | 0.08 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | 0.6 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.2 µg |
 | Vitamin E | 0.5 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.25 mg |
-| Vitamin B3 | 0.08 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 2 µg |
-| Vitamin B12 | 0.6 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 01.270. A nutrient that is not listed is not known.
 

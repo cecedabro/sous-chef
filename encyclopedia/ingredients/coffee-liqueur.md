@@ -22,9 +22,45 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[ice cream](../ingredients/ice-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[chocolate milk](../ingredients/chocolate-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
+## Choosing and keeping
+
+Different brands of coffee liqueur will have slightly different flavor profiles, varying especially in the sweetness level. Choose the brand that will best complement your recipe.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Coffee_Liqueur), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Alcoholic beverage, liqueur, coffee, 53 proof (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 336 kcal |
+| Protein | 0.1 g |
+| Fat | 0.3 g |
+| Saturated fat | 0.106 g |
+| Carbohydrate | below 46.8 g |
+| Sugars | 38.3 g |
+| Fibre | 0 g |
+| Salt | below 0.02 g |
+| Calcium | 1 mg |
+| Iron | 0.06 mg |
+| Magnesium | 3 mg |
+| Potassium | 30 mg |
+| Zinc | 0.03 mg |
+| Selenium | 0.4 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.004 mg |
+| Vitamin B2 (riboflavin) | 0.012 mg |
+| Vitamin B3 (niacin) | 0.144 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 175097. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

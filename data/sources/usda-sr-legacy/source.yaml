@@ -1,0 +1,17 @@
+id: usda-sr-legacy
+name: USDA FoodData Central, SR Legacy 2018
+makers: U.S. Department of Agriculture, Agricultural Research Service
+url: https://fdc.nal.usda.gov/download-datasets/
+licence: CC0 1.0 (public domain)
+retrieved: 2026-12-27
+version: 2018-04
+kind: measured
+gives: Nutrition of 7,793 foods per 100 g, and what a cup or a piece weighs
+limits: >
+  American foods; flour, milk and bread there can have vitamins added that ours do not have. The last version of this table, nothing changes any more.
+  Only used where no European table has the food. It counts fibre as carbohydrate and measures vitamin A in another way; we recalculate both and mark that.
+  Never used for food safety.
+fetch:
+  - {file: sr-legacy-2018-04.zip, url: "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip"}
+files:
+  sr-legacy-2018-04.zip: b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0

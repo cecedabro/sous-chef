@@ -8,7 +8,7 @@ Common idea of a fish in the trout family. [Wikipedia](https://en.wikipedia.org/
 
 ## What it weighs
 
-fillet: about 125 g, piece: about 105 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Salmon, farmed, raw".
+fillet: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Salmon, farmed, raw").
 
 ## Diet
 
@@ -59,6 +59,7 @@ Salmon, raw, farmed (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 193 kcal |
 | Protein | 20.5 g |
 | Fat | 12.4 g |
 | Saturated fat | 2.15 g |
@@ -74,18 +75,29 @@ Salmon, raw, farmed (raw; same food).
 | Iodine | 8.21 µg |
 | Selenium | 16.5 µg |
 | Vitamin A | 4.27 µg |
+| Vitamin B1 (thiamin) | 0.21 mg |
+| Vitamin B2 (riboflavin) | 0.076 mg |
+| Vitamin B3 (niacin) | 8.25 mg |
+| Vitamin B6 | 0.58 mg |
+| Folate (vitamin B11) | 20.8 µg |
+| Vitamin B12 | 3.95 µg |
+| Vitamin C | 1.8 mg |
 | Vitamin D | 4.92 µg |
 | Vitamin E | 2.3 mg |
 | Vitamin K1 | 0.3 µg |
-| Vitamin C | 1.8 mg |
-| Vitamin B1 | 0.21 mg |
-| Vitamin B2 | 0.076 mg |
-| Vitamin B3 | 8.25 mg |
-| Vitamin B6 | 0.58 mg |
-| Folate (B9) | 20.8 µg |
-| Vitamin B12 | 3.95 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26036. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Salmon (aquaculture)"
+- 5.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Salmon, raw, farmed"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/salmon](https://www.britannica.com/animal/salmon)
 
 ## Recipes (23)
 

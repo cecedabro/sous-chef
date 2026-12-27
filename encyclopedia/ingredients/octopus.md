@@ -22,6 +22,7 @@ Octopus, common, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 60.1 kcal |
 | Protein | 12.9 g |
 | Fat | 0.5 g |
 | Saturated fat | 0.16 g |
@@ -37,18 +38,22 @@ Octopus, common, raw (raw; same food).
 | Iodine | 20.3 µg |
 | Selenium | 38 µg |
 | Vitamin A | 20 µg |
+| Vitamin B1 (thiamin) | 0.048 mg |
+| Vitamin B2 (riboflavin) | 0.059 mg |
+| Vitamin B3 (niacin) | 3.2 mg |
+| Vitamin B6 | 0.36 mg |
+| Folate (vitamin B11) | 14 µg |
+| Vitamin B12 | 15 µg |
+| Vitamin C | 5 mg |
 | Vitamin D | 0.5 µg |
 | Vitamin E | 1.65 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 5 mg |
-| Vitamin B1 | 0.048 mg |
-| Vitamin B2 | 0.059 mg |
-| Vitamin B3 | 3.2 mg |
-| Vitamin B6 | 0.36 mg |
-| Folate (B9) | 14 µg |
-| Vitamin B12 | 15 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10018. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/octopus-mollusk](https://www.britannica.com/animal/octopus-mollusk) · [GBIF 459](https://www.gbif.org/species/459) · [NCBI taxonomy 6638](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6638)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

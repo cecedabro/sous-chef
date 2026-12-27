@@ -35,6 +35,7 @@ Cider (average) (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 36.5 kcal |
 | Protein | 0.075 g |
 | Fat | below 0.18 g |
 | Saturated fat | 0 g |
@@ -53,6 +54,16 @@ Cider (average) (as-sold; same food).
 | Vitamin C | 9.97 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 5003. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cider, dry"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/hard-cider](https://www.britannica.com/topic/hard-cider)
 
 ## Recipes (7)
 

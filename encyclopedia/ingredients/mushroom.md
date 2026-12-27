@@ -6,6 +6,10 @@
 
 Spore-bearing fruiting body of a fungus. [Wikipedia](https://en.wikipedia.org/wiki/Mushroom) · [Nederlands](https://nl.wikipedia.org/wiki/Paddenstoel_%28schimmel%29) · [Wikidata Q83093](https://www.wikidata.org/wiki/Q83093)
 
+## What it weighs
+
+decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece large: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece medium: about 18 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); slice: about 6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw"); piece small: about 10 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mushrooms, white, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -61,6 +65,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Mirepoix](../mixes/w-mirepoix.md)
 
+## Choosing and keeping
+
+When purchasing wild mushrooms, you should be very confident in the expertise and trustworthiness of your vendor. When purchasing any mushrooms, it is ideal to source them where sold loose so you can examine them and pick the best specimens. Look for mushrooms without blemishes such as brown splotches and without any perceptible moistness. Make sure they are not insect-infested. Though the specific shelf lives of mushrooms will vary according to species, they are generally considered fairly perishable. Conditions of excess humidity will result in premature spoilage, so avoiding plastic and the refrigerator crisper drawer can extend shelf life. The general recommendation is to store them in paper bags in the fridge without allowing them to freeze. Mushrooms keep fairly well when dried and stored away from moisture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mushroom), CC BY-SA 4.0.
+
+## Season
+
+Cultivated mushrooms are generally available all year. Fresh wild mushrooms, however, tend to be very seasonal and not available outside of designated seasons.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mushroom), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [chinese](../cuisines/chinese.md): in 3 of 29 recipes
@@ -73,6 +89,7 @@ Mushroom, all types, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 24.3 kcal |
 | Protein | 2.42 g |
 | Fat | 0.34 g |
 | Saturated fat | 0.05 g |
@@ -88,17 +105,27 @@ Mushroom, all types, raw (raw; same food).
 | Iodine | 1.88 µg |
 | Selenium | below 2.78 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.081 mg |
+| Vitamin B2 (riboflavin) | 0.4 mg |
+| Vitamin B3 (niacin) | 3.61 mg |
+| Vitamin B6 | 0.1 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2.1 mg |
 | Vitamin D | 0.2 µg |
 | Vitamin E | 0.01 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 2.1 mg |
-| Vitamin B1 | 0.081 mg |
-| Vitamin B2 | 0.4 mg |
-| Vitamin B3 | 3.61 mg |
-| Vitamin B6 | 0.1 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20010. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.9 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Mushrooms"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica science/mushroom](https://www.britannica.com/science/mushroom)
 
 ## Recipes (72)
 

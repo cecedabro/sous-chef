@@ -38,6 +38,12 @@
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [ginger garlic paste](../ingredients/ginger-garlic-paste.md): 6 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [coriander seed](../ingredients/coriander-seed.md) + [ginger garlic paste](../ingredients/ginger-garlic-paste.md): 6 recipes
 
+## Choosing and keeping
+
+Depending on whether a preservative agent is used, ginger-garlic paste can keep for days to weeks in the refrigerator. For longer-term storage, it can be portioned out and frozen, where it will keep for many months.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ginger_Garlic_Paste), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 10 of 179 recipes

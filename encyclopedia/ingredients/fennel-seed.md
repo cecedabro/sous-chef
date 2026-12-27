@@ -6,6 +6,10 @@
 
 Fruit ("seed") of the fennel plant used as herb, spice, or medicine. [Wikidata Q27658833](https://www.wikidata.org/wiki/Q27658833)
 
+## What it weighs
+
+decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, fennel seed").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -55,6 +59,7 @@ Fennel seeds (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 327 kcal |
 | Protein | 15.8 g |
 | Fat | 14.9 g |
 | Saturated fat | 0.5 g |
@@ -68,15 +73,21 @@ Fennel seeds (as-sold; same food).
 | Potassium | 1694 mg |
 | Zinc | 3.7 mg |
 | Vitamin A | 14 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 21 mg |
-| Vitamin B1 | 0.41 mg |
-| Vitamin B2 | 0.35 mg |
-| Vitamin B3 | 6.1 mg |
+| Vitamin B1 (thiamin) | 0.41 mg |
+| Vitamin B2 (riboflavin) | 0.35 mg |
+| Vitamin B3 (niacin) | 6.1 mg |
 | Vitamin B6 | 0.47 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 21 mg |
+| Vitamin D | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.204. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Fennel, seed"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (11)
 

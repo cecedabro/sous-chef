@@ -24,5 +24,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 3029430](https://www.gbif.org/species/3029430) · [NCBI taxonomy 137456](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=137456) · [World Flora Online wfo-0001015888](https://www.worldfloraonline.org/taxon/wfo-0001015888)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

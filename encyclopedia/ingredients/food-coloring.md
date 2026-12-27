@@ -2,6 +2,10 @@
 
 *kleurstof*, baking and sweet. 
 
+## What it is
+
+Substance that imparts color when it is added to food or drink. [Wikipedia](https://en.wikipedia.org/wiki/Food_coloring) · [Nederlands](https://nl.wikipedia.org/wiki/Voedingskleurstof) · [Wikidata Q753009](https://www.wikidata.org/wiki/Q753009)
+
 ## Goes with
 
 - **[lime juice](../ingredients/lime-juice.md)**: 3 of our 16 recipes with food coloring have it, 10.1 times as often as by chance
@@ -18,9 +22,19 @@
 - **[egg white](../ingredients/egg-white.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[pectin](../ingredients/pectin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
+## Choosing and keeping
+
+Choose your food coloring based on your desired properties. If you're trying to achieve bright, stable colors, synthetics will likely be best. If you want more natural colors or don't mind some instability, natural colorings are a fine choice. If you will be incorporating it into an aqueous mixture like a beverage or sugar syrup, for example, choose a water-soluble variety. Avoid thin, watery colorings, which contain relatively little pigment.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Food_Coloring), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
+
+## The same in other databases
+
+[Britannica topic/food-coloring](https://www.britannica.com/topic/food-coloring)
 
 ## Recipes (16)
 

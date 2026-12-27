@@ -8,7 +8,7 @@ Oil extracted from the germ of corn (maize). [Wikipedia](https://en.wikipedia.or
 
 ## What it weighs
 
-tablespoon: about 10 g, decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Oil, corn".
+tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, corn"); decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, corn").
 
 ## Diet
 
@@ -28,6 +28,7 @@ Oil, corn (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 892 kcal |
 | Protein | 0.2 g |
 | Fat | 99 g |
 | Saturated fat | 12.2 g |
@@ -43,17 +44,21 @@ Oil, corn (as-sold; same food).
 | Iodine | 0.4 µg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 23.7 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 08.006. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/corn-oil](https://www.britannica.com/topic/corn-oil)
 
 ## Recipes (5)
 

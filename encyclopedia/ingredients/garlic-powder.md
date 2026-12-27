@@ -8,7 +8,7 @@ Type of spice. [Wikipedia](https://en.wikipedia.org/wiki/Garlic_powder) · [Wiki
 
 ## What it weighs
 
-teaspoon: about 4 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Garlic powder".
+teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Garlic powder"); decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, garlic powder").
 
 ## Diet
 
@@ -51,34 +51,43 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Garlic, dried, powder (dried; same food).
+Spices, garlic powder (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 16.6 g |
+| Energy | 331 kcal |
+| Protein | 16.55 g |
 | Fat | 0.73 g |
-| Saturated fat | 0.25 g |
-| Carbohydrate | 63.7 g |
+| Saturated fat | 0.249 g |
+| Carbohydrate | below 63.73 g |
 | Sugars | 2.43 g |
 | Fibre | 9 g |
-| Salt | 0.15 g |
+| Salt | below 0.15 g |
 | Calcium | 79 mg |
 | Iron | 5.65 mg |
 | Magnesium | 77 mg |
-| Potassium | 1190 mg |
+| Potassium | 1193 mg |
 | Zinc | 2.99 mg |
-| Vitamin A | 0 µg |
+| Selenium | 23.9 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.435 mg |
+| Vitamin B2 (riboflavin) | 0.141 mg |
+| Vitamin B3 (niacin) | 0.796 mg |
+| Vitamin B6 | 1.654 mg |
+| Folate (vitamin B11) | 47 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1.2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.67 mg |
 | Vitamin K1 | 0.4 µg |
-| Vitamin C | 1.2 mg |
-| Vitamin B1 | 0.44 mg |
-| Vitamin B2 | 0.14 mg |
-| Vitamin B3 | 0.8 mg |
-| Vitamin B6 | 1.65 mg |
-| Vitamin B12 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11023. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171325. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Garlic, powder, dried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (112)
 

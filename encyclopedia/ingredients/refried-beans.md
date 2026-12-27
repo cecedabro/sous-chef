@@ -31,7 +31,37 @@ Mexican dish. [Wikipedia](https://en.wikipedia.org/wiki/Refried_beans) · [Wikid
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Refried beans, canned, traditional style (tinned; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 90 kcal |
+| Protein | 4.98 g |
+| Fat | 2.01 g |
+| Saturated fat | 0.631 g |
+| Carbohydrate | below 9.85 g |
+| Sugars | 0.54 g |
+| Fibre | 3.7 g |
+| Salt | below 0.925 g |
+| Calcium | 29 mg |
+| Iron | 1.44 mg |
+| Magnesium | 35 mg |
+| Potassium | 319 mg |
+| Zinc | 0.58 mg |
+| Selenium | 5.8 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.076 mg |
+| Vitamin B2 (riboflavin) | 0.079 mg |
+| Vitamin B3 (niacin) | 0.367 mg |
+| Vitamin B6 | 0.103 mg |
+| Folate (vitamin B11) | 11 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 6 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.09 mg |
+| Vitamin K1 | 2.1 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172438. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

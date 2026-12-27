@@ -8,7 +8,7 @@ Dairy product. [Wikipedia](https://en.wikipedia.org/wiki/Crème_fraîche) · [Ne
 
 ## What it weighs
 
-tablespoon: about 18 g, decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cream, sour, 35 % fat, Crème Fraîche".
+tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cream, sour, 35 % fat, Crème Fraîche"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cream, sour, 35 % fat, Crème Fraîche").
 
 ## Diet
 
@@ -39,12 +39,26 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 - **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[smoked trout](../ingredients/smoked-trout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
+## Choosing and keeping
+
+Crème fraîche is perishable and must be kept in the fridge to prevent it from over souring and eventually spoiling. Discard if you see any mold or pink patches growing on it.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cr%C3%A8me_Fraiche), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[buttermilk](../ingredients/buttermilk.md)**: "If you can't get your hands on crème fraîche, you can make it yourself by mixing cultured buttermilk into heavy cream (about 5–20% buttermilk by volume) and letting it sit at room temperature (~70°F/22°C) for 12–36 hours until soured and thickened to your preference." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cr%C3%A8me_Fraiche))
+- **[heavy cream](../ingredients/heavy-cream.md)**: "If you can't get your hands on crème fraîche, you can make it yourself by mixing cultured buttermilk into heavy cream (about 5–20% buttermilk by volume) and letting it sit at room temperature (~70°F/22°C) for 12–36 hours until soured and thickened to your preference." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cr%C3%A8me_Fraiche))
+- **[sour cream](../ingredients/sour-cream.md)**: "Sour cream also makes a reasonable substitute, though you should note that the fat and moisture contents can differ between sour cream and crème fraîche." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cr%C3%A8me_Fraiche))
+- **[shortening](../ingredients/shortening.md)**: "Sour cream also makes a reasonable substitute, though you should note that the fat and moisture contents can differ between sour cream and crème fraîche." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cr%C3%A8me_Fraiche))
+
 ## Nutrition per 100 g
 
 Cream, sour, 35 % fat, Crème Fraîche (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 335 kcal |
 | Protein | 2 g |
 | Fat | 35 g |
 | Saturated fat | 22.2 g |
@@ -60,17 +74,21 @@ Cream, sour, 35 % fat, Crème Fraîche (as-sold; same food).
 | Iodine | 17 µg |
 | Selenium | 1 µg |
 | Vitamin A | 522 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 0.2 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.2 µg |
 | Vitamin E | 0.8 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0.02 mg |
-| Folate (B9) | 4 µg |
-| Vitamin B12 | 0.2 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 01.089. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/creme-fraiche-food](https://www.britannica.com/topic/creme-fraiche-food)
 
 ## Recipes (11)
 

@@ -16,9 +16,19 @@ Species of plant. Latin: *Eryngium foetidum*. [Wikipedia](https://en.wikipedia.o
 
 [Sofrito](../mixes/w-sofrito.md)
 
+## Choosing and keeping
+
+Like other leafy greens, culantro should be stored in the fridge, wrapped in paper towels inside an airtight container. They will keep like this for a week or so.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Culantro), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
+
+## The same in other databases
+
+[GBIF 3034425](https://www.gbif.org/species/3034425) · [NCBI taxonomy 477864](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=477864) · [World Flora Online wfo-0000677912](https://www.worldfloraonline.org/taxon/wfo-0000677912)
 
 ## Recipes (4)
 

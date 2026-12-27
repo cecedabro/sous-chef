@@ -6,6 +6,10 @@
 
 Mexican variety of chili pepper. Latin: *Capsicum annuum ‘Serrano pepero ’*. [Wikipedia](https://en.wikipedia.org/wiki/Serrano_pepper) · [Nederlands](https://nl.wikipedia.org/wiki/Serranopeper) · [Wikidata Q617583](https://www.wikidata.org/wiki/Q617583)
 
+## What it weighs
+
+decilitre chopped: about 44.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, serrano, raw"); piece: about 6.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, serrano, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -36,34 +40,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Chili pepper, raw (raw; borrowed from chili pepper).
+Peppers, serrano, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.87 g |
+| Energy | 32 kcal |
+| Protein | 1.74 g |
 | Fat | 0.44 g |
-| Saturated fat | 0.042 g |
-| Carbohydrate | 5.75 g |
-| Sugars | 4.01 g |
-| Fibre | 1.5 g |
-| Salt | 0.023 g |
-| Calcium | 14 mg |
-| Iron | 1.03 mg |
-| Magnesium | 23 mg |
-| Potassium | 322 mg |
+| Saturated fat | 0.059 g |
+| Carbohydrate | below 3 g |
+| Sugars | 3.83 g |
+| Fibre | 3.7 g |
+| Salt | below 0.025 g |
+| Calcium | 11 mg |
+| Iron | 0.86 mg |
+| Magnesium | 22 mg |
+| Potassium | 305 mg |
 | Zinc | 0.26 mg |
-| Vitamin A | 44.5 µg |
+| Selenium | 0.4 µg |
+| Vitamin A | below 93.8 µg |
+| Vitamin B1 (thiamin) | 0.054 mg |
+| Vitamin B2 (riboflavin) | 0.081 mg |
+| Vitamin B3 (niacin) | 1.537 mg |
+| Vitamin B6 | 0.505 mg |
+| Folate (vitamin B11) | 23 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 44.9 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.69 mg |
-| Vitamin K1 | 14 µg |
-| Vitamin C | 144 mg |
-| Vitamin B1 | 0.072 mg |
-| Vitamin B2 | 0.086 mg |
-| Vitamin B3 | 1.24 mg |
-| Vitamin B6 | 0.51 mg |
-| Vitamin B12 | 0 µg |
+| Vitamin K1 | 11.8 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169395. A nutrient that is not listed is not known.
 
 ## Recipes (9)
 

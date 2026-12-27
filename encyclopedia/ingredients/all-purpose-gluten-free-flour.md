@@ -14,6 +14,12 @@
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[sorghum flour](../ingredients/sorghum-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Choosing and keeping
+
+Both individual gluten-free flours and mixed blends can be purchased. Some stores sell pre-made "all-purpose" or "cup-for-cup" flour blends—these are convenient but will not produce good results in all recipes. They typically work best in certain specific applications (e.g. only in cookies or only in bread, etc) and in recipes specifically designed for them. When purchasing flours, try to find the most finely-ground ones possible in order to reduce grittiness in the final product. Additionally, make sure the flours are specifically labeled as gluten-free if contamination is a concern—traces of gluten can sometimes make their way in due to shared processing equipment.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Gluten-Free_Flour), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.

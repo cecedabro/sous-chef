@@ -17,6 +17,7 @@ Roe deer, meat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 95 kcal |
 | Protein | 21 g |
 | Fat | 1.2 g |
 | Saturated fat | 0.6 g |
@@ -32,17 +33,21 @@ Roe deer, meat, raw (raw; same food).
 | Iodine | 4 µg |
 | Selenium | 4 µg |
 | Vitamin A | 8 µg |
+| Vitamin B1 (thiamin) | 0.23 mg |
+| Vitamin B2 (riboflavin) | 0.48 mg |
+| Vitamin B3 (niacin) | 6.3 mg |
+| Vitamin B6 | 0.44 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 6.3 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.4 µg |
 | Vitamin E | 0.8 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.23 mg |
-| Vitamin B2 | 0.48 mg |
-| Vitamin B3 | 6.3 mg |
-| Vitamin B6 | 0.44 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 6.3 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.362. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/European-roe-deer](https://www.britannica.com/animal/European-roe-deer) · [GBIF 5220126](https://www.gbif.org/species/5220126) · [NCBI taxonomy 9858](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9858)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

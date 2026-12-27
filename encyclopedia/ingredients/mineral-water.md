@@ -20,13 +20,14 @@ Spring water, bottled (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 0 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Sodium | 2.17 mg |
+| Salt | below 0.0054 g |
 | Calcium | 16.9 mg |
 | Iron | 0.023 mg |
 | Magnesium | 1.81 mg |
@@ -35,6 +36,17 @@ Spring water, bottled (as-sold; same food).
 | Selenium | below 10 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18430. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.1 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Mineral water"
+- 0.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Water, bottled"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica science/mineral-water](https://www.britannica.com/science/mineral-water)
 
 ## Recipes (4)
 

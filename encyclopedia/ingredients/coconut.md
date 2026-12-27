@@ -8,7 +8,7 @@ Fruit of the coconut palm used as food and raw material. [Wikipedia](https://en.
 
 ## What it weighs
 
-piece: about 270 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Coconut, raw".
+piece: about 270 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Coconut, raw").
 
 ## Diet
 
@@ -49,6 +49,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Kala masala](../mixes/w-kala-masala.md), [Sambal](../mixes/w-sambal.md)
 
+## Choosing and keeping
+
+When choosing coconuts, you'll want to give them a shake to make sure they still contain liquid—if they do not, they are too dry. You also want to avoid cracked or moldy coconuts. Mature coconuts are very hardy and can be kept at room temperature. Young coconuts can also be kept at room temperature, but they only last about a week before the inside may start to ferment. Dried coconut can be kept in an airtight container at room temperature away from light, heat, and moisture. Because of the high fat content, it will eventually go rancid.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Coconut), CC BY-SA 4.0.
+
+## Season
+
+As the tree fruits regularly, coconuts are in season year-round.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Coconut), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [thai](../cuisines/thai.md): in 3 of 36 recipes
@@ -61,6 +73,7 @@ Coconut, pulp, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 369 kcal |
 | Protein | 3.47 g |
 | Fat | 34.7 g |
 | Saturated fat | 30.3 g |
@@ -75,16 +88,26 @@ Coconut, pulp, fresh (raw; same food).
 | Zinc | 0.8 mg |
 | Iodine | 1.2 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.053 mg |
+| Vitamin B2 (riboflavin) | 0.015 mg |
+| Vitamin B3 (niacin) | 0.52 mg |
+| Vitamin B6 | 0.052 mg |
+| Vitamin C | 3.15 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.24 mg |
 | Vitamin K1 | 0.2 µg |
-| Vitamin C | 3.15 mg |
-| Vitamin B1 | 0.053 mg |
-| Vitamin B2 | 0.015 mg |
-| Vitamin B3 | 0.52 mg |
-| Vitamin B6 | 0.052 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15006. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Coconut, ripe kernel, fresh"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_25470](http://aims.fao.org/aos/agrovoc/c_25470) · [Britannica topic/coconut](https://www.britannica.com/topic/coconut)
 
 ## Recipes (35)
 

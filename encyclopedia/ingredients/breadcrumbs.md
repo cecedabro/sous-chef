@@ -6,6 +6,10 @@
 
 Small pieces of dried bread used as a culinary ingredient. [Wikipedia](https://en.wikipedia.org/wiki/Breadcrumbs) · [Nederlands](https://nl.wikipedia.org/wiki/Paneermeel) · [Wikidata Q658413](https://www.wikidata.org/wiki/Q658413)
 
+## What it weighs
+
+decilitre: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bread, crumbs, dry, grated, plain").
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -36,6 +40,17 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[rack of lamb](../ingredients/rack-of-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[veal](../ingredients/veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Choosing and keeping
+
+You'll want to choose the variety of breadcrumbs that is best suited for your application—they are not perfectly interchangeable. Fine dry breadcrumbs and panko can be conveniently purchased or made from stale bread in some cases, and they should be stored in an airtight container to keep them dry and crisp. Fresh breadcrumbs are best made at home and can be stored in the freezer to keep them from drying out.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bread_Crumbs), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[cracker](../ingredients/cracker.md)**: "Similarly, cracker crumbs, matzo meal, or crushed breakfast cereals can be appropriate substitutes, though usually for dry breadcrumbs only." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Bread_Crumbs))
+- **[matzo meal](../ingredients/matzo-meal.md)**: "Similarly, cracker crumbs, matzo meal, or crushed breakfast cereals can be appropriate substitutes, though usually for dry breadcrumbs only." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Bread_Crumbs))
+
 ## Cuisines that use it most
 
 - [austrian](../cuisines/austrian.md): in 4 of 32 recipes
@@ -48,6 +63,7 @@ Breadcrumbs (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 365 kcal |
 | Protein | 9.41 g |
 | Fat | 1.6 g |
 | Saturated fat | 0.46 g |
@@ -63,16 +79,16 @@ Breadcrumbs (as-sold; same food).
 | Iodine | below 2.5 µg |
 | Selenium | 2 µg |
 | Vitamin A | 9.25 µg |
+| Vitamin B1 (thiamin) | 0.18 mg |
+| Vitamin B2 (riboflavin) | below 0.1 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 4.3 µg |
+| Vitamin B12 | below 0.1 µg |
+| Vitamin C | below 2 mg |
 | Vitamin D | trace |
 | Vitamin E | below 0.1 mg |
 | Vitamin K1 | 0.28 µg |
-| Vitamin C | below 2 mg |
-| Vitamin B1 | 0.18 mg |
-| Vitamin B2 | below 0.1 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 4.3 µg |
-| Vitamin B12 | below 0.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7500. A nutrient that is not listed is not known.
 

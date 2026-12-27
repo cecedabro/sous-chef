@@ -8,7 +8,7 @@ Species of plant. Latin: *Hordeum vulgare*. [Wikipedia](https://en.wikipedia.org
 
 ## What it weighs
 
-decilitre: about 80 g, tablespoon: about 13 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Barley, uncooked".
+decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Barley, uncooked"); tablespoon: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Barley, uncooked").
 
 ## Diet
 
@@ -31,12 +31,19 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[beef shank](../ingredients/beef-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[wheat berry](../ingredients/wheat-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+Barley will keep for a long time in an airtight container. Hulled barley may have a slightly shorter shelf life due to its bran, whose higher oil content can go rancid.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Barley), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Barley, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 327 kcal |
 | Protein | 8.6 g |
 | Fat | 1.1 g |
 | Saturated fat | 0.2 g |
@@ -52,17 +59,21 @@ Barley, uncooked (raw; same food).
 | Iodine | 0.5 µg |
 | Selenium | 3 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 5.7 mg |
+| Vitamin B6 | 0.33 mg |
+| Folate (vitamin B11) | 20 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.7 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 5.7 mg |
-| Vitamin B6 | 0.33 mg |
-| Folate (B9) | 20 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.001. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica plant/barley-cereal](https://www.britannica.com/plant/barley-cereal) · [GBIF 2706056](https://www.gbif.org/species/2706056) · [NCBI taxonomy 4513](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4513) · [World Flora Online wfo-0000875054](https://www.worldfloraonline.org/taxon/wfo-0000875054)
 
 ## Recipes (5)
 

@@ -16,5 +16,9 @@ Species of plant. Latin: *Cichorium intybus*. [Wikipedia](https://en.wikipedia.o
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[AGROVOC c_1615](http://aims.fao.org/aos/agrovoc/c_1615) · [Britannica plant/chicory](https://www.britannica.com/plant/chicory) · [GBIF 5392252](https://www.gbif.org/species/5392252) · [NCBI taxonomy 13427](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=13427) · [World Flora Online wfo-0000080671](https://www.worldfloraonline.org/taxon/wfo-0000080671)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

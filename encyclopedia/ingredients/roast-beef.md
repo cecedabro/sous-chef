@@ -12,6 +12,7 @@ Beef, roast beef, roasted/baked (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
+| Energy | 126 kcal |
 | Protein | 24.1 g |
 | Fat | 3.16 g |
 | Saturated fat | 0.62 g |
@@ -26,14 +27,14 @@ Beef, roast beef, roasted/baked (as-sold; the closest food in the table).
 | Zinc | 5.43 mg |
 | Iodine | below 5 µg |
 | Selenium | 16.1 µg |
+| Vitamin B1 (thiamin) | 0.1 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 6.1 mg |
+| Vitamin B6 | 0.66 mg |
+| Folate (vitamin B11) | 11.7 µg |
+| Vitamin B12 | 1.3 µg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.2 mg |
-| Vitamin B1 | 0.1 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 6.1 mg |
-| Vitamin B6 | 0.66 mg |
-| Folate (B9) | 11.7 µg |
-| Vitamin B12 | 1.3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6210. A nutrient that is not listed is not known.
 

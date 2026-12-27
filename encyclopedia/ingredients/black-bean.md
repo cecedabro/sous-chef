@@ -8,7 +8,7 @@ Variety of common bean with black seeds popular in Latin America. [Wikipedia](ht
 
 ## What it weighs
 
-decilitre: about 90 g, tablespoon: about 15 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Beans, black, canned".
+decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Beans, black, canned"); tablespoon: about 15 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Beans, black, canned").
 
 ## Diet
 
@@ -56,6 +56,7 @@ Beans, black, canned (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 70 kcal |
 | Protein | 6.6 g |
 | Fat | 1 g |
 | Saturated fat | 0.2 g |
@@ -71,15 +72,15 @@ Beans, black, canned (as-sold; same food).
 | Iodine | 0 µg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.1 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 0.3 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 12 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.1 mg |
-| Vitamin B2 | 0.1 mg |
-| Vitamin B3 | 0.3 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 12 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.132. A nutrient that is not listed is not known.
 

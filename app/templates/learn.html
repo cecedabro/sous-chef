@@ -1,5 +1,15 @@
-{% extends 'base.html' %}{% from 'base.html' import pic with context %}{% block title %}Learn{% endblock %}{% block main %}<h1>Learn</h1>
-<form class="row"><input type="hidden" name="kind" value="{{ kind }}"><div class="grow"><input name="q" value="{{ q }}" aria-label="Search" placeholder="Search, English or Dutch"></div>{% if kind == 'ingredients' %}<select name="group" aria-label="Group"><option value="">all groups</option>{% for g in groups %}<option{{ ' selected' if g == group }}>{{ g }}</option>{% endfor %}</select>{% endif %}<button class="main">Search</button></form>
-<div class="chips">{% for x, n in (('ingredients', 'Ingredients'), ('mixes', 'Spice mixes'), ('wild', 'Wild plants'), ('cuisines', 'Cuisines'), ('methods', 'Methods')) %}<a class="chip{{ ' on' if x == kind }}" href="/learn?kind={{ x }}&q={{ q|urlencode }}">{{ n }}</a>{% endfor %}</div>
-{% if kind == 'wild' %}<p class="warn">Only eat a wild plant when you are completely sure which plant it is.</p>{% endif %}<p class="soft">{{ total }} found{{ ', the first 120 are shown' if total > 120 }}</p>
-<div class="grid">{% for i, n, a, b in rows %}<a href="/learn/{{ 'ingredients' if kind == 'wild' else kind }}/{{ i }}">{% if kind in ('ingredients', 'wild') and i in pictures %}<img src="/static/items/{{ i }}.webp" alt="" loading="lazy">{% endif %}<span><b>{{ n }}</b><small>{{ a }}{{ ', ' ~ b if b }}</small></span></a>{% endfor %}</div>{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import pic with context %}{% block title %}Learn{% endblock %}
+{% block main %}
+<h1>Learn</h1>
+<form class="row" action="/learn"><div class="grow"><input name="q" data-suggest autocomplete="off" aria-label="Search" placeholder="Search anything: prei, curry, frying"></div><button class="main">Search</button></form>
+{% if today %}<a class="card hero" href="/learn/ingredients/{{ today }}"><div><p class="soft">Today</p><p class="display first">{{ names[today] }}</p><p class="soft">{{ (k.identity(today).description or '')|capitalize }}</p></div>{{ pic(today, lazy=False) }}</a>{% endif %}
+<h2>Ingredients</h2>
+<div class="tiles">{% for g, face in groups.items() %}<a class="tile" href="/learn?kind=ingredients&group={{ g|urlencode }}">{{ pic(face) }}<b class="first">{{ g }}</b><small>{{ group_size[g] }}</small></a>{% endfor %}</div>
+<h2>More</h2>
+<div class="rows">
+{% for x, about in (('mixes', 'Which spices belong together: garam masala, berbere, za’atar'), ('cuisines', 'What makes a kitchen Thai, French or Mexican'), ('methods', 'What frying, steaming and resting do'), ('wild', 'Weeds and herbs you can pick, and what they are mistaken for'), ('articles', 'Techniques, guides and tools from the open cookbook')) %}
+<a href="/learn?kind={{ x }}"><span><b>{{ kinds[x] }}</b><br><small>{{ about }}</small></span><small>{{ sizes[x] }}</small></a>
+{% endfor %}
+<a href="/sources"><span><b>Sources</b><br><small>Where all of this comes from</small></span><small>{{ k.cards|length }}</small></a>
+</div>
+{% endblock %}

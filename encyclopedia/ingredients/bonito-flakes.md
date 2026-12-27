@@ -33,6 +33,12 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[udon](../ingredients/udon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 
+## Choosing and keeping
+
+Katsuobushi can be sold as the solid piece, but the flakes are the most common form used by consumers. Because they are dried, they last well at room temperature if kept away from air and moisture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bonito_Flakes), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [japanese](../cuisines/japanese.md): in 4 of 38 recipes

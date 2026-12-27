@@ -28,6 +28,7 @@ Rabbit, meat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 188 kcal |
 | Protein | 20.4 g |
 | Fat | 11.6 g |
 | Saturated fat | 4.74 g |
@@ -43,18 +44,28 @@ Rabbit, meat, raw (raw; same food).
 | Iodine | 1.46 µg |
 | Selenium | 15.6 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.18 mg |
+| Vitamin B3 (niacin) | 10.4 mg |
+| Vitamin B6 | 0.18 mg |
+| Folate (vitamin B11) | below 20 µg |
+| Vitamin B12 | 2.9 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.4 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.18 mg |
-| Vitamin B3 | 10.4 mg |
-| Vitamin B6 | 0.18 mg |
-| Folate (B9) | below 20 µg |
-| Vitamin B12 | 2.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 34001. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Rabbit, meat, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/rabbit](https://www.britannica.com/animal/rabbit)
 
 ## Recipes (5)
 

@@ -31,6 +31,7 @@ Wheat germ (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 375 kcal |
 | Protein | 27.2 g |
 | Fat | 9.5 g |
 | Saturated fat | 1.83 g |
@@ -46,18 +47,24 @@ Wheat germ (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 1.87 µg |
+| Vitamin B1 (thiamin) | 1.32 mg |
+| Vitamin B2 (riboflavin) | 0.14 mg |
+| Vitamin B3 (niacin) | 1.68 mg |
+| Vitamin B6 | 0.83 mg |
+| Folate (vitamin B11) | 143 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 10.2 mg |
 | Vitamin K1 | 2.87 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 1.32 mg |
-| Vitamin B2 | 0.14 mg |
-| Vitamin B3 | 1.68 mg |
-| Vitamin B6 | 0.83 mg |
-| Folate (B9) | 143 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9660. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Wheat germ"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (5)
 

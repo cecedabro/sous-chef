@@ -2,6 +2,10 @@
 
 *kippenpoot*, meat. Family: chicken leg → chicken.
 
+## What it weighs
+
+piece: about 170 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chicken, leg (thigh and drumstick), with skin, raw").
+
 ## Safety
 
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
@@ -13,6 +17,7 @@ Chicken, leg, meat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 114 kcal |
 | Protein | 19.3 g |
 | Fat | 4.05 g |
 | Saturated fat | 1.03 g |
@@ -27,18 +32,24 @@ Chicken, leg, meat, raw (raw; same food).
 | Zinc | 1.8 mg |
 | Iodine | 2 µg |
 | Vitamin A | 16.7 µg |
+| Vitamin B1 (thiamin) | 0.079 mg |
+| Vitamin B2 (riboflavin) | 0.18 mg |
+| Vitamin B3 (niacin) | 5.9 mg |
+| Vitamin B6 | 0.35 mg |
+| Folate (vitamin B11) | 7.67 µg |
+| Vitamin B12 | 0.42 µg |
+| Vitamin C | 3.1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.2 mg |
 | Vitamin K1 | 2.53 µg |
-| Vitamin C | 3.1 mg |
-| Vitamin B1 | 0.079 mg |
-| Vitamin B2 | 0.18 mg |
-| Vitamin B3 | 5.9 mg |
-| Vitamin B6 | 0.35 mg |
-| Folate (B9) | 7.67 µg |
-| Vitamin B12 | 0.42 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36024. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 5.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Chicken, leg, meat, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (4)
 

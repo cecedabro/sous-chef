@@ -19,6 +19,7 @@ Spotted wolffish, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|
+| Energy | 108 kcal |
 | Protein | 16.3 g |
 | Fat | 4.8 g |
 | Saturated fat | 0.96 g |
@@ -31,18 +32,22 @@ Spotted wolffish, raw (raw; the closest food in the table).
 | Magnesium | 25 mg |
 | Potassium | 282 mg |
 | Iodine | 60 µg |
+| Vitamin B1 (thiamin) | 0.18 mg |
+| Vitamin B2 (riboflavin) | 0.045 mg |
+| Vitamin B3 (niacin) | 2.5 mg |
+| Vitamin B6 | 0.35 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 2.2 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 1.3 µg |
 | Vitamin E | 2.4 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.18 mg |
-| Vitamin B2 | 0.045 mg |
-| Vitamin B3 | 2.5 mg |
-| Vitamin B6 | 0.35 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | 2.2 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26172. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/wolffish](https://www.britannica.com/animal/wolffish) · [GBIF 8489](https://www.gbif.org/species/8489) · [NCBI taxonomy 8202](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8202)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

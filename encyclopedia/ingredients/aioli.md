@@ -8,7 +8,7 @@ Provençal sauce made of garlic, olive oil, usually egg yolks, and seasonings. [
 
 ## What it weighs
 
-tablespoon: about 18 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Aioli".
+tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Aioli").
 
 ## Diet
 
@@ -24,6 +24,7 @@ Aioli (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 728 kcal |
 | Protein | 3 g |
 | Fat | 79.4 g |
 | Saturated fat | 9.2 g |
@@ -39,17 +40,21 @@ Aioli (as-sold; same food).
 | Iodine | 34 µg |
 | Selenium | 8 µg |
 | Vitamin A | 75 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 0.01 mg |
+| Vitamin B6 | 0.06 mg |
+| Folate (vitamin B11) | 25 µg |
+| Vitamin B12 | 0.9 µg |
+| Vitamin C | 2 mg |
 | Vitamin D | 1.4 µg |
 | Vitamin E | 25.7 mg |
-| Vitamin C | 2 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 0.01 mg |
-| Vitamin B6 | 0.06 mg |
-| Folate (B9) | 25 µg |
-| Vitamin B12 | 0.9 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 08.254. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/sauce-aioli](https://www.britannica.com/topic/sauce-aioli)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

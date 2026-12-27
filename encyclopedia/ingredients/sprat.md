@@ -23,6 +23,7 @@ Sprat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 208 kcal |
 | Protein | 12.4 g |
 | Fat | 17.6 g |
 | Saturated fat | 4.4 g |
@@ -38,15 +39,15 @@ Sprat, raw (raw; same food).
 | Iodine | 6 µg |
 | Selenium | 10 µg |
 | Vitamin A | 150 µg |
+| Vitamin B1 (thiamin) | 0.08 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 4.7 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 9 µg |
+| Vitamin B12 | 7 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 18.7 µg |
 | Vitamin E | 1.2 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.08 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 4.7 mg |
-| Vitamin B6 | 0.2 mg |
-| Folate (B9) | 9 µg |
-| Vitamin B12 | 7 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.003. A nutrient that is not listed is not known.
 

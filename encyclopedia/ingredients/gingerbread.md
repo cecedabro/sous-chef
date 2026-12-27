@@ -16,6 +16,7 @@ Gingerbread, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 318 kcal |
 | Protein | 3.14 g |
 | Fat | 1.15 g |
 | Saturated fat | 0.24 g |
@@ -29,14 +30,24 @@ Gingerbread, prepacked (as-sold; same food).
 | Potassium | 91.9 mg |
 | Zinc | 0.5 mg |
 | Iodine | 2 µg |
-| Vitamin E | 0.57 mg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.05 mg |
-| Vitamin B2 | below 0.04 mg |
-| Vitamin B3 | 0.34 mg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | below 0.04 mg |
+| Vitamin B3 (niacin) | 0.34 mg |
 | Vitamin B6 | 0.16 mg |
+| Vitamin C | below 0.5 mg |
+| Vitamin E | 0.57 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 23200. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Gingerbread"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/gingerbread-cake](https://www.britannica.com/topic/gingerbread-cake)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

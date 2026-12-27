@@ -8,7 +8,7 @@ Strong type of coffee made using hot water under pressure. [Wikipedia](https://e
 
 ## What it weighs
 
-decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Espresso, single".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Espresso, single").
 
 ## Goes with
 
@@ -29,6 +29,7 @@ Espresso coffee non instant coffee, no added sugars, ready-to-drink (as-sold; sa
 
 | What | Amount |
 |---|---|
+| Energy | 6.54 kcal |
 | Protein | 0.25 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.092 g |
@@ -44,18 +45,28 @@ Espresso coffee non instant coffee, no added sugars, ready-to-drink (as-sold; sa
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 1.73 mg |
+| Vitamin B6 | 0.74 mg |
+| Folate (vitamin B11) | below 5 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | below 0.08 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 1.73 mg |
-| Vitamin B6 | 0.74 mg |
-| Folate (B9) | below 5 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18071. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Espresso coffee, not instant coffee, without sugar, ready-to-drink"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/espresso](https://www.britannica.com/topic/espresso)
 
 ## Recipes (3)
 

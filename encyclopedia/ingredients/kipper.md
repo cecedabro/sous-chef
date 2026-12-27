@@ -17,13 +17,14 @@ Kippers, flesh only, grilled (cooked; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 245 kcal |
 | Protein | 21.7 g |
 | Fat | 17.6 g |
 | Saturated fat | 3.74 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Sodium | 947 mg |
+| Salt | below 2.3675 g |
 | Calcium | 39 mg |
 | Iron | 1.51 mg |
 | Magnesium | 47 mg |
@@ -32,17 +33,21 @@ Kippers, flesh only, grilled (cooked; same food).
 | Iodine | 24 µg |
 | Selenium | 57 µg |
 | Vitamin A | 26 µg |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | 0.27 mg |
+| Vitamin B3 (niacin) | 5.1 mg |
+| Vitamin B6 | 0.29 mg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 11.1 µg |
+| Vitamin C | trace |
 | Vitamin D | 10.1 µg |
 | Vitamin E | 0.47 mg |
-| Vitamin C | trace |
-| Vitamin B1 | trace |
-| Vitamin B2 | 0.27 mg |
-| Vitamin B3 | 5.1 mg |
-| Vitamin B6 | 0.29 mg |
-| Folate (B9) | 3 µg |
-| Vitamin B12 | 11.1 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-397. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/kippers](https://www.britannica.com/topic/kippers)
 
 ## Recipes (1)
 

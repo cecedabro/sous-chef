@@ -2,6 +2,10 @@
 
 *bruine rum*, drink and liquid. Family: dark rum → rum.
 
+## What it is
+
+[Wikidata Q26869771](https://www.wikidata.org/wiki/Q26869771)
+
 ## Diet
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -25,36 +29,37 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Nutrition per 100 g
 
-Rum (as-sold; borrowed from rum).
+Alcoholic beverage, distilled, rum, 80 proof (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 231 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | 0 g |
+| Carbohydrate | below 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.0025 g |
+| Salt | below 0.0025 g |
 | Calcium | 0 mg |
 | Iron | 0.12 mg |
 | Magnesium | 0 mg |
 | Potassium | 2 mg |
 | Zinc | 0.07 mg |
-| Iodine | 1 µg |
-| Vitamin A | 0 µg |
+| Selenium | 0 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.008 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.008 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1004. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174817. A nutrient that is not listed is not known.
 
 ## Recipes (16)
 

@@ -26,6 +26,7 @@ Oat, raw (raw; the closest food in the table).
 
 | What | Amount |
 |---|---|
+| Energy | 378 kcal |
 | Protein | 16.9 g |
 | Fat | 6.9 g |
 | Saturated fat | 1.22 g |
@@ -39,14 +40,14 @@ Oat, raw (raw; the closest food in the table).
 | Potassium | 429 mg |
 | Zinc | 3.97 mg |
 | Selenium | 9 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 1.09 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.76 mg |
-| Vitamin B2 | 0.14 mg |
-| Vitamin B3 | 0.96 mg |
+| Vitamin B1 (thiamin) | 0.76 mg |
+| Vitamin B2 (riboflavin) | 0.14 mg |
+| Vitamin B3 (niacin) | 0.96 mg |
 | Vitamin B6 | 0.12 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.09 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9310. A nutrient that is not listed is not known.
 

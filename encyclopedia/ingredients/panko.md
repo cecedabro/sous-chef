@@ -6,6 +6,10 @@
 
 Flaky bread crumbs used in Japanese cuisine. [Wikipedia](https://en.wikipedia.org/wiki/Panko) · [Nederlands](https://nl.wikipedia.org/wiki/Panko) · [Wikidata Q1820454](https://www.wikidata.org/wiki/Q1820454)
 
+## What it weighs
+
+decilitre: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bread, crumbs, dry, grated, plain").
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -26,6 +30,7 @@ Breadcrumbs (as-sold; the closest food in the table).
 
 | What | Amount |
 |---|---|
+| Energy | 365 kcal |
 | Protein | 9.41 g |
 | Fat | 1.6 g |
 | Saturated fat | 0.46 g |
@@ -41,16 +46,16 @@ Breadcrumbs (as-sold; the closest food in the table).
 | Iodine | below 2.5 µg |
 | Selenium | 2 µg |
 | Vitamin A | 9.25 µg |
+| Vitamin B1 (thiamin) | 0.18 mg |
+| Vitamin B2 (riboflavin) | below 0.1 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 4.3 µg |
+| Vitamin B12 | below 0.1 µg |
+| Vitamin C | below 2 mg |
 | Vitamin D | trace |
 | Vitamin E | below 0.1 mg |
 | Vitamin K1 | 0.28 µg |
-| Vitamin C | below 2 mg |
-| Vitamin B1 | 0.18 mg |
-| Vitamin B2 | below 0.1 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 4.3 µg |
-| Vitamin B12 | below 0.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7500. A nutrient that is not listed is not known.
 

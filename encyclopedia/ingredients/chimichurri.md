@@ -14,5 +14,9 @@ Food sauce. [Wikipedia](https://en.wikipedia.org/wiki/Chimichurri) · [Nederland
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/chimichurri](https://www.britannica.com/topic/chimichurri)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

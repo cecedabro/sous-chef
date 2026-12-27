@@ -2,6 +2,10 @@
 
 *gedroogde gist*, baking and sweet. Family: dry yeast → yeast.
 
+## What it weighs
+
+decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Leavening agents, yeast, baker's, active dry").
+
 ## Goes with
 
 - **[bread flour](../ingredients/bread-flour.md)**: 7 of our 73 recipes with dry yeast have it, 27.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
@@ -41,6 +45,7 @@ Baker's yeast, dehydrated (dried; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 341 kcal |
 | Protein | 42.7 g |
 | Fat | 6.56 g |
 | Saturated fat | 1 g |
@@ -55,16 +60,16 @@ Baker's yeast, dehydrated (dried; same food).
 | Zinc | 7.94 mg |
 | Iodine | 5 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 11 mg |
+| Vitamin B2 (riboflavin) | 4 mg |
+| Vitamin B3 (niacin) | 40.2 mg |
+| Vitamin B6 | 1.5 mg |
+| Folate (vitamin B11) | 2340 µg |
+| Vitamin B12 | 0.07 µg |
+| Vitamin C | 0.3 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0.4 µg |
-| Vitamin C | 0.3 mg |
-| Vitamin B1 | 11 mg |
-| Vitamin B2 | 4 mg |
-| Vitamin B3 | 40.2 mg |
-| Vitamin B6 | 1.5 mg |
-| Folate (B9) | 2340 µg |
-| Vitamin B12 | 0.07 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11045. A nutrient that is not listed is not known.
 

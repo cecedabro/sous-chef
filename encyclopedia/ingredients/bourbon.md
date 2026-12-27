@@ -21,36 +21,33 @@
 
 ## Nutrition per 100 g
 
-Whisky (as-sold; borrowed from whisky).
+Alcoholic beverage, distilled, whiskey, 86 proof (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 250 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | 0.096 g |
-| Sugars | 0.096 g |
+| Carbohydrate | below 0.1 g |
+| Sugars | 0.1 g |
 | Fibre | 0 g |
-| Salt | 0 g |
+| Salt | below 0 g |
 | Calcium | 0 mg |
 | Iron | 0.02 mg |
 | Magnesium | 0 mg |
 | Potassium | 1 mg |
 | Zinc | 0.02 mg |
-| Iodine | 1.25 µg |
-| Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0 mg |
-| Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.008 mg |
-| Vitamin B2 | 0.001 mg |
-| Vitamin B3 | 0.05 mg |
+| Selenium | 0 µg |
+| Vitamin B1 (thiamin) | 0.008 mg |
+| Vitamin B2 (riboflavin) | 0.001 mg |
+| Vitamin B3 (niacin) | 0.05 mg |
 | Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 1005. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174819. A nutrient that is not listed is not known.
 
 ## Recipes (6)
 

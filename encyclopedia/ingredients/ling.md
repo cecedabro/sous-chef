@@ -19,6 +19,7 @@ Ling, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 80.8 kcal |
 | Protein | 19.2 g |
 | Fat | 0.44 g |
 | Saturated fat | 0.11 g |
@@ -33,18 +34,24 @@ Ling, raw (raw; same food).
 | Zinc | 0.59 mg |
 | Iodine | 43.5 µg |
 | Selenium | 37.5 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 2.08 mg |
+| Vitamin B6 | 0.3 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 0.78 µg |
+| Vitamin C | trace |
 | Vitamin D | trace |
 | Vitamin E | 0.3 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 2.08 mg |
-| Vitamin B6 | 0.3 mg |
-| Folate (B9) | 7 µg |
-| Vitamin B12 | 0.78 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26130. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 12.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Ling, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

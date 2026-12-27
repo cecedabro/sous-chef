@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-decilitre: about 50 g, tablespoon: about 9 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Rye flour".
+decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rye flour"); tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rye flour").
 
 ## Diet
 
@@ -35,6 +35,7 @@ Rye flour, type 85 (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 345 kcal |
 | Protein | 9.82 g |
 | Fat | 1.33 g |
 | Saturated fat | 0.15 g |
@@ -48,17 +49,24 @@ Rye flour, type 85 (as-sold; same food).
 | Potassium | 224 mg |
 | Zinc | 1.33 mg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.33 mg |
+| Vitamin B2 (riboflavin) | 0.09 mg |
+| Vitamin B3 (niacin) | 0.8 mg |
+| Vitamin B6 | 0.23 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.83 mg |
 | Vitamin K1 | 5.9 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.33 mg |
-| Vitamin B2 | 0.09 mg |
-| Vitamin B3 | 0.8 mg |
-| Vitamin B6 | 0.23 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9532. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Rye flour"
+- 0.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Rye flour, type 85"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

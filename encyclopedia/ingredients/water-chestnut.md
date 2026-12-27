@@ -29,6 +29,7 @@ Water chestnut, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 52 kcal |
 | Protein | 1.4 g |
 | Fat | 0.2 g |
 | Saturated fat | 0 g |
@@ -42,13 +43,13 @@ Water chestnut, raw (raw; same food).
 | Potassium | 530 mg |
 | Iodine | 0.5 µg |
 | Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 5 mg |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 1 mg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 1 mg |
 | Vitamin B6 | 0.1 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 5 mg |
+| Vitamin D | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.147. A nutrient that is not listed is not known.
 

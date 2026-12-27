@@ -13,6 +13,7 @@ Eel, smoked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 351 kcal |
 | Protein | 19.1 g |
 | Fat | 30.5 g |
 | Saturated fat | 7.3 g |
@@ -28,15 +29,15 @@ Eel, smoked (as-sold; same food).
 | Iodine | 40 µg |
 | Selenium | 60 µg |
 | Vitamin A | 3300 µg |
+| Vitamin B1 (thiamin) | 0.18 mg |
+| Vitamin B2 (riboflavin) | 0.31 mg |
+| Vitamin B3 (niacin) | 3.2 mg |
+| Vitamin B6 | 0.18 mg |
+| Folate (vitamin B11) | 29 µg |
+| Vitamin B12 | 4.3 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 48 µg |
 | Vitamin E | 9 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.18 mg |
-| Vitamin B2 | 0.31 mg |
-| Vitamin B3 | 3.2 mg |
-| Vitamin B6 | 0.18 mg |
-| Folate (B9) | 29 µg |
-| Vitamin B12 | 4.3 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.050. A nutrient that is not listed is not known.
 

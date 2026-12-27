@@ -28,6 +28,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 5568446](https://www.gbif.org/species/5568446) · [NCBI taxonomy 330163](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=330163) · [World Flora Online wfo-0000658867](https://www.worldfloraonline.org/taxon/wfo-0000658867)
+
 ## Recipes (1)
 
 - [Enchiladas Rojas](../../catalogue/recipes/e/enchiladas-rojas.md)

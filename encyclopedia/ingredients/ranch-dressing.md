@@ -6,6 +6,10 @@
 
 Salad dressing. [Wikipedia](https://en.wikipedia.org/wiki/Ranch_dressing) · [Nederlands](https://nl.wikipedia.org/wiki/Ranch_dressing) · [Wikidata Q507816](https://www.wikidata.org/wiki/Q507816)
 
+## What it weighs
+
+decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Salad dressing, ranch dressing, regular").
+
 ## Safety
 
 - allergen: may contain egg
@@ -30,36 +34,37 @@ Salad dressing. [Wikipedia](https://en.wikipedia.org/wiki/Ranch_dressing) · [Ne
 
 ## Nutrition per 100 g
 
-Salad dressing, prepacked (as-sold; borrowed from salad dressing).
+Salad dressing, ranch dressing, regular (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 0.61 g |
-| Fat | 30.5 g |
-| Saturated fat | 2.53 g |
-| Carbohydrate | 6.17 g |
-| Sugars | 4.17 g |
-| Fibre | 0.56 g |
-| Salt | 2.33 g |
+| Energy | 430 kcal |
+| Protein | 1.32 g |
+| Fat | 44.54 g |
+| Saturated fat | 6.964 g |
+| Carbohydrate | below 5.9 g |
+| Sugars | 4.69 g |
+| Fibre | 0 g |
+| Salt | below 2.2525 g |
 | Calcium | 28 mg |
-| Iron | 0.19 mg |
-| Magnesium | 5.1 mg |
-| Potassium | 56 mg |
-| Zinc | 0.12 mg |
-| Iodine | below 20 µg |
-| Selenium | below 20 µg |
-| Vitamin A | 11.5 µg |
-| Vitamin D | below 0.5 µg |
-| Vitamin E | 7.05 mg |
-| Vitamin K1 | 99.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.022 mg |
-| Vitamin B2 | 0.012 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.13 mg |
-| Folate (B9) | below 5 µg |
+| Iron | 0.3 mg |
+| Magnesium | 5 mg |
+| Potassium | 64 mg |
+| Zinc | 0.17 mg |
+| Selenium | 3.5 µg |
+| Vitamin A | below 15.4 µg |
+| Vitamin B1 (thiamin) | 0.015 mg |
+| Vitamin B2 (riboflavin) | 0.087 mg |
+| Vitamin B3 (niacin) | 0.054 mg |
+| Vitamin B6 | 0.03 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 0.17 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.1 µg |
+| Vitamin E | 2.22 mg |
+| Vitamin K1 | 134.3 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11187. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 173592. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

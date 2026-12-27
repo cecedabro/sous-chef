@@ -23,6 +23,7 @@ Grouper, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 85.2 kcal |
 | Protein | 18.6 g |
 | Fat | 0.86 g |
 | Saturated fat | 0.2 g |
@@ -36,16 +37,26 @@ Grouper, raw (raw; same food).
 | Potassium | 483 mg |
 | Zinc | 0.49 mg |
 | Vitamin A | 43 µg |
-| Vitamin E | 0.5 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.055 mg |
-| Vitamin B2 | 0.063 mg |
-| Vitamin B3 | 0.36 mg |
+| Vitamin B1 (thiamin) | 0.055 mg |
+| Vitamin B2 (riboflavin) | 0.063 mg |
+| Vitamin B3 (niacin) | 0.36 mg |
 | Vitamin B6 | 0.3 mg |
-| Folate (B9) | 9 µg |
+| Folate (vitamin B11) | 9 µg |
 | Vitamin B12 | 0.6 µg |
+| Vitamin C | 0 mg |
+| Vitamin E | 0.5 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26178. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 4.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Grouper, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[NCBI taxonomy 274794](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=274794)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

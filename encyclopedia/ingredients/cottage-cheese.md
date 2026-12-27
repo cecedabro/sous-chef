@@ -8,7 +8,7 @@ Cheese made from skim milk, lactic bacteria and rennet. [Wikipedia](https://en.w
 
 ## What it weighs
 
-tablespoon: about 16 g, decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cottage cheese".
+tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cottage cheese"); decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cottage cheese").
 
 ## Diet
 
@@ -36,6 +36,17 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 - **[shell pasta](../ingredients/shell-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[wheat berry](../ingredients/wheat-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+Because moisture content is often critical to dishes, it's important to make sure you select the correct variety. Since the terminology may be used imprecisely, when in doubt, try to clarify what exactly is called for in a given recipe. As a fresh cheese, it must be stored in the fridge—depending on the preservative and moisture content, it can last for a little while before becoming unsafe to eat, but it will get increasingly sour and watery as it ages.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cottage_Cheese), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[yogurt](../ingredients/yogurt.md)**: "A particularly dry and/or curd-y quark may also make a reasonable substitute for cottage cheese if required." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cottage_Cheese))
+- **[quark](../ingredients/quark.md)**: "A particularly dry and/or curd-y quark may also make a reasonable substitute for cottage cheese if required." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cottage_Cheese))
+
 ## Cuisines that use it most
 
 - [italian](../cuisines/italian.md): in 4 of 136 recipes
@@ -46,6 +57,7 @@ Cottage cheese (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 97 kcal |
 | Protein | 13 g |
 | Fat | 4.3 g |
 | Saturated fat | 2.7 g |
@@ -61,17 +73,21 @@ Cottage cheese (as-sold; same food).
 | Iodine | 15 µg |
 | Selenium | 4 µg |
 | Vitamin A | 20 µg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 12 µg |
+| Vitamin B12 | 0.6 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.05 mg |
-| Vitamin B2 | 0.2 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 12 µg |
-| Vitamin B12 | 0.6 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 01.028. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[AGROVOC c_c95dc3fd](http://aims.fao.org/aos/agrovoc/c_c95dc3fd) · [Britannica topic/cottage-cheese](https://www.britannica.com/topic/cottage-cheese)
 
 ## Recipes (15)
 

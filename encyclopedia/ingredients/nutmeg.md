@@ -8,7 +8,7 @@ Spice from trees in the genus Myristica. [Wikipedia](https://en.wikipedia.org/wi
 
 ## What it weighs
 
-teaspoon: about 4 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Nutmeg, ground".
+teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Nutmeg, ground"); decilitre: about 44.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, nutmeg, ground").
 
 ## Diet
 
@@ -56,6 +56,7 @@ Nutmeg (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 506 kcal |
 | Protein | 5.84 g |
 | Fat | 36.3 g |
 | Saturated fat | 25.9 g |
@@ -70,17 +71,27 @@ Nutmeg (as-sold; same food).
 | Zinc | 2.15 mg |
 | Selenium | 1.6 µg |
 | Vitamin A | 2.33 µg |
+| Vitamin B1 (thiamin) | 0.35 mg |
+| Vitamin B2 (riboflavin) | 0.057 mg |
+| Vitamin B3 (niacin) | 1.3 mg |
+| Vitamin B6 | 0.16 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 3 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 3 mg |
-| Vitamin B1 | 0.35 mg |
-| Vitamin B2 | 0.057 mg |
-| Vitamin B3 | 1.3 mg |
-| Vitamin B6 | 0.16 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11048. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Nutmeg"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_23169](http://aims.fao.org/aos/agrovoc/c_23169) · [Britannica topic/nutmeg](https://www.britannica.com/topic/nutmeg)
 
 ## Recipes (136)
 

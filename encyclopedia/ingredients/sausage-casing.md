@@ -27,6 +27,10 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/casing-sausage](https://www.britannica.com/topic/casing-sausage)
+
 ## Recipes (1)
 
 - [Wiejska (Polish Pork and Veal Sausage)](../../catalogue/recipes/w/wiejska-polish-pork-and-veal-sausage.md)

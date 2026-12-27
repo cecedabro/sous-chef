@@ -18,6 +18,7 @@ Peach nectar (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 50.3 kcal |
 | Protein | 0.22 g |
 | Fat | 0.05 g |
 | Saturated fat | 0.002 g |
@@ -31,18 +32,24 @@ Peach nectar (as-sold; same food).
 | Potassium | 40 mg |
 | Zinc | 0.08 mg |
 | Vitamin A | 10.7 µg |
+| Vitamin B1 (thiamin) | 0.003 mg |
+| Vitamin B2 (riboflavin) | 0.014 mg |
+| Vitamin B3 (niacin) | 0.29 mg |
+| Vitamin B6 | 0.007 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 5.3 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.29 mg |
 | Vitamin K1 | 1 µg |
-| Vitamin C | 5.3 mg |
-| Vitamin B1 | 0.003 mg |
-| Vitamin B2 | 0.014 mg |
-| Vitamin B3 | 0.29 mg |
-| Vitamin B6 | 0.007 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 2371. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Peach nectar"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (4)
 

@@ -8,7 +8,7 @@ Preserve made from the juice and peel of citrus fruits. [Wikipedia](https://en.w
 
 ## What it weighs
 
-tablespoon: about 16 g, decilitre: about 115 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Orange marmalade".
+tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Orange marmalade"); decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Orange marmalade").
 
 ## Diet
 
@@ -19,12 +19,19 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
+## Choosing and keeping
+
+Store marmalade like other fruit preserves. If correctly canned, it can be kept at room temperature; otherwise, it should be stored in the refrigerator.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Marmalade), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Orange marmalade (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 276 kcal |
 | Protein | 0.2 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -40,17 +47,21 @@ Orange marmalade (as-sold; same food).
 | Iodine | 0.1 µg |
 | Selenium | 0 µg |
 | Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.09 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 6 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 6 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 0.09 mg |
-| Vitamin B6 | 0.02 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.565. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[AGROVOC c_12412](http://aims.fao.org/aos/agrovoc/c_12412) · [Britannica topic/marmalade](https://www.britannica.com/topic/marmalade)
 
 ## Recipes (6)
 

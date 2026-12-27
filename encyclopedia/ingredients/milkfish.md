@@ -19,35 +19,36 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Nutrition per 100 g
 
-Fish, cooked (average) (cooked; borrowed from fish).
+Fish, milkfish, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 22.5 g |
-| Fat | 5.62 g |
-| Saturated fat | 1.18 g |
-| Carbohydrate | 0.32 g |
-| Sugars | trace |
+| Energy | 148 kcal |
+| Protein | 20.53 g |
+| Fat | 6.73 g |
+| Saturated fat | 1.66 g |
+| Carbohydrate | below 0 g |
 | Fibre | 0 g |
-| Salt | 0.25 g |
-| Calcium | 27.5 mg |
-| Iron | 0.6 mg |
-| Magnesium | 29.9 mg |
-| Potassium | 356 mg |
-| Zinc | 0.63 mg |
-| Iodine | 57.7 µg |
-| Selenium | 30.9 µg |
-| Vitamin A | 13 µg |
-| Vitamin D | 3.67 µg |
-| Vitamin C | 0.79 mg |
-| Vitamin B1 | 0.11 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 4.32 mg |
-| Vitamin B6 | 0.32 mg |
-| Folate (B9) | 16.1 µg |
-| Vitamin B12 | 3.9 µg |
+| Salt | below 0.18 g |
+| Calcium | 51 mg |
+| Iron | 0.32 mg |
+| Magnesium | 30 mg |
+| Potassium | 292 mg |
+| Zinc | 0.82 mg |
+| Selenium | 12.6 µg |
+| Vitamin B1 (thiamin) | 0.013 mg |
+| Vitamin B2 (riboflavin) | 0.054 mg |
+| Vitamin B3 (niacin) | 6.44 mg |
+| Vitamin B6 | 0.423 mg |
+| Folate (vitamin B11) | 16 µg |
+| Vitamin B12 | 3.4 µg |
+| Vitamin C | 0 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26140. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 173675. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/milkfish](https://www.britannica.com/animal/milkfish) · [GBIF 2406374](https://www.gbif.org/species/2406374) · [NCBI taxonomy 29144](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=29144)
 
 ## Recipes (1)
 

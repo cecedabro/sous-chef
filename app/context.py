@@ -1,0 +1,127 @@
+"""What every page needs: the knowledge, your kitchen, and the way to show a page."""
+import collections
+import re
+from pathlib import Path
+from urllib.parse import quote
+
+from fastapi import HTTPException, Request
+from fastapi.responses import RedirectResponse
+from fastapi.templating import Jinja2Templates
+from markdown_it import MarkdownIt
+from markupsafe import Markup
+
+from engine import recipe as recipes
+from engine.encyclopedia import Encyclopedia
+from engine.knowledge import Knowledge
+from engine.matching import key
+from engine.methods import Methods
+from engine.safety import Safety
+from engine.units import metric
+from .find import Finder
+from .helper import config
+from .kitchen import Kitchen
+from .links import links
+from .looks import DEFAULT, LOOKS, Pictures
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+FACES = ('meat', 'fish', 'vegetable', 'fruit', 'plant protein and pulse', 'dairy and egg', 'grain, pasta and bread', 'nut and seed', 'herb', 'wild plant')    # what a dish looks like, in this order
+
+
+def cite(reasons):
+    """The reasons as short text; a long source becomes a link with its name"""
+    out = Markup('')
+    for n, reason in enumerate(reasons):
+        m = re.match(r'source: (.+?)(?: \((?:.*?)\))?: (https?://\S+)$', reason)
+        link = Markup('<a href="{}" target="_blank" rel="noreferrer noopener">{}</a>').format(m[2], m[1].split(' (')[0]) if m else reason
+        out += (Markup('; ') if n else Markup('')) + link
+    return out
+
+
+def number(x):
+    """12.4 -> 12, 1.24 -> 1.2, 0.0312 -> 0.03: enough to read, not more exact than it is"""
+    return f'{x:,.0f}' if abs(x) >= 10 else f'{x:.1f}'.removesuffix('.0') if abs(x) >= 1 else f'{x:.2g}'
+
+
+class Context:
+    def __init__(self, kitchen=None, send=None):
+        self.k = Knowledge()
+        self.methods = Methods()
+        self.safety = Safety(self.k)
+        self.finder = Finder(self.k)
+        self.kitchen = kitchen or Kitchen()
+        self.book = Encyclopedia(self.k, self.safety, self.methods)
+        self.pictures = Pictures()
+        self.send = send                                                   # only for the tests: a pretend AI
+        self.mixes = {m.id.replace('/', '-'): m for m in self.k.mixes.values()}
+        self.exact = {f.stem: recipes.load(f.stem, self.k.names, self.methods) for f in sorted(recipes.FOLDER.glob('*.yaml'))}
+        self.all_allergens = sorted({a for i in self.k.names for a, _ in self.k.allergens(i)})
+        self.cuisines_of = collections.defaultdict(list)                   # recipe -> its cuisines
+        for c, found in self.k.cuisines.items():
+            for r in found:
+                self.cuisines_of[r].append(c)
+        self._markdown = MarkdownIt('commonmark', {'html': False}).enable('table')
+        self._pages = Jinja2Templates(HERE/'templates')
+        self._pages.env.trim_blocks = self._pages.env.lstrip_blocks = True
+        self._pages.env.filters.update(cite=cite, number=number, metric=metric, markdown=self.markdown)
+        self._faces = {}
+
+    @property
+    def mine(self):
+        """The allergens you must not have"""
+        return self.kitchen.get('allergies', [])
+
+    @property
+    def look(self):
+        look = self.kitchen.get('look', DEFAULT)
+        return look if look in LOOKS else DEFAULT
+
+    def markdown(self, text, folder=None):
+        html = self._markdown.render(text)
+        return Markup(links(html, folder) if folder else links(html))
+
+    def show(self, request: Request, template, status=200, /, **more):
+        """A page. `said` and `undo` are what the last button did."""
+        look = self.look
+        return self._pages.TemplateResponse(request, template + '.html', dict(
+            k=self.k, names=self.k.names, here=request.url.path, look=look, looks=LOOKS,
+            picture=lambda i: self.pictures.url(i, look), faces=self.faces,
+            undo=request.query_params.get('undo'), said=request.query_params.get('said', '')[:200],
+            to_buy=len(self.kitchen.shopping()), ai=config() is not None or self.send is not None, **more), status_code=status)
+
+    @staticmethod
+    def go(to, said='', undo=None):
+        """Back to a page of this app, never to another website, with a line about what happened"""
+        to = to if re.match(r'/(?![/\\])', to) else '/'
+        path, _, tail = to.partition('?')
+        query = [x for x in tail.split('&') if x and not x.startswith(('said=', 'undo='))]
+        if said:
+            query.append(f'said={quote(said)}')
+        if undo:
+            query.append(f'undo={undo}')
+        return RedirectResponse(path + ('?' + '&'.join(query) if query else ''), 303)
+
+    def known(self, ingredient):
+        if ingredient not in self.k.names:
+            raise HTTPException(404)
+        return ingredient
+
+    def by_name(self, name):
+        """'zalm' or 'salmon' -> salmon. None when we do not know it."""
+        n = key(name)
+        return self.k.aliases.get((n, 'nl')) or self.k.aliases.get((n, 'en')) or (name if name in self.k.names else None)
+
+    def soon(self):
+        """What has a date within three days"""
+        today = self.kitchen.today()
+        return {i for i, x in self.kitchen.stock().items() if x.days(today) is not None and x.days(today) <= 3}
+
+    def faces(self, recipe, n=3):
+        """The ingredients that show what a dish is, for the picture on its card: the salmon and the leek, not the salt"""
+        if recipe not in self._faces:
+            lines = [l.options[0] for l in self.finder.lines[recipe] if l.sure and l.options]
+            title = set(self.finder.named(self.finder.info[recipe]['title']))
+            group = self.k.group
+            rank = lambda i: (i not in title, i in self.k.basics, FACES.index(group[i]) if group[i] in FACES else 99, lines.index(i))
+            self._faces[recipe] = sorted(dict.fromkeys(lines), key=rank)[:4]
+        return self._faces[recipe][:n]

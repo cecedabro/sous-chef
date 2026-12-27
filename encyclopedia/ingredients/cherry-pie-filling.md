@@ -15,7 +15,33 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Pie fillings, canned, cherry (tinned; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 115 kcal |
+| Protein | 0.37 g |
+| Fat | 0.07 g |
+| Saturated fat | 0.018 g |
+| Carbohydrate | below 27.4 g |
+| Fibre | 0.6 g |
+| Salt | below 0.045 g |
+| Calcium | 11 mg |
+| Iron | 0.24 mg |
+| Magnesium | 7 mg |
+| Potassium | 105 mg |
+| Zinc | 0.05 mg |
+| Selenium | 0.4 µg |
+| Vitamin B1 (thiamin) | 0.025 mg |
+| Vitamin B2 (riboflavin) | 0.016 mg |
+| Vitamin B3 (niacin) | 0.14 mg |
+| Vitamin B6 | 0.037 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 3.6 mg |
+| Vitamin D | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168824. A nutrient that is not listed is not known.
 
 ## Recipes (4)
 

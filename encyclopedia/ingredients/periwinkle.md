@@ -24,6 +24,7 @@ Periwinkle, common, Norwegian (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 87 kcal |
 | Protein | 15.2 g |
 | Fat | 1.4 g |
 | Saturated fat | 0.2 g |
@@ -38,15 +39,15 @@ Periwinkle, common, Norwegian (raw; same food).
 | Zinc | 1 mg |
 | Selenium | 27 µg |
 | Vitamin A | 30 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 1.4 mg |
+| Vitamin B6 | 0.13 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 0.5 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 5 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.01 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 1.4 mg |
-| Vitamin B6 | 0.13 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 0.5 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.367. A nutrient that is not listed is not known.
 

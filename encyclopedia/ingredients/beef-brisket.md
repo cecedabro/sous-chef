@@ -28,12 +28,13 @@ Beef, brisket, raw, lean (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 139 kcal |
 | Protein | 21.1 g |
 | Fat | 6.1 g |
 | Saturated fat | 2.5 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Sodium | 59 mg |
+| Salt | below 0.1475 g |
 | Calcium | 4 mg |
 | Iron | 1.7 mg |
 | Magnesium | 21 mg |
@@ -42,17 +43,21 @@ Beef, brisket, raw, lean (raw; same food).
 | Iodine | 10 µg |
 | Selenium | 7 µg |
 | Vitamin A | trace |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.24 mg |
+| Vitamin B3 (niacin) | 4.9 mg |
+| Vitamin B6 | 0.51 mg |
+| Folate (vitamin B11) | 14 µg |
+| Vitamin B12 | 2 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.5 µg |
 | Vitamin E | 0.14 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.24 mg |
-| Vitamin B3 | 4.9 mg |
-| Vitamin B6 | 0.51 mg |
-| Folate (B9) | 14 µg |
-| Vitamin B12 | 2 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-012. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/brisket](https://www.britannica.com/topic/brisket)
 
 ## Recipes (3)
 

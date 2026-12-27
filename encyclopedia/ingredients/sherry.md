@@ -47,13 +47,14 @@ Sherry, medium (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 116 kcal |
 | Protein | 0.1 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
 | Carbohydrate | 5.9 g |
 | Sugars | 5.9 g |
 | Fibre | 0 g |
-| Sodium | 27 mg |
+| Salt | below 0.0675 g |
 | Calcium | 8 mg |
 | Iron | 0.4 mg |
 | Magnesium | 5 mg |
@@ -61,17 +62,21 @@ Sherry, medium (as-sold; same food).
 | Zinc | trace |
 | Selenium | trace |
 | Vitamin A | trace |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.02 mg |
+| Folate (vitamin B11) | trace |
+| Vitamin B12 | trace |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | trace |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.02 mg |
-| Folate (B9) | trace |
-| Vitamin B12 | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-236. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/sherry](https://www.britannica.com/topic/sherry)
 
 ## Recipes (17)
 

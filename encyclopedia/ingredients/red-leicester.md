@@ -20,13 +20,14 @@ Cheese, Red Leicester (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 403 kcal |
 | Protein | 25 g |
 | Fat | 33.6 g |
 | Saturated fat | 21.1 g |
 | Carbohydrate | 0.1 g |
 | Sugars | 0.1 g |
 | Fibre | 0 g |
-| Sodium | 665 mg |
+| Salt | below 1.6625 g |
 | Calcium | 723 mg |
 | Iron | 0.3 mg |
 | Magnesium | 29 mg |
@@ -35,15 +36,15 @@ Cheese, Red Leicester (as-sold; same food).
 | Iodine | 46 µg |
 | Selenium | 11 µg |
 | Vitamin A | 340 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.44 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 30 µg |
+| Vitamin B12 | 1.2 µg |
+| Vitamin C | trace |
 | Vitamin D | 0.3 µg |
 | Vitamin E | 0.38 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.44 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 30 µg |
-| Vitamin B12 | 1.2 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-485. A nutrient that is not listed is not known.
 

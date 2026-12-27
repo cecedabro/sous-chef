@@ -16,5 +16,9 @@ Species of plant. Latin: *Aegopodium podagraria*. [Wikipedia](https://en.wikiped
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 3034620](https://www.gbif.org/species/3034620) · [NCBI taxonomy 40902](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=40902) · [Plants For A Future Aegopodium podagraria](https://pfaf.org/user/Plant.aspx?LatinName=Aegopodium%20podagraria) · [World Flora Online wfo-0000521573](https://www.worldfloraonline.org/taxon/wfo-0000521573)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

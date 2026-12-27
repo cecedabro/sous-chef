@@ -55,7 +55,7 @@ def main():
     read = lambda f: json.loads((C/f).read_text()) if (C/f).exists() else {}
     ing, alias, _, _ = load_list(); up = lambda s: s[0].upper() + s[1:]; found, have = read('w1.json'), read('w3.json'); wild = yaml.safe_load((ROOT/'knowledge/wild-plants.yaml').read_text(encoding='utf-8'))
     pages([up(e) for _, e, *_ in ing] + [w['article'] for w in wild.values()], 'en', found); pages([up(n) for _, _, n, *_ in ing], 'nl', found)
-    from build_knowledge import read_taxonomy
+    from pipeline.build import read_taxonomy
     off = {}
     for e in read_taxonomy()[0].values():
         for n in e['names']:

@@ -16,6 +16,7 @@ Oat drink, plain, no added sugar, not fortified, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 41 kcal |
 | Protein | 0.25 g |
 | Fat | 1.1 g |
 | Saturated fat | 0.2 g |
@@ -31,15 +32,15 @@ Oat drink, plain, no added sugar, not fortified, prepacked (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0.029 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | below 0.01 mg |
+| Folate (vitamin B11) | 6.39 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 0.37 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.029 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | below 0.01 mg |
-| Folate (B9) | 6.39 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18899. A nutrient that is not listed is not known.
 

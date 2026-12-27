@@ -27,6 +27,7 @@ Teff flour (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 340 kcal |
 | Protein | 10.8 g |
 | Fat | 0.6 g |
 | Saturated fat | 0.1 g |
@@ -42,14 +43,14 @@ Teff flour (as-sold; same food).
 | Iodine | 0 µg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.39 mg |
-| Vitamin B2 | 0.27 mg |
-| Vitamin B3 | 3.4 mg |
+| Vitamin B1 (thiamin) | 0.39 mg |
+| Vitamin B2 (riboflavin) | 0.27 mg |
+| Vitamin B3 (niacin) | 3.4 mg |
 | Vitamin B6 | 0.48 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.1 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.482. A nutrient that is not listed is not known.
 

@@ -2,6 +2,10 @@
 
 *knoflookpasta*, vegetable. 
 
+## What it is
+
+Ingredient. [Wikidata Q57328617](https://www.wikidata.org/wiki/Q57328617)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

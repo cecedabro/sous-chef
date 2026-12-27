@@ -16,5 +16,9 @@ Species of plant. Latin: *Tripolium pannonicum*. [Wikipedia](https://en.wikipedi
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 3098616](https://www.gbif.org/species/3098616) · [NCBI taxonomy 74787](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=74787) · [World Flora Online wfo-0000006524](https://www.worldfloraonline.org/taxon/wfo-0000006524)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

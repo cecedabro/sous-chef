@@ -8,7 +8,7 @@ Mixture of many substances remaining after cocoa butter is extracted from cacao 
 
 ## What it weighs
 
-decilitre: about 50 g, tablespoon: about 7 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cocoa powder".
+decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cocoa powder"); tablespoon: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cocoa powder").
 
 ## Diet
 
@@ -45,6 +45,7 @@ Cocoa powder, no added sugars, powder, instant (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 387 kcal |
 | Protein | 22.4 g |
 | Fat | 20.6 g |
 | Saturated fat | 12.4 g |
@@ -60,18 +61,28 @@ Cocoa powder, no added sugars, powder, instant (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0.076 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 1.15 mg |
+| Vitamin B6 | below 0.01 mg |
+| Folate (vitamin B11) | 107 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | 2.73 µg |
 | Vitamin E | 0.61 mg |
 | Vitamin K1 | 3.9 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.076 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 1.15 mg |
-| Vitamin B6 | below 0.01 mg |
-| Folate (B9) | 107 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18100. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 29.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cocoa powder, without sugar, powder, instant, non rehydrated"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_33967](http://aims.fao.org/aos/agrovoc/c_33967) · [Britannica topic/cocoa-food](https://www.britannica.com/topic/cocoa-food)
 
 ## Recipes (57)
 

@@ -6,6 +6,10 @@
 
 Dried form of the chilaca chili pepper. [Wikipedia](https://en.wikipedia.org/wiki/Pasilla) · [Wikidata Q838835](https://www.wikidata.org/wiki/Q838835)
 
+## What it weighs
+
+piece: about 7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, pasilla, dried"); decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -30,34 +34,32 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Chili pepper, raw (raw; borrowed from chili pepper).
+Peppers, pasilla, dried (dried; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.87 g |
-| Fat | 0.44 g |
-| Saturated fat | 0.042 g |
-| Carbohydrate | 5.75 g |
-| Sugars | 4.01 g |
-| Fibre | 1.5 g |
-| Salt | 0.023 g |
-| Calcium | 14 mg |
-| Iron | 1.03 mg |
-| Magnesium | 23 mg |
-| Potassium | 322 mg |
-| Zinc | 0.26 mg |
-| Vitamin A | 44.5 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.69 mg |
-| Vitamin K1 | 14 µg |
-| Vitamin C | 144 mg |
-| Vitamin B1 | 0.072 mg |
-| Vitamin B2 | 0.086 mg |
-| Vitamin B3 | 1.24 mg |
-| Vitamin B6 | 0.51 mg |
+| Energy | 345 kcal |
+| Protein | 12.35 g |
+| Fat | 15.85 g |
+| Carbohydrate | below 24.33 g |
+| Fibre | 26.8 g |
+| Salt | below 0.2225 g |
+| Calcium | 97 mg |
+| Iron | 9.83 mg |
+| Magnesium | 130 mg |
+| Potassium | 2222 mg |
+| Zinc | 1.4 mg |
+| Selenium | 3.2 µg |
+| Vitamin B1 (thiamin) | 0.172 mg |
+| Vitamin B2 (riboflavin) | 3.197 mg |
+| Vitamin B3 (niacin) | 7.175 mg |
+| Vitamin B6 | 4.228 mg |
+| Folate (vitamin B11) | 170 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 6.4 mg |
+| Vitamin D | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20151. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168579. A nutrient that is not listed is not known.
 
 ## Recipes (2)
 

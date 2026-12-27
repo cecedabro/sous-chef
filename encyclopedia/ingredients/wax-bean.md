@@ -28,6 +28,7 @@ Butter bean or yellow bean, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 37.6 kcal |
 | Protein | 1.82 g |
 | Fat | 0.12 g |
 | Saturated fat | 0.026 g |
@@ -40,16 +41,22 @@ Butter bean or yellow bean, raw (raw; same food).
 | Potassium | 209 mg |
 | Zinc | 0.24 mg |
 | Iodine | 0.6 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.45 mg |
-| Vitamin C | 16.3 mg |
-| Vitamin B1 | 0.084 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 0.75 mg |
+| Vitamin B1 (thiamin) | 0.084 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 0.75 mg |
 | Vitamin B6 | 0.074 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 16.3 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.45 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20195. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Butter bean or yellow bean, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

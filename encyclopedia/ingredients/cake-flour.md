@@ -2,6 +2,14 @@
 
 *cakemeel*, grain, pasta and bread. Family: cake flour → flour.
 
+## What it is
+
+Foodstuff. [Wikidata Q30650470](https://www.wikidata.org/wiki/Q30650470)
+
+## What it weighs
+
+tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wheat flour, organic"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wheat flour, organic").
+
 ## Safety
 
 - allergen: contains gluten
@@ -30,6 +38,7 @@ Wheat flour, type 45 (for pastry) (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 355 kcal |
 | Protein | 8.44 g |
 | Fat | 0.82 g |
 | Saturated fat | 0.13 g |
@@ -44,17 +53,27 @@ Wheat flour, type 45 (for pastry) (as-sold; same food).
 | Zinc | 0.75 mg |
 | Iodine | below 5 µg |
 | Selenium | 2.76 µg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.031 mg |
+| Vitamin B3 (niacin) | 0.89 mg |
+| Vitamin B6 | 0.06 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.43 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.12 mg |
-| Vitamin B2 | 0.031 mg |
-| Vitamin B3 | 0.89 mg |
-| Vitamin B6 | 0.06 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9440. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Wheat flour, type 55 (for pastry)"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/cake-flour](https://www.britannica.com/topic/cake-flour)
 
 ## Recipes (10)
 

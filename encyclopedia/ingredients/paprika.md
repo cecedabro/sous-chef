@@ -6,6 +6,10 @@
 
 Spice made from ground red peppers. [Wikipedia](https://en.wikipedia.org/wiki/Paprika) · [Nederlands](https://nl.wikipedia.org/wiki/Paprikapoeder) · [Wikidata Q3127593](https://www.wikidata.org/wiki/Q3127593)
 
+## What it weighs
+
+decilitre: about 46.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, paprika").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -61,7 +65,7 @@ Paprika (as-sold; same food).
 | Saturated fat | 2.14 g |
 | Sugars | 10.3 g |
 | Fibre | 34.9 g |
-| Sodium | 68 mg |
+| Salt | below 0.17 g |
 | Calcium | 229 mg |
 | Iron | 21.14 mg |
 | Magnesium | 178 mg |
@@ -69,16 +73,26 @@ Paprika (as-sold; same food).
 | Zinc | 4.3 mg |
 | Selenium | 6 µg |
 | Vitamin A | 4926 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.33 mg |
-| Vitamin B2 | 1.23 mg |
-| Vitamin B3 | 10.1 mg |
+| Vitamin B1 (thiamin) | 0.33 mg |
+| Vitamin B2 (riboflavin) | 1.23 mg |
+| Vitamin B3 (niacin) | 10.1 mg |
 | Vitamin B6 | 2.14 mg |
-| Folate (B9) | 49 µg |
+| Folate (vitamin B11) | 49 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-879. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Paprika"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/paprika](https://www.britannica.com/topic/paprika)
 
 ## Recipes (207)
 

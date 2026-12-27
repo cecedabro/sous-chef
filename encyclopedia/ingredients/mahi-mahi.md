@@ -6,6 +6,10 @@
 
 Species of fish. Latin: *Coryphaena hippurus*. [Wikipedia](https://en.wikipedia.org/wiki/Mahi-mahi) · [Nederlands](https://nl.wikipedia.org/wiki/Goudmakreel) · [Wikidata Q14443](https://www.wikidata.org/wiki/Q14443)
 
+## What it weighs
+
+fillet: about 204 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Fish, mahimahi, raw").
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -21,37 +25,49 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 - **[macadamia](../ingredients/macadamia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
+## Choosing and keeping
+
+Mahi-mahi can be purchased whole or filleted. Store like other fish. It freezes well.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mahi-mahi), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[halibut](../ingredients/halibut.md)**: "Due to similar properties, halibut and swordfish make reasonable substitutes for mahi-mahi." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Mahi-mahi))
+- **[swordfish](../ingredients/swordfish.md)**: "Due to similar properties, halibut and swordfish make reasonable substitutes for mahi-mahi." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Mahi-mahi))
+
 ## Nutrition per 100 g
 
-Fish, cooked (average) (cooked; borrowed from fish).
+Fish, mahimahi, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 22.5 g |
-| Fat | 5.62 g |
-| Saturated fat | 1.18 g |
-| Carbohydrate | 0.32 g |
-| Sugars | trace |
+| Energy | 85 kcal |
+| Protein | 18.5 g |
+| Fat | 0.7 g |
+| Saturated fat | 0.188 g |
+| Carbohydrate | below 0 g |
 | Fibre | 0 g |
-| Salt | 0.25 g |
-| Calcium | 27.5 mg |
-| Iron | 0.6 mg |
-| Magnesium | 29.9 mg |
-| Potassium | 356 mg |
-| Zinc | 0.63 mg |
-| Iodine | 57.7 µg |
-| Selenium | 30.9 µg |
-| Vitamin A | 13 µg |
-| Vitamin D | 3.67 µg |
-| Vitamin C | 0.79 mg |
-| Vitamin B1 | 0.11 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 4.32 mg |
-| Vitamin B6 | 0.32 mg |
-| Folate (B9) | 16.1 µg |
-| Vitamin B12 | 3.9 µg |
+| Salt | below 0.22 g |
+| Calcium | 15 mg |
+| Iron | 1.13 mg |
+| Magnesium | 30 mg |
+| Potassium | 416 mg |
+| Zinc | 0.46 mg |
+| Selenium | 36.5 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.07 mg |
+| Vitamin B3 (niacin) | 6.1 mg |
+| Vitamin B6 | 0.4 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 0.6 µg |
+| Vitamin C | 0 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26140. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171959. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/mahimahi](https://www.britannica.com/animal/mahimahi) · [GBIF 2381939](https://www.gbif.org/species/2381939) · [NCBI taxonomy 34814](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=34814)
 
 ## Recipes (1)
 

@@ -8,7 +8,7 @@ Botanical variety of the onion species Allium cepa. Latin: *Allium ascalonicum*.
 
 ## What it weighs
 
-piece (large): about 45 g, piece (small): about 13 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw".
+piece (large): about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw"); piece (small): about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw"); decilitre chopped: about 67.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Shallots, raw").
 
 ## Diet
 
@@ -60,6 +60,7 @@ Shallot, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 61.7 kcal |
 | Protein | 1.81 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -75,17 +76,27 @@ Shallot, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0.036 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.1 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 8 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | below 0.08 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 8 mg |
-| Vitamin B1 | 0.036 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.1 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20097. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Shallot, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_8728](http://aims.fao.org/aos/agrovoc/c_8728) · [Britannica plant/shallot-plant](https://www.britannica.com/plant/shallot-plant) · [GBIF 2856558](https://www.gbif.org/species/2856558) · [NCBI taxonomy 1476995](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1476995) · [Plants For A Future Allium cepa aggregatum](https://pfaf.org/user/Plant.aspx?LatinName=Allium%20cepa%20aggregatum) · [World Flora Online wfo-0000755698](https://www.worldfloraonline.org/taxon/wfo-0000755698)
 
 ## Recipes (61)
 

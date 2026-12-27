@@ -11,30 +11,37 @@
 
 ## Nutrition per 100 g
 
-Skate, raw (raw; same food).
+Skate (ray), raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 15.1 g |
-| Fat | 0.4 g |
-| Saturated fat | trace |
+| Energy | 58 kcal |
+| Protein | 14 g |
+| Fat | 0.2 g |
+| Saturated fat | 0.1 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Sodium | 120 mg |
-| Calcium | 40 mg |
-| Iron | 0.5 mg |
-| Magnesium | 30 mg |
-| Potassium | 260 mg |
-| Zinc | 0.5 mg |
+| Fibre | 0 g |
+| Salt | 0.3 g |
+| Calcium | 83 mg |
+| Iron | 0.2 mg |
+| Magnesium | 18 mg |
+| Potassium | 232 mg |
+| Zinc | 0.3 mg |
 | Iodine | 20 µg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.12 mg |
-| Vitamin B2 | 0.2 mg |
-| Vitamin B3 | 2 mg |
+| Selenium | 40 µg |
+| Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 2 mg |
 | Vitamin B6 | 0.37 mg |
+| Folate (vitamin B11) | 11 µg |
 | Vitamin B12 | 6 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.7 mg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-143. A nutrient that is not listed is not known.
+Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.119. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

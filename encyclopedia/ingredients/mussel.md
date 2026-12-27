@@ -31,19 +31,26 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[monkfish](../ingredients/monkfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 
+## Choosing and keeping
+
+Mussels must generally be purchased, stored, and cooked alive in the shell to prevent spoilage.***' When selecting mussels, look for those with intact shells that are either closed firmly or that close when the mussel is tapped. Avoid and discard any that smell bad or that do not close. You should also discard those that are particularly light (likely hollow) or particularly heavy (likely full of sand). Store live mussels wrapped in a damp sack or cloth and in the fridge at 32°–35°F (0°–2°C).***' Do not submerge the mussels or store them in a sealed container, which can cause them to suffocate. Cook mussels as soon as possible, since they will degrade in quality and die with prolonged storage.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mussel), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Mussels, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 74 kcal |
 | Protein | 12.1 g |
 | Fat | 1.8 g |
 | Saturated fat | 0.4 g |
 | Carbohydrate | 2.5 g |
 | Sugars | trace |
 | Fibre | 0 g |
-| Sodium | 290 mg |
+| Salt | below 0.725 g |
 | Calcium | 38 mg |
 | Iron | 2.53 mg |
 | Magnesium | 23 mg |
@@ -51,17 +58,28 @@ Mussels, raw (raw; same food).
 | Zinc | 2.5 mg |
 | Iodine | 140 µg |
 | Selenium | 51 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.35 mg |
+| Vitamin B3 (niacin) | 1.6 mg |
+| Vitamin B6 | 0.08 mg |
+| Folate (vitamin B11) | 37 µg |
+| Vitamin B12 | 19 µg |
+| Vitamin C | trace |
 | Vitamin D | trace |
 | Vitamin E | 0.74 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.35 mg |
-| Vitamin B3 | 1.6 mg |
-| Vitamin B6 | 0.08 mg |
-| Folate (B9) | 37 µg |
-| Vitamin B12 | 19 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 16-497. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Mussels boiled"
+- 5.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Mussel, boiled/cooked in water"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/mussel](https://www.britannica.com/animal/mussel)
 
 ## Recipes (3)
 

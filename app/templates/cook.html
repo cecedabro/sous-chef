@@ -1,11 +1,39 @@
-{% extends 'base.html' %}{% block title %}Cook{% endblock %}{% block main %}
+{% extends 'base.html' %}{% from 'parts.html' import pic, dish with context %}{% block title %}Cook{% endblock %}
+{% block main %}
 <h1>What shall we cook?</h1>
-<form class="row" action="/cook"><div class="grow"><input name="q" value="{{ q }}" aria-label="What do you want to use" placeholder="use my salmon, iets met prei, or a dish name"></div><select name="most" aria-label="How much may be missing"><option value="">anything</option>{% for n in (0, 1, 2, 3) %}<option value="{{ n }}"{{ ' selected' if most == n|string }}>{{ 'nothing missing' if n == 0 else 'at most ' ~ n ~ ' missing' }}</option>{% endfor %}</select><button class="main">Find recipes</button></form>
-{% if ai %}<form id="ask" class="row" style="margin-top:10px"><div class="grow"><input name="question" required maxlength="1000" aria-label="Ask the AI" placeholder="Or ask for an idea: surprise me with the salmon"></div><button><span class="tag ai" style="margin-right:8px">AI</span>Ask</button></form><section id="answer" class="card" aria-live="polite" hidden></section>{% else %}<p class="soft">The AI is not connected yet. The app finds these recipes itself.</p>{% endif %}
-{% if want %}<div class="row"><p>With {% for i in want %}<b>{{ names[i] }}</b>{{ ' and ' if not loop.last }}{% endfor %}</p><a class="chip" href="/surprise/{{ want[0] }}">Surprise me with {{ names[want[0]] }}</a></div>{% endif %}
-{% if hits %}<div class="hits">{% for h in hits %}<a class="card" href="/recipe/{{ h.id }}"><b>{{ h.title }}</b><span class="soft">{% if cuisine.get(h.id) %}{{ cuisine[h.id][0]|title }}, {% endif %}{{ h.have }} at home</span><br>
-{% if h.missing %}<span class="missing">Missing {{ h.missing|length }}:</span> <span class="soft">{{ h.missing[:5]|join(', ') }}{{ ' and more' if h.missing|length > 5 }}</span>{% elif not h.unsure %}<span class="have">You have everything</span>{% else %}<span class="have">Nothing missing that we recognise</span>{% endif %}
-{% if h.almost %}<br><span class="soft">Maybe: {{ h.almost|join('; ') }}</span>{% endif %}{% if h.soon %}<br><span class="tag">uses {{ names[h.soon[0]] }} in time</span>{% endif %}{% if h.unsure %}<br><span class="soft">{{ h.unsure }} line{{ 's' if h.unsure > 1 }} to check yourself</span>{% endif %}</a>{% endfor %}</div>
-{% elif q %}<p>No recipe found. Try fewer words, or allow more missing.</p>{% else %}<p>Your kitchen is empty. <a href="/">Add some food</a>, or type what you feel like.</p>{% endif %}
-{% if mine %}<p class="soft">Recipes with {{ mine|join(', ') }} are left out where we recognise it. This is no proof that the others are free from it. Always read the labels.</p>{% endif %}
-<h2>With exact steps</h2><div class="chips">{% for n, r in exact.items() %}<a class="chip" href="/exact/{{ n }}">{{ r.title }}</a>{% endfor %}</div>{% endblock %}
+<form action="/cook">
+<div class="row"><div class="grow"><input name="q" value="{{ q }}" data-suggest autocomplete="off" aria-label="What do you feel like" placeholder="An ingredient or a dish: zalm, risotto"></div><button class="main">Find</button></div>
+<div class="row" style="margin-top:9px">
+<select name="most" aria-label="How much may be missing">{% for v, t in (('', 'any number missing'), ('0', 'nothing missing'), ('2', 'at most 2 missing'), ('4', 'at most 4 missing')) %}<option value="{{ v }}"{{ ' selected' if v == most }}>{{ t }}</option>{% endfor %}</select>
+<select name="cuisine" aria-label="Cuisine"><option value="">every cuisine</option>{% for x in k.cuisines|sort %}<option value="{{ x }}"{{ ' selected' if x == cuisine }}>{{ x|title }}</option>{% endfor %}</select>
+<select name="diet" aria-label="Diet"><option value="">with and without meat</option><option{{ ' selected' if diet == 'vegetarian' }}>vegetarian</option><option{{ ' selected' if diet == 'vegan' }}>vegan</option></select>
+</div></form>
+
+{% if ai %}
+<details class="card"><summary>Ask the AI for an idea</summary><form id="ask" class="row"><div class="grow"><textarea name="question" rows="2" required maxlength="1000" aria-label="Your question" placeholder="Something fresh with the salmon, not too much work"></textarea></div><button class="main">Ask</button></form><div id="answer" hidden aria-live="polite"></div></details>
+{% endif %}
+
+{% if hits %}
+<h2>{{ total }} dishes{% if want %} with {% for i in want %}{{ names[i] }}{{ ' and ' if not loop.last }}{% endfor %}{% endif %}</h2>
+{% if stock %}<p class="soft">What you need least extra for comes first.</p>{% endif %}
+<div class="dishes">
+{% for h in hits %}{% call dish(h.id, h.title) %}
+{% if cuisines_of[h.id] %}<p class="soft">{{ cuisines_of[h.id]|map('title')|join(', ') }}</p>{% endif %}
+{% if h.missing %}<p><b class="missing">Missing {{ h.missing|length }}:</b> <span class="soft">{{ h.missing[:4]|join(', ') }}{{ ' and more' if h.missing|length > 4 }}</span></p>{% elif not h.unsure %}<p class="have"><b>You have everything</b></p>{% else %}<p class="have"><b>Nothing missing that we recognise</b></p>{% endif %}
+{% if h.almost %}<p class="soft">Maybe: {{ h.almost[:3]|join('; ') }}</p>{% endif %}
+{% if h.soon %}<p><span class="tag">uses {{ names[h.soon[0]] }} in time</span></p>{% endif %}
+{% if h.unsure %}<p class="soft">{{ h.unsure }} line{{ 's' if h.unsure > 1 }} to check yourself</p>{% endif %}
+{% endcall %}{% endfor %}
+</div>
+{% if more %}<p class="row" style="justify-content:center;margin-top:20px"><a class="btn" href="/cook?q={{ q|urlencode }}&most={{ most }}&cuisine={{ cuisine }}&diet={{ diet }}&page={{ more }}">Show more</a></p>{% endif %}
+{% elif q or cuisine or diet or stock %}
+<section class="card"><p><b>No dish found.</b> Try fewer words, another cuisine, or allow more missing.</p></section>
+{% else %}
+<section class="card"><p>Your kitchen is empty. <a href="/">Add some food</a>, type what you feel like, or pick a cuisine.</p></section>
+<div class="tiles" style="margin-top:18px">{% for x in ('italian', 'thai', 'french', 'indian', 'mexican', 'japanese') if x in k.cuisines %}<a class="btn" href="/cook?cuisine={{ x }}">{{ x|title }}</a>{% endfor %}</div>
+{% endif %}
+
+{% if diet %}<p class="soft">Only dishes where we recognise every line and know that it fits. So some that do fit are not shown.</p>{% endif %}
+{% if mine %}<p class="soft">Dishes with {{ mine|join(', ') }} are left out where we recognise it. This is no proof that the others are free from it. Always read the labels.</p>{% endif %}
+<h2>With exact steps and a time plan</h2><div class="chips">{% for n, r in exact.items() %}<a class="chip" href="/exact/{{ n }}">{{ r.title }}</a>{% endfor %}</div>
+{% endblock %}

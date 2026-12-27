@@ -8,7 +8,7 @@ Green and acidic citrus fruit of various Citrus species. [Wikipedia](https://en.
 
 ## What it weighs
 
-piece: about 65 g, slice: about 10 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Lime, raw".
+piece: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lime, raw"); slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lime, raw").
 
 ## Diet
 
@@ -54,6 +54,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Chana masala](../mixes/w-chana-masala.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Tajín seasoning](../mixes/w-tajin-seasoning.md)
 
+## Choosing and keeping
+
+Like with other citrus fruits, look for limes that are firm, shiny, and heavy, without significant blemishes, bruising, dryness, or soft spots. Limes with more yellow coloration tend to be less tart than greener limes. Store whole limes in plastic in the fridge, where they will keep for up to several weeks.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lime), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [thai](../cuisines/thai.md): in 3 of 36 recipes
@@ -65,6 +71,7 @@ Lime, flesh without skin, without seeds, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 39.3 kcal |
 | Protein | 1.13 g |
 | Fat | below 0.3 g |
 | Saturated fat | below 0.01 g |
@@ -80,17 +87,27 @@ Lime, flesh without skin, without seeds, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 1.03 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | 0.023 mg |
+| Vitamin B3 (niacin) | 0.25 mg |
+| Vitamin B6 | 0.018 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 29.3 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.45 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 29.3 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | 0.023 mg |
-| Vitamin B3 | 0.25 mg |
-| Vitamin B6 | 0.018 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13067. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Lime, pulp, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/lime](https://www.britannica.com/plant/lime)
 
 ## Recipes (41)
 

@@ -23,6 +23,7 @@ Mango juice, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 38.8 kcal |
 | Protein | 0.19 g |
 | Fat | 0 g |
 | Saturated fat | trace |
@@ -35,14 +36,20 @@ Mango juice, fresh (raw; same food).
 | Iodine | 3 µg |
 | Selenium | 0.1 µg |
 | Vitamin A | 31.3 µg |
+| Vitamin B1 (thiamin) | 0.01 mg |
+| Vitamin B6 | 0.12 mg |
+| Folate (vitamin B11) | 27.1 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.05 mg |
-| Vitamin B1 | 0.01 mg |
-| Vitamin B6 | 0.12 mg |
-| Folate (B9) | 27.1 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 2023. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Mango juice, fresh"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

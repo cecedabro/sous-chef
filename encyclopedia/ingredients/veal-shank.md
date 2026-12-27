@@ -23,6 +23,7 @@ Veal, knuckle or shank, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 118 kcal |
 | Protein | 21.3 g |
 | Fat | 3.66 g |
 | Saturated fat | 1.11 g |
@@ -34,11 +35,17 @@ Veal, knuckle or shank, raw (raw; same food).
 | Iron | 1.2 mg |
 | Zinc | 5.01 mg |
 | Selenium | 6.29 µg |
-| Vitamin B3 | 5.92 mg |
+| Vitamin B3 (niacin) | 5.92 mg |
 | Vitamin B6 | 0.3 mg |
 | Vitamin B12 | 2.3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6583. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 23.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Veal, knuckle or shank, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

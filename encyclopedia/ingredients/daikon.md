@@ -25,35 +25,51 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[pork belly](../ingredients/pork-belly.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 
+## Choosing and keeping
+
+When selecting white radishes, you want to look for those with firm and heavy flesh with no softness, bruising, sponginess, or wrinkling. If the greens are still attached, they should be bright green and healthy-looking. The root keeps well, wrapped in a paper towel inside a plastic container, for a couple weeks. Make sure to remove the leaves from the root before storage, because they will otherwise sap the root and make it spongy. The leaves will keep in a plastic container for a few days.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:White_Radish), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[jicama](../ingredients/jicama.md)**: "If you can't find any variety of white radish, jicama will provide a similar crisp and watery texture, though the flavor is quite different." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:White_Radish))
+- **[potato chips](../ingredients/potato-chips.md)**: "If you can't find any variety of white radish, jicama will provide a similar crisp and watery texture, though the flavor is quite different." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:White_Radish))
+
 ## Nutrition per 100 g
 
 Radish, white/mooli, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 15 kcal |
 | Protein | 0.8 g |
 | Fat | 0.1 g |
 | Saturated fat | trace |
 | Carbohydrate | 2.9 g |
 | Sugars | 2.9 g |
-| Sodium | 27 mg |
+| Salt | below 0.0675 g |
 | Calcium | 30 mg |
 | Iron | 0.4 mg |
 | Magnesium | 15 mg |
 | Potassium | 220 mg |
 | Zinc | 0.3 mg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 38 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 24 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 24 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 0.5 mg |
-| Vitamin B6 | 0.07 mg |
-| Folate (B9) | 38 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-331. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 3687763](https://www.gbif.org/species/3687763) · [World Flora Online wfo-0001365557](https://www.worldfloraonline.org/taxon/wfo-0001365557)
 
 ## Recipes (3)
 

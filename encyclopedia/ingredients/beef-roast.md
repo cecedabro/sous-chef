@@ -24,6 +24,7 @@ Beef, round, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 187 kcal |
 | Protein | 20.7 g |
 | Fat | 11.5 g |
 | Saturated fat | 4.54 g |
@@ -39,18 +40,28 @@ Beef, round, raw (raw; same food).
 | Iodine | 2.41 µg |
 | Selenium | 5.24 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.082 mg |
+| Vitamin B2 (riboflavin) | 0.13 mg |
+| Vitamin B3 (niacin) | 6.18 mg |
+| Vitamin B6 | 0.61 mg |
+| Folate (vitamin B11) | 11 µg |
+| Vitamin B12 | 1.49 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.4 µg |
 | Vitamin E | 0.35 mg |
 | Vitamin K1 | 1.4 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.082 mg |
-| Vitamin B2 | 0.13 mg |
-| Vitamin B3 | 6.18 mg |
-| Vitamin B6 | 0.61 mg |
-| Folate (B9) | 11 µg |
-| Vitamin B12 | 1.49 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6102. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 28.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beef, round, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[FoodOn 00002734](http://purl.obolibrary.org/obo/FOODON_00002734)
 
 ## Recipes (2)
 

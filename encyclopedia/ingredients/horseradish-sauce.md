@@ -14,22 +14,23 @@ Horseradish sauce (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 153 kcal |
 | Protein | 2.5 g |
 | Fat | 8.4 g |
 | Saturated fat | 1.1 g |
 | Carbohydrate | 17.9 g |
 | Sugars | 15 g |
 | Fibre | 2.5 g |
-| Sodium | 910 mg |
+| Salt | below 2.275 g |
 | Calcium | 43 mg |
 | Iron | 0.6 mg |
 | Magnesium | 18 mg |
 | Potassium | 220 mg |
 | Zinc | 0.4 mg |
 | Vitamin A | trace |
-| Vitamin D | trace |
-| Vitamin C | trace |
 | Vitamin B12 | trace |
+| Vitamin C | trace |
+| Vitamin D | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-314. A nutrient that is not listed is not known.
 

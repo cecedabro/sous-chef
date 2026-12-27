@@ -1,0 +1,71 @@
+{% extends 'base.html' %}{% from 'parts.html' import pic, tile, dish, out with context %}{% block title %}{{ d.name|capitalize }}{% endblock %}
+{% macro source(id) %}<a href="/sources#{{ id }}">{{ cards[id].name if id in cards else id }}</a>{% endmacro %}
+{% block main %}
+<p class="soft"><a href="/learn">Learn</a> › <a href="/learn?kind=ingredients&group={{ d.group|urlencode }}">{{ d.group }}</a>{% for i, n in d.family|reverse if n != d.group %} › <a href="/learn/ingredients/{{ i }}">{{ n }}</a>{% endfor %}</p>
+<div class="top">{{ pic(d.id, lazy=False) }}<div>
+<h1 class="first">{{ d.name }}</h1>
+<p class="soft">{{ d.dutch }} (Dutch){% if d.identity and d.identity.latin %} · <i>{{ d.identity.latin }}</i>{% endif %}</p>
+{% if d.identity and d.identity.description %}<p class="first">{{ d.identity.description }}</p>{% endif %}
+<p>{% if d.diet.get('vegan') == 'yes' %}<span class="tag">vegan</span>{% elif d.diet.get('vegetarian') == 'yes' %}<span class="tag">vegetarian</span>{% endif %}
+{% for a, level, sure in d.allergens %}<span class="tag{{ ' hot' if a in mine }}">{{ level.replace('_', ' ') }} {{ a }}</span> {% endfor %}{% if wild %}<span class="tag">wild plant</span>{% endif %}</p>
+<div class="row">
+<form method="post" action="/stock"><input type="hidden" name="ingredient" value="{{ d.id }}"><input type="hidden" name="back" value="{{ here }}">{% if d.id in stock %}<span class="tag">at home{{ ', low' if stock[d.id].level == 'low' }}</span>{% else %}<button>I have this</button>{% endif %}</form>
+<form method="post" action="/shopping"><input type="hidden" name="ingredient" value="{{ d.id }}"><input type="hidden" name="back" value="{{ here }}"><button>Buy</button></form>
+{% if d.recipes %}<a class="btn main" href="/cook?q={{ d.name|urlencode }}">Cook with it</a><a class="btn" href="/surprise/{{ d.id }}">Surprise me</a>{% endif %}
+</div></div></div>
+
+{% if wild %}<p class="card warn">Only eat a wild plant when you are completely sure which plant it is.{% if wild.part %} Eaten: {{ wild.part }}.{% endif %}{% if wild_page %} <a href="/read/{{ wild_page }}">Read about picking it</a>{% endif %}</p>{% endif %}
+{% if d.care %}<section class="card"><h2 style="margin-top:0">Good to know</h2><ul class="lines">{% for f in d.care %}<li><span class="first">{{ f.text }}<br><span class="soft">{{ f.because|cite }}</span></span></li>{% endfor %}</ul></section>{% endif %}
+
+<nav class="jump" aria-label="On this page">
+{% if d.goes_with or d.mixes %}<a href="#pairs">Goes with</a>{% endif %}{% if d.guides %}<a href="#guide">Choose and keep</a>{% endif %}{% if d.swaps or d.replaces %}<a href="#swaps">Instead of it</a>{% endif %}{% if d.nutrition %}<a href="#food">Nutrition</a>{% endif %}{% if d.tastes %}<a href="#taste">Taste</a>{% endif %}{% if d.weights %}<a href="#weight">Weights</a>{% endif %}{% if d.recipes %}<a href="#dishes">Dishes</a>{% endif %}<a href="#proof">Sources</a>
+</nav>
+
+{% if d.goes_with or d.mixes %}
+<section id="pairs"><h2>Goes with</h2>
+<ul class="lines pairs">{% for i, n, why in d.goes_with[:12] %}<li>{{ pic(i) }}<span><a href="/learn/ingredients/{{ i }}"><b>{{ n }}</b></a><small>{{ why[0] }}</small></span></li>{% endfor %}</ul>
+{% if d.mixes %}<h3>In these mixes</h3><div class="chips">{% for m in d.mixes[:16] %}<a class="chip" href="/learn/mixes/{{ m.id|replace('/', '-') }}">{{ m.title }}</a>{% endfor %}</div>{% endif %}
+{% if d.cuisines %}<h3>Used more than elsewhere in</h3><div class="chips">{% for c, n, all in d.cuisines %}<a class="chip" href="/learn/cuisines/{{ c }}">{{ c|title }} <small>{{ n }} of {{ all }} recipes</small></a>{% endfor %}</div>{% endif %}
+</section>
+{% endif %}
+
+{% if d.guides %}
+<section id="guide">{% for title, (text, url) in d.guides.items() %}<h2>{{ title }}</h2><div class="text">{{ text|metric|markdown }}</div><p class="proof">{{ out(url, 'Wikibooks Cookbook') }}, CC BY-SA 4.0</p>{% endfor %}</section>
+{% endif %}
+
+{% if d.swaps or d.replaces %}
+<section id="swaps">{% if d.swaps %}<h2>Instead of it</h2>{% for i, n, text, url in d.swaps %}<div class="quote"><a href="/learn/ingredients/{{ i }}"><b class="first">{{ n }}</b></a><br>"{{ text }}" <span class="proof">{{ out(url, 'Wikibooks') }}</span></div>{% endfor %}{% endif %}
+{% if d.replaces %}<h3>It can stand in for</h3><div class="chips">{% for i, n, text, url in d.replaces %}<a class="chip" href="/learn/ingredients/{{ i }}#swaps">{{ n }}</a>{% endfor %}</div>{% endif %}</section>
+{% endif %}
+
+{% if d.nutrition %}
+<section id="food"><h2>Nutrition per 100 g</h2>
+<p class="soft">{{ d.nutrition.food }}, {{ d.nutrition.state|replace('-', ' ') }}{{ '. ' ~ d.nutrition.note|capitalize if d.nutrition.note != 'same food' }}. From {{ source(d.nutrition.source) }}.</p>
+{% if rich %}<div class="chips">{% for r in rich if r.percent >= 15 %}<span class="chip"><b>{{ r.name }}</b> {{ r.percent|round|int }}% of a day</span>{% endfor %}</div>{% endif %}
+<div class="nutri">{% for title, rows in d.nutrients.items() %}
+<div><h3>{{ title }}</h3><table class="facts">{% for r in rows %}<tr><td style="width:44%">{{ r.name }}</td><td class="n">{{ {'trace': 'a trace', 'below': 'less than ' ~ r.amount|number ~ ' ' ~ r.unit}.get(r.note) or r.amount|number ~ ' ' ~ r.unit }}</td><td style="width:30%">{% if r.percent is not none %}<div class="level{{ ' limit' if r.id in label.limits }}" role="img" aria-label="{{ r.percent|round|int }}% of a day"><i style="width:{{ [r.percent, 100]|min }}%"></i></div>{% endif %}</td></tr>{% endfor %}</table></div>{% endfor %}</div>
+<p class="soft">The bar is the share of a day: {{ out(label.url, 'EU food label amounts') }}, one number for all adults. What is not in the list is not known, not zero.</p>
+{% if d.tables|length > 1 %}<details><summary>What the other tables say ({{ d.tables|length }})</summary><div class="scroll"><table class="facts"><tr><th>Food</th><th>Table</th><th class="n">kcal</th><th class="n">protein</th><th class="n">fat</th><th class="n">carbs</th><th class="n">fibre</th></tr>
+{% for state, food, src, url, how, v in d.tables %}<tr><td>{{ food }}</td><td>{{ source(src) }}</td>{% for n in ('energy-kcal', 'protein', 'fat', 'carbohydrate', 'fibre') %}<td class="n">{{ v[n]|number if v.get(n) is not none else '?' }}</td>{% endfor %}</tr>{% endfor %}</table></div><p class="soft">Countries measure other samples in other ways, so the numbers differ. We show one table and never mix them.</p></details>{% endif %}
+</section>
+{% endif %}
+
+<div class="even">
+{% if d.tastes %}<section id="taste"><h2>Taste</h2><table class="facts">{% set seen = namespace(s=[]) %}{% for t in d.tastes if t.sense not in seen.s %}{% set seen.s = seen.s + [t.sense] %}<tr><td style="width:24%" class="first">{{ t.sense }}</td><td><div class="level" role="img" aria-label="{{ t.score|round|int }} of 100"><i style="width:{{ t.score }}%"></i></div></td><td class="n">{{ t.score|round|int }}</td><td class="soft">{{ t.state }}</td></tr>{% endfor %}</table><p class="soft">0 to 100, by a trained tasting panel: {{ source('dutch-taste-database') }}.</p></section>{% endif %}
+{% if d.weights %}<section id="weight"><h2>What it weighs</h2><table class="facts">{% for unit, grams, food, src in d.weights %}<tr><td>1 {{ unit }}</td><td class="n">{{ grams|number }} g</td><td class="proof">{{ source(src) }}</td></tr>{% endfor %}</table></section>{% endif %}
+</div>
+
+{% if d.footprints %}
+<section id="footprint"><h2>Footprint</h2><table class="facts">{% for f in d.footprints[:4] %}<tr><td>{{ f.name_en }}</td><td class="n">{{ f.co2|number }} kg CO₂e</td><td class="soft">per kilo, up to the {{ f.stage }}</td><td class="proof">{{ source(f.source_id) }}</td></tr>{% endfor %}</table><p class="soft">Averages with wide margins. RIVM asks not to use them to compare one food with another.</p></section>
+{% endif %}
+
+{% if d.kinds %}<h2>Kinds of {{ d.name }}</h2><div class="strip">{% for i, n in d.kinds[:20] %}{{ tile(i) }}{% endfor %}</div>{% endif %}
+
+{% if d.recipes %}<section id="dishes"><h2>Dishes with it</h2><p class="soft">{{ d.recipes|length }} in our collection, the simplest first.</p><div class="dishes">{% for r in d.recipes[:6] %}{% call dish(r, titles[r]) %}{% endcall %}{% endfor %}</div></section>{% endif %}
+
+<section id="proof"><h2>Where this comes from</h2>
+{% if d.elsewhere or d.identity %}<p>The same in other databases: {% if d.identity %}{{ out('https://www.wikidata.org/wiki/' ~ d.identity.wikidata, 'Wikidata ' ~ d.identity.wikidata) }}{% if d.identity.article_en %}, {{ out('https://en.wikipedia.org/wiki/' ~ d.identity.article_en|replace(' ', '_')|urlencode, 'Wikipedia') }}{% endif %}{% if d.identity.article_nl %}, {{ out('https://nl.wikipedia.org/wiki/' ~ d.identity.article_nl|replace(' ', '_')|urlencode, 'Wikipedia in Dutch') }}{% endif %}{% endif %}{% for name, value, url in d.elsewhere %}, {{ out(url, name) }}{% endfor %}.</p>{% endif %}
+<details><summary>Every claim on this page ({{ d.claims|length }})</summary><div class="scroll"><table class="facts"><tr><th>What</th><th>It says</th><th>Source</th><th>Record</th><th>How we linked it</th></tr>
+{% for c in d.claims %}<tr><td>{{ c.what|replace('-', ' ') }}</td><td>{{ c.says|string|truncate(110) }}</td><td>{{ source(c.source) if c.source in cards else c.source }}</td><td>{% if c.url %}{{ out(c.url, c.record or 'page') }}{% else %}{{ c.record or '' }}{% endif %}</td><td>{{ c.how or '' }}</td></tr>{% endfor %}</table></div></details>
+<p class="soft">What goes with what is counted by us in the {{ source('wikibooks') }} and in {{ source('flavorgraph') }}.</p></section>
+{% endblock %}

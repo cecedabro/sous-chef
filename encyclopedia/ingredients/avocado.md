@@ -8,7 +8,7 @@ Species of plant, use Q961769 for the fruit. Latin: *Persea americana*. [Wikiped
 
 ## What it weighs
 
-piece (large): about 220 g, piece (small): about 130 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Avocado, raw".
+piece (large): about 220 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Avocado, raw"); piece (small): about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Avocado, raw"); decilitre cubes: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Avocados, raw, all commercial varieties"); decilitre sliced: about 61.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Avocados, raw, all commercial varieties").
 
 ## Diet
 
@@ -41,6 +41,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [avocado](../ingredients/avocado.md) + [cilantro](../ingredients/cilantro.md) + [red onion](../ingredients/red-onion.md): 3 recipes
 - [avocado](../ingredients/avocado.md) + [lime juice](../ingredients/lime-juice.md) + [red onion](../ingredients/red-onion.md): 3 recipes
 
+## Choosing and keeping
+
+Avocados only begin to ripen after picking. Depending on when you want to use it, you can purchase avocados anywhere from underripe to just ripe. Avocados ripen at room temperature a few days after they are picked, but they ripen faster if stored with other fruit such as bananas. They are ready to use when the flesh near the stem is starting to give but is not mushy. Once ripe, they can be stored in the fridge for up to a week to prevent undesirable browning.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Avocado), CC BY-SA 4.0.
+
+## Season
+
+The precise season for avocados depends highly on the cultivar, but nearly all varieties reach their peak season around spring. The Hass avocado is the only variety that is available all year.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Avocado), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 5 of 52 recipes
@@ -52,6 +64,7 @@ Avocado, flesh without skin, pitted, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 203 kcal |
 | Protein | 1.56 g |
 | Fat | 20.6 g |
 | Saturated fat | 4.51 g |
@@ -67,17 +80,28 @@ Avocado, flesh without skin, pitted, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0.052 mg |
+| Vitamin B2 (riboflavin) | 0.037 mg |
+| Vitamin B3 (niacin) | 1.56 mg |
+| Vitamin B6 | 0.17 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 2.23 mg |
 | Vitamin K1 | 14.5 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.052 mg |
-| Vitamin B2 | 0.037 mg |
-| Vitamin B3 | 1.56 mg |
-| Vitamin B6 | 0.17 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13004. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.2 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Avocado"
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Avocado, pulp, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[GBIF 3034046](https://www.gbif.org/species/3034046) · [NCBI taxonomy 3435](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3435) · [World Flora Online wfo-0000465160](https://www.worldfloraonline.org/taxon/wfo-0000465160)
 
 ## Recipes (20)
 

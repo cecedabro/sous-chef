@@ -30,7 +30,37 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Pumpkin, canned, without salt (tinned; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 34 kcal |
+| Protein | 1.1 g |
+| Fat | 0.28 g |
+| Saturated fat | 0.146 g |
+| Carbohydrate | below 5.19 g |
+| Sugars | 3.3 g |
+| Fibre | 2.9 g |
+| Salt | below 0.0125 g |
+| Calcium | 26 mg |
+| Iron | 1.39 mg |
+| Magnesium | 23 mg |
+| Potassium | 206 mg |
+| Zinc | 0.17 mg |
+| Selenium | 0.4 µg |
+| Vitamin A | below 1556.2 µg |
+| Vitamin B1 (thiamin) | 0.024 mg |
+| Vitamin B2 (riboflavin) | 0.054 mg |
+| Vitamin B3 (niacin) | 0.367 mg |
+| Vitamin B6 | 0.056 mg |
+| Folate (vitamin B11) | 12 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4.2 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.06 mg |
+| Vitamin K1 | 16 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168450. A nutrient that is not listed is not known.
 
 ## Recipes (8)
 

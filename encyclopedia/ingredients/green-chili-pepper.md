@@ -2,9 +2,13 @@
 
 *groene peper*, vegetable. Family: green chili pepper → chili pepper.
 
+## What it is
+
+Type of chili pepper; unripened chili pods. [Wikidata Q16641308](https://www.wikidata.org/wiki/Q16641308)
+
 ## What it weighs
 
-piece: about 7 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pepper, chili, green, raw".
+piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pepper, chili, green, raw"); decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, green, raw").
 
 ## Diet
 
@@ -60,6 +64,7 @@ Pepper, chili, green, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 33 kcal |
 | Protein | 2 g |
 | Fat | 0.2 g |
 | Saturated fat | 0 g |
@@ -75,15 +80,15 @@ Pepper, chili, green, raw (raw; same food).
 | Iodine | 0.5 µg |
 | Selenium | 1 µg |
 | Vitamin A | 111 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.09 mg |
+| Vitamin B3 (niacin) | 0.9 mg |
+| Vitamin B6 | 0.3 mg |
+| Folate (vitamin B11) | 23 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 243 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.7 mg |
-| Vitamin C | 243 mg |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.09 mg |
-| Vitamin B3 | 0.9 mg |
-| Vitamin B6 | 0.3 mg |
-| Folate (B9) | 23 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.146. A nutrient that is not listed is not known.
 

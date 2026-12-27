@@ -6,6 +6,10 @@
 
 Viscous by-product of the refining of sugarcane, grapes, or sugar beets into sugar, often used in cookie baking. [Wikipedia](https://en.wikipedia.org/wiki/Molasses) · [Nederlands](https://nl.wikipedia.org/wiki/Melasse) · [Wikidata Q154389](https://www.wikidata.org/wiki/Q154389)
 
+## What it weighs
+
+decilitre: about 142 g ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), "Molasses").
+
 ## Diet
 
 vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -51,6 +55,7 @@ Cane molasses (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 300 kcal |
 | Protein | 0 g |
 | Fat | 0.1 g |
 | Saturated fat | 0.018 g |
@@ -64,17 +69,27 @@ Cane molasses (as-sold; same food).
 | Potassium | 1460 mg |
 | Zinc | 0.29 mg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.041 mg |
+| Vitamin B2 (riboflavin) | 0.002 mg |
+| Vitamin B3 (niacin) | 0.93 mg |
+| Vitamin B6 | 0.67 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.041 mg |
-| Vitamin B2 | 0.002 mg |
-| Vitamin B3 | 0.93 mg |
-| Vitamin B6 | 0.67 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31067. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cane molasses"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/molasses](https://www.britannica.com/topic/molasses)
 
 ## Recipes (39)
 

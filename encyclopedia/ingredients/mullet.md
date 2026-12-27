@@ -23,6 +23,7 @@ Mullet, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 118 kcal |
 | Protein | 20.1 g |
 | Fat | 3.62 g |
 | Saturated fat | 1.17 g |
@@ -38,18 +39,24 @@ Mullet, raw (raw; same food).
 | Iodine | 14 µg |
 | Selenium | 168 µg |
 | Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | 0.16 mg |
+| Vitamin B2 (riboflavin) | 0.24 mg |
+| Vitamin B3 (niacin) | 6.31 mg |
+| Vitamin B6 | 0.37 mg |
+| Folate (vitamin B11) | 9 µg |
+| Vitamin B12 | 5.56 µg |
+| Vitamin C | 1.2 mg |
 | Vitamin D | 2.12 µg |
 | Vitamin E | 0.64 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 1.2 mg |
-| Vitamin B1 | 0.16 mg |
-| Vitamin B2 | 0.24 mg |
-| Vitamin B3 | 6.31 mg |
-| Vitamin B6 | 0.37 mg |
-| Folate (B9) | 9 µg |
-| Vitamin B12 | 5.56 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26091. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 12.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Mullet, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

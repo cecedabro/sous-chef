@@ -6,6 +6,10 @@
 
 Type of rice grown mainly in Southeast and East Asia, with opaque grains, very low amylose content; especially sticky when cooked; does not contain gluten. [Wikipedia](https://en.wikipedia.org/wiki/Glutinous_rice) · [Nederlands](https://nl.wikipedia.org/wiki/Kleefrijst) · [Wikidata Q115443](https://www.wikidata.org/wiki/Q115443)
 
+## What it weighs
+
+decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Rice, white, glutinous, unenriched, uncooked").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -23,7 +27,33 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Rice, white, glutinous, unenriched, uncooked (raw; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 370 kcal |
+| Protein | 6.81 g |
+| Fat | 0.55 g |
+| Saturated fat | 0.111 g |
+| Carbohydrate | below 78.88 g |
+| Fibre | 2.8 g |
+| Salt | below 0.0175 g |
+| Calcium | 11 mg |
+| Iron | 1.6 mg |
+| Magnesium | 23 mg |
+| Potassium | 77 mg |
+| Zinc | 1.2 mg |
+| Selenium | 15.1 µg |
+| Vitamin B1 (thiamin) | 0.18 mg |
+| Vitamin B2 (riboflavin) | 0.055 mg |
+| Vitamin B3 (niacin) | 2.145 mg |
+| Vitamin B6 | 0.107 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168883. A nutrient that is not listed is not known.
 
 ## Recipes (7)
 

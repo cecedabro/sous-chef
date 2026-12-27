@@ -16,5 +16,9 @@ Species of plant. Latin: *Galinsoga parviflora*. [Wikipedia](https://en.wikipedi
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 3132570](https://www.gbif.org/species/3132570) · [NCBI taxonomy 176602](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=176602) · [Plants For A Future Galinsoga parviflora](https://pfaf.org/user/Plant.aspx?LatinName=Galinsoga%20parviflora) · [World Flora Online wfo-0000135740](https://www.worldfloraonline.org/taxon/wfo-0000135740)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

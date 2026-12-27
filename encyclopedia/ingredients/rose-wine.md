@@ -25,6 +25,7 @@ Wine, rose (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 69.2 kcal |
 | Protein | 0.15 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -39,18 +40,25 @@ Wine, rose (as-sold; same food).
 | Zinc | 0.034 mg |
 | Iodine | 1 µg |
 | Selenium | 0.1 µg |
+| Vitamin B1 (thiamin) | 0.005 mg |
+| Vitamin B2 (riboflavin) | 0.04 mg |
+| Vitamin B3 (niacin) | 0.085 mg |
+| Vitamin B6 | 0.022 mg |
+| Folate (vitamin B11) | 0.1 µg |
+| Vitamin B12 | trace |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.005 mg |
-| Vitamin B2 | 0.04 mg |
-| Vitamin B3 | 0.085 mg |
-| Vitamin B6 | 0.022 mg |
-| Folate (B9) | 0.1 µg |
-| Vitamin B12 | trace |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 5216. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Rose wine"
+- 1.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Wine, rose"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

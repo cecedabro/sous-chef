@@ -6,6 +6,10 @@
 
 Type of pasta. [Wikipedia](https://en.wikipedia.org/wiki/Ravioli) · [Nederlands](https://nl.wikipedia.org/wiki/Ravioli) · [Wikidata Q20053](https://www.wikidata.org/wiki/Q20053)
 
+## What it weighs
+
+decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pasta, plain, uncooked").
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -27,6 +31,7 @@ Pasta (e.g. ravioli), filled, cooked (average) (cooked; the closest food in the 
 
 | What | Amount |
 |---|---|
+| Energy | 198 kcal |
 | Protein | 7.97 g |
 | Fat | 6.48 g |
 | Saturated fat | 2.88 g |
@@ -42,16 +47,16 @@ Pasta (e.g. ravioli), filled, cooked (average) (cooked; the closest food in the 
 | Iodine | below 20 µg |
 | Selenium | below 27.8 µg |
 | Vitamin A | 19.7 µg |
+| Vitamin B1 (thiamin) | 0.13 mg |
+| Vitamin B2 (riboflavin) | 0.058 mg |
+| Vitamin B3 (niacin) | 0.67 mg |
+| Vitamin B6 | 0.05 mg |
+| Folate (vitamin B11) | 18.5 µg |
+| Vitamin B12 | 0.47 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.69 µg |
 | Vitamin E | 0.49 mg |
 | Vitamin K1 | 0.78 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.13 mg |
-| Vitamin B2 | 0.058 mg |
-| Vitamin B3 | 0.67 mg |
-| Vitamin B6 | 0.05 mg |
-| Folate (B9) | 18.5 µg |
-| Vitamin B12 | 0.47 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25216. A nutrient that is not listed is not known.
 

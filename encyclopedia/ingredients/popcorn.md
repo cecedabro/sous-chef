@@ -32,17 +32,22 @@ Popcorn, salted, retail (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 470 kcal |
 | Protein | 9 g |
 | Fat | 23.5 g |
 | Carbohydrate | 59.3 g |
 | Sugars | 0.6 g |
 | Fibre | 9.3 g |
-| Sodium | 730 mg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
+| Salt | below 1.825 g |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-692. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/popcorn](https://www.britannica.com/topic/popcorn)
 
 ## Recipes (1)
 

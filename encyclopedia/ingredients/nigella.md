@@ -27,6 +27,10 @@ Genus of plants. Latin: *Nigella*. [Wikipedia](https://en.wikipedia.org/wiki/Nig
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 3033657](https://www.gbif.org/species/3033657) · [NCBI taxonomy 3443](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3443) · [World Flora Online wfo-4000026121](https://www.worldfloraonline.org/taxon/wfo-4000026121)
+
 ## Recipes (4)
 
 - [Genfo (Ethiopian Porridge)](../../catalogue/recipes/g/genfo-ethiopian-porridge.md)

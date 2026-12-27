@@ -8,7 +8,7 @@ Food made from the parboiled groats of several different wheat species. [Wikiped
 
 ## What it weighs
 
-decilitre: about 80 g, tablespoon: about 13 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Bulgur, uncooked".
+decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Bulgur, uncooked"); tablespoon: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Bulgur, uncooked").
 
 ## Diet
 
@@ -32,12 +32,19 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[pomegranate molasses](../ingredients/pomegranate-molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[green lentil](../ingredients/green-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+Like with other grains, store bulgur in an airtight container away from light, heat, and moisture. It will keep for a couple years at room temperature but will eventually go rancid—freezing extends this shelf, though you will probably consume reasonable quantities before this is necessary. Bulgur can also be cooked before freezing.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bulgur), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Bulgur, uncooked (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 288 kcal |
 | Protein | 11.8 g |
 | Fat | 1.9 g |
 | Saturated fat | 0.2 g |
@@ -53,17 +60,23 @@ Bulgur, uncooked (raw; same food).
 | Iodine | 0 µg |
 | Selenium | 4 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.18 mg |
+| Vitamin B2 (riboflavin) | 0.04 mg |
+| Vitamin B3 (niacin) | 1.5 mg |
+| Vitamin B6 | 0.19 mg |
+| Folate (vitamin B11) | 23 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.18 mg |
-| Vitamin B2 | 0.04 mg |
-| Vitamin B3 | 1.5 mg |
-| Vitamin B6 | 0.19 mg |
-| Folate (B9) | 23 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.233. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Wheat bulgur, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (8)
 

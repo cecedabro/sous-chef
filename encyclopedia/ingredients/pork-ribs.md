@@ -45,6 +45,7 @@ Pork, spare-ribs, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 237 kcal |
 | Protein | 18 g |
 | Fat | 18 g |
 | Saturated fat | 7.16 g |
@@ -60,18 +61,28 @@ Pork, spare-ribs, raw (raw; same food).
 | Iodine | 0.8 µg |
 | Selenium | below 40 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.66 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 5.35 mg |
+| Vitamin B6 | 0.37 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0.38 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 2.3 µg |
 | Vitamin E | 0.37 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.66 mg |
-| Vitamin B2 | 0.16 mg |
-| Vitamin B3 | 5.35 mg |
-| Vitamin B6 | 0.37 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0.38 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28400. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pork, spare-ribs, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[FoodOn 00003270](http://purl.obolibrary.org/obo/FOODON_00003270)
 
 ## Recipes (11)
 

@@ -22,9 +22,19 @@ Unfiltered and unsweetened apple juice. [Wikipedia](https://en.wikipedia.org/wik
 
 [Honey Apple Marinade](../mixes/h-honey-apple-marinade.md)
 
+## Choosing and keeping
+
+Apple cider usually needs to be refrigerated, where it will keep for around a week.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Apple_Cider), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
+
+## The same in other databases
+
+[Britannica topic/sweet-cider](https://www.britannica.com/topic/sweet-cider)
 
 ## Recipes (10)
 

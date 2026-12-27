@@ -30,11 +30,12 @@ Cherries, glace (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 294 kcal |
 | Protein | 0.4 g |
 | Fat | trace |
 | Saturated fat | trace |
 | Carbohydrate | 78.1 g |
-| Sodium | 27 mg |
+| Salt | below 0.0675 g |
 | Calcium | 56 mg |
 | Iron | 0.9 mg |
 | Magnesium | 5 mg |
@@ -42,15 +43,15 @@ Cherries, glace (as-sold; same food).
 | Zinc | 0.1 mg |
 | Selenium | trace |
 | Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | trace |
+| Vitamin B6 | trace |
+| Folate (vitamin B11) | trace |
+| Vitamin B12 | 0 µg |
+| Vitamin C | trace |
 | Vitamin D | 0 µg |
 | Vitamin E | trace |
-| Vitamin C | trace |
-| Vitamin B1 | trace |
-| Vitamin B2 | trace |
-| Vitamin B3 | trace |
-| Vitamin B6 | trace |
-| Folate (B9) | trace |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-335. A nutrient that is not listed is not known.
 

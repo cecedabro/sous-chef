@@ -22,6 +22,7 @@ Soy protein, textured, rehydrated (cooked; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 150 kcal |
 | Protein | 18.6 g |
 | Fat | 2.9 g |
 | Saturated fat | 0.47 g |
@@ -36,15 +37,15 @@ Soy protein, textured, rehydrated (cooked; same food).
 | Zinc | 2.1 mg |
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
+| Vitamin B1 (thiamin) | 0.062 mg |
+| Vitamin B2 (riboflavin) | 0.018 mg |
+| Vitamin B3 (niacin) | 0.77 mg |
+| Vitamin B6 | 0.21 mg |
+| Folate (vitamin B11) | 52.7 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.3 mg |
 | Vitamin K1 | 5.7 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.062 mg |
-| Vitamin B2 | 0.018 mg |
-| Vitamin B3 | 0.77 mg |
-| Vitamin B6 | 0.21 mg |
-| Folate (B9) | 52.7 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20591. A nutrient that is not listed is not known.
 

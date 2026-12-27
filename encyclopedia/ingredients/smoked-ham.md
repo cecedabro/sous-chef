@@ -17,6 +17,7 @@ Cured ham, smoked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 246 kcal |
 | Protein | 24.2 g |
 | Fat | 16.1 g |
 | Saturated fat | 6.72 g |
@@ -31,18 +32,24 @@ Cured ham, smoked (as-sold; same food).
 | Zinc | 0.28 mg |
 | Iodine | below 5 µg |
 | Selenium | 24.2 µg |
+| Vitamin B1 (thiamin) | 0.41 mg |
+| Vitamin B2 (riboflavin) | 0.19 mg |
+| Vitamin B3 (niacin) | 3.4 mg |
+| Vitamin B6 | 0.4 mg |
+| Folate (vitamin B11) | 1.5 µg |
+| Vitamin B12 | 1 µg |
+| Vitamin C | 13 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 0.03 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 13 mg |
-| Vitamin B1 | 0.41 mg |
-| Vitamin B2 | 0.19 mg |
-| Vitamin B3 | 3.4 mg |
-| Vitamin B6 | 0.4 mg |
-| Folate (B9) | 1.5 µg |
-| Vitamin B12 | 1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28801. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 13.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cured ham, raw, smoked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

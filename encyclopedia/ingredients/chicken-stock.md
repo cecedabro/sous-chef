@@ -2,6 +2,14 @@
 
 *kippenbouillon*, stock and soup. Family: chicken stock → stock.
 
+## What it is
+
+Type of food. [Wikidata Q96362076](https://www.wikidata.org/wiki/Q96362076)
+
+## What it weighs
+
+decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Soup, stock, chicken, home-prepared").
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -52,15 +60,16 @@ Stock, chicken, ready made, retail (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 12 kcal |
 | Protein | 2.3 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.1 g |
 | Carbohydrate | 0.2 g |
 | Sugars | 0.1 g |
 | Fibre | 0.3 g |
-| Sodium | 225 mg |
-| Vitamin D | 0 µg |
+| Salt | below 0.5625 g |
 | Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-681. A nutrient that is not listed is not known.
 

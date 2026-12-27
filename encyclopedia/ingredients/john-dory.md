@@ -19,6 +19,7 @@ John dory, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 86.7 kcal |
 | Protein | 19.9 g |
 | Fat | 0.8 g |
 | Saturated fat | 0.25 g |
@@ -32,16 +33,26 @@ John dory, raw (raw; same food).
 | Potassium | 307 mg |
 | Zinc | 0.95 mg |
 | Iodine | 20 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
 | Vitamin B6 | 0.95 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26104. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 12.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "John dory, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/John-Dory](https://www.britannica.com/animal/John-Dory) · [GBIF 7744449](https://www.gbif.org/species/7744449) · [NCBI taxonomy 64108](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=64108)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

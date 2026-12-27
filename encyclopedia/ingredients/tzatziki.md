@@ -27,6 +27,7 @@ Tzatziki (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 36 kcal |
 | Protein | 2.2 g |
 | Fat | 1.5 g |
 | Saturated fat | 1 g |
@@ -42,15 +43,15 @@ Tzatziki (as-sold; same food).
 | Iodine | 16 µg |
 | Selenium | 1 µg |
 | Vitamin A | 21 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 0.09 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 0.2 µg |
+| Vitamin C | 3 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 3 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 0.09 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 0.2 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.673. A nutrient that is not listed is not known.
 

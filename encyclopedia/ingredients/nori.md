@@ -8,7 +8,7 @@ Edible seaweed species of the red algae genus Pyropia. [Wikipedia](https://en.wi
 
 ## What it weighs
 
-piece: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Nori, seaweed, dried".
+piece: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Nori, seaweed, dried").
 
 ## Diet
 
@@ -49,6 +49,7 @@ Nori, seaweed, dried (dried; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 255 kcal |
 | Protein | 7.9 g |
 | Fat | 0.5 g |
 | Saturated fat | 0 g |
@@ -64,15 +65,15 @@ Nori, seaweed, dried (dried; same food).
 | Iodine | 6367 µg |
 | Selenium | 0 µg |
 | Vitamin A | 73 µg |
+| Vitamin B1 (thiamin) | 0.21 mg |
+| Vitamin B2 (riboflavin) | 0.32 mg |
+| Vitamin B3 (niacin) | 1.5 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.21 mg |
-| Vitamin B2 | 0.32 mg |
-| Vitamin B3 | 1.5 mg |
-| Vitamin B6 | 0.01 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.139. A nutrient that is not listed is not known.
 

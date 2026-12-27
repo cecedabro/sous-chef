@@ -37,6 +37,7 @@ Milk chocolate, bar (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 550 kcal |
 | Protein | 7.5 g |
 | Fat | 30.8 g |
 | Saturated fat | 18.7 g |
@@ -52,18 +53,28 @@ Milk chocolate, bar (as-sold; same food).
 | Iodine | 33.7 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 42.8 µg |
+| Vitamin B1 (thiamin) | 0.071 mg |
+| Vitamin B2 (riboflavin) | 0.26 mg |
+| Vitamin B3 (niacin) | 0.18 mg |
+| Vitamin B6 | 0.066 mg |
+| Folate (vitamin B11) | 18.7 µg |
+| Vitamin B12 | 0.54 µg |
+| Vitamin C | 1.58 mg |
 | Vitamin D | 1.5 µg |
 | Vitamin E | 0.45 mg |
 | Vitamin K1 | 5.87 µg |
-| Vitamin C | 1.58 mg |
-| Vitamin B1 | 0.071 mg |
-| Vitamin B2 | 0.26 mg |
-| Vitamin B3 | 0.18 mg |
-| Vitamin B6 | 0.066 mg |
-| Folate (B9) | 18.7 µg |
-| Vitamin B12 | 0.54 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31004. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 12.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Milk chocolate bar"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/milk-chocolate](https://www.britannica.com/topic/milk-chocolate)
 
 ## Recipes (4)
 

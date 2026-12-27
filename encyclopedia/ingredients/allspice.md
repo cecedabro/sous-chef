@@ -59,22 +59,26 @@ Allspice, ground (dried; same food).
 | Protein | 6.1 g |
 | Fat | 8.7 g |
 | Saturated fat | 2.5 g |
-| Sodium | 77 mg |
+| Salt | below 0.1925 g |
 | Calcium | 660 mg |
 | Iron | 7.1 mg |
 | Magnesium | 130 mg |
 | Potassium | 1040 mg |
 | Zinc | 1 mg |
 | Vitamin A | 54 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.1 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 2.9 mg |
-| Folate (B9) | 0 µg |
+| Vitamin B1 (thiamin) | 0.1 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 2.9 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-801. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[AGROVOC c_19193](http://aims.fao.org/aos/agrovoc/c_19193)
 
 ## Recipes (45)
 

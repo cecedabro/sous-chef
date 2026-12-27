@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-decilitre: about 130 g, tablespoon: about 15 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sauce, caramel".
+decilitre: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sauce, caramel"); tablespoon: about 15 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sauce, caramel").
 
 ## Diet
 
@@ -30,6 +30,7 @@ Sauce, caramel (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 280 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -44,15 +45,15 @@ Sauce, caramel (as-sold; same food).
 | Zinc | 0 mg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 12.010. A nutrient that is not listed is not known.
 

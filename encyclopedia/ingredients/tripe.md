@@ -22,6 +22,7 @@ Tripe, beef, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 81.5 kcal |
 | Protein | 12.1 g |
 | Fat | 3.69 g |
 | Saturated fat | 1.29 g |
@@ -35,18 +36,24 @@ Tripe, beef, raw (raw; same food).
 | Potassium | 67 mg |
 | Zinc | 1.42 mg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.064 mg |
+| Vitamin B3 (niacin) | 0.88 mg |
+| Vitamin B6 | 0.014 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 1.39 µg |
+| Vitamin C | 3 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.09 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 3 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0.064 mg |
-| Vitamin B3 | 0.88 mg |
-| Vitamin B6 | 0.014 mg |
-| Folate (B9) | 5 µg |
-| Vitamin B12 | 1.39 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40502. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 28.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tripe, beef, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

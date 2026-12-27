@@ -2,6 +2,10 @@
 
 *tacokruiden*, spice. 
 
+## What it weighs
+
+decilitre: about 57.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Seasoning mix, dry, taco, original").
+
 ## Safety
 
 - allergen: may contain gluten
@@ -23,7 +27,25 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Seasoning mix, dry, taco, original (dried; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 322 kcal |
+| Protein | 4.5 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | below 44.7 g |
+| Sugars | 10.83 g |
+| Fibre | 13.3 g |
+| Salt | below 18.0075 g |
+| Calcium | 0 mg |
+| Iron | 7.2 mg |
+| Potassium | 1000 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin C | 0 mg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172243. A nutrient that is not listed is not known.
 
 ## Recipes (5)
 

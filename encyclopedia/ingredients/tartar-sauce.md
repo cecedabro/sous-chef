@@ -31,6 +31,7 @@ Tartare sauce, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 500 kcal |
 | Protein | 0.92 g |
 | Fat | 52.7 g |
 | Saturated fat | 4.39 g |
@@ -45,18 +46,24 @@ Tartare sauce, prepacked (as-sold; same food).
 | Zinc | 0.16 mg |
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
+| Vitamin B1 (thiamin) | 0.019 mg |
+| Vitamin B2 (riboflavin) | 0.015 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.022 mg |
+| Folate (vitamin B11) | 5.23 µg |
+| Vitamin B12 | 0.31 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 13.3 mg |
 | Vitamin K1 | 154 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.019 mg |
-| Vitamin B2 | 0.015 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.022 mg |
-| Folate (B9) | 5.23 µg |
-| Vitamin B12 | 0.31 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11051. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Tartare sauce, prepacked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (1)
 

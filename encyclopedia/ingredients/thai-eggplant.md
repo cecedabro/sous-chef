@@ -2,12 +2,17 @@
 
 *thaise aubergine*, vegetable. Family: thai eggplant → eggplant.
 
+## What it weighs
+
+decilitre cubes: about 34.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Eggplant, raw").
+
 ## Nutrition per 100 g
 
 Eggplant, raw (raw; borrowed from eggplant).
 
 | What | Amount |
 |---|---|
+| Energy | 22.9 kcal |
 | Protein | 0.98 g |
 | Fat | 0.18 g |
 | Saturated fat | 0.034 g |
@@ -23,15 +28,15 @@ Eggplant, raw (raw; borrowed from eggplant).
 | Iodine | 0.48 µg |
 | Selenium | 0.4 µg |
 | Vitamin A | 1.17 µg |
+| Vitamin B1 (thiamin) | 0.039 mg |
+| Vitamin B2 (riboflavin) | 0.037 mg |
+| Vitamin B3 (niacin) | 0.65 mg |
+| Vitamin B6 | 0.084 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2.2 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.3 mg |
 | Vitamin K1 | 3.5 µg |
-| Vitamin C | 2.2 mg |
-| Vitamin B1 | 0.039 mg |
-| Vitamin B2 | 0.037 mg |
-| Vitamin B3 | 0.65 mg |
-| Vitamin B6 | 0.084 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20053. A nutrient that is not listed is not known.
 

@@ -16,6 +16,7 @@ Red kuri squash, flesh without skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 22.1 kcal |
 | Protein | 0.95 g |
 | Fat | 0.28 g |
 | Saturated fat | 0.027 g |
@@ -30,16 +31,22 @@ Red kuri squash, flesh without skin, raw (raw; same food).
 | Zinc | 0.11 mg |
 | Iodine | 0.43 µg |
 | Selenium | below 3.35 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.1 mg |
-| Vitamin C | 9.86 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 0.2 mg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
 | Vitamin B6 | 0.05 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 9.86 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.1 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20132. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Red kuri squash, pulp, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

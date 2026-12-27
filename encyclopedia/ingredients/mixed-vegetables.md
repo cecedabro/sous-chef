@@ -2,6 +2,10 @@
 
 *gemengde groenten*, vegetable. 
 
+## What it is
+
+[Wikidata Q11342198](https://www.wikidata.org/wiki/Q11342198)
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -37,36 +41,40 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Vegetable, cooked (average) (cooked; same food).
+Mixed vegetables, frozen, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 1.68 g |
-| Fat | 0.3 g |
-| Saturated fat | 0.09 g |
-| Carbohydrate | 3.67 g |
-| Sugars | 2.03 g |
-| Fibre | 2.6 g |
-| Salt | 0.11 g |
-| Calcium | 36.9 mg |
-| Iron | 0.54 mg |
-| Magnesium | 19.1 mg |
-| Potassium | 233 mg |
-| Zinc | 0.26 mg |
-| Iodine | 5 µg |
-| Selenium | 5.76 µg |
-| Vitamin A | 62.5 µg |
-| Vitamin D | 0.014 µg |
-| Vitamin E | 0.39 mg |
-| Vitamin K1 | 26.1 µg |
-| Vitamin C | 8.35 mg |
-| Vitamin B1 | 0.034 mg |
-| Vitamin B2 | 0.049 mg |
-| Vitamin B3 | 0.42 mg |
-| Vitamin B6 | 0.058 mg |
-| Vitamin B12 | 0 µg |
+| Energy | 65.1 kcal |
+| Protein | 2.26 g |
+| Fat | 2.65 g |
+| Saturated fat | 0.84 g |
+| Carbohydrate | 5.71 g |
+| Sugars | 2.18 g |
+| Fibre | 4.7 g |
+| Salt | 0.6 g |
+| Calcium | 25 mg |
+| Iron | 0.95 mg |
+| Magnesium | 24 mg |
+| Potassium | 212 mg |
+| Zinc | 0.45 mg |
+| Iodine | below 5 µg |
+| Vitamin A | 41.7 µg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.085 mg |
+| Vitamin B3 (niacin) | 1.25 mg |
+| Vitamin B6 | 0.096 mg |
+| Vitamin B12 | below 0.08 µg |
+| Vitamin C | 10.4 mg |
+| Vitamin D | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20499. A nutrient that is not listed is not known.
+Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20101. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Mixed vegetables, frozen, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (26)
 

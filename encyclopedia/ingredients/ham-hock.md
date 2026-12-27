@@ -32,6 +32,7 @@ Pork, knuckle oh ham, without rind, fat and bone, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 148 kcal |
 | Protein | 20.2 g |
 | Fat | 7.31 g |
 | Saturated fat | 2.4 g |
@@ -41,6 +42,12 @@ Pork, knuckle oh ham, without rind, fat and bone, raw (raw; same food).
 | Salt | 0.22 g |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28474. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pork, knuckle oh ham, without rind, fat and bone, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (4)
 

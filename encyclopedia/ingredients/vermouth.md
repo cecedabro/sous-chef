@@ -32,13 +32,14 @@ Vermouth, dry (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 109 kcal |
 | Protein | 0.1 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
 | Carbohydrate | 3 g |
 | Sugars | 3 g |
 | Fibre | 0 g |
-| Sodium | 11 mg |
+| Salt | below 0.0275 g |
 | Calcium | 7 mg |
 | Iron | 0.3 mg |
 | Magnesium | 6 mg |
@@ -46,17 +47,21 @@ Vermouth, dry (as-sold; same food).
 | Zinc | trace |
 | Selenium | trace |
 | Vitamin A | trace |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | trace |
+| Vitamin B12 | trace |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | trace |
-| Vitamin B2 | trace |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0.01 mg |
-| Folate (B9) | trace |
-| Vitamin B12 | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-239. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/vermouth](https://www.britannica.com/topic/vermouth)
 
 ## Recipes (4)
 

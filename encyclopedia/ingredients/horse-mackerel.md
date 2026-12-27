@@ -23,6 +23,7 @@ Horse mackerel, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 116 kcal |
 | Protein | 19 g |
 | Fat | 4.42 g |
 | Saturated fat | 2.31 g |
@@ -36,6 +37,16 @@ Horse mackerel, raw (raw; same food).
 | Selenium | 26 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26113. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Horse mackerel, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[GBIF 5210473](https://www.gbif.org/species/5210473) · [NCBI taxonomy 36212](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=36212)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

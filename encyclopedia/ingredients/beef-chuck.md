@@ -43,6 +43,7 @@ Beef, chuck, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 144 kcal |
 | Protein | 21.2 g |
 | Fat | 6.54 g |
 | Saturated fat | 2.59 g |
@@ -57,18 +58,24 @@ Beef, chuck, raw (raw; same food).
 | Zinc | 5.51 mg |
 | Selenium | 10.2 µg |
 | Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.08 mg |
+| Vitamin B2 (riboflavin) | 0.21 mg |
+| Vitamin B3 (niacin) | 3.67 mg |
+| Vitamin B6 | 0.27 mg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 2.77 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.1 µg |
 | Vitamin E | 0.2 mg |
 | Vitamin K1 | 1.5 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.08 mg |
-| Vitamin B2 | 0.21 mg |
-| Vitamin B3 | 3.67 mg |
-| Vitamin B6 | 0.27 mg |
-| Folate (B9) | 3 µg |
-| Vitamin B12 | 2.77 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6270. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 36.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beef, chuck, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (8)
 

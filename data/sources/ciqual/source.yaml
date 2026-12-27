@@ -9,5 +9,8 @@ gives: Energy, protein, fats, fibre, salt, minerals and vitamins (B12 too) per 1
 limits: >
   Foods as sold in France. An average of samples or calculated, so your own carrot differs. A dash means not known, never zero.
   Has no weights such as "one onion". Must be shown with source and version, and not be changed.
+version: "2025"
+fetch:
+  - {file: ciqual-2025-en.xlsx, url: "https://zenodo.org/api/records/17550133/files/Table%20Ciqual%202025_ENG_2025_11_03.xlsx/content"}
 files:
   ciqual-2025-en.xlsx: 021d80f202fa184d7d1e6c6283da7d94a408fef0fbca0c28293243673c0778b0

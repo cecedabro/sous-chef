@@ -10,5 +10,9 @@ Species of plant. Latin: *Coix lacryma-jobi*. [Wikipedia](https://en.wikipedia.o
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica plant/Jobs-tears](https://www.britannica.com/plant/Jobs-tears) · [GBIF 2706301](https://www.gbif.org/species/2706301) · [NCBI taxonomy 4505](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4505) · [World Flora Online wfo-0000860428](https://www.worldfloraonline.org/taxon/wfo-0000860428)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

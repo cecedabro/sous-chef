@@ -34,6 +34,7 @@ Salt, with celery (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 49 kcal |
 | Protein | 1.81 g |
 | Fat | 2.53 g |
 | Carbohydrate | 4.14 g |
@@ -42,6 +43,12 @@ Salt, with celery (as-sold; same food).
 | Salt | 87.5 g |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11044. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Celery salt"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

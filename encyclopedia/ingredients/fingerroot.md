@@ -14,5 +14,9 @@ Species of plant. Latin: *Boesenbergia rotunda*. [Wikipedia](https://en.wikipedi
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 2758480](https://www.gbif.org/species/2758480) · [NCBI taxonomy 97729](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=97729) · [World Flora Online wfo-0000341663](https://www.worldfloraonline.org/taxon/wfo-0000341663)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

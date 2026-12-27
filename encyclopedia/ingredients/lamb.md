@@ -42,24 +42,37 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Nutrition per 100 g
 
-Lamb, meat, cooked (average) (cooked; same food).
+Lamb, lean only, raw, average (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 28.5 g |
-| Fat | 8.78 g |
-| Saturated fat | 3.14 g |
+| Energy | 153 kcal |
+| Protein | 20.2 g |
+| Fat | 8 g |
+| Saturated fat | 3.46 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Iron | 1.56 mg |
-| Zinc | 4.33 mg |
-| Selenium | 9.2 µg |
-| Vitamin B3 | 6.63 mg |
-| Vitamin B6 | 0.23 mg |
+| Salt | below 0.175 g |
+| Calcium | 12 mg |
+| Iron | 1.4 mg |
+| Magnesium | 22 mg |
+| Potassium | 330 mg |
+| Zinc | 3.3 mg |
+| Iodine | 6 µg |
+| Selenium | 4 µg |
+| Vitamin A | 6 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 5.4 mg |
+| Vitamin B6 | 0.3 mg |
+| Folate (vitamin B11) | 6 µg |
 | Vitamin B12 | 2 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.4 µg |
+| Vitamin E | 0.09 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 21523. A nutrient that is not listed is not known.
+Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-475. A nutrient that is not listed is not known.
 
 ## Recipes (17)
 

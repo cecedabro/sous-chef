@@ -8,7 +8,7 @@ Edible oil derived from coconut. [Wikipedia](https://en.wikipedia.org/wiki/Cocon
 
 ## What it weighs
 
-teaspoon: about 5 g, tablespoon: about 10 g, decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Oil, coconut".
+teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, coconut"); tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, coconut"); decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oil, coconut").
 
 ## Diet
 
@@ -35,6 +35,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[coconut aminos](../ingredients/coconut-aminos.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 
+## Choosing and keeping
+
+Choose coconut oil according to how you plan on using it. High-heat cooking where coconut flavor is not important should use refined oil to take advantage of its higher smoke point. For other uses, unrefined oil can be used. Store coconut oil in an airtight container away from light and heat to prevent degradation. If you want it to be consistently solid, you can store it in the fridge.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Coconut_Oil), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 3 of 179 recipes
@@ -45,6 +51,7 @@ Coconut fat or oil (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 897 kcal |
 | Protein | 0 g |
 | Fat | 99.5 g |
 | Saturated fat | 84.5 g |
@@ -58,17 +65,21 @@ Coconut fat or oil (as-sold; same food).
 | Potassium | 0 mg |
 | Zinc | 0.02 mg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.1 mg |
 | Vitamin K1 | 0.55 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 16040. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[AGROVOC c_1714](http://aims.fao.org/aos/agrovoc/c_1714) · [Britannica topic/coconut-oil](https://www.britannica.com/topic/coconut-oil)
 
 ## Recipes (13)
 

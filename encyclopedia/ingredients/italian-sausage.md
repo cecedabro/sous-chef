@@ -8,7 +8,7 @@ Type of pork sausage. [Wikipedia](https://en.wikipedia.org/wiki/Italian_sausage)
 
 ## What it weighs
 
-slice: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sausage, salsiccia".
+slice: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sausage, salsiccia").
 
 ## Safety
 
@@ -49,6 +49,7 @@ Sausage, salsiccia (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 271 kcal |
 | Protein | 21.8 g |
 | Fat | 18.3 g |
 | Saturated fat | 6.4 g |
@@ -64,15 +65,15 @@ Sausage, salsiccia (raw; same food).
 | Iodine | 2 µg |
 | Selenium | 14 µg |
 | Vitamin A | 13 µg |
+| Vitamin B1 (thiamin) | 0.83 mg |
+| Vitamin B2 (riboflavin) | 0.24 mg |
+| Vitamin B3 (niacin) | 6 mg |
+| Vitamin B6 | 0.47 mg |
+| Folate (vitamin B11) | 12 µg |
+| Vitamin B12 | 0.7 µg |
+| Vitamin C | 74 mg |
 | Vitamin D | 0.4 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 74 mg |
-| Vitamin B1 | 0.83 mg |
-| Vitamin B2 | 0.24 mg |
-| Vitamin B3 | 6 mg |
-| Vitamin B6 | 0.47 mg |
-| Folate (B9) | 12 µg |
-| Vitamin B12 | 0.7 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.364. A nutrient that is not listed is not known.
 

@@ -2,6 +2,10 @@
 
 *varkensgehakt*, meat. Family: ground pork → pork.
 
+## What it is
+
+Food made from minced pork products. [Wikidata Q54962305](https://www.wikidata.org/wiki/Q54962305)
+
 ## Diet
 
 vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -41,12 +45,13 @@ Pork, mince, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 164 kcal |
 | Protein | 19.2 g |
 | Fat | 9.7 g |
 | Saturated fat | 3.57 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Sodium | 66 mg |
+| Salt | below 0.165 g |
 | Calcium | 7 mg |
 | Iron | 0.9 mg |
 | Magnesium | 20 mg |
@@ -54,15 +59,15 @@ Pork, mince, raw (raw; same food).
 | Zinc | 2.4 mg |
 | Selenium | 12 µg |
 | Vitamin A | trace |
+| Vitamin B1 (thiamin) | 0.96 mg |
+| Vitamin B2 (riboflavin) | 0.22 mg |
+| Vitamin B3 (niacin) | 6.5 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | 0.5 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.8 µg |
 | Vitamin E | 0.27 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.96 mg |
-| Vitamin B2 | 0.22 mg |
-| Vitamin B3 | 6.5 mg |
-| Vitamin B6 | 0.2 mg |
-| Folate (B9) | 2 µg |
-| Vitamin B12 | 0.5 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-606. A nutrient that is not listed is not known.
 

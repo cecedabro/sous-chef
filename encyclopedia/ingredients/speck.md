@@ -16,6 +16,7 @@ Dry-cured ham, from Parma (as-sold; borrowed from prosciutto).
 
 | What | Amount |
 |---|---|
+| Energy | 248 kcal |
 | Protein | 27.2 g |
 | Fat | 15.4 g |
 | Saturated fat | 5.42 g |

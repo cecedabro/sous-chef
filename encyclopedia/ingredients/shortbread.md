@@ -17,13 +17,14 @@ Shortbread (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 515 kcal |
 | Protein | 5.3 g |
 | Fat | 29 g |
 | Saturated fat | 17.45 g |
 | Carbohydrate | 62.2 g |
 | Sugars | 15.6 g |
 | Fibre | 2.2 g |
-| Sodium | 321 mg |
+| Salt | below 0.8025 g |
 | Calcium | 138 mg |
 | Iron | 1.5 mg |
 | Magnesium | 15 mg |
@@ -32,15 +33,15 @@ Shortbread (as-sold; same food).
 | Iodine | 3 µg |
 | Selenium | 6 µg |
 | Vitamin A | 297 µg |
+| Vitamin B1 (thiamin) | 0.18 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 1.1 mg |
+| Vitamin B6 | 0.08 mg |
+| Folate (vitamin B11) | 14 µg |
+| Vitamin B12 | trace |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.4 µg |
 | Vitamin E | 1.3 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.18 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 1.1 mg |
-| Vitamin B6 | 0.08 mg |
-| Folate (B9) | 14 µg |
-| Vitamin B12 | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-802. A nutrient that is not listed is not known.
 

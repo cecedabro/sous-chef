@@ -6,6 +6,10 @@
 
 Long, thin, solid, cylindrical pasta. [Wikipedia](https://en.wikipedia.org/wiki/Spaghetti) · [Nederlands](https://nl.wikipedia.org/wiki/Spaghetti) · [Wikidata Q20026](https://www.wikidata.org/wiki/Q20026)
 
+## What it weighs
+
+decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pasta, plain, uncooked").
+
 ## Diet
 
 vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -38,37 +42,40 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Nutrition per 100 g
 
-Pasta, white, spaghetti, dried, boiled in unsalted water (cooked; same food).
+Pasta, dry, unenriched (dried; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 4.4 g |
-| Fat | 0.6 g |
-| Saturated fat | 0.09 g |
-| Carbohydrate | 31.5 g |
-| Sugars | 1 g |
-| Fibre | 1.7 g |
-| Sodium | 3 mg |
-| Calcium | 27 mg |
-| Iron | 0.63 mg |
-| Magnesium | 21 mg |
-| Potassium | 41 mg |
-| Zinc | 0.5 mg |
-| Iodine | trace |
-| Selenium | 8 µg |
-| Vitamin A | 0 µg |
+| Energy | 371 kcal |
+| Protein | 13.04 g |
+| Fat | 1.51 g |
+| Saturated fat | 0.277 g |
+| Carbohydrate | below 71.47 g |
+| Sugars | 2.67 g |
+| Fibre | 3.2 g |
+| Salt | below 0.015 g |
+| Calcium | 21 mg |
+| Iron | 1.3 mg |
+| Magnesium | 53 mg |
+| Potassium | 223 mg |
+| Zinc | 1.41 mg |
+| Selenium | 63.2 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 1.7 mg |
+| Vitamin B6 | 0.142 mg |
+| Folate (vitamin B11) | 18 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.11 mg |
-| Vitamin K1 | 0.05 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.08 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 0.9 mg |
-| Vitamin B6 | 0.01 mg |
-| Folate (B9) | 8 µg |
-| Vitamin B12 | 0 µg |
+| Vitamin K1 | 0.1 µg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-722. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168927. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/spaghetti](https://www.britannica.com/topic/spaghetti)
 
 ## Recipes (25)
 

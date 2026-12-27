@@ -8,7 +8,7 @@ Vegetable. [Wikipedia](https://en.wikipedia.org/wiki/Red_cabbage) · [Nederlands
 
 ## What it weighs
 
-decilitre: about 35 g, piece: about 1200 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, red, raw".
+decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, red, raw"); piece: about 1200 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cabbage, red, raw"); decilitre chopped: about 37.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, red, raw"); decilitre shredded: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, red, raw"); leaf: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, red, raw"); leaf large: about 33 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw"); leaf medium: about 23 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cabbage, raw").
 
 ## Diet
 
@@ -28,6 +28,7 @@ Red cabbage, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 26.4 kcal |
 | Protein | 1.13 g |
 | Fat | below 0.5 g |
 | Saturated fat | below 0.01 g |
@@ -43,17 +44,27 @@ Red cabbage, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 0.21 µg |
+| Vitamin B1 (thiamin) | 0.036 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | 0.12 mg |
+| Vitamin B6 | 0.14 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 18.7 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | below 0.08 mg |
 | Vitamin K1 | 6.41 µg |
-| Vitamin C | 18.7 mg |
-| Vitamin B1 | 0.036 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | 0.12 mg |
-| Vitamin B6 | 0.14 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20014. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Red cabbage, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_b9d885f6](http://aims.fao.org/aos/agrovoc/c_b9d885f6)
 
 ## Recipes (4)
 

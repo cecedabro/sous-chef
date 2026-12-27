@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-slice: about 12 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Ham, boiled".
+slice: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ham, boiled").
 
 ## Diet
 
@@ -32,6 +32,7 @@ Ham, boiled (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 95 kcal |
 | Protein | 16.7 g |
 | Fat | 2.8 g |
 | Saturated fat | 1 g |
@@ -47,17 +48,23 @@ Ham, boiled (as-sold; same food).
 | Iodine | 4 µg |
 | Selenium | 14 µg |
 | Vitamin A | 1 µg |
+| Vitamin B1 (thiamin) | 1.4 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 5.6 mg |
+| Vitamin B6 | 0.25 mg |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | 0.4 µg |
+| Vitamin C | 38 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.2 mg |
-| Vitamin C | 38 mg |
-| Vitamin B1 | 1.4 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 5.6 mg |
-| Vitamin B6 | 0.25 mg |
-| Folate (B9) | 2 µg |
-| Vitamin B12 | 0.4 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.106. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 7.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cooked ham, smoked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (5)
 

@@ -8,7 +8,7 @@ Species of plant. Latin: *Anethum graveolens*. [Wikipedia](https://en.wikipedia.
 
 ## What it weighs
 
-decilitre: about 12 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Dill, raw".
+decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Dill, raw").
 
 ## Diet
 
@@ -54,12 +54,21 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Baharat](../mixes/w-baharat.md), [Khmeli suneli](../mixes/w-khmeli-suneli.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Svan salt](../mixes/w-svan-salt.md)
 
+## Choosing and keeping
+
+When choosing fresh dill weed, look for bright green color without yellowing, wilting, or sliminess. It should be stored in the fridge, wrapped in a damp towel and sealed in an airtight container, for up to several days. Alternatively, you can keep the stems in a glass with an inch or so of water. Dried dill weed is available, but the flavor and aroma are more degraded.
+
+Dill seed keeps for much longer, with a shelf life of months at room temperature when kept in an airtight container away from light, heat, and moisture. Like with most spices, the flavor dissipates faster when ground.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Dill), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Dill, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 48.2 kcal |
 | Protein | 3.93 g |
 | Fat | 1.1 g |
 | Saturated fat | 0.34 g |
@@ -74,16 +83,26 @@ Dill, fresh (raw; same food).
 | Zinc | 1.8 mg |
 | Iodine | 3.9 µg |
 | Selenium | 2.7 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 1.7 mg |
-| Vitamin C | 70 mg |
-| Vitamin B1 | 0.19 mg |
-| Vitamin B2 | 0.43 mg |
-| Vitamin B3 | 2.4 mg |
+| Vitamin B1 (thiamin) | 0.19 mg |
+| Vitamin B2 (riboflavin) | 0.43 mg |
+| Vitamin B3 (niacin) | 2.4 mg |
 | Vitamin B6 | 0.3 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 70 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.7 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11093. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Dill, fresh"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/dill](https://www.britannica.com/plant/dill) · [GBIF 3034646](https://www.gbif.org/species/3034646) · [NCBI taxonomy 40922](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=40922) · [Plants For A Future Anethum graveolens](https://pfaf.org/user/Plant.aspx?LatinName=Anethum%20graveolens) · [World Flora Online wfo-0000536042](https://www.worldfloraonline.org/taxon/wfo-0000536042)
 
 ## Recipes (39)
 

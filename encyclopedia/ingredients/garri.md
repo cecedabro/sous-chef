@@ -12,6 +12,7 @@ Gari, cassava flour, dried, fermented (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 340 kcal |
 | Protein | 1.12 g |
 | Fat | 0.73 g |
 | Carbohydrate | 81.6 g |
@@ -22,11 +23,11 @@ Gari, cassava flour, dried, fermented (as-sold; same food).
 | Magnesium | 19 mg |
 | Potassium | 206 mg |
 | Zinc | 1.5 mg |
-| Vitamin C | 5 mg |
-| Vitamin B1 | 0.069 mg |
-| Vitamin B2 | 0.033 mg |
-| Vitamin B3 | 0.96 mg |
+| Vitamin B1 (thiamin) | 0.069 mg |
+| Vitamin B2 (riboflavin) | 0.033 mg |
+| Vitamin B3 (niacin) | 0.96 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 5 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 54035. A nutrient that is not listed is not known.
 

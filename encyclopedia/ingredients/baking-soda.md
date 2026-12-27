@@ -2,9 +2,13 @@
 
 *zuiveringszout*, baking and sweet. 
 
+## What it is
+
+Chemical compound. [Wikipedia](https://en.wikipedia.org/wiki/Sodium_bicarbonate) · [Nederlands](https://nl.wikipedia.org/wiki/Natriumwaterstofcarbonaat) · [Wikidata Q179731](https://www.wikidata.org/wiki/Q179731)
+
 ## What it weighs
 
-teaspoon: about 6 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Baking soda".
+teaspoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Baking soda"); decilitre: about 93.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Leavening agents, baking soda").
 
 ## Goes with
 
@@ -37,31 +41,42 @@ Sodium bicarbonate (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 0.4 kcal |
 | Protein | 0.1 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Sodium | 27400 mg |
+| Salt | below 68.5 g |
 | Calcium | 0 mg |
 | Iron | 0 mg |
 | Magnesium | 0 mg |
 | Potassium | 0 mg |
 | Zinc | 0 mg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11507. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sodium bicarbonate"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica science/sodium-bicarbonate](https://www.britannica.com/science/sodium-bicarbonate) · [E number E500(ii)](https://en.wikipedia.org/wiki/E_number)
 
 ## Recipes (131)
 

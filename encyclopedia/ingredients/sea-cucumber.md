@@ -14,5 +14,9 @@ Class of echinoderms. Latin: *Holothuroidea*. [Wikipedia](https://en.wikipedia.o
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica animal/sea-cucumber](https://www.britannica.com/animal/sea-cucumber) · [GBIF 222](https://www.gbif.org/species/222) · [NCBI taxonomy 7705](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=7705)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

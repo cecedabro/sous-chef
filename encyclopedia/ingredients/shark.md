@@ -19,6 +19,7 @@ Shark, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 115 kcal |
 | Protein | 20.8 g |
 | Fat | 2.91 g |
 | Saturated fat | 0.68 g |
@@ -32,18 +33,28 @@ Shark, raw (raw; same food).
 | Potassium | 355 mg |
 | Zinc | 0.43 mg |
 | Vitamin A | 70 µg |
+| Vitamin B1 (thiamin) | 0.031 mg |
+| Vitamin B2 (riboflavin) | 0.046 mg |
+| Vitamin B3 (niacin) | 3.67 mg |
+| Vitamin B6 | 0.4 mg |
+| Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 1.49 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.6 µg |
 | Vitamin E | 1 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.031 mg |
-| Vitamin B2 | 0.046 mg |
-| Vitamin B3 | 3.67 mg |
-| Vitamin B6 | 0.4 mg |
-| Folate (B9) | 3 µg |
-| Vitamin B12 | 1.49 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26162. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 12.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Shark, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[NCBI taxonomy 119203](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=119203)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

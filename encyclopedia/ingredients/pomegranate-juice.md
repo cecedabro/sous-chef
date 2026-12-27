@@ -26,6 +26,7 @@ Pomegranate juice, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 47.2 kcal |
 | Protein | 0.2 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -38,14 +39,14 @@ Pomegranate juice, fresh (raw; same food).
 | Potassium | 200 mg |
 | Zinc | 0.1 mg |
 | Vitamin A | 2.75 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.31 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin C | 8 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.55 mg |
-| Vitamin C | 8 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.31 mg |
-| Folate (B9) | 6 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 2039. A nutrient that is not listed is not known.
 

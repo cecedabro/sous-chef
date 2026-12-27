@@ -8,7 +8,7 @@ Species of plant. Latin: *Rosa canina*. [Wikipedia](https://en.wikipedia.org/wik
 
 ## What it weighs
 
-decilitre: about 60 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Rosehip, raw".
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rosehip, raw").
 
 ## Diet
 
@@ -26,6 +26,7 @@ Rosehip, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 48 kcal |
 | Protein | 0.7 g |
 | Fat | 0.5 g |
 | Saturated fat | 0 g |
@@ -41,17 +42,21 @@ Rosehip, raw (raw; same food).
 | Iodine | 1 µg |
 | Selenium | 10 µg |
 | Vitamin A | 1900 µg |
+| Vitamin B1 (thiamin) | 0.06 mg |
+| Vitamin B2 (riboflavin) | 0.07 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
+| Vitamin B6 | 0.05 mg |
+| Folate (vitamin B11) | 52 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 601 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 7.1 mg |
-| Vitamin C | 601 mg |
-| Vitamin B1 | 0.06 mg |
-| Vitamin B2 | 0.07 mg |
-| Vitamin B3 | 0.5 mg |
-| Vitamin B6 | 0.05 mg |
-| Folate (B9) | 52 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.772. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 3002461](https://www.gbif.org/species/3002461) · [NCBI taxonomy 74635](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=74635) · [World Flora Online wfo-0001005999](https://www.worldfloraonline.org/taxon/wfo-0001005999)
 
 ## Recipes (2)
 

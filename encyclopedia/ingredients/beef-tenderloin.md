@@ -17,6 +17,7 @@ Beef, tenderloin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 132 kcal |
 | Protein | 21.6 g |
 | Fat | 4.95 g |
 | Saturated fat | 2.06 g |

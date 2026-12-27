@@ -23,6 +23,10 @@ Spicy Mexican sauce based on tomatillos. [Wikipedia](https://en.wikipedia.org/wi
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/salsa-verde](https://www.britannica.com/topic/salsa-verde)
+
 ## Recipes (2)
 
 - [Bean and Green Chili Soup](../../catalogue/recipes/b/bean-and-green-chili-soup.md)

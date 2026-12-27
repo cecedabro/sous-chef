@@ -8,7 +8,7 @@ Species of plant in the Cucurbitaceae family. Latin: *Cucumis sativus*. [Wikiped
 
 ## What it weighs
 
-piece: about 325 g, slice: about 6 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cucumber, Norwegian, raw".
+piece: about 325 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cucumber, Norwegian, raw"); slice: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cucumber, Norwegian, raw"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cucumber, Norwegian, raw"); decilitre sliced: about 50.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cucumber, peeled, raw"); piece medium: about 201 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cucumber, peeled, raw").
 
 ## Diet
 
@@ -62,6 +62,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Chermoula](../mixes/w-chermoula.md)
 
+## Choosing and keeping
+
+It’s important to look for firm cucumbers with rich green color and no soft spots or limpness. Unless you're working with lemon cucumbers, yellow color indicates a cucumber that is over-mature. Cucumbers that bulge in the middle tend to be filled with large watery seeds and tasteless flesh. The flesh should be opaque, not clear, and crisp. Cucumbers intended for pickling should not be waxed, since this interferes with the pickling process, and they should have sturdy, firm flesh to hold up to the process.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cucumber), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indonesian](../cuisines/indonesian.md): in 3 of 26 recipes
@@ -72,6 +78,7 @@ Cucumber, flesh and skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 16.8 kcal |
 | Protein | 0.65 g |
 | Fat | 0.11 g |
 | Saturated fat | 0.037 g |
@@ -87,17 +94,27 @@ Cucumber, flesh and skin, raw (raw; same food).
 | Iodine | 1.18 µg |
 | Selenium | below 10 µg |
 | Vitamin A | 3.75 µg |
+| Vitamin B1 (thiamin) | 0.027 mg |
+| Vitamin B2 (riboflavin) | 0.033 mg |
+| Vitamin B3 (niacin) | 0.098 mg |
+| Vitamin B6 | 0.04 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2.8 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.03 mg |
 | Vitamin K1 | 16.4 µg |
-| Vitamin C | 2.8 mg |
-| Vitamin B1 | 0.027 mg |
-| Vitamin B2 | 0.033 mg |
-| Vitamin B3 | 0.098 mg |
-| Vitamin B6 | 0.04 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20019. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cucumber, pulp and peel, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/cucumber](https://www.britannica.com/plant/cucumber) · [GBIF 2874569](https://www.gbif.org/species/2874569) · [NCBI taxonomy 3659](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3659) · [World Flora Online wfo-0000628992](https://www.worldfloraonline.org/taxon/wfo-0000628992)
 
 ## Recipes (53)
 

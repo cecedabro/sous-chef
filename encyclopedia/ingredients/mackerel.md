@@ -33,12 +33,19 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Choosing and keeping
+
+Select and store mackerel according to the general criteria for other fish. Note that mackerel deteriorates rapidly and should be rapidly killed, gutted, and iced to prevent spoilage. Scombroid food poisoning can occur if the fish spoils.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mackerel), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Mackerel, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 198 kcal |
 | Protein | 18.1 g |
 | Fat | 13.5 g |
 | Saturated fat | 3.22 g |
@@ -54,18 +61,29 @@ Mackerel, raw (raw; same food).
 | Iodine | 87.2 µg |
 | Selenium | 37.6 µg |
 | Vitamin A | 56.6 µg |
+| Vitamin B1 (thiamin) | 0.086 mg |
+| Vitamin B2 (riboflavin) | 0.19 mg |
+| Vitamin B3 (niacin) | 9.13 mg |
+| Vitamin B6 | 0.53 mg |
+| Folate (vitamin B11) | 8.16 µg |
+| Vitamin B12 | 4.9 µg |
+| Vitamin C | 0.2 mg |
 | Vitamin D | 6.44 µg |
 | Vitamin E | 1.16 mg |
 | Vitamin K1 | 3.6 µg |
-| Vitamin C | 0.2 mg |
-| Vitamin B1 | 0.086 mg |
-| Vitamin B2 | 0.19 mg |
-| Vitamin B3 | 9.13 mg |
-| Vitamin B6 | 0.53 mg |
-| Folate (B9) | 8.16 µg |
-| Vitamin B12 | 4.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26051. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.8 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Mackerel steamed"
+- 2.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Mackerel, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/mackerel](https://www.britannica.com/animal/mackerel)
 
 ## Recipes (1)
 

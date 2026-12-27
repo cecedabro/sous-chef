@@ -26,6 +26,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 Not known: no clear match in our nutrition tables.
 
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Tapioca starch"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
 ## Recipes (6)
 
 - [Tub Tim Krob (Thai Water Chestnuts in Coconut)](../../catalogue/recipes/t/tub-tim-krob-thai-water-chestnuts-in-coconut.md)

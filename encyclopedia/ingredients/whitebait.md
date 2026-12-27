@@ -19,11 +19,12 @@ Whitebait, in flour, fried (cooked; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 525 kcal |
 | Protein | 19.5 g |
 | Fat | 47.5 g |
 | Carbohydrate | 5.3 g |
 | Sugars | 0.1 g |
-| Sodium | 230 mg |
+| Salt | below 0.575 g |
 | Calcium | 860 mg |
 | Iron | 5.1 mg |
 | Magnesium | 50 mg |

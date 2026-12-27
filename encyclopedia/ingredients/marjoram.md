@@ -6,6 +6,10 @@
 
 Species of plant. Latin: *Origanum majorana*. [Wikipedia](https://en.wikipedia.org/wiki/Marjoram) · [Nederlands](https://nl.wikipedia.org/wiki/Echte_marjolein) · [Wikidata Q22694](https://www.wikidata.org/wiki/Q22694)
 
+## What it weighs
+
+decilitre: about 12.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, marjoram, dried").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -45,6 +49,16 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Herbes de Provence](../mixes/w-herbes-de-provence.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md)
 
+## Choosing and keeping
+
+Marjoram can be purchased fresh or dried. The dried herb should be stored like others—in an airtight container away from light, heat, and moisture. Fresh marjoram should be stored in the fridge, wrapped in a damp towel in plastic.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Marjoram), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[oregano](../ingredients/oregano.md)**: "If you can't get access to any marjoram, the best substitute will likely be oregano." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Marjoram))
+
 ## Cuisines that use it most
 
 - [austrian](../cuisines/austrian.md): in 3 of 32 recipes
@@ -55,6 +69,7 @@ Marjoram, dried (dried; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 276 kcal |
 | Protein | 12.7 g |
 | Fat | 7.04 g |
 | Saturated fat | 0.53 g |
@@ -68,17 +83,27 @@ Marjoram, dried (dried; same food).
 | Potassium | 1520 mg |
 | Zinc | 3.6 mg |
 | Vitamin A | 401 µg |
+| Vitamin B1 (thiamin) | 0.29 mg |
+| Vitamin B2 (riboflavin) | 0.32 mg |
+| Vitamin B3 (niacin) | 4.12 mg |
+| Vitamin B6 | 1.19 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 51.4 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.69 mg |
 | Vitamin K1 | 622 µg |
-| Vitamin C | 51.4 mg |
-| Vitamin B1 | 0.29 mg |
-| Vitamin B2 | 0.32 mg |
-| Vitamin B3 | 4.12 mg |
-| Vitamin B6 | 1.19 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11034. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Marjoram, dried"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_34636](http://aims.fao.org/aos/agrovoc/c_34636) · [Britannica plant/marjoram](https://www.britannica.com/plant/marjoram) · [GBIF 2926615](https://www.gbif.org/species/2926615) · [NCBI taxonomy 268884](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=268884) · [World Flora Online wfo-0000260658](https://www.worldfloraonline.org/taxon/wfo-0000260658)
 
 ## Recipes (21)
 

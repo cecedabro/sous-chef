@@ -6,6 +6,10 @@
 
 Juice made from oranges. [Wikipedia](https://en.wikipedia.org/wiki/Orange_juice) · [Nederlands](https://nl.wikipedia.org/wiki/Sinaasappelsap) · [Wikidata Q219059](https://www.wikidata.org/wiki/Q219059)
 
+## What it weighs
+
+decilitre: about 104 g ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), "Orange juice").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -49,6 +53,7 @@ Orange juice, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 44.8 kcal |
 | Protein | 0.7 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.024 g |
@@ -64,18 +69,25 @@ Orange juice, fresh (raw; same food).
 | Iodine | 1 µg |
 | Selenium | below 10 µg |
 | Vitamin A | 2.75 µg |
+| Vitamin B1 (thiamin) | 0.09 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 0.4 mg |
+| Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 30 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 50 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.04 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 50 mg |
-| Vitamin B1 | 0.09 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 0.4 mg |
-| Vitamin B6 | 0.04 mg |
-| Folate (B9) | 30 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 2013. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.8 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Juice, orange pasteurized"
+- 1.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Orange juice, home-made"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (24)
 

@@ -21,20 +21,23 @@ library of checked rules, code that guards amounts and safety, and a person who 
 | [The engine](docs/06-engine.md) | The data model and rules behind everything, and what others built |
 | [The sandbox](docs/07-sandbox.md) | Encyclopedia, recipe analysis, crazy ideas and nudges: what is built and what is next |
 | [**The app**](docs/08-app.md) | Start it, what it does, how the AI is kept on a short lead, its limits |
-| [Data](data/README.md) | The datasets, their limits, and how to add one |
+| [Data](data/README.md) | The datasets, their limits, **how to update them without AI**, and how to add one |
+| [Data report](docs/data-report.md) | What we have, what is missing, what looks odd. [Every table and column](docs/data-dictionary.md) |
+| [Pictures](art/README.md) | How the pictures are made, in three styles |
 | [Mock-up](mockup/README.md) | Clickable drawing of the salmon evening |
 | [Ingredient list](data/ingredients.txt) | 1,726 ingredients in English and Dutch, how they relate, draft allergens. Linked to [real sources](data/README.md) |
 | [Sources](docs/sources.md) | Every source, and how thoroughly it was read |
 | [Thinking log](docs/thinking-log.md) | What changed my mind, rejected options, doubts, open questions |
 
-Now: [the app](docs/08-app.md). Next: connect a real model, and pictures of the food.
+Now: [the app](docs/08-app.md). Next: connect a real model.
 
 Build and try it (everything it needs is in this repo, see [data/](data/README.md)):
 
 ```bash
 pip install -r requirements.txt
-python3 tools/build_knowledge.py                       # build the database
-python3 -m unittest discover -s tests -t .             # test it
+python3 -m pipeline build                              # build the database
+python3 -m pipeline update                             # get newer data and check it, without AI
+tools/test.sh                                          # test it
 python3 -m app                                        # the app, on http://127.0.0.1:8017
 python3 -m engine analyse m/mesquite-bbq-salmon        # take a recipe apart
 python3 -m engine surprise salmon                      # an unusual idea

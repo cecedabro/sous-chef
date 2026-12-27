@@ -8,7 +8,7 @@ Ice cream flavored with vanilla. [Wikipedia](https://en.wikipedia.org/wiki/Vanil
 
 ## What it weighs
 
-decilitre: about 60 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Ice cream, dairy, vanilla".
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ice cream, dairy, vanilla").
 
 ## Safety
 
@@ -32,6 +32,7 @@ Ice cream, dairy, vanilla (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 178 kcal |
 | Protein | 3.8 g |
 | Fat | 9.2 g |
 | Saturated fat | 5.8 g |
@@ -47,17 +48,21 @@ Ice cream, dairy, vanilla (as-sold; same food).
 | Iodine | 22 µg |
 | Selenium | 2 µg |
 | Vitamin A | 79 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.24 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.07 mg |
+| Folate (vitamin B11) | 9 µg |
+| Vitamin B12 | 0.3 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.4 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.24 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.07 mg |
-| Folate (B9) | 9 µg |
-| Vitamin B12 | 0.3 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 01.018. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[FoodOn 03305800](http://purl.obolibrary.org/obo/FOODON_03305800)
 
 ## Recipes (11)
 

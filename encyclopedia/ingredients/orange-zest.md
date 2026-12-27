@@ -2,6 +2,14 @@
 
 *sinaasappelrasp*, fruit. 
 
+## What it is
+
+Outermost, coloured layer of peel of an orange. [Wikidata Q139031885](https://www.wikidata.org/wiki/Q139031885)
+
+## What it weighs
+
+decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Orange peel, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -51,6 +59,7 @@ Orange peel, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 87 kcal |
 | Protein | 1.5 g |
 | Fat | 0.2 g |
 | Saturated fat | 0 g |
@@ -65,15 +74,15 @@ Orange peel, raw (raw; same food).
 | Zinc | 0.3 mg |
 | Selenium | 1 µg |
 | Vitamin A | 42 µg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.09 mg |
+| Vitamin B3 (niacin) | 0.9 mg |
+| Vitamin B6 | 0.18 mg |
+| Folate (vitamin B11) | 30 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 136 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.3 mg |
-| Vitamin C | 136 mg |
-| Vitamin B1 | 0.12 mg |
-| Vitamin B2 | 0.09 mg |
-| Vitamin B3 | 0.9 mg |
-| Vitamin B6 | 0.18 mg |
-| Folate (B9) | 30 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.628. A nutrient that is not listed is not known.
 

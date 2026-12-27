@@ -17,6 +17,7 @@ Liver, calf, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 120 kcal |
 | Protein | 15.5 g |
 | Fat | 3.4 g |
 | Saturated fat | 1.31 g |
@@ -32,18 +33,24 @@ Liver, calf, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | 40 µg |
 | Vitamin A | 13800 µg |
+| Vitamin B1 (thiamin) | 0.14 mg |
+| Vitamin B2 (riboflavin) | 0.67 mg |
+| Vitamin B3 (niacin) | 17.1 mg |
+| Vitamin B6 | 0.5 mg |
+| Folate (vitamin B11) | 1180 µg |
+| Vitamin B12 | 46.5 µg |
+| Vitamin C | 9.75 mg |
 | Vitamin D | 0.62 µg |
 | Vitamin E | 0.79 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | 9.75 mg |
-| Vitamin B1 | 0.14 mg |
-| Vitamin B2 | 0.67 mg |
-| Vitamin B3 | 17.1 mg |
-| Vitamin B6 | 0.5 mg |
-| Folate (B9) | 1180 µg |
-| Vitamin B12 | 46.5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40106. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 22.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Liver, calf, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

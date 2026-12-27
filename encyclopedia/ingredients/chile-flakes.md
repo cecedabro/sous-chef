@@ -38,6 +38,16 @@
 
 [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Italian Seasoning](../mixes/i-italian-seasoning.md), [Italian seasoning](../mixes/w-italian-seasoning.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Salmon Seasoning](../mixes/s-salmon-seasoning.md)
 
+## Choosing and keeping
+
+Like all dried spices, chile flakes should be kept in an airtight container away from light, heat, and moisture. The flavor will gradually diminish over time, so buy only as much as you will use in a few months. They should smell pungent.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chile_Flakes), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[chili pepper](../ingredients/chili-pepper.md)**: "Since different chile varieties have different heat levels and flavor profiles, you'll want to add a little at a time when substituting, tasting to get the correct heat level." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Chile_Flakes))
+
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 3 of 52 recipes
@@ -46,7 +56,37 @@
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Spices, pepper, red or cayenne (dried; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 318 kcal |
+| Protein | 12.01 g |
+| Fat | 17.27 g |
+| Saturated fat | 3.26 g |
+| Carbohydrate | below 29.43 g |
+| Sugars | 10.34 g |
+| Fibre | 27.2 g |
+| Salt | below 0.075 g |
+| Calcium | 148 mg |
+| Iron | 7.8 mg |
+| Magnesium | 152 mg |
+| Potassium | 2014 mg |
+| Zinc | 2.48 mg |
+| Selenium | 8.8 µg |
+| Vitamin A | below 4161 µg |
+| Vitamin B1 (thiamin) | 0.328 mg |
+| Vitamin B2 (riboflavin) | 0.919 mg |
+| Vitamin B3 (niacin) | 8.701 mg |
+| Vitamin B6 | 2.45 mg |
+| Folate (vitamin B11) | 106 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 76.4 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 29.83 mg |
+| Vitamin K1 | 80.3 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170932. A nutrient that is not listed is not known.
 
 ## Recipes (57)
 

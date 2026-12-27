@@ -8,7 +8,7 @@ Variety of lettuce. Latin: *Lactuca sativa var. capitata*. [Wikipedia](https://e
 
 ## What it weighs
 
-piece: about 470 g, leaf: about 40 g, decilitre: about 25 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Lettuce, Iceberg, raw".
+piece: about 470 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lettuce, Iceberg, raw"); leaf: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lettuce, Iceberg, raw"); decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lettuce, Iceberg, raw"); decilitre shredded: about 30.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, iceberg (includes crisphead types), raw"); decilitre chopped: about 24.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, iceberg (includes crisphead types), raw"); leaf large: about 15 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, iceberg (includes crisphead types), raw"); leaf medium: about 8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, iceberg (includes crisphead types), raw"); leaf small: about 5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, iceberg (includes crisphead types), raw").
 
 ## Diet
 
@@ -28,6 +28,7 @@ Iceberg lettuce, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 17.3 kcal |
 | Protein | 0.95 g |
 | Fat | 0.14 g |
 | Saturated fat | 0.018 g |
@@ -43,17 +44,23 @@ Iceberg lettuce, raw (raw; same food).
 | Iodine | 0.6 µg |
 | Selenium | 0.15 µg |
 | Vitamin A | 24.9 µg |
+| Vitamin B1 (thiamin) | 0.041 mg |
+| Vitamin B2 (riboflavin) | 0.025 mg |
+| Vitamin B3 (niacin) | 0.12 mg |
+| Vitamin B6 | 0.042 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 2.8 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.18 mg |
 | Vitamin K1 | 24.1 µg |
-| Vitamin C | 2.8 mg |
-| Vitamin B1 | 0.041 mg |
-| Vitamin B2 | 0.025 mg |
-| Vitamin B3 | 0.12 mg |
-| Vitamin B6 | 0.042 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20200. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Iceberg lettuce, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

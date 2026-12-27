@@ -22,6 +22,7 @@ Spiny lobster, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 86.9 kcal |
 | Protein | 17.7 g |
 | Fat | 1.34 g |
 | Saturated fat | 0.25 g |
@@ -36,16 +37,20 @@ Spiny lobster, raw (raw; same food).
 | Zinc | 5.69 mg |
 | Iodine | 65 µg |
 | Vitamin A | 15 µg |
-| Vitamin E | 1.47 mg |
-| Vitamin C | 2 mg |
-| Vitamin B1 | 0.044 mg |
-| Vitamin B2 | 0.097 mg |
-| Vitamin B3 | 3.06 mg |
+| Vitamin B1 (thiamin) | 0.044 mg |
+| Vitamin B2 (riboflavin) | 0.097 mg |
+| Vitamin B3 (niacin) | 3.06 mg |
 | Vitamin B6 | 0.17 mg |
-| Folate (B9) | 1 µg |
+| Folate (vitamin B11) | 1 µg |
 | Vitamin B12 | 3.5 µg |
+| Vitamin C | 2 mg |
+| Vitamin E | 1.47 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10015. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/spiny-lobster](https://www.britannica.com/animal/spiny-lobster) · [GBIF 4535](https://www.gbif.org/species/4535) · [NCBI taxonomy 6731](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6731)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

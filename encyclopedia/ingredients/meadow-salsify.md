@@ -16,5 +16,9 @@ Species of plant. Latin: *Tragopogon pratensis*. [Wikipedia](https://en.wikipedi
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica plant/goatsbeard-plant-Tragopogon-pratensis](https://www.britannica.com/plant/goatsbeard-plant-Tragopogon-pratensis) · [GBIF 5386897](https://www.gbif.org/species/5386897) · [NCBI taxonomy 41653](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=41653) · [World Flora Online wfo-0000080363](https://www.worldfloraonline.org/taxon/wfo-0000080363)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

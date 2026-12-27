@@ -8,7 +8,7 @@ Pork sausage usually served at breakfast in the United States. [Wikipedia](https
 
 ## What it weighs
 
-piece: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sausage, meat, lean".
+piece: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sausage, meat, lean").
 
 ## Diet
 
@@ -38,6 +38,7 @@ Sausage meat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 323 kcal |
 | Protein | 14.7 g |
 | Fat | 29.1 g |
 | Carbohydrate | 0.6 g |
@@ -51,6 +52,12 @@ Sausage meat, raw (raw; same food).
 | Iodine | 6 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30050. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sausage meat, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (5)
 

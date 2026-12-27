@@ -6,6 +6,10 @@
 
 Kind of cheese. [Wikipedia](https://en.wikipedia.org/wiki/Monterey_Jack) · [Wikidata Q1056415](https://www.wikidata.org/wiki/Q1056415)
 
+## What it weighs
+
+decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, monterey"); decilitre shredded: about 47.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, monterey").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -34,6 +38,17 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 - **[guacamole](../ingredients/guacamole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[poblano](../ingredients/poblano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
+## Choosing and keeping
+
+This cheese, like others, should ideally be stored in the refrigerator.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Monterey_Jack_Cheese), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[cheddar](../ingredients/cheddar.md)**: "Due to their overall similarities, unaged cheddar and colby cheeses can make reasonable substitutes for unaged Monterey jack." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Monterey_Jack_Cheese))
+- **[colby](../ingredients/colby.md)**: "Due to their overall similarities, unaged cheddar and colby cheeses can make reasonable substitutes for unaged Monterey jack." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Monterey_Jack_Cheese))
+
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 4 of 52 recipes
@@ -41,34 +56,41 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Nutrition per 100 g
 
-Cheese (average) (as-sold; borrowed from cheese).
+Cheese, monterey (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 21.1 g |
-| Fat | 26.3 g |
-| Saturated fat | 18 g |
-| Carbohydrate | 0.71 g |
-| Sugars | 0.42 g |
-| Fibre | 0.015 g |
-| Salt | 1.44 g |
-| Calcium | 553 mg |
-| Iron | 0.23 mg |
-| Magnesium | 25.3 mg |
-| Potassium | 129 mg |
-| Zinc | 2.63 mg |
-| Iodine | 24 µg |
-| Selenium | 7.44 µg |
-| Vitamin D | 0.35 µg |
-| Vitamin E | 0.55 mg |
-| Vitamin B1 | 0.032 mg |
-| Vitamin B2 | 0.43 mg |
-| Vitamin B3 | 1.56 mg |
-| Vitamin B6 | 0.14 mg |
-| Folate (B9) | 53.7 µg |
-| Vitamin B12 | 1.32 µg |
+| Energy | 373 kcal |
+| Protein | 24.48 g |
+| Fat | 30.28 g |
+| Saturated fat | 19.066 g |
+| Carbohydrate | below 0.68 g |
+| Sugars | 0.5 g |
+| Fibre | 0 g |
+| Salt | below 1.5 g |
+| Calcium | 746 mg |
+| Iron | 0.72 mg |
+| Magnesium | 27 mg |
+| Potassium | 81 mg |
+| Zinc | 3 mg |
+| Selenium | 14.5 µg |
+| Vitamin A | below 205 µg |
+| Vitamin B1 (thiamin) | 0.015 mg |
+| Vitamin B2 (riboflavin) | 0.39 mg |
+| Vitamin B3 (niacin) | 0.093 mg |
+| Vitamin B6 | 0.079 mg |
+| Folate (vitamin B11) | 18 µg |
+| Vitamin B12 | 0.83 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.6 µg |
+| Vitamin E | 0.26 mg |
+| Vitamin K1 | 2.5 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12999. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170844. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/Monterey-Jack](https://www.britannica.com/topic/Monterey-Jack)
 
 ## Recipes (24)
 

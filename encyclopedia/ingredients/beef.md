@@ -36,6 +36,12 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+When choosing beef, look for bright red meat. It should smell fresh and have no off colors.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Beef), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [ethiopian](../cuisines/ethiopian.md): in 5 of 36 recipes
@@ -49,6 +55,7 @@ Beef, meat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 131 kcal |
 | Protein | 22 g |
 | Fat | 4.7 g |
 | Saturated fat | 2.2 g |
@@ -64,17 +71,28 @@ Beef, meat, raw (raw; same food).
 | Iodine | 2 µg |
 | Selenium | 7 µg |
 | Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.04 mg |
+| Vitamin B3 (niacin) | 5.3 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 1.2 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.1 µg |
 | Vitamin E | 0.3 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.04 mg |
-| Vitamin B3 | 5.3 mg |
-| Vitamin B6 | 0.2 mg |
-| Folate (B9) | 7 µg |
-| Vitamin B12 | 1.2 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.476. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 21.4 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Beef, smoked-dried"
+- 36.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Beef, braised"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_861](http://aims.fao.org/aos/agrovoc/c_861) · [Britannica topic/beef](https://www.britannica.com/topic/beef)
 
 ## Recipes (69)
 

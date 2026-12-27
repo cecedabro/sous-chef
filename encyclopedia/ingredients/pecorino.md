@@ -31,6 +31,12 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 - **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[parsley](../ingredients/parsley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
+## Instead of it
+
+- **[parmesan](../ingredients/parmesan.md)**: "Use equal amounts of Parmesan, Asiago or Spanish Manchego" ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Pecorino_Romano_Cheese))
+- **[asiago](../ingredients/asiago.md)**: "Use equal amounts of Parmesan, Asiago or Spanish Manchego" ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Pecorino_Romano_Cheese))
+- **[manchego](../ingredients/manchego.md)**: "Use equal amounts of Parmesan, Asiago or Spanish Manchego" ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Pecorino_Romano_Cheese))
+
 ## Cuisines that use it most
 
 - [italian](../cuisines/italian.md): in 4 of 136 recipes
@@ -42,6 +48,7 @@ Pecorino cheese, from ewe's milk (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 383 kcal |
 | Protein | 25.5 g |
 | Fat | 31 g |
 | Saturated fat | 22 g |
@@ -54,16 +61,20 @@ Pecorino cheese, from ewe's milk (as-sold; same food).
 | Potassium | 94 mg |
 | Zinc | 3.5 mg |
 | Vitamin A | 139 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.47 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
+| Vitamin B6 | 0.09 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.5 µg |
 | Vitamin E | 0.73 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.47 mg |
-| Vitamin B3 | 0.2 mg |
-| Vitamin B6 | 0.09 mg |
-| Folate (B9) | 7 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12122. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[FoodOn 00001295](http://purl.obolibrary.org/obo/FOODON_00001295)
 
 ## Recipes (9)
 

@@ -21,12 +21,19 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 - **[matzo meal](../ingredients/matzo-meal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 
+## Choosing and keeping
+
+Carp should be cooked and eaten as soon as possible.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Carp), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Carp, raw, farmed (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 114 kcal |
 | Protein | 17.7 g |
 | Fat | 4.76 g |
 | Saturated fat | 1.28 g |
@@ -42,18 +49,28 @@ Carp, raw, farmed (raw; same food).
 | Iodine | 18.3 µg |
 | Selenium | 20 µg |
 | Vitamin A | 3.5 µg |
+| Vitamin B1 (thiamin) | below 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.072 mg |
+| Vitamin B3 (niacin) | 2.81 mg |
+| Vitamin B6 | 0.13 mg |
+| Folate (vitamin B11) | 16 µg |
+| Vitamin B12 | 3.16 µg |
+| Vitamin C | 1.3 mg |
 | Vitamin D | 3.84 µg |
 | Vitamin E | 0.46 mg |
 | Vitamin K1 | 0.1 µg |
-| Vitamin C | 1.3 mg |
-| Vitamin B1 | below 0.04 mg |
-| Vitamin B2 | 0.072 mg |
-| Vitamin B3 | 2.81 mg |
-| Vitamin B6 | 0.13 mg |
-| Folate (B9) | 16 µg |
-| Vitamin B12 | 3.16 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 27003. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Carp, raw, farmed"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/carp-fish-group](https://www.britannica.com/animal/carp-fish-group)
 
 ## Recipes (2)
 

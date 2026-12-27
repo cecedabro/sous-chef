@@ -36,12 +36,21 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
+## Choosing and keeping
+
+When selecting duck, air-chilled is the best option, as the texture is less watery and the flavor is more concentrated. You'll want to make sure that the skin is smooth, with no discoloration, and the meat should smell fresh. Store duck in the fridge for up to a couple days or in the freezer for up to a couple months.
+
+To estimate how much duck will feed a given number of people, you'll want to consider the fact that duck has a higher proportion of bone/fat to meat, compared to chicken, for example. A good general guideline is to purchase 1.5–2 pounds of raw duck per individual, which will ultimately yield about half as much final meat.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Duck), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Duck, meat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 127 kcal |
 | Protein | 18.3 g |
 | Fat | 5.95 g |
 | Saturated fat | 2.32 g |
@@ -57,18 +66,28 @@ Duck, meat, raw (raw; same food).
 | Iodine | 1.2 µg |
 | Selenium | 23 µg |
 | Vitamin A | 24 µg |
+| Vitamin B1 (thiamin) | 0.36 mg |
+| Vitamin B2 (riboflavin) | 0.45 mg |
+| Vitamin B3 (niacin) | 5.3 mg |
+| Vitamin B6 | 0.34 mg |
+| Folate (vitamin B11) | 25 µg |
+| Vitamin B12 | 0.4 µg |
+| Vitamin C | 5.8 mg |
 | Vitamin D | 0.1 µg |
 | Vitamin E | 0.7 mg |
 | Vitamin K1 | 2.8 µg |
-| Vitamin C | 5.8 mg |
-| Vitamin B1 | 0.36 mg |
-| Vitamin B2 | 0.45 mg |
-| Vitamin B3 | 5.3 mg |
-| Vitamin B6 | 0.34 mg |
-| Folate (B9) | 25 µg |
-| Vitamin B12 | 0.4 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36201. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 8.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Duck, meat, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/duck](https://www.britannica.com/animal/duck)
 
 ## Recipes (9)
 

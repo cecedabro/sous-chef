@@ -9,33 +9,37 @@
 
 ## Nutrition per 100 g
 
-Sweetbread, lamb, raw (raw; the closest food in the table).
+Veal, sweetbread, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 15.3 g |
-| Fat | 7.8 g |
-| Saturated fat | 3 g |
+| Energy | 96 kcal |
+| Protein | 17.2 g |
+| Fat | 3 g |
+| Saturated fat | 1.3 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Sodium | 75 mg |
-| Calcium | 8 mg |
-| Iron | 1.7 mg |
-| Magnesium | 21 mg |
-| Potassium | 420 mg |
+| Fibre | 0 g |
+| Salt | 0.2 g |
+| Calcium | 4 mg |
+| Iron | 1.9 mg |
+| Magnesium | 16 mg |
+| Potassium | 430 mg |
 | Zinc | 1.9 mg |
-| Vitamin A | trace |
-| Vitamin D | trace |
-| Vitamin E | 0.44 mg |
-| Vitamin C | 18 mg |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.25 mg |
-| Vitamin B3 | 3.7 mg |
+| Iodine | 4 µg |
+| Selenium | 6 µg |
+| Vitamin A | 5 µg |
+| Vitamin B1 (thiamin) | 0.08 mg |
+| Vitamin B2 (riboflavin) | 0.17 mg |
+| Vitamin B3 (niacin) | 2.58 mg |
 | Vitamin B6 | 0.03 mg |
-| Folate (B9) | 13 µg |
+| Folate (vitamin B11) | 15 µg |
 | Vitamin B12 | 6 µg |
+| Vitamin C | 56 mg |
+| Vitamin D | trace |
+| Vitamin E | 0.2 mg |
 
-Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-421. A nutrient that is not listed is not known.
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 672. A nutrient that is not listed is not known.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

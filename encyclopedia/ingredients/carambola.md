@@ -8,11 +8,17 @@ Fruit of Averrhoa carambola. [Wikipedia](https://en.wikipedia.org/wiki/Carambola
 
 ## What it weighs
 
-piece: about 85 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Carambola, raw".
+piece: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Carambola, raw"); decilitre cubes: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carambola, (starfruit), raw"); decilitre sliced: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carambola, (starfruit), raw").
 
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+
+## Choosing and keeping
+
+Select firm, shiny skinned, even colored fruit. Star fruits will ripen at room temperature and have lightly brown edges on the ribs when it’s ripe. Avoid purchasing star fruit with brown, shriveled ribs. This delicious fruit is also available dried.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Star_Fruit), CC BY-SA 4.0.
 
 ## Nutrition per 100 g
 
@@ -20,6 +26,7 @@ Carambola, flesh and skin, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 28.4 kcal |
 | Protein | 1.04 g |
 | Fat | 0.33 g |
 | Saturated fat | 0.019 g |
@@ -34,17 +41,23 @@ Carambola, flesh and skin, raw (raw; same food).
 | Zinc | 0.12 mg |
 | Iodine | 0.4 µg |
 | Vitamin A | 2.08 µg |
+| Vitamin B1 (thiamin) | 0.014 mg |
+| Vitamin B2 (riboflavin) | 0.016 mg |
+| Vitamin B3 (niacin) | 0.37 mg |
+| Vitamin B6 | 0.017 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 34.4 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.15 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 34.4 mg |
-| Vitamin B1 | 0.014 mg |
-| Vitamin B2 | 0.016 mg |
-| Vitamin B3 | 0.37 mg |
-| Vitamin B6 | 0.017 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13054. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Carambola, pulp, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

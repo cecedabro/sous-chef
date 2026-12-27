@@ -4,3 +4,4 @@ __pycache__/
 data/knowledge.db
 private/
 .venv/
+.staging/

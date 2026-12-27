@@ -6,6 +6,10 @@
 
 Spice derived from the flower of Crocus sativus. [Wikipedia](https://en.wikipedia.org/wiki/Saffron) · [Nederlands](https://nl.wikipedia.org/wiki/Saffraan) · [Wikidata Q25434](https://www.wikidata.org/wiki/Q25434)
 
+## What it weighs
+
+decilitre: about 14.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, saffron").
+
 ## Goes with
 
 - **[cashew](../ingredients/cashew.md)**: 4 of our 26 recipes with saffron have it, 23.6 times as often as by chance
@@ -56,6 +60,7 @@ Saffron (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 352 kcal |
 | Protein | 11.4 g |
 | Fat | 5.85 g |
 | Saturated fat | 1.59 g |
@@ -69,16 +74,26 @@ Saffron (as-sold; same food).
 | Potassium | 1720 mg |
 | Zinc | 1.09 mg |
 | Vitamin A | 26.5 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 1.69 mg |
-| Vitamin C | 80.8 mg |
-| Vitamin B1 | 0.12 mg |
-| Vitamin B2 | 0.27 mg |
-| Vitamin B3 | 1.46 mg |
+| Vitamin B1 (thiamin) | 0.12 mg |
+| Vitamin B2 (riboflavin) | 0.27 mg |
+| Vitamin B3 (niacin) | 1.46 mg |
 | Vitamin B6 | 1.01 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 80.8 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 1.69 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11039. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Saffron"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/saffron](https://www.britannica.com/topic/saffron)
 
 ## Recipes (26)
 

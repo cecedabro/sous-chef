@@ -2,6 +2,10 @@
 
 *moong dal*, plant protein and pulse. Family: moong dal → mung bean.
 
+## What it weighs
+
+decilitre: about 87.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Mung beans, mature seeds, raw"); tablespoon: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Beans, mung, uncooked").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -27,36 +31,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Beans, mung, uncooked (raw; borrowed from mung bean).
+Mung beans, mature seeds, raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 23.9 g |
-| Fat | 1.1 g |
-| Saturated fat | 0.3 g |
-| Carbohydrate | 42.4 g |
-| Sugars | 1.5 g |
-| Fibre | 10 g |
-| Salt | 0 g |
-| Calcium | 89 mg |
-| Iron | 6 mg |
-| Magnesium | 150 mg |
-| Potassium | 1250 mg |
-| Zinc | 2.7 mg |
-| Iodine | 7 µg |
-| Selenium | 16 µg |
-| Vitamin A | 4 µg |
-| Vitamin D | 0 µg |
-| Vitamin E | 0.5 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.36 mg |
-| Vitamin B2 | 0.26 mg |
-| Vitamin B3 | 2.1 mg |
-| Vitamin B6 | 0.38 mg |
-| Folate (B9) | 140 µg |
+| Energy | 347 kcal |
+| Protein | 23.86 g |
+| Fat | 1.15 g |
+| Saturated fat | 0.348 g |
+| Carbohydrate | below 46.32 g |
+| Sugars | 6.6 g |
+| Fibre | 16.3 g |
+| Salt | below 0.0375 g |
+| Calcium | 132 mg |
+| Iron | 6.74 mg |
+| Magnesium | 189 mg |
+| Potassium | 1246 mg |
+| Zinc | 2.68 mg |
+| Selenium | 8.2 µg |
+| Vitamin A | below 11.3 µg |
+| Vitamin B1 (thiamin) | 0.621 mg |
+| Vitamin B2 (riboflavin) | 0.233 mg |
+| Vitamin B3 (niacin) | 2.251 mg |
+| Vitamin B6 | 0.382 mg |
+| Folate (vitamin B11) | 625 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 4.8 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0.51 mg |
+| Vitamin K1 | 9 µg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.089. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174256. A nutrient that is not listed is not known.
 
 ## Recipes (3)
 

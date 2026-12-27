@@ -2,6 +2,14 @@
 
 *blanke azijn*, sauce and condiment. Family: white vinegar → vinegar.
 
+## What it is
+
+Colorless vinegar made from distilled spirits (or in some juristication from acectic acid), containing 5% to 8% acetic acid. [Wikipedia](https://en.wikipedia.org/wiki/White_vinegar) · [Nederlands](https://nl.wikipedia.org/wiki/Keukenazijn) · [Wikidata Q134959291](https://www.wikidata.org/wiki/Q134959291)
+
+## What it weighs
+
+decilitre: about 100.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Vinegar, distilled"); teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %"); tablespoon: about 11 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Vinegar, 7 %").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -35,37 +43,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Vinegar (as-sold; borrowed from vinegar).
+Vinegar, distilled (as-sold; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 0.04 g |
-| Fat | 0.1 g |
+| Energy | 18 kcal |
+| Protein | 0 g |
+| Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | 0.95 g |
+| Carbohydrate | below 0.04 g |
 | Sugars | 0.04 g |
 | Fibre | 0 g |
-| Salt | 0.013 g |
+| Salt | below 0.005 g |
 | Calcium | 6 mg |
-| Iron | 0.24 mg |
-| Magnesium | 2.5 mg |
-| Potassium | 20.5 mg |
-| Zinc | 0.02 mg |
-| Iodine | below 5 µg |
-| Selenium | 0.1 µg |
-| Vitamin A | 0 µg |
+| Iron | 0.03 mg |
+| Magnesium | 1 mg |
+| Potassium | 2 mg |
+| Zinc | 0.01 mg |
+| Selenium | 0.5 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0.5 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11018. A nutrient that is not listed is not known.
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172237. A nutrient that is not listed is not known.
 
 ## Recipes (32)
 

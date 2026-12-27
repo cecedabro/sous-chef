@@ -25,6 +25,7 @@ Venison, hart, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 114 kcal |
 | Protein | 23 g |
 | Fat | 2.42 g |
 | Saturated fat | 0.95 g |
@@ -38,15 +39,15 @@ Venison, hart, raw (raw; same food).
 | Potassium | 318 mg |
 | Zinc | 2.09 mg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.22 mg |
+| Vitamin B2 (riboflavin) | 0.48 mg |
+| Vitamin B3 (niacin) | 6.37 mg |
+| Vitamin B6 | 0.37 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 6.31 µg |
+| Vitamin C | 0 mg |
 | Vitamin E | 0.2 mg |
 | Vitamin K1 | 1.1 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.22 mg |
-| Vitamin B2 | 0.48 mg |
-| Vitamin B3 | 6.37 mg |
-| Vitamin B6 | 0.37 mg |
-| Folate (B9) | 4 µg |
-| Vitamin B12 | 6.31 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 14006. A nutrient that is not listed is not known.
 

@@ -8,7 +8,7 @@ Edible berry of several species of woody vines in the genus Actinidia, native to
 
 ## What it weighs
 
-slice: about 15 g, piece: about 75 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Kiwi fruit, raw".
+slice: about 15 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Kiwi fruit, raw"); piece: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Kiwi fruit, raw").
 
 ## Diet
 
@@ -37,12 +37,25 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
+## Choosing and keeping
+
+When selecting kiwis, look for firm fruits with no bruising or soft spots. Store them at room temperature until ripe, after which they should be stored in the fridge.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Kiwifruit), CC BY-SA 4.0.
+
+## Season
+
+Kiwis are commercially cultivated largely in California and New Zealand, with opposite seasons.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Kiwifruit), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Kiwi fruit, flesh without skin, with seeds, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 60.9 kcal |
 | Protein | 0.88 g |
 | Fat | 0.6 g |
 | Saturated fat | 0.13 g |
@@ -58,17 +71,28 @@ Kiwi fruit, flesh without skin, with seeds, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 3.17 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | 0.021 mg |
+| Vitamin B3 (niacin) | 0.23 mg |
+| Vitamin B6 | 0.036 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 81.9 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.96 mg |
 | Vitamin K1 | 16.6 µg |
-| Vitamin C | 81.9 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | 0.021 mg |
-| Vitamin B3 | 0.23 mg |
-| Vitamin B6 | 0.036 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13021. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.4 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Kiwi"
+- 1.0 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Kiwi fruit, pulp and seeds, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_12002](http://aims.fao.org/aos/agrovoc/c_12002)
 
 ## Recipes (2)
 

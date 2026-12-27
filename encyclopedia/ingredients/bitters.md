@@ -10,5 +10,9 @@ Family of alcoholic beverage flavored with herbal essences. [Wikipedia](https://
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[Britannica topic/bitters](https://www.britannica.com/topic/bitters)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -31,12 +31,13 @@ Pumpkin seeds (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 565 kcal |
 | Protein | 24.4 g |
 | Fat | 45.6 g |
 | Saturated fat | 7 g |
 | Carbohydrate | 15.2 g |
 | Sugars | 1.1 g |
-| Sodium | 18 mg |
+| Salt | below 0.045 g |
 | Calcium | 39 mg |
 | Iron | 10 mg |
 | Magnesium | 270 mg |
@@ -44,12 +45,12 @@ Pumpkin seeds (as-sold; same food).
 | Zinc | 6.6 mg |
 | Selenium | 6 µg |
 | Vitamin A | 38 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.23 mg |
-| Vitamin B2 | 0.32 mg |
-| Vitamin B3 | 1.7 mg |
+| Vitamin B1 (thiamin) | 0.23 mg |
+| Vitamin B2 (riboflavin) | 0.32 mg |
+| Vitamin B3 (niacin) | 1.7 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-842. A nutrient that is not listed is not known.
 

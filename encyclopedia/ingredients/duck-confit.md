@@ -16,6 +16,7 @@ Duck confit (conserved in rendered fat), canned (tinned; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 273 kcal |
 | Protein | 25.7 g |
 | Fat | 18.8 g |
 | Saturated fat | 7.26 g |
@@ -31,17 +32,23 @@ Duck confit (conserved in rendered fat), canned (tinned; same food).
 | Iodine | 17 µg |
 | Selenium | 28 µg |
 | Vitamin A | 22.3 µg |
+| Vitamin B1 (thiamin) | 0.056 mg |
+| Vitamin B2 (riboflavin) | 0.34 mg |
+| Vitamin B3 (niacin) | 7.1 mg |
+| Vitamin B6 | 0.3 mg |
+| Folate (vitamin B11) | below 20 µg |
+| Vitamin B12 | 2.95 µg |
+| Vitamin C | below 1 mg |
 | Vitamin D | 1.8 µg |
 | Vitamin E | 0.46 mg |
-| Vitamin C | below 1 mg |
-| Vitamin B1 | 0.056 mg |
-| Vitamin B2 | 0.34 mg |
-| Vitamin B3 | 7.1 mg |
-| Vitamin B6 | 0.3 mg |
-| Folate (B9) | below 20 µg |
-| Vitamin B12 | 2.95 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 8110. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Preserved duck"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

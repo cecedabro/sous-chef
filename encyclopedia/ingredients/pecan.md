@@ -8,7 +8,7 @@ Species of hickory native to the southern USA and northern Mexico. Latin: *Carya
 
 ## What it weighs
 
-decilitre: about 45 g, piece: about 2 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pecan nuts".
+decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pecan nuts"); piece: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pecan nuts").
 
 ## Diet
 
@@ -46,6 +46,7 @@ Pecan nut, no added salt (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 727 kcal |
 | Protein | 9.17 g |
 | Fat | 72 g |
 | Saturated fat | 6.18 g |
@@ -61,17 +62,27 @@ Pecan nut, no added salt (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 5.2 µg |
 | Vitamin A | 2.42 µg |
+| Vitamin B1 (thiamin) | 0.66 mg |
+| Vitamin B2 (riboflavin) | 0.13 mg |
+| Vitamin B3 (niacin) | 1.17 mg |
+| Vitamin B6 | 0.21 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1.1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.4 mg |
 | Vitamin K1 | 3.5 µg |
-| Vitamin C | 1.1 mg |
-| Vitamin B1 | 0.66 mg |
-| Vitamin B2 | 0.13 mg |
-| Vitamin B3 | 1.17 mg |
-| Vitamin B6 | 0.21 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15026. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 3.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pecan nut"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/pecan](https://www.britannica.com/plant/pecan) · [GBIF 3054289](https://www.gbif.org/species/3054289) · [NCBI taxonomy 32201](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=32201) · [Plants For A Future Carya illinoinensis](https://pfaf.org/user/Plant.aspx?LatinName=Carya%20illinoinensis) · [World Flora Online wfo-0000588763](https://www.worldfloraonline.org/taxon/wfo-0000588763)
 
 ## Recipes (27)
 

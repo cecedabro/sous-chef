@@ -27,6 +27,7 @@ Béchamel sauce, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 105 kcal |
 | Protein | 2.56 g |
 | Fat | 7.4 g |
 | Saturated fat | 4.61 g |
@@ -42,17 +43,27 @@ Béchamel sauce, prepacked (as-sold; same food).
 | Iodine | 25 µg |
 | Selenium | below 4.18 µg |
 | Vitamin A | 65.7 µg |
+| Vitamin B1 (thiamin) | below 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.12 mg |
+| Vitamin B3 (niacin) | 0.27 mg |
+| Vitamin B6 | 0.045 mg |
+| Folate (vitamin B11) | below 16 µg |
+| Vitamin B12 | 0.17 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 0.17 mg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | below 0.04 mg |
-| Vitamin B2 | 0.12 mg |
-| Vitamin B3 | 0.27 mg |
-| Vitamin B6 | 0.045 mg |
-| Folate (B9) | below 16 µg |
-| Vitamin B12 | 0.17 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11101. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Bechamel sauce, prepacked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[FoodOn 00003259](http://purl.obolibrary.org/obo/FOODON_00003259)
 
 ## Recipes (4)
 

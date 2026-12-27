@@ -19,23 +19,24 @@ Chutney, mango, sweet (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 189 kcal |
 | Protein | 0.7 g |
 | Fat | 0.1 g |
 | Saturated fat | trace |
 | Carbohydrate | 48.3 g |
 | Sugars | 45.7 g |
-| Sodium | 1300 mg |
+| Salt | below 3.25 g |
 | Calcium | 9 mg |
 | Iron | 1.1 mg |
 | Magnesium | 19 mg |
 | Potassium | 42 mg |
 | Zinc | trace |
-| Vitamin D | 0 µg |
-| Vitamin C | trace |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0.01 mg |
-| Vitamin B3 | 0.2 mg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0.01 mg |
+| Vitamin B3 (niacin) | 0.2 mg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | trace |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-343. A nutrient that is not listed is not known.
 

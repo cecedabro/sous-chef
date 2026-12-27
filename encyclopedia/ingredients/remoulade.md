@@ -8,7 +8,7 @@ Condiment that is usually aioli- or mayonnaise-based. [Wikipedia](https://en.wik
 
 ## What it weighs
 
-decilitre: about 95 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Remoulade".
+decilitre: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Remoulade").
 
 ## Diet
 
@@ -25,6 +25,7 @@ Remoulade (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 587 kcal |
 | Protein | 1 g |
 | Fat | 62 g |
 | Saturated fat | 4 g |
@@ -40,17 +41,21 @@ Remoulade (as-sold; same food).
 | Iodine | 3 µg |
 | Selenium | 2 µg |
 | Vitamin A | 20 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.06 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 0.3 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.5 µg |
 | Vitamin E | 19 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.06 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0.01 mg |
-| Folate (B9) | 6 µg |
-| Vitamin B12 | 0.3 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 08.013. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/sauce-remoulade](https://www.britannica.com/topic/sauce-remoulade)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

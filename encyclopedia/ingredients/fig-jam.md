@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-tablespoon: about 16 g, decilitre: about 115 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Fig jam".
+tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Fig jam"); decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Fig jam").
 
 ## Nutrition per 100 g
 
@@ -12,6 +12,7 @@ Jam, fig (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 243 kcal |
 | Protein | 0.63 g |
 | Fat | 0.17 g |
 | Saturated fat | 0.033 g |

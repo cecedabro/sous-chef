@@ -37,7 +37,41 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof (as-sold; the closest food in the table).
+
+| What | Amount |
+|---|---|
+| Energy | 231 kcal |
+| Protein | 0 g |
+| Fat | 0 g |
+| Saturated fat | 0 g |
+| Carbohydrate | below 0 g |
+| Sugars | 0 g |
+| Fibre | 0 g |
+| Salt | below 0.0025 g |
+| Calcium | 0 mg |
+| Iron | 0.04 mg |
+| Magnesium | 0 mg |
+| Potassium | 2 mg |
+| Zinc | 0.04 mg |
+| Selenium | 0 µg |
+| Vitamin A | below 0 µg |
+| Vitamin B1 (thiamin) | 0.006 mg |
+| Vitamin B2 (riboflavin) | 0.004 mg |
+| Vitamin B3 (niacin) | 0.013 mg |
+| Vitamin B6 | 0.001 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 0 mg |
+| Vitamin K1 | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174815. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/tequila-distilled-liquor](https://www.britannica.com/topic/tequila-distilled-liquor)
 
 ## Recipes (9)
 

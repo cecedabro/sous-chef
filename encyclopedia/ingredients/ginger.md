@@ -8,7 +8,7 @@ Plant species. Latin: *Zingiber officinale*. [Wikipedia](https://en.wikipedia.or
 
 ## What it weighs
 
-tablespoon: about 9 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Ginger, root, raw".
+tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ginger, root, raw"); decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Ginger root, raw").
 
 ## Diet
 
@@ -54,6 +54,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Advieh](../mixes/w-advieh.md), [Awaze](../mixes/w-awaze.md), [Baharat](../mixes/w-baharat.md), [Berbere](../mixes/w-berbere.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Chana masala](../mixes/w-chana-masala.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Hawaij](../mixes/w-hawaij.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Mirepoix](../mixes/w-mirepoix.md), [Mitmita](../mixes/w-mitmita.md), [Mixed spice](../mixes/w-mixed-spice.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Powder-douce](../mixes/w-powder-douce.md), [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md), [Quatre épices](../mixes/w-quatre-epices.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Sambal](../mixes/w-sambal.md), [Sesame Ginger Marinade](../mixes/s-sesame-ginger-marinade.md), [Tandoori masala](../mixes/w-tandoori-masala.md), [Tempering (spices)](../mixes/w-tempering-spices.md), [Teriyaki](../mixes/w-teriyaki.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md)
 
+## Choosing and keeping
+
+The most expensive, and highest quality varieties, generally come from India and Jamaica while most mass market ginger is grown in China. When purchasing fresh ginger, look for firm heavy roots with shiny skin; wrinkled and/or thick skin is reflective of older, drier ginger. The fresh, whole root is best stored in the fridge, where it will keep from 1–4 weeks. Fresh ginger can also be frozen—in this case, it's best to peel and slice/grate it for ease of use later on.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ginger), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [chinese](../cuisines/chinese.md): in 13 of 29 recipes
@@ -68,6 +74,7 @@ Ginger, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 33.3 kcal |
 | Protein | 1.1 g |
 | Fat | 1.1 g |
 | Saturated fat | 0.09 g |
@@ -83,17 +90,27 @@ Ginger, raw (raw; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 3.58 µg |
+| Vitamin B1 (thiamin) | 0.018 mg |
+| Vitamin B2 (riboflavin) | below 0.01 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.1 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 0.75 mg |
 | Vitamin K1 | below 0.8 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.018 mg |
-| Vitamin B2 | below 0.01 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.1 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11074. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Ginger, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/ginger](https://www.britannica.com/plant/ginger) · [GBIF 2757280](https://www.gbif.org/species/2757280) · [NCBI taxonomy 94328](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=94328) · [Plants For A Future Zingiber officinale](https://pfaf.org/user/Plant.aspx?LatinName=Zingiber%20officinale) · [World Flora Online wfo-0000617397](https://www.worldfloraonline.org/taxon/wfo-0000617397)
 
 ## Recipes (164)
 

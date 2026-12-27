@@ -6,6 +6,10 @@
 
 Food ingredient. [Wikidata Q102256772](https://www.wikidata.org/wiki/Q102256772)
 
+## What it weighs
+
+decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, celery seed").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -43,6 +47,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Khmeli suneli](../mixes/w-khmeli-suneli.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Panch phoron](../mixes/w-panch-phoron.md), [Prime Rib Seasoning](../mixes/p-prime-rib-seasoning.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Seasoned Salt I](../mixes/s-seasoned-salt-i.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Spice Rub for Chicken](../mixes/s-spice-rub-for-chicken.md)
 
+## Choosing and keeping
+
+Like all spices, celery seed is more flavorful when purchased whole and ground right before cooking. It should be stored in an airtight container away from light, heat, and moisture.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Celery_Seed), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[dill seed](../ingredients/dill-seed.md)**: "Dill seed, fennel seed, caraway seed—all of which are in the same larger family as celery seed—can generally be substituted one-to-one." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Celery_Seed))
+- **[fennel seed](../ingredients/fennel-seed.md)**: "Dill seed, fennel seed, caraway seed—all of which are in the same larger family as celery seed—can generally be substituted one-to-one." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Celery_Seed))
+- **[caraway](../ingredients/caraway.md)**: "Dill seed, fennel seed, caraway seed—all of which are in the same larger family as celery seed—can generally be substituted one-to-one." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Celery_Seed))
+
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 4 of 492 recipes
@@ -56,17 +72,17 @@ Celery seeds (as-sold; same food).
 | Protein | 18.1 g |
 | Fat | 25.3 g |
 | Saturated fat | 2.2 g |
-| Sodium | 160 mg |
+| Salt | below 0.4 g |
 | Calcium | 1770 mg |
 | Iron | 44.9 mg |
 | Magnesium | 440 mg |
 | Potassium | 1400 mg |
 | Zinc | 5.7 mg |
 | Vitamin A | 5 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 0 mg |
-| Folate (B9) | 0 µg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-810. A nutrient that is not listed is not known.
 

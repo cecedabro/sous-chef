@@ -8,7 +8,7 @@ Genus of plants. Latin: *Macadamia*. [Wikipedia](https://en.wikipedia.org/wiki/M
 
 ## What it weighs
 
-decilitre: about 60 g, piece: about 2 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Macadamia nuts, raw".
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Macadamia nuts, raw"); piece: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Macadamia nuts, raw"); decilitre whole: about 56.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Nuts, macadamia nuts, raw").
 
 ## Diet
 
@@ -27,12 +27,19 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[mahi mahi](../ingredients/mahi-mahi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[corn syrup](../ingredients/corn-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
+## Choosing and keeping
+
+If properly dried, macadamia nuts will keep for upwards of several months. Store in an airtight container away from light, heat, and moisture to reduce rancidity.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Macadamia), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Macadamia nuts, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 753 kcal |
 | Protein | 7.9 g |
 | Fat | 75.8 g |
 | Saturated fat | 12.1 g |
@@ -48,17 +55,27 @@ Macadamia nuts, raw (raw; same food).
 | Iodine | 2 µg |
 | Selenium | 4 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 1.2 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 2.5 mg |
+| Vitamin B6 | 0.28 mg |
+| Folate (vitamin B11) | 11 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.5 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 1.2 mg |
-| Vitamin B2 | 0.16 mg |
-| Vitamin B3 | 2.5 mg |
-| Vitamin B6 | 0.28 mg |
-| Folate (B9) | 11 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.617. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 3.7 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Macadamia nut"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_12296](http://aims.fao.org/aos/agrovoc/c_12296) · [Britannica plant/macadamia](https://www.britannica.com/plant/macadamia) · [GBIF 2891784](https://www.gbif.org/species/2891784) · [NCBI taxonomy 4329](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4329) · [World Flora Online wfo-4000022597](https://www.worldfloraonline.org/taxon/wfo-4000022597)
 
 ## Recipes (1)
 

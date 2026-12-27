@@ -19,41 +19,49 @@ Fish preserved by drying. [Wikipedia](https://en.wikipedia.org/wiki/Dried_fish) 
 - **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 9 recipes with dried fish have it, 41.9 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 7 of our 9 recipes with dried fish have it, 34.0 times as often as by chance
 
+## Choosing and keeping
+
+When selecting dryfish, inspect it well to make sure it is free of mold—because this can be wiped off, you'll want to smell the fish as well to make sure mold hasn't penetrated inside. Because of the intensive drying process, dryfish usually does not need refrigeration. However, it will eventually go bad. Storing in the freezer is also an option.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Dryfish), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [nigerian](../cuisines/nigerian.md): in 6 of 152 recipes
 
 ## Nutrition per 100 g
 
-Stockfish, dried fish (dried; the closest food in the table).
+Fish dried (dried; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 78.5 g |
+| Energy | 333 kcal |
+| Protein | 79 g |
 | Fat | 1.4 g |
-| Saturated fat | 0.2 g |
+| Saturated fat | 0.3 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.1 g |
+| Salt | 0.6 g |
 | Calcium | 160 mg |
 | Iron | 2.5 mg |
-| Magnesium | 8 mg |
-| Zinc | 0.4 mg |
+| Magnesium | 120 mg |
+| Potassium | 1400 mg |
+| Zinc | 2 mg |
 | Iodine | 155 µg |
-| Selenium | 25 µg |
-| Vitamin A | 0 µg |
-| Vitamin D | 0.4 µg |
-| Vitamin E | 0.1 mg |
+| Selenium | 20 µg |
+| Vitamin A | 40 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 9 mg |
+| Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 14 µg |
+| Vitamin B12 | 1 µg |
 | Vitamin C | 0 mg |
-| Vitamin B1 | 0.01 mg |
-| Vitamin B2 | 0.24 mg |
-| Vitamin B3 | 7.5 mg |
-| Vitamin B6 | 0.02 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 10 µg |
+| Vitamin D | 2.4 µg |
+| Vitamin E | 0.5 mg |
 
-Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.041. A nutrient that is not listed is not known.
+Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 1267. A nutrient that is not listed is not known.
 
 ## Recipes (9)
 

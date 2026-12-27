@@ -17,6 +17,7 @@ Nougat, soft (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 437 kcal |
 | Protein | 6.98 g |
 | Fat | 13.9 g |
 | Saturated fat | 1.21 g |
@@ -26,6 +27,10 @@ Nougat, soft (as-sold; same food).
 | Salt | 0.045 g |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31127. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica topic/nougat](https://www.britannica.com/topic/nougat)
 
 ## Recipes (1)
 

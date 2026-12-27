@@ -13,36 +13,37 @@
 
 ## Nutrition per 100 g
 
-Pork, meat, cooked (average) (cooked; borrowed from pork).
+Pork trotters raw (raw; same food).
 
 | What | Amount |
 |---|---|
-| Protein | 29.4 g |
-| Fat | 9.89 g |
-| Saturated fat | 3.69 g |
-| Carbohydrate | 0.22 g |
+| Energy | 207 kcal |
+| Protein | 23.5 g |
+| Fat | 12.6 g |
+| Saturated fat | 5.4 g |
+| Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | 0.12 g |
-| Calcium | 9.97 mg |
-| Iron | 0.85 mg |
-| Magnesium | 28.4 mg |
-| Potassium | 385 mg |
-| Zinc | 2.44 mg |
-| Iodine | 6.41 µg |
-| Selenium | 16.2 µg |
-| Vitamin D | 0.5 µg |
-| Vitamin E | 0.11 mg |
-| Vitamin K1 | below 0.34 µg |
-| Vitamin C | 0.25 mg |
-| Vitamin B1 | 0.78 mg |
-| Vitamin B2 | 0.14 mg |
-| Vitamin B3 | 6.73 mg |
-| Vitamin B6 | 0.36 mg |
-| Folate (B9) | 7.14 µg |
-| Vitamin B12 | 0.57 µg |
+| Salt | 0.2 g |
+| Calcium | 59 mg |
+| Iron | 0.8 mg |
+| Magnesium | 7 mg |
+| Potassium | 275 mg |
+| Zinc | 1.7 mg |
+| Iodine | 0 µg |
+| Selenium | 8 µg |
+| Vitamin A | 9 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.1 mg |
+| Vitamin B3 (niacin) | 1.1 mg |
+| Vitamin B6 | 0.32 mg |
+| Folate (vitamin B11) | 4 µg |
+| Vitamin B12 | 0.6 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.57 µg |
+| Vitamin E | 0.4 mg |
 
-Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28205. A nutrient that is not listed is not known.
+Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml), food 973. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

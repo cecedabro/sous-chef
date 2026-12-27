@@ -31,12 +31,27 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - [bean sprout](../ingredients/bean-sprout.md) + [bok choy](../ingredients/bok-choy.md) + [soy sauce](../ingredients/soy-sauce.md): 3 recipes
 
+## Choosing and keeping
+
+When selecting bok choy, look for heads that are firm and not wilting. There should be no spotting, browning, or soft spots, and you want the leaves to look fresh and green. Some reports suggest that very large heads can have a tough texture to the stems.
+
+Store the bok choy in the refrigerator in plastic to prevent wilting. Excess moisture will cause it to rot faster, so don't wash until ready to use. When washing, make sure to separate the leaves and stalks, since grit tends to collect between them.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bok_Choy), CC BY-SA 4.0.
+
+## Season
+
+Though bok choy is generally available year-round, it peaks in the winter.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bok_Choy), CC BY-SA 4.0.
+
 ## Nutrition per 100 g
 
 Chinese cabbage, pak choï ou pak choy, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 14.6 kcal |
 | Protein | 1.5 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.027 g |
@@ -50,17 +65,21 @@ Chinese cabbage, pak choï ou pak choy, raw (raw; same food).
 | Potassium | 252 mg |
 | Zinc | 0.19 mg |
 | Vitamin A | 223 µg |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.07 mg |
+| Vitamin B3 (niacin) | 0.5 mg |
+| Vitamin B6 | 0.19 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 45 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.09 mg |
 | Vitamin K1 | 45.5 µg |
-| Vitamin C | 45 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.07 mg |
-| Vitamin B3 | 0.5 mg |
-| Vitamin B6 | 0.19 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20340. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica plant/Chinese-cabbage](https://www.britannica.com/plant/Chinese-cabbage) · [GBIF 3042702](https://www.gbif.org/species/3042702) · [NCBI taxonomy 93385](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=93385) · [Plants For A Future Brassica rapa chinensis](https://pfaf.org/user/Plant.aspx?LatinName=Brassica%20rapa%20chinensis) · [World Flora Online wfo-0000571556](https://www.worldfloraonline.org/taxon/wfo-0000571556)
 
 ## Recipes (5)
 

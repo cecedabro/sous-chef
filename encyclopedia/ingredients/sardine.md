@@ -38,6 +38,7 @@ European pilchard or sardine, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 160 kcal |
 | Protein | 19.5 g |
 | Fat | 9.17 g |
 | Saturated fat | 2.66 g |
@@ -53,17 +54,27 @@ European pilchard or sardine, raw (raw; same food).
 | Iodine | 26.8 µg |
 | Selenium | 52.8 µg |
 | Vitamin A | 28 µg |
+| Vitamin B1 (thiamin) | 0.038 mg |
+| Vitamin B2 (riboflavin) | 0.23 mg |
+| Vitamin B3 (niacin) | 7.56 mg |
+| Vitamin B6 | 0.47 mg |
+| Folate (vitamin B11) | 3.18 µg |
+| Vitamin B12 | 8.6 µg |
+| Vitamin C | 2.5 mg |
 | Vitamin D | 14 µg |
 | Vitamin E | 0.28 mg |
-| Vitamin C | 2.5 mg |
-| Vitamin B1 | 0.038 mg |
-| Vitamin B2 | 0.23 mg |
-| Vitamin B3 | 7.56 mg |
-| Vitamin B6 | 0.47 mg |
-| Folate (B9) | 3.18 µg |
-| Vitamin B12 | 8.6 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26065. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 2.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "European pilchard or sardine, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica animal/sardine](https://www.britannica.com/animal/sardine)
 
 ## Recipes (4)
 

@@ -8,7 +8,7 @@ Fruit of the sunflower (Helianthus annuus). [Wikipedia](https://en.wikipedia.org
 
 ## What it weighs
 
-tablespoon: about 8 g, decilitre: about 55 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Sunflower seeds".
+tablespoon: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sunflower seeds"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sunflower seeds").
 
 ## Diet
 
@@ -43,6 +43,7 @@ Sunflower, seed (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 653 kcal |
 | Protein | 21.3 g |
 | Fat | 55.5 g |
 | Saturated fat | 6.23 g |
@@ -58,17 +59,28 @@ Sunflower, seed (as-sold; same food).
 | Iodine | 5 µg |
 | Selenium | 8.41 µg |
 | Vitamin A | 2.5 µg |
+| Vitamin B1 (thiamin) | 1.98 mg |
+| Vitamin B2 (riboflavin) | 0.16 mg |
+| Vitamin B3 (niacin) | 4.8 mg |
+| Vitamin B6 | 1.24 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1.4 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 35.2 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 1.4 mg |
-| Vitamin B1 | 1.98 mg |
-| Vitamin B2 | 0.16 mg |
-| Vitamin B3 | 4.8 mg |
-| Vitamin B6 | 1.24 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15011. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.0 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Sunflower seed"
+- 2.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Sunflower seed"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_25507](http://aims.fao.org/aos/agrovoc/c_25507) · [Britannica topic/sunflower-seed](https://www.britannica.com/topic/sunflower-seed)
 
 ## Recipes (5)
 

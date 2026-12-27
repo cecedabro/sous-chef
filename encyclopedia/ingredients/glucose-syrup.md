@@ -8,7 +8,7 @@ Syrup made from the hydrolysis of starch. [Wikipedia](https://en.wikipedia.org/w
 
 ## What it weighs
 
-tablespoon: about 16 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Glucose syrup".
+tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Glucose syrup").
 
 ## Diet
 
@@ -28,6 +28,7 @@ Glucose syrup (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 319 kcal |
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
@@ -43,15 +44,15 @@ Glucose syrup (as-sold; same food).
 | Iodine | 0 µg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0 mg |
+| Vitamin B2 (riboflavin) | 0 mg |
+| Vitamin B3 (niacin) | 0 mg |
+| Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0 mg |
-| Vitamin B2 | 0 mg |
-| Vitamin B3 | 0 mg |
-| Vitamin B6 | 0 mg |
-| Folate (B9) | 0 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 09.174. A nutrient that is not listed is not known.
 

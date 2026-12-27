@@ -18,6 +18,7 @@ Gizzard, chicken, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 99.1 kcal |
 | Protein | 16.8 g |
 | Fat | 3.53 g |
 | Saturated fat | 1.01 g |
@@ -32,18 +33,24 @@ Gizzard, chicken, raw (raw; same food).
 | Zinc | 2.72 mg |
 | Iodine | 1.2 µg |
 | Vitamin A | 19 µg |
+| Vitamin B1 (thiamin) | 0.028 mg |
+| Vitamin B2 (riboflavin) | 0.23 mg |
+| Vitamin B3 (niacin) | 3.68 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 1.21 µg |
+| Vitamin C | 3.7 mg |
 | Vitamin D | 0.6 µg |
 | Vitamin E | 0.33 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 3.7 mg |
-| Vitamin B1 | 0.028 mg |
-| Vitamin B2 | 0.23 mg |
-| Vitamin B3 | 3.68 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 5 µg |
-| Vitamin B12 | 1.21 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40700. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 1.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Gizzard, chicken, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (2)
 

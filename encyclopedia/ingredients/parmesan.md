@@ -6,6 +6,10 @@
 
 Italian hard cheese. [Wikipedia](https://en.wikipedia.org/wiki/Parmesan) · [Nederlands](https://nl.wikipedia.org/wiki/Parmezaanse_kaas) · [Wikidata Q155922](https://www.wikidata.org/wiki/Q155922)
 
+## What it weighs
+
+decilitre: about 42.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, parmesan, grated").
+
 ## Diet
 
 vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -58,13 +62,14 @@ Cheese, Parmesan, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 415 kcal |
 | Protein | 36.2 g |
 | Fat | 29.7 g |
 | Saturated fat | 19.25 g |
 | Carbohydrate | 0.9 g |
 | Sugars | 0.9 g |
 | Fibre | 0 g |
-| Sodium | 660 mg |
+| Salt | below 1.65 g |
 | Calcium | 1025 mg |
 | Iron | 0.8 mg |
 | Magnesium | 41 mg |
@@ -73,17 +78,27 @@ Cheese, Parmesan, fresh (raw; same food).
 | Iodine | 72 µg |
 | Selenium | 12 µg |
 | Vitamin A | 410 µg |
+| Vitamin B1 (thiamin) | 0.03 mg |
+| Vitamin B2 (riboflavin) | 0.32 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 12 µg |
+| Vitamin B12 | 3.3 µg |
+| Vitamin C | trace |
 | Vitamin D | 0.3 µg |
 | Vitamin E | 0.76 mg |
-| Vitamin C | trace |
-| Vitamin B1 | 0.03 mg |
-| Vitamin B2 | 0.32 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.11 mg |
-| Folate (B9) | 12 µg |
-| Vitamin B12 | 3.3 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-526. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Parmesan cheese, from cow's milk"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/Parmesan](https://www.britannica.com/topic/Parmesan)
 
 ## Recipes (101)
 

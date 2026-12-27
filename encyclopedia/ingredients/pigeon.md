@@ -17,6 +17,7 @@ Pigeon, meat, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 213 kcal |
 | Protein | 18 g |
 | Fat | 15.7 g |
 | Saturated fat | 5.2 g |
@@ -30,17 +31,27 @@ Pigeon, meat, raw (raw; same food).
 | Potassium | 218 mg |
 | Zinc | 2.45 mg |
 | Vitamin A | 50.5 µg |
+| Vitamin B1 (thiamin) | 0.25 mg |
+| Vitamin B2 (riboflavin) | 0.25 mg |
+| Vitamin B3 (niacin) | 6.45 mg |
+| Vitamin B6 | 0.47 mg |
+| Folate (vitamin B11) | 6.5 µg |
+| Vitamin B12 | 0.44 µg |
+| Vitamin C | 6.2 mg |
 | Vitamin D | 0.4 µg |
 | Vitamin E | 0.1 mg |
-| Vitamin C | 6.2 mg |
-| Vitamin B1 | 0.25 mg |
-| Vitamin B2 | 0.25 mg |
-| Vitamin B3 | 6.45 mg |
-| Vitamin B6 | 0.47 mg |
-| Folate (B9) | 6.5 µg |
-| Vitamin B12 | 0.44 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36600. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 7.8 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pigeon, meat, roasted/baked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_5870](http://aims.fao.org/aos/agrovoc/c_5870) · [GBIF 5233](https://www.gbif.org/species/5233) · [NCBI taxonomy 8930](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8930)
 
 ## Recipes (1)
 

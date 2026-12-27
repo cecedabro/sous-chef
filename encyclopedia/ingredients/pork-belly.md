@@ -37,6 +37,7 @@ Pork, belly, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 253 kcal |
 | Protein | 17 g |
 | Fat | 20.5 g |
 | Saturated fat | 7.89 g |
@@ -51,18 +52,24 @@ Pork, belly, raw (raw; same food).
 | Zinc | 1.84 mg |
 | Iodine | 1.98 µg |
 | Selenium | below 40 µg |
+| Vitamin B1 (thiamin) | 0.59 mg |
+| Vitamin B2 (riboflavin) | 0.15 mg |
+| Vitamin B3 (niacin) | 4.65 mg |
+| Vitamin B6 | 0.35 mg |
+| Folate (vitamin B11) | 1.67 µg |
+| Vitamin B12 | 0.37 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.19 µg |
 | Vitamin E | 0.1 mg |
 | Vitamin K1 | 0 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.59 mg |
-| Vitamin B2 | 0.15 mg |
-| Vitamin B3 | 4.65 mg |
-| Vitamin B6 | 0.35 mg |
-| Folate (B9) | 1.67 µg |
-| Vitamin B12 | 0.37 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28002. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pork, belly, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (6)
 

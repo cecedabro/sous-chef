@@ -8,7 +8,7 @@ Fruit juice made by the maceration and pressing of apples. [Wikipedia](https://e
 
 ## What it weighs
 
-decilitre: about 100 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Apple juice".
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apple juice").
 
 ## Diet
 
@@ -32,6 +32,7 @@ Apple juice (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 42 kcal |
 | Protein | 0 g |
 | Fat | 0.1 g |
 | Saturated fat | 0 g |
@@ -47,17 +48,23 @@ Apple juice (as-sold; same food).
 | Iodine | 0.7 µg |
 | Selenium | 0 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.2 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.03 mg |
+| Folate (vitamin B11) | 1 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 1 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
-| Vitamin C | 1 mg |
-| Vitamin B1 | 0.02 mg |
-| Vitamin B2 | 0.2 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.03 mg |
-| Folate (B9) | 1 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.571. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.4 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Juice, apple"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (8)
 

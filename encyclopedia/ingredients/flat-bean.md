@@ -16,6 +16,7 @@ Flat bean, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 32.4 kcal |
 | Protein | 1.93 g |
 | Fat | 0.12 g |
 | Saturated fat | 0 g |
@@ -28,6 +29,12 @@ Flat bean, raw (raw; same food).
 | Vitamin C | 16 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20269. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Flat bean, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

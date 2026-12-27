@@ -8,7 +8,7 @@ Dairy product. [Wikipedia](https://en.wikipedia.org/wiki/Butter) · [Nederlands]
 
 ## What it weighs
 
-decilitre: about 90 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Butter".
+decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Butter").
 
 ## Diet
 
@@ -47,6 +47,16 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 [Firecracker Marinade](../mixes/f-firecracker-marinade.md)
 
+## Choosing and keeping
+
+Butter is very stable and has a long shelf-life, but it will still go bad after a long period. Because the fat can eventually oxidize and turn rancid in contact with air, butter should be kept wrapped or covered. It can also go sour from bacterial contamination—you will generally be able to tell whether butter has gone bad from its flavor and aroma. It will keep well for months when wrapped and stored in the fridge or freezer. Clarified butter, which has all the water removed, will typically last even longer.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Butter), CC BY-SA 4.0.
+
+## Instead of it
+
+- **[lard](../ingredients/lard.md)**: "Lard can often be substituted for butter and shortening." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Lard))
+
 ## Cuisines that use it most
 
 - [austrian](../cuisines/austrian.md): in 22 of 32 recipes
@@ -59,6 +69,7 @@ Butter, 80% fat minimum, unsalted (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 753 kcal |
 | Protein | 0.64 g |
 | Fat | 83 g |
 | Saturated fat | 60 g |
@@ -74,17 +85,28 @@ Butter, 80% fat minimum, unsalted (as-sold; same food).
 | Iodine | below 13 µg |
 | Selenium | below 2 µg |
 | Vitamin A | 927 µg |
+| Vitamin B1 (thiamin) | below 0.02 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | below 0.2 mg |
+| Vitamin B6 | below 0.04 mg |
+| Vitamin B12 | 0.1 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | below 1 µg |
 | Vitamin E | 2.04 mg |
 | Vitamin K1 | 5.7 µg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | below 0.02 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | below 0.2 mg |
-| Vitamin B6 | below 0.04 mg |
-| Vitamin B12 | 0.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 16400. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.1 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Butter, salted"
+- 7.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Butter, 82% fat, unsalted"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_1162](http://aims.fao.org/aos/agrovoc/c_1162) · [Britannica topic/butter](https://www.britannica.com/topic/butter) · [FoodOn 00001023](http://purl.obolibrary.org/obo/FOODON_00001023)
 
 ## Recipes (851)
 

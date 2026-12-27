@@ -19,13 +19,14 @@ Chocolate spread (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 575 kcal |
 | Protein | 3.3 g |
 | Fat | 37.7 g |
 | Saturated fat | 8.13 g |
 | Carbohydrate | 59.4 g |
 | Sugars | 59.4 g |
 | Fibre | 2 g |
-| Sodium | 58 mg |
+| Salt | below 0.145 g |
 | Calcium | 91 mg |
 | Iron | 4.87 mg |
 | Magnesium | 51 mg |
@@ -34,17 +35,23 @@ Chocolate spread (as-sold; same food).
 | Iodine | 15 µg |
 | Selenium | 1 µg |
 | Vitamin A | trace |
+| Vitamin B1 (thiamin) | 0.17 mg |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | 0.3 mg |
+| Vitamin B6 | 0.19 mg |
+| Folate (vitamin B11) | 10 µg |
+| Vitamin B12 | trace |
+| Vitamin C | 0 mg |
 | Vitamin D | trace |
 | Vitamin E | 7.7 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.17 mg |
-| Vitamin B2 | trace |
-| Vitamin B3 | 0.3 mg |
-| Vitamin B6 | 0.19 mg |
-| Folate (B9) | 10 µg |
-| Vitamin B12 | trace |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-659. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 4.5 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Chocolate spread, hazelnut"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ## Recipes (3)
 

@@ -8,7 +8,7 @@ Species of plant. Latin: *Cuminum cyminum*. [Wikipedia](https://en.wikipedia.org
 
 ## What it weighs
 
-teaspoon: about 3 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Cumin seeds, ground".
+teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cumin seeds, ground"); decilitre whole: about 42.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, cumin seed").
 
 ## Diet
 
@@ -54,6 +54,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Advieh](../mixes/w-advieh.md), [Awaze](../mixes/w-awaze.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Buknu](../mixes/w-buknu.md), [Chaat masala](../mixes/w-chaat-masala.md), [Chana masala](../mixes/w-chana-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chili Mix](../mixes/c-chili-mix.md), [Chili Powder I](../mixes/c-chili-powder-i.md), [Chili Powder II](../mixes/c-chili-powder-ii.md), [Curry powder](../mixes/w-curry-powder.md), [Dhana jiru](../mixes/w-dhana-jiru.md), [Dry Rub](../mixes/d-dry-rub.md), [Duqqa](../mixes/w-duqqa.md), [Garam masala](../mixes/w-garam-masala.md), [Harissa](../mixes/w-harissa.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Kala masala](../mixes/w-kala-masala.md), [Masala dabba](../mixes/w-masala-dabba.md), [Meat Masala](../mixes/m-meat-masala.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mitmita](../mixes/w-mitmita.md), [Mole (sauce)](../mixes/w-mole-sauce.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Panch phoron](../mixes/w-panch-phoron.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Recado rojo](../mixes/w-recado-rojo.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Sofrito](../mixes/w-sofrito.md), [Svan salt](../mixes/w-svan-salt.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tatbila](../mixes/w-tatbila.md), [Thuna paha](../mixes/w-thuna-paha.md), [Vadouvan](../mixes/w-vadouvan.md), [Xawaash](../mixes/w-xawaash.md)
 
+## Choosing and keeping
+
+As with all spices, store cumin at room temperature in an airtight container away from light, heat, and moisture. The whole seed will keep longer than the ground seed, though both will stay flavorful for months.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cumin), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 17 of 26 recipes
@@ -72,25 +78,35 @@ Cumin seeds (as-sold; same food).
 | Saturated fat | 1.54 g |
 | Sugars | 2.3 g |
 | Fibre | 10.5 g |
-| Sodium | 168 mg |
+| Salt | below 0.42 g |
 | Calcium | 931 mg |
 | Iron | 66.36 mg |
 | Magnesium | 366 mg |
 | Potassium | 1790 mg |
 | Zinc | 4.8 mg |
 | Vitamin A | 127 µg |
+| Vitamin B1 (thiamin) | 0.63 mg |
+| Vitamin B2 (riboflavin) | 0.33 mg |
+| Vitamin B3 (niacin) | 4.6 mg |
+| Vitamin B6 | 0.44 mg |
+| Folate (vitamin B11) | 10 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 8 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 3.33 mg |
 | Vitamin K1 | 5.4 µg |
-| Vitamin C | 8 mg |
-| Vitamin B1 | 0.63 mg |
-| Vitamin B2 | 0.33 mg |
-| Vitamin B3 | 4.6 mg |
-| Vitamin B6 | 0.44 mg |
-| Folate (B9) | 10 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-889. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 9.4 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Cumin, seed"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[AGROVOC c_2024](http://aims.fao.org/aos/agrovoc/c_2024) · [Britannica plant/cumin](https://www.britannica.com/plant/cumin) · [GBIF 3034775](https://www.gbif.org/species/3034775) · [NCBI taxonomy 52462](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=52462) · [World Flora Online wfo-0000629277](https://www.worldfloraonline.org/taxon/wfo-0000629277)
 
 ## Recipes (259)
 

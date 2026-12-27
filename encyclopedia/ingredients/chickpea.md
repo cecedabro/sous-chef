@@ -37,6 +37,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
+## Choosing and keeping
+
+While fresh chickpeas can be eaten, the majority are available dried or canned. As such, they are very shelf-stable at room temperature and easy to have on hand. Both soaked and cooked chickpeas can be drained and frozen for several months. If the specific variety of chickpea or flour is not specified in your recipe, try to get the specific variety common to the cuisine of the recipe.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chickpea), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 4 of 179 recipes
@@ -47,6 +53,7 @@ Chick pea, dried (dried; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 350 kcal |
 | Protein | 20.5 g |
 | Fat | 6.04 g |
 | Saturated fat | 0.6 g |
@@ -62,17 +69,28 @@ Chick pea, dried (dried; same food).
 | Iodine | 0.6 µg |
 | Selenium | 2 µg |
 | Vitamin A | 3.33 µg |
+| Vitamin B1 (thiamin) | 0.48 mg |
+| Vitamin B2 (riboflavin) | 0.21 mg |
+| Vitamin B3 (niacin) | 1.54 mg |
+| Vitamin B6 | 0.54 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 4 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 3.1 mg |
 | Vitamin K1 | 9 µg |
-| Vitamin C | 4 mg |
-| Vitamin B1 | 0.48 mg |
-| Vitamin B2 | 0.21 mg |
-| Vitamin B3 | 1.54 mg |
-| Vitamin B6 | 0.54 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20516. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 3.8 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Chickpeas"
+- 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Chick pea, cooked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica plant/chickpea](https://www.britannica.com/plant/chickpea) · [GBIF 2947311](https://www.gbif.org/species/2947311) · [NCBI taxonomy 3827](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3827) · [World Flora Online wfo-0000196617](https://www.worldfloraonline.org/taxon/wfo-0000196617)
 
 ## Recipes (31)
 

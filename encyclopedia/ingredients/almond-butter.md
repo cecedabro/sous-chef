@@ -6,6 +6,10 @@
 
 Nut butter made from almonds. [Wikipedia](https://en.wikipedia.org/wiki/Almond_butter) · [Wikidata Q4733896](https://www.wikidata.org/wiki/Q4733896)
 
+## What it weighs
+
+decilitre: about 108.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Nuts, almond butter, plain, without salt added").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -31,7 +35,37 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Nutrition per 100 g
 
-Not known: no clear match in our nutrition tables.
+Nuts, almond butter, plain, without salt added (as-sold; same food).
+
+| What | Amount |
+|---|---|
+| Energy | 614 kcal |
+| Protein | 20.96 g |
+| Fat | 55.5 g |
+| Saturated fat | 4.152 g |
+| Carbohydrate | below 8.52 g |
+| Sugars | 4.43 g |
+| Fibre | 10.3 g |
+| Salt | below 0.0175 g |
+| Calcium | 347 mg |
+| Iron | 3.49 mg |
+| Magnesium | 279 mg |
+| Potassium | 748 mg |
+| Zinc | 3.29 mg |
+| Selenium | 2.4 µg |
+| Vitamin A | below 0.2 µg |
+| Vitamin B1 (thiamin) | 0.041 mg |
+| Vitamin B2 (riboflavin) | 0.939 mg |
+| Vitamin B3 (niacin) | 3.155 mg |
+| Vitamin B6 | 0.103 mg |
+| Folate (vitamin B11) | 53 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
+| Vitamin E | 24.21 mg |
+| Vitamin K1 | 0 µg |
+
+Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168588. A nutrient that is not listed is not known.
 
 ## Recipes (1)
 

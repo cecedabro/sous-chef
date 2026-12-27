@@ -8,7 +8,7 @@ Edible seeds of certain species of pines. [Wikipedia](https://en.wikipedia.org/w
 
 ## What it weighs
 
-decilitre: about 60 g, tablespoon: about 10 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Pine nuts".
+decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pine nuts"); tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pine nuts").
 
 ## Diet
 
@@ -46,6 +46,7 @@ Pine nut (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 712 kcal |
 | Protein | 13.7 g |
 | Fat | 68.4 g |
 | Saturated fat | 4.9 g |
@@ -61,17 +62,27 @@ Pine nut (as-sold; same food).
 | Iodine | 11.2 µg |
 | Selenium | below 5 µg |
 | Vitamin A | 1.42 µg |
+| Vitamin B1 (thiamin) | 0.57 mg |
+| Vitamin B2 (riboflavin) | 0.11 mg |
+| Vitamin B3 (niacin) | 3.29 mg |
+| Vitamin B6 | 0.14 mg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | below 0.5 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 8.47 mg |
 | Vitamin K1 | 53.9 µg |
-| Vitamin C | below 0.5 mg |
-| Vitamin B1 | 0.57 mg |
-| Vitamin B2 | 0.11 mg |
-| Vitamin B3 | 3.29 mg |
-| Vitamin B6 | 0.14 mg |
-| Vitamin B12 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15025. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 4.2 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Pine nuts"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/pine-nut](https://www.britannica.com/topic/pine-nut)
 
 ## Recipes (13)
 

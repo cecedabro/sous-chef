@@ -1,0 +1,349 @@
+# Made by python3 -m pipeline build, by comparing names. Do not edit: put corrections in ../never.csv or in the file by hand.
+ingredient,state,food_code,food
+agar,as-sold,10533,Agar Agar
+agave-syrup,as-sold,10536,Agave syrup
+almond,as-sold,273,Almond
+amaranth,cooked,13398,"Amaranth, seed, cooked (without addition of fat and salt)"
+amaranth,raw,13397,"Amaranth, seed, raw"
+amaretti,as-sold,14295,Amaretti (soft)
+apple,as-sold,378,"Apple, fresh"
+apple,cooked,1049,"Apple, stewed, drained (without addition of sugar)"
+apple-juice,as-sold,568,Apple juice
+applesauce,tinned,628,"Applesauce, unsweetened, canned"
+apricot,cooked,1051,"Apricot, stewed, drained (without addition of sugar)"
+apricot,raw,379,"Apricot, raw"
+artichoke-heart,tinned,13449,"Artichoke, heart, canned, drained"
+arugula,raw,468,"Rocket, raw"
+asparagus,cooked,1024,"Asparagus (white or green), steamed (without addition of salt)"
+asparagus,raw,14162,"Asparagus, green, raw"
+avocado,as-sold,380,"Avocado, fresh"
+bacon,raw,707,"Bacon, raw"
+baguette,as-sold,845,Baguette
+balsamic-vinegar,as-sold,13455,Balsamic vinegar
+banana,raw,381,"Banana, raw"
+barbecue-sauce,as-sold,13937,Barbecue sauce
+basil,raw,464,"Basil, raw"
+beef,raw,1103,"Beef (average excluding offal, chop), raw"
+beef-liver,raw,657,"Beef, liver, raw"
+beef-tongue,raw,656,"Beef, tongue, raw"
+beetroot,cooked,1019,"Beetroot, steamed (without addition of salt)"
+beetroot,raw,451,"Beetroot, raw"
+black-olive,as-sold,493,"Olive, black"
+blackberry,as-sold,383,"Blackberry, fresh"
+blackcurrant,raw,392,"Currant, black, raw"
+blue-cheese,as-sold,1191,Blue cheese (average)
+blueberry,raw,389,"Blueberry, raw"
+brazil-nut,as-sold,279,Brazil nut
+bread,as-sold,10446,Bread (average)
+bread-roll,as-sold,842,Bread roll (semi white)
+breadcrumbs,as-sold,750,Breadcrumbs
+bresaola,as-sold,705,Bresaola (cured beef)
+broccoli,cooked,1005,"Broccoli, steamed (without addition of salt)"
+broccoli,raw,351,"Broccoli, raw"
+brown-sugar,as-sold,471,"Sugar, brown"
+brussels-sprout,cooked,1021,"Brussel sprouts, steamed (without addition of salt)"
+brussels-sprout,raw,363,"Brussels sprouts, raw"
+buckwheat-flour,as-sold,420,Buckwheat flour
+butter,as-sold,14297,"Butter, salted"
+butterhead-lettuce,raw,448,"Butterhead lettuce, raw"
+buttermilk,as-sold,529,Buttermilk
+calf-liver,raw,10,"Veal, liver, raw"
+candied-orange-peel,as-sold,855,Candied orange peel
+canned-luncheon-meat,as-sold,1084,Luncheon meat
+canned-tomato,cooked,1027,"Tomato, stewed (without addition of fat and salt)"
+canned-tomato,tinned,637,"Tomato, peeled (pelati), canned"
+carrot,cooked,1002,"Carrot, steamed (without addition of salt)"
+carrot,raw,355,"Carrot, raw"
+carrot-juice,as-sold,566,Carrot juice
+cashew,as-sold,275,Cashew nut
+cauliflower,cooked,1004,"Cauliflower, steamed (without addition of salt)"
+cauliflower,raw,350,"Cauliflower, raw"
+celeriac,cooked,1013,"Celeriac, steamed"
+celeriac,raw,357,"Celeriac, raw"
+celery,cooked,1026,"Celery, steamed (without addition of salt)"
+celery,raw,366,"Celery, raw"
+chanterelle,cooked,1038,"Chanterelle, stewed (without addition of fat and salt)"
+chanterelle,raw,376,"Chanterelle, raw"
+chard,cooked,1016,"Swiss chard, steamed (without addition of salt)"
+chard,raw,450,"Swiss chard, raw"
+cheese,as-sold,1196,Cheese grated
+cherry,cooked,1052,"Cherry, stewed, drained (without addition of sugar)"
+cherry,raw,394,"Cherry, raw"
+chestnut,raw,272,"Chestnut, raw"
+chia-seed,as-sold,13457,Chia seed
+chicken,cooked,13309,"Chicken, whole with skin, roasted (without addition of fat and salt)"
+chicken,raw,711,"Chicken, whole, with skin, raw"
+chicken-breast,raw,20,"Chicken, breast, with skin, raw"
+chicken-leg,cooked,13310,"Chicken, leg with skin, roasted (without addition of fat and salt)"
+chicken-leg,raw,24,"Chicken, leg, with skin, raw"
+chickpea,cooked,1059,"Chickpea, cooked (without addition of fat and salt)"
+chickpea,dried,439,"Chickpea, dried"
+chives,as-sold,374,"Chives, fresh"
+chocolate-hazelnut-spread,as-sold,703,Hazelnut-chocolate spread
+cinnamon,as-sold,911,Cinnamon
+cocoa-powder,as-sold,581,"Cocoa powder, without sugar"
+coconut,as-sold,284,Coconut
+coconut-milk,as-sold,13458,Coconut milk
+coconut-water,as-sold,13907,Coconut water
+cod,raw,285,"Cod, raw"
+condensed-milk,as-sold,526,"Condensed milk, sweetened"
+cooked-ham,cooked,691,"Ham, cooked"
+coppa,as-sold,715,Coppa (cured pork meat)
+corn,cooked,1032,"Sweet corn, steamed"
+corn,raw,432,"Sweet corn, raw"
+corn,tinned,632,Sweet corn canned
+corn-salad,raw,372,"Lamb's lettuce, raw"
+cornflakes,as-sold,940,Cornflakes
+cottage-cheese,as-sold,505,Cottage cheese
+couscous,cooked,14191,"Couscous (precooked durum wheat semolina), cooked (without addition of fat and salt)"
+cranberry,as-sold,987,"Cranberry, fresh"
+cream,as-sold,1195,Cream (average)
+croissant,as-sold,10406,Croissant (average)
+cucumber,raw,354,"Cucumber, raw"
+dark-chocolate,as-sold,196,"Chocolate, dark"
+date,dried,384,"Date, dried"
+dried-apple,dried,435,"Apple, peeled, dried"
+dried-apricot,dried,469,"Apricot, dried"
+dried-fig,dried,387,"Fig, dried"
+dried-mango,dried,13884,"Mango, dried"
+dried-pear,dried,433,"Pear, dried"
+dulce-de-leche,as-sold,10535,Dulce de Leche
+egg,raw,290,"Egg, raw"
+egg-white,raw,411,"Egg white, raw"
+egg-yolk,raw,410,"Egg yolk, raw"
+eggplant,cooked,1653,"Eggplant, steamed (without addition of salt)"
+eggplant,raw,349,"Eggplant, raw"
+elderberry,raw,436,"Elderberry, raw"
+endive,cooked,1006,"Chicory, steamed (without addition of salt)"
+endive,raw,467,"Endive, raw"
+fennel,cooked,1008,"Fennel, steamed (without addition of salt)"
+fennel,raw,352,"Fennel, raw"
+fig,as-sold,386,"Fig, fresh"
+fish,raw,1098,"Fish (average), raw"
+flax-seed,as-sold,277,Linseed
+flounder,raw,481,"Flounder, raw"
+flour,as-sold,1135,Flour (average)
+french-fries,as-sold,10450,"French fries (baked in the oven), unsalted"
+garlic,raw,356,"Garlic, raw"
+ghee,as-sold,50,"Butter, clarified"
+ginger,raw,14239,"Ginger, root, raw"
+glucose-powder,as-sold,768,Glucose
+gnocchi,cooked,14197,"Potato gnocchi, cooked"
+goat,raw,687,"Goat (average), raw"
+goat-milk,as-sold,528,Goat milk
+gooseberry,raw,400,"Gooseberry, raw"
+gorgonzola,as-sold,483,Gorgonzola
+grape,as-sold,478,"Grape, green, fresh"
+grape-juice,as-sold,573,Grape juice
+grapefruit,raw,388,"Grapefruit (white or red), raw"
+grapeseed-oil,as-sold,592,Grape seed oil
+green-bean,cooked,1009,"Green bean, steamed (without addition of salt)"
+green-bean,dried,473,"Bean, green, dried"
+green-bean,raw,353,"Bean, green, raw"
+green-bell-pepper,cooked,1017,"Bell pepper, green, stewed (without addition of fat and salt)"
+green-bell-pepper,raw,359,"Bell pepper, green, raw"
+green-olive,as-sold,492,"Olive, green, in brine, drained"
+ground-beef,raw,14237,"Beef, minced, raw"
+ground-pork,raw,7,"Pork, minced, raw"
+ground-veal,raw,11,"Veal, minced, raw"
+ham-hock,cooked,13289,"Pork, knuckle, braised (without addition of fat and salt)"
+ham-hock,raw,678,"Pork, knuckle, raw"
+hare,as-sold,486,"Hare, fresh"
+hare,cooked,13329,"Hare (Durchschnitt), cooked (without addition of fat and salt)"
+hazelnut,as-sold,270,Hazelnut
+hazelnut-oil,as-sold,14108,Hazelnut oil
+hummus,as-sold,14055,Hummus
+iceberg-lettuce,raw,459,"Iceberg lettuce, raw"
+instant-coffee,as-sold,983,"Coffee, instant, powder"
+jam,as-sold,696,Jam
+jerusalem-artichoke,cooked,13442,"Jerusalem artichoke, cooked (without addition of salt)"
+jerusalem-artichoke,raw,13441,"Jerusalem artichoke, raw"
+kale,cooked,13401,"Kale, stewed (without addition of salt and fat)"
+kale,raw,13400,"Kale, raw"
+ketchup,as-sold,635,Ketchup
+kiwi,raw,395,"Kiwi fruit, raw"
+kohlrabi,cooked,1014,"Kohlrabi, steamed (without addition of salt)"
+kohlrabi,raw,449,"Kohlrabi, raw"
+lamb,raw,1110,"Lamb (average excluding offal, chop), raw"
+langoustine,raw,767,"Norway lobster, raw"
+leek,cooked,1015,"Leek, stewed (without addition of fat and salt)"
+leek,raw,358,"Leek, raw"
+lemon,as-sold,398,"Lemon, fresh"
+lemon-curd,as-sold,10534,Lemon Curd
+lemon-juice,as-sold,605,Lemon juice
+lemon-zest,as-sold,13951,Lemon peel
+limburger,as-sold,531,Limburger (Münster) cheese
+liver,raw,10377,"Liver (average of beef, veal, pork), raw"
+lychee,raw,13883,"Litchi, raw"
+mandarin,as-sold,397,"Mandarin, fresh"
+mango,as-sold,396,"Mango, fresh"
+maple-syrup,as-sold,14093,Maple syrup
+marzipan,as-sold,14288,Marzipan
+mayonnaise,as-sold,771,Mayonnaise
+milk,as-sold,1194,Milk (average)
+mirabelle,cooked,1053,"Mirabelle plum, stewed, drained (without addition of sugar)"
+mixed-berries,cooked,1122,"Berries (average), cooked (without addition of sugar)"
+mixed-berries,raw,1119,"Berries (average), raw"
+mixed-fruit,cooked,1124,"Fruits (average), cooked (without addition of sugar)"
+mixed-fruit,dried,1120,"Fruit (average), dried"
+mixed-fruit,raw,1123,"Fruits, raw (average)"
+mixed-meat,dried,709,"Dried meat (Hobel-, Bündner-, Walliser-, Tessiner- dried meat)"
+mixed-meat,raw,1111,"Meat (average excluding offal), raw"
+mixed-minced-meat,raw,1105,"Minced meat (average of beef, veal, pork, chicken), raw"
+mixed-vegetables,cooked,14193,"Vegetables (average), boiled (without addition of salt and fat)"
+mixed-vegetables,raw,1152,"Vegetables (average), raw"
+molasses,as-sold,732,Molasses
+morel,as-sold,457,"Morel, fresh"
+morel,cooked,1039,"Morel, stewed (without addition of fat and salt)"
+mortadella,as-sold,819,Mortadella
+mushroom,cooked,1037,"Mushroom, stewed (without addition of fat and salt)"
+mushroom,raw,375,"Mushroom, raw"
+mushroom,tinned,629,"Mushroom, canned"
+mussel,cooked,13977,"Mussel, cooked"
+mustard,as-sold,13464,Mustard
+napa-cabbage,cooked,1007,"Chinese cabbage, stewed (without addition of fat and salt)"
+napa-cabbage,raw,437,"Chinese cabbage, raw"
+nectarine,as-sold,404,"Nectarine, fresh"
+non-alcoholic-beer,as-sold,13420,"Beer, non-alcoholic"
+oat-bran,raw,769,"Oat bran, raw"
+olive-oil,as-sold,591,Olive oil
+onion,cooked,1035,"Onion, stewed (without addition of fat and salt)"
+onion,raw,368,"Onion, raw"
+orange,as-sold,405,"Orange, fresh"
+orange-juice,as-sold,576,Orange juice
+papaya,raw,13440,"Papaya, ripe, raw"
+paprika,as-sold,663,Paprika (spice)
+parboiled-rice,cooked,1065,"Rice parboiled, cooked in salted water (uniodised)"
+parboiled-rice,raw,419,"Rice parboiled, raw"
+parmesan,as-sold,482,Parmesan cheese
+parsley,as-sold,373,"Parsley, fresh"
+parsnip,cooked,13443,"Parsnip, cooked (without addition of salt)"
+parsnip,raw,13439,"Parsnip, raw"
+passion-fruit,as-sold,986,"Passion fruit, fresh"
+pea,cooked,1010,"Green pea, steamed (without addition of salt)"
+pea,raw,369,"Green pea, raw"
+pea,tinned,630,"Green peas, canned"
+peanut,as-sold,282,Peanut
+peanut,cooked,14092,"Peanut, roasted, salted"
+peanut-butter,as-sold,751,Peanut butter
+peanut-oil,as-sold,596,Peanut oil
+pear,cooked,1050,"Pear, stewed, drained (without addition of sugar)"
+pear,raw,382,"Pear, raw"
+pear-juice,as-sold,562,Pear juice
+pearl-barley,as-sold,429,Pearl barley
+pearl-barley,cooked,14200,"Pearl barley, cooked in salted water (uniodised)"
+peppermint,as-sold,463,"Peppermint, fresh"
+pickle,as-sold,491,"Cucumber, pickled"
+pickled-herring,as-sold,805,Rollmops (pickled herring)
+pike,raw,416,"Pike, raw"
+pine-nut,as-sold,283,Pine nuts
+pineapple,as-sold,377,"Pineapple, fresh"
+pineapple-juice,as-sold,13880,Pineapple juice
+pistachio,dried,274,"Pistachio, dried"
+plum,as-sold,474,"Plum, fresh"
+plum,cooked,1054,"Plum, stewed, drained (without addition of sugar)"
+pomegranate,raw,13882,"Pomegranate, raw"
+pork,raw,1102,"Pork (average excluding offal, chop, knuckle), raw"
+pork-chop,raw,8,"Pork, chop, raw"
+pork-liver,raw,689,"Pork, liver, raw"
+potato,cooked,14259,"Potato, new, with skin, boiled (without salt)"
+potato,raw,813,"Potato, peeled, raw"
+potato-starch,as-sold,497,Potato starch
+pretzel,as-sold,14296,Pretzel sticks (dry lye pretzel)
+prune,dried,475,"Prune, dried"
+puff-pastry,as-sold,928,Puff pastry sticks
+pumpkin,cooked,1020,"Pumpkin, steamed (without addition of salt)"
+pumpkin,raw,480,"Pumpkin, raw"
+pumpkin-seed,as-sold,276,Pumpkin seeds
+pumpkin-seed-oil,as-sold,13404,Pumpkin seed oil
+quince,as-sold,476,"Quince, fresh"
+quince,cooked,1055,"Quince, cooked, drained (without addition of sugar)"
+quinoa,cooked,13396,"Quinoa, cooked (without addition of salt and fat)"
+quinoa,raw,13394,"Quinoa, raw"
+raclette,as-sold,532,Raclette cheese
+radish,raw,361,"Radish, raw"
+rapeseed-oil,as-sold,600,Rapeseed oil
+raspberry,raw,390,"Raspberry, raw"
+red-bell-pepper,cooked,1018,"Bell pepper, red, stewed (without addition of fat and salt)"
+red-bell-pepper,raw,360,"Bell pepper, red, raw"
+red-cabbage,cooked,1022,"Red cabbage, stewed (without addition of fat and salt)"
+red-cabbage,raw,364,"Red cabbage, raw"
+red-currant,raw,391,"Currant, red, raw"
+rhubarb,raw,362,"Rhubarb, raw"
+rolled-oats,as-sold,198,Oat flakes
+romaine-lettuce,as-sold,441,Romaine lettuce (cos lettuce)
+rosemary,as-sold,462,"Rosemary, fresh"
+rosemary,dried,14269,"Rosemary, dried"
+rusk,as-sold,930,Rusk
+rye-flour,as-sold,748,Rye flour Type 815
+safflower-oil,as-sold,589,Safflower oil
+sage,raw,461,"Sage, raw"
+salami,as-sold,1091,Salami
+salt,as-sold,762,Table salt iodized
+sausage,as-sold,1086,Pork sausage (Schweinswurst)
+sausage,cooked,1116,Cooked sausages (average)
+savoy-cabbage,cooked,1030,"Savoy cabbage, steamed (without addition of salt)"
+savoy-cabbage,raw,454,"Savoy cabbage, raw"
+seitan,as-sold,14118,Seitan
+sesame-oil,as-sold,14107,Sesame oil
+sesame-seed,as-sold,408,"Sesame seeds, peeled"
+shallot,raw,14281,"Shallot, raw"
+sheep-milk,as-sold,13384,Ewe's milk
+shrimp,cooked,14293,"Shrimp, peeled, cooked"
+shrimp,raw,766,"Shrimp, peeled, raw (fresh or frozen)"
+silken-tofu,as-sold,13438,"Tofu, silken (soft), plain"
+smoked-salmon,smoked,193,"Salmon, smoked"
+smoked-tofu,smoked,14090,"Tofu, smoked (average)"
+smoked-trout,smoked,13976,"Trout, smoked"
+soy-sauce,as-sold,13456,Soy sauce
+soybean,cooked,1061,"Soybean, cooked (without addition of fat and salt)"
+soybean,dried,442,"Soybean, dried"
+soybean-oil,as-sold,603,Soybean oil
+spinach,cooked,1025,"Spinach, steamed (without addition of salt)"
+spinach,raw,365,"Spinach, raw"
+split-pea,cooked,13390,"Pea, mature seed, split, cooked (wothout addition of fat and salt)"
+split-pea,dried,13389,"Pea, mature seed, split, dried"
+squid,raw,764,"Squid, raw"
+strawberry,as-sold,385,"Strawberry, fresh"
+sugar,as-sold,470,"Sugar, white"
+sunflower-oil,as-sold,598,Sunflower oil
+sunflower-seed,as-sold,281,Sunflower seeds
+surimi,as-sold,770,Surimi
+sweet-potato,cooked,13407,"Sweet potato, steamed (without addition of salt)"
+sweet-potato,raw,13406,"Sweet potato, raw"
+sweetbread,raw,672,"Veal, sweetbread, raw"
+tea,as-sold,803,"Tea, no sugar added"
+tempeh,as-sold,14251,"Tempeh, plain"
+thyme,as-sold,460,"Thyme, fresh"
+tofu,as-sold,13437,"Tofu, firm, plain (average)"
+tofu,cooked,14167,"Tofu, firm, plain (average), roasted (without addition of fat and salt)"
+tofu,smoked,14168,"Tofu, smoked (average), roasted (without addition of fat and salt)"
+tomato,dried,13463,"Tomato, dried"
+tomato,raw,348,"Tomato, raw"
+tomato-juice,as-sold,564,Tomato juice
+tomato-paste,as-sold,636,Tomato paste
+tomato-sauce,as-sold,667,Tomato sauce
+tomato-soup,as-sold,670,Tomato soup
+trout,raw,289,"Trout, raw"
+tuna,as-sold,417,"Tuna in water, drained"
+turkey-breast,raw,713,"Turkey, breast (schnitzel, ground), raw"
+vacherin,as-sold,536,Vacherin Fribourgeois
+veal,raw,1106,"Veal (average excluding offal, chop), raw"
+vinegar,as-sold,1693,Vinegar
+waffle,as-sold,14016,"Waffle, fresh"
+walnut,as-sold,271,Walnut
+walnut-oil,as-sold,13402,Walnut oil
+watermelon,as-sold,402,"Watermelon, fresh"
+wheat-bran,raw,431,"Wheat bran, raw"
+wheat-germ,as-sold,430,Wheat germ
+wheat-starch,as-sold,897,Wheat starch
+white-bread,as-sold,823,White bread
+white-cabbage,cooked,1028,"White cabbage, steamed (without addition of salt)"
+white-cabbage,raw,453,"White cabbage, raw"
+white-chocolate,as-sold,197,"Chocolate, white"
+whole-milk,as-sold,62,"Whole milk, pasteurized"
+wild-boar,raw,489,"Wild boar, raw"
+worcestershire-sauce,as-sold,13939,Worcestershire sauce
+yogurt,as-sold,52,Yogurt natural
+zucchini,cooked,1654,"Zucchini, steamed (without addition of salt)"
+zucchini,raw,367,"Zucchini, raw"

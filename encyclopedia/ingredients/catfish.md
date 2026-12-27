@@ -23,6 +23,12 @@ Order of fishes. Latin: *Siluriformes*. [Wikipedia](https://en.wikipedia.org/wik
 - **[lemon](../ingredients/lemon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[white cabbage](../ingredients/white-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
+## Choosing and keeping
+
+When purchasing fresh catfish, look for firm, springy flesh that is moist but not slimy. It should not have a "fishy" flavor.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Catfish), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [nigerian](../cuisines/nigerian.md): in 3 of 152 recipes
@@ -33,6 +39,7 @@ Catfish, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 97 kcal |
 | Protein | 18.6 g |
 | Fat | 2.5 g |
 | Saturated fat | 0.5 g |
@@ -48,17 +55,21 @@ Catfish, raw (raw; same food).
 | Iodine | 90 µg |
 | Selenium | 50 µg |
 | Vitamin A | 27 µg |
+| Vitamin B1 (thiamin) | 0.07 mg |
+| Vitamin B2 (riboflavin) | 0.08 mg |
+| Vitamin B3 (niacin) | 2.2 mg |
+| Vitamin B6 | 0.3 mg |
+| Folate (vitamin B11) | 10 µg |
+| Vitamin B12 | 2 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 1.8 µg |
 | Vitamin E | 1.1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.07 mg |
-| Vitamin B2 | 0.08 mg |
-| Vitamin B3 | 2.2 mg |
-| Vitamin B6 | 0.3 mg |
-| Folate (B9) | 10 µg |
-| Vitamin B12 | 2 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 04.037. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[Britannica animal/catfish](https://www.britannica.com/animal/catfish) · [GBIF 708](https://www.gbif.org/species/708) · [NCBI taxonomy 7995](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=7995)
 
 ## Recipes (3)
 

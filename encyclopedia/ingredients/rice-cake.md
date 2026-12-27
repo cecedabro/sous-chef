@@ -8,7 +8,7 @@ Asian rice dish. [Wikipedia](https://en.wikipedia.org/wiki/Rice_cake) · [Wikida
 
 ## What it weighs
 
-piece (large): about 7 g, piece (small): about 2 g. Source: [Norwegian table](../../data/sources/norwegian-food-table/source.yaml), "Rice cake, with salt".
+piece (large): about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rice cake, with salt"); piece (small): about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rice cake, with salt").
 
 ## Nutrition per 100 g
 
@@ -16,6 +16,7 @@ Rice cake, with salt (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 340 kcal |
 | Protein | 8 g |
 | Fat | 3 g |
 | Saturated fat | 0.7 g |
@@ -31,15 +32,15 @@ Rice cake, with salt (as-sold; same food).
 | Iodine | 2 µg |
 | Selenium | 23 µg |
 | Vitamin A | 0 µg |
+| Vitamin B1 (thiamin) | 0.05 mg |
+| Vitamin B2 (riboflavin) | 0.03 mg |
+| Vitamin B3 (niacin) | 4.3 mg |
+| Vitamin B6 | 0.61 mg |
+| Folate (vitamin B11) | 20 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1 mg |
-| Vitamin C | 0 mg |
-| Vitamin B1 | 0.05 mg |
-| Vitamin B2 | 0.03 mg |
-| Vitamin B3 | 4.3 mg |
-| Vitamin B6 | 0.61 mg |
-| Folate (B9) | 20 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.193. A nutrient that is not listed is not known.
 

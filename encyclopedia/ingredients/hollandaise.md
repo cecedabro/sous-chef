@@ -17,6 +17,7 @@ Hollandaise sauce, prepacked (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 197 kcal |
 | Protein | 1.19 g |
 | Fat | 19.8 g |
 | Saturated fat | 7.23 g |
@@ -32,18 +33,24 @@ Hollandaise sauce, prepacked (as-sold; same food).
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
 | Vitamin A | 93.4 µg |
+| Vitamin B1 (thiamin) | below 0.015 mg |
+| Vitamin B2 (riboflavin) | 0.054 mg |
+| Vitamin B3 (niacin) | below 0.1 mg |
+| Vitamin B6 | 0.019 mg |
+| Folate (vitamin B11) | 10.7 µg |
+| Vitamin B12 | 0.15 µg |
+| Vitamin C | 9.1 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 5.56 mg |
 | Vitamin K1 | 2.3 µg |
-| Vitamin C | 9.1 mg |
-| Vitamin B1 | below 0.015 mg |
-| Vitamin B2 | 0.054 mg |
-| Vitamin B3 | below 0.1 mg |
-| Vitamin B6 | 0.019 mg |
-| Folate (B9) | 10.7 µg |
-| Vitamin B12 | 0.15 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11105. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 6.3 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Hollandaise sauce, prepacked"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

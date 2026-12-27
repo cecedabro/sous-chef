@@ -27,13 +27,14 @@ Lemonade (as-sold; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 22 kcal |
 | Protein | trace |
 | Fat | 0 g |
 | Saturated fat | 0 g |
 | Carbohydrate | 5.8 g |
 | Sugars | 5.8 g |
 | Fibre | 0 g |
-| Sodium | 7 mg |
+| Salt | below 0.0175 g |
 | Calcium | 5 mg |
 | Iron | trace |
 | Magnesium | 1 mg |
@@ -42,17 +43,27 @@ Lemonade (as-sold; same food).
 | Iodine | trace |
 | Selenium | trace |
 | Vitamin A | trace |
+| Vitamin B1 (thiamin) | trace |
+| Vitamin B2 (riboflavin) | trace |
+| Vitamin B3 (niacin) | trace |
+| Vitamin B6 | trace |
+| Folate (vitamin B11) | trace |
+| Vitamin B12 | 0 µg |
+| Vitamin C | trace |
 | Vitamin D | 0 µg |
 | Vitamin E | trace |
-| Vitamin C | trace |
-| Vitamin B1 | trace |
-| Vitamin B2 | trace |
-| Vitamin B3 | trace |
-| Vitamin B6 | trace |
-| Folate (B9) | trace |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-179. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 0.9 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Lemonade"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## The same in other databases
+
+[Britannica topic/lemonade](https://www.britannica.com/topic/lemonade)
 
 ## Recipes (1)
 

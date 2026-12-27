@@ -16,5 +16,9 @@ Species of plant. Latin: *Allium paradoxum*. [Wikipedia](https://en.wikipedia.or
 
 Not known: no clear match in our nutrition tables.
 
+## The same in other databases
+
+[GBIF 2857017](https://www.gbif.org/species/2857017) · [NCBI taxonomy 166818](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=166818) · [Plants For A Future Allium paradoxum](https://pfaf.org/user/Plant.aspx?LatinName=Allium%20paradoxum) · [World Flora Online wfo-0000756957](https://www.worldfloraonline.org/taxon/wfo-0000756957)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -6,6 +6,10 @@
 
 Apple that is used primarily for cooking rather than eating raw. [Wikipedia](https://en.wikipedia.org/wiki/Cooking_apple) · [Wikidata Q3395987](https://www.wikidata.org/wiki/Q3395987)
 
+## What it weighs
+
+piece (medium): about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apple, imported, raw"); piece (small): about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apple, imported, raw"); piece (large): about 165 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Apple, imported, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
@@ -26,13 +30,14 @@ Apples, cooking, raw, flesh only, peeled (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 37 kcal |
 | Protein | 0.3 g |
 | Fat | 0.3 g |
 | Saturated fat | 0.06 g |
 | Carbohydrate | 8.9 g |
 | Sugars | 8.9 g |
 | Fibre | 1.7 g |
-| Sodium | 2 mg |
+| Salt | below 0.005 g |
 | Calcium | 4 mg |
 | Iron | 0.1 mg |
 | Magnesium | 3 mg |
@@ -41,15 +46,15 @@ Apples, cooking, raw, flesh only, peeled (raw; same food).
 | Iodine | 4 µg |
 | Selenium | trace |
 | Vitamin A | trace |
+| Vitamin B1 (thiamin) | 0.04 mg |
+| Vitamin B2 (riboflavin) | 0.02 mg |
+| Vitamin B3 (niacin) | 0.1 mg |
+| Vitamin B6 | 0.06 mg |
+| Folate (vitamin B11) | 5 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 14 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.12 mg |
-| Vitamin C | 14 mg |
-| Vitamin B1 | 0.04 mg |
-| Vitamin B2 | 0.02 mg |
-| Vitamin B3 | 0.1 mg |
-| Vitamin B6 | 0.06 mg |
-| Folate (B9) | 5 µg |
-| Vitamin B12 | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-362. A nutrient that is not listed is not known.
 

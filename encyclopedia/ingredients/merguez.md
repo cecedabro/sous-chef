@@ -25,6 +25,7 @@ Merguez sausage, raw (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 301 kcal |
 | Protein | 13.8 g |
 | Fat | 26.8 g |
 | Saturated fat | 11.2 g |
@@ -39,6 +40,12 @@ Merguez sausage, raw (raw; same food).
 | Selenium | 2.38 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30150. A nutrient that is not listed is not known.
+
+## Footprint
+
+- 23.9 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Merguez sausage, raw"
+
+Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

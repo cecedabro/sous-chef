@@ -46,6 +46,12 @@ Subtropical tree with leaves used culinarily. Latin: *Murraya koenigii*. [Wikipe
 
 [Seeni sambol](../mixes/w-seeni-sambol.md), [Thuna paha](../mixes/w-thuna-paha.md)
 
+## Choosing and keeping
+
+When purchasing fresh leaves (ideal), select those that are small and nicely green, without blemishes or rot. They can be wrapped in paper towels and stored in the fridge in a plastic container for 1–2 weeks or so. They can also be stored in the freezer for at least a couple months. If you need dry leaves, drying them yourself can give you more control and gives you a better idea of their age.
+
+From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Curry_Leaf), CC BY-SA 4.0.
+
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 26 of 179 recipes
@@ -56,6 +62,7 @@ Curry leaves, fresh (raw; same food).
 
 | What | Amount |
 |---|---|
+| Energy | 97 kcal |
 | Protein | 7.9 g |
 | Fat | 1.3 g |
 | Carbohydrate | 13.3 g |
@@ -63,15 +70,19 @@ Curry leaves, fresh (raw; same food).
 | Iron | 5.1 mg |
 | Magnesium | 220 mg |
 | Vitamin A | 1130 µg |
-| Vitamin D | 0 µg |
-| Vitamin C | 8 mg |
-| Vitamin B1 | 0.08 mg |
-| Vitamin B2 | 0.21 mg |
-| Vitamin B3 | 2.3 mg |
-| Folate (B9) | 94 µg |
+| Vitamin B1 (thiamin) | 0.08 mg |
+| Vitamin B2 (riboflavin) | 0.21 mg |
+| Vitamin B3 (niacin) | 2.3 mg |
+| Folate (vitamin B11) | 94 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 8 mg |
+| Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-821. A nutrient that is not listed is not known.
+
+## The same in other databases
+
+[GBIF 5421333](https://www.gbif.org/species/5421333) · [NCBI taxonomy 159030](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=159030) · [World Flora Online wfo-0001132683](https://www.worldfloraonline.org/taxon/wfo-0001132683)
 
 ## Recipes (32)
 
