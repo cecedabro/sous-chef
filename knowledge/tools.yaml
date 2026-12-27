@@ -1,0 +1,93 @@
+# The kitchen tools that decide if you can make a dish, and the words that name them in a recipe. Read by engine/tools.py.
+# Not in this list: what nearly every kitchen has (pan, pot, bowl, knife, whisk, sieve, grater, baking tray). See `everyday`.
+# DRAFT, made by the AI from the words in our own recipes. A word is a piece of a regular expression, lower case, and only counts as a whole word.
+tools:
+  oven:            {en: oven, nl: oven, words: {en: ['ovens?'], nl: ['(?:gas|hetelucht|combi|bak)?ovens?']}}
+  broiler:         {en: oven grill (broiler), nl: grill in de oven, words: {en: ['(?:oven )?broilers?', 'broil(?:ing)?', '(?:under|below|beneath) (?:a |the )?(?:\w+ )?grill', 'oven grill'], nl: ['onder (?:de |een )?(?:\w+ )?grill?', 'ovengrill', 'gratineer', 'grillstand']}}
+  microwave:       {en: microwave, nl: magnetron, words: {en: ['microwaves?(?: ovens?)?', 'microwaving'], nl: ['magnetron(?:oven)?']}}
+  grill:           {en: grill or barbecue, nl: grill of barbecue, words: {en: ['grills?', 'grilling', 'barbecues?', 'barbeques?', 'bbq'], nl: ['barbecue', 'bbq', 'grill?', 'gril?len', 'houtskool']}}
+  griddle:         {en: griddle or grill pan, nl: grillpan of bakplaat voor op het vuur, words: {en: ['griddles?', 'grill pans?', 'comal', 'tawah?', 'tava'], nl: ['gril?l?pan']}}
+  blender:         {en: blender, nl: blender, words: {en: ['blenders?', 'liquidi[sz]ers?'], nl: ['blender']}}
+  hand-blender:    {en: stick blender, nl: staafmixer, words: {en: ['(?:immersion|stick|hand|hand-?held)[- ]blenders?', 'blender sticks?'], nl: ['staafmixer']}}
+  food-processor:  {en: food processor, nl: keukenmachine, words: {en: ['food[- ]processors?', 'processor'], nl: ['keukenmachine', 'foodprocessor', 'hakmolen', 'keukenrobot']}}
+  mixer:           {en: electric mixer, nl: mixer, words: {en: ['(?:electric |stand |hand |handheld |kitchen )*mixers?', 'electric (?:hand )?(?:beaters?|whisks?|egg beaters?)', 'dough hooks?', 'paddle attachment', 'whisk attachment', 'kitchenaid'], nl: ['(?:hand|keuken)?mixer', 'deeghaken?', 'garde van de mixer']}}
+  deep-fryer:      {en: 'deep fryer, or a deep pan full of oil', nl: 'frituurpan, of een diepe pan vol olie', words: {en: ['deep[- ]?(?:fat )?fryers?', 'fryers?', 'deep[- ]?(?:fat )?fry(?:ing)?(?! pan)', 'oil for (?:deep[- ])?frying'], nl: ['frituur(?:pan|vet|olie|mand|ketel)?', 'frituren', 'gefrituurd']}}
+  air-fryer:       {en: air fryer, nl: airfryer, words: {en: ['air[- ]?fry(?:ers?)?'], nl: ['airfryer', 'heteluchtfriteuse']}}
+  wok:             {en: wok, nl: wok, words: {en: ['woks?'], nl: ['wok(?:pan)?', 'wokken']}}
+  dutch-oven:      {en: heavy pot with a lid (Dutch oven), nl: zware pan met deksel, words: {en: ['dutch[- ]ovens?', 'casserole pot'], nl: ['gietijzeren pan', 'stoofpan']}}
+  slow-cooker:     {en: slow cooker, nl: slowcooker, words: {en: ['slow[- ]cookers?', 'crock[- ]?pots?'], nl: ['slow ?cooker']}}
+  pressure-cooker: {en: pressure cooker, nl: snelkookpan, words: {en: ['pressure[- ]cookers?', 'instant[- ]pots?', 'pressure[- ]cook'], nl: ['snelkookpan', 'hogedrukpan', 'snelkoker']}}
+  steamer:         {en: steamer, nl: stoompan of stoommandje, words: {en: ['steamers?', 'steamer (?:baskets?|racks?|inserts?|pots?)', 'steaming (?:baskets?|racks?)', 'steam baskets?', 'couscoussiere?'], nl: ['stoompan', 'steamer', 'stoommandje', 'stoomoven', 'stoomkoker']}}
+  rice-cooker:     {en: rice cooker, nl: rijstkoker, words: {en: ['rice[- ]cookers?'], nl: ['rijstkoker']}}
+  mortar:          {en: mortar and pestle, nl: vijzel, words: {en: ['mortars?(?: (?:and|&) pestles?)?', 'pestles?(?: (?:and|&) mortars?)?', 'molcajete', 'grinding stone'], nl: ['vijzel', 'vijzelen', 'cobek', 'tjobek']}}
+  spice-grinder:   {en: spice or coffee grinder, nl: kruiden- of koffiemolen, words: {en: ['(?:spice|coffee|electric)[- ](?:grinders?|mills?)'], nl: ['koffiemolen', 'kruidenmolen']}}
+  meat-grinder:    {en: meat grinder, nl: gehaktmolen, words: {en: ['meat[- ](?:grinders?|mincers?)', 'mincer', '(?:food|sausage) grinder'], nl: ['gehaktmolen', 'vleesmolen']}}
+  food-mill:       {en: food mill, nl: roerzeef (passe-vite), words: {en: ['food[- ]mills?'], nl: ['passe-?vite', 'roerzeef']}}
+  potato-ricer:    {en: potato ricer, nl: pureeknijper, words: {en: ['(?:potato )?ricers?'], nl: ['pureeknijper', 'pureepers']}}
+  thermometer:     {en: kitchen thermometer, nl: keukenthermometer, words: {en: ['(?:\w+[- ])?thermometers?'], nl: ['\w*thermometer']}}
+  rolling-pin:     {en: rolling pin, nl: deegroller, words: {en: ['rolling[- ]pins?'], nl: ['deegroller', 'deegrol']}}
+  springform:      {en: springform pan, nl: springvorm, words: {en: ['spring[- ]?form(?: (?:cake )?(?:pans?|tins?))?'], nl: ['spring\w*vorm']}}
+  loaf-tin:        {en: loaf tin, nl: cakevorm of broodvorm, words: {en: ['(?:loaf|bread)[- ](?:pans?|tins?)'], nl: ['cakevorm', 'cakeblik', 'broodvorm', 'broodblik']}}
+  cake-tin:        {en: cake tin, nl: taartvorm, words: {en: ['(?:cake|bundt|tube|angel food)[- ](?:cake )?(?:pans?|tins?)', '(?:round|layer)[- ](?:cake )?(?:pans?|tins?)'], nl: ['taartvorm', 'tulbandvorm']}}
+  pie-dish:        {en: pie or tart dish, nl: quichevorm of vlaaivorm, words: {en: ['(?:pie|tart|quiche|flan)[- ](?:pans?|tins?|plates?|dish(?:es)?)'], nl: ['quichevorm', 'vlaaivorm', 'pievorm']}}
+  muffin-tin:      {en: muffin tin, nl: muffinvorm, words: {en: ['(?:muffin|cupcake|popover)[- ](?:pans?|tins?|trays?|cups?)'], nl: ['muffin\w*(?:vorm|vormpjes|blik|bakplaat)']}}
+  ramekins:        {en: ramekins (small oven dishes), nl: ovenschaaltjes, words: {en: ['ramekins?', 'custard cups?'], nl: ['ramekins?', 'ovenschaaltjes?', 'souffl[eé]\w*(?:vorm|bakjes?|vormpjes)']}}
+  piping-bag:      {en: piping bag, nl: spuitzak, words: {en: ['(?:piping|pastry|icing|decorating)[- ]bags?'], nl: ['spuitzak']}}
+  skewers:         {en: skewers, nl: spiesen, words: {en: ['(?:(?:bamboo|wooden|metal|barbecue) )?skewers', 'kebab sticks'], nl: ['spiesen', 'spiesjes', 'sat[eé]\s?(?:prikkers|stokjes)', 'sat[eé]stokjes', 'sat[eé]prikkers']}}
+  cheesecloth:     {en: cheesecloth, nl: kaasdoek, words: {en: ['cheese[- ]?cloths?', 'muslin'], nl: ['kaasdoek', 'neteldoek']}}
+  ice-cream-maker: {en: ice cream machine, nl: ijsmachine, words: {en: ['ice[- ]cream (?:makers?|machines?|freezers?|churns?)'], nl: ['ijsmachine']}}
+  waffle-iron:     {en: waffle iron, nl: wafelijzer, words: {en: ['waffle[- ](?:irons?|makers?)', 'pizzelle iron'], nl: ['wafelijzer']}}
+  bread-machine:   {en: bread machine, nl: broodbakmachine, words: {en: ['bread[- ](?:machines?|makers?)'], nl: ['broodbakmachine', 'broodmachine']}}
+  pasta-machine:   {en: pasta machine, nl: pastamachine, words: {en: ['pasta[- ](?:machines?|makers?|rollers?)'], nl: ['pastamachine']}}
+  juicer:          {en: juicer, nl: sapcentrifuge, words: {en: ['(?:\w+ )?juicers?', 'juice extractors?'], nl: ['sapcentrifuge', 'slowjuicer']}}
+  mandoline:       {en: mandoline, nl: mandoline, words: {en: ['mandolines?', 'mandolins?'], nl: ['mandoline']}}
+  smoker:          {en: smoker, nl: rookoven, words: {en: ['smokers?', 'smokehouse'], nl: ['rookoven', 'rookton']}}
+  blowtorch:       {en: blowtorch, nl: gasbrander, words: {en: ['blow[- ]?torch(?:es)?', '(?:kitchen|butane|culinary|propane) torch', 'torch'], nl: ['gasbrander', 'crème[- ]br[uû]l[eé]e?brander']}}
+  dehydrator:      {en: food dehydrator, nl: droogoven, words: {en: ['dehydrators?'], nl: ['droogoven', 'voedseldroger']}}
+  idli-stand:      {en: idli stand, nl: idli-pan, words: {en: ['idli (?:stands?|moulds?|molds?|steamers?|pans?|plates?|trays?|cookers?|makers?)'], nl: ['idli-?pan']}}
+  pizza-stone:     {en: pizza stone, nl: pizzasteen, words: {en: ['(?:pizza|baking)[- ]stones?'], nl: ['pizzasteen']}}
+  tortilla-press:  {en: tortilla press, nl: tortillapers, words: {en: ['tortilla[- ]press'], nl: ['tortillapers']}}
+  fondue-set:      {en: fondue set, nl: fonduestel, words: {en: ['fondue (?:pots?|sets?)', 'caquelon'], nl: ['fondue ?(?:pan|pot|stel)', 'caquelon']}}
+
+# A tool is not always called by its name. These words in a step say that one of these tools is needed.
+# Only used when the recipe names none of them, and not when the sentence names `unless`.
+actions:
+  - {tools: [oven], en: ['\bbake\b', '\bbaking (?=for|until|time)', '\bgas mark \d'], nl: ['\bbak\w*\b[^.;]{0,40}\d+ ?(?:°|graden)'],
+     unless: 'no[- ]bake|pre-?bake|campfire|coals|embers|\bfire\b|griddle|\btava|\btawa|(?:skillet|\bpan(?:cake)?) over|on (?:the )?stove|over (?:a )?(?:low|medium|high|gentle|moderate)|(?:both|each|other) sides?|\bolie\b|frituur|\bvet\b'}
+  - {tools: [oven], en: ['\broast\b.{0,60}\d+ ?°', '\broast (?:it |them |the [^.;,]{0,30})?for\b'], nl: [],
+     unless: 'coals|embers|\bfire\b|flame|skillet|griddle|\btava|\btawa|\bpan\b|\bpot\b|\bwok\b|stove|over (?:a )?(?:low|medium|high|gentle|moderate)|spices|seeds|nuts'}
+  - {tools: [blender, hand-blender, food-processor], en: ['(?:^|[,;(] ?|\band |\bthen |\bto )(?:pur[eé]e|liquidi[sz]e|blitz)\b', '(?:^|[,;(] ?|\band |\bthen |\bto )blend\b(?! in\b)[^.;]{0,60}\b(?:smooth|pur[eé]e|paste|tomatoes|peppers|onions|chil[ie]e?s|chickpeas|beans|soup)\b'], nl: ['\bpureer', '\bpureren'],
+     unless: 'mash|fork|sieve|by hand|to pur[eé]e consistency|stamp|prak|vork|zeef|whisk|spatel|zonder pureren|mixing bowl'}
+  - {tools: [mortar, spice-grinder, blender, food-processor], en: ['(?:^|[,;(] ?|\band |\bthen |\bto )(?:finely |coarsely )?grind\b(?!ing)[^.;]{0,80}\b(?:powder|paste|together|spices|seeds|fine)\b', '(?:^|[,;(] ?|\band |\bthen )(?:finely )?pound\b'], nl: ['\b(?:maal|stamp|wrijf)\b[^.;]{0,60}\b(?:poeder|pasta|kruiden|zaad|zaadjes)\b'],
+     unless: 'meat|chicken|cutlet|pound out|thickness|\bflat|\bthin|mallet|steak|breast|veal|pork|beef|pounds?\b of|a pound|per pound|pepper mill|grind (?:some |in )?(?:black |fresh )?pepper|fork|by hand|rolling pin|bottle'}
+  - {tools: [meat-grinder, food-processor], en: ['(?:^|[,;(] ?|\band |\bthen )(?:finely |coarsely )?grind\b[^.;,]{0,30}\b(?:meat|beef|pork|lamb|chicken)\b'], nl: []}
+  - {tools: [steamer], en: ['\bsteam\b[^.;,]{0,50}\b(?:over (?:boiling|simmering|hot)|for (?:about |around |approximately |another )?(?:[1-9]\d|\d ?[–-] ?\d\d|\d+ hours?))'], nl: ['\bstoom [^.;]{0,40}\d\d minuten'],
+     unless: 'cover|\blid\b|\bpan\b|drain|skillet|dutch oven'}
+  - {tools: [deep-fryer], en: ['\boil\b[^.;]{0,60}\b(?:3[2-9]\d ?°|1[6-9]\d ?° ?c)', '\binch(?:es)? of (?:\w+ )?oil\b', '\boil in a (?:\w+ )?deep (?:\w+ )?(?:pan|pot|skillet|saucepan|kettle)\b', '\bdeep frying pan of oil\b'], nl: ['\bolie\b[^.;]{0,40}\b1[6-9]\d ?(?:°|graden)'],
+     unless: '\boven\b|\bbake\b|½ inch|¼ inch|roast'}
+  - {tools: [wok], en: [], nl: ['\bwok\b']}
+
+# These tools count when the title names them and the steps do not: "Microwave Oat Porridge". Not grill: "grilled cheese" is made in a pan.
+in the title: [microwave, slow-cooker, pressure-cooker, air-fryer, bread-machine, rice-cooker]
+title words: {microwave: 'microwaved?\b|magnetron'}
+
+# Two of these as headings: the recipe gives two ways, and you need the tools of one of them
+ways: '\bmethod|\bprocedure|\bvariation|\bvariant|\bversion|by hand|hand baking|machine|slow cooker|stove|^in de (?:oven|pan)'
+
+# These are something else, although a tool is in their name
+not a tool: {en: ['oven[- ]?(?:mitts?|gloves?|cloths?)', 'oven[- ](?:paper|proof|safe|ready|dried|roasted)', 'microwave[- ](?:safe|proof)\w*', 'grill marks?', 'grilling (?:baste|sauce)', 'pastry blenders?', 'wok[- ]like', 'grill seasoning', 'bake?ing (?:sheets?|powder|soda|dish(?:es)?|trays?|pans?|tins?|paper|parchment|chocolate)', 'bake shop', 'blind bak\w+', 'wok hei', 'mixer taps?', 'cement mixer', 'juicer (?:tomatoes|lemons|fruit)', 'cocktail mixers?', 'mixers? (?:such as|like)', 'pellets? grills?(?= seasoning)'],
+             nl: ['oven(?:handschoen\w*|want\w*|vast\w*|bestendig\w*|schaal\w*|schotel\w*|schaaltje\w*|frites|friet)', 'magnetronbestendig\w*']}
+
+# What everybody has. "a blender or a fork" and "a mixer or whisk": then you can do without the machine.
+everyday: {en: ['forks?', 'hands?', fingers, whisk, wire whisk, balloon whisk, knife, spoon, wooden spoon, spatula, 'pan[- ]fry', 'shallow[- ]fry', 'saut[eé]', sieve, strainer, colander, grater, masher, potato masher, pan, frying pan, skillet, pot, '(?:baking |casserole |wide )?dish', 'baking (?:sheet|pan|tray)', stockpot, saucepan, kettle, bowl, bottle, rolling pin, stove, stovetop, egg beater, plastic bag, ziploc bag],
+           nl: [braadpan, hapjespan, koekepan, steelpan, soeppan, kookpan, grote pan, vork, hand, handen, garde, mes, lepel, pollepel, spatel, zeef, vergiet, rasp, stamper, pureestamper, pan, koekenpan, pot, kom, fles]}
+
+# "Optional" said in words. `start`: at the start of a sentence it goes for the whole sentence. `near`: only for the tool in the same part of the sentence.
+optional:
+  en: {start: ['if desired', 'if you (?:like|wish|want|prefer)', 'optional(?:ly)?', 'for (?:a|an) (?:extra|smoother|finer|even)', 'if you have', 'you (?:can|may|could) also', 'you might'], near: [optional, optionally, if desired, 'if you (?:like|wish|want|prefer|have|own)', alternatively, 'if (?:using|available|possible|necessary|needed)', 'you (?:can|may|could) also', '(?:can|may|could) also be', 'you may want to', ideally, preferably, 'helpful', 'if (?:the|your) (?:\w+ )?(?:is|has)']}
+  nl: {start: [eventueel, optioneel, desgewenst, 'als je (?:wilt|wil)', 'indien (?:gewenst|nodig)', 'je kunt ook', 'men kan ook', 'u kunt ook'], near: [eventueel, optioneel, desgewenst, 'indien (?:gewenst|aanwezig|nodig|beschikbaar)', 'bij voorkeur', liefst, 'je kunt ook', 'kan ook', 'kunt ook', 'mag ook']}
+# "Alternatively, use the grill": another way to do what the step before says
+other way: {en: ['alternat(?:ively|ely)', 'or,? ', 'instead(?! of)', 'you (?:can|may|could) (?:also|instead)'], nl: ['of ', 'in plaats daarvan', '(?:je|u|men) (?:kunt|kan) ook']}
+# "without a blender", "if you do not have a mixer": named, but not needed
+without: {en: ['without (?:a |an |the |any |using )*', "(?:do not|don't|doesn't|does not) (?:have|own|need)(?: access to)? (?:a |an |the |any )?", 'no need (?:for|of) (?:a |an |the )?', 'instead of (?:a |an |the |using )*', 'in place of (?:a |the )?', "(?:do not|don't|never) (?:use|put|\\w+ (?:it|them|this) in) (?:a |an |the )?", 'not in (?:a |the )?', '(?:rather|better|easier|quicker|faster) than (?:a |the |in )*'],
+          nl: ['zonder (?:een |de )?', 'geen ', 'in plaats van (?:een |de |in )*', 'niet in (?:een |de )?']}

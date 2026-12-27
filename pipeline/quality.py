@@ -3,7 +3,7 @@ import collections, sqlite3
 from .build import DB
 
 # What a person may see. Below this the update stops, so a new version of a source can never quietly take things away.
-AT_LEAST = {'ingredients': 1700, 'with a nutrition profile of their own': 1050, 'with a weight for a piece or a spoon': 500, 'with a number in Wikidata': 1200, 'recipes': 4100,
+AT_LEAST = {'ingredients': 1700, 'with a nutrition profile of their own': 1050, 'with a weight for a piece or a spoon': 500, 'with a number in Wikidata': 1200, 'recipes': 4100, 'recipes with steps we can read': 4100, 'recipes that name a kitchen tool': 2100, 'cuisines on the map': 120,
             'in the season calendar': 20, 'on the list of EFSA': 80, 'with a footprint': 480, 'with a measured taste': 120, 'with vegan or vegetarian known': 1150, 'with an allergen that a source confirms': 200}
 
 
@@ -25,6 +25,9 @@ def coverage(db):
         'with vegan or vegetarian known': count('diet'),
         'with an allergen that a source confirms': one('SELECT count(DISTINCT ingredient_id) FROM allergen WHERE source_id IS NOT NULL'),
         'recipes': one('SELECT count(*) FROM recipe'),
+        'recipes with steps we can read': count('recipe_work', 'recipe_id'),
+        'recipes that name a kitchen tool': count('recipe_tool', 'recipe_id'),
+        'cuisines on the map': count('cuisine_place', 'cuisine'),
         'claims with a source': one("SELECT count(*) FROM claim WHERE source_id <> 'our own draft'"),
     }
 

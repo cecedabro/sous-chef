@@ -9,6 +9,8 @@ from pathlib import Path
 
 import yaml
 
+from engine import tools
+from engine.answer import NO, YES
 from engine.recipe_text import servings, times
 from .find import FREE
 
@@ -131,12 +133,13 @@ class Picker:
         self.dishes, self.finder, self.k, self.kitchen, self.soon = dishes, dishes.finder, dishes.k, kitchen, soon
         self.stock, self.today, self.chosen = kitchen.stock(), kitchen.today(), []
         self.home, self.avoid, self.no_meat = self.finder.home(self.stock), self.finder.avoid(kitchen), kitchen.get('no_meat', False)
+        self.diet, self.tools = kitchen.diet(), kitchen.tools()
         shown = kitchen.get('shown', {})
         shown = set(shown['dishes']) if shown.get('day') == self.today.isoformat() else set()          # you asked for others
         self.done = {m['recipe'] for m in kitchen.meals(21)} | shown | set(kitchen.get('never_dish', []))
         self.dice = random.Random(self.today.toordinal() + len(shown))
         self.hits = [h for h in self.finder.find(self.stock, mine=mine, soon=soon, limit=None, meal='dinner') if self.allowed(h)]
-        if any(self.k.group[i] in MAIN for i in self.stock) and not self.no_meat:                      # chicken at home: then the dinner is about the chicken
+        if any(self.k.group[i] in MAIN for i in self.stock) and not self.no_meat and not self.diet:                      # chicken at home: then the dinner is about the chicken
             self.hits.sort(key=lambda h: not dishes.mains(h.id)[1])
         self.hits.sort(key=lambda h: bool(self.frozen(h)))                                             # what still has to thaw comes last
 
@@ -151,6 +154,8 @@ class Picker:
             return False
         everything = {o for l in self.finder.lines[h.id] for o in l.options}
         if any(self.avoid(i) for i in everything) or self.no_meat and any(self.k.group[i] in ('meat', 'fish') for i in everything):
+            return False
+        if self.diet and self.finder.suits(h.id, self.diet).says != YES or self.tools and tools.enough(self.k.recipe_tools.get(h.id), self.tools).says == NO:
             return False
         return self.dishes.can_start(h.id, self.stock, self.home)
 

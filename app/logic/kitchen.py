@@ -6,10 +6,13 @@ import datetime as dt, json, os, sqlite3, threading
 from dataclasses import dataclass
 from pathlib import Path
 
+from engine.tools import TOOLS
+
 PRIVATE = Path(os.environ.get('SOUS_CHEF_PRIVATE') or Path(__file__).resolve().parent.parent.parent/'private')
 DB = PRIVATE/'kitchen.db'
 LEVELS = ('have', 'low', 'gone')
 PLACES = ('fridge', 'cupboard', 'freezer')
+DIETS = ('no meat', 'vegetarian', 'vegan')      # no meat: fish is fine
 SCHEMA = '''
 CREATE TABLE IF NOT EXISTS event (id INTEGER PRIMARY KEY, at TEXT NOT NULL, batch INTEGER NOT NULL, ingredient TEXT NOT NULL,
   level TEXT NOT NULL CHECK (level IN ('have','low','gone')), place TEXT NOT NULL CHECK (place IN ('fridge','cupboard','freezer')),
@@ -176,6 +179,20 @@ class Kitchen:
         some = [x['id'] for x in self.shopping() if x['recipe'] == recipe] if shopping else []
         with self.db: self.db.executemany('DELETE FROM shopping WHERE id = ?', [(n,) for n in some])
         return len(some)
+
+    def tools(self):
+        """{tool: True or False}, only what you told us. A tool that is not in it was never asked, so it is not known. Nothing told at all: {}"""
+        return {t: yes for t, yes in self.get('tools', {}).items() if t in TOOLS}
+    def set_tools(self, some):
+        """{tool: True or False}. Changes only these; the others stay as they were."""
+        if wrong := set(some) - set(TOOLS): raise ValueError(f'no such tool: {", ".join(sorted(wrong))}')
+        self.set('tools', {**self.get('tools', {}), **{t: bool(yes) for t, yes in some.items()}})
+    def diet(self):
+        """The standard diet: '' (everything) or one of DIETS"""
+        return d if (d := self.get('diet', '')) in DIETS else ''
+    def set_diet(self, diet):
+        if diet and diet not in DIETS: raise ValueError(f'no such diet: {diet}')
+        self.set('diet', diet or '')
 
     def get(self, key, default=None):
         r = self.db.execute('SELECT value FROM setting WHERE key = ?', (key,)).fetchone(); return json.loads(r[0]) if r else default

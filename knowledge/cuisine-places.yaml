@@ -1,0 +1,142 @@
+# Which country a cuisine belongs to, for the map. Read by pipeline/world.py into the table cuisine_place.
+# The codes (ISO 3166, two letters), regions and continents are those of the United Nations: standard M49,
+# https://unstats.un.org/unsd/methodology/m49/overview/ read on 2026-12-27 by a script. Region is the smallest group it gives. Short country names are ours.
+# DRAFT, by the AI: which country goes with which cuisine. A map is no opinion about borders.
+#   Taiwan is not in the UN list; code TW is from ISO 3166, the region is ours. Tibetan: the UN list has only China. Scottish and British share GB.
+#   Congolese and Korean: the word covers two countries, so both light up.
+places:
+  afghan:          {place: Afghanistan, countries: {AF: Afghanistan}, region: Southern Asia, continent: Asia}
+  albanian:        {place: Albania, countries: {AL: Albania}, region: Southern Europe, continent: Europe}
+  algerian:        {place: Algeria, countries: {DZ: Algeria}, region: Northern Africa, continent: Africa}
+  american:        {place: United States, countries: {US: United States}, region: Northern America, continent: Americas}
+  angolan:         {place: Angola, countries: {AO: Angola}, region: Middle Africa, continent: Africa}
+  argentine:       {place: Argentina, countries: {AR: Argentina}, region: South America, continent: Americas}
+  armenian:        {place: Armenia, countries: {AM: Armenia}, region: Western Asia, continent: Asia}
+  australian:      {place: Australia, countries: {AU: Australia}, region: Australia and New Zealand, continent: Oceania}
+  austrian:        {place: Austria, countries: {AT: Austria}, region: Western Europe, continent: Europe}
+  azerbaijani:     {place: Azerbaijan, countries: {AZ: Azerbaijan}, region: Western Asia, continent: Asia}
+  bahamian:        {place: Bahamas, countries: {BS: Bahamas}, region: Caribbean, continent: Americas}
+  bangladeshi:     {place: Bangladesh, countries: {BD: Bangladesh}, region: Southern Asia, continent: Asia}
+  belarusian:      {place: Belarus, countries: {BY: Belarus}, region: Eastern Europe, continent: Europe}
+  belgian:         {place: Belgium, countries: {BE: Belgium}, region: Western Europe, continent: Europe}
+  bolivian:        {place: Bolivia, countries: {BO: Bolivia}, region: South America, continent: Americas}
+  brazilian:       {place: Brazil, countries: {BR: Brazil}, region: South America, continent: Americas}
+  british:         {place: United Kingdom, countries: {GB: United Kingdom}, region: Northern Europe, continent: Europe}
+  bulgarian:       {place: Bulgaria, countries: {BG: Bulgaria}, region: Eastern Europe, continent: Europe}
+  burmese:         {place: Myanmar, countries: {MM: Myanmar}, region: South-eastern Asia, continent: Asia}
+  burundian:       {place: Burundi, countries: {BI: Burundi}, region: Eastern Africa, continent: Africa}
+  cambodian:       {place: Cambodia, countries: {KH: Cambodia}, region: South-eastern Asia, continent: Asia}
+  cameroonian:     {place: Cameroon, countries: {CM: Cameroon}, region: Middle Africa, continent: Africa}
+  canadian:        {place: Canada, countries: {CA: Canada}, region: Northern America, continent: Americas}
+  chilean:         {place: Chile, countries: {CL: Chile}, region: South America, continent: Americas}
+  chinese:         {place: China, countries: {CN: China}, region: Eastern Asia, continent: Asia}
+  colombian:       {place: Colombia, countries: {CO: Colombia}, region: South America, continent: Americas}
+  congolese:       {place: DR Congo and Congo, countries: {CD: DR Congo, CG: Congo}, region: Middle Africa, continent: Africa}
+  costa-rican:     {place: Costa Rica, countries: {CR: Costa Rica}, region: Central America, continent: Americas}
+  croatian:        {place: Croatia, countries: {HR: Croatia}, region: Southern Europe, continent: Europe}
+  cuban:           {place: Cuba, countries: {CU: Cuba}, region: Caribbean, continent: Americas}
+  cypriot:         {place: Cyprus, countries: {CY: Cyprus}, region: Western Asia, continent: Asia}
+  czech:           {place: Czechia, countries: {CZ: Czechia}, region: Eastern Europe, continent: Europe}
+  danish:          {place: Denmark, countries: {DK: Denmark}, region: Northern Europe, continent: Europe}
+  dominican:       {place: Dominican Republic, countries: {DO: Dominican Republic}, region: Caribbean, continent: Americas}
+  dutch:           {place: Netherlands, countries: {NL: Netherlands}, region: Western Europe, continent: Europe}
+  ecuadorian:      {place: Ecuador, countries: {EC: Ecuador}, region: South America, continent: Americas}
+  egyptian:        {place: Egypt, countries: {EG: Egypt}, region: Northern Africa, continent: Africa}
+  eritrean:        {place: Eritrea, countries: {ER: Eritrea}, region: Eastern Africa, continent: Africa}
+  estonian:        {place: Estonia, countries: {EE: Estonia}, region: Northern Europe, continent: Europe}
+  ethiopian:       {place: Ethiopia, countries: {ET: Ethiopia}, region: Eastern Africa, continent: Africa}
+  filipino:        {place: Philippines, countries: {PH: Philippines}, region: South-eastern Asia, continent: Asia}
+  finnish:         {place: Finland, countries: {FI: Finland}, region: Northern Europe, continent: Europe}
+  french:          {place: France, countries: {FR: France}, region: Western Europe, continent: Europe}
+  gambian:         {place: Gambia, countries: {GM: Gambia}, region: Western Africa, continent: Africa}
+  georgian:        {place: Georgia, countries: {GE: Georgia}, region: Western Asia, continent: Asia}
+  german:          {place: Germany, countries: {DE: Germany}, region: Western Europe, continent: Europe}
+  ghanaian:        {place: Ghana, countries: {GH: Ghana}, region: Western Africa, continent: Africa}
+  greek:           {place: Greece, countries: {GR: Greece}, region: Southern Europe, continent: Europe}
+  guatemalan:      {place: Guatemala, countries: {GT: Guatemala}, region: Central America, continent: Americas}
+  guyanese:        {place: Guyana, countries: {GY: Guyana}, region: South America, continent: Americas}
+  haitian:         {place: Haiti, countries: {HT: Haiti}, region: Caribbean, continent: Americas}
+  hungarian:       {place: Hungary, countries: {HU: Hungary}, region: Eastern Europe, continent: Europe}
+  icelandic:       {place: Iceland, countries: {IS: Iceland}, region: Northern Europe, continent: Europe}
+  indian:          {place: India, countries: {IN: India}, region: Southern Asia, continent: Asia}
+  indonesian:      {place: Indonesia, countries: {ID: Indonesia}, region: South-eastern Asia, continent: Asia}
+  iranian:         {place: Iran, countries: {IR: Iran}, region: Southern Asia, continent: Asia}
+  iraqi:           {place: Iraq, countries: {IQ: Iraq}, region: Western Asia, continent: Asia}
+  irish:           {place: Ireland, countries: {IE: Ireland}, region: Northern Europe, continent: Europe}
+  israeli:         {place: Israel, countries: {IL: Israel}, region: Western Asia, continent: Asia}
+  italian:         {place: Italy, countries: {IT: Italy}, region: Southern Europe, continent: Europe}
+  ivorian:         {place: Ivory Coast, countries: {CI: Ivory Coast}, region: Western Africa, continent: Africa}
+  jamaican:        {place: Jamaica, countries: {JM: Jamaica}, region: Caribbean, continent: Americas}
+  japanese:        {place: Japan, countries: {JP: Japan}, region: Eastern Asia, continent: Asia}
+  jordanian:       {place: Jordan, countries: {JO: Jordan}, region: Western Asia, continent: Asia}
+  kazakh:          {place: Kazakhstan, countries: {KZ: Kazakhstan}, region: Central Asia, continent: Asia}
+  kenyan:          {place: Kenya, countries: {KE: Kenya}, region: Eastern Africa, continent: Africa}
+  korean:          {place: Korea, countries: {KR: South Korea, KP: North Korea}, region: Eastern Asia, continent: Asia}
+  lao:             {place: Laos, countries: {LA: Laos}, region: South-eastern Asia, continent: Asia}
+  latvian:         {place: Latvia, countries: {LV: Latvia}, region: Northern Europe, continent: Europe}
+  lebanese:        {place: Lebanon, countries: {LB: Lebanon}, region: Western Asia, continent: Asia}
+  liberian:        {place: Liberia, countries: {LR: Liberia}, region: Western Africa, continent: Africa}
+  libyan:          {place: Libya, countries: {LY: Libya}, region: Northern Africa, continent: Africa}
+  lithuanian:      {place: Lithuania, countries: {LT: Lithuania}, region: Northern Europe, continent: Europe}
+  luxembourgish:   {place: Luxembourg, countries: {LU: Luxembourg}, region: Western Europe, continent: Europe}
+  malagasy:        {place: Madagascar, countries: {MG: Madagascar}, region: Eastern Africa, continent: Africa}
+  malawian:        {place: Malawi, countries: {MW: Malawi}, region: Eastern Africa, continent: Africa}
+  malaysian:       {place: Malaysia, countries: {MY: Malaysia}, region: South-eastern Asia, continent: Asia}
+  maltese:         {place: Malta, countries: {MT: Malta}, region: Southern Europe, continent: Europe}
+  mauritian:       {place: Mauritius, countries: {MU: Mauritius}, region: Eastern Africa, continent: Africa}
+  mexican:         {place: Mexico, countries: {MX: Mexico}, region: Central America, continent: Americas}
+  micronesian:     {place: Micronesia, countries: {FM: Micronesia}, region: Micronesia, continent: Oceania}
+  moldovan:        {place: Moldova, countries: {MD: Moldova}, region: Eastern Europe, continent: Europe}
+  mongolian:       {place: Mongolia, countries: {MN: Mongolia}, region: Eastern Asia, continent: Asia}
+  moroccan:        {place: Morocco, countries: {MA: Morocco}, region: Northern Africa, continent: Africa}
+  motswana:        {place: Botswana, countries: {BW: Botswana}, region: Southern Africa, continent: Africa}
+  mozambican:      {place: Mozambique, countries: {MZ: Mozambique}, region: Eastern Africa, continent: Africa}
+  nepalese:        {place: Nepal, countries: {NP: Nepal}, region: Southern Asia, continent: Asia}
+  new-zealand:     {place: New Zealand, countries: {NZ: New Zealand}, region: Australia and New Zealand, continent: Oceania}
+  nigerian:        {place: Nigeria, countries: {NG: Nigeria}, region: Western Africa, continent: Africa}
+  norwegian:       {place: Norway, countries: {"NO": Norway}, region: Northern Europe, continent: Europe}
+  pakistani:       {place: Pakistan, countries: {PK: Pakistan}, region: Southern Asia, continent: Asia}
+  palestinian:     {place: Palestine, countries: {PS: Palestine}, region: Western Asia, continent: Asia}
+  paraguayan:      {place: Paraguay, countries: {PY: Paraguay}, region: South America, continent: Americas}
+  peruvian:        {place: Peru, countries: {PE: Peru}, region: South America, continent: Americas}
+  polish:          {place: Poland, countries: {PL: Poland}, region: Eastern Europe, continent: Europe}
+  portuguese:      {place: Portugal, countries: {PT: Portugal}, region: Southern Europe, continent: Europe}
+  puerto-rican:    {place: Puerto Rico, countries: {PR: Puerto Rico}, region: Caribbean, continent: Americas}
+  romanian:        {place: Romania, countries: {RO: Romania}, region: Eastern Europe, continent: Europe}
+  russian:         {place: Russia, countries: {RU: Russia}, region: Eastern Europe, continent: Europe}
+  rwandan:         {place: Rwanda, countries: {RW: Rwanda}, region: Eastern Africa, continent: Africa}
+  salvadoran:      {place: El Salvador, countries: {SV: El Salvador}, region: Central America, continent: Americas}
+  saudi-arabian:   {place: Saudi Arabia, countries: {SA: Saudi Arabia}, region: Western Asia, continent: Asia}
+  scottish:        {place: Scotland, countries: {GB: United Kingdom}, region: Northern Europe, continent: Europe}
+  senegalese:      {place: Senegal, countries: {SN: Senegal}, region: Western Africa, continent: Africa}
+  serbian:         {place: Serbia, countries: {RS: Serbia}, region: Southern Europe, continent: Europe}
+  singaporean:     {place: Singapore, countries: {SG: Singapore}, region: South-eastern Asia, continent: Asia}
+  slovenian:       {place: Slovenia, countries: {SI: Slovenia}, region: Southern Europe, continent: Europe}
+  somali:          {place: Somalia, countries: {SO: Somalia}, region: Eastern Africa, continent: Africa}
+  south-african:   {place: South Africa, countries: {ZA: South Africa}, region: Southern Africa, continent: Africa}
+  spanish:         {place: Spain, countries: {ES: Spain}, region: Southern Europe, continent: Europe}
+  sri-lankan:      {place: Sri Lanka, countries: {LK: Sri Lanka}, region: Southern Asia, continent: Asia}
+  sudanese:        {place: Sudan, countries: {SD: Sudan}, region: Northern Africa, continent: Africa}
+  surinamese:      {place: Suriname, countries: {SR: Suriname}, region: South America, continent: Americas}
+  swedish:         {place: Sweden, countries: {SE: Sweden}, region: Northern Europe, continent: Europe}
+  swiss:           {place: Switzerland, countries: {CH: Switzerland}, region: Western Europe, continent: Europe}
+  syrian:          {place: Syria, countries: {SY: Syria}, region: Western Asia, continent: Asia}
+  taiwanese:       {place: Taiwan, countries: {TW: Taiwan}, region: Eastern Asia, continent: Asia}
+  tanzanian:       {place: Tanzania, countries: {TZ: Tanzania}, region: Eastern Africa, continent: Africa}
+  thai:            {place: Thailand, countries: {TH: Thailand}, region: South-eastern Asia, continent: Asia}
+  tibetan:         {place: Tibet, countries: {CN: China}, region: Eastern Asia, continent: Asia}
+  trinidadian:     {place: Trinidad and Tobago, countries: {TT: Trinidad and Tobago}, region: Caribbean, continent: Americas}
+  tunisian:        {place: Tunisia, countries: {TN: Tunisia}, region: Northern Africa, continent: Africa}
+  turkish:         {place: Türkiye, countries: {TR: Türkiye}, region: Western Asia, continent: Asia}
+  ugandan:         {place: Uganda, countries: {UG: Uganda}, region: Eastern Africa, continent: Africa}
+  ukrainian:       {place: Ukraine, countries: {UA: Ukraine}, region: Eastern Europe, continent: Europe}
+  uruguayan:       {place: Uruguay, countries: {UY: Uruguay}, region: South America, continent: Americas}
+  uzbek:           {place: Uzbekistan, countries: {UZ: Uzbekistan}, region: Central Asia, continent: Asia}
+  venezuelan:      {place: Venezuela, countries: {VE: Venezuela}, region: South America, continent: Americas}
+  vietnamese:      {place: Vietnam, countries: {VN: Vietnam}, region: South-eastern Asia, continent: Asia}
+  yemeni:          {place: Yemen, countries: {YE: Yemen}, region: Western Asia, continent: Asia}
+  zambian:         {place: Zambia, countries: {ZM: Zambia}, region: Eastern Africa, continent: Africa}
+  zimbabwean:      {place: Zimbabwe, countries: {ZW: Zimbabwe}, region: Eastern Africa, continent: Africa}
+# No single country. They are counted, but not on the map.
+no place:
+  jewish: Jewish cooking is from many countries
