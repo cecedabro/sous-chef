@@ -8,7 +8,7 @@ Species of edible plant. Latin: *Asparagus officinalis*. [Wikipedia](https://en.
 
 ## What it weighs
 
-piece: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Asparagus, raw"); decilitre: about 56.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Asparagus, raw").
+piece: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Asparagus, raw"); decilitre: about 56.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Asparagus, raw"); spear small: about 12 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Asparagus, raw"); spear medium: about 16 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Asparagus, raw"); spear large: about 20 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Asparagus, raw").
 
 ## Diet
 

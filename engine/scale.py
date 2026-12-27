@@ -31,9 +31,15 @@ def scale(text, factor):
     return out + either.sub(lambda e: e[1] + e[2] + grow(e[3]) + e[e.lastindex], rest)          # "4 cups (500 g) flour": both
 
 
-def scale_step(text, factor):
-    """In the steps the original stays, with the new amount behind it: "add 1 cup [2 cup] of the milk". Only amounts with a unit, never times or temperatures."""
+def scale_step(text, factor, things=()):
+    """In the steps the original stays, with the new amount behind it: "add 1 cup [2 cup] of the milk", "beat the 8 eggs [4]".
+
+    Only amounts with a unit, or a number right before a thing of this dish. Never times or temperatures.
+    """
     if factor == 1:
         return text
     unit = r'(\s*-?\s*)(g|kg|ml|cl|dl|l|grams?|ounces?|oz|pounds?|lbs?|cups?|tablespoons?|tbsp|teaspoons?|tsp|litres?|liters?|pints?|quarts?)\b(?!\s*(?:pan|pot|dish|tin|ramekin|ladle|measure|baking|each))'
+    names = '|'.join(re.escape(t) for t in sorted(things, key=len, reverse=True))
+    if names:
+        text = re.sub(rf'(?i)(?<![\d./–-])(?<!of the )\b(\d{{1,2}})( (?:large |medium |small )?(?:{names})(?:e?s)?)\b(?! each)', lambda m: f'{m[0]} [{nice(int(m[1]) * factor)}]', text)
     return re.sub(r'(?<![\d./½¼¾⅓⅔⅛])' + NUMBER + unit, lambda m: f'{m[0]} [{nice(number(m) * factor)} {m[m.lastindex]}]', text)

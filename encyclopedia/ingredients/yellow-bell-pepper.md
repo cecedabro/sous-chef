@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw"); decilitre sliced: about 38.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw"); decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw"); piece small: about 74 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw").
+piece large: about 186 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, yellow, raw"); decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw"); decilitre sliced: about 38.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw"); decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw"); piece medium: about 119 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw"); piece small: about 74 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw").
 
 ## Diet
 

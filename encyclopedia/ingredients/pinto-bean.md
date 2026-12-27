@@ -8,7 +8,7 @@ Variety of common bean with mottled beige and brown seeds. [Wikipedia](https://e
 
 ## What it weighs
 
-decilitre: about 81.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, pinto, mature seeds, raw (Includes foods for USDA's Food Distribution Program)").
+decilitre: about 81.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, pinto, mature seeds, raw (Includes foods for USDA's Food Distribution Program)"); can drained: about 277 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, pinto, canned, drained solids").
 
 ## Diet
 

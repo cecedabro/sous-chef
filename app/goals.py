@@ -19,6 +19,7 @@ GUIDELINES = load('guidelines.yaml')                    # Health Council of the 
 REFERENCES = {'label': 'the EU food label (one number for all adults)', 'men': 'EFSA, men', 'women': 'EFSA, women'}
 NOT_AS_SUCH = {'spice', 'herb', 'baking and sweet', 'drink and liquid', 'oil and fat', 'stock and soup', 'sauce and condiment'}       # nobody eats 100 g of these
 EATEN_COOKED = {'plant protein and pulse', 'grain, pasta and bread'}
+HEAVY = {'meat', 'fish', 'plant protein and pulse', 'grain, pasta and bread', 'potato', 'sweet-potato', 'coconut-milk', 'cream', 'cheese'}      # without these a total says nothing
 NO_GOAL = {'energy-kcal', 'energy-kj', 'energy', 'carbohydrate', 'fat', 'water'}      # a range or a means, not something to get more of
 ENOUGH = 5                                              # meals logged in a week before we say anything about nutrients
 
@@ -36,9 +37,10 @@ def reference(kitchen):
 
 
 def of_recipe(k, lines):
-    """lines: [(Line, Weight or None)] -> (nutrients of the whole dish, how many lines counted, how many lines)"""
-    known = [(l.options[0], w.grams, amounts.state_of(l.text)) for l, w in lines if w and k.nutrition(l.options[0])]
-    return amounts.nutrition(k, known), len(known), len(lines)
+    """lines: [(Line, Weight or None)] -> (nutrients of the whole dish, how many lines counted, how many lines, names of the heavy things that are not in it)"""
+    known = [(l.options[0], w.grams, amounts.state_of(l.text)) for l, w in lines if l.sure and w and k.nutrition(l.options[0])]
+    heavy = [k.names[l.options[0]] for l, w in lines if l.options and not (l.sure and w and k.nutrition(l.options[0])) and (k.group[l.options[0]] in HEAVY or set(k.family(l.options[0])) & HEAVY)]
+    return amounts.nutrition(k, known), len(known), len(lines), list(dict.fromkeys(heavy))
 
 
 def eaten(kitchen, days):
@@ -82,9 +84,22 @@ def week(k, kitchen, days=7):
     return dict(rows=rows, meals=len(meals), days=logged if meals else 0, lines=lines, counted=counted)
 
 
+def judged(result):
+    """Did we count enough to say anything about nutrients?"""
+    return result['meals'] >= ENOUGH and result['lines'] and result['counted'] / result['lines'] >= .6
+
+
+def few(plate, result):
+    """The food group you had least of, by what we could count: under a third of the advice for the days you logged. Grams of a group are a lower limit, so the page says "at least"."""
+    if result['meals'] < ENOUGH:
+        return None
+    some = [g for g in plate if g['grams'] and g['more'] and g['had'] < g['grams'] * result['days'] / 7 / 3]
+    return min(some, key=lambda g: g['had'] / g['grams'], default=None)
+
+
 def on_the_low_side(result, n=3):
     """The nutrients you got least of: under two thirds of the advice, and only when we knew the number for most of the foods. No opinion otherwise."""
-    if result['meals'] < ENOUGH or not result['lines'] or result['counted'] / result['lines'] < .6:
+    if not judged(result):
         return []
     rows = [r for r in result['rows'] if not r['limit'] and r['id'] not in NO_GOAL and r['percent'] < 67 and r['known'] >= .7 * result['counted']]
     return sorted(rows, key=lambda r: r['percent'])[:n]

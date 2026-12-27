@@ -20,7 +20,7 @@ sqlite3 data/knowledge.db "SELECT what, says, source_id, url FROM claim WHERE in
 
 SAME THING, other name. One name, one language, one ingredient.
 
-5,738 rows. Columns: `name`, `lang`, `ingredient_id`.
+5,743 rows. Columns: `name`, `lang`, `ingredient_id`.
 
 ## relation
 
@@ -114,7 +114,7 @@ Nutrition per 100 g. A missing row means NOT KNOWN, never zero. "trace" and "bel
 
 What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 
-858 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
+915 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
 
 ## identity
 
@@ -174,5 +174,5 @@ LINEAGE. Every single thing we claim about an ingredient, with who says it and w
 
 ## claim
 
-13,581 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+13,638 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
 

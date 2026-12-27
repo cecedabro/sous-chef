@@ -2,6 +2,10 @@
 
 *zwarte kikkererwt*, plant protein and pulse. Family: black chickpea → chickpea.
 
+## What it weighs
+
+can drained: about 253 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained solids").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

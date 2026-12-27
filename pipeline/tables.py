@@ -172,6 +172,9 @@ def american_weight(amount, words, grams):
             return 'decilitre', grams / amount / size
         if m := re.match(rf'{unit}s?[ ,(]+(chopped|sliced|diced|grated|shredded|whole|ground|crumbled|cubes|pieces|halves|mashed|packed|unpacked|crushed|minced|dry)\b', words):
             return f'decilitre {m[1]}', grams / amount / size
+    if re.match(r'can,? (?:drained|total)', words):
+        return 'can drained' if 'drained' in words else 'can', grams / amount
+    words = re.sub(r'^potato (?=large|medium|small)|(?<=large) \(.*|(?<=small) \(.*|(?<=medium) \(.*', '', words)          # potato medium (2-1/4" to 3-1/4" dia)
     if ONE.match(words):
         thing = next((t for t in ('clove', 'slice', 'stalk', 'fillet', 'leaf', 'spear', 'sprig') if t in words), 'piece')
         size = next((s for s in ('large', 'medium', 'small') if s in words), '')

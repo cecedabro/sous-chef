@@ -6,7 +6,7 @@ import re
 from dataclasses import dataclass, field
 
 from . import questions
-from .encyclopedia import first_part
+from .ingredient_page import first_part
 
 INSTEAD = re.compile(r'(?i)\b(?:substitut|don.t have|instead of|in place of|replace[ds]? (?:by|with))')
 COMPARE = ('energy-kcal', 'protein', 'fat', 'carbohydrate', 'fibre')

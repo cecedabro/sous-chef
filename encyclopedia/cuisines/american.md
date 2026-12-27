@@ -4,10 +4,10 @@ Counted in our own 463 open recipes, so this shows what those cooks do, not a wh
 
 ## Spices and herbs that stand out
 
-- [cajun seasoning](../ingredients/cajun-seasoning.md): in 3 recipes, 6.0 times as often as in all recipes
-- [chipotle powder](../ingredients/chipotle-powder.md): in 8 recipes, 5.3 times as often as in all recipes
-- [chili powder](../ingredients/chili-powder.md): in 30 recipes, 5.0 times as often as in all recipes
-- [hickory smoke powder](../ingredients/hickory-smoke-powder.md): in 3 recipes, 4.0 times as often as in all recipes
+- [cajun seasoning](../ingredients/cajun-seasoning.md): in 3 recipes, 6 times as often as in all recipes
+- [chipotle powder](../ingredients/chipotle-powder.md): in 8 recipes, 5 times as often as in all recipes
+- [chili powder](../ingredients/chili-powder.md): in 30 recipes, 5 times as often as in all recipes
+- [hickory smoke powder](../ingredients/hickory-smoke-powder.md): in 3 recipes, 4 times as often as in all recipes
 - [italian seasoning](../ingredients/italian-seasoning.md): in 6 recipes, 3.0 times as often as in all recipes
 - [garlic salt](../ingredients/garlic-salt.md): in 4 recipes, 2.9 times as often as in all recipes
 - [celery seed](../ingredients/celery-seed.md): in 4 recipes, 2.9 times as often as in all recipes
@@ -22,15 +22,15 @@ Counted in our own 463 open recipes, so this shows what those cooks do, not a wh
 - [relish](../ingredients/relish.md): in 3 recipes, and in no other cuisine we have
 - [guacamole](../ingredients/guacamole.md): in 4 recipes, and in no other cuisine we have
 - [chipotle](../ingredients/chipotle.md): in 5 recipes, and in no other cuisine we have
-- [chipotle in adobo](../ingredients/chipotle-in-adobo.md): in 6 recipes, 6.0 times as often as in all recipes
-- [tortilla chips](../ingredients/tortilla-chips.md): in 5 recipes, 5.7 times as often as in all recipes
-- [pepperoni](../ingredients/pepperoni.md): in 5 recipes, 5.7 times as often as in all recipes
-- [cream of chicken soup](../ingredients/cream-of-chicken-soup.md): in 4 recipes, 5.3 times as often as in all recipes
-- [bourbon](../ingredients/bourbon.md): in 4 recipes, 5.3 times as often as in all recipes
-- [turkey](../ingredients/turkey.md): in 6 recipes, 5.3 times as often as in all recipes
-- [adobo sauce](../ingredients/adobo-sauce.md): in 6 recipes, 5.3 times as often as in all recipes
-- [cooking spray](../ingredients/cooking-spray.md): in 10 recipes, 5.0 times as often as in all recipes
-- [beef chuck](../ingredients/beef-chuck.md): in 5 recipes, 5.0 times as often as in all recipes
+- [chipotle in adobo](../ingredients/chipotle-in-adobo.md): in 6 recipes, 6 times as often as in all recipes
+- [tortilla chips](../ingredients/tortilla-chips.md): in 5 recipes, 6 times as often as in all recipes
+- [pepperoni](../ingredients/pepperoni.md): in 5 recipes, 6 times as often as in all recipes
+- [cream of chicken soup](../ingredients/cream-of-chicken-soup.md): in 4 recipes, 5 times as often as in all recipes
+- [bourbon](../ingredients/bourbon.md): in 4 recipes, 5 times as often as in all recipes
+- [turkey](../ingredients/turkey.md): in 6 recipes, 5 times as often as in all recipes
+- [adobo sauce](../ingredients/adobo-sauce.md): in 6 recipes, 5 times as often as in all recipes
+- [cooking spray](../ingredients/cooking-spray.md): in 10 recipes, 5 times as often as in all recipes
+- [beef chuck](../ingredients/beef-chuck.md): in 5 recipes, 5 times as often as in all recipes
 
 ## Flavours that return in threes
 

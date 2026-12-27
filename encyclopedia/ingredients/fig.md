@@ -6,6 +6,10 @@
 
 Species of plant. Latin: *Ficus carica*. [Wikipedia](https://en.wikipedia.org/wiki/Fig) · [Nederlands](https://nl.wikipedia.org/wiki/Vijgenboom) · [Wikidata Q36146](https://www.wikidata.org/wiki/Q36146)
 
+## What it weighs
+
+piece large: about 64 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Figs, raw"); piece medium: about 50 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Figs, raw"); piece small: about 40 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Figs, raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

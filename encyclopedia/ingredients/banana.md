@@ -8,7 +8,7 @@ Elongated, edible fruit produced by several kinds of large herbaceous flowering 
 
 ## What it weighs
 
-piece: about 120 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Banana, raw"); decilitre mashed: about 95.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bananas, raw"); decilitre sliced: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bananas, raw").
+piece: about 120 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Banana, raw"); decilitre mashed: about 95.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bananas, raw"); decilitre sliced: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bananas, raw"); piece small: about 101 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bananas, raw"); piece medium: about 118 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bananas, raw"); piece large: about 136 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Bananas, raw").
 
 ## Diet
 

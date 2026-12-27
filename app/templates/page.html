@@ -3,7 +3,7 @@
 <p class="soft"><a href="/learn">Learn</a>{% if kind in ('mixes', 'cuisines', 'methods') %} › <a href="/learn?kind={{ kind }}">{{ kind|capitalize }}</a>{% endif %}</p>
 <h1 class="first">{{ title }}</h1>
 {% if url %}<p class="soft">From {{ out(url, url) }}</p>{% endif %}
-{% if cook %}<p><a class="btn main" href="{{ cook }}">Cook something {{ title }}</a></p>{% endif %}
+{% if cook %}<p><a class="btn main" href="{{ cook }}">Find a dish: {{ title }}</a></p>{% endif %}
 {% if faces_of %}<div class="strip">{% for i in faces_of %}{{ tile(i) }}{% endfor %}</div>{% endif %}
 {% if lead %}<div class="text">{{ lead|markdown }}</div><p class="proof"><a href="/read/{{ article }}">Read the whole article</a></p>{% endif %}
 {% for x in lessons %}<aside class="lesson"><b>{{ x.title }}</b><br>{{ x.do }} <span class="soft">{{ x.why }} <a href="/read/{{ x.source }}">Where we read this</a></span></aside>{% endfor %}

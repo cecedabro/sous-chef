@@ -37,7 +37,8 @@ const beep = () => { try { const a = ringing ||= new AudioContext(); [0, .35, .7
 const shelf = make('div', '', 'timers'); document.body.append(shelf);
 const left = end => { const s = Math.max(0, Math.round((end - Date.now()) / 1000)); return s ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` : 'Time is up' };
 const here = $('h1')?.textContent || '';
-function tick() { const all = recall('timers', []);
+function tick() { const all = recall('timers', []).filter(t => Date.now() - t.end < 30 * 60000);   // a bell nobody answered goes away after half an hour
+
   document.body.classList.toggle('has-timers', all.length > 0);
   shelf.replaceChildren(...all.map(t => { const a = make('a', `${left(t.end)}  ${t.name}`, t.end <= Date.now() ? 'done' : ''); a.href = t.page; const x = make('button', '×'); x.setAttribute('aria-label', 'Stop this timer');
     x.onclick = e => { e.preventDefault(); store('timers', recall('timers', []).filter(o => o.id !== t.id)); tick() }; a.append(x);

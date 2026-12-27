@@ -6,6 +6,10 @@
 
 Species of legume plant. Latin: *Cicer arietinum*. [Wikipedia](https://en.wikipedia.org/wiki/Chickpea) · [Nederlands](https://nl.wikipedia.org/wiki/Kikkererwt) · [Wikidata Q81375](https://www.wikidata.org/wiki/Q81375)
 
+## What it weighs
+
+can drained: about 253 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained solids").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

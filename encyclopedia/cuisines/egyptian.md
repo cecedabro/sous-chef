@@ -4,29 +4,29 @@ Counted in our own 26 open recipes, so this shows what those cooks do, not a who
 
 ## Spices and herbs that stand out
 
-- [mint](../ingredients/mint.md): in 5 recipes, 11.0 times as often as in all recipes
-- [coriander seed](../ingredients/coriander-seed.md): in 11 recipes, 10.2 times as often as in all recipes
-- [cumin](../ingredients/cumin.md): in 17 recipes, 9.3 times as often as in all recipes
-- [paprika](../ingredients/paprika.md): in 9 recipes, 6.1 times as often as in all recipes
-- [parsley](../ingredients/parsley.md): in 11 recipes, 5.1 times as often as in all recipes
-- [cinnamon](../ingredients/cinnamon.md): in 9 recipes, 4.2 times as often as in all recipes
-- [cilantro](../ingredients/cilantro.md): in 5 recipes, 3.2 times as often as in all recipes
+- [mint](../ingredients/mint.md): in 5 recipes, 11 times as often as in all recipes
+- [coriander seed](../ingredients/coriander-seed.md): in 11 recipes, 10 times as often as in all recipes
+- [cumin](../ingredients/cumin.md): in 17 recipes, 9 times as often as in all recipes
+- [paprika](../ingredients/paprika.md): in 9 recipes, 6 times as often as in all recipes
+- [parsley](../ingredients/parsley.md): in 11 recipes, 5 times as often as in all recipes
+- [cinnamon](../ingredients/cinnamon.md): in 9 recipes, 4 times as often as in all recipes
+- [cilantro](../ingredients/cilantro.md): in 5 recipes, 3 times as often as in all recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md): in 4 recipes, 2.5 times as often as in all recipes
 - [black pepper](../ingredients/black-pepper.md): in 17 recipes, 2.1 times as often as in all recipes
 - [vanilla extract](../ingredients/vanilla-extract.md): in 3 recipes, 1.6 times as often as in all recipes
 
 ## Other ingredients that stand out
 
-- [lamb](../ingredients/lamb.md): in 5 recipes, 41.6 times as often as in all recipes
-- [pistachio](../ingredients/pistachio.md): in 4 recipes, 31.4 times as often as in all recipes
-- [vegetable stock](../ingredients/vegetable-stock.md): in 5 recipes, 12.6 times as often as in all recipes
-- [almond](../ingredients/almond.md): in 4 recipes, 10.3 times as often as in all recipes
-- [rice](../ingredients/rice.md): in 9 recipes, 8.7 times as often as in all recipes
-- [ground beef](../ingredients/ground-beef.md): in 4 recipes, 6.9 times as often as in all recipes
-- [canned tomato](../ingredients/canned-tomato.md): in 4 recipes, 6.1 times as often as in all recipes
-- [lemon juice](../ingredients/lemon-juice.md): in 11 recipes, 5.6 times as often as in all recipes
-- [tomato paste](../ingredients/tomato-paste.md): in 4 recipes, 4.2 times as often as in all recipes
-- [olive oil](../ingredients/olive-oil.md): in 16 recipes, 3.9 times as often as in all recipes
+- [lamb](../ingredients/lamb.md): in 5 recipes, 42 times as often as in all recipes
+- [pistachio](../ingredients/pistachio.md): in 4 recipes, 31 times as often as in all recipes
+- [vegetable stock](../ingredients/vegetable-stock.md): in 5 recipes, 13 times as often as in all recipes
+- [almond](../ingredients/almond.md): in 4 recipes, 10 times as often as in all recipes
+- [rice](../ingredients/rice.md): in 9 recipes, 9 times as often as in all recipes
+- [ground beef](../ingredients/ground-beef.md): in 4 recipes, 7 times as often as in all recipes
+- [canned tomato](../ingredients/canned-tomato.md): in 4 recipes, 6 times as often as in all recipes
+- [lemon juice](../ingredients/lemon-juice.md): in 11 recipes, 6 times as often as in all recipes
+- [tomato paste](../ingredients/tomato-paste.md): in 4 recipes, 4 times as often as in all recipes
+- [olive oil](../ingredients/olive-oil.md): in 16 recipes, 4 times as often as in all recipes
 - [garlic](../ingredients/garlic.md): in 15 recipes, 2.8 times as often as in all recipes
 - [onion](../ingredients/onion.md): in 12 recipes, 1.9 times as often as in all recipes
 

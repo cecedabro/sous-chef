@@ -7,7 +7,7 @@ import re
 from fastapi import HTTPException, Request
 
 from engine.dossier import dossier
-from engine.encyclopedia import first_part
+from engine.ingredient_page import first_part
 from engine.matching import key
 from .. import goals
 from ..context import ROOT
@@ -104,8 +104,9 @@ def add(app, c):
         article = {'mixes': c.mixes[name].file if kind == 'mixes' else '', 'cuisines': f'catalogue/cuisines/{name}.md', 'methods': METHOD_ARTICLE.get(name, f'catalogue/techniques/{name}ing.md')}[kind]
         lead = first_part(body_of((ROOT/article).read_text(encoding='utf-8')), 500) if (ROOT/article).is_file() else ''
         lessons = [x for x in LESSONS.values() if kind == 'methods' and any(re.search(x['step'], w) for w in c.methods.all[name]['words']) and x['step'] != '.']
+        odd = lambda r: sum(len(k.used_in[i]) < 40 for i in k.recipes[r]) // 2 + len(re.findall('(?i)condiment|sauce|snout|paste', k.titles[r]))      # things you do not find in every shop
         some = {'cuisines': lambda: k.cuisines[name], 'methods': lambda: [r for r in k.recipes if name in k.recipe_methods.get(r, ())], 'mixes': lambda: [r for r in k.recipes if c.mixes[name].title.lower() in k.titles[r].lower()]}[kind]()
-        dishes = [r for r in sorted(some, key=lambda r: (c.finder.info[r]['quality'], len(k.recipes[r]), r)) if kind == 'mixes' or (c.finder.meal[r] == 'dinner' and 5 <= len(k.recipes[r]) <= 12)][:6]
+        dishes = [r for r in sorted(some, key=lambda r: (c.finder.info[r]['quality'], odd(r), len(k.recipes[r]), r)) if kind == 'mixes' or (c.finder.meal[r] == 'dinner' and 5 <= len(k.recipes[r]) <= 12)][:6]
         faces = list(c.mixes[name].items)[:8] if kind == 'mixes' else [i for _, i, _ in book.signature(name, n=8)] if kind == 'cuisines' else []
         return c.show(request, 'page', title=title[2:], body=c.markdown(body), kind=kind, lead=lead, article=article, lessons=lessons, dishes=dishes, faces_of=faces, cook=f'/cook?cuisine={name}' if kind == 'cuisines' else None)
 

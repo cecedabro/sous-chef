@@ -8,7 +8,7 @@ A peach of a variety with smooth, thin, brightly colored skin and rich firm fles
 
 ## What it weighs
 
-piece: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Nectarine, raw").
+piece: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Nectarine, raw"); piece small: about 129 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Nectarines, raw"); piece medium: about 142 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Nectarines, raw"); piece large: about 156 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Nectarines, raw").
 
 ## Diet
 

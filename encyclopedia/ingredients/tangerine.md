@@ -6,6 +6,10 @@
 
 Citrus species with orange-colored fruit. Latin: *Citrus ×tangerina*. [Wikipedia](https://en.wikipedia.org/wiki/Tangerine) · [Wikidata Q516494](https://www.wikidata.org/wiki/Q516494)
 
+## What it weighs
+
+piece small: about 76 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tangerines, (mandarin oranges), raw"); piece medium: about 88 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tangerines, (mandarin oranges), raw"); piece large: about 120 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tangerines, (mandarin oranges), raw").
+
 ## Diet
 
 vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.

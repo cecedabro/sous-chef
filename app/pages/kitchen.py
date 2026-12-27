@@ -82,6 +82,9 @@ def add(app, c):
         done, unknown = list(dict.fromkeys(k.names[i] for _, i in found if i)), [n for n, i in found if not i]
         word = {'have': 'in your kitchen', 'low': 'running low', 'gone': 'gone'}[level]
         said = f"{', '.join(done[:6])}{' and more' if len(done) > 6 else ''}: {word}. " if done else ''
+        if done and not kitchen.get('told_amounts', False) and re.search(r'\d', name):
+            said += 'The app keeps what you have, not how much. '
+            kitchen.set('told_amounts', True)
         return c.go(back, (said + c.unknown(unknown)).strip(), batch, ', '.join(unknown)[:200])
 
     @app.post('/undo')

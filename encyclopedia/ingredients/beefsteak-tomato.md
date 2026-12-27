@@ -8,7 +8,7 @@ Vegetable. [Wikipedia](https://en.wikipedia.org/wiki/Beefsteak_tomato) · [Wikid
 
 ## What it weighs
 
-piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato, imported, raw"); slice: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato, imported, raw"); decilitre chopped: about 76.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomatoes, red, ripe, raw, year round average").
+piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato, imported, raw"); slice: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato, imported, raw"); decilitre chopped: about 76.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomatoes, red, ripe, raw, year round average"); slice medium: about 20 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomatoes, red, ripe, raw, year round average").
 
 ## Nutrition per 100 g
 

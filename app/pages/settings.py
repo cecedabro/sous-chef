@@ -11,7 +11,7 @@ def add(app, c):
 
     @app.get('/me')
     def me(request: Request):
-        return c.show(request, 'me', sample={look: c.pictures.url('lemon', look) for look in LOOKS}, allergens=c.all_allergens, mine=c.mine, weak=kitchen.get('vulnerable', False), people=kitchen.get('people', 0), learned=[(LESSONS[x], *kept) for x, kept in kitchen.learned().items() if x in LESSONS], lessons=len(LESSONS), no=kitchen.get('not_for_me', {}), kinds=nudges.KINDS,
+        return c.show(request, 'me', sample={look: c.pictures.url('lemon', look) for look in LOOKS}, allergens=c.all_allergens, mine=c.mine, weak=kitchen.get('vulnerable', False), no_meat=kitchen.get('no_meat', False), people=kitchen.get('people', 0), learned=[(LESSONS[x], *kept) for x, kept in kitchen.learned().items() if x in LESSONS], lessons=len(LESSONS), no=kitchen.get('not_for_me', {}), kinds=nudges.KINDS,
                       references=goals.REFERENCES, reference=kitchen.get('reference', 'label'))
 
     @app.post('/me')
@@ -19,6 +19,7 @@ def add(app, c):
         form = await request.form()
         kitchen.set('allergies', [a for a in form.getlist('allergy') if a in c.all_allergens])
         kitchen.set('vulnerable', bool(form.get('vulnerable')))
+        kitchen.set('no_meat', bool(form.get('no_meat')))
         if (form.get('people') or '0').isdecimal() and int(form.get('people') or 0) <= 30:
             kitchen.set('people', int(form.get('people') or 0))
         if form.get('look') in LOOKS:

@@ -8,7 +8,7 @@ Type of bell pepper. [Wikidata Q67865843](https://www.wikidata.org/wiki/Q6786584
 
 ## What it weighs
 
-decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); decilitre sliced: about 38.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); piece small: about 74 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw").
+decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); decilitre sliced: about 38.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); piece large: about 164 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); piece medium: about 119 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw"); piece small: about 74 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, green, raw").
 
 ## Diet
 

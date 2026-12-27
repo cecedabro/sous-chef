@@ -8,7 +8,7 @@ Fruit of Averrhoa carambola. [Wikipedia](https://en.wikipedia.org/wiki/Carambola
 
 ## What it weighs
 
-piece: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Carambola, raw"); decilitre cubes: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carambola, (starfruit), raw"); decilitre sliced: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carambola, (starfruit), raw").
+piece: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Carambola, raw"); decilitre cubes: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carambola, (starfruit), raw"); decilitre sliced: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carambola, (starfruit), raw"); piece large: about 124 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carambola, (starfruit), raw"); piece medium: about 91 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carambola, (starfruit), raw"); piece small: about 70 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Carambola, (starfruit), raw").
 
 ## Diet
 

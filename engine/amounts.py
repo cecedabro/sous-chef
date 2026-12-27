@@ -48,6 +48,9 @@ def grams(k, ingredient, line):
         unit = part[1] if part[1] in THINGS else 'leaf' if part[1] == 'leaves' else part[1].rstrip('s')
         if THINGS.get(unit) not in known: return None
         g, food = known[THINGS[unit]]; return Weight(n * g, f'{n:g} {part[1]}; one is {g:g} g ({food})')
+    if unit in ('can', 'tin') and (tin := known.get('can drained') or known.get('can')):
+        g, food = tin; return Weight(n * g, f'{n:g} {first[9]}; one is {g:g} g ({food})')
+    if 'piece' not in known and 'piece medium' in known: known['piece'] = known['piece medium']
     if 'piece' in known and not re.match(r'(?:can|tin|pack|package|packet|bag|box|jar|bottle|bunch|handful|head|stick|pinch|dash|sprig|piece|inch|cm|strip|cube|part|drop|glass|bowl|scoop|block|sheet|bulb|knob|spoon|ladle|envelope|container|carton)', unit):
         g, food = known['piece']; return Weight(n * g, f'{n:g} of about {g:g} g ({food})')
     return None

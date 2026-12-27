@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-decilitre diced: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Potatoes, flesh and skin, raw").
+decilitre diced: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Potatoes, flesh and skin, raw"); piece large: about 369 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Potatoes, flesh and skin, raw"); piece medium: about 213 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Potatoes, flesh and skin, raw"); piece small: about 170 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Potatoes, flesh and skin, raw").
 
 ## Safety
 

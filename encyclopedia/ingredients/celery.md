@@ -8,7 +8,7 @@ Common edible part of the celery plant. [Wikipedia](https://en.wikipedia.org/wik
 
 ## What it weighs
 
-decilitre chopped: about 42.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Celery, raw"); decilitre: about 50.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Celery, raw").
+decilitre chopped: about 42.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Celery, raw"); decilitre: about 50.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Celery, raw"); stalk large: about 64 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Celery, raw"); stalk medium: about 40 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Celery, raw"); stalk small: about 17 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Celery, raw").
 
 ## Diet
 

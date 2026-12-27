@@ -18,6 +18,7 @@ EASY = re.compile(r'-(?:juice|zest|crumbs?|paste|yolk|white)$|^(?:ground|grated|
 QUALITY = {'A': 0, 'B': 1, 'C': 2}                      # how well we could read the recipe
 MEALS = yaml.safe_load((ROOT/'knowledge/meals.yaml').read_text(encoding='utf-8'))
 NOISE = set(MEALS['words that say nothing'])
+HOT_OIL = re.compile(r'(?i)\bheat (?:the |some )?(?:\w+ )?oil\b|\boil .{0,30}(?:skillet|frying pan|deep)')
 EITHER = re.compile(r'\b(?:or|of)\b', re.I)             # "kip of zalm"
 
 
@@ -181,14 +182,15 @@ class Finder:
         info = self.info[recipe]
         intro, steps = read_recipe((DB.parent.parent/'catalogue'/info['file']).read_text(encoding='utf-8'))
         lines = [(l, amounts.grams(self.k, l.options[0], l.text) if l.sure and l.options else None) for l in self.lines[recipe]]
-        frying = [l.text for l, w in lines if self.stays_in_the_pan(recipe, l, w)]
+        in_the_pan = any(HOT_OIL.search(s) for _, s in steps)
+        frying = [l.text for l, w in lines if self.stays_in_the_pan(recipe, l, w, in_the_pan)]
         return {**info, 'intro': intro, 'steps': steps, 'lines': [(l, None if l.text in frying else w) for l, w in lines], 'frying': frying}
 
-    def stays_in_the_pan(self, recipe, line, weight):
+    def stays_in_the_pan(self, recipe, line, weight, in_the_pan=False):
         """Oil to fry in: most of it is not eaten, so it does not count"""
         if not (line.sure and line.options and self.k.group[line.options[0]] == 'oil and fat'):
             return False
-        return bool(re.search(r'(?i)\bfor (?:deep[- ]|shallow[- ])?(?:fat )?frying|to fry|deep[- ]fry', line.text)) or bool(weight and weight.grams >= 200 and 'fry' in self.k.recipe_methods.get(recipe, ()))
+        return bool(re.search(r'(?i)\bfor (?:deep[- ]|shallow[- ])?(?:fat )?frying|to fry|deep[- ]fry', line.text)) or bool(weight and weight.grams >= 200 and (in_the_pan or 'fry' in self.k.recipe_methods.get(recipe, ())))
 
 
 ALLERGEN_WORDS = {'peanut', 'groundnut', 'satay', 'nut', 'almond', 'walnut', 'cashew', 'hazelnut', 'pistachio', 'egg', 'fish', 'shrimp', 'prawn', 'crab', 'lobster', 'milk', 'cheese', 'butter', 'cream', 'yogurt',
@@ -235,9 +237,20 @@ def servings(text):
     return int(m[1]) or None if m else None
 
 
+WORDS_FOR = {'one': '1', 'an': '1', 'a': '1', 'two': '2', 'three': '3', 'four': '4', 'five': '5', 'six': '6', 'eight': '8', 'ten': '10', 'fifteen': '15', 'twenty': '20', 'thirty': '30'}
+
+
+def in_digits(text):
+    """'for one hour' -> 'for 1 hour', 'half an hour' -> '30 minutes'"""
+    text = re.sub(r'(?i)\b(?:about )?half an? hour\b|\ba half[- ]hour\b', '30 minutes', text)
+    text = re.sub(r'(?i)\b(one|an|two) (?:and a half hours?|hours? and a half)\b', lambda m: {'two': '150'}.get(m[1].lower(), '90') + ' minutes', text)
+    return re.sub(rf'(?i)\b({"|".join(WORDS_FOR)})(?: more| full| additional)? (minutes?|hours?)\b', lambda m: f'{WORDS_FOR[m[1].lower()]} {m[2]}', text)
+
+
 def minutes(text):
     """'bake for 25–30 minutes' -> 25, for the timer. None when the time depends on something: "20 minutes per 450 g"."""
-    m = re.search(r'(?<![\d./])(\d+(?:\.\d+)?)(½)?(?:\s*(?:-|–|to)\s*\d+(?:\.\d+)?½?)?\s*(minutes?|mins?|hours?|hrs?)\b(?!\s*(?:per|for each|for every|a pound|a side|on each|each|/))', text)
+    text = in_digits(text)
+    m = re.search(r'(?<![\d./])(\d+(?:\.\d+)?)(½)?(?:\s*(?:-|–|to)\s*\d+(?:\.\d+)?½?)?\s*(minutes?|mins?|hours?|hrs?)\b(?!\s*(?:per|for each|for every|a pound|a side|on each|each|before|/))', text)
     if not m or re.search(r'\b(?:minutes?|mins?|hours?|hrs?)\s*(?:per|for each|for every|a pound|/)', text):
         return None
     return (float(m[1]) + (.5 if m[2] else 0)) * (60 if m[3].startswith('h') else 1)

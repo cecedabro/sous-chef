@@ -32,13 +32,13 @@ lessons:
     {title: "The brown bits in the pan are sauce", step: '\b(brown|sear|sauté|saute)', needs: [group:meat],
      do: "Take the meat out, add a splash of stock, wine or water and scrape the bottom loose.", why: "What sticks to the pan is full of taste. The French call it fond.", source: catalogue/techniques/sauteing.md}
   herbs-last:
-    {title: "Fresh herbs go in last", step: '\b(parsley|cilantro|coriander leaves|basil|dill|chives|mint|tarragon|lemon juice|lime juice)', needs: [group:herb, lemon-juice, lime-juice, lemon, lime],
+    {title: "Fresh herbs go in last", step: '\b(parsley|cilantro|coriander leaves|basil|dill|chives|mint|tarragon)', not: 'dried|blend|marinat', needs: [group:herb],
      do: "Keep a part apart and add it when the heat is off.", why: "Their smell is fragile and disappears in the heat.", source: docs/01-what-makes-a-great-cook.md, rule: R16}
   searing:
     {title: "Searing gives taste, it does not lock in juice", step: '\b(sear|brown)', needs: [group:meat],
      do: "Look for a deep brown colour, not for a sealed outside.", why: "The brown crust is flavour. The juices do not stay in better because of it.", source: docs/01-what-makes-a-great-cook.md, rule: Myths}
   crunch:
-    {title: "Something crisp next to something soft", step: '\b(serve|garnish|sprinkle|top with)', needs: [group:meat, group:fish, group:vegetable, chickpea, lentil, bean, rice, pasta],
+    {title: "Something crisp next to something soft", step: '\b(garnish|top (?:it |them )?with|sprinkle .* (?:nuts|seeds|crumbs|croutons|onions))', not: 'salt|bake|oven|grill', needs: [group:meat, group:fish, group:vegetable, chickpea, lentil, bean, rice, pasta],
      do: "Add nuts, seeds, toasted crumbs or raw vegetables on the plate, not in the pan.", why: "A crisp part was one of the things that successful dishes of Dutch chefs had in common. It goes soft when it waits.", source: docs/01-what-makes-a-great-cook.md, rule: "R19, R20"}
   dry-and-hot:
     {title: "Dry food browns better", step: '\b(brown|sear|fry|sauté|saute)', needs: [group:meat, group:fish, tofu, mushroom],
@@ -50,5 +50,5 @@ lessons:
     {title: "Too heavy? Add something fresh", step: '\b(cream|cheese|butter|coconut milk)', needs: [cream, coconut-milk, cheese, butter, bacon],
      do: "Taste at the end, and put something sour, bitter or crisp beside it.", why: "It makes a rich dish lighter without taking anything out.", source: docs/01-what-makes-a-great-cook.md, rule: R15}
   flat:
-    {title: "Tastes flat? Salt first, then sour", step: '\b(season|taste|serve)', needs: [group:meat, group:fish, group:vegetable, chickpea, lentil, bean, rice, pasta],
+    {title: "Tastes flat? Salt first, then sour", step: '\b(season (?:it |them )?(?:to|with)|taste (?:and|for)|to taste)', not: 'marinat|raw', needs: [],
      do: "Taste. Add a little salt and taste again. Still flat? A few drops of lemon or vinegar.", why: "Small steps can still be changed, and sour does something that more salt cannot.", source: docs/01-what-makes-a-great-cook.md, rule: "R9, R10"}

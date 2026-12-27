@@ -8,7 +8,7 @@
 |---|---|---|
 | ingredients | 1,727 |  |
 | with a nutrition profile of their own | 1,212 | 70% |
-| with a weight for a piece or a spoon | 521 | 30% |
+| with a weight for a piece or a spoon | 525 | 30% |
 | with a number in Wikidata | 1,311 | 76% |
 | with numbers in other databases | 770 | 45% |
 | with a page in the open cookbook | 366 | 21% |
@@ -19,7 +19,7 @@
 | with a measured taste | 134 | 8% |
 | with vegan or vegetarian known | 1,207 | 70% |
 | recipes | 3,699 |  |
-| claims with a source | 12,786 |  |
+| claims with a source | 12,843 |  |
 
 Of the 32,194 ingredient lines in the recipes we understand 88% with confidence.
 

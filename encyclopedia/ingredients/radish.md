@@ -8,7 +8,7 @@ Species of plant. Latin: *Raphanus sativus*. [Wikipedia](https://en.wikipedia.or
 
 ## What it weighs
 
-piece: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Radish, Norwegian, raw"); slice: about 1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Radishes, raw"); piece small: about 2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Radishes, raw").
+piece: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Radish, Norwegian, raw"); piece large: about 9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Radishes, raw"); piece medium: about 4.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Radishes, raw"); slice: about 1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Radishes, raw"); piece small: about 2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Radishes, raw").
 
 ## Diet
 

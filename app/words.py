@@ -7,6 +7,8 @@ from engine.matching import key
 AMOUNT = re.compile(r'''^\s*(?:(?:\d+(?:[.,/]\d+)?\s*[½¼¾]?|[½¼¾]|half|halve|een|a|an|wat|some|few|paar)\s+|\d+(?=\s*[a-z]))*
                         (?:(?:g|gr|gram|grams|kg|kilo|ml|cl|dl|l|liter|litre|el|tl|x|stuks?|pak(?:jes?|ken)?|zak(?:jes?|ken)?|blik(?:jes?|ken)?|pot(?:jes?|ten)?|fles(?:jes?|sen)?|bos(?:jes?)?|teen|tenen|pack(?:s|et)?|cans?|tins?|jars?|bottles?|bunch|bags?)\b\s*)?(?:of\s+|a\s+|an\s+|een\s+)?''', re.I | re.X)
 
+DETAIL = re.compile(r'(?i)\b(?:volkoren|magere|halfvolle|volle|diepvries|bevroren|biologische?|verse?|gesneden|restje|restant|gekookte|gewone|frozen|leftover|fresh|organic)\b')      # only when the whole name is not known
+
 
 def singles(word):
     """What a Dutch plural or small form can come from: uien -> ui, tomaatjes -> tomaat, boontjes -> boon"""
@@ -34,9 +36,10 @@ class Words:
 
     def find(self, text):
         """-> the ingredient, or None"""
-        if text in self.k.names:
+        if text in self.k.names and (key(text), 'nl') not in self.k.aliases:             # paprika: the vegetable in Dutch, the powder in English
             return text
-        for t in dict.fromkeys((text, AMOUNT.sub('', text, count=1))):
+        plain = AMOUNT.sub('', text, count=1)
+        for t in dict.fromkeys((text, plain, DETAIL.sub('', plain).strip())):
             hit = self._known(key(t))
             if hit:
                 return hit

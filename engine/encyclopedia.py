@@ -91,7 +91,7 @@ class Encyclopedia:
             if some := self.signature(c, group):
                 out += ['', f'## {title} that stand out', '']
                 for times, i, n in some:
-                    out.append(f'- {self.ing(i)}: in {n} recipes, ' + ('and in no other cuisine we have' if n == len(k.used_in[i]) else f'{times:.1f} times as often as in all recipes'))
+                    out.append(f'- {self.ing(i)}: in {n} recipes, ' + ('and in no other cuisine we have' if n == len(k.used_in[i]) else (f'{times:.0f} times' if times >= 3 else f'{times:.1f} times') + ' as often as in all recipes'))
         if threes := self.groups_of_three(here):
             out += ['', '## Flavours that return in threes', '', *(f"- {' + '.join(self.ing(x) for x in three)}: {n} recipes" for three, n in threes)]
         heated = self.count_methods(here, only_heat=True)

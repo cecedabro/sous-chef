@@ -21,7 +21,8 @@ def add(app, c):
                 dish = next(((h, food) for h in hits if c.tonight.is_dinner(h.id)), None)
                 if dish:
                     break
-        return c.show(request, 'week', wants=wants, dish=dish, learned=len(kitchen.learned()), w=w, plate=goals.plate(k, kitchen), meals=kitchen.meals(28), enough=nudges.ENOUGH, recipes=c.finder.info,
+        plate = goals.plate(k, kitchen)
+        return c.show(request, 'week', judged=goals.judged(w), few=goals.few(plate, w), wants=wants, dish=dish, learned=len(kitchen.learned()), w=w, plate=plate, meals=kitchen.meals(28), enough=nudges.ENOUGH, recipes=c.finder.info,
                       low=[(r, goals.rich_in(k, r['id'], 5, kitchen.stock(), c.finder.avoid(kitchen))) for r in low], reference=goals.reference(kitchen), guidelines=goals.GUIDELINES)
 
     @app.post('/meal')

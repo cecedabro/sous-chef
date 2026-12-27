@@ -35,8 +35,8 @@ class Safety:
         best = max(special or found, key=need, default=None)
         return (need(best), best) if best else None
 
-    def advice(self, ingredient, vulnerable=False, line='', heat=True):
-        """Every rule about this ingredient as [(what to do, sources)], for a page. line: the words of the recipe, "2 tins of beans"."""
+    def advice(self, ingredient, vulnerable=False, line='', heat=True, raw=True):
+        """Every rule about this ingredient as [(what to do, sources)], for a page. line: the words of the recipe, "2 tins of beans". raw: may it be eaten raw here?"""
         out, name, tinned = [], self.k.names[ingredient], bool(re.search(r'(?i)\b(?:tins?|cans?|canned|tinned|jars?|cooked)\b', line)) or 'canned' in ingredient
         if ingredient in self.rules['no_rule_yet']: out.append((f'{name}: there is a risk, but we found no official rule yet. Look it up before you use it', ()))
         core = self.core_temperature(ingredient, vulnerable) if heat else None
@@ -45,7 +45,7 @@ class Safety:
         for r in self.find('needs_heat', ingredient): out.append((f"{name}: {r['text'][0].lower()}{r['text'][1:]}", self.cite(r)))
         for r in self.find('warn', ingredient): out.append((f"{name}: {r['text'][0].lower()}{r['text'][1:]}", self.cite(r)))
         if not tinned:
-            for r in self.find('raw_fish', ingredient):
+            for r in self.find('raw_fish', ingredient) if raw else ():
                 if ingredient not in self.rules['follow_the_label']: out.append((f"{name}, if you eat it raw or half raw: freeze it first, {r['freeze']}", self.cite(r)))
             for r in self.find('boil_dried', ingredient): out.append((f"{'' if re.search(r'(?i)dr(?:y|ied)', line) else 'if they are '}dried {name}: soak {r['soak_hours']} hours, new water, boil {r['boil_minutes']} minutes", self.cite(r)))
         for r in self.find('look_alike', ingredient): out.append((f"{name}, picked yourself: it is mistaken for {r['danger']}. {r.get('tell', '')}".strip(), self.cite(r)))

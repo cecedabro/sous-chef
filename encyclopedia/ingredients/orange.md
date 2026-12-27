@@ -8,7 +8,7 @@ Citrus fruit of the orange tree. [Wikipedia](https://en.wikipedia.org/wiki/Orang
 
 ## What it weighs
 
-piece: about 195 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Orange, raw").
+piece: about 195 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Orange, raw"); piece large: about 184 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Oranges, raw, all commercial varieties"); piece small: about 96 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Oranges, raw, all commercial varieties").
 
 ## Diet
 

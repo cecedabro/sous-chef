@@ -25,7 +25,9 @@
 
 {% if care %}<h2>Safety</h2><ul class="lines">{% for t, why in care.items() %}<li><span>{{ t }}<br><span class="soft">{{ why|cite }}</span></span></li>{% endfor %}</ul>{% endif %}
 
-{% if food %}
+{% if food and heavy %}
+<h2>Nutrition</h2><p>We do not know how much {{ heavy|join(', ') }} is in it, so a total would be far too low.</p>
+{% elif food %}
 <h2>Nutrition{{ ' per person' if sv else ' of the whole dish' }}</h2>
 <table class="facts">{% for n, v in food %}<tr><td>{{ k.nutrients[n][0] }}</td><td class="n">{{ (v[1] / sv if sv else v[1] * x)|number }} {{ v[2] }}</td></tr>{% endfor %}</table>
 <p class="soft">Counts {{ counted }} of {{ total }} ingredient lines, raw weights. {% if p.frying %}The oil to fry in is not counted: most of it stays in the pan. {% endif %}{{ 'The rest has no amount or weight we know, so the real numbers are higher.' if counted < total }}</p>
