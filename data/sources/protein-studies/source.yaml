@@ -1,0 +1,19 @@
+id: protein-studies
+name: "Two studies on protein and training"
+makers: "Morton and others (2018); International Society of Sports Nutrition (2017)"
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/
+licence: "CC BY-NC 4.0 (Morton) and CC BY 4.0 (ISSN)"
+licence_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+retrieved: 2026-12-27
+kind: written
+gives: "How much protein still helps when you train for strength"
+limits: >
+  Research, not official advice. Some authors had money from companies that sell protein or dairy.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: in git               # Our own copy, so that the proof stays when the page changes or goes.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: morton-2018.xml, proves: [morton-2018], url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5867436"}
+  - {file: issn-2017.xml, proves: [issn-2017], url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5477153"}
+files:
+  morton-2018.xml: 274c6c8e76a08167da220cb9f7d99625101f4604051eec3e530bfe29bb00407f
+  issn-2017.xml: 10dc60a920dcaf1c1f85508eea9fdaeebfd53fc52911565fde9c0ce84b40b03d

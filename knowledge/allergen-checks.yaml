@@ -1,0 +1,67 @@
+# Our allergen draft next to official sources, the most used ingredients first. Read on 2026-12-27. Checked by AI in the sources, NOT by a person.
+# It decides nothing about an allergy: the app never says "free from". The allergens themselves are in data/ingredients.txt (! and ?).
+sources:
+  eu-allergens: {at: "Annex II", says: "The 14 that must be on a label, and everything made of them"}
+  fsa-2014: {who: Food Standards Agency (UK), title: "14 allergens, coming to a food label near you", date: 2014, at: "the text at each allergen", url: "https://www.hertsmere.gov.uk/asset-library/Documents/04-Environment-Refuse-Recycling/Environmental-Health/Food-Hygiene/14-Allergens.poster.pdf",
+             note: "Gone from the site of the agency itself; this is the copy of a council. Older than today, so only used to add a warning, never to take one away"}
+  efsa-allergens: {who: EFSA, title: "Food allergens (Safe2Eat)", at: "the list", url: "https://www.efsa.europa.eu/en/safe2eat/food-allergens"}
+  vc-allergens: {who: Voedingscentrum, title: Allergenen, at: "Voedselallergenen", url: "https://www.voedingscentrum.nl/encyclopedie/allergenen.aspx"}
+  vc-soy: {who: Voedingscentrum, title: Soja, at: "first part", url: "https://www.voedingscentrum.nl/encyclopedie/soja.aspx"}
+  vc-grains: {at: "Wat zijn graanproducten?"}
+
+# One food, and that food is not one of the 14 in the law. Say "not on the EU list", never "free from": a packet can still have a warning.
+not_on_the_list: [salt, black-pepper, onion, water, sugar, garlic, olive-oil, tomato, parsley, cinnamon, potato, cumin, carrot, cilantro, paprika, cayenne-pepper, brown-sugar, ginger, rice, bay-leaf, nutmeg, thyme,
+  chili-pepper, chicken, lemon, coriander-seed, spring-onion, honey, turmeric, cloves, beef, oregano, baking-soda, basil, ground-beef, mushroom, rosemary, green-bell-pepper, garlic-powder, cornstarch, apple, red-bell-pepper,
+  bell-pepper, chicken-breast, green-chili-pepper, lemon-zest, chile-powder, shallot, leek, corn, cardamom, caster-sugar, dry-yeast, mint, banana, cucumber, ground-ginger, palm-oil, pea, spinach]
+
+# It is the allergen, or cannot be made without it
+contains:
+  butter: {milk: [eu-allergens, fsa-2014]}
+  flour: {gluten: [eu-allergens, fsa-2014]}
+  egg: {egg: [eu-allergens]}
+  egg-yolk: {egg: [eu-allergens]}
+  egg-white: {egg: [eu-allergens]}
+  milk: {milk: [eu-allergens]}
+  heavy-cream: {milk: [eu-allergens, fsa-2014]}
+  cream: {milk: [eu-allergens, fsa-2014]}
+  sour-cream: {milk: [eu-allergens, fsa-2014]}
+  cheese: {milk: [eu-allergens, fsa-2014]}
+  parmesan: {milk: [eu-allergens, fsa-2014]}
+  cheddar: {milk: [eu-allergens, fsa-2014]}
+  cream-cheese: {milk: [eu-allergens, fsa-2014]}
+  yogurt: {milk: [eu-allergens, fsa-2014]}
+  ghee: {milk: [eu-allergens]}
+  celery: {celery: [eu-allergens, fsa-2014]}
+  fish: {fish: [eu-allergens]}
+
+# Made in a factory: it differs per brand, so always "check the label". The allergens are what we know of, not all there can be.
+# [] = our own draft, no official source found that says it. It stays as a warning.
+check_the_label:
+  stock: {celery: [fsa-2014], gluten: [fsa-2014]}                      # "soups and stock cubes"; "sauces, soups"
+  chicken-stock: {celery: [fsa-2014], gluten: [fsa-2014]}
+  stock-cube: {celery: [fsa-2014], fish: [fsa-2014], gluten: [fsa-2014], milk: [fsa-2014], egg: [], soy: []}
+  bread: {gluten: [eu-allergens, vc-grains], sesame: [fsa-2014], nut: [fsa-2014], mustard: [fsa-2014], lupin: [fsa-2014], milk: [], egg: [], soy: []}
+  breadcrumbs: {gluten: [eu-allergens, fsa-2014], sesame: [fsa-2014], nut: [fsa-2014], mustard: [fsa-2014], lupin: [fsa-2014], milk: [], egg: [], soy: []}      # made of bread
+  pasta: {gluten: [eu-allergens, vc-grains], egg: [fsa-2014], lupin: [fsa-2014]}
+  baking-powder: {gluten: [fsa-2014]}
+  mayonnaise: {egg: [fsa-2014], mustard: [fsa-2014]}
+  mustard: {mustard: [eu-allergens, fsa-2014]}
+  worcestershire-sauce: {fish: [fsa-2014], gluten: [fsa-2014], soy: [fsa-2014]}      # gluten and soy: "sauces"
+  soy-sauce: {soy: [vc-soy, eu-allergens], gluten: []}
+  white-wine: {sulphite: [fsa-2014]}
+  raisin: {sulphite: [fsa-2014]}
+  curry-powder: {mustard: [fsa-2014], celery: []}
+  ketchup: {celery: []}
+  vegetable-oil: {peanut: [eu-allergens], soy: [eu-allergens]}         # fully refined soy oil needs no label (Annex II, 6a); other soy oil does
+  margarine: {milk: [], soy: [eu-allergens]}
+  shortening: {soy: [eu-allergens]}
+  vinegar: {sulphite: [], gluten: [eu-allergens]}                      # gluten: malt vinegar is made of barley
+  apple-cider-vinegar: {}
+  lemon-juice: {sulphite: []}                                          # from a bottle
+  lime-juice: {sulphite: []}
+  bacon: {}                                                            # fsa-2014 names celery, gluten, egg, mustard, soy and sulphite in "some meat products", not bacon by name
+  mixed-meat: {}
+  vanilla-extract: {}
+  powdered-sugar: {}
+  tomato-paste: {}
+  canned-tomato: {}

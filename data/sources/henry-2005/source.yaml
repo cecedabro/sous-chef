@@ -1,0 +1,18 @@
+id: henry-2005
+name: "Henry (2005): resting energy, the formula"
+makers: "C.J.K. Henry, Public Health Nutrition"
+url: https://doi.org/10.1079/PHN2005801
+licence: "Copyright of the publisher"
+licence_url: "https://doi.org/10.1079/PHN2005801"
+retrieved: 2026-12-27
+kind: written
+gives: "The formula behind the energy goal"
+limits: >
+  An average for a group.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: not in git               # Not in git: the maker does not allow sharing it again, or does not say so clearly. The copy is on the Mac of the owner of this repo, in ~/sous-chef-sources/henry-2005/.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: henry-2005.pdf, proves: [henry-2005], url: "https://doi.org/10.1079/PHN2005801"}
+files: {}
+files_not_in_git:       # SHA-256, to see that it is still the same file
+  henry-2005.pdf: 374be961efc8df2563f5d64d2df99e3725c8b060425d148ed423988584bdf48c

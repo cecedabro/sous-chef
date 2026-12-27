@@ -1,0 +1,29 @@
+id: efsa-advice
+name: "EFSA: what an adult needs, upper limits and food safety"
+makers: "EFSA, the food authority of the EU"
+url: https://www.efsa.europa.eu/
+licence: "Re-use allowed when EFSA is named. The sodium opinion: CC BY-ND 4.0"
+licence_url: "https://www.efsa.europa.eu/en/legalnotice"
+retrieved: 2026-12-27
+kind: written
+gives: "The daily amounts and upper limits behind the goals, and advice on beans, apricot kernels and handling food"
+limits: >
+  For healthy people in general, not personal advice. Three are web pages, without their pictures.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: in git               # Our own copy, so that the proof stays when the page changes or goes.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: dietary-reference-values-2017.pdf, proves: [efsa-drv, reference-intakes], url: "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"}
+  - {file: upper-intake-levels-v11.pdf, proves: [efsa-ul], url: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"}
+  - {file: sodium-2019.xml, proves: [efsa-sodium], url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7009309"}
+  - {file: lectins.html, proves: [efsa-lectins], url: "https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa"}
+  - {file: food-handling.html, proves: [efsa-handling], url: "https://www.efsa.europa.eu/en/safe2eat/proper-food-handling"}
+  - {file: apricot-kernels.html, proves: [efsa-apricot], url: "https://www.efsa.europa.eu/en/press/news/160427"}
+  - {file: food-allergens.html, proves: [efsa-allergens], url: "https://www.efsa.europa.eu/en/safe2eat/food-allergens"}
+files:
+  dietary-reference-values-2017.pdf: 0231c27d944b9d9ec209d9b6c8d42b9a969df6054f0e30ff7e945bb77d532c48
+  upper-intake-levels-v11.pdf: 3d723ca33ef1bb850ac29b159f7a2676ec61379d880bafebc412dde85e35224e
+  sodium-2019.xml: 49f45f4bba46fede3d160a5e82e373712cedab07e4b472a139bdaa80fe5510d5
+  lectins.html: 83106ef6a13d36436fd849a177cf5e0ed566df8e07d39c3d9c92b7d55ec80e25
+  food-handling.html: f53dc80c35ec0d542fafd69774fbb0a8cfd208aeb95985bd16909d1dd1406a37
+  apricot-kernels.html: 592eba1544ab407a16efa334110acd277b98132a12fd4ca9e59a1025f2ec947b
+  food-allergens.html: 4f72e538151da1d3de3ecbd069f848fc8d442329c604fa59f9ba0093195e6f47

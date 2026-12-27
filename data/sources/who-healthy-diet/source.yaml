@@ -1,0 +1,17 @@
+id: who-healthy-diet
+name: "WHO: Healthy diet, fact sheet"
+makers: "World Health Organization"
+url: https://www.who.int/news-room/fact-sheets/detail/healthy-diet
+licence: "CC BY-NC-SA 3.0 IGO"
+licence_url: "https://www.who.int/about/policies/publishing/copyright"
+retrieved: 2026-12-27
+kind: written
+gives: "Advice for the whole world on fruit, vegetables, fat, sugar and salt"
+limits: >
+  General advice. Not for commercial use.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: in git               # Our own copy, so that the proof stays when the page changes or goes.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: healthy-diet.html, proves: [who-diet], url: "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"}
+files:
+  healthy-diet.html: 00b160a645c0553ef32a09ebf249e2120a7ee246b5d7df9f10305610300a29a6

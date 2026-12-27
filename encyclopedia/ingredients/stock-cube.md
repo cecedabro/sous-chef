@@ -9,11 +9,13 @@ Dehydrated broth or stock formed into a small cube. [Wikipedia](https://en.wikip
 ## Diet
 
 - vegan: maybe (our own allergen list and food groups, not checked by a person)
+- vegetarian: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
 - allergen: may contain celery
 - allergen: may contain egg
+- allergen: may contain fish
 - allergen: may contain gluten
 - allergen: may contain milk
 - allergen: may contain soy

@@ -1,0 +1,19 @@
+id: eu-food-law
+name: "EU food law: labels, allergens and parasites in fish"
+makers: "European Union"
+url: https://eur-lex.europa.eu/eli/reg/2011/1169/oj/eng
+licence: "Re-use allowed (Decision 2011/833/EU)"
+licence_url: "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html"
+retrieved: 2026-12-27
+kind: written
+gives: "The 14 allergens that must be on a label (Annex II), the amounts of the food label (Annex XIII and XIV), and the rule to freeze fish that is eaten raw"
+limits: >
+  The texts as published in 2011. Later changes are not in them.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: in git               # Our own copy, so that the proof stays when the page changes or goes.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: regulation-1169-2011.html, proves: [eu-allergens, eu-label, eu-label-vitamins, daily-intake], url: "http://publications.europa.eu/resource/celex/32011R1169"}
+  - {file: regulation-1276-2011.html, proves: [eu-parasites], url: "http://publications.europa.eu/resource/celex/32011R1276"}
+files:
+  regulation-1169-2011.html: 2329a152b08275dce422a0546bfdfcbb84c5153b9c3d6135c5e4da2b686f7425
+  regulation-1276-2011.html: b6661daa99a5f9fa3559423317be415b38781332c23693377b2d913afb7257b1

@@ -1,0 +1,20 @@
+id: rivm-advice
+name: "RIVM: fox tapeworm, and honey for babies"
+makers: "RIVM"
+url: https://www.rivm.nl/
+licence: "Rights with RIVM. Only text from its reports may be used again, not said for web pages"
+licence_url: "https://www.rivm.nl/disclaimer-copyright"
+retrieved: 2026-12-27
+kind: written
+gives: "Safety advice on wild fruit and on honey"
+limits: >
+  Web pages; they can change.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: not in git               # Not in git: the maker does not allow sharing it again, or does not say so clearly. The copy is on the Mac of the owner of this repo, in ~/sous-chef-sources/rivm-advice/.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: rivm-fox-tapeworm.html, proves: [rivm-fox-tapeworm], url: "https://www.rivm.nl/echinokokkose/echinococcus-multilocularis"}
+  - {file: rivm-honey.html, proves: [rivm-honey], url: "https://www.rivm.nl/baby-eet-honing-is-er-risico-op-infantiel-botulisme"}
+files: {}
+files_not_in_git:       # SHA-256, to see that it is still the same file
+  rivm-fox-tapeworm.html: 12f107a86658d396e28ecf8c111ca98beb2083d59abcb09c10799ad32ea92040
+  rivm-honey.html: 2ef8a49d7ecfff0bd0afe014010fe3785f251fb331bfeca3c0ac3bd18bff80e5

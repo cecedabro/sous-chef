@@ -1,0 +1,18 @@
+id: sport-dietitians
+name: "Nutrition and Athletic Performance (2016)"
+makers: "Academy of Nutrition and Dietetics, Dietitians of Canada, American College of Sports Medicine"
+url: https://www.dietitians.ca/
+licence: "Copyright of the makers"
+licence_url: "https://www.dietitians.ca/"
+retrieved: 2026-12-27
+kind: written
+gives: "Protein for people who train a lot"
+limits: >
+  Opinion of experts, not an official norm.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: not in git               # Not in git: the maker does not allow sharing it again, or does not say so clearly. The copy is on the Mac of the owner of this repo, in ~/sous-chef-sources/sport-dietitians/.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: noap-position-paper.pdf, proves: [sport-dietitians-2016], url: "https://www.dietitians.ca/DietitiansOfCanada/media/Documents/Resources/noap-position-paper.pdf?ext=.pdf"}
+files: {}
+files_not_in_git:       # SHA-256, to see that it is still the same file
+  noap-position-paper.pdf: fa0dae8a1ad8ca3b302ba895ccb0ed90cdf365d1e2dfe2245a34a7f5a83caae9

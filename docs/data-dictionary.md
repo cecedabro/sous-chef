@@ -10,7 +10,7 @@ sqlite3 data/knowledge.db "SELECT what, says, source_id, url FROM claim WHERE in
 
 ## source
 
-18 rows. Columns: `id`, `name`, `makers`, `url`, `licence`, `kind`, `gives`, `limits`, `retrieved`, `version`.
+33 rows. Columns: `id`, `name`, `makers`, `url`, `licence`, `kind`, `gives`, `limits`, `retrieved`, `version`.
 
 ## ingredient
 
@@ -44,7 +44,7 @@ What the open cookbook says about choosing, keeping, season and use. Their words
 
 No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "no row" mean "no".
 
-1,058 rows. Columns: `ingredient_id`, `allergen`, `level`, `source_id`, `record`.
+1,088 rows. Columns: `ingredient_id`, `allergen`, `level`, `source_id`, `record`.
 
 ## recipe
 
@@ -170,7 +170,7 @@ What it is, outside our own list. The number links to Wikidata, which links to e
 
 Vegan or vegetarian, by the source. No row = unknown.
 
-2,499 rows. Columns: `ingredient_id`, `diet`, `answer`, `source_id`, `record`.
+2,500 rows. Columns: `ingredient_id`, `diet`, `answer`, `source_id`, `record`.
 
 ## mix
 
@@ -218,5 +218,5 @@ LINEAGE. Every single thing we claim about an ingredient, with who says it and w
 
 ## claim
 
-14,556 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+14,587 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
 

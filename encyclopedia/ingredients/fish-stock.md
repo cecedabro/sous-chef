@@ -20,8 +20,8 @@ decilitre: about 98.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - allergen: may contain celery
 - allergen: may contain crustacean
 - allergen: contains fish
-- allergen: may contain mollusc
 - allergen: may contain gluten
+- allergen: may contain mollusc
 
 ## Goes with
 

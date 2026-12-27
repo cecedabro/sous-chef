@@ -1,0 +1,18 @@
+id: ages-advice
+name: "AGES: pyrrolizidine alkaloids"
+makers: "AGES, the Austrian agency for health and food safety"
+url: https://www.ages.at/en/
+licence: "Only with written permission"
+licence_url: "https://www.ages.at/en/imprint"
+retrieved: 2026-12-27
+kind: written
+gives: "Which plants have these substances and what they do"
+limits: >
+  A web page; it can change.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: not in git               # Not in git: the maker does not allow sharing it again, or does not say so clearly. The copy is on the Mac of the owner of this repo, in ~/sous-chef-sources/ages-advice/.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: ages-pa.html, proves: [ages-pa], url: "https://www.ages.at/en/human/nutrition-food/residues-contaminants-from-a-to-z/pyrrolizidine-alkaloids"}
+files: {}
+files_not_in_git:       # SHA-256, to see that it is still the same file
+  ages-pa.html: 68235fbba0427d5efdc4b89362b771aa02e5073319161633b4841b3c3175ae57

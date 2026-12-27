@@ -45,21 +45,36 @@ A profile always comes from one table. The first table that has the food wins; w
 
 | Source | Kind | Version | Our copy | Licence |
 |---|---|---|---|---|
+| AGES: pyrrolizidine alkaloids | written |  | 2026-12-27 | Only with written permission |
 | Agribalyse 3.1, synthesis | calculated | 3.1 | 2026-12-27 | Licence Ouverte (Open Licence, Etalab) |
+| BfR: poisonous plants, herbs, flour and cinnamon | written |  | 2026-12-27 | CC BY 4.0 (not the pictures) |
 | Ciqual French food composition table 2025 | measured | 2025 | 2026-12-27 | Licence Ouverte (Open Licence, Etalab) |
 | McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID) | measured | 2021 | 2026-12-26 | Open Government Licence v3.0 |
 | Wikibooks Kookboek (Dutch) | written |  | 2026-12-27 | CC BY-SA 4.0 |
 | Taste, Fat and Texture Database (Smaak, Vet en Textuur), version 4 | measured | 4 | 2026-12-26 | CC BY-SA 4.0 |
+| EFSA: what an adult needs, upper limits and food safety | written |  | 2026-12-27 | Re-use allowed when EFSA is named. The sodium opinion: CC BY-ND 4.0 |
 | Compendium of Botanicals (2018) | written | 2018-04-04 | 2026-12-27 | CC BY 4.0 |
+| EU food law: labels, allergens and parasites in fish | written |  | 2026-12-27 | Re-use allowed (Decision 2011/833/EU) |
 | Fruit and vegetables calendar of the European Commission | written | 2026-12 | 2026-12-27 | CC BY 4.0 |
 | FlavorGraph | counted | 2019-11-20 | 2026-12-25 | Apache-2.0 |
+| Food Standards Agency: where the 14 allergens hide | written |  | 2026-12-27 | Not on the leaflet. The agency often uses the Open Government Licence, but we could not read that for this one |
+| FSANZ: cassava and bamboo shoots | written |  | 2026-12-27 | CC BY 4.0 |
 | Bundeslebensmittelschlüssel (BLS) 4.0 | measured | 4.0 (2025) | 2026-12-27 | CC BY 4.0 |
+| Health Council of the Netherlands: norms and guidelines | written |  | 2026-12-27 | All rights reserved, says each report. The website itself is CC0 |
+| Henry (2005): resting energy, the formula | written |  | 2026-12-27 | Copyright of the publisher |
 | Norwegian Food Composition Table (Matvaretabellen) 2026 | measured | 2026 | 2026-12-26 | CC BY 4.0 |
+| NVIC: wild garlic and its poisonous doubles | written |  | 2026-12-27 | Not clear: we did not find where the site says it |
 | Open Food Facts, the ingredient taxonomy | written |  | 2026-12-26 | Open Database Licence (ODbL) 1.0 |
+| Two studies on protein and training | written |  | 2026-12-27 | CC BY-NC 4.0 (Morton) and CC BY 4.0 (ISSN) |
+| RIVM: fox tapeworm, and honey for babies | written |  | 2026-12-27 | Rights with RIVM. Only text from its reports may be used again, not said for web pages |
 | Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024) | calculated | 2024-09-23 | 2026-12-27 | CC BY 4.0 |
+| Nutrition and Athletic Performance (2016) | written |  | 2026-12-27 | Copyright of the makers |
+| Staatsbosbeheer: rules for picking | written |  | 2026-12-27 | All rights reserved |
 | Swedish Food Composition Database (Livsmedelsdatabasen) | measured |  | 2026-12-27 | CC BY 4.0 |
 | Swiss Food Composition Database 7.1 | measured | 7.1 | 2026-12-27 | Free to use, also commercially, when the source is named |
 | USDA FoodData Central, SR Legacy 2018 | measured | 2018-04 | 2026-12-27 | CC0 1.0 (public domain) |
+| Voedingscentrum: safe food, pregnancy and sport | written |  | 2026-12-27 | Not clear: we did not find where the site says it |
+| WHO: Healthy diet, fact sheet | written |  | 2026-12-27 | CC BY-NC-SA 3.0 IGO |
 | Wikibooks Cookbook | written |  | 2026-12-25 | CC BY-SA 4.0 |
 | Wikidata | written |  | 2026-12-27 | CC0 1.0 |
 | Wikipedia articles on spice mixtures, flavour bases and wild plants | written |  | 2026-12-26 | CC BY-SA 4.0 |

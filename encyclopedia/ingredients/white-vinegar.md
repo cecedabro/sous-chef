@@ -17,6 +17,7 @@ decilitre: about 100.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Safety
 
+- allergen: may contain gluten
 - allergen: may contain sulphite
 
 ## Goes with
