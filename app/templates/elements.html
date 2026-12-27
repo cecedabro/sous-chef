@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from 'parts.html' import dish, due, finding, lesson, level, out, pic, place, three, tile with context %}{% block title %}Elements{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import dish, finding, food, icon, lesson, level, out, pic, place, three, tile with context %}{% block title %}Elements{% endblock %}
 {% block main %}
 <h1>All elements</h1>
 <p class="text">Every building block of the app, with pretend food. The real pages use the same blocks and the same stylesheet, so a change there shows here too. The bar with the parts of the app is the real one, at the edge of your screen.</p>
@@ -54,7 +54,10 @@
 <a class="card idea" href="#dishes"><b>An idea of the AI</b><span>and why</span></a></div>
 
 <h2 id="kitchen">Kitchen</h2>
-<div class="sample"><div class="kitchen"><div>{{ place('fridge', places.fridge) }}{{ place('freezer', places.freezer) }}</div><div>{{ place('cupboard', places.cupboard) }}</div></div><p class="soft">On a date: {% for n in (-1, 0, 1, 5) %}{{ due(n) }}{{ ', ' if not loop.last }}{% endfor %}</p>
+<div class="sample"><nav class="places" aria-label="Pretend places"><a href="#kitchen" aria-current="true">All</a><a href="#kitchen">Fridge</a><a href="#kitchen">Pantry</a></nav>
+{{ place('fridge', things) }}{{ place('freezer', []) }}
+<h3>One thing</h3><p class="soft">Red: 2 days or less. Yellow: 5 days or less, or running low.</p><div class="foods">{{ food(things[0]) }}</div>
+<h3>Signs</h3><p class="soft fact">{{ icon('added') }} added</p><p class="soft fact">{{ icon('used') }} last cooked with</p><p class="soft fact">{{ icon('have') }} enough</p><p class="soft fact">{{ icon('low') }} low</p>
 <dialog id="d-salmon"><button data-close>Close</button></dialog></div>
 
 <h2 id="recipe">Recipe</h2>

@@ -61,6 +61,20 @@ def spoons(x):
     return 'a pinch' if x < .125 else nice(round(x * 4) / 4 or .125) if x < 3 else f'{x:.0f}'
 
 
+def ago(days):
+    """0 -> today, 9 -> 9 days ago, 33 -> 4 weeks ago"""
+    return {0: 'today', 1: 'yesterday'}.get(days) or f'{span(days)} ago'
+
+
+def span(days):
+    """How long, short enough for a picture: 1 day, 12 days, 3 weeks, 5 months, 2 years"""
+    for size, name in ((365, 'year'), (61, 'month'), (21, 'week')):
+        if days >= size:
+            n = days // {'month': 30}.get(name, 7 if name == 'week' else size)
+            return f'{n} {name}{"s" * (n != 1)}'
+    return f'{days} day{"s" * (days != 1)}'
+
+
 class Context:
     def __init__(self, kitchen=None, send=None):
         self.k = Knowledge()
@@ -83,7 +97,7 @@ class Context:
         self._markdown = MarkdownIt('commonmark', {'html': False}).enable('table')
         self._pages = Jinja2Templates(HERE/'templates')
         self._pages.env.trim_blocks = self._pages.env.lstrip_blocks = True
-        self._pages.env.filters.update(cite=cite, plain=plain, number=number, metric=metric, markdown=self.markdown, spoons=spoons, name_of=lambda i: self.k.names[i])
+        self._pages.env.filters.update(cite=cite, plain=plain, number=number, metric=metric, markdown=self.markdown, spoons=spoons, ago=ago, span=span, name_of=lambda i: self.k.names[i])
         self._pages.env.tests['in_kitchen'] = lambda i, home: i in FREE or bool(self.finder.at_home((i,), home))
         self._faces = {}
 

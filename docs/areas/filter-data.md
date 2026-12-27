@@ -26,6 +26,9 @@ Change only the rows of your own part. State: open, busy, ready (with the functi
 | D2 | 1 | Nutrition per serving, complete or not | D13 | open |
 | D3 | 1 | The nutrition filter, "over my goal" too | D2, D13, D14 | open |
 | D9 | 1 | Fast enough while a slider moves | all above | open |
+| D20 | 1 | Sex, age and "after menopause" in the profile, so that "15% of goal" is his own. Today the app only keeps which official table he compares with. Empty = the highest amount, as D13 says | D13 | open |
+| D21 | 1 | "Also show the ones we do not know", for each filter apart and not only for nutrition. Today only a sure yes is shown. Never for allergies | | open |
+| D22 | 1 | How many dishes each quick pick gives: the page asks for 5 to 15 whole filters at once | D7, D9 | open |
 | D10 | 2 | Recipes that do not say for how many people | | open |
 | D11 | 2 | Heavy ingredients without a weight | D16 | open |
 | D12 | 2 | A time from the steps, marked as an estimate | | open |
@@ -46,7 +49,16 @@ Change only the rows of your own part. State: open, busy, ready (with the functi
 
 | # | First | What | State |
 |---|---|---|---|
-| D19 | 1 | Compare this list with every choice in round 11. Is something missing? Add it here with a new number, and tell its owner | open |
+| D19 | 1 | Compare this list with every choice in round 11. Is something missing? Add it here with a new number, and tell its owner | ready: every choice compared, D20 to D22 added, notes below |
+
+Notes from D19, for points that are already in the list:
+
+- **D5:** an allergy from the profile can be switched off for now. That does not change the profile.
+- **D7:** a quick pick also keeps a picture (the id of an ingredient) and can be changed. It keeps only the filters that he ticked, so "at home" may stay as it is.
+- **D8:** the same goes for the diet that is there already: a change is only for now, until he presses "make this my standard".
+- **D14, D15:** the upper limit of vitamin A needs retinol, so D2 has to give retinol too, or "not known".
+- **D18:** the quick pick "Mediterranean" of round 11 needs it. UX leaves that quick pick out until D18 is ready, so D18 may stay "later".
+- **Nothing missing for:** at home, duration, effort, tools, diet, the map, and the pictures on a dish.
 
 ## Rules for a source and its copy
 

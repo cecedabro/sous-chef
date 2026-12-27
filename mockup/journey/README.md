@@ -97,6 +97,13 @@ Round 10 without wood: [clickable](11-the-quiet-cabinet/index.html). The filter 
 ![Micros](11-the-quiet-cabinet/07-micros.png)
 ![The goal on a dish](11-the-quiet-cabinet/08-goal-on-a-dish.png)
 
+## 12. The kitchen in the app (27 December 2026)
+
+No mock-up but the real page, with pretend food: the kitchen of round 11, still without "Show, sort". The dishes and ideas moved to the bottom, see [the whole page](12-the-kitchen-in-the-app/after-whole.png). **Cédric:** not seen yet.
+
+![Before](12-the-kitchen-in-the-app/before.png)
+![After](12-the-kitchen-in-the-app/after.png)
+
 ## Adding a round
 
 1. Copy `mockup/index.html` to `mockup/journey/NN-name/index.html` and write a `shots.json` next to it (see an older round).
