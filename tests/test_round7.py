@@ -2,8 +2,8 @@
 import re
 import unittest
 
-from app import goals
-from app.kitchen import Kitchen
+from app.logic import goals
+from app.logic.kitchen import Kitchen
 from app.web import create
 from engine import amounts
 from engine.encyclopedia import Encyclopedia

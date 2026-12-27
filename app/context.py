@@ -17,12 +17,12 @@ from engine.methods import Methods
 from engine.safety import Safety
 from engine.scale import nice
 from engine.units import metric
-from .find import FREE, Finder
-from .helper import config
-from .kitchen import Kitchen
+from .logic.find import FREE, Finder
+from .logic.helper import config
+from .logic.kitchen import Kitchen
 from .links import links
-from .tonight import Tonight
-from .looks import DEFAULT, LOOKS, Pictures
+from .logic.tonight import Tonight
+from .pictures import Pictures
 from engine.words import Words
 
 HERE = Path(__file__).resolve().parent
@@ -101,21 +101,15 @@ class Context:
         """The allergens you must not have"""
         return self.kitchen.get('allergies', [])
 
-    @property
-    def look(self):
-        look = self.kitchen.get('look', DEFAULT)
-        return look if look in LOOKS else DEFAULT
-
     def markdown(self, text, folder=None):
         html = self._markdown.render(text)
         return Markup(links(html, folder) if folder else links(html))
 
     def show(self, request: Request, template, status=200, /, **more):
         """A page. `said` and `undo` are what the last button did."""
-        look = self.look
         return self._pages.TemplateResponse(request, template + '.html', dict(
-            k=self.k, names=self.k.names, here=request.url.path, look=look, looks=LOOKS,
-            picture=lambda i: self.pictures.url(i, look), faces=self.faces,
+            k=self.k, names=self.k.names, here=request.url.path,
+            picture=self.pictures.url, faces=self.faces,
             undo=request.query_params.get('undo'), said=request.query_params.get('said', '')[:300], again=request.query_params.get('again', '')[:200],
             to_buy=len({x['ingredient'] or x['text'] for x in self.kitchen.shopping()}), ai=config() is not None or self.send is not None, **more), status_code=status)
 

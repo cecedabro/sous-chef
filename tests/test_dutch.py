@@ -1,14 +1,16 @@
 """The Dutch cookbook: read as it was written, and safe for somebody with an allergy."""
 import json
+import tempfile
 import unittest
+from pathlib import Path
 
 from fastapi.testclient import TestClient
 
-from app import goals
-from app.find import Finder
+from app.logic import goals
+from app.logic.find import Finder
 from engine.recipe_text import minutes, servings
-from app.kitchen import Kitchen
-from app.tonight import Tonight
+from app.logic.kitchen import Kitchen
+from app.logic.tonight import Tonight
 from app.web import create
 from engine import allergens, amounts, dutch
 from engine.knowledge import Knowledge
@@ -57,8 +59,9 @@ class Recipes(unittest.TestCase):
 
     def test_files_are_what_the_source_makes(self):
         before = {f.name: f.read_bytes() for f in book.OUT.iterdir()}
-        book.convert()
-        self.assertEqual(before, {f.name: f.read_bytes() for f in book.OUT.iterdir()})
+        with tempfile.TemporaryDirectory() as folder:                          # not in the real one: other tests read it at the same time
+            book.convert(out=Path(folder)/'nl')
+            self.assertEqual(before, {f.name: f.read_bytes() for f in (Path(folder)/'nl').iterdir()})
 
     def test_it_says_where_it_comes_from(self):
         for line in (book.OUT/'index.jsonl').open(encoding='utf-8'):

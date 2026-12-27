@@ -1,7 +1,7 @@
 """Where everything comes from. Every claim in the app leads to one of these."""
 from fastapi import Request
 
-from .. import goals
+from ..logic import goals
 
 
 def add(app, c):

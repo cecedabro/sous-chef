@@ -23,7 +23,8 @@ library of checked rules, code that guards amounts and safety, and a person who 
 | [**The app**](docs/08-app.md) | Start it, what it does, how the AI is kept on a short lead, its limits |
 | [Data](data/README.md) | The datasets, their limits, **how to update them without AI**, and how to add one |
 | [Data report](docs/data-report.md) | What we have, what is missing, what looks odd. [Every table and column](docs/data-dictionary.md) |
-| [Pictures](art/README.md) | How the pictures are made, in three styles |
+| [Pictures](art/README.md) | How the pictures are made, in one look: Dutch master |
+| [Who works on what](docs/areas/README.md) | The parts of the app, which files belong to which, and how work is handed over |
 | [Mock-up](mockup/README.md) | Clickable drawing of the salmon evening |
 | [Ingredient list](data/ingredients.txt) | Every ingredient in English and Dutch, how they relate, draft allergens. Linked to [real sources](data/README.md) |
 | [Sources](docs/sources.md) | Every source, and how thoroughly it was read |

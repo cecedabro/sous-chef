@@ -1,0 +1,70 @@
+{% extends 'base.html' %}{% from 'parts.html' import dish, due, finding, lesson, level, out, pic, place, three, tile with context %}{% block title %}Elements{% endblock %}
+{% block main %}
+<h1>All elements</h1>
+<p class="text">Every building block of the app, with pretend food. The real pages use the same blocks and the same stylesheet, so a change there shows here too. The bar with the parts of the app is the real one, at the edge of your screen.</p>
+
+<nav class="jump" aria-label="On this page">{% for id, name in (('settings', 'Colours and sizes'), ('letters', 'Letters'), ('buttons', 'Buttons'), ('fields', 'Fields'), ('cards', 'Cards and lists'), ('food', 'Food'), ('dishes', 'Dishes'), ('kitchen', 'Kitchen'), ('recipe', 'Recipe'), ('numbers', 'Numbers')) %}<a href="#{{ id }}">{{ name }}</a>{% endfor %}</nav>
+
+<h2 id="settings">Colours and sizes</h2>
+<p class="soft">Part 1 of <code>app/static/app.css</code>. Change one there, and the whole app follows.</p>
+{% for title, some in settings.items() %}<h3>{{ title }}</h3><div class="swatches">{% for name, value in some %}<div class="swatch">{% if value.startswith('#') %}<i style="--show:var({{ name }})"></i>{% endif %}<b>{{ name }}</b><br>{{ value }}</div>{% endfor %}</div>{% endfor %}
+
+<h2 id="letters">Letters</h2>
+<div class="sample"><h1>Title of a page</h1><h2>Title of a part</h2><h3>Small title</h3><p>Normal text with <a href="#letters">a link</a>.</p><p class="display">Text that stands out</p><p class="first">starts with a capital by itself</p><p class="soft">Soft: extra information</p>
+<p class="warn">Warning</p><p><b class="have">have</b> · <b class="low">low</b> · <b class="missing">missing</b> · <b class="gone">gone</b></p>
+<p><span class="tag">tag</span> <span class="tag hot">contains milk</span> <span class="tag ai">AI</span></p><p class="proof">Proof: <a href="/sources">where it comes from</a></p><div class="quote">"What a source says" <span class="proof">with the source</span></div>
+<div class="text"><p>Long text, not wider than you read easily.</p><ul><li>one</li><li>two</li></ul><table><tr><th>In a</th><th>table</th></tr><tr><td>one</td><td>two</td></tr></table><pre>Something copied</pre></div>
+<a class="skip" href="#main">Only with the keyboard: to the page</a> <span class="brand">The name in the bar</span> <span class="best soft">Not on a phone</span></div>
+<p class="sample">To buy <span class="count">3</span></p>
+
+<h2 id="buttons">Buttons</h2>
+<div class="sample"><div class="row"><button class="main">Main</button><button>Normal</button><a class="btn" href="#buttons">Link</a><a class="btn main" href="#buttons">Main link</a><a class="btn small" href="#buttons">+</a><button class="plain">Quiet</button><button disabled>Off</button></div>
+<div class="row gap"><button class="time">Timer 7 min</button><button class="time on">6:58</button><button class="time done">Time is up</button></div>
+<div class="chips"><a class="chip" href="#buttons">Chip</a><a class="chip on" href="#buttons">Chosen <small>12</small></a><a class="chip" href="#buttons">{% if picture('lemon') %}<img src="{{ picture('lemon') }}" alt="">{% endif %}With a picture</a><label class="chip pickme"><input type="checkbox" checked> Tap to leave out</label></div>
+<p class="row center"><button>In the middle</button></p>
+<details class="never"><summary class="soft">Opens a few choices</summary><form><button type="button" class="plain">One of them</button></form></details></div>
+<div class="sample floats"><p class="soft">These float above the page. Timers that run, and on a phone the Ingredients button and the bar.</p><button class="float">Ingredients</button><div class="timers"><a href="#buttons">6:58 Step 7, Omelette<button>×</button></a><a class="done" href="#buttons">Time is up<button>×</button></a></div></div>
+
+<h2 id="fields">Fields</h2>
+<div class="sample"><div class="row"><div class="grow"><input placeholder="A word" aria-label="A word"><div class="suggest"><button class="at">{% if picture('leek') %}<img src="{{ picture('leek') }}" alt="">{% endif %}<span>leek</span><small>prei</small></button><button><span>lemon</span><small>citroen</small></button></div></div><button class="main">Add</button></div>
+<div class="row gap"><input class="short" type="number" value="4" aria-label="A number"><input type="date" aria-label="A date"><select aria-label="A choice"><option>A choice</option></select></div>
+<div class="row filters"><select aria-label="A filter"><option>every kind</option></select><details class="more-filters" open><summary>More choices</summary><div class="row"><select aria-label="Time"><option>any time</option></select></div></details></div>
+<label class="row"><input type="checkbox" checked> On</label><label class="row one fill"><input type="radio" name="r" checked> One of a few</label><div class="boxes"><label class="row"><input type="checkbox"> egg</label><label class="row"><input type="checkbox"> fish</label></div></div>
+
+<h2 id="cards">Cards and lists</h2>
+<div class="sample"><div class="said" role="status"><span>What the last button did</span><button class="plain">Undo</button></div>
+<section class="card"><h2>A card</h2><p>With text.</p></section><a class="card hero" href="#cards"><div><p class="soft">Today</p><p class="display">A card with a picture</p></div>{{ pic('lemon') }}</a>
+<ul class="lines"><li><span>A line</span><small class="have">have</small></li><li><span>Another line</span><button class="plain">Take out</button></li></ul>
+<div class="rows"><a href="#cards"><b>A line you can tap</b><small>more about it</small></a></div>
+<details><summary>Opens and closes</summary><p>What is in it.</p></details>
+<div class="two"><p>Two parts: small</p><p>and large</p></div><div class="even"><p>Two parts:</p><p>the same</p></div>
+<dialog open aria-label="A window"><h2>A window</h2><p class="soft">Opens when you tap a thing in the kitchen.</p><button class="main">Close</button></dialog></div>
+
+<h2 id="food">Food</h2>
+<div class="sample"><h3>Tiles</h3><div class="tiles">{% for i in ('salmon', 'leek', 'lemon') %}{{ tile(i, 'below it') }}{% endfor %}</div>
+<h3>Three</h3><div class="tiles three">{% for i in ('egg', 'potato', 'onion') %}{{ tile(i) }}{% endfor %}</div>
+<h3>A strip</h3><div class="strip">{% for i in ('garlic', 'spinach', 'butter', 'rice', 'wild-garlic') %}{{ tile(i, 'no picture: its letter' if not picture(i) else '') }}{% endfor %}</div>
+<h3>Goes with</h3><ul class="lines pairs"><li>{{ pic('butter') }}<span><b>butter</b><small>in 40 recipes</small></span></li></ul>
+<h3>Top of an ingredient</h3><div class="top">{{ pic('salmon') }}<div><p class="display">salmon</p><p class="soft">zalm</p></div></div></div>
+
+<h2 id="dishes">Dishes</h2>
+<div class="sample"><h3>Tonight</h3>{{ three(picks) }}<h3>In a list</h3><div class="dishes">{% for r in dishes %}{% call dish(r, k.titles[r]) %}<p class="have"><b>You have everything</b></p>{% endcall %}{% endfor %}</div>
+<h3>On top of a recipe</h3><div class="faces wide">{% for i in ('egg', 'potato', 'onion', 'olive-oil') %}{{ pic(i) }}{% endfor %}</div>
+<a class="card idea" href="#dishes"><b>An idea of the AI</b><span>and why</span></a></div>
+
+<h2 id="kitchen">Kitchen</h2>
+<div class="sample"><div class="kitchen"><div>{{ place('fridge', places.fridge) }}{{ place('freezer', places.freezer) }}</div><div>{{ place('cupboard', places.cupboard) }}</div></div><p class="soft">On a date: {% for n in (-1, 0, 1, 5) %}{{ due(n) }}{{ ', ' if not loop.last }}{% endfor %}</p>
+<dialog id="d-salmon"><button data-close>Close</button></dialog></div>
+
+<h2 id="recipe">Recipe</h2>
+<div class="sample"><ul class="lines"><li class="ing">{{ pic('potato') }}<span>500 g potatoes<br><span class="soft">about 5</span></span><small class="have">have</small></li></ul>
+<ol class="steps"><li class="past"><label class="tick"><input type="checkbox" checked aria-label="Step 1 is done"></label>A step that is done</li><li>A step to do<br><button class="time">Timer 7 min</button></li></ol>
+{{ lesson(a_lesson, 'learned') }}
+<h3>What the engine checked</h3>{% for f in findings %}{{ finding(f) }}{% endfor %}
+<h3>Planned by the clock</h3><table class="plan"><tr><td>17:30</td><td>Your hands are needed</td></tr><tr class="wait"><td>17:45</td><td>Waiting</td></tr></table></div>
+
+<h2 id="numbers">Numbers</h2>
+<div class="sample"><table class="facts"><tr><th>What</th><th>Of a day</th><th class="n">Amount</th></tr><tr><td class="name">More is good</td><td class="graph">{{ level(60) }}</td><td class="n">30 g</td></tr><tr><td class="name">Less is good</td><td class="graph">{{ level(40, 'limit') }}</td><td class="n">8 g</td></tr><tr><td class="name">Too much</td><td class="graph">{{ level(130, 'over') }}</td><td class="n">26 g</td></tr></table>
+<div class="nutri"><div><h3>In two columns</h3><p>one</p></div><div><h3>on a wide screen</h3><p>two</p></div></div><div class="scroll"><table class="facts"><tr><td>A wide table can be moved sideways</td></tr></table></div>
+<div class="row"><span class="thumb">{{ pic('leek') }}</span><span>A small picture. {{ out('https://www.efsa.europa.eu/', 'A link to another website') }}</span></div></div>
+{% endblock %}

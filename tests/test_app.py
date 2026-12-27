@@ -1,8 +1,8 @@
 """The app, without the real kitchen and without a real AI."""
 import asyncio, datetime as dt, json, unittest
 from fastapi.testclient import TestClient
-from app import goals, helper, nudges
-from app.kitchen import Kitchen
+from app.logic import goals, helper, nudges
+from app.logic.kitchen import Kitchen
 from app.web import create
 
 URL = 'http://127.0.0.1:8017'

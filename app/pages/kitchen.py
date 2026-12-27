@@ -8,9 +8,9 @@ from fastapi.responses import JSONResponse
 
 from engine.matching import key
 from engine.words import FROZEN, pieces
-from .. import nudges
-from ..find import FREE
-from ..kitchen import LEVELS, PLACES
+from ..logic import nudges
+from ..logic.find import FREE
+from ..logic.kitchen import LEVELS, PLACES
 
 NOT_COLD = {'potato', 'sweet-potato', 'onion', 'garlic', 'tomato', 'banana', 'avocado', 'pineapple', 'mango', 'melon', 'pumpkin', 'lemon', 'lime', 'orange', 'grapefruit', 'mandarin',
             'cucumber', 'zucchini', 'eggplant', 'bell-pepper'}              # Voedingscentrum: these keep better outside the fridge
@@ -196,4 +196,4 @@ def add(app, c):
                 rank = (not name.startswith(q), -len(k.used_in.get(i, ())), name)
                 got[i] = min(rank, got.get(i, rank))
         best = sorted(got, key=got.get)[:8]
-        return JSONResponse([{'id': i, 'name': k.names[i], 'dutch': k.dutch[i], 'group': k.group[i], 'picture': c.pictures.url(i, c.look)} for i in best])
+        return JSONResponse([{'id': i, 'name': k.names[i], 'dutch': k.dutch[i], 'group': k.group[i], 'picture': c.pictures.url(i)} for i in best])

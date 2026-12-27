@@ -3,6 +3,6 @@
 __pycache__/
 data/knowledge.db
 private/
-.venv/
+.venv
 .staging/
-data/knowledge.new
+data/knowledge.new*

@@ -39,7 +39,7 @@ Each ingredient in three styles: flat, Dutch master and old print. Here are 60 o
 
 ## 6. Feedback on 0.5.0: one look (27 December 2026)
 
-Cédric chose Dutch master as the only look. [Clickable](06-feedback-one-look/index.html): a real fridge, pantry and spice rack, filters, a map, his own week, and a timer that covers nothing. His words and the plan: [feedback of 12:26](../../docs/feedback/2026-12-27-1226.md). He has not reacted to it yet.
+Cédric chose Dutch master as the only look. [Clickable](06-feedback-one-look/index.html): a real fridge, pantry and spice rack, filters, a map, his own week, and a timer that covers nothing. His words and the plan: [feedback of 12:26](../../docs/feedback/2026-12-27-1226.md). **He does not like it.** The UX chat starts again, first with the kitchen.
 
 ![Kitchen](06-feedback-one-look/01-kitchen.png)
 

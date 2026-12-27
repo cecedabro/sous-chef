@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from 'parts.html' import tile, dish, out with context %}{% block title %}{{ name }}{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import dish, level, out, tile with context %}{% block title %}{{ name }}{% endblock %}
 {% block main %}
 <p class="soft"><a href="/learn">Learn</a> › <a href="/learn?kind=nutrients">Nutrients</a></p>
 <h1 class="first">{{ name }}</h1>
@@ -6,6 +6,6 @@
 {% if home %}<h2>Most of it in your kitchen</h2><div class="strip">{% for i, amount in home %}{{ tile(i, amount) }}{% endfor %}</div>{% endif %}
 {% if dishes %}<h2>Dinners with it</h2><p class="soft">Each has at least one of the foods on this page as a main thing. We did not add up the whole dish.</p><div class="dishes">{% for h, i in dishes %}{% call dish(h.id, h.title) %}<p class="soft">with {{ names[i] }}</p>{% if h.missing %}<p><b class="missing">Missing {{ h.missing|length }}:</b> <span class="soft">{{ h.missing[:4]|join(', ') }}</span></p>{% endif %}{% endcall %}{% endfor %}</div>{% endif %}
 <h2>{{ 'Highest in it' if limit else 'Good sources' }}</h2>
-<table class="facts">{% for i, amount, share, food, source_id in rows %}<tr><td style="width:34%"><a href="/learn/ingredients/{{ i }}">{{ names[i] }}</a></td><td>{% if share %}<div class="level{{ ' limit' if limit }}" role="img" aria-label="{{ share|round|int }}%"><i style="width:{{ [share, 100]|min }}%"></i></div>{% endif %}<span class="soft">{{ food }}, {{ k.cards[source_id].name if source_id in k.cards else source_id }}</span></td><td class="n">{{ amount }}{% if share %}<br><span class="soft">{{ share|round|int }}%</span>{% endif %}</td></tr>{% endfor %}</table>
+<table class="facts">{% for i, amount, share, food, source_id in rows %}<tr><td class="name"><a href="/learn/ingredients/{{ i }}">{{ names[i] }}</a></td><td>{% if share %}{{ level(share, 'limit' if limit else '') }}{% endif %}<span class="soft">{{ food }}, {{ k.cards[source_id].name if source_id in k.cards else source_id }}</span></td><td class="n">{{ amount }}{% if share %}<br><span class="soft">{{ share|round|int }}%</span>{% endif %}</td></tr>{% endfor %}</table>
 <p class="soft">Per 100 g as you eat it: beans and grains cooked, the rest mostly raw. Herbs, spices and other things you eat by the spoon are left out, and so is what we have no number for.</p>
 {% endblock %}

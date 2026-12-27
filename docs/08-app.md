@@ -18,9 +18,11 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 | Learn | All ingredients with what goes with them, how to choose and keep them, what can replace them, nutrition, taste, weights and footprint. Also spice mixes, cuisines, methods, wild plants and articles |
 | Sources | Where everything comes from. Each ingredient page ends with every claim on it, with the record it came from |
 | Week | What you ate next to the [Dutch food advice](../knowledge/guidelines.yaml), and nutrients next to the [EU label amounts](../knowledge/daily-intake.yaml) or [EFSA's numbers](../knowledge/reference-intakes.yaml) for men or women |
-| Me | The look of the pictures (three styles), what you must not have, and stricter safety when somebody is pregnant, very young, old or ill |
+| Me | For how many you cook, what you must not have, and stricter safety when somebody is pregnant, very young, old or ill |
 
 ## How it is built
+
+Who works on which part: [docs/areas/](areas/README.md). Try it with a pretend kitchen: `.venv/bin/python tools/try.py`.
 
 | File | Job |
 |---|---|
@@ -28,14 +30,16 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 | `app/pages/` | One file per part of the app: `kitchen`, `cook`, `shopping`, `learn`, `week`, `sources`, `settings` |
 | `app/context.py` | What every page needs: the knowledge, your kitchen, and the way to show a page |
 | `app/templates/` | The pages. `parts.html` has what they share: a picture, a dish on a card. No thinking here |
-| `app/static/app.css` | One stylesheet; the first part has the colours of each look |
-| `app/looks.py`, `app/static/art/` | The pictures, see [art/](../art/README.md). No picture yet: `static/drawings.js` draws one |
-| `app/kitchen.py` | Personal data in `private/kitchen.db` (never in git). The stock is a list of events; the newest one counts |
+| `app/static/app.css` | The one stylesheet. Part 1 has every colour, size, corner and speed; a change there changes the whole site |
+| `/elements`, `app/templates/elements.html` | Every element of the app on one page, with the real look. A test fails when one is missing |
+| `app/pictures.py`, `app/static/art/` | The pictures, see [art/](../art/README.md). No picture: the first letter |
+| `app/logic/` | What the app knows and calculates for you, without any HTML. The files below |
+| `app/logic/kitchen.py` | Personal data in `private/kitchen.db` (never in git). The stock is a list of events; the newest one counts |
 | `engine/words.py` | Reads what somebody types: "3 uien", "500 g gehakt", a typo |
 | `engine/scale.py` | A line of a recipe for more or fewer people |
-| `app/find.py` | Searches the catalogue with the stock. Cheddar counts as cheese, cheese does not count as cheddar |
-| `app/helper.py` | The AI on a short lead, see below |
-| `app/nudges.py`, `app/goals.py` | The daily push, the week next to the advice |
+| `app/logic/find.py` | Searches the catalogue with the stock. Cheddar counts as cheese, cheese does not count as cheddar |
+| `app/logic/helper.py` | The AI on a short lead, see below |
+| `app/logic/nudges.py`, `app/logic/goals.py` | The daily push, the week next to the advice |
 | `engine/dossier.py` | Everything about one ingredient, each part with its source |
 | `engine/recipe_text.py` | Reads one recipe: for how many, which meal, its steps and the times in them |
 | `engine/amounts.py`, `engine/units.py`, `engine/baking.py` | "2 onions" to grams, 350 °F to 175 °C, dough percentages and the time plan |

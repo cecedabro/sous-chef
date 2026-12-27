@@ -9,9 +9,9 @@ from engine import dutch
 from engine.dossier import dossier
 from engine.ingredient_page import first_part
 from engine.matching import key
-from .. import goals
+from ..logic import goals
 from ..context import ROOT
-from ..tonight import LESSONS
+from ..logic.tonight import LESSONS
 
 KINDS = {'ingredients': 'Ingredients', 'mixes': 'Spice mixes', 'cuisines': 'Cuisines', 'nutrients': 'Nutrients', 'lessons': 'Lessons', 'methods': 'Methods', 'wild': 'Wild plants', 'articles': 'Articles'}
 OMEGA = {'epa-and-dha': ('omega 3', 'visvetzuren', 'fish oil')}         # how people call it

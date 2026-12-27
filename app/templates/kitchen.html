@@ -1,5 +1,4 @@
-{% extends 'base.html' %}{% from 'parts.html' import pic, dish, out, three with context %}
-{% macro due(days) %}{{ 'date passed' if days < 0 else 'today' if days == 0 else 'tomorrow' if days == 1 else days ~ ' days' }}{% endmacro %}
+{% extends 'base.html' %}{% from 'parts.html' import due, out, pic, place, three with context %}
 {% block main %}
 <h1>Your kitchen</h1>
 {% if not stock %}<p>Tell me what you have at home. Then you get three dinners every day, with the reason, and one thing to learn.</p>{% endif %}
@@ -7,7 +6,7 @@
 {% if meant %}<div class="chips" role="group" aria-label="Did you mean">{% for w, g in meant.items() %}<form method="post" action="/stock"><input type="hidden" name="name" value="{{ g }}"><input type="hidden" name="rest" value="{{ meant|reject('equalto', w)|join(', ') }}"><button class="chip" title="{{ w }}">+ {{ g }}</button></form>{% endfor %}</div>{% endif %}
 
 {% if not stock %}
-<section class="card"><h2 style="margin-top:0">Start with what you always have</h2><p class="soft">Tap what you do not have, so it goes off. Is there something you must not eat, or do you cook for more people? <a href="/me">Say it in Me first</a>.</p>
+<section class="card"><h2>Start with what you always have</h2><p class="soft">Tap what you do not have, so it goes off. Is there something you must not eat, or do you cook for more people? <a href="/me">Say it in Me first</a>.</p>
 <form method="post" action="/stock"><div class="chips">{% for i in start %}<label class="chip pickme"><input type="checkbox" name="name" value="{{ names[i] }}" checked> {{ names[i] }}</label>{% endfor %}</div><p><button class="main">Put these in my kitchen</button></p></form></section>
 {% endif %}
 
@@ -44,13 +43,7 @@
 {% if stock %}
 <div class="kitchen">
 {% for part in (('fridge', 'freezer'), ('cupboard',)) %}<div>
-{% for p in part %}<section class="unit {{ p }}"><h2>{{ p|capitalize }}</h2><div class="in">
-{% for shelf, items in shelves[p] %}
-<div class="shelf"><h3>{{ shelf }}</h3><div class="things">
-{% for x, days in items %}<button class="it" data-open="d-{{ x.ingredient }}">{% if days is not none and days <= 7 %}<span class="due{{ ' later' if days > 3 }}">{{ due(days) }}</span>{% endif %}{{ pic(x.ingredient, x.level, p == 'freezer') }}<span class="nm {{ x.level }}">{{ names[x.ingredient] }}</span></button>{% endfor %}
-</div></div>
-{% else %}<p class="empty">Nothing here yet.</p>{% endfor %}
-</div></section>{% endfor %}
+{% for p in part %}{{ place(p, shelves[p]) }}{% endfor %}
 </div>{% endfor %}
 </div>
 {% endif %}

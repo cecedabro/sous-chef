@@ -1,12 +1,10 @@
 # Pictures of the ingredients
 
-Every ingredient gets a picture in three styles. **All of them are made by AI**, on our own computer, from our own descriptions. The app says so.
+Every ingredient gets a picture in one look: Dutch master ([decision 106](../docs/decisions.md)). **All of them are made by AI**, on our own computer, from our own descriptions. The app says so.
 
 | Style | Name in the app | Model |
 |---|---|---|
-| `flat` | Drawing, the default | FLUX.2 Klein (Black Forest Labs), Apache 2.0 |
 | `dutch` | Dutch master | Z-Image Turbo (Tongyi-MAI), Apache 2.0 |
-| `print` | Old print | FLUX.2 Klein (Black Forest Labs), Apache 2.0 |
 
 | File | What |
 |---|---|
@@ -30,6 +28,8 @@ It skips what is there already, so you can stop and go on. Look at every picture
 **No pictures of wild plants**, nor of sorrel and bilberry, which are mistaken for poisonous plants. The model painted a wrong plant and called
 it wild garlic. `pictures.py` never makes or shrinks these, and a test checks the app.
 
-A picture that does not exist yet is no problem: the app shows a small drawing instead (`app/static/drawings.js`).
+A picture that does not exist yet is no problem: the app shows its first letter.
+
+The drawings and old prints we made first are out of the app. They are still in git, up to version 0.5.0: `git show v0.5.0:app/static/art/flat/egg.webp`.
 
 The big originals (about 1.5 MB each) are not in git.

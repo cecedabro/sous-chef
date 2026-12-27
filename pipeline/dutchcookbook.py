@@ -178,12 +178,12 @@ def parse(title, text):
                 time=dutch.time(plain(box.get('Tijd', ''))), category=read_category(box, text), cuisines=read_cuisines(name, text))
 
 
-def convert(log=None):
+def convert(log=None, out=OUT):
     """The wiki text -> catalogue/recipes/nl/<name>.md and its index. The same input always gives the same files."""
     pages = json.loads(gzip.decompress(FILE.read_bytes()))
-    if OUT.exists():
-        shutil.rmtree(OUT)                                                       # only files that this function made
-    OUT.mkdir(parents=True)
+    if out.exists():
+        shutil.rmtree(out)                                                       # only files that this function made
+    out.mkdir(parents=True)
     index = []
     for title, (revision, text) in pages.items():
         r = parse(title, text)
@@ -203,9 +203,9 @@ def convert(log=None):
             seen = heading
             body.append(f'1. {step}')
         body += ['', '## Warnings', '', *(f'- {w}' for w in r['warnings'])] if r['warnings'] else []
-        (OUT/f'{name}.md').write_text('\n'.join(body) + '\n', encoding='utf-8')
+        (out/f'{name}.md').write_text('\n'.join(body) + '\n', encoding='utf-8')
         index.append({**{k: head[k] for k in ('title', 'source', 'language', 'cuisines', 'category', 'servings', 'time', 'quality')}, 'file': f'recipes/nl/{name}.md', 'ingredients': [f for f, _ in r['foods']], 'links': [l for _, l in r['foods']]})
-    (OUT/'index.jsonl').write_text(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in index), encoding='utf-8')
+    (out/'index.jsonl').write_text(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in index), encoding='utf-8')
     return len(index)
 
 

@@ -6,11 +6,11 @@ import unittest
 
 from fastapi.testclient import TestClient
 
-from app import goals
-from app.find import Finder
+from app.logic import goals
+from app.logic.find import Finder
 from engine.recipe_text import in_digits, minutes
-from app.kitchen import Kitchen
-from app.tonight import MAIN, Tonight, a_dish, time_of
+from app.logic.kitchen import Kitchen
+from app.logic.tonight import MAIN, Tonight, a_dish, time_of
 from app.web import create
 from engine.knowledge import Knowledge
 from engine import amounts
@@ -61,7 +61,7 @@ class Dinner(unittest.TestCase):
 
     def test_lesson_is_about_its_step(self):
         steps = [('', 'Fry the onions.'), ('', 'Brown the beef in the pan.')]
-        from app.tonight import lesson_for
+        from app.logic.tonight import lesson_for
         self.assertEqual(lesson_for(K, steps, ['beef', 'onion'])[0], 1)
 
     def test_an_indian_dish(self): self.assertEqual(a_dish('indian'), 'an Indian dish')

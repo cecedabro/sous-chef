@@ -3,7 +3,7 @@ import re
 import unittest
 
 from engine.recipe_text import times
-from app.kitchen import Kitchen
+from app.logic.kitchen import Kitchen
 from app.web import create
 from engine import amounts, questions
 from engine.knowledge import Knowledge

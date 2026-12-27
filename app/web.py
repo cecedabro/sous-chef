@@ -11,7 +11,7 @@ from fastapi.responses import PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 
 from .context import HERE, Context
-from .pages import cook, kitchen as kitchen_page, learn, settings, shopping, sources, week
+from .pages import cook, elements, kitchen as kitchen_page, learn, settings, shopping, sources, week
 
 HOSTS = {'127.0.0.1', 'localhost'} | set(os.environ.get('SOUS_CHEF_HOSTS', '').split())          # the names this app answers to
 MOST = 100_000                                                             # bytes of one form; nothing here is ever that long
@@ -53,7 +53,7 @@ def create(kitchen=None, send=None):
             response.headers['Cache-Control'] = 'max-age=604800'           # a week: pictures hardly change
         return response
 
-    for page in (kitchen_page, cook, shopping, learn, week, sources, settings):
+    for page in (kitchen_page, cook, shopping, learn, week, sources, settings, elements):
         page.add(app, c)
 
     @app.exception_handler(RequestValidationError)                         # ?page=abc

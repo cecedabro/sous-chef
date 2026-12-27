@@ -1,8 +1,9 @@
-{# Small parts that many pages use. Import them "with context": they need `picture`, `names` and `k`. #}
+{# The building blocks of the app. A page puts these together; its look is in static/app.css. Import them "with context": they need `picture`, `names` and `k`.
+   Every macro here is also on the page /elements, with its real look. A new one goes there too: tests/test_elements.py checks it. #}
 
-{% macro pic(i, level='have', frozen=False, lazy=True) %}
-{# The picture of an ingredient in the look you chose, or a drawn one (drawings.js) when there is none #}
-<span class="pic">{% if picture(i) %}<img src="{{ picture(i) }}" alt="" width="400" height="400"{% if lazy %} loading="lazy"{% endif %}>{% else %}<span data-draw="{{ i }}" data-name="{{ names[i] }}" data-group="{{ k.group[i] }}" data-level="{{ level }}"{% if frozen %} data-frozen="1"{% endif %}></span>{% endif %}</span>
+{% macro pic(i, lazy=True) %}
+{# The picture of an ingredient, or its first letter when there is none #}
+<span class="pic">{% if picture(i) %}<img src="{{ picture(i) }}" alt="" width="400" height="400"{% if lazy %} loading="lazy"{% endif %}>{% else %}<span class="letter" aria-hidden="true">{{ names[i][0] }}</span>{% endif %}</span>
 {% endmacro %}
 
 {% macro tile(i, below='') %}
@@ -28,4 +29,27 @@
 {% if p.thaw %}<p class="warn">Still frozen: {{ p.thaw|join(', ') }}. Move it to the fridge a day before.</p>{% endif %}{% if p.lesson %}<p class="soft learnt">You learn: <b>{{ p.lesson[2].title }}</b></p>{% endif %}{% endcall %}{% endfor %}</div>
 <div class="row"><form method="post" action="/others"><input type="hidden" name="back" value="{{ here }}">{% for p in picks %}<input type="hidden" name="dish" value="{{ p.id }}">{% endfor %}<button>Three others</button></form>
 <details class="never"><summary class="soft">Never show me one of these</summary>{% for p in picks %}<form method="post" action="/others"><input type="hidden" name="back" value="{{ here }}"><button class="plain" name="never" value="{{ p.id }}">{{ p.title }}</button></form>{% endfor %}</details></div>
+{% endmacro %}
+
+{% macro level(percent, kind='', of='') %}
+{# A bar from 0 to 100. kind: '' = more is good, 'limit' = less is good, 'over' = too much #}
+<div class="level {{ kind }}" role="img" aria-label="{{ percent|round|int }}% {{ of }}"><i style="--share:{{ [percent, 100]|min }}%"></i></div>
+{% endmacro %}
+
+{% macro lesson(x, tag='') %}
+{# One thing to learn, with where we read it #}
+<aside class="lesson"><b>{{ x.title }}</b>{% if tag %} <span class="tag">{{ tag }}</span>{% endif %}<br>{{ x.do }} <span class="soft">{{ x.why }} <a href="/read/{{ x.source }}">Where we read this</a></span></aside>
+{% endmacro %}
+
+{% macro due(days) %}{{ 'date passed' if days < 0 else 'today' if days == 0 else 'tomorrow' if days == 1 else days ~ ' days' }}{% endmacro %}
+
+{% macro place(name, shelves) %}
+{# A fridge, freezer or cupboard. shelves: [(title, [(stock item, days left or None)])]. Tapping a thing opens the dialog d-<ingredient> #}
+<section class="unit {{ name }}"><h2>{{ name|capitalize }}</h2><div class="in">
+{% for shelf, items in shelves %}
+<div class="shelf"><h3>{{ shelf }}</h3><div class="things">
+{% for x, days in items %}<button class="it" data-open="d-{{ x.ingredient }}">{% if days is not none and days <= 7 %}<span class="due{{ ' later' if days > 3 }}">{{ due(days) }}</span>{% endif %}{{ pic(x.ingredient) }}<span class="nm {{ x.level }}">{{ names[x.ingredient] }}</span></button>{% endfor %}
+</div></div>
+{% else %}<p class="empty">Nothing here yet.</p>{% endfor %}
+</div></section>
 {% endmacro %}

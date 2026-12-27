@@ -1,0 +1,37 @@
+# Which chat owns which file. The longest line that fits counts. tools/whose.py reads it, and a test checks that it is complete.
+# ux, engine, sources: see the guide with that name in this folder. main: the main chat, that plans, checks, merges and releases.
+
+ux       app/
+ux       mockup/
+ux       tests/test_elements.py
+ux       docs/areas/ux.md
+engine   app/logic/
+engine   engine/
+engine   pipeline/
+engine   tools/
+engine   tests/
+engine   data/schema.sql
+engine   docs/06-engine.md
+engine   docs/07-sandbox.md
+engine   docs/data-dictionary.md
+engine   docs/data-report.md
+engine   docs/areas/engine.md
+engine   encyclopedia/
+sources  knowledge/
+sources  safety/
+sources  data/
+sources  catalogue/
+sources  docs/sources.md
+sources  docs/areas/sources.md
+main     art/
+main     app/static/art/
+main     app/__main__.py
+main     docs/
+main     .github/
+main     .dockerignore
+main     .gitignore
+main     AGENTS.md
+main     CLAUDE.md
+main     Dockerfile
+main     README.md
+main     requirements.txt

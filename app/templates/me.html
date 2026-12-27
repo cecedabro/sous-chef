@@ -1,17 +1,16 @@
-{% extends 'base.html' %}{% from 'parts.html' import pic with context %}{% block title %}Me{% endblock %}
+{% extends 'base.html' %}{% block title %}Me{% endblock %}
 {% block main %}
 <h1>Me</h1><p class="soft">This stays in your own kitchen database, on your own server.</p>
 <form method="post">
-<h2>I cook for</h2><label class="row"><input type="number" name="people" min="0" max="30" value="{{ people or '' }}" style="width:90px" placeholder="?"> people</label><p class="soft">Recipes then open with the amounts for you. Leave it empty to see them as they were written.</p>
-<h2>Pictures</h2><div class="look-pick">{% for id, name in looks.items() %}<label><input type="radio" name="look" value="{{ id }}"{{ ' checked' if id == look }}><span class="pic">{% if sample[id] %}<img src="{{ sample[id] }}" alt="">{% endif %}</span><b>{{ name }}</b></label>{% endfor %}</div>
-<p class="soft">Made with AI from our own descriptions. A picture that is not ready yet is shown as a small drawing.</p>
+<h2>I cook for</h2><label class="row"><input type="number" name="people" min="0" max="30" value="{{ people or '' }}" class="short" placeholder="?"> people</label><p class="soft">Recipes then open with the amounts for you. Leave it empty to see them as they were written.</p>
 <h2>I must not have</h2><div class="boxes">{% for a in allergens %}<label class="row"><input type="checkbox" name="allergy" value="{{ a }}"{{ ' checked' if a in mine }}> {{ a }}</label>{% endfor %}</div><p class="warn">This list is our own draft and not complete. Always read the label.</p>
 <h2>Somebody at the table is</h2><label class="row"><input type="checkbox" name="vulnerable" value="1"{{ ' checked' if weak }}> pregnant, very young, old or ill (stricter safety rules)</label>
 <label class="row"><input type="checkbox" name="no_meat" {{ 'checked' if no_meat }}> For tonight, propose dishes without meat and fish</label>
 <h2>Compare my week with</h2>{% for id, name in references.items() %}<label class="row"><input type="radio" name="reference" value="{{ id }}"{{ ' checked' if id == reference }}> {{ name }}</label>{% endfor %}
 {% if no %}<h2>You see less of</h2><p>{% for x in no %}{{ kinds[x] }}{{ ', ' if not loop.last }}{% endfor %}</p><label class="row"><input type="checkbox" name="all_nudges" value="1"> show them all again</label>{% endif %}
-<p style="margin-top:22px"><button class="main">Save</button></p>
+<p class="gap"><button class="main">Save</button></p>
 </form>
 <h2 id="learned">What I learned</h2>
 {% if learned %}<p class="soft">{{ learned|length }} of {{ lessons }} small lessons, each one cooked.</p><ul class="lines">{% for x, day, recipe, title in learned %}<li><span><b>{{ x.title }}</b><br>{{ x.do }}<br><span class="soft">{{ x.why }} <a href="/read/{{ x.source }}">Source</a>. Cooked with <a href="/recipe/{{ recipe }}">{{ title }}</a>, {{ day }}.</span></span></li>{% endfor %}</ul>{% else %}<p class="soft">Nothing yet. Every dish has one small lesson at the step where it matters. Cook it, log it, and it is kept here.</p>{% endif %}
+<p class="soft gap">The pictures are made with AI from our own descriptions. <a href="/elements">All elements of the app</a></p>
 {% endblock %}

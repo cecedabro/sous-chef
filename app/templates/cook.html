@@ -32,12 +32,12 @@
 {% if h.unsure %}<p class="low">Check yourself: {% for t in h.unsure[:2] %}{{ t|truncate(38) }}{{ '; ' if not loop.last }}{% endfor %}{{ ' and ' ~ (h.unsure|length - 2) ~ ' more' if h.unsure|length > 2 }}</p>{% endif %}
 {% endcall %}{% endfor %}
 </div>
-{% if more %}<p class="row" style="justify-content:center;margin-top:20px"><a class="btn" href="/cook?q={{ q|urlencode }}&most={{ most }}&cuisine={{ cuisine }}&diet={{ diet }}&meal={{ meal }}&minutes={{ minutes }}&page={{ more }}">Show more</a></p>{% endif %}
+{% if more %}<p class="row center gap"><a class="btn" href="/cook?q={{ q|urlencode }}&most={{ most }}&cuisine={{ cuisine }}&diet={{ diet }}&meal={{ meal }}&minutes={{ minutes }}&page={{ more }}">Show more</a></p>{% endif %}
 {% elif q or cuisine or diet or stock %}
 <section class="card"><p><b>No dish found.</b> {% if meant %}Did you mean <a href="/cook?q={{ meant|urlencode }}"><b>{{ meant }}</b></a>? {% endif %}Try fewer words, another cuisine, or allow more missing.</p></section>
 {% else %}
 <section class="card"><p>Your kitchen is empty. <a href="/">Add some food</a>, type what you feel like, or pick a cuisine.</p></section>
-<div class="tiles" style="margin-top:18px">{% for x in ('italian', 'thai', 'french', 'indian', 'mexican', 'japanese') if x in k.cuisines %}<a class="btn" href="/cook?cuisine={{ x }}">{{ x|title }}</a>{% endfor %}</div>
+<div class="tiles gap">{% for x in ('italian', 'thai', 'french', 'indian', 'mexican', 'japanese') if x in k.cuisines %}<a class="btn" href="/cook?cuisine={{ x }}">{{ x|title }}</a>{% endfor %}</div>
 {% endif %}
 
 {% if minutes %}<p class="soft">Only dishes that say how long they take; most recipes do not.</p>{% endif %}

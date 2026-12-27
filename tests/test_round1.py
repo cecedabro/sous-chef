@@ -12,7 +12,7 @@ from unittest.mock import patch
 from fastapi.testclient import TestClient
 
 from engine import recipe_text
-from app.kitchen import Kitchen
+from app.logic.kitchen import Kitchen
 from app.web import create
 from engine.words import Words
 from engine.amounts import grams, nutrition

@@ -3,7 +3,7 @@ import datetime as dt
 
 from fastapi import Form, HTTPException, Request
 
-from .. import goals, nudges
+from ..logic import goals, nudges
 
 
 def add(app, c):

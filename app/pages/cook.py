@@ -11,10 +11,10 @@ from engine.amounts import state_of
 from engine.matching import words
 from engine.recipe_text import servings, times
 from engine.scale import scale, scale_step
-from .. import goals
-from ..find import ANY_MEAT, FREE
-from ..tonight import LESSONS, lesson_for, named
-from ..helper import Helper, Off
+from ..logic import goals
+from ..logic.find import ANY_MEAT, FREE
+from ..logic.tonight import LESSONS, lesson_for, named
+from ..logic.helper import Helper, Off
 
 SHOWN = 24
 MOST_KCAL = 2500                        # in one portion: then we read an amount wrongly

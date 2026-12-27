@@ -3,9 +3,9 @@ import json
 import re
 import unittest
 
-from app import goals
+from app.logic import goals
 from engine.recipe_text import times
-from app.kitchen import Kitchen
+from app.logic.kitchen import Kitchen
 from app.web import create
 from engine import amounts
 from engine.knowledge import Knowledge

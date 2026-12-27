@@ -6,7 +6,7 @@
 <link rel="icon" href="/static/icon.svg"><link rel="manifest" href="/static/app.webmanifest">
 <link rel="stylesheet" href="/static/app.css">
 </head>
-<body class="look-{{ look }}">
+<body>
 <a class="skip" href="#main">To the page</a>
 {% set part = 'cook' if here.startswith(('/cook', '/recipe', '/exact', '/idea', '/surprise')) else 'learn' if here.startswith(('/learn', '/read', '/sources')) else here.strip('/') %}
 <header class="bar-top"><div>
@@ -30,6 +30,6 @@
 {% block main %}{% endblock %}
 </main>
 <footer>Everything here has a source. <a href="/sources">See where it comes from</a></footer>
-<script src="/static/drawings.js"></script><script src="/static/app.js"></script>
+<script src="/static/app.js"></script>
 </body>
 </html>

@@ -120,6 +120,9 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 104 | 2026-12-27 | Rather an allergen too many: a product that often has it gets "may contain", also when some brands do not | Strictest rule wins. It costs a few dishes in the search | Proposed |
 | 105 | 2026-12-27 | Meat with bone counts without the bone, by the British table, unless the line says boneless | Whole chicken gave half as much protein again | Proposed |
 | 106 | 2026-12-27 | Dutch master is the only look of the app; the other picture styles go | Cédric: "The old masters look will just be the look period" | Agreed |
+| 107 | 2026-12-27 | The work is split over chats: UX and UI, engine and data model, sources and lineage, and a main chat that plans, checks and releases. Each has its own files, see [areas](areas/README.md) | Cédric: "experts" on the different aspects | Agreed |
+| 108 | 2026-12-27 | One stylesheet with all settings on top, and a page with every element that follows by itself; a test guards both | Cédric asked for both | Agreed |
+| 109 | 2026-12-27 | Only the main chat makes pictures; UX asks for them in words | One computer makes them, one list at a time. Cédric leaves open that UX may do it too | Proposed |
 
 ## Where we are
 

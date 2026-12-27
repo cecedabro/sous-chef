@@ -11,11 +11,11 @@ from unittest import mock
 
 from fastapi.testclient import TestClient
 
-from app.find import Finder
+from app.logic.find import Finder
 from engine.recipe_text import minutes, total_minutes as minutes_of
-from app.kitchen import Kitchen
+from app.logic.kitchen import Kitchen
 from app.pages.kitchen import place_of, with_date
-from app.tonight import time_of
+from app.logic.tonight import time_of
 from app.web import create
 from engine import allergens, amounts, dutch, ingredient_page
 from engine.knowledge import Knowledge
@@ -152,7 +152,7 @@ class Honest(unittest.TestCase):
             self.assertEqual(for_readers(said), real)
 
     def test_dinners_are_not_a_whole_day(self):
-        from app import goals
+        from app.logic import goals
         rows = [dict(id='energy-kcal', percent=27, limit=False, known=9), dict(id='calcium', percent=20, limit=False, known=9), dict(id='fibre', percent=9, limit=False, known=9), dict(id='iodine', percent=1, limit=False, known=9)]
         self.assertEqual([r['id'] for r in goals.on_the_low_side(dict(rows=rows, meals=5, lines=10, counted=9))], ['fibre'])
 

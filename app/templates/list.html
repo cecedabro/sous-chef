@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from 'parts.html' import pic with context %}{% block title %}{{ kinds[kind] }}{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import lesson, pic with context %}{% block title %}{{ kinds[kind] }}{% endblock %}
 {% block main %}
 <p class="soft"><a href="/learn">Learn</a></p><h1 class="first">{{ group or kinds[kind] }}</h1>
 <form class="row" action="/learn"><input type="hidden" name="kind" value="{{ kind }}">{% if group %}<input type="hidden" name="group" value="{{ group }}">{% endif %}<div class="grow"><input name="q" value="{{ q }}" aria-label="Search" placeholder="Search, English or Dutch"></div><button class="main">Search</button></form>
@@ -8,7 +8,7 @@
 {% if kind in ('ingredients', 'wild') %}
 <div class="tiles">{% for i, name, below, face in rows %}<a class="tile" href="/learn/ingredients/{{ i }}">{{ pic(face) }}<b>{{ name }}</b><small>{{ below }}</small></a>{% endfor %}</div>
 {% elif kind == 'lessons' %}
-{% for i, title, _, _ in rows %}{% set x = lessons[i] %}<aside class="lesson"><b>{{ x.title }}</b>{% if i in learned %} <span class="tag">learned</span>{% endif %}<br>{{ x.do }} <span class="soft">{{ x.why }} <a href="/read/{{ x.source }}">Where we read this</a></span></aside>{% endfor %}
+{% for i, title, _, _ in rows %}{% set x = lessons[i] %}{{ lesson(x, 'learned' if i in learned else '') }}{% endfor %}
 {% elif kind in ('mixes', 'cuisines') %}
 {% if pairs %}<h2>Together in most mixes</h2><div class="chips">{% for (a, b), n in pairs %}<a class="chip" href="/cook?meal=&q={{ (names[a] ~ ', ' ~ names[b])|urlencode }}">{{ names[a] }} + {{ names[b] }} <small>{{ n }} mixes</small></a>{% endfor %}</div><h2>All mixes</h2>{% endif %}
 <div class="tiles">{% for i, name, below, face in rows %}<a class="tile" href="/learn/{{ kind }}/{{ i }}">{% if face %}{{ pic(face) }}{% endif %}<b>{{ name }}</b><small>{{ below }}</small></a>{% endfor %}</div>
@@ -16,5 +16,5 @@
 <div class="rows">{% for i, name, below, _ in rows %}<a href="{{ '/read/' if kind == 'articles' else '/learn/' ~ kind ~ '/' }}{{ i }}"><b class="first">{{ name }}</b><small>{{ below }}</small></a>{% endfor %}</div>
 {% endif %}
 {% if not rows %}<section class="card"><p>Nothing found.{% if meant %} Did you mean <a href="/learn?q={{ meant|urlencode }}"><b>{{ meant }}</b></a>?{% else %} Try another word, or the English name.{% endif %}</p></section>{% endif %}
-{% if more %}<p class="row" style="justify-content:center;margin-top:20px"><a class="btn" href="/learn?kind={{ kind }}&group={{ group|urlencode }}&q={{ q|urlencode }}&page={{ more }}">Show more</a></p>{% endif %}
+{% if more %}<p class="row center gap"><a class="btn" href="/learn?kind={{ kind }}&group={{ group|urlencode }}&q={{ q|urlencode }}&page={{ more }}">Show more</a></p>{% endif %}
 {% endblock %}

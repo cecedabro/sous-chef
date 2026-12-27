@@ -1,9 +1,9 @@
 """What the second round of readers found (docs/reviews/2026-12-27-round-2.md). One test for every bug, so it cannot come back."""
 import unittest
 
-from app import goals
-from app.find import Finder
-from app.kitchen import Kitchen
+from app.logic import goals
+from app.logic.find import Finder
+from app.logic.kitchen import Kitchen
 from engine import amounts
 from engine.knowledge import Knowledge
 from engine.safety import Safety
@@ -90,7 +90,7 @@ class Search(unittest.TestCase):
 class Tonight(unittest.TestCase):
     def setUp(self):
         import collections
-        from app.tonight import Tonight as T
+        from app.logic.tonight import Tonight as T
         self.cuisines = collections.defaultdict(list)
         for c, found in K.cuisines.items():
             for r in found:
@@ -118,7 +118,7 @@ class Tonight(unittest.TestCase):
 
     def test_every_lesson_has_a_source_we_have(self):
         import re
-        from app.tonight import LESSONS, ROOT
+        from app.logic.tonight import LESSONS, ROOT
         for name, x in LESSONS.items():
             self.assertTrue((ROOT/x['source']).is_file(), name)
             re.compile(x['step'])
@@ -126,7 +126,7 @@ class Tonight(unittest.TestCase):
                 self.assertTrue(need in K.names or need.removeprefix('group:') in K.group.values(), need)
 
     def test_a_lesson_comes_once(self):
-        from app.tonight import lesson_for
+        from app.logic.tonight import lesson_for
         steps, food = [('', 'Boil the pasta.')], ['pasta']
         self.assertEqual(lesson_for(K, steps, food)[1], 'pasta-water')
         self.assertNotEqual((lesson_for(K, steps, food, {'pasta-water'}) or (0, 0))[1], 'pasta-water')
@@ -139,7 +139,7 @@ class Tonight(unittest.TestCase):
 
 class Helper(unittest.TestCase):
     def test_no_wine_for_somebody_who_is_pregnant(self):
-        from app.helper import Tools
+        from app.logic.helper import Tools
         from engine.methods import Methods
         kitchen = Kitchen(':memory:')
         dish = dict(title='Mussels', steps=[dict(id='pan', method='boil', text='Boil', uses=[{'item': 'white-wine'}, {'item': 'leek'}])])
@@ -159,7 +159,7 @@ class Cooking(unittest.TestCase):
         self.assertEqual(F.maybe(('lemon-juice',), {'lemon': 1}), 'lemon')
 
     def test_oil_to_fry_in_is_not_eaten(self):
-        from app.find import Line
+        from app.logic.find import Line
         self.assertTrue(F.stays_in_the_pan('x', Line('Oil for deep frying', True, ('vegetable-oil',)), None))
         self.assertFalse(F.stays_in_the_pan('x', Line('2 tablespoons oil', True, ('vegetable-oil',)), None))
 
