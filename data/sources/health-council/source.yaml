@@ -1,0 +1,30 @@
+id: health-council
+name: "Health Council of the Netherlands: norms and guidelines"
+makers: "Gezondheidsraad"
+url: https://www.gezondheidsraad.nl/
+licence: "All rights reserved, says each report. The website itself is CC0"
+licence_url: "https://www.gezondheidsraad.nl/service/copyright"
+retrieved: 2026-12-27
+kind: written
+gives: "The Dutch numbers for energy, protein, fats, vitamins and minerals, and the guidelines for good food"
+limits: >
+  For healthy people, mostly adults.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: not in git               # Not in git: the maker does not allow sharing it again, or does not say so clearly. The copy is on the Mac of the owner of this repo, in ~/sous-chef-sources/health-council/.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: gr-energy.pdf, proves: [gr-energy], url: "https://www.healthcouncil.nl/site/binaries/site-content/collections/documents/2022/08/16/dietary-reference-values-for-energy/Advisory_report-Dietary-reference-values-for-energy.pdf"}
+  - {file: gr-energy-background.pdf, proves: [gr-energy-background], url: "https://www.healthcouncil.nl/site/binaries/site-content/collections/documents/2022/08/16/dietary-reference-values-for-energy/Background-document_+DRVs-for-energy.pdf"}
+  - {file: gr-protein.pdf, proves: [gr-protein], url: "https://www.gezondheidsraad.nl/site/binaries/site-content/collections/documents/2021/03/02/voedingsnormen-voor-eiwitten/Advies-Voedingsnormen-voor-eiwitten-referentiewaarden-voor-de-inname-van-eiwitten.pdf"}
+  - {file: gr-vitamins.pdf, proves: [gr-vitamins], url: "https://www.gezondheidsraad.nl/site/binaries/site-content/collections/documents/2018/09/18/voedingsnormen-voor-vitamines-en-mineralen-voor-volwassenen/kernadvies+Voedingsnormen+voor+vitamines+en+mineralen+voor+volwassenen.pdf"}
+  - {file: gr-fats.pdf, proves: [gr-fats, gr-2026], url: "https://www.gezondheidsraad.nl/site/binaries/site-content/collections/documents/2026/07/07/samenvatting-advies-voedingsnormen-voor-vetten-vetzuren-verteerbare-koolhydraten-en-voedingsvezels/14-voedingsnormen-voor-vetten-vetzuren-verteerbare-koolhydraten-en-voedingsvezels-samenvatting.pdf"}
+  - {file: gr-2015.pdf, proves: [gr-2015], url: "https://www.gezondheidsraad.nl/site/binaries/site-content/collections/documents/2015/11/04/richtlijnen-goede-voeding-2015/201524_Richtlijnen+goede+voeding+2015.pdf"}
+  - {file: gr-2025.pdf, proves: [gr-2025], url: "https://www.gezondheidsraad.nl/site/binaries/site-content/collections/documents/2025/12/04/samenvatting-advies-richtlijnen-goede-voeding-eiwitbronnen-en-voedingspatronen-2025/19-richtlijnen-goede-voeding-eiwitbronnen-en-voedingspatronen-2025-samenvatting.pdf"}
+files: {}
+files_not_in_git:       # SHA-256, to see that it is still the same file
+  gr-energy.pdf: 3f91fcf2307ae7749fd9c89e9874b99fd6c6374b0584e4a26e46a3acbac02f7c
+  gr-energy-background.pdf: 1d99af75fbd64d2d4e11ec77c18940429b78e5abefc91b9bbf4bf22050d890ae
+  gr-protein.pdf: 18d8c3806cc97db3d1543d00dc0510eb1b8385f1c7e623eb1f73a52e53330f25
+  gr-vitamins.pdf: 2f96d2f83eb791165f8c706bc6fe4c6c67b0a6d01e0db960a09907ccf3785ee5
+  gr-fats.pdf: b880374bfddf941c3463b44253e8640255a7a2f4e31de65c477e675f3adee455
+  gr-2015.pdf: bfd0268d627e000e5a96787dbebf882bc529e7e01c7739d0ca1af9bd2ebcd19c
+  gr-2025.pdf: 0be3ba4bccd02bba7f5773e7d28520e38266a459da8b5ff466743b4319091e15

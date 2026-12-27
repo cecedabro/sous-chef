@@ -1,0 +1,38 @@
+id: voedingscentrum
+name: "Voedingscentrum: safe food, pregnancy and sport"
+makers: "Voedingscentrum"
+url: https://www.voedingscentrum.nl/
+licence: "Not found on the site"
+licence_url: "https://www.voedingscentrum.nl/nl/service/over-ons/privacy.aspx"
+retrieved: 2026-12-27
+kind: written
+gives: "Dutch advice on heating, fish, eggs, grains, pulses, potatoes, mushrooms, pregnancy and sport"
+limits: >
+  Written for everybody; the web pages change without notice.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: not in git               # Not in git: the maker does not allow sharing it again, or does not say so clearly. The copy is on the Mac of the owner of this repo, in ~/sous-chef-sources/voedingscentrum/.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: vc-core-temperature.html, proves: [vc-core-temperature], url: "https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx"}
+  - {file: vc-heating.html, proves: [vc-heating], url: "https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx"}
+  - {file: vc-fish.html, proves: [vc-fish], url: "https://www.voedingscentrum.nl/encyclopedie/vis.aspx"}
+  - {file: vc-parasites.html, proves: [vc-parasites], url: "https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx"}
+  - {file: vc-eggs.html, proves: [vc-eggs], url: "https://www.voedingscentrum.nl/encyclopedie/eieren.aspx"}
+  - {file: vc-grains.html, proves: [vc-grains], url: "https://www.voedingscentrum.nl/encyclopedie/granen-en-graanproducten.aspx"}
+  - {file: vc-pulses.html, proves: [vc-pulses], url: "https://www.voedingscentrum.nl/encyclopedie/peulvruchten.aspx"}
+  - {file: vc-mushrooms.html, proves: [vc-mushrooms], url: "https://www.voedingscentrum.nl/encyclopedie/paddenstoelen.aspx"}
+  - {file: vc-potato.html, proves: [vc-potato], url: "https://www.voedingscentrum.nl/encyclopedie/aardappelen.aspx"}
+  - {file: vc-pregnant.pdf, proves: [vc-pregnant], url: "https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20kind%20en%20ik/Zwanger/Voedingsadviezen%20voor%20zwangeren.pdf"}
+  - {file: vc-sport.pdf, proves: [vc-sport], url: "https://mobiel.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Professionals/Pers/Factsheets/Factsheet%20Sport%20en%20voeding.pdf"}
+files: {}
+files_not_in_git:       # SHA-256, to see that it is still the same file
+  vc-core-temperature.html: 305be874d38b9bbbcf619498812377b287986f399e91485535d3178f6cb64c73
+  vc-heating.html: 9ec4b405185ec7d8fb80c5f9815990b99ca5b4449633f790982daf5b48373752
+  vc-fish.html: 585e1ab6ab8a9a6c088c9a268b78b2fc0fd9ae6119558a89ff5b212d827cab08
+  vc-parasites.html: 0325cbf6a7ea9a59d1b387ff2974c8e3c6c3a7bf763ff2c810c9192c6efa11c5
+  vc-eggs.html: 248c4ead7e98e7c375a475ce64ab65aa98e8b065648b484094266819f72e10ff
+  vc-grains.html: c2e5fd75a6dad3717c299e3b64bbfb9b2b4a517b629dc0500525babf16012102
+  vc-pulses.html: cc851875336dfc258fc531f445c01c1db8425582176a9c3d4c0f41800892c824
+  vc-mushrooms.html: 8ff5b4d33db8564f0e0f33d91462ed38ebe1218c7156fd7247f17e80da32ec14
+  vc-potato.html: a431a1bb9b17714757e5ad312da779d62371330ff3094f44a40c55dcce5347fc
+  vc-pregnant.pdf: 22801c6b552abf8f31525f1098d4aec079ba672edcae4b82c63da835d2d238ef
+  vc-sport.pdf: 8cb1bf5213f118bb5163f3c013960662df1669d64d9d2cb4f2e3a98a37bcc96d

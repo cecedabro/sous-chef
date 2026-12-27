@@ -1,0 +1,17 @@
+id: fsanz-advice
+name: "FSANZ: cassava and bamboo shoots"
+makers: "Food Standards Australia New Zealand"
+url: https://www.foodstandards.gov.au/
+licence: "CC BY 4.0"
+licence_url: "https://www.foodstandards.gov.au/legal-policies/copyright"
+retrieved: 2026-12-27
+kind: written
+gives: "How to make cassava and bamboo shoots safe"
+limits: >
+  Not European: we found no Dutch or European advice for cooks.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: in git               # Our own copy, so that the proof stays when the page changes or goes.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: cassava.html, proves: [fsanz-cassava], url: "https://www.foodstandards.gov.au/consumer/chemicals/cassava"}
+files:
+  cassava.html: 59137a5add2daf52b48b378348b647eb5d0682517133ed3592243f5932fe858c

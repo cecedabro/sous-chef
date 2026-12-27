@@ -1,0 +1,23 @@
+id: bfr-advice
+name: "BfR: poisonous plants, herbs, flour and cinnamon"
+makers: "BfR, the German institute for risk assessment"
+url: https://www.bfr.bund.de/en/
+licence: "CC BY 4.0 (not the pictures)"
+licence_url: "https://www.bfr.bund.de/en/legal-notice/"
+retrieved: 2026-12-27
+kind: written
+gives: "Safety advice on wild plants, dried herbs, raw flour and cinnamon"
+limits: >
+  Web pages without their pictures, and one report of 2019.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: in git               # Our own copy, so that the proof stays when the page changes or goes.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: poisonous-plants.html, proves: [bfr-poisonous-plants], url: "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/poisonous-plants-how-to-protect-yourself-and-what-to-do-in-case-of-poisoning/"}
+  - {file: pa-herbs.pdf, proves: [bfr-pa-herbs], url: "https://www.bfr.bund.de/cm/349/pyrrolizidine-alkaloid-levels-in-dried-and-deep-frozen-spices-and-herbs-too-high.pdf"}
+  - {file: flour.html, proves: [bfr-flour], url: "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/escherichia-coli-in-flour-and-dough-what-is-important-for-enjoyment-without-remorse/"}
+  - {file: cinnamon.html, proves: [bfr-cinnamon], url: "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/faq-on-coumarin-in-cinnamon-and-other-foods/"}
+files:
+  poisonous-plants.html: 10440a947ff88559189de2f1dc10c3e1af52915f943109a3d53af760d81cab65
+  pa-herbs.pdf: 91f673ce4eb5090529929e6fe1efa96087988fa65cf70899882e7b3c88cbbc04
+  flour.html: 2b6c3f70ee75c9746341f6c1260a1647e698e6e13b6ee859635f6a4c63554423
+  cinnamon.html: e3d1da7c2724c2f1292c48924e32db56162e17e82ee64ad3e065d7d2616fbd5e
