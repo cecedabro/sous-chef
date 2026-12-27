@@ -99,11 +99,13 @@ Cucumber, flesh and skin, raw (raw; same food).
 | Potassium | 157 mg |
 | Zinc | 0.095 mg |
 | Iodine | 1.18 µg |
+| Selenium | 0 µg |
 | Vitamin A | 3.75 µg |
 | Vitamin B1 (thiamin) | 0.027 mg |
 | Vitamin B2 (riboflavin) | 0.033 mg |
 | Vitamin B3 (niacin) | 0.098 mg |
 | Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 8 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 2.8 mg |
 | Vitamin D | 0 µg |
@@ -111,6 +113,8 @@ Cucumber, flesh and skin, raw (raw; same food).
 | Vitamin K1 | 16.4 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20019. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Cucumber, Norwegian, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Cucumber, Norwegian, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

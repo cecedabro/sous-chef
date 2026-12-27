@@ -37,6 +37,7 @@ Persimmon, flesh and skin, raw (raw; same food).
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | below 0.1 mg |
 | Vitamin B6 | below 0.01 mg |
+| Folate (vitamin B11) | 8 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 3.41 mg |
 | Vitamin D | below 0.25 µg |
@@ -44,6 +45,8 @@ Persimmon, flesh and skin, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13066. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Persimmon raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

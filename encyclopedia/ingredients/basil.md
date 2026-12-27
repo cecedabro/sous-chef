@@ -8,7 +8,7 @@ Species of plant, herb. Latin: *Ocimum basilicum*. [Wikipedia](https://en.wikipe
 
 ## What it weighs
 
-decilitre: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Basil, fresh"); decilitre chopped: about 17.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Basil, fresh").
+decilitre: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Basil, fresh"); decilitre chopped: about 17.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Basil, fresh"); leaf: about 0.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Basil, fresh").
 
 ## Diet
 
@@ -86,11 +86,13 @@ Basil, fresh (raw; same food).
 | Magnesium | 64 mg |
 | Potassium | 295 mg |
 | Zinc | 0.81 mg |
+| Selenium | 0 µg |
 | Vitamin A | 262 µg |
 | Vitamin B1 (thiamin) | 0.034 mg |
 | Vitamin B2 (riboflavin) | 0.076 mg |
 | Vitamin B3 (niacin) | 0.9 mg |
 | Vitamin B6 | 0.16 mg |
+| Folate (vitamin B11) | 68 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 18 mg |
 | Vitamin D | 0 µg |
@@ -98,6 +100,8 @@ Basil, fresh (raw; same food).
 | Vitamin K1 | 415 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11033. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Basil, fresh ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Basil, fresh ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

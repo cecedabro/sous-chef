@@ -45,6 +45,7 @@ Quark, plain, 2-3% fat (as-sold; same food).
 | Energy | 75.7 kcal |
 | Protein | 7.28 g |
 | Fat | 3.23 g |
+| Saturated fat | 0.6 g |
 | Carbohydrate | 3.86 g |
 | Sugars | 3.86 g |
 | Fibre | 0.019 g |
@@ -61,6 +62,7 @@ Quark, plain, 2-3% fat (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.25 mg |
 | Vitamin B3 (niacin) | below 0.1 mg |
 | Vitamin B6 | 0.04 mg |
+| Folate (vitamin B11) | 26 µg |
 | Vitamin B12 | 0.25 µg |
 | Vitamin C | below 2 mg |
 | Vitamin D | trace |
@@ -68,6 +70,8 @@ Quark, plain, 2-3% fat (as-sold; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19646. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Saturated fat: Quark, 1 % fat ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Quark, 1 % fat ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

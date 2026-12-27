@@ -6,9 +6,14 @@
 
 Tomato sauce with herbs. [Wikipedia](https://en.wikipedia.org/wiki/Marinara_sauce) · [Wikidata Q2088642](https://www.wikidata.org/wiki/Q2088642)
 
+## What it weighs
+
+decilitre: about 103.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomato products, canned, sauce").
+
 ## Safety
 
 - allergen: may contain celery
+- allergen: may contain gluten
 
 ## Goes with
 

@@ -35,18 +35,22 @@ Chicken, drumstick, raw (raw; same food).
 | Magnesium | 18 mg |
 | Potassium | 211 mg |
 | Zinc | 1.86 mg |
+| Selenium | 11 µg |
 | Vitamin A | 14 µg |
 | Vitamin B1 (thiamin) | 0.083 mg |
 | Vitamin B2 (riboflavin) | 0.2 mg |
 | Vitamin B3 (niacin) | 4.84 mg |
 | Vitamin B6 | 0.35 mg |
 | Folate (vitamin B11) | 3 µg |
+| Vitamin B12 | 0.2 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0.1 µg |
 | Vitamin E | 0.19 mg |
 | Vitamin K1 | 2.5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36022. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Chicken, drumstick, with skin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin B12: Chicken, drumstick, with skin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

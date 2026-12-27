@@ -59,16 +59,20 @@ Mortadella (as-sold; same food).
 | Zinc | 1.5 mg |
 | Iodine | 27.8 µg |
 | Selenium | below 5 µg |
+| Vitamin A | 5 µg |
 | Vitamin B1 (thiamin) | 0.33 mg |
 | Vitamin B2 (riboflavin) | 0.16 mg |
 | Vitamin B3 (niacin) | 4.09 mg |
 | Vitamin B6 | 0.25 mg |
 | Folate (vitamin B11) | 31.5 µg |
 | Vitamin B12 | 0.68 µg |
+| Vitamin C | 24.8 mg |
 | Vitamin D | 0.78 µg |
 | Vitamin E | 0.5 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30789. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Mortadella ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin C: Mortadella ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

@@ -45,7 +45,10 @@ Tarragon, fresh (raw; same food).
 | Energy | 49 kcal |
 | Protein | 3.4 g |
 | Fat | 1.1 g |
+| Saturated fat | 0.6 g |
 | Carbohydrate | 6.3 g |
+| Sugars | 1.2 g |
+| Fibre | 6.2 g |
 | Salt | 0.0225 g (calculated) |
 | Calcium | 170 mg |
 | Magnesium | 51 mg |
@@ -58,6 +61,8 @@ Tarragon, fresh (raw; same food).
 | Vitamin D | 0 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-857. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Tarragon, fresh ([Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml)); Sugars: Tarragon, fresh ([Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml)); Saturated fat: Tarragon, fresh ([Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml)).
 
 ## Footprint
 

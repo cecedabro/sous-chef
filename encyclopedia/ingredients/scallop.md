@@ -59,15 +59,20 @@ Scallop, without coral, raw (raw; same food).
 | Potassium | 392 mg |
 | Zinc | 1.56 mg |
 | Selenium | 7.7 µg |
+| Vitamin A | 54 µg |
 | Vitamin B1 (thiamin) | below 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.046 mg |
 | Vitamin B3 (niacin) | 1.97 mg |
 | Vitamin B6 | 0.13 mg |
+| Folate (vitamin B11) | 10.7 µg |
 | Vitamin B12 | 2 µg |
+| Vitamin C | 3.2 mg |
 | Vitamin D | below 0.5 µg |
 | Vitamin E | 1.04 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10045. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Scallop raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin C: Scallop raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Folate (vitamin B11): Scallop raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

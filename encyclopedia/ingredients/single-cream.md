@@ -48,6 +48,7 @@ Cream, fresh, single (raw; same food).
 | Magnesium | 8 mg |
 | Potassium | 104 mg |
 | Zinc | 0.3 mg |
+| Selenium | 1.5 µg |
 | Vitamin A | 319 µg |
 | Vitamin B1 (thiamin) | 0.03 mg |
 | Vitamin B2 (riboflavin) | 0.19 mg |
@@ -60,6 +61,8 @@ Cream, fresh, single (raw; same food).
 | Vitamin E | 0.47 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 12-332. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Coffee cream 12% fat ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Recipes (12)
 

@@ -2,6 +2,10 @@
 
 *teriyakisaus*, sauce and condiment. 
 
+## What it weighs
+
+decilitre: about 121.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sauce, teriyaki, ready-to-serve").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

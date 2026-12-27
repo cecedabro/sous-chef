@@ -45,17 +45,23 @@ Water chestnut, raw (raw; same food).
 | Iron | 0.7 mg |
 | Magnesium | 14 mg |
 | Potassium | 530 mg |
+| Zinc | 0.7 mg |
 | Iodine | 0.5 µg |
+| Selenium | 2.4 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.09 mg |
 | Vitamin B2 (riboflavin) | 0.11 mg |
 | Vitamin B3 (niacin) | 1 mg |
 | Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 9.8 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 5 mg |
 | Vitamin D | 0 µg |
+| Vitamin E | 0.1 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.147. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Zinc: Water chestnut ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Selenium: Water chestnut ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin E: Water chestnut ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Folate (vitamin B11): Water chestnut ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Recipes (8)
 

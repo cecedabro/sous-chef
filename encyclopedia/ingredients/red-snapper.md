@@ -47,6 +47,7 @@ Snapper, raw (raw; same food).
 | Magnesium | 32 mg |
 | Potassium | 417 mg |
 | Zinc | 0.36 mg |
+| Selenium | 27 µg |
 | Vitamin A | 32 µg |
 | Vitamin B1 (thiamin) | 0.046 mg |
 | Vitamin B2 (riboflavin) | 0.003 mg |
@@ -60,6 +61,8 @@ Snapper, raw (raw; same food).
 | Vitamin K1 | 0.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26146. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Red snapper, flesh only, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

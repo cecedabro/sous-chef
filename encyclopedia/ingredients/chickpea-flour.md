@@ -55,6 +55,7 @@ Chick pea flour (as-sold; same food).
 | Fat | 6.69 g |
 | Saturated fat | 0.69 g |
 | Carbohydrate | 47 g |
+| Sugars | 2.3 g |
 | Fibre | 10.8 g |
 | Salt | 0.16 g |
 | Calcium | 45 mg |
@@ -62,11 +63,13 @@ Chick pea flour (as-sold; same food).
 | Magnesium | 166 mg |
 | Potassium | 846 mg |
 | Zinc | 2.81 mg |
+| Selenium | 4 µg |
 | Vitamin A | 2.08 µg |
 | Vitamin B1 (thiamin) | 0.49 mg |
 | Vitamin B2 (riboflavin) | 0.11 mg |
 | Vitamin B3 (niacin) | 1.76 mg |
 | Vitamin B6 | 0.49 mg |
+| Folate (vitamin B11) | 193 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
@@ -74,6 +77,8 @@ Chick pea flour (as-sold; same food).
 | Vitamin K1 | 9.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9580. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Sugars: Gram flour ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Selenium: Gram flour ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Gram flour ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

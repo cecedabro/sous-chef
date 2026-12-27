@@ -54,15 +54,21 @@ Guacamole, prepacked (as-sold; same food).
 | Magnesium | 26.7 mg |
 | Potassium | 440 mg |
 | Zinc | 0.4 mg |
+| Selenium | 0 µg |
 | Vitamin A | 9.33 µg |
 | Vitamin B1 (thiamin) | 0.094 mg |
 | Vitamin B2 (riboflavin) | 0.089 mg |
 | Vitamin B3 (niacin) | 1.45 mg |
 | Vitamin B6 | 0.36 mg |
 | Folate (vitamin B11) | 60.3 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 5 mg |
+| Vitamin D | 0 µg |
 | Vitamin E | 2.4 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25620. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Guacamole ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin C: Guacamole ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Guacamole ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin B12: Guacamole ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

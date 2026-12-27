@@ -45,10 +45,14 @@ Turkey, breast, without skin, raw (raw; same food).
 | Vitamin B3 (niacin) | 11.4 mg |
 | Vitamin B6 | 0.81 mg |
 | Folate (vitamin B11) | 9 µg |
+| Vitamin B12 | 0.52 µg |
 | Vitamin C | 0 mg |
+| Vitamin D | 0.15 µg |
 | Vitamin E | 0.2 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.204. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin D: Turkey breast, without skin, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin B12: Turkey breast, without skin, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Recipes (2)
 

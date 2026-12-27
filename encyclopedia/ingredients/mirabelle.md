@@ -40,11 +40,16 @@ Mirabelle plum, pitted, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.015 mg |
 | Vitamin B3 (niacin) | below 0.1 mg |
 | Vitamin B6 | 0.074 mg |
+| Folate (vitamin B11) | 2 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 5.29 mg |
+| Vitamin D | 0 µg |
 | Vitamin E | 1.52 mg |
 | Vitamin K1 | 1.82 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13027. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin D: Mirabelle plum raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin B12: Mirabelle plum raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Folate (vitamin B11): Mirabelle plum raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## The same in other databases
 

@@ -34,15 +34,22 @@ Raclette cheese, from cow's milk (as-sold; same food).
 | Fibre | 0 g |
 | Salt | 1.69 g |
 | Calcium | 658 mg |
+| Iron | 0.1 mg |
 | Magnesium | 24.5 mg |
 | Potassium | 75.9 mg |
 | Zinc | 3 mg |
 | Iodine | 20 µg |
 | Selenium | 8 µg |
+| Vitamin A | 271 µg |
 | Folate (vitamin B11) | 51 µg |
+| Vitamin B12 | 1.4 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.2 µg |
 | Vitamin E | 0.51 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12749. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Cheese, Raclette ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin A: Cheese, Raclette ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin C: Cheese, Raclette ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Cheese, Raclette ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin B12: Cheese, Raclette ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

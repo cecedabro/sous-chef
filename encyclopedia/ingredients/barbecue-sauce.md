@@ -63,6 +63,7 @@ Barbecue sauce, prepacked (as-sold; same food).
 | Magnesium | 12 mg |
 | Potassium | 220 mg |
 | Zinc | 0.1 mg |
+| Selenium | trace |
 | Vitamin A | 7.26 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
@@ -76,6 +77,8 @@ Barbecue sauce, prepacked (as-sold; same food).
 | Vitamin K1 | 1.62 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Barbecue sauce ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

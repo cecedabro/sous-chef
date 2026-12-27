@@ -1,6 +1,6 @@
 # Data
 
-Everything the app knows comes from here, and can be traced back to here. **You can update all of it without AI**: 15 of the 18 sources with one command, the other three by hand. See below.
+Everything the app knows comes from here, and can be traced back to here. **You can update all of it without AI**: 15 of the 18 datasets with one command, the other three by hand. See below.
 
 | Folder or file | What | Who changes it |
 |---|---|---|
@@ -9,6 +9,8 @@ Everything the app knows comes from here, and can be traced back to here. **You 
 | `links/auto/<name>.csv` | The same, found by comparing names | Only the script. Never edit |
 | `links/never.csv` | Links the script may not make, with the reason | By hand |
 | `links/never-values.csv` | One number in a table that cannot be right: bay leaf that is all sugar. Left out, so the app says "not known" | By hand |
+| `fill/fill.csv` | Which food in **another** table fills an empty place in a nutrition profile. The number itself is not in it: the build reads it in that table | `.venv/bin/python data/fill/fill.py`, where the rules are. Never edit |
+| `fill/weights.csv` | What a cup, a piece or a slice weighs, where we had nothing, with the row in the table it comes from | `.venv/bin/python data/fill/weights.py`, where the choices are. Never edit |
 | `links/edible.csv` | Which British food tells how much is left after peeling or boning, where the food has no link of its own | By AI, not checked |
 | `links/checked.csv` | Which links a person looked at | By `python3 -m pipeline review`, never by the AI |
 | `links/never-weights.csv` | Weights in a table that belong to something else: a sugar cube is no "piece" of sugar | By hand |
@@ -143,7 +145,9 @@ sqlite3 data/knowledge.db "SELECT amount, unit, food, record, folder FROM number
 
 How many ingredients have what: [data report](../docs/data-report.md). The links by hand and by name are not checked by a person yet.
 
-One nutrition profile always comes from one table; we never mix tables. No clear match means "not known", never zero.
+One nutrition profile comes from one table. An **empty place** in it may be filled from another table (`fill/fill.csv`, S10 in [sources.md](../docs/areas/sources.md)): the French table has no folate for an onion, five others do.
+Only for the same food, never over a number that is there, never for energy, protein, fat and carbohydrate, and always with the name of that other table. No clear match means "not known", never zero.
+A zero is not believed when the other tables have a number: Norway says 0 potassium for cream, Sweden 100. After a new edition or a new link: build, run `data/fill/fill.py`, and look at `git diff`.
 
 ## How we use the numbers
 
@@ -174,7 +178,15 @@ The build stops when a card misses something, a file was changed, a link points 
 
 The record of the RIVM footprint, like `nl:191`, is the row number in their sheet, because it has no codes. In a new edition those numbers can move; the links are made again by name, so only a line in `never.csv` has to be checked.
 
+## Reports and web pages
+
+The advice behind the goals, the safety rules and the allergens is not a dataset, but we keep a copy too, so the proof stays when a page disappears. Each maker has a card in `sources/`, and `documents:` says which source name in `knowledge/` or `safety/` stands on which file.
+`copy: in git` means the licence allows sharing it. `copy: not in git` means it does not, or is not clear: the file is only in `~/sous-chef-sources/<name>/` on one Mac, and the card has its SHA-256. **That folder is not in git, so it needs its own backup.**
+When the advice changes: read it again, change our rule, and then take the new copy.
+
 ## Attribution
+
+Reports and pages: European Union (EUR-Lex); EFSA; BfR, CC BY 4.0; FSANZ, CC BY 4.0; WHO, CC BY-NC-SA 3.0 IGO; Morton and others 2018, CC BY-NC 4.0; ISSN 2017, CC BY 4.0. Not changed. See their cards.
 
 Nutrition: Anses. 2025. Ciqual French food composition table, [doi.org/10.5281/zenodo.17550133](https://doi.org/10.5281/zenodo.17550133). The original is unchanged;
 the link table is ours.

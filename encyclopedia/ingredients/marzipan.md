@@ -42,6 +42,7 @@ Marzipan, homemade (as-sold; same food).
 | Saturated fat | 2.17 g |
 | Carbohydrate | 50.1 g |
 | Sugars | 48.7 g |
+| Fibre | 3.8 g |
 | Salt | 0.055 g (calculated) |
 | Calcium | 114 mg |
 | Iron | 1.63 mg |
@@ -62,6 +63,8 @@ Marzipan, homemade (as-sold; same food).
 | Vitamin E | 10.83 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-893. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Marzipan ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## The same in other databases
 

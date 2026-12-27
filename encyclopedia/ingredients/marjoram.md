@@ -82,11 +82,13 @@ Marjoram, dried (dried; same food).
 | Magnesium | 346 mg |
 | Potassium | 1520 mg |
 | Zinc | 3.6 mg |
+| Selenium | 5 µg |
 | Vitamin A | 401 µg |
 | Vitamin B1 (thiamin) | 0.29 mg |
 | Vitamin B2 (riboflavin) | 0.32 mg |
 | Vitamin B3 (niacin) | 4.12 mg |
 | Vitamin B6 | 1.19 mg |
+| Folate (vitamin B11) | 274 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 51.4 mg |
 | Vitamin D | 0 µg |
@@ -94,6 +96,8 @@ Marjoram, dried (dried; same food).
 | Vitamin K1 | 622 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11034. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Marjoram, dried ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Marjoram, dried ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

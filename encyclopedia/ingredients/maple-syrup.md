@@ -49,11 +49,13 @@ Maple syrup (as-sold; same food).
 | Magnesium | 21 mg |
 | Potassium | 219 mg |
 | Zinc | 1.09 mg |
+| Selenium | 0.6 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.066 mg |
 | Vitamin B2 (riboflavin) | 1.27 mg |
 | Vitamin B3 (niacin) | 0.081 mg |
 | Vitamin B6 | 0.002 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
@@ -61,6 +63,8 @@ Maple syrup (as-sold; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31034. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Maple syrup ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Folate (vitamin B11): Maple syrup ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

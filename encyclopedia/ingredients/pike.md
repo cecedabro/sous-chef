@@ -37,6 +37,7 @@ Northern pike, raw (raw; same food).
 | Fibre | 0 g |
 | Salt | 0.13 g |
 | Calcium | 33 mg |
+| Iron | 0.2 mg |
 | Magnesium | 21 mg |
 | Potassium | 228 mg |
 | Zinc | 0.97 mg |
@@ -55,6 +56,8 @@ Northern pike, raw (raw; same food).
 | Vitamin K1 | 0.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 27011. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Pike northern, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## The same in other databases
 

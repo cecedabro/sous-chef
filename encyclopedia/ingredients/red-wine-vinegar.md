@@ -18,6 +18,7 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Safety
 
 - allergen: may contain sulphite
+- allergen: may contain gluten
 
 ## Goes with
 
@@ -48,6 +49,7 @@ Vinegar, red wine (as-sold; same food).
 | Energy | 20.6 kcal |
 | Protein | 0.25 g |
 | Fat | 0 g |
+| Saturated fat | 0 g |
 | Carbohydrate | trace |
 | Sugars | trace |
 | Fibre | 0 g |
@@ -70,6 +72,8 @@ Vinegar, red wine (as-sold; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11220. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Saturated fat: Vinegar, red wine ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Recipes (16)
 

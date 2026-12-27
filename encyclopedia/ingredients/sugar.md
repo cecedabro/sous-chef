@@ -78,11 +78,13 @@ Sugar, white (as-sold; same food).
 | Potassium | 13.5 mg |
 | Zinc | 0.02 mg |
 | Iodine | 0.3 µg |
+| Selenium | trace |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0.019 mg |
 | Vitamin B3 (niacin) | 0 mg |
 | Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
@@ -90,6 +92,8 @@ Sugar, white (as-sold; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31016. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Sugar, white ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Sugar white (refined sugar) ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

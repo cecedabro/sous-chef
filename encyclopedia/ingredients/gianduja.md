@@ -39,6 +39,7 @@ Chocolate (as-sold; borrowed from chocolate).
 | Potassium | 437 mg |
 | Zinc | 1.6993 mg |
 | Iodine | 3 µg |
+| Selenium | 4 µg |
 | Vitamin A | 6.8 µg |
 | Vitamin B1 (thiamin) | 0.14 mg |
 | Vitamin B2 (riboflavin) | 0.086 mg |
@@ -52,6 +53,8 @@ Chocolate (as-sold; borrowed from chocolate).
 | Vitamin K1 | 4.514 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food S500000. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Chocolate, plain ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

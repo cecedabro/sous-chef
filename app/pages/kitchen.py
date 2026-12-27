@@ -1,7 +1,7 @@
 """The kitchen: what is at home, where, and until when."""
-import collections
 import datetime as dt
 import re
+from dataclasses import dataclass
 
 from fastapi import Form, HTTPException, Request
 from fastapi.responses import JSONResponse
@@ -14,17 +14,9 @@ from ..logic.kitchen import LEVELS, PLACES
 
 NOT_COLD = {'potato', 'sweet-potato', 'onion', 'garlic', 'tomato', 'banana', 'avocado', 'pineapple', 'mango', 'melon', 'pumpkin', 'lemon', 'lime', 'orange', 'grapefruit', 'mandarin',
             'cucumber', 'zucchini', 'eggplant', 'bell-pepper'}              # Voedingscentrum: these keep better outside the fridge
-SHELVES = {
-    'Meat and fish': ('meat', 'fish'),
-    'Dairy and egg': ('dairy and egg',),
-    'Vegetables and fruit': ('vegetable', 'fruit', 'wild plant'),
-    'Herbs and spices': ('herb', 'spice'),
-    'Pasta, rice, bread, beans': ('grain, pasta and bread', 'plant protein and pulse', 'nut and seed'),
-    'Sauces, oil, stock': ('oil and fat', 'sauce and condiment', 'stock and soup'),
-    'Baking and sweet': ('baking and sweet',),
-    'Drinks': ('drink and liquid',),
-}
-SHELF = {group: shelf for shelf, groups in SHELVES.items() for group in groups}
+PARTS = ('fridge', 'freezer', 'pantry', 'spices')                           # how the page shows it. In the kitchen itself, the last two are the cupboard
+SHOW = {'days': 'Days until spoiled', 'amount': 'Amount', 'added': 'Date added', 'used': 'Last used'}
+SORT = {'days': ('Spoils', 'soonest first'), 'name': ('Name', 'A to Z'), 'amount': ('Amount', 'low first'), 'added': ('Added', 'newest first'), 'used': ('Last used', 'longest ago')}
 START = ('salt', 'black-pepper', 'olive-oil', 'butter', 'egg', 'milk', 'onion', 'garlic', 'potato', 'rice', 'pasta', 'flour', 'sugar', 'cheese', 'bread', 'canned-tomato')
 FROZEN_DAYS = 92                                                           # Voedingscentrum: 3 months or longer at -18 °C, it depends on the food. After that the taste goes, not the safety
 FROZEN_SOURCE = 'https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Professionals/Pers/Factsheets/Factsheet%20Bewaren%20van%20voedsel_Voedingscentrum_mei%202016.pdf'
@@ -65,18 +57,40 @@ def with_date(text, today):
     return (text[:m.start()], min(found, key=lambda d: abs((d - today).days))) if found else (text, None)         # the nearest one
 
 
+@dataclass(frozen=True)
+class Food:
+    """One thing on the page, with its four facts: the amount is in item"""
+    item: object                                                           # what Kitchen.stock() gives
+    days: int | None                                                       # until its date, below 0 = passed
+    added: int | None                                                      # days ago
+    used: int | None                                                       # days ago you last cooked with it. None: not yet
+
+
 def add(app, c):
     k, kitchen = c.k, c.kitchen
 
-    def shelves():
-        """{place: [(shelf, [(item, days left)])]}, what must go first in front"""
-        today, out = kitchen.today(), {p: collections.defaultdict(list) for p in PLACES}
+    def parts():
+        """{part: [Food]}, in the order he chose. Not chosen yet: what must go first in front"""
+        today, dates, out = kitchen.today(), kitchen.dates(), {p: [] for p in PARTS}
         for i, item in kitchen.stock().items():
-            shelf = 'Frozen' if item.place == 'freezer' else SHELF.get(k.group[i], 'Baking and sweet')
-            out[item.place][shelf].append((item, item.days(today)))
-        order = [*SHELVES, 'Frozen']
-        first = lambda x: (x[1] is None, x[1] or 0, k.names[x[0].ingredient])
-        return {p: [(shelf, sorted(items, key=first)) for shelf, items in sorted(by.items(), key=lambda x: order.index(x[0]))] for p, by in out.items()}
+            part = item.place if item.place != 'cupboard' else 'spices' if k.group[i] in ('spice', 'herb') else 'pantry'
+            when = dates.get(i)
+            out[part].append(Food(item, item.days(today), when and (today - when.added).days, when and when.used and (today - when.used).days))
+        first = {'days': lambda x: (x.days is None, x.days or 0), 'name': lambda x: (), 'amount': lambda x: (x.item.level != 'low',), 'added': lambda x: (x.added is None, x.added or 0),
+                 'used': lambda x: (x.used is not None, -(x.used or 0))}[look()['sort']]
+        for some in out.values():
+            some.sort(key=lambda x: (*first(x), k.names[x.item.ingredient]))
+        return out
+
+    def look():
+        """What stands with each food, and the order"""
+        kept = kitchen.get('kitchen_view', {})          # not 'look': up to 0.5.0 that held the art style, a word
+        return dict(show=[x for x in SHOW if x in kept.get('show', SHOW)], sort=kept.get('sort') if kept.get('sort') in SORT else 'days')
+
+    @app.post('/look')
+    def set_look(show: list[str] = Form([]), sort: str = Form(''), back: str = Form('/')):
+        kitchen.set('kitchen_view', dict(show=[x for x in SHOW if x in show], sort=sort if sort in SORT else 'days'))
+        return c.go(back)
 
     def left_over():
         """[(what is left, days old)] of the last days. When its meal is taken back, it is gone too."""
@@ -92,7 +106,7 @@ def add(app, c):
             raise HTTPException(400)
         rest, batch = x['portions'] - eaten if eaten else 0, None
         if eaten:
-            batch, _ = kitchen.cooked(x['recipe'], x['title'], kitchen.eaten(meal), [], eaten, x['serves'])
+            batch, _ = kitchen.cooked(x['recipe'], x['title'], kitchen.eaten(meal), [], eaten, x['serves'], leftovers=True)
         batch = kitchen.set_leftovers([dict(y, portions=rest) if y is x else y for y in some if y is not x or rest > 0], batch)
         return c.go('/', f"Logged: {x['title']}" if eaten else 'Gone', batch)
 
@@ -131,10 +145,9 @@ def add(app, c):
         meant = {w: g for w in again if (g := c.words.guess(w))}
         if nudge and 'picture' not in nudge and nudge['link'].startswith('/recipe/'):
             nudge['picture'] = next(iter(c.faces(nudge['link'].removeprefix('/recipe/'), 1)), None)
-        first = sorted((x.days(today), i) for i, x in stock.items() if x.days(today) is not None and x.days(today) <= 3 and not (x.date_kind == 'use_by' and x.days(today) < 0))
         passed = [i for i, x in stock.items() if x.date_kind == 'use_by' and x.days(today) is not None and x.days(today) < 0]
         listed = {x['ingredient'] for x in kitchen.shopping()}
-        return c.show(request, 'kitchen', mix=mix_of_today(), long_frozen=[i for i, day in kitchen.frozen_since().items() if (today - day).days > FROZEN_DAYS], frozen_source=FROZEN_SOURCE, tonight=tonight, meant=meant, left=left_over(), cooked_today=any(m['day'] == today.isoformat() for m in kitchen.meals(1)), shelves=shelves(), stock=stock, nudge=nudge, first=first, passed=passed, start=START,
+        return c.show(request, 'kitchen', mix=mix_of_today(), long_frozen=[i for i, day in kitchen.frozen_since().items() if (today - day).days > FROZEN_DAYS], frozen_source=FROZEN_SOURCE, tonight=tonight, meant=meant, left=left_over(), cooked_today=any(m['day'] == today.isoformat() for m in kitchen.meals(1)), parts=parts(), look=look(), shows=SHOW, sorts=SORT, chosen=chosen if (chosen := request.query_params.get('in')) in PARTS else '', stock=stock, nudge=nudge, passed=passed, start=START,
                       low=[i for i, x in stock.items() if x.level == 'low' and i not in listed])
 
     @app.post('/stock')

@@ -6,6 +6,10 @@
 
 [Wikidata Q56475549](https://www.wikidata.org/wiki/Q56475549)
 
+## What it weighs
+
+decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Olives, black, in oil, canned").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

@@ -19,6 +19,7 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 - allergen: contains gluten
 - allergen: may contain egg
+- allergen: may contain lupin
 
 ## Goes with
 
@@ -54,6 +55,7 @@ Pasta, dry, unenriched (dried; same food).
 | Potassium | 223 mg |
 | Zinc | 1.41 mg |
 | Selenium | 63.2 µg |
+| Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.09 mg |
 | Vitamin B2 (riboflavin) | 0.06 mg |
 | Vitamin B3 (niacin) | 1.7 mg |
@@ -66,6 +68,8 @@ Pasta, dry, unenriched (dried; same food).
 | Vitamin K1 | 0.1 µg |
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168927. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Pasta, plain, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## The same in other databases
 

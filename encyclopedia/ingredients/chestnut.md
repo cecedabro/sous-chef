@@ -69,12 +69,15 @@ Chestnut, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.092 mg |
 | Vitamin B3 (niacin) | 1.14 mg |
 | Vitamin B6 | 0.36 mg |
+| Folate (vitamin B11) | 54.7 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 41.6 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.5 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15024. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Chestnut, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

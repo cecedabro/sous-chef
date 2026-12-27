@@ -6,6 +6,10 @@
 
 Processed pork leg foodstuff. [Wikipedia](https://en.wikipedia.org/wiki/Ham) · [Nederlands](https://nl.wikipedia.org/wiki/Ham_%28vlees%29) · [Wikidata Q170486](https://www.wikidata.org/wiki/Q170486)
 
+## What it weighs
+
+slice: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ham, boiled").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

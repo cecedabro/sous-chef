@@ -64,6 +64,7 @@ White chocolate, bar (as-sold; same food).
 | Potassium | 350 mg |
 | Zinc | 0.9 mg |
 | Iodine | 0.8 µg |
+| Selenium | 0 µg |
 | Vitamin A | 12.8 µg |
 | Vitamin B1 (thiamin) | 0.08 mg |
 | Vitamin B2 (riboflavin) | 0.49 mg |
@@ -76,6 +77,8 @@ White chocolate, bar (as-sold; same food).
 | Vitamin E | 1.14 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31010. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Chocolate, white ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

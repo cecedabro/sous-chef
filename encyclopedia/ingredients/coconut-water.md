@@ -42,6 +42,7 @@ Coconut water (as-sold; same food).
 | Magnesium | 8.3 mg |
 | Potassium | 200 mg |
 | Zinc | below 0.05 mg |
+| Selenium | 0 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
@@ -55,6 +56,8 @@ Coconut water (as-sold; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 18011. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Coconut water ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Recipes (2)
 

@@ -8,7 +8,7 @@ Smoke-dried jalapeño. [Wikipedia](https://en.wikipedia.org/wiki/Chipotle) · [N
 
 ## What it weighs
 
-decilitre: about 15.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chile, sun-dried"); decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw").
+decilitre: about 15.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chile, sun-dried"); decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, hot chili, red, raw"); piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pepper, chili, red, raw").
 
 ## Diet
 

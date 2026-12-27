@@ -6,6 +6,10 @@
 
 Family of fishes. Latin: *Engraulidae*. [Wikipedia](https://en.wikipedia.org/wiki/Anchovy) · [Nederlands](https://nl.wikipedia.org/wiki/Ansjovissen) · [Wikidata Q192662](https://www.wikidata.org/wiki/Q192662)
 
+## What it weighs
+
+fillet: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Anchovy fillets, canned").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

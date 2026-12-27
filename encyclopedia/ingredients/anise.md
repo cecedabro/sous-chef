@@ -8,7 +8,7 @@ Latin: *Pimpinella anisum*. [Wikipedia](https://en.wikipedia.org/wiki/Anise) · 
 
 ## What it weighs
 
-teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Anise seeds"); decilitre whole: about 42.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, anise seed").
+teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Anise seeds"); decilitre whole: about 42.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, anise seed"); decilitre: about 45.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, anise seed").
 
 ## Diet
 

@@ -1,17 +1,18 @@
 """Effort, the filters that work together, your settings, and the numbers for the map."""
+import dataclasses
 import datetime as dt
 import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
 
-from app.logic.filters import Filters, Wish
+from app.logic.filters import ALL, NO_FILTER, Filters, Picked, Wish
 from app.logic.find import Finder
 from app.logic.kitchen import Kitchen
 from app.logic.tonight import Tonight
 from engine import tools
 from engine.answer import NO, UNKNOWN, YES
-from engine.cuisines import world_map
+from engine.cuisines import inside, tree, world_map
 from engine.effort import Work, effort
 from engine.knowledge import Knowledge
 
@@ -82,7 +83,119 @@ class Together(unittest.TestCase):
             self.assertRaises(ValueError, Wish, **wrong)
 
 
+    def test_every_choice_has_its_filter(self):
+        self.assertEqual({f.name for f in dataclasses.fields(Wish)}, set(ALL) | set(NO_FILTER))
+
+
+class Cuisines(unittest.TestCase):
+    def test_one_of_them_is_enough(self):
+        many = {h.id for h in F.find(HOME, Wish(cuisine=('italian', 'Eastern Asia'))).hits}
+        self.assertEqual(many, {h.id for c in ('italian', 'Eastern Asia') for h in F.find(HOME, Wish(cuisine=c)).hits})
+        self.assertTrue(any(h in K.every_cuisine['chinese'] for h in many))
+
+    def test_the_tree_counts_each_dish_once(self):
+        world, rest = tree(K)
+        for continent in world:
+            self.assertEqual(continent.dishes, len(set().union(*(K.dishes_of.get(c, ()) for c in inside(K, continent.name)))))
+            self.assertLessEqual(continent.dishes, sum(r.dishes for r in continent.inside))
+        leaves = {c.name for continent in world for region in continent.inside for c in region.inside} | {c.name for c in rest}
+        self.assertEqual(leaves, {c for c, some in K.dishes_of.items() if some})
+
+    def test_a_cuisine_that_does_not_exist(self):
+        self.assertRaises(ValueError, F.find, HOME, Wish(cuisine=('atlantis',)))
+
+
+class NotInIt(unittest.TestCase):
+    def test_allergies(self):
+        wish = Wish(allergies=('milk', 'nut'))
+        found = F.find(HOME, wish)
+        self.assertTrue(found.hits)
+        for h in found.hits:
+            self.assertEqual(F.finder.allergens(h.id, ('milk', 'nut')), ())
+            self.assertTrue(all(l.sure for l in F.finder.lines[h.id]))
+        everything = F.find(HOME, Wish())
+        gone = found.hidden['allergies']
+        self.assertEqual(len(found.hits) + gone.no + gone.unknown, len(everything.hits))
+        why = F.answers(found.hits[0], wish)['allergies'].because
+        self.assertIn('That is no proof', why[0])
+        self.assertIn('no person checked', why[-1])
+        self.assertNotIn('free from', ' '.join(why).lower())
+
+    def test_an_allergy_we_do_not_know_is_never_ignored(self):
+        self.assertRaises(ValueError, F.find, HOME, Wish(allergies=('kiwi',)))
+
+    def test_what_you_do_not_like(self):
+        hits = F.find(HOME, Wish(without=('tomato',))).hits
+        self.assertTrue(hits)
+        for h in hits:
+            self.assertFalse(F.finder.has_any(h.id, ['tomato']), h.id)
+
+    def test_the_quick_way_says_the_same(self):
+        for i in ('tomato', 'garlic', 'milk', 'pork', 'raw-meat', 'cheese'):
+            for r in list(F.finder.info)[::40]:
+                self.assertEqual(F.finder.contains(r, i), F.finder.has_any(r, [i]), (r, i))
+
+
+class QuickPicks(unittest.TestCase):
+    def setUp(self):
+        self.s = Kitchen(':memory:')
+        self.s.set_diet('no meat')
+        self.s.dislike('tomato')
+
+    def test_there_and_back(self):
+        wish = F.standard(self.s, minutes=30, cuisine=('Asia',), without=('tomato', 'celery'))
+        kept = F.choices(wish, self.s)
+        self.assertEqual(kept, {'cuisine': ['Asia'], 'minutes': 30, 'without': ['celery']})
+        self.s.save_pick('Quick Asia', kept)
+        self.assertEqual(F.pick(self.s.picks()['Quick Asia']['choices'], self.s), Picked(wish, ()))
+
+    def test_only_what_he_ticked(self):
+        wish = F.standard(self.s, minutes=30, home='few')
+        kept = F.choices(wish, self.s, only=('minutes', 'diet', 'allergies'))
+        self.assertEqual(kept, {'minutes': 30, 'diet': 'no meat'})                  # diet: also when Me changes later
+        now = F.standard(self.s, home='all', minutes=90, allergies=())
+        self.assertEqual(F.pick(kept, self.s, now).wish, dataclasses.replace(now, minutes=30))
+
+    def test_everything_is_a_choice_too(self):
+        self.assertEqual(F.pick(F.choices(F.standard(self.s, diet=''), self.s), self.s).wish.diet, '')
+
+    def test_a_new_allergy_holds_for_an_old_pick(self):
+        self.s.save_pick('Old', F.choices(F.standard(self.s, minutes=30), self.s))
+        self.s.set('allergies', ['nut'])
+        self.assertEqual(F.pick(self.s.picks()['Old']['choices'], self.s).wish.allergies, ('nut',))
+        self.assertEqual(F.pick({'allergies': []}, self.s).wish.allergies, ('nut',))
+
+    def test_what_no_longer_exists_does_not_break_it(self):
+        got = F.pick({'cuisine': ['greek', 'atlantis'], 'diet': 'keto', 'moon': 1, 'effort': ['hard'], 'minutes': 20}, self.s)
+        self.assertEqual((got.wish.cuisine, got.wish.diet, got.wish.effort, got.wish.minutes), (('greek',), 'no meat', (), 20))
+        self.assertEqual(set(got.gone), {'cuisine: atlantis', 'diet: keto', 'moon', 'effort: hard'})
+
+    def test_save_change_remove(self):
+        s = self.s
+        s.save_pick('One', {'minutes': 20})
+        s.save_pick('Two', {})
+        s.save_pick(' First  one ', {'minutes': 25}, 'salmon', old='One')
+        self.assertEqual(list(s.picks().items()), [('First one', {'choices': {'minutes': 25}, 'picture': 'salmon'}), ('Two', {'choices': {}, 'picture': None})])
+        for wrong in (('', None), ('two', None), ('x' * 41, None), ('Three', 'never')):
+            self.assertRaises(ValueError, s.save_pick, wrong[0], {}, None, wrong[1])
+        s.drop_pick('Two')
+        self.assertEqual(list(s.picks()), ['First one'])
+
+
 class Settings(unittest.TestCase):
+    def test_dislikes_and_a_standard_for_one_serving(self):
+        s = Kitchen(':memory:')
+        self.assertEqual((s.dislikes(), s.per_serving(), s.picks()), ([], {}, {}))
+        s.dislike('tomato')
+        s.dislike('celery')
+        s.dislike('tomato', False)
+        self.assertEqual(F.standard(s).without, ('celery',))
+        s.set_per_serving({'energy-kcal': (None, 700), 'protein': (30, None)})
+        s.set_per_serving({'energy-kcal': (None, None)})
+        self.assertEqual(s.per_serving(), {'protein': (30, None)})
+        for wrong in ({'fat': (30, 20)}, {'fat': (-1, None)}, {'gold': (1, 2)}, {'fat': (None, float('nan'))}):
+            self.assertRaises(ValueError, s.set_per_serving, wrong)
+
     def test_tools_and_diet(self):
         s = Kitchen(':memory:')
         self.assertEqual((s.tools(), s.diet()), ({}, ''))
@@ -118,12 +231,14 @@ class Settings(unittest.TestCase):
             s.put(i)
         s.set_diet('vegetarian')
         s.set_tools({'oven': False})
+        s.dislike('tomato')
         s.today = lambda: dt.date(2026, 12, 27)
         picks = Tonight(K, F.finder, F.cuisines).picks(s, [], set())
         self.assertTrue(picks)
         for p in picks:
             self.assertEqual(F.finder.suits(p['id'], 'vegetarian').says, YES)
             self.assertNotEqual(tools.enough(K.recipe_tools.get(p['id']), {'oven': False}).says, NO)
+            self.assertFalse(F.finder.contains(p['id'], 'tomato'))
 
 
 class Map(unittest.TestCase):

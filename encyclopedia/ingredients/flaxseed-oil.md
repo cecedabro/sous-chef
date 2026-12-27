@@ -34,11 +34,13 @@ Linseed oil (as-sold; same food).
 | Magnesium | 0 mg |
 | Potassium | 0 mg |
 | Zinc | 0.07 mg |
+| Selenium | 0 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
 | Vitamin B3 (niacin) | 0 mg |
 | Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
@@ -46,6 +48,8 @@ Linseed oil (as-sold; same food).
 | Vitamin K1 | 9.3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17180. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Oil, linseed ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Oil, linseed ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

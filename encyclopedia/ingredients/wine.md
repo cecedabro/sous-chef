@@ -6,6 +6,10 @@
 
 Alcoholic drink typically made from grapes through the fermentation process. [Wikipedia](https://en.wikipedia.org/wiki/Wine) · [Nederlands](https://nl.wikipedia.org/wiki/Wijn) · [Wikidata Q282](https://www.wikidata.org/wiki/Q282)
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wine, white, dry, 10 vol-% alcohol").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

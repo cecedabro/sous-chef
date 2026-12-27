@@ -8,7 +8,8 @@ import csv
 import re
 import statistics
 
-from .cards import LINKS
+from .cards import LINKS, SOURCES
+from .tables import PREFIX, sheet
 
 NOT_AS_WE_BUY_IT = {'duck', 'sea-bass', 'pork-belly'}       # duck without its skin and fat, a sea bass that is cleaned already, belly that is sold without bones here
 
@@ -43,6 +44,14 @@ def pairs(foods):
             yield m[1], part, f, bare
 
 
+def alive():
+    """{code: share} of the food that the British table itself calls "purchased alive": mussels in their shell. It gives that share as "edible proportion"."""
+    rows = iter(sheet(SOURCES/'cofid/cofid-2021.xlsx', '1.2 Factors'))
+    head = next(rows)
+    code, what, share_at = (head.index(x) for x in ('Food Code', 'Description', 'Edible proportion'))
+    return {PREFIX['cofid'] + str(r[code]): float(r[share_at]) for r in rows if r[code] and 'purchased alive' in str(r[what]).lower() and re.fullmatch(r'0?\.\d+', str(r[share_at]))}
+
+
 def read(foods, links):
     """foods: the British table. links: {code: [ingredient]} of raw or as-sold food -> [(ingredient, thrown away, share, code with, code without)], one for each ingredient"""
     out, by_hand = collections.defaultdict(list), collections.defaultdict(list)
@@ -56,4 +65,7 @@ def read(foods, links):
         for i in {*links.get(bare.code, ()), *by_hand.get(bare.code, ())}:
             if i not in NOT_AS_WE_BUY_IT:
                 out[i].append((away, part, whole.code, bare.code))
+    for code, part in alive().items():
+        for i in links.get(code, ()):
+            out[i].append(('shells', part, code, code))
     return [(i, *sorted(some, key=lambda x: (len(x[0]), x[2]))[0]) for i, some in sorted(out.items())]

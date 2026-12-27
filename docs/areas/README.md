@@ -35,4 +35,4 @@ Example, "protein for somebody of 75 kg": sources puts the rule with its source 
 - Is the only one that makes pictures: they are made on one computer, one list at a time. UX asks for them in its hand-over, in words.
 - Keeps `README.md`, `AGENTS.md`, `docs/decisions.md` and `docs/feedback/`.
 
-**Busy now:** [what the filter needs](filter-data.md), one list for all chats.
+**Busy now:** [wave 2](wave-2.md), who does what in which order, and [what the filter needs](filter-data.md), one list for all chats.

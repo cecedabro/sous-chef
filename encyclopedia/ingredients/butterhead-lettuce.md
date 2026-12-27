@@ -41,6 +41,7 @@ Butterhead lettuce raw (raw; same food).
 | Potassium | 306 mg |
 | Zinc | 0.3 mg |
 | Iodine | 1.817 µg |
+| Selenium | 0.1 µg |
 | Vitamin A | 365 µg |
 | Vitamin B1 (thiamin) | 0.047 mg |
 | Vitamin B2 (riboflavin) | 0.032 mg |
@@ -54,6 +55,8 @@ Butterhead lettuce raw (raw; same food).
 | Vitamin K1 | 116 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G105100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Butterhead lettuce, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Recipes (5)
 

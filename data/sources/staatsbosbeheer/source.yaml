@@ -1,0 +1,18 @@
+id: staatsbosbeheer
+name: "Staatsbosbeheer: rules for picking"
+makers: "Staatsbosbeheer"
+url: https://www.staatsbosbeheer.nl/
+licence: "All rights reserved"
+licence_url: "https://www.staatsbosbeheer.nl/disclaimer"
+retrieved: 2026-12-27
+kind: written
+gives: "What you may pick in Dutch state forests"
+limits: >
+  Only for the land of Staatsbosbeheer.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: not in git               # Not in git: the maker does not allow sharing it again, or does not say so clearly. The copy is on the Mac of the owner of this repo, in ~/sous-chef-sources/staatsbosbeheer/.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: sbb-picking.html, proves: [sbb-picking], url: "https://www.staatsbosbeheer.nl/contact/toegangsregels/wildplukken"}
+files: {}
+files_not_in_git:       # SHA-256, to see that it is still the same file
+  sbb-picking.html: ecf869bd8721b7d18a469c8335c39ced073b47ce819e4674cfd88df7a0ed718c

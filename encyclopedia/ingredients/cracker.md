@@ -14,6 +14,7 @@
 
 - allergen: contains gluten
 - allergen: may contain milk
+- allergen: may contain nut
 - allergen: may contain sesame
 
 ## Goes with

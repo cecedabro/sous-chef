@@ -2,6 +2,10 @@
 
 *roséwijn*, drink and liquid. Family: rosé wine → wine.
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wine, white, dry, 10 vol-% alcohol").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

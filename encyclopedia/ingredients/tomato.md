@@ -82,15 +82,21 @@ Tomato, raw (average) (raw; same food).
 | Magnesium | 7.49 mg |
 | Potassium | 225 mg |
 | Zinc | 0.092 mg |
+| Selenium | 0 µg |
 | Vitamin A | 72.9 µg |
 | Vitamin B2 (riboflavin) | 0.0065 mg |
 | Vitamin B3 (niacin) | 0.51 mg |
 | Vitamin B6 | 0.073 mg |
+| Folate (vitamin B11) | 16 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 20.1 mg |
+| Vitamin D | 0 µg |
 | Vitamin E | 0.52 mg |
 | Vitamin K1 | 1.34 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20385. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Tomato, imported, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Tomato, imported, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin B12: Tomato, imported, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Tomato, imported, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

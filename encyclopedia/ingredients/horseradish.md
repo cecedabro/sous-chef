@@ -6,6 +6,10 @@
 
 Latin: *Armoracia rusticana*. [Wikipedia](https://en.wikipedia.org/wiki/Horseradish) · [Nederlands](https://nl.wikipedia.org/wiki/Mierik) · [Wikidata Q26545](https://www.wikidata.org/wiki/Q26545)
 
+## What it weighs
+
+decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Horseradish, prepared").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -52,6 +56,7 @@ Horseradish, raw (raw; same food).
 | Fat | 0.45 g |
 | Saturated fat | 0.088 g |
 | Carbohydrate | 7.79 g |
+| Sugars | 8.25 g |
 | Fibre | 7.5 g |
 | Salt | 0.033 g |
 | Calcium | 102 mg |
@@ -66,12 +71,15 @@ Horseradish, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.11 mg |
 | Vitamin B3 (niacin) | 0.55 mg |
 | Vitamin B6 | 0.18 mg |
+| Folate (vitamin B11) | 59 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 134 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | trace |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11016. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Sugars: Horseradish raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Folate (vitamin B11): Horseradish raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

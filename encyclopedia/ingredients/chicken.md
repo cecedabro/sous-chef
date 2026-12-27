@@ -68,6 +68,7 @@ Chicken, meat and skin, raw (raw; same food).
 | Fibre | 0 g |
 | Salt | 0.15 g |
 | Calcium | 7.5 mg |
+| Iron | 0.5 mg |
 | Magnesium | 24.5 mg |
 | Potassium | 263 mg |
 | Zinc | 1.5 mg |
@@ -78,12 +79,15 @@ Chicken, meat and skin, raw (raw; same food).
 | Vitamin B3 (niacin) | 6.68 mg |
 | Vitamin B6 | 0.71 mg |
 | Folate (vitamin B11) | 6 µg |
+| Vitamin B12 | 0.3 µg |
 | Vitamin C | 1.6 mg |
 | Vitamin D | 0.2 µg |
 | Vitamin E | 0.44 mg |
 | Vitamin K1 | 1.5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36016. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Chicken, with skin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin B12: Chicken, with skin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

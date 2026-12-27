@@ -48,6 +48,7 @@ Milk kefir (as-sold; same food).
 | Zinc | 0.44 mg |
 | Iodine | 24.3 µg |
 | Selenium | 1.3 µg |
+| Vitamin A | 14 µg |
 | Vitamin B1 (thiamin) | 0.045 mg |
 | Vitamin B2 (riboflavin) | 0.2 mg |
 | Vitamin B3 (niacin) | 0.087 mg |
@@ -60,6 +61,8 @@ Milk kefir (as-sold; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19865. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Milk, cultured, whole, Kefir, Tine ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Recipes (5)
 

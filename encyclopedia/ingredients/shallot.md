@@ -8,7 +8,7 @@ Botanical variety of the onion species Allium cepa. Latin: *Allium ascalonicum*.
 
 ## What it weighs
 
-piece large: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw"); piece small: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw"); decilitre chopped: about 67.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Shallots, raw").
+piece large: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw"); piece small: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw"); decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw"); decilitre chopped: about 67.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Shallots, raw"); piece: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Shallot, raw").
 
 ## Diet
 
@@ -74,11 +74,13 @@ Shallot, raw (raw; same food).
 | Magnesium | 7.5 mg |
 | Potassium | 220 mg |
 | Zinc | 0.2 mg |
+| Selenium | 1 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.036 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.2 mg |
 | Vitamin B6 | 0.1 mg |
+| Folate (vitamin B11) | 17 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 8 mg |
 | Vitamin D | 0 µg |
@@ -86,6 +88,8 @@ Shallot, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20097. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Shallot, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Shallot, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

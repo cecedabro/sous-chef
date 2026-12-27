@@ -37,6 +37,7 @@ Shark, raw (raw; same food).
 | Magnesium | 37 mg |
 | Potassium | 355 mg |
 | Zinc | 0.43 mg |
+| Selenium | 20 µg |
 | Vitamin A | 70 µg |
 | Vitamin B1 (thiamin) | 0.031 mg |
 | Vitamin B2 (riboflavin) | 0.046 mg |
@@ -50,6 +51,8 @@ Shark, raw (raw; same food).
 | Vitamin K1 | 0.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26162. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Dogfish, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

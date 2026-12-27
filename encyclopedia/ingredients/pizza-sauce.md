@@ -6,6 +6,10 @@
 
 Type of sauce. [Wikidata Q115618436](https://www.wikidata.org/wiki/Q115618436)
 
+## What it weighs
+
+decilitre: about 103.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomato products, canned, sauce").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -14,6 +18,7 @@ Type of sauce. [Wikidata Q115618436](https://www.wikidata.org/wiki/Q115618436)
 ## Safety
 
 - allergen: may contain celery
+- allergen: may contain gluten
 
 ## Goes with
 

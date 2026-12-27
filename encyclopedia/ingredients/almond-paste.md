@@ -39,12 +39,15 @@ Marzipan or almond paste, prepacked (as-sold; same food).
 | Vitamin B3 (niacin) | 0.34 mg |
 | Vitamin B6 | 0.019 mg |
 | Folate (vitamin B11) | 13.5 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 5.52 mg |
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15201. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin B12: Almond paste ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

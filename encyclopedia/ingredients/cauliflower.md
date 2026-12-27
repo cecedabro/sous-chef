@@ -8,7 +8,7 @@ Vegetable in the species Brassica oleracea commonly called cauliflower. Latin: *
 
 ## What it weighs
 
-floret: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cauliflower, raw"); piece: about 480 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cauliflower, raw"); decilitre chopped: about 45.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cauliflower, raw").
+floret: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cauliflower, raw"); piece: about 480 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cauliflower, raw"); decilitre chopped: about 45.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cauliflower, raw"); decilitre: about 45.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cauliflower, raw").
 
 ## Diet
 
@@ -82,11 +82,13 @@ Cauliflower, raw (raw; same food).
 | Magnesium | 9.8 mg |
 | Potassium | 270 mg |
 | Zinc | 0.22 mg |
+| Selenium | 1 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.031 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.26 mg |
 | Vitamin B6 | 0.22 mg |
+| Folate (vitamin B11) | 103 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 48.2 mg |
 | Vitamin D | 0 µg |
@@ -94,6 +96,8 @@ Cauliflower, raw (raw; same food).
 | Vitamin K1 | 3.31 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20016. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Cauliflower, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Cauliflower, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

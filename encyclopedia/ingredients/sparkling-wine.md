@@ -6,6 +6,10 @@
 
 Wine with significant levels of carbon dioxide, making it fizzy, with pressure above 3 bar. [Wikipedia](https://en.wikipedia.org/wiki/Sparkling_wine) · [Nederlands](https://nl.wikipedia.org/wiki/Mousserende_wijn) · [Wikidata Q321263](https://www.wikidata.org/wiki/Q321263)
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wine, white, dry, 10 vol-% alcohol").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

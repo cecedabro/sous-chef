@@ -20,6 +20,7 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - allergen: may contain egg
 - allergen: contains gluten
 - allergen: may contain milk
+- allergen: may contain lupin
 
 ## Goes with
 

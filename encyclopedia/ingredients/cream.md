@@ -82,12 +82,15 @@ Cream 30% fat, liquid, UHT (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.12 mg |
 | Vitamin B3 (niacin) | below 0.2 mg |
 | Vitamin B6 | 0.02 mg |
+| Folate (vitamin B11) | 5.1 µg |
 | Vitamin B12 | 0.28 µg |
 | Vitamin C | 2.44 mg |
 | Vitamin D | trace |
 | Vitamin E | 0.49 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19417. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Cream (average) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## The same in other databases
 

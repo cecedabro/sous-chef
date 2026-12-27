@@ -50,6 +50,7 @@ Watermelon, flesh without skin, without seeds, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.01 mg |
 | Vitamin B3 (niacin) | 0.3 mg |
 | Vitamin B6 | 0.064 mg |
+| Folate (vitamin B11) | 6 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 4.26 mg |
 | Vitamin D | 0 µg |
@@ -57,6 +58,8 @@ Watermelon, flesh without skin, without seeds, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13036. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Watermelon raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

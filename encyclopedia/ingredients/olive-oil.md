@@ -73,11 +73,13 @@ Olive oil, extra virgin (as-sold; same food).
 | Magnesium | below 0.05 mg |
 | Potassium | below 0.3 mg |
 | Zinc | below 0.05 mg |
+| Selenium | 0 µg |
 | Vitamin A | 17.5 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
 | Vitamin B3 (niacin) | 0 mg |
 | Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | below 0.25 µg |
@@ -85,6 +87,8 @@ Olive oil, extra virgin (as-sold; same food).
 | Vitamin K1 | 58.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17270. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Oil, olive ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Oil, olive ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

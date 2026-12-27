@@ -6,6 +6,10 @@
 
 Italian whey cheese. [Wikipedia](https://en.wikipedia.org/wiki/Ricotta) · [Nederlands](https://nl.wikipedia.org/wiki/Ricotta) · [Wikidata Q216781](https://www.wikidata.org/wiki/Q216781)
 
+## What it weighs
+
+decilitre: about 104.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, ricotta, whole milk").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

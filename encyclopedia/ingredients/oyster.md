@@ -6,6 +6,10 @@
 
 Salt-water bivalve mollusc. [Wikipedia](https://en.wikipedia.org/wiki/Oyster) · [Nederlands](https://nl.wikipedia.org/wiki/Oester_%28gerecht%29) · [Wikidata Q107411](https://www.wikidata.org/wiki/Q107411)
 
+## What it weighs
+
+piece: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Oyster, common, raw").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -53,6 +57,7 @@ Oyster, raw (raw; same food).
 | Zinc | 22.5 mg |
 | Iodine | 101 µg |
 | Selenium | 23.5 µg |
+| Vitamin A | 75 µg |
 | Vitamin B1 (thiamin) | 0.037 mg |
 | Vitamin B2 (riboflavin) | 0.15 mg |
 | Vitamin B3 (niacin) | 1.95 mg |
@@ -65,6 +70,8 @@ Oyster, raw (raw; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10011. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Oysters, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

@@ -47,15 +47,21 @@ Goose, meat, raw (raw; same food).
 | Potassium | 420 mg |
 | Zinc | 2.34 mg |
 | Selenium | 24 µg |
+| Vitamin A | 12 µg |
 | Vitamin B1 (thiamin) | 0.13 mg |
 | Vitamin B2 (riboflavin) | 0.38 mg |
 | Vitamin B3 (niacin) | 4.28 mg |
 | Vitamin B6 | 0.64 mg |
+| Folate (vitamin B11) | 5 µg |
 | Vitamin B12 | 0.49 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.4 µg |
 | Vitamin E | 0 mg |
 | Vitamin K1 | 4.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36500. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Goose, without skin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin C: Goose, without skin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Goose raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Folate (vitamin B11): Goose raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

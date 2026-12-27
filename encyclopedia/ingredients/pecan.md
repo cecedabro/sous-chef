@@ -65,6 +65,7 @@ Pecan nut, no added salt (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.13 mg |
 | Vitamin B3 (niacin) | 1.17 mg |
 | Vitamin B6 | 0.21 mg |
+| Folate (vitamin B11) | 33 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 1.1 mg |
 | Vitamin D | 0 µg |
@@ -72,6 +73,8 @@ Pecan nut, no added salt (as-sold; same food).
 | Vitamin K1 | 3.5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15026. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Pecan nuts ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

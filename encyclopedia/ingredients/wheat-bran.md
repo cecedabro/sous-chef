@@ -54,6 +54,7 @@ Wheat bran, raw (raw; same food).
 | Potassium | 1340 mg |
 | Zinc | 9.2 mg |
 | Iodine | 2.4 µg |
+| Selenium | 28.8 µg |
 | Vitamin A | 1 µg |
 | Vitamin B1 (thiamin) | 0.83 mg |
 | Vitamin B2 (riboflavin) | 0.51 mg |
@@ -66,6 +67,8 @@ Wheat bran, raw (raw; same food).
 | Vitamin E | 1.6 mg |
 
 Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 431. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Wheat bran ([Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml)).
 
 ## Footprint
 

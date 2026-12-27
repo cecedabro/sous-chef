@@ -51,9 +51,13 @@ Veal, escalope, raw (raw; same food).
 | Vitamin B6 | 0.44 mg |
 | Folate (vitamin B11) | 5 µg |
 | Vitamin B12 | 2 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 1.4 µg |
 | Vitamin E | 0.15 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6521. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin C: Veal, escalope, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin D: Veal, escalope, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

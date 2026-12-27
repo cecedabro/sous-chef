@@ -8,7 +8,7 @@ Fruit of the coconut palm used as food and raw material. [Wikipedia](https://en.
 
 ## What it weighs
 
-piece: about 270 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Coconut, raw").
+piece: about 270 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Coconut, raw"); decilitre: about 33.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Nuts, coconut meat, raw").
 
 ## Diet
 
@@ -85,17 +85,22 @@ Coconut, pulp, fresh (raw; same food).
 | Potassium | 363 mg |
 | Zinc | 0.8 mg |
 | Iodine | 1.2 µg |
+| Selenium | 2 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.053 mg |
 | Vitamin B2 (riboflavin) | 0.015 mg |
 | Vitamin B3 (niacin) | 0.52 mg |
 | Vitamin B6 | 0.052 mg |
+| Folate (vitamin B11) | 26 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 3.15 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.24 mg |
 | Vitamin K1 | 0.2 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 15006. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Coconut, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin B12: Coconut, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Coconut, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

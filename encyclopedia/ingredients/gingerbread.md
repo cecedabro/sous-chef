@@ -36,14 +36,19 @@ Gingerbread, prepacked (as-sold; same food).
 | Potassium | 91.9 mg |
 | Zinc | 0.5 mg |
 | Iodine | 2 µg |
+| Selenium | 4 µg |
 | Vitamin B1 (thiamin) | 0.05 mg |
 | Vitamin B2 (riboflavin) | below 0.04 mg |
 | Vitamin B3 (niacin) | 0.34 mg |
 | Vitamin B6 | 0.16 mg |
+| Folate (vitamin B11) | 7 µg |
+| Vitamin B12 | 0.4 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin E | 0.57 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 23200. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Gingerbread, homemade ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin B12: Gingerbread, homemade ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Gingerbread, homemade ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

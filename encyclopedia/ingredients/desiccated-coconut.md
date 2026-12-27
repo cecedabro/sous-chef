@@ -6,6 +6,10 @@
 
 [Wikipedia](https://en.wikipedia.org/wiki/Grated_coconut) · [Wikidata Q11117594](https://www.wikidata.org/wiki/Q11117594)
 
+## What it weighs
+
+decilitre: about 39.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Nuts, coconut meat, dried (desiccated), sweetened, shredded").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

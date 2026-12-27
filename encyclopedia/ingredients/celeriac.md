@@ -93,11 +93,13 @@ Celeriac, raw (raw; same food).
 | Magnesium | 13 mg |
 | Potassium | 500 mg |
 | Zinc | 0.33 mg |
+| Selenium | 0.9 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.059 mg |
 | Vitamin B2 (riboflavin) | 0.041 mg |
 | Vitamin B3 (niacin) | 0.3 mg |
 | Vitamin B6 | 0.2 mg |
+| Folate (vitamin B11) | 76 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 2.87 mg |
 | Vitamin D | 0 µg |
@@ -105,6 +107,8 @@ Celeriac, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20055. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Celeriac, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Folate (vitamin B11): Celeriac raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

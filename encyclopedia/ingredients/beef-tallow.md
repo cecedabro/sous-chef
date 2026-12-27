@@ -36,6 +36,7 @@ Dripping, beef (as-sold; same food).
 | Potassium | 4 mg |
 | Iodine | 5 µg |
 | Selenium | trace |
+| Vitamin A | 31.3 µg |
 | Vitamin B1 (thiamin) | trace |
 | Vitamin B2 (riboflavin) | trace |
 | Vitamin B3 (niacin) | trace |
@@ -48,6 +49,8 @@ Dripping, beef (as-sold; same food).
 | Vitamin K1 | 24.5 µg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-487. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Beef tallow ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## The same in other databases
 

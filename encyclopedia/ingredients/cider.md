@@ -53,8 +53,13 @@ Cider (average) (as-sold; same food).
 | Iodine | 3.47 µg |
 | Selenium | below 7.29 µg |
 | Vitamin A | 0.062 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 3.5 mg |
+| Vitamin D | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 5003. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin C: Cider ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin D: Cider ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin B12: Cider ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## The same in other databases
 

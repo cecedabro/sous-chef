@@ -58,6 +58,7 @@ Split pea, dried (dried; same food).
 | Vitamin B2 (riboflavin) | 0.22 mg |
 | Vitamin B3 (niacin) | 2.89 mg |
 | Vitamin B6 | 0.17 mg |
+| Folate (vitamin B11) | 200 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 1.8 mg |
 | Vitamin D | 0 µg |
@@ -65,6 +66,8 @@ Split pea, dried (dried; same food).
 | Vitamin K1 | 14.5 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20515. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Pea, mature seed, split, dried ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

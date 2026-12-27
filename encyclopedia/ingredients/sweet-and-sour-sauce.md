@@ -38,9 +38,15 @@ Sweet and sour sauce, prepacked (as-sold; same food).
 | Sugars | 15.9 g |
 | Fibre | 0.97 g |
 | Salt | 1.015 g (calculated) |
+| Calcium | 13 mg |
+| Iron | 0.5 mg |
+| Magnesium | 3 mg |
+| Potassium | 21 mg |
 | Iodine | 1.2 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11163. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Iron: Sweet and sour sauce ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Calcium: Sweet and sour sauce ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Magnesium: Sweet and sour sauce ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Potassium: Sweet and sour sauce ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

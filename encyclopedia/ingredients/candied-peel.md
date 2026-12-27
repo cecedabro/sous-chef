@@ -42,6 +42,7 @@ Candied orange peel (as-sold; same food).
 | Salt | 0.1 g |
 | Calcium | 65 mg |
 | Iron | 1.5 mg |
+| Magnesium | 12 mg |
 | Potassium | 24 mg |
 | Zinc | 0.1 mg |
 | Vitamin A | 10 µg |
@@ -50,11 +51,14 @@ Candied orange peel (as-sold; same food).
 | Vitamin B3 (niacin) | 0.2 mg |
 | Vitamin B6 | 0 mg |
 | Folate (vitamin B11) | 0 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 3 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31021. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Magnesium: Peel, mixed ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin B12: Peel, mixed ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Recipes (1)
 

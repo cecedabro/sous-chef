@@ -48,12 +48,14 @@ Radish, white/mooli, raw (raw; same food).
 | Saturated fat | trace |
 | Carbohydrate | 2.9 g |
 | Sugars | 2.9 g |
+| Fibre | 1.6 g |
 | Salt | 0.0675 g (calculated) |
 | Calcium | 30 mg |
 | Iron | 0.4 mg |
 | Magnesium | 15 mg |
 | Potassium | 220 mg |
 | Zinc | 0.3 mg |
+| Selenium | 0.1 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.03 mg |
 | Vitamin B2 (riboflavin) | 0.02 mg |
@@ -66,6 +68,8 @@ Radish, white/mooli, raw (raw; same food).
 | Vitamin E | 0 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-331. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: White radish ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Selenium: White radish ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## The same in other databases
 

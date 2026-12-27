@@ -6,6 +6,10 @@
 
 Tomato based food. [Wikipedia](https://en.wikipedia.org/wiki/Tomato_purée) · [Nederlands](https://nl.wikipedia.org/wiki/Passata) · [Wikidata Q1114674](https://www.wikidata.org/wiki/Q1114674)
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Tomato purée").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

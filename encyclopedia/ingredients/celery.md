@@ -87,11 +87,13 @@ Celery stalk, raw (raw; same food).
 | Magnesium | 11 mg |
 | Potassium | 390 mg |
 | Zinc | 0.09 mg |
+| Selenium | trace |
 | Vitamin A | 6.22 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | below 0.1 mg |
 | Vitamin B6 | 0.052 mg |
+| Folate (vitamin B11) | 11 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 5.51 mg |
 | Vitamin D | 0 µg |
@@ -99,6 +101,8 @@ Celery stalk, raw (raw; same food).
 | Vitamin K1 | 4.86 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20023. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Celery, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Stalk celery raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

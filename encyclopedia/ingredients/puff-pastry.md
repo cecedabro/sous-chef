@@ -17,7 +17,9 @@ piece: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Safety
 
+- allergen: may contain egg
 - allergen: contains gluten
+- allergen: may contain lupin
 - allergen: may contain milk
 
 ## Taste

@@ -76,16 +76,21 @@ Chicken stock (as-sold; same food).
 | Potassium | 11 mg |
 | Zinc | 0.04 mg |
 | Iodine | 0.3 µg |
+| Selenium | 2.2 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.01 mg |
 | Vitamin B2 (riboflavin) | 0.03 mg |
 | Vitamin B3 (niacin) | 0.2 mg |
 | Vitamin B6 | 0 mg |
+| Folate (vitamin B11) | 5 µg |
 | Vitamin B12 | 0.1 µg |
 | Vitamin C | 0 mg |
+| Vitamin D | 0 µg |
 | Vitamin E | 0.02 mg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food X411243. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Soup, stock, chicken, home-prepared ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Vitamin D: Stock, chicken, ready made, retail ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Soup, stock, chicken, home-prepared ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Recipes (142)
 

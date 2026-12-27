@@ -73,10 +73,14 @@ Duck, meat, raw (raw; same food).
 | Vitamin B6 | 0.34 mg |
 | Folate (vitamin B11) | 25 µg |
 | Vitamin B12 | 0.4 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0.1 µg |
+| Vitamin E | 0 mg |
 | Vitamin K1 | 2.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36201. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin C: Duck, without skin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin E: Duck, without skin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

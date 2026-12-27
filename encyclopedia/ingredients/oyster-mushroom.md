@@ -45,11 +45,13 @@ Oyster mushroom, raw (raw; same food).
 | Magnesium | 18 mg |
 | Potassium | 420 mg |
 | Zinc | 0.77 mg |
+| Selenium | 1 µg |
 | Vitamin A | 2.42 µg |
 | Vitamin B1 (thiamin) | 0.13 mg |
 | Vitamin B2 (riboflavin) | 0.35 mg |
 | Vitamin B3 (niacin) | 4.96 mg |
 | Vitamin B6 | 0.11 mg |
+| Folate (vitamin B11) | 51 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 4 mg |
 | Vitamin D | 0.7 µg |
@@ -57,6 +59,8 @@ Oyster mushroom, raw (raw; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20114. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Mushroom, oyster, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Mushroom, oyster, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## The same in other databases
 

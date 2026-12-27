@@ -38,14 +38,20 @@ Arctic char, raw (raw; same food).
 | Potassium | 370 mg |
 | Zinc | 0.67 mg |
 | Selenium | 16 µg |
+| Vitamin A | 18 µg |
 | Vitamin B1 (thiamin) | 0.16 mg |
 | Vitamin B2 (riboflavin) | 0.09 mg |
 | Vitamin B6 | 0.37 mg |
+| Folate (vitamin B11) | 26 µg |
+| Vitamin B12 | 1.82 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 9 µg |
+| Vitamin E | 1.6 mg |
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26171. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Arctic char raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin E: Arctic char raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin B12: Arctic char raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Folate (vitamin B11): Arctic char raw ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

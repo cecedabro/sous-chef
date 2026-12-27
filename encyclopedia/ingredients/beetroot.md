@@ -80,6 +80,7 @@ Beetroot, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.04 mg |
 | Vitamin B3 (niacin) | 0.33 mg |
 | Vitamin B6 | 0.067 mg |
+| Folate (vitamin B11) | 68 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 4.9 mg |
 | Vitamin D | 0 µg |
@@ -87,6 +88,8 @@ Beetroot, raw (raw; same food).
 | Vitamin K1 | 0.2 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20091. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Beetroot, Norwegian, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

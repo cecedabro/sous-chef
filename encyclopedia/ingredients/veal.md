@@ -42,9 +42,21 @@ Veal fillet, raw (raw; same food).
 | Salt | 0.24 g |
 | Calcium | 12 mg |
 | Iron | 2 mg |
+| Magnesium | 22 mg |
+| Potassium | 348 mg |
+| Zinc | 4.41 mg |
 | Iodine | 2.4 µg |
+| Selenium | 7.1 µg |
+| Vitamin A | 14 µg |
+| Folate (vitamin B11) | 10 µg |
+| Vitamin B12 | 3.89 µg |
+| Vitamin C | 0 mg |
+| Vitamin D | 0.4 µg |
+| Vitamin E | 0.8 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 6530. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Magnesium: Veal fillet (tenderloin) raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Zinc: Veal fillet (tenderloin) raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Potassium: Veal fillet (tenderloin) raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Selenium: Veal (average excluding offal, chop), raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)); Vitamin A: Veal fillet (tenderloin) raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin C: Veal fillet (tenderloin) raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin D: Veal fillet (tenderloin) raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin E: Veal fillet (tenderloin) raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin B12: Veal fillet (tenderloin) raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Folate (vitamin B11): Veal fillet (tenderloin) raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

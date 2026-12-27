@@ -6,6 +6,10 @@
 
 Dairy product. [Wikipedia](https://en.wikipedia.org/wiki/Evaporated_milk) · [Nederlands](https://nl.wikipedia.org/wiki/Koffiemelk) · [Wikidata Q13417087](https://www.wikidata.org/wiki/Q13417087)
 
+## What it weighs
+
+decilitre: about 106.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Milk, canned, evaporated, with added vitamin D and without added vitamin A").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -43,21 +47,29 @@ Condensed milk, no added sugars, whole (as-sold; same food).
 | Saturated fat | 3.96 g |
 | Carbohydrate | 9.91 g |
 | Sugars | 9.47 g |
+| Fibre | 0 g |
 | Salt | 0.24 g |
 | Calcium | 292 mg |
 | Iron | 0.019 mg |
 | Magnesium | 27.5 mg |
 | Potassium | 371 mg |
+| Zinc | 0.9 mg |
 | Iodine | 28 µg |
 | Selenium | 2.3 µg |
+| Vitamin A | 122 µg |
 | Vitamin B1 (thiamin) | 0.05 mg |
 | Vitamin B2 (riboflavin) | 0.32 mg |
 | Vitamin B3 (niacin) | 0.19 mg |
 | Vitamin B6 | 0.05 mg |
+| Folate (vitamin B11) | 11 µg |
 | Vitamin B12 | 0.16 µg |
 | Vitamin C | 1.9 mg |
+| Vitamin D | 2.7 µg |
+| Vitamin E | 0.19 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19026. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Milk, evaporated, whole ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Zinc: Milk, evaporated, whole ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin A: Milk, evaporated, whole ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin D: Milk, evaporated, whole ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin E: Milk, evaporated, whole ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Milk, evaporated, whole ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

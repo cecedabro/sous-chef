@@ -70,12 +70,15 @@ Sage, fresh (raw; same food).
 | Vitamin B2 (riboflavin) | 0.09 mg |
 | Vitamin B3 (niacin) | below 0.1 mg |
 | Vitamin B6 | 0.14 mg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 1.46 mg |
 | Vitamin K1 | 44.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11069. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin B12: Sage, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

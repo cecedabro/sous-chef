@@ -38,9 +38,12 @@ Pumpkin seed oil (as-sold; same food).
 | Folate (vitamin B11) | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin D | 0 µg |
+| Vitamin E | 9.1 mg |
 | Vitamin K1 | 112 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food Q250000. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin E: Pumpkin seed oil ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

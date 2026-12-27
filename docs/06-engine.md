@@ -363,6 +363,34 @@ Known limits: "grill" can mean a grill pan or the grill in an oven; the word alo
 `app/logic/filters.py`. Each filter says yes, no or unknown for a dish, with the reason. Only yes is shown. For each filter you get how many dishes it hides by itself, "no" apart from "unknown".
 The search leaves out 624 of the 4,267 recipes before any filter, because we understand too little of them. That was so already.
 
+One model: a filter is a field in `Wish` and a method with `@filter` above it, that gives yes, no or unknown with a reason. Counting, hiding and explaining are the same for all, and a test fails when one of the two is missing.
+
+| Filter | Yes means | Not known |
+|---|---|---|
+| cuisine | the recipe names one of them, or one in that region or continent | it names no cuisine |
+| allergies | we found nothing. That is no proof and never "free from", and the reason says so. Food from a factory gives "check the label: bacon" | one line that we do not fully understand |
+| without | no line names it, or something made from it | one line that we do not understand at all |
+| per_serving | energy, protein, carbohydrate, fat and fibre are within your numbers | we cannot count the dish, or a missing food could change the answer |
+| of_day | one serving has at least 15, 50 or 100% of what you need in a day, or more than 100% | the same |
+
+`Wish.maybe` names the filters of which you also want to see the unknown dishes; never allergies. `count` gives only the numbers, for many wishes at once: the search and each filter remember their last answers, so a slider costs one filter and not all of them.
+
+**Quick picks** keep only the filters you ticked, or else what differs from Me; the other filters stay as they are on the screen. Allergies and tools always come from Me, so an old quick pick cannot hide a new allergy. A choice that no longer exists is left out and named.
+
+### Nutrition in one serving
+
+`engine/portion.py` counts it, `python3 -m pipeline build` does that once for every recipe and keeps it in `recipe_serving` and `recipe_nutrition`. The goal of a day is EFSA's, from `knowledge/weekly-goals.yaml`, by your sex and age; what we do not know of you gives the highest amount.
+
+- **When there are no numbers:** the recipe does not say for how many people (2,641), a heavy food has no weight, fewer than half of the lines have one, or one serving would have more than 2,500 kcal. The reason is kept.
+- **When a number is not complete:** the foods without a number are named, and the real amount is "at least" this. So 20 g of protein with the egg missing is a sure yes for "at least 20", and unknown for "at most 30".
+- **What it leaves out:** cooking. The amounts are of the food before it goes into the pan. Mussels in the shell count for 32%, the British "edible proportion"; "100 g mussels" does not say if the shells are on, so it is not known.
+
+### For the recipe page
+
+- **Bars:** `goals.shares`, one serving next to a day and a week of seven days.
+- **Make it yourself:** `engine/homemade.py`. 163 ingredients have 261 recipes; about 1,780 recipes use one of those. 184 have the same name, 77 nearly. By name alone, so a few pairs that are something else are listed by hand in that file. There is no recipe for butter.
+- **Pans and trays that matter:** the words are in `engine/vessels.yaml`, read in the same way as the tools. 1,390 recipes name one.
+
 ### Map
 
 `engine/cuisines.py`, `world_map`. Countries and regions follow the [list of the United Nations](https://unstats.un.org/unsd/methodology/m49/overview/), in [cuisine-places.yaml](../knowledge/cuisine-places.yaml). 2,108 recipes name no cuisine and are not on it.

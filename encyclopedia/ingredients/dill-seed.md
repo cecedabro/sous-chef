@@ -48,6 +48,7 @@ Spices, dill seed (as-sold; same food).
 | Potassium | 1186 mg |
 | Zinc | 5.2 mg |
 | Selenium | 12.1 µg |
+| Vitamin A | 5 µg |
 | Vitamin B1 (thiamin) | 0.418 mg |
 | Vitamin B2 (riboflavin) | 0.284 mg |
 | Vitamin B3 (niacin) | 2.807 mg |
@@ -58,6 +59,8 @@ Spices, dill seed (as-sold; same food).
 | Vitamin D | 0 µg |
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170925. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Dill seeds ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Recipes (1)
 

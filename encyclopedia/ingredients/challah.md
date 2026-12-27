@@ -20,6 +20,9 @@ slice: about 29 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 - allergen: contains gluten
 - allergen: may contain milk
 - allergen: may contain egg
+- allergen: may contain lupin
+- allergen: may contain mustard
+- allergen: may contain nut
 - allergen: may contain sesame
 - allergen: may contain soy
 
@@ -49,12 +52,16 @@ Bread (average) (as-sold; borrowed from bread).
 | Vitamin B2 (riboflavin) | 0.0089 mg |
 | Vitamin B3 (niacin) | 0.57 mg |
 | Vitamin B6 | 0.017 mg |
+| Folate (vitamin B11) | 29 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 0.3 mg |
 | Vitamin D | 0.25 µg |
 | Vitamin E | 0.25 mg |
 | Vitamin K1 | 0.51 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7000. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin B12: Bread, white, average ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Bread, white, average ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## The same in other databases
 

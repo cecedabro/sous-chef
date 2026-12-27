@@ -58,7 +58,7 @@ class Ideas(unittest.TestCase):
 
 class Design(unittest.TestCase):
     def test_engine_uses_no_ai_web_or_screen(self):
-        allowed = {'collections', 'sqlite3', 'dataclasses', 'functools', 'pathlib', 'math', 're', 'sys', 'unicodedata', 'bisect', 'itertools', 'random', 'difflib', 'yaml', 'threading'}
+        allowed = {'collections', 'sqlite3', 'dataclasses', 'functools', 'pathlib', 'math', 're', 'sys', 'unicodedata', 'bisect', 'itertools', 'json', 'random', 'difflib', 'yaml', 'threading'}
         for f in (ROOT/'engine').glob('*.py'):
             for n in ast.walk(ast.parse(f.read_text())):
                 names = [a.name for a in n.names] if isinstance(n, ast.Import) else [n.module] if isinstance(n, ast.ImportFrom) and not n.level else []

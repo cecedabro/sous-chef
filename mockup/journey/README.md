@@ -97,8 +97,33 @@ Round 10 without wood: [clickable](11-the-quiet-cabinet/index.html). The filter 
 ![Micros](11-the-quiet-cabinet/07-micros.png)
 ![The goal on a dish](11-the-quiet-cabinet/08-goal-on-a-dish.png)
 
+## 12. The kitchen in the app (27 December 2026)
+
+No mock-up but the real page, with pretend food: the kitchen of round 11, still without "Show, sort". The dishes and ideas moved to the bottom, see [the whole page](12-the-kitchen-in-the-app/after-whole.png). **Cédric:** not seen yet.
+
+![Before](12-the-kitchen-in-the-app/before.png)
+![After](12-the-kitchen-in-the-app/after.png)
+
 ## Adding a round
 
 1. Copy `mockup/index.html` to `mockup/journey/NN-name/index.html` and write a `shots.json` next to it (see an older round).
 2. Run `python3 tools/save_mockup_round.py NN-name`. It makes the pictures and puts a copy of everything in `~/Downloads/sous-chef-mockups/`.
 3. Add the round here, with what Cédric said about it.
+
+## 13. The filter in the app (27 December 2026)
+
+Not a mock-up: round 11 built, with pretend food and the real recipes. Also the new sign for the amount and the small "I cooked this". Nutrition came a little later, with the functions of engine.
+
+![Before: Cook, Kitchen, a recipe](13-the-filter-in-the-app/before.png)
+![Cook with the filter](13-the-filter-in-the-app/after-cook.png)
+![Nutrition: macros, micros, and on the dishes](13-the-filter-in-the-app/after-nutrition.png)
+![Kitchen and a recipe](13-the-filter-in-the-app/after-kitchen-and-recipe.png)
+
+## 14. Learn, Me and the why of an idea (27 December 2026)
+
+One clickable page, after his feedback of 21:45. The counts on Learn and the three ideas come from our data; the person on Me is made up. Waits for his answer.
+
+![Learn](14-learn-me-idea/01-learn.png)
+![Me](14-learn-me-idea/02-me.png)
+![Me, allergies open](14-learn-me-idea/03-me-open.png)
+![An idea](14-learn-me-idea/04-idea.png)

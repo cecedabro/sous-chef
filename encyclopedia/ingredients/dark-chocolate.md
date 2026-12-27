@@ -74,6 +74,7 @@ Dark chocolate, 70% cocoa, bar (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.11 mg |
 | Vitamin B3 (niacin) | 0.49 mg |
 | Vitamin B6 | below 0.01 mg |
+| Folate (vitamin B11) | 15 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 0.5 mg |
 | Vitamin D | 2.16 µg |
@@ -81,6 +82,8 @@ Dark chocolate, 70% cocoa, bar (as-sold; same food).
 | Vitamin K1 | 7.39 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 31074. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Chocolate, dark, 70 % cocoa ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

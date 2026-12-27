@@ -12,7 +12,7 @@
 
 {% macro dish(r, title) %}
 {# A dish on a card. The words under the title come from the caller. #}
-<a class="dish" href="/recipe/{{ r }}"><div class="faces">{% for i in faces(r) %}{{ pic(i) }}{% endfor %}</div><div><b class="display">{{ title }}</b>{{ caller() }}</div></a>
+<a class="dish" data-key="{{ r }}" href="/recipe/{{ r }}"><div class="faces">{% for i in faces(r) %}{{ pic(i) }}{% endfor %}</div><div><b class="display">{{ title }}</b>{{ caller() }}</div></a>
 {% endmacro %}
 
 {% macro out(url, text) %}<a href="{{ url }}" target="_blank" rel="noreferrer noopener">{{ text }}</a>{% endmacro %}
@@ -27,7 +27,7 @@
 <div class="tonight">{% for p in picks %}{% call dish(p.id, p.title) %}<p class="kind">{{ p.kind }}</p><p class="first">{{ p.because }}.</p>
 <p class="soft">{% if p.hit.missing %}Missing: {{ p.hit.missing[:3]|join(', ') }}{{ ' and ' ~ (p.hit.missing|length - 3) ~ ' more' if p.hit.missing|length > 3 }}{% else %}You have what we recognise{% endif %}{% if p.kind != 'Quick' %} · about {{ (p.minutes / 5)|round|int * 5 or 5 }} min{{ ' (our estimate)' if p.guess }}{% endif %}</p>
 {% if p.thaw %}<p class="warn">Still frozen: {{ p.thaw|join(', ') }}. Move it to the fridge a day before.</p>{% endif %}{% if p.lesson %}<p class="soft learnt">You learn: <b>{{ p.lesson[2].title }}</b></p>{% endif %}{% endcall %}{% endfor %}</div>
-<div class="row"><form method="post" action="/others"><input type="hidden" name="back" value="{{ here }}">{% for p in picks %}<input type="hidden" name="dish" value="{{ p.id }}">{% endfor %}<button>Three others</button></form>
+<div class="row gap"><form method="post" action="/others"><input type="hidden" name="back" value="{{ here }}">{% for p in picks %}<input type="hidden" name="dish" value="{{ p.id }}">{% endfor %}<button>Three others</button></form>
 <details class="never"><summary class="soft">Never show me one of these</summary>{% for p in picks %}<form method="post" action="/others"><input type="hidden" name="back" value="{{ here }}"><button class="plain" name="never" value="{{ p.id }}">{{ p.title }}</button></form>{% endfor %}</details></div>
 {% endmacro %}
 
@@ -41,15 +41,61 @@
 <aside class="lesson"><b>{{ x.title }}</b>{% if tag %} <span class="tag">{{ tag }}</span>{% endif %}<br>{{ x.do }} <span class="soft">{{ x.why }} <a href="/read/{{ x.source }}">Where we read this</a></span></aside>
 {% endmacro %}
 
-{% macro due(days) %}{{ 'date passed' if days < 0 else 'today' if days == 0 else 'tomorrow' if days == 1 else days ~ ' days' }}{% endmacro %}
+{% macro icon(name) %}
+{# A small sign that says what a thing is: a fact of a food, a part of the filter #}
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="{{ {
+  'days': 'M6 3h12M6 21h12M7 3c0 5 10 13 10 18M17 3c0 5-10 13-10 18',
+  'amount': 'M4 20v-5h4v5zM10 20V10h4v10zM16 20V4h4v16z',
+  'added': 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M12 12.500v5M9.500 15h5',
+  'used': 'M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM2 11h20M9 7c0-2 2-2 2-4M14 7c0-2 2-2 2-4',
+  'filter': 'M4 7h9.400M18.600 7H20M4 17h1.400M10.600 17H20M13.400 7a2.600 2.600 0 1 0 5.200 0a2.600 2.600 0 1 0-5.200 0M5.400 17a2.600 2.600 0 1 0 5.200 0a2.600 2.600 0 1 0-5.200 0',
+  'quick': 'M4 4h16v16H4zM8 8h8v8H8z',
+  'meal': 'M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0',
+  'minutes': 'M4 13a8 8 0 1 0 16 0a8 8 0 1 0-16 0M12 8v5l3 2M9 2h6',
+  'diet': 'M5 19C4 9 10 4 20 4c0 10-5 16-13 14M5 19c2-5 5-8 9-10',
+  'cuisine': 'M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18',
+  'allergies': 'M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M6 6l12 12',
+  'nutrition': 'M4 20V10M10 20V4M16 20v-7M21 20H2',
+  'effort': 'M4 10h13v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM17 12h5M8 6V3M13 6V3',
+  'map': 'M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14',
+  'me': 'M8 8a4 4 0 1 0 8 0a4 4 0 1 0-8 0M4 21c0-5 4-7 8-7s8 2 8 7',
+  'show': 'M2 12c3-5 6-7 10-7s7 2 10 7c-3 5-6 7-10 7s-7-2-10-7zM9 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0',
+  'sort': 'M7 4v16M3 16l4 4 4-4M14 6h7M14 12h5M14 18h3',
+  'name': 'M4 18l5-12 5 12M6 14h6M16 11h5l-5 7h5',
+  'more': 'M6 9l6 6 6-6'}[name] }}"/></svg>
+{% endmacro %}
 
-{% macro place(name, shelves) %}
-{# A fridge, freezer or cupboard. shelves: [(title, [(stock item, days left or None)])]. Tapping a thing opens the dialog d-<ingredient> #}
-<section class="unit {{ name }}"><h2>{{ name|capitalize }}</h2><div class="in">
-{% for shelf, items in shelves %}
-<div class="shelf"><h3>{{ shelf }}</h3><div class="things">
-{% for x, days in items %}<button class="it" data-open="d-{{ x.ingredient }}">{% if days is not none and days <= 7 %}<span class="due{{ ' later' if days > 3 }}">{{ due(days) }}</span>{% endif %}{{ pic(x.ingredient) }}<span class="nm {{ x.level }}">{{ names[x.ingredient] }}</span></button>{% endfor %}
-</div></div>
-{% else %}<p class="empty">Nothing here yet.</p>{% endfor %}
-</div></section>
+{% macro amount(level, word=True) %}
+{# How much there is: three green blocks is enough, one yellow block is low. Never by the colour alone #}
+<span class="amount {{ level }}"><i></i><i></i><i></i>{% if word and level != 'have' %}<span>{{ level }}</span>{% endif %}</span>
+{% endmacro %}
+
+{% macro tick(name, value, text, on, more='', kind='checkbox', id='', off=False) %}
+{# One choice in the filter. checkbox: as many as you like. radio: one of these #}
+<label class="tickline"><input type="{{ kind }}" name="{{ name }}" value="{{ value }}"{% if id %} id="{{ id }}"{% endif %}{{ ' checked' if on }}{{ ' disabled' if off }}><span>{{ text }}</span>{% if more is not none and more != '' %}<small>{{ more }}</small>{% endif %}</label>
+{% endmacro %}
+
+{% macro switch(name, some, now, label) %}
+{# One of two or three, in sight: a block slides behind the words #}
+<div class="switch" role="radiogroup" aria-label="{{ label }}" style="--share:{{ some|length }}"><i></i>{% for v, t in some.items() %}<label><input type="radio" name="{{ name }}" value="{{ v }}"{{ ' checked' if v == now }}><span>{{ t }}</span></label>{% endfor %}</div>
+{% endmacro %}
+
+{% macro names_of(sections, says, now) %}
+{# The names on the left side of a filter, each with what is chosen in it #}
+<div class="names">{% for id, t in sections.items() %}<button type="button" data-section="{{ id }}"{{ ' aria-current="true"' if id == now }}>{{ icon(id) }}<span>{{ t }}{% if says.get(id) %}<small>{{ says[id] }}</small>{% endif %}</span></button>{% endfor %}</div>
+{% endmacro %}
+
+{% macro food(x) %}
+{# One thing in the kitchen with its four facts. On the picture: days left and the amount. Below the name: when it came, and when you last cooked with it. Opens the dialog d-<ingredient> #}
+{% set i, low = x.item.ingredient, x.item.level == 'low' %}
+<button class="food" data-key="{{ i }}" data-open="d-{{ i }}" aria-label="{{ names[i] }}{% if x.days is not none %}, {{ 'date passed' if x.days < 0 else 'until today' if x.days == 0 else x.days|span ~ ' left' }}{% endif %}, {{ 'running low' if low else 'enough' }}{% if x.added is not none %}, added {{ x.added|ago }}, {{ 'last cooked with ' ~ x.used|ago if x.used is not none else 'not cooked with yet' }}{% endif %}">
+<span class="face">{{ pic(i) }}<span class="marks">{% if x.days is not none %}<span class="mark is-days{{ ' now' if x.days <= 2 else ' soon' if x.days <= 5 }}">{{ 'passed' if x.days < 0 else 'today' if x.days == 0 else x.days|span }}</span>{% endif %}<span class="mark is-amount">{{ amount(x.item.level) }}</span></span></span>
+<b>{{ names[i] }}</b>{% if x.added is not none %}<span class="dates"><span class="is-added">{{ icon('added') }}{{ x.added|ago }}</span><span class="is-used">{{ icon('used') }}{{ x.used|ago if x.used is not none else 'not yet' }}</span></span>{% endif %}</button>
+{% endmacro %}
+
+{% macro place(name, things, hidden=False) %}
+{# The fridge, the freezer, the pantry or the spices, with all that is in it #}
+<section data-place="{{ name }}"{{ ' hidden' if hidden }}><div class="place-top"><h2>{{ name|capitalize }}</h2><span class="soft">{{ things|length }} thing{{ 's' if things|length != 1 }}</span></div>
+{% if things %}<div class="foods">{% for x in things %}{{ food(x) }}{% endfor %}</div>{% else %}<p class="soft">Nothing here yet.</p>{% endif %}
+</section>
 {% endmacro %}

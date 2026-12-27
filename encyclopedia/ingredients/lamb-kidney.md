@@ -33,15 +33,20 @@ Kidney, lamb, raw (raw; same food).
 | Zinc | 2.37 mg |
 | Iodine | 7 µg |
 | Selenium | 93.5 µg |
+| Vitamin A | 78 µg |
 | Vitamin B1 (thiamin) | 0.62 mg |
 | Vitamin B2 (riboflavin) | 2.24 mg |
 | Vitamin B3 (niacin) | 7.51 mg |
 | Vitamin B6 | 0.22 mg |
+| Folate (vitamin B11) | 8 µg |
 | Vitamin B12 | 31.5 µg |
 | Vitamin C | 11 mg |
+| Vitamin D | 0.1 µg |
 | Vitamin E | 0.43 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40407. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Lamb kidney, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin D: Lamb kidney, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Folate (vitamin B11): Lamb kidney, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

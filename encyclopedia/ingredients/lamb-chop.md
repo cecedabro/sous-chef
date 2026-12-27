@@ -37,6 +37,7 @@ Lamb, cutlet, raw (raw; same food).
 | Zinc | 2.53 mg |
 | Iodine | 2.97 µg |
 | Selenium | 2.7 µg |
+| Vitamin A | 12 µg |
 | Vitamin B1 (thiamin) | 0.15 mg |
 | Vitamin B2 (riboflavin) | 0.21 mg |
 | Vitamin B3 (niacin) | 4.3 mg |
@@ -48,6 +49,8 @@ Lamb, cutlet, raw (raw; same food).
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 21500. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Lamb, loin chops, raw, lean and fat ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

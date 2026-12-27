@@ -2,12 +2,15 @@
 import collections
 import re
 from dataclasses import dataclass
+from functools import cached_property
 
-from engine import amounts, dutch
+from engine import dutch
 from engine.allergens import ANIMAL
 from engine.answer import NO, UNKNOWN, YES, Answer
+from engine.homemade import Homemade
 from engine.knowledge import DB
 from engine.matching import words
+from engine.portion import Line, weigh
 from engine.recipe_text import MEALS, meal_of, read_recipe, read_warnings, total_minutes
 from engine.safety import Safety
 from engine.words import Words
@@ -16,19 +19,10 @@ FREE = {'water', 'ice', 'salt', 'black-pepper'}          # everybody has these: 
 EASY = re.compile(r'-(?:juice|zest|crumbs?|paste|yolk|white)$|^(?:ground|grated|minced|chopped|sliced|crushed|toasted|cooked|boiled|mashed)-')      # what you make at the counter from the whole thing
 QUALITY = {'A': 0, 'B': 1, 'C': 2}                      # how well we could read the recipe
 NOISE = set(MEALS['words that say nothing'])
-HOT_OIL = re.compile(r'(?i)\bheat (?:the |some )?(?:\w+ )?oil\b|\boil .{0,30}(?:skillet|frying pan|deep)')
 WITHOUT = re.compile(r'(?i)\b(?:zonder|without|geen|no)\s+(.+?)(?=\s+(?:met|with|maar|but)\s|$)|\b(\S+)(?:vrije?|[- ]free)\b')          # "kip zonder ui", "glutenvrij"
 ANY_MEAT = {'raw-meat', 'mixed-meat'}                    # what "vlees" and "meat" are in our list
 PORK = re.compile(r'(?i)(?<!turkey )(?<!beef )(?<!chicken )(?<!lamb )\b(?:pork|varkens?\w*|sausages?|\w*worst(?:jes)?|bacon|lard|ham|hamblokjes|spek\w*|chorizo|pancetta|prosciutto|guanciale|salami|pepperoni|bratwurst|hot ?dogs?|gehakt)\b')      # a sausage that does not say which meat may be pork
 EITHER = re.compile(r'\b(?:or|of)\b', re.I)             # "kip of zalm"
-
-
-@dataclass(frozen=True)
-class Line:
-    """One ingredient line of a recipe"""
-    text: str
-    sure: bool                                          # did we understand it?
-    options: tuple                                      # ingredients. More than one = or
 
 
 @dataclass(frozen=True)
@@ -55,6 +49,9 @@ class Finder:
         self.minutes = {i: total_minutes(x['time']) for i, x in self.info.items()}
         self.words = Words(k)
         self._diets = {}                                # (recipe, diet) -> Answer
+        self.allergens_in = {i: tuple(dict.fromkeys(a for a, _ in k.allergens(i))) for i in k.names}
+        self.all_allergens = {a for some in self.allergens_in.values() for a in some}
+        self._like = {}                                 # ingredient -> everything that is a kind of it, or made from it
         self._named = {}                                # recipe -> every ingredient that its words name
 
     # ---- reading what somebody types
@@ -116,6 +113,14 @@ class Finder:
             return True
         return any(self.comes_from(there, i) for there in self.all_named(recipe) for i in ingredients)
 
+    def contains(self, recipe, i):
+        """has_any for one ingredient, quick enough to ask of every recipe"""
+        if i == 'pork' or i in ANY_MEAT:
+            return self.has_any(recipe, [i])
+        if i not in self._like:
+            self._like[i] = {there for there in self.k.names if self.comes_from(there, i)}
+        return not self._like[i].isdisjoint(self.all_named(recipe))
+
     def comes_from(self, there, i):
         """Is it a kind of i, made from i, or named after it? Garlic powder has garlic, and chicken stock has chicken. Coconut milk has no milk."""
         k = self.k
@@ -123,6 +128,11 @@ class Finder:
         if i in line or any(i in k.family(y) for x in line for y in k.made_from.get(x, ())):
             return True
         return k.group[i] != 'dairy and egg' and there != 'sweet-potato' and bool(re.search(rf'\b{re.escape(k.names[i])}\b', k.names[there]))
+
+    @cached_property
+    def homemade(self):
+        """From an ingredient to the recipes for it: homemade.ways('pizza-dough', on=recipe)"""
+        return Homemade(self.k)
 
     def named(self, text):
         """The ingredients in a sentence, in Dutch or English: "ik wil mijn zalm opmaken" -> [salmon]"""
@@ -170,7 +180,7 @@ class Finder:
             return ()
         self.all_named(recipe)
         spoken = self.k.recipe_words.get(recipe, ())
-        return tuple(('a word in the recipe', a) for a in sorted(spoken) if a in mine) + tuple((self.k.names[i], a) for i in self._named[recipe] for a in dict.fromkeys(a for a, _ in self.k.allergens(i)) if a in mine)
+        return tuple(('a word in the recipe', a) for a in sorted(spoken) if a in mine) + tuple((self.k.names[i], a) for i in self._named[recipe] for a in self.allergens_in[i] if a in mine)
 
     def all_named(self, recipe):
         """Every ingredient of the recipe, every choice, and what its title and its unclear lines name"""
@@ -267,13 +277,5 @@ class Finder:
         info = self.info[recipe]
         text = (DB.parent.parent/'catalogue'/info['file']).read_text(encoding='utf-8')
         intro, steps = read_recipe(text)
-        lines = [(l, amounts.grams(self.k, l.options[0], l.text) if l.sure and l.options else None) for l in self.lines[recipe]]
-        in_the_pan = any(HOT_OIL.search(s) for _, s in steps)
-        frying = [l.text for l, w in lines if self.stays_in_the_pan(recipe, l, w, in_the_pan)]
-        return {**info, 'intro': intro, 'steps': steps, 'warnings': read_warnings(text), 'lines': [(l, None if l.text in frying else w) for l, w in lines], 'frying': frying}
-
-    def stays_in_the_pan(self, recipe, line, weight, in_the_pan=False):
-        """Oil to fry in: most of it is not eaten, so it does not count"""
-        if not (line.sure and line.options and self.k.group[line.options[0]] == 'oil and fat'):
-            return False
-        return bool(re.search(r'(?i)\bfor (?:deep[- ]|shallow[- ])?(?:fat )?frying|to fry|deep[- ]fry', line.text)) or bool(weight and weight.grams >= 200 and (in_the_pan or 'fry' in self.k.recipe_methods.get(recipe, ())))
+        lines, frying = weigh(self.k, recipe, self.lines[recipe], steps)
+        return {**info, 'intro': intro, 'steps': steps, 'warnings': read_warnings(text), 'lines': lines, 'frying': frying}

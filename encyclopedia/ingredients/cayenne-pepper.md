@@ -75,10 +75,13 @@ Cayenne pepper, powder (dried; same food).
 | Magnesium | 152 mg |
 | Potassium | 2010 mg |
 | Zinc | 2.48 mg |
+| Selenium | 4 µg |
+| Vitamin A | 6135 µg |
 | Vitamin B1 (thiamin) | 0.33 mg |
 | Vitamin B2 (riboflavin) | 0.92 mg |
 | Vitamin B3 (niacin) | 8.7 mg |
 | Vitamin B6 | 2.45 mg |
+| Folate (vitamin B11) | 106 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 76.4 mg |
 | Vitamin D | 0 µg |
@@ -86,6 +89,8 @@ Cayenne pepper, powder (dried; same food).
 | Vitamin K1 | 80.3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11088. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Pepper, cayenne, ground ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin A: Pepper, cayenne, ground ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Spices, pepper, red or cayenne ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Footprint
 

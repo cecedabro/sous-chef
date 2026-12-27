@@ -75,11 +75,13 @@ Fennel, raw (raw; same food).
 | Magnesium | 11 mg |
 | Potassium | 320 mg |
 | Zinc | 0.19 mg |
+| Selenium | 0 µg |
 | Vitamin A | 0.67 µg |
 | Vitamin B1 (thiamin) | below 0.015 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | below 0.1 mg |
 | Vitamin B6 | 0.05 mg |
+| Folate (vitamin B11) | 42 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 2.57 mg |
 | Vitamin D | 0 µg |
@@ -87,6 +89,8 @@ Fennel, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20028. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Fennel, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Fennel, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

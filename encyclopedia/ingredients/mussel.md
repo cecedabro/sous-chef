@@ -6,6 +6,10 @@
 
 Members of several families of clams or bivalve mollusks. [Wikipedia](https://en.wikipedia.org/wiki/Mussel) · [Wikidata Q13042834](https://www.wikidata.org/wiki/Q13042834)
 
+## What it weighs
+
+piece: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Mussel, blue, raw"); decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Mussel, blue, raw").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

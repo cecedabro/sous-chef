@@ -33,6 +33,7 @@ Bresaola (as-sold; same food).
 | Iron | 7.1 mg |
 | Potassium | 323 mg |
 | Zinc | 4.1 mg |
+| Selenium | 7 µg |
 | Vitamin B1 (thiamin) | 0.12 mg |
 | Vitamin B2 (riboflavin) | 0.6 mg |
 | Vitamin B3 (niacin) | 2.4 mg |
@@ -43,6 +44,8 @@ Bresaola (as-sold; same food).
 | Vitamin E | 0.13 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28503. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Bresaola (cured beef) ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

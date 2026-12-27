@@ -32,7 +32,9 @@ Grenadier raw (raw; same food).
 | Iron | 0.7 mg |
 | Magnesium | 83 mg |
 | Potassium | 328 mg |
+| Zinc | 0.4 mg |
 | Iodine | 24 µg |
+| Selenium | 42 µg |
 | Vitamin A | 2 µg |
 | Vitamin B1 (thiamin) | 0.03 mg |
 | Vitamin B2 (riboflavin) | 0.06 mg |
@@ -46,6 +48,8 @@ Grenadier raw (raw; same food).
 | Vitamin K1 | 0.07 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food T200100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Zinc: Hoki, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Selenium: Hoki, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -6,6 +6,10 @@
 
 Portuguese wine. [Wikipedia](https://en.wikipedia.org/wiki/Madeira_wine) · [Nederlands](https://nl.wikipedia.org/wiki/Madeira_%28wijn%29) · [Wikidata Q27697](https://www.wikidata.org/wiki/Q27697)
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wine, white, dry, 10 vol-% alcohol").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

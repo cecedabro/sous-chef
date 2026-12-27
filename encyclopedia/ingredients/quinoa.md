@@ -31,6 +31,7 @@ Quinoa, raw (raw; same food).
 | Fat | 6.07 g |
 | Saturated fat | 0.71 g |
 | Carbohydrate | 58.1 g |
+| Sugars | 3.1 g |
 | Fibre | 7 g |
 | Salt | 0.013 g |
 | Calcium | 47 mg |
@@ -38,17 +39,22 @@ Quinoa, raw (raw; same food).
 | Magnesium | 197 mg |
 | Potassium | 563 mg |
 | Zinc | 3.1 mg |
+| Selenium | 2 µg |
 | Vitamin A | 0.67 µg |
 | Vitamin B1 (thiamin) | 0.36 mg |
 | Vitamin B2 (riboflavin) | 0.32 mg |
 | Vitamin B3 (niacin) | 1.52 mg |
 | Vitamin B6 | 0.49 mg |
+| Folate (vitamin B11) | 253 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 2.44 mg |
 | Vitamin K1 | 0 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9340. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Sugars: Quinoa, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Selenium: Quinoa, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin C: Quinoa, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Quinoa, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## The same in other databases
 

@@ -2,6 +2,10 @@
 
 *calvados*, drink and liquid. Family: calvados → brandy.
 
+## What it weighs
+
+decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Alcoholic beverage, distilled, rum, 80 proof").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

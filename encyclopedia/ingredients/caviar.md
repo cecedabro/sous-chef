@@ -60,6 +60,7 @@ Caviar (sturgeon) (as-sold; same food).
 | Potassium | 164 mg |
 | Zinc | 0.95 mg |
 | Iodine | 140 µg |
+| Selenium | 65.5 µg |
 | Vitamin A | 561 µg |
 | Vitamin B1 (thiamin) | 0.82 mg |
 | Vitamin B2 (riboflavin) | 0.57 mg |
@@ -72,6 +73,8 @@ Caviar (sturgeon) (as-sold; same food).
 | Vitamin E | 8.2 mg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food T861100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Fish, caviar, black and red, granular ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## The same in other databases
 

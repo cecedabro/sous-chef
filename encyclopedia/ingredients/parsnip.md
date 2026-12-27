@@ -64,12 +64,15 @@ Parsnip, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.05 mg |
 | Vitamin B3 (niacin) | 0.7 mg |
 | Vitamin B6 | 0.09 mg |
+| Folate (vitamin B11) | 53 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 17 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 1.49 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20181. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Parsnip, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

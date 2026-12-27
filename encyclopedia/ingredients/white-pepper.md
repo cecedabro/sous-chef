@@ -8,7 +8,7 @@
 
 ## What it weighs
 
-teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pepper, white"); decilitre ground: about 48.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, pepper, white").
+teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pepper, white"); decilitre ground: about 48.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, pepper, white"); decilitre: about 48 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, pepper, white").
 
 ## Diet
 

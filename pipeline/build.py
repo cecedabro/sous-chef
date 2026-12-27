@@ -6,7 +6,7 @@ import collections, csv, json, re, sqlite3
 import yaml
 from engine import mixes
 from engine.matching import Matcher, key, load_list
-from . import botanicals, cards, check_links, dutchcookbook, edible, footprint, guides, link, openfoodfacts, outliers, recipes, review, season, tables, world
+from . import botanicals, cards, check_links, dutchcookbook, edible, fill, footprint, guides, link, openfoodfacts, outliers, portions, recipes, review, season, tables, world
 from .cards import LINKS, ROOT, SOURCES
 
 SCHEMA, DB = ROOT/'data/schema.sql', ROOT/'data/knowledge.db'
@@ -186,6 +186,7 @@ def build(log=None):
     mistakes = check_links.check(group, foods, [name for name, _ in recipes.all_recipes()], ['w/' + f.stem for f in (ROOT/'catalogue/mixes').glob('*.md')])
     rules, who = (yaml.safe_load((ROOT/'safety'/f).read_text(encoding='utf-8')) for f in ('rules.yaml', 'sources.yaml'))
     mistakes += check_links.check_safety(rules, who, group, set(group.values())) + check_links.check_nutrients(foods, tables.nutrients())
+    mistakes += fill.check(group, foods)
     if mistakes:
         raise SystemExit('Nothing is built. First repair this:\n' + '\n'.join(mistakes))
     fresh = DB.with_suffix('.new')
@@ -202,6 +203,7 @@ def build(log=None):
     add_taste(db)
     add_nutrition(db, foods, alias, group, log)
     add_portions(db, foods)
+    fill.add(db)
     add_edible(db, foods)
     add_world(db, alias)
     add_footprints(db, alias)
@@ -212,6 +214,8 @@ def build(log=None):
     add_botanicals(db)
     add_guides(db, alias)
     add_mixes(db, alias, log)
+    db.commit()
+    portions.add(db, fresh)
     db.commit()
     bad = db.execute('PRAGMA foreign_key_check').fetchall()
     if bad:

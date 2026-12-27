@@ -8,7 +8,7 @@ Latin: *Coriandrum sativum*. [Wikipedia](https://en.wikipedia.org/wiki/Coriander
 
 ## What it weighs
 
-decilitre: about 6.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Coriander (cilantro) leaves, raw").
+decilitre: about 6.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Coriander (cilantro) leaves, raw"); sprig: about 2.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Coriander (cilantro) leaves, raw").
 
 ## Diet
 
@@ -92,11 +92,13 @@ Coriander, fresh (raw; same food).
 | Magnesium | 26 mg |
 | Potassium | 521 mg |
 | Zinc | 0.5 mg |
+| Selenium | 0.4 µg |
 | Vitamin A | 328 µg |
 | Vitamin B1 (thiamin) | 0.067 mg |
 | Vitamin B2 (riboflavin) | 0.16 mg |
 | Vitamin B3 (niacin) | 1.11 mg |
 | Vitamin B6 | 0.15 mg |
+| Folate (vitamin B11) | 62 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 27 mg |
 | Vitamin D | 0 µg |
@@ -104,6 +106,8 @@ Coriander, fresh (raw; same food).
 | Vitamin K1 | 310 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11094. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Coriander leaves ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Folate (vitamin B11): Coriander leaves, fresh ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

@@ -67,11 +67,13 @@ Okra, raw (raw; same food).
 | Magnesium | 57 mg |
 | Potassium | 299 mg |
 | Zinc | 0.58 mg |
+| Selenium | 1 µg |
 | Vitamin A | 34.7 µg |
 | Vitamin B1 (thiamin) | 0.2 mg |
 | Vitamin B2 (riboflavin) | 0.06 mg |
 | Vitamin B3 (niacin) | 1 mg |
 | Vitamin B6 | 0.22 mg |
+| Folate (vitamin B11) | 60 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 23 mg |
 | Vitamin D | 0 µg |
@@ -79,6 +81,8 @@ Okra, raw (raw; same food).
 | Vitamin K1 | 31.3 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 58100. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Okra, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Okra, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

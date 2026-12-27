@@ -42,14 +42,18 @@ Cheese, paneer (as-sold; same food).
 | Magnesium | 23 mg |
 | Potassium | 69 mg |
 | Zinc | 3.2 mg |
+| Selenium | 23.1 µg |
 | Vitamin A | 253 µg |
 | Vitamin B2 (riboflavin) | 0.2 mg |
 | Vitamin B3 (niacin) | 0.1 mg |
 | Folate (vitamin B11) | 25 µg |
 | Vitamin C | 0 mg |
+| Vitamin D | 0.13 µg |
 | Vitamin E | 0.4 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 01.301. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Paneer ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin D: Paneer ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## The same in other databases
 

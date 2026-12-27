@@ -20,8 +20,8 @@ decilitre: about 98.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - allergen: may contain celery
 - allergen: may contain crustacean
 - allergen: contains fish
-- allergen: may contain mollusc
 - allergen: may contain gluten
+- allergen: may contain mollusc
 
 ## Goes with
 
@@ -63,16 +63,20 @@ Fish stock (as-sold; same food).
 | Potassium | 46 mg |
 | Zinc | 0 mg |
 | Iodine | 0.3 µg |
+| Selenium | 1 µg |
 | Vitamin A | 1 µg |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0.02 mg |
 | Vitamin B3 (niacin) | 0.8 mg |
 | Vitamin B6 | 0.01 mg |
+| Folate (vitamin B11) | 2 µg |
 | Vitamin B12 | 0.1 µg |
 | Vitamin C | 0 mg |
 | Vitamin E | 0 mg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food X4A1000. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Soup, stock, fish, home-prepared ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Folate (vitamin B11): Soup, stock, fish, home-prepared ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Recipes (11)
 

@@ -42,6 +42,7 @@ Passion fruit, flesh without skin, with seeds, raw (raw; same food).
 | Saturated fat | 0.54 g |
 | Carbohydrate | 10.9 g |
 | Sugars | 8.5 g |
+| Fibre | 3 g |
 | Salt | below 0.013 g |
 | Calcium | 8.1 mg |
 | Iron | 0.56 mg |
@@ -55,6 +56,7 @@ Passion fruit, flesh without skin, with seeds, raw (raw; same food).
 | Vitamin B2 (riboflavin) | 0.053 mg |
 | Vitamin B3 (niacin) | 1.37 mg |
 | Vitamin B6 | 0.17 mg |
+| Folate (vitamin B11) | 14 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 25.6 mg |
 | Vitamin D | 0 µg |
@@ -62,6 +64,8 @@ Passion fruit, flesh without skin, with seeds, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13016. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Passion fruit, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Passion fruit, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

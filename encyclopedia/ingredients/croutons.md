@@ -61,16 +61,21 @@ Croutons, plain, prepacked (as-sold; same food).
 | Zinc | 0.67 mg |
 | Iodine | below 20 µg |
 | Selenium | below 20 µg |
+| Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.099 mg |
 | Vitamin B2 (riboflavin) | 0.056 mg |
 | Vitamin B3 (niacin) | 0.22 mg |
 | Vitamin B6 | 0.054 mg |
 | Folate (vitamin B11) | 37.1 µg |
+| Vitamin B12 | 0 µg |
+| Vitamin C | 0 mg |
 | Vitamin D | below 0.25 µg |
 | Vitamin E | 7.86 mg |
 | Vitamin K1 | 2.04 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7432. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Croutons, plain ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin C: Croutons, plain ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin B12: Croutons, plain ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

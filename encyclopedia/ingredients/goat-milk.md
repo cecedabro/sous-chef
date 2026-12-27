@@ -40,19 +40,24 @@ Goat milk, whole, raw (raw; same food).
 | Calcium | 107 mg |
 | Iron | 0.17 mg |
 | Magnesium | 12.9 mg |
+| Potassium | 170 mg |
 | Zinc | 0.33 mg |
 | Iodine | 25 µg |
 | Selenium | below 4 µg |
+| Vitamin A | 44 µg |
 | Vitamin B1 (thiamin) | 0.041 mg |
 | Vitamin B2 (riboflavin) | 0.11 mg |
 | Vitamin B3 (niacin) | 0.2 mg |
 | Vitamin B6 | 0.025 mg |
 | Folate (vitamin B11) | 6.83 µg |
+| Vitamin B12 | 0.1 µg |
 | Vitamin C | below 0.2 mg |
 | Vitamin D | below 0.2 µg |
 | Vitamin E | 0.056 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 19202. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Potassium: Milk, goats, pasteurised ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin A: Milk, goats, pasteurised ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin B12: Milk, goats, pasteurised ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

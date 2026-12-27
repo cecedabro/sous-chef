@@ -53,11 +53,14 @@ Beans, navy, mature seeds, raw (raw; same food).
 | Vitamin B6 | 0.428 mg |
 | Folate (vitamin B11) | 364 µg |
 | Vitamin B12 | 0 µg |
+| Vitamin C | 2.5 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.02 mg |
 | Vitamin K1 | 2.5 µg |
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 173745. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin C: Haricot bean mature ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

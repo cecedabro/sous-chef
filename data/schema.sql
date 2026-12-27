@@ -107,6 +107,28 @@ CREATE TABLE recipe_tool (
   sentence TEXT NOT NULL,                   -- the words of the recipe
   PRIMARY KEY (recipe_id, tool), CHECK ((need = 'one of') = (one_of IS NOT NULL)));
 
+-- The pans, trays and dishes of a size or kind that not every dish needs, see engine/vessels.yaml. No filter uses them.
+CREATE TABLE recipe_vessel (
+  recipe_id TEXT NOT NULL REFERENCES recipe(id), vessel TEXT NOT NULL,
+  need TEXT NOT NULL CHECK (need IN ('needed','one of','optional')), one_of INTEGER,
+  place TEXT NOT NULL CHECK (place IN ('equipment','step')),
+  sentence TEXT NOT NULL,                   -- the words of the recipe
+  PRIMARY KEY (recipe_id, vessel), CHECK ((need = 'one of') = (one_of IS NOT NULL)));
+
+-- What is in one serving, counted before cooking by engine/portion.py. One row for every recipe; `why` says why there are no numbers, NULL = there are.
+CREATE TABLE recipe_serving (
+  recipe_id TEXT PRIMARY KEY REFERENCES recipe(id),
+  servings INTEGER CHECK (servings > 0),    -- NULL: the recipe does not say for how many people it is
+  why TEXT, lines INTEGER NOT NULL,
+  left_out TEXT NOT NULL,                   -- JSON: the lines that are not in the numbers
+  CHECK (why IS NOT NULL OR servings IS NOT NULL));
+-- The numbers of the recipes that have them.
+CREATE TABLE recipe_nutrition (
+  recipe_id TEXT NOT NULL REFERENCES recipe_serving(recipe_id), nutrient TEXT NOT NULL REFERENCES nutrient(id),
+  amount REAL,                              -- in one serving. NULL: of none of its foods. Never zero because we do not know
+  missing TEXT NOT NULL,                    -- JSON: the foods without a number. Not empty = the real amount is this or MORE
+  PRIMARY KEY (recipe_id, nutrient));
+
 -- Taste, measured by a panel: 0 to 100. A missing row means NOT MEASURED, never zero.
 CREATE TABLE taste_food (
   code TEXT PRIMARY KEY, name_en TEXT NOT NULL, name_nl TEXT NOT NULL, product TEXT, grp TEXT, preparation TEXT,
@@ -138,6 +160,11 @@ CREATE TABLE outlier (
   ingredient_id TEXT NOT NULL REFERENCES ingredient(id), state TEXT NOT NULL, code TEXT NOT NULL REFERENCES nutrition_food(code), nutrient TEXT NOT NULL REFERENCES nutrient(id),
   amount REAL NOT NULL, middle REAL NOT NULL, others INTEGER NOT NULL,       -- what this table says, the middle of the others, and how many others
   PRIMARY KEY (ingredient_id, code, nutrient));
+-- An empty place in a profile, filled with the number of the same food in another table (data/fill/fill.csv). Only used where the profile has no number, and always named.
+CREATE TABLE nutrition_fill (
+  ingredient_id TEXT NOT NULL REFERENCES ingredient(id), state TEXT NOT NULL, nutrient TEXT NOT NULL REFERENCES nutrient(id),
+  code TEXT NOT NULL REFERENCES nutrition_food(code), match TEXT NOT NULL CHECK (match IN ('same','close')),
+  PRIMARY KEY (ingredient_id, state, nutrient), FOREIGN KEY (code, nutrient) REFERENCES nutrition_value(code, nutrient));
 -- What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 CREATE TABLE portion (
   ingredient_id TEXT NOT NULL REFERENCES ingredient(id), unit TEXT NOT NULL, grams REAL NOT NULL CHECK (grams > 0), code TEXT NOT NULL REFERENCES nutrition_food(code),
@@ -211,7 +238,7 @@ CREATE VIEW claim AS
   SELECT ingredient_id, what, says, source_id, record, coalesce(said.url, source.url) AS url, how FROM (          -- no page for this one thing: then the page of the source
   SELECT ingredient_id, 'nutrition, ' || state AS what, name_en AS says, source_id, code AS record, url, CASE match WHEN 'same' THEN 'the same food, ' ELSE 'the closest food, ' END || CASE how WHEN 'hand' THEN 'chosen by AI, not checked by a person' WHEN 'checked' THEN 'checked by a person' ELSE 'found by name' END AS how FROM nutrition_link JOIN nutrition_food USING (code)
   UNION ALL SELECT ingredient_id, 'weight of a ' || unit, grams || ' g', source_id, code, url, name_en FROM portion JOIN nutrition_food USING (code)
-  UNION ALL SELECT ingredient_id, 'left without ' || away, round(share * 100) || '%', source_id, code_with || ' next to ' || code_without, url, 'worked out by us: ' || name_en FROM edible JOIN nutrition_food ON code = code_with
+  UNION ALL SELECT ingredient_id, 'left without ' || away, round(share * 100) || '%', source_id, CASE WHEN code_with = code_without THEN code_with ELSE code_with || ' next to ' || code_without END, url, CASE WHEN code_with = code_without THEN 'the table says so: ' ELSE 'worked out by us: ' END || name_en FROM edible JOIN nutrition_food ON code = code_with
   UNION ALL SELECT ingredient_id, 'taste, ' || state, name_en, source_id, code, NULL, 'chosen by AI, not checked by a person' FROM taste_link JOIN taste_food USING (code)
   UNION ALL SELECT ingredient_id, 'what it is', label || coalesce(': ' || description, ''), source_id, wikidata, 'https://www.wikidata.org/wiki/' || wikidata, CASE how WHEN 'hand' THEN 'chosen by AI, not checked by a person' WHEN 'article' THEN 'by the title of the article' ELSE 'by name' END FROM identity
   UNION ALL SELECT ingredient_id, 'allergen', allergen || ' (' || level || ')', coalesce(source_id, 'our own draft'), record, NULL, CASE WHEN source_id IS NULL THEN 'not checked by a person' ELSE 'also in our draft or added by them' END FROM allergen

@@ -8,7 +8,7 @@ Latin: *Piper nigrum*. [Wikipedia](https://en.wikipedia.org/wiki/Black_pepper) Â
 
 ## What it weighs
 
-teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pepper, black"); decilitre ground: about 46.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, pepper, black"); decilitre whole: about 58.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, pepper, black").
+teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Pepper, black"); decilitre ground: about 46.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, pepper, black"); decilitre whole: about 58.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, pepper, black"); decilitre: about 46.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, pepper, black").
 
 ## Diet
 

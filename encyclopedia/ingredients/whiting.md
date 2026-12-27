@@ -47,10 +47,13 @@ Whiting, raw (raw; same food).
 | Folate (vitamin B11) | 13 µg |
 | Vitamin B12 | 1.33 µg |
 | Vitamin C | 0 mg |
+| Vitamin D | 0.7 µg |
 | Vitamin E | 0.46 mg |
 | Vitamin K1 | 0.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 26095. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin D: Whiting, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

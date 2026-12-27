@@ -30,6 +30,7 @@ Black pudding, raw (raw; same food).
 | Saturated fat | 7.7 g |
 | Carbohydrate | 14.8 g |
 | Sugars | 0.2 g |
+| Fibre | 2 g |
 | Salt | 2.075 g (calculated) |
 | Calcium | 110 mg |
 | Iron | 10.9 mg |
@@ -38,6 +39,7 @@ Black pudding, raw (raw; same food).
 | Zinc | 0.6 mg |
 | Iodine | 4 µg |
 | Selenium | 5 µg |
+| Vitamin A | 8.3 µg |
 | Vitamin B1 (thiamin) | 0.09 mg |
 | Vitamin B2 (riboflavin) | 0.07 mg |
 | Vitamin B3 (niacin) | 1.2 mg |
@@ -49,6 +51,8 @@ Black pudding, raw (raw; same food).
 | Vitamin E | 0.16 mg |
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 19-113. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Fibre: Black pudding 10% fat ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin A: Black pudding 10% fat ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

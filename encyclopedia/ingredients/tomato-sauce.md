@@ -6,6 +6,10 @@
 
 Sauce made primarily from tomatoes. [Wikipedia](https://en.wikipedia.org/wiki/Tomato_sauce) · [Nederlands](https://nl.wikipedia.org/wiki/Tomatensaus) · [Wikidata Q3596097](https://www.wikidata.org/wiki/Q3596097)
 
+## What it weighs
+
+decilitre: about 103.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Tomato products, canned, sauce").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -14,6 +18,7 @@ Sauce made primarily from tomatoes. [Wikipedia](https://en.wikipedia.org/wiki/To
 ## Safety
 
 - allergen: may contain celery
+- allergen: may contain gluten
 
 ## Goes with
 
@@ -69,6 +74,7 @@ Tomato sauce of fresh tomatoes (as-sold; same food).
 | Potassium | 264 mg |
 | Zinc | 0.15 mg |
 | Iodine | 2 µg |
+| Selenium | 1 µg |
 | Vitamin A | 85 µg |
 | Vitamin B1 (thiamin) | 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.014 mg |
@@ -82,6 +88,8 @@ Tomato sauce of fresh tomatoes (as-sold; same food).
 | Vitamin K1 | 16 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food X321263. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Tomato sauce, homemade ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## The same in other databases
 

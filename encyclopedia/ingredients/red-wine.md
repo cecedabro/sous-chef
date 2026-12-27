@@ -91,6 +91,7 @@ Wine, red (as-sold; same food).
 | Vitamin B2 (riboflavin) | 0.01 mg |
 | Vitamin B3 (niacin) | below 0.2 mg |
 | Vitamin B6 | 0.05 mg |
+| Folate (vitamin B11) | 1 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | below 2 mg |
 | Vitamin D | below 0.1 µg |
@@ -98,6 +99,8 @@ Wine, red (as-sold; same food).
 | Vitamin K1 | below 0.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 5214. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Wine, red, dry ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

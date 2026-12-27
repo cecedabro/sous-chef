@@ -28,6 +28,7 @@ Liver, duck, raw (raw; same food).
 | Fat | 4.64 g |
 | Saturated fat | 1.44 g |
 | Carbohydrate | 3.52 g |
+| Sugars | 0 g |
 | Fibre | 0 g |
 | Salt | 0.35 g |
 | Calcium | 11 mg |
@@ -36,6 +37,7 @@ Liver, duck, raw (raw; same food).
 | Potassium | 230 mg |
 | Zinc | 3.07 mg |
 | Selenium | 124 µg |
+| Vitamin A | 12000 µg |
 | Vitamin B1 (thiamin) | 0.56 mg |
 | Vitamin B2 (riboflavin) | 0.89 mg |
 | Vitamin B3 (niacin) | 6.5 mg |
@@ -43,8 +45,12 @@ Liver, duck, raw (raw; same food).
 | Folate (vitamin B11) | 738 µg |
 | Vitamin B12 | 54 µg |
 | Vitamin C | 4.5 mg |
+| Vitamin D | 0.68 µg |
+| Vitamin E | 1.63 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 40121. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Sugars: Duck liver, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin A: Duck liver, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin D: Duck liver, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Vitamin E: Duck liver, raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## Footprint
 

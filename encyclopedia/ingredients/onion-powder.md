@@ -70,6 +70,7 @@ Onion powder (as-sold; same food).
 | Potassium | 1729 mg |
 | Zinc | 2.09 mg |
 | Iodine | 20 µg |
+| Selenium | 14.3 µg |
 | Vitamin A | 3 µg |
 | Vitamin B1 (thiamin) | 0.417 mg |
 | Vitamin B2 (riboflavin) | 0.179 mg |
@@ -83,6 +84,8 @@ Onion powder (as-sold; same food).
 | Vitamin K1 | 4 µg |
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G480500. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Spices, onion powder ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Recipes (26)
 

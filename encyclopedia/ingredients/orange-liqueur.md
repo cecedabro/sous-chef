@@ -6,6 +6,10 @@
 
 Variety of orange liqueur. [Wikipedia](https://en.wikipedia.org/wiki/Triple_sec) · [Nederlands](https://nl.wikipedia.org/wiki/Triple_sec) · [Wikidata Q3539556](https://www.wikidata.org/wiki/Q3539556)
 
+## What it weighs
+
+decilitre: about 110 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Liqueur, 35 vol-% alcohol").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

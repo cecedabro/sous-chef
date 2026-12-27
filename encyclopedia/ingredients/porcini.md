@@ -52,15 +52,19 @@ Cep or boletus mushroom, raw (raw; same food).
 | Magnesium | 12 mg |
 | Potassium | 361 mg |
 | Zinc | 0.4 mg |
+| Vitamin A | 2 µg |
 | Vitamin B1 (thiamin) | 0.21 mg |
 | Vitamin B2 (riboflavin) | 0.32 mg |
 | Vitamin B3 (niacin) | 4.45 mg |
 | Vitamin B6 | 0.18 mg |
+| Folate (vitamin B11) | 27 µg |
 | Vitamin C | 2.83 mg |
 | Vitamin D | 3.1 µg |
 | Vitamin E | 0.04 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20160. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Porcini mushroom raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Folate (vitamin B11): Porcini mushroom raw ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
 ## The same in other databases
 

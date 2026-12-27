@@ -78,11 +78,13 @@ Orange, flesh without skin, without seeds, raw (raw; same food).
 | Magnesium | 15 mg |
 | Potassium | 180 mg |
 | Zinc | 0.25 mg |
+| Selenium | 0 µg |
 | Vitamin A | 0.21 µg |
 | Vitamin B1 (thiamin) | 0.045 mg |
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.37 mg |
 | Vitamin B6 | below 0.01 mg |
+| Folate (vitamin B11) | 46 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 47.5 mg |
 | Vitamin D | 0 µg |
@@ -90,6 +92,8 @@ Orange, flesh without skin, without seeds, raw (raw; same food).
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13034. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Orange, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Orange, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

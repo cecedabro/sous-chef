@@ -2,6 +2,10 @@
 
 *schaaldierbouillon*, stock and soup. Family: shellfish stock → stock.
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Stock, meat, from cube, prepared").
+
 ## Diet
 
 - vegan: no (our own allergen list and food groups, not checked by a person)
@@ -9,8 +13,8 @@
 
 ## Safety
 
-- allergen: contains crustacean
 - allergen: may contain celery
+- allergen: contains crustacean
 - allergen: may contain gluten
 
 ## Goes with

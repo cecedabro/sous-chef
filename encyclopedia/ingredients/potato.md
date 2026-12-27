@@ -89,11 +89,13 @@ Potato, peeled, raw (raw; same food).
 | Potassium | 421 mg |
 | Zinc | 0.35 mg |
 | Iodine | 1.74 µg |
+| Selenium | trace |
 | Vitamin A | 0.083 µg |
 | Vitamin B1 (thiamin) | 0.08 mg |
 | Vitamin B2 (riboflavin) | 0.032 mg |
 | Vitamin B3 (niacin) | 1.05 mg |
 | Vitamin B6 | 0.3 mg |
+| Folate (vitamin B11) | 13 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 19.7 mg |
 | Vitamin D | 0 µg |
@@ -101,6 +103,8 @@ Potato, peeled, raw (raw; same food).
 | Vitamin K1 | 1.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 4008. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Potatoes, old, raw, flesh only ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Potatoes, old, raw, flesh only ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Footprint
 

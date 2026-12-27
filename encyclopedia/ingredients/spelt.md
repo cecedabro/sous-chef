@@ -38,17 +38,21 @@ Spelt, raw (raw; same food).
 | Magnesium | 136 mg |
 | Potassium | 388 mg |
 | Zinc | 3.28 mg |
+| Selenium | 11.7 µg |
 | Vitamin A | 0.42 µg |
 | Vitamin B1 (thiamin) | 0.36 mg |
 | Vitamin B2 (riboflavin) | 0.11 mg |
 | Vitamin B3 (niacin) | 6.84 mg |
 | Vitamin B6 | 0.23 mg |
+| Folate (vitamin B11) | 45 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin E | 0.79 mg |
 | Vitamin K1 | 3.6 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9001. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Spelt, uncooked ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Folate (vitamin B11): Spelt, uncooked ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Footprint
 

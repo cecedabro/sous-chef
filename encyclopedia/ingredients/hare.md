@@ -37,6 +37,7 @@ Hare, meat, raw (raw; same food).
 | Zinc | 1.7 mg |
 | Iodine | 0.58 µg |
 | Selenium | 10 µg |
+| Vitamin A | 8 µg |
 | Vitamin B1 (thiamin) | 0.09 mg |
 | Vitamin B2 (riboflavin) | 0.06 mg |
 | Vitamin B3 (niacin) | 8.07 mg |
@@ -49,6 +50,8 @@ Hare, meat, raw (raw; same food).
 | Vitamin K1 | 4.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 14004. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin A: Hare, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## The same in other databases
 

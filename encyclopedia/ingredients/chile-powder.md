@@ -6,6 +6,10 @@
 
 Dried, pulverized fruit of one or more varieties of chili pepper. [Wikipedia](https://en.wikipedia.org/wiki/Chili_powder) · [Nederlands](https://nl.wikipedia.org/wiki/Chilipoeder) · [Wikidata Q1072946](https://www.wikidata.org/wiki/Q1072946)
 
+## What it weighs
+
+decilitre: about 54.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Spices, chili powder").
+
 ## Goes with
 
 - **[turmeric](../ingredients/turmeric.md)**: 41 of our 82 recipes with chile powder have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)

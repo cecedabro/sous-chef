@@ -36,6 +36,7 @@ Chicken, leg, meat, raw (raw; same food).
 | Potassium | 229 mg |
 | Zinc | 1.8 mg |
 | Iodine | 2 µg |
+| Selenium | 23 µg |
 | Vitamin A | 16.7 µg |
 | Vitamin B1 (thiamin) | 0.079 mg |
 | Vitamin B2 (riboflavin) | 0.18 mg |
@@ -49,6 +50,8 @@ Chicken, leg, meat, raw (raw; same food).
 | Vitamin K1 | 2.53 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36024. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Chicken, leg, with skin, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
 ## Footprint
 

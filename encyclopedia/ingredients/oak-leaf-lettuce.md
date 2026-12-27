@@ -8,7 +8,7 @@ Lettuce cultivar. [Nederlands](https://nl.wikipedia.org/wiki/Eikenbladsla) · [W
 
 ## What it weighs
 
-decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lettuce leaves, Norwegian, raw"); decilitre shredded: about 15.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, green leaf, raw").
+decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Lettuce leaves, Norwegian, raw"); decilitre shredded: about 15.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, green leaf, raw"); leaf: about 24 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Lettuce, green leaf, raw").
 
 ## Diet
 

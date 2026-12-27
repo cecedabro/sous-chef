@@ -20,10 +20,12 @@ piece: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 - allergen: may contain celery
+- allergen: may contain egg
 - allergen: may contain gluten
 - allergen: may contain milk
 - allergen: may contain mustard
 - allergen: may contain soy
+- allergen: may contain sulphite
 
 ## Goes with
 
@@ -43,6 +45,7 @@ Sausage meat, raw (raw; same food).
 | Energy | 323 kcal |
 | Protein | 14.7 g |
 | Fat | 29.1 g |
+| Saturated fat | 7.9 g |
 | Carbohydrate | 0.6 g |
 | Fibre | 0 g |
 | Salt | 1.39 g |
@@ -52,8 +55,16 @@ Sausage meat, raw (raw; same food).
 | Potassium | 293 mg |
 | Zinc | 2.3 mg |
 | Iodine | 6 µg |
+| Selenium | 11 µg |
+| Vitamin A | 16.3 µg |
+| Vitamin B12 | 0.47 µg |
+| Vitamin C | 16.9 mg |
+| Vitamin D | 0.33 µg |
+| Vitamin E | 2.4 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30050. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Saturated fat: Sausage 73% meat uncooked ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Selenium: Sausage 73% meat uncooked ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin A: Sausage 73% meat uncooked ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin C: Sausage 73% meat uncooked ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin D: Sausage 73% meat uncooked ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin E: Sausage 73% meat uncooked ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin B12: Sausage 73% meat uncooked ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-piece large: about 186 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, yellow, raw"); decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw").
+piece large: about 186 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, yellow, raw"); piece: about 145 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sweet pepper, red, raw"); decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Peppers, sweet, red, raw").
 
 ## Diet
 
@@ -45,6 +45,7 @@ Sweet pepper, yellow, raw (raw; same food).
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.28 mg |
 | Vitamin B6 | 0.079 mg |
+| Folate (vitamin B11) | 41.2 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 121 mg |
 | Vitamin D | 0 µg |
@@ -52,6 +53,8 @@ Sweet pepper, yellow, raw (raw; same food).
 | Vitamin K1 | 1.18 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20168. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Folate (vitamin B11): Bell pepper yellow ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Footprint
 

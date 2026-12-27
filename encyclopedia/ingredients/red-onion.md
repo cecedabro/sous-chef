@@ -76,11 +76,16 @@ Red onion, raw (raw; same food).
 | Vitamin B2 (riboflavin) | below 0.01 mg |
 | Vitamin B3 (niacin) | 0.18 mg |
 | Vitamin B6 | 0.049 mg |
+| Folate (vitamin B11) | 27.9 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 4.09 mg |
+| Vitamin D | 0 µg |
 | Vitamin E | 0.12 mg |
 | Vitamin K1 | below 0.8 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20238. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Vitamin D: Onion red ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin B12: Onion red ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Folate (vitamin B11): Onion red ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
 ## Recipes (63)
 

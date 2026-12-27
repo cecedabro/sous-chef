@@ -27,6 +27,8 @@ def coverage(db):
         'recipes': one('SELECT count(*) FROM recipe'),
         'recipes with steps we can read': count('recipe_work', 'recipe_id'),
         'recipes that name a kitchen tool': count('recipe_tool', 'recipe_id'),
+        'recipes that name a pan or tray that matters': count('recipe_vessel', 'recipe_id'),
+        'recipes with nutrition in one serving': one('SELECT count(*) FROM recipe_serving WHERE why IS NULL'),
         'cuisines on the map': count('cuisine_place', 'cuisine'),
         'claims with a source': one("SELECT count(*) FROM claim WHERE source_id <> 'our own draft'"),
     }

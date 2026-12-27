@@ -1,0 +1,18 @@
+id: nvic-advice
+name: "NVIC: wild garlic and its poisonous doubles"
+makers: "NVIC, the Dutch poisons information centre"
+url: https://nvic.umcutrecht.nl/
+licence: "Not clear: we did not find where the site says it"
+licence_url: "https://nvic.umcutrecht.nl/nl/disclaimer"
+retrieved: 2026-12-27
+kind: written
+gives: "Why picking wild garlic can go wrong"
+limits: >
+  A web page; it can change.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: not in git               # Not in git: the maker does not allow sharing it again, or does not say so clearly. The copy is on the Mac of the owner of this repo, in ~/sous-chef-sources/nvic-advice/.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: nvic-wild-garlic.html, proves: [nvic-wild-garlic], url: "https://nvic.umcutrecht.nl/nl/nieuws/lekker-pesto-met-wildgeplukte-daslook-of-was-het-toch-iets-anders"}
+files: {}
+files_not_in_git:       # SHA-256, to see that it is still the same file
+  nvic-wild-garlic.html: f21a63dd8f2c2e3f15bafc5e974a52dadfd1ce7a82e5845bb4da430402a664aa

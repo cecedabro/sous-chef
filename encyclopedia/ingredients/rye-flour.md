@@ -50,11 +50,13 @@ Rye flour, type 85 (as-sold; same food).
 | Magnesium | 32 mg |
 | Potassium | 224 mg |
 | Zinc | 1.33 mg |
+| Selenium | 2 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.33 mg |
 | Vitamin B2 (riboflavin) | 0.09 mg |
 | Vitamin B3 (niacin) | 0.8 mg |
 | Vitamin B6 | 0.23 mg |
+| Folate (vitamin B11) | 22 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |
@@ -62,6 +64,8 @@ Rye flour, type 85 (as-sold; same food).
 | Vitamin K1 | 5.9 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9532. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Flour, rye ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Folate (vitamin B11): Rye flour ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## Footprint
 

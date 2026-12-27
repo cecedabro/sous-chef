@@ -56,7 +56,7 @@ class Without(unittest.TestCase):
 class Numbers(unittest.TestCase):
     def test_a_table_that_stands_alone(self):
         for i, n in (('potato', 'selenium'), ('guacamole', 'vitamin-c'), ('cod', 'selenium'), ('chicken', 'iron')):
-            self.assertNotIn(n, K.nutrition(i).values, i)
+            self.assertTrue(n not in K.nutrition(i).values or n in K.nutrition(i).filled, i)               # empty, or from another table that says so
         self.assertIn('vitamin-c', K.nutrition('potato').values)
 
     def test_meat_without_the_bone(self):

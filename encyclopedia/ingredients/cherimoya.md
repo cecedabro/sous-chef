@@ -41,17 +41,21 @@ Cherimoya, flesh without skin, raw (raw; same food).
 | Potassium | 287 mg |
 | Zinc | 0.16 mg |
 | Iodine | 0.4 µg |
+| Selenium | 1 µg |
 | Vitamin A | 0.17 µg |
 | Vitamin B1 (thiamin) | 0.1 mg |
 | Vitamin B2 (riboflavin) | 0.13 mg |
 | Vitamin B3 (niacin) | 0.64 mg |
 | Vitamin B6 | 0.26 mg |
+| Folate (vitamin B11) | 23 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 12.6 mg |
 | Vitamin D | 0 µg |
 | Vitamin E | 0.27 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13056. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Cherimoya, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Cherimoya, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
 ## The same in other databases
 

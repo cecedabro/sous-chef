@@ -6,6 +6,10 @@
 
 Sweet wine typically served with or after dessert, characterised by high residual sugar content. [Wikipedia](https://en.wikipedia.org/wiki/Dessert_wine) · [Nederlands](https://nl.wikipedia.org/wiki/Dessertwijn) · [Wikidata Q1200945](https://www.wikidata.org/wiki/Q1200945)
 
+## What it weighs
+
+decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Wine, white, dry, 10 vol-% alcohol").
+
 ## Diet
 
 - vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

@@ -38,13 +38,27 @@ Tomato, long, raw (raw; the closest food in the table).
 |---|---|
 | Energy | 18.8 kcal |
 | Fat | trace |
+| Saturated fat | 0 g |
 | Carbohydrate | 3.29 g |
 | Sugars | 3.29 g |
 | Fibre | 2.1 g |
+| Salt | 0 g |
+| Calcium | 11 mg |
+| Iron | 0.2 mg |
+| Magnesium | 9 mg |
+| Potassium | 257 mg |
+| Zinc | 0.1 mg |
+| Selenium | 0 µg |
+| Vitamin A | 70 µg |
+| Folate (vitamin B11) | 15 µg |
+| Vitamin B12 | 0 µg |
 | Vitamin C | 16.8 mg |
+| Vitamin D | 0 µg |
 | Vitamin E | 0.54 mg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 20345. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Saturated fat: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Salt: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Iron: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Calcium: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Magnesium: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Zinc: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Potassium: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Selenium: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Vitamin A: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Vitamin D: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Vitamin B12: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Folate (vitamin B11): Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food.
 
 ## Recipes (21)
 

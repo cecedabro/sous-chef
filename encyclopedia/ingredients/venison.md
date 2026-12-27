@@ -39,6 +39,7 @@ Venison, hart, raw (raw; same food).
 | Magnesium | 23 mg |
 | Potassium | 318 mg |
 | Zinc | 2.09 mg |
+| Selenium | 9 µg |
 | Vitamin A | 0 µg |
 | Vitamin B1 (thiamin) | 0.22 mg |
 | Vitamin B2 (riboflavin) | 0.48 mg |
@@ -51,6 +52,8 @@ Venison, hart, raw (raw; same food).
 | Vitamin K1 | 1.1 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 14006. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Venison, meat only, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
 ## Recipes (3)
 

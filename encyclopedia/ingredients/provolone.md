@@ -54,6 +54,7 @@ Provolone cheese, from cow's milk (as-sold; same food).
 | Magnesium | 28 mg |
 | Potassium | 138 mg |
 | Zinc | 3.23 mg |
+| Selenium | 14.5 µg |
 | Vitamin A | 236 µg |
 | Vitamin B1 (thiamin) | 0.019 mg |
 | Vitamin B2 (riboflavin) | 0.32 mg |
@@ -67,6 +68,8 @@ Provolone cheese, from cow's milk (as-sold; same food).
 | Vitamin K1 | 2.2 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12716. A nutrient that is not listed is not known.
+
+That table has no number for these, so they come from another one: Selenium: Cheese, provolone ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
 ## Footprint
 
