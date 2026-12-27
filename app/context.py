@@ -145,5 +145,11 @@ class Context:
             title = set(self.finder.named(self.finder.info[recipe]['title']))
             group = self.k.group
             rank = lambda i: (i not in title, i in self.k.basics, FACES.index(group[i]) if group[i] in FACES else 99, lines.index(i))
-            self._faces[recipe] = sorted(dict.fromkeys(lines), key=rank)[:4]
+            seen, best = set(), []
+            for i in sorted(dict.fromkeys(lines), key=rank):                                          # lemon juice and lemon zest are one lemon
+                thing = (self.k.made_from.get(i) or [i])[0]
+                if thing not in seen:
+                    seen.add(thing)
+                    best.append(i)
+            self._faces[recipe] = best[:4]
         return self._faces[recipe][:n]
